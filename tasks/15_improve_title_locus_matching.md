@@ -31,7 +31,8 @@ constraints, not files to update.
   brief is based on the source brief, the code and the existing documents.
 - No existing `tasks/todo.md` item covers this work.
 
-**Implementation authorization:** pending explicit user instruction.
+**Implementation authorization:** given by the user on 2026-11-30
+(`/speckit-implement 15`). This doesn't approve the `loci.json` changes.
 
 ## Overview
 
@@ -58,8 +59,8 @@ database build.
 branch, pulls it on `daff-intern`, then runs the checks and rebuild there on
 a copy. The existing database is never changed.
 
-**Still open.** Implementation isn't authorized. The user must explicitly
-approve the proposed `loci.json` changes before the file is edited. The
+**Still open.** The initial `loci.json` changes were approved on
+2026-11-30; any later change needs new approval. The
 Entrez check must be done, and its results approved, before `loci.json` is
 merged; it doesn't hold up the rebuild. Switching to the new database needs
 separate approval. See "Open decisions".
@@ -610,7 +611,17 @@ completion of this task. By user decision, there is no separate
 Don't treat those effects as database bugs, or update baselines to hide
 them.
 
+**When making the PR (user decision, 2026-11-30):** the user accepts that
+GenBank queries change for the 11 edited loci. The test fixtures will need to
+be updated to match when the PR is made. This includes the pinned API-cache
+fixture, which lacks the new queries, and any affected snapshots, flags and
+Selenium fixtures listed above. Review the drift before updating them. Say in
+the PR description that these updates are needed. This doesn't change the
+file scope or test ownership set out in this brief.
+
 **Agent's handoff to the user:**
+- a reminder that the test fixtures need updating when the PR is made (see
+  above)
 - each approved `loci.json` diff and approval date, old and new query
   text, pushed branch and commit, and code hashes
 - title review decisions, Entrez table and phrase findings
@@ -620,8 +631,9 @@ them.
   differences and possible bugs kept separate. `records` and the taxdump
   should match the old build, so investigate any difference in them
 
-**Implementation status:** not started.
-**`loci.json` approval:** pending; no changes approved yet.
+**Implementation status:** in progress; see Outcomes.
+**`loci.json` approval:** approved by the user on 2026-11-30; see
+Outcomes.
 **Database unit tests:** not written or run; user-owned.
 **Title review, VM rebuild and comparisons:** not run; agent-owned.
 **Entrez check:** not run; agent-owned. Required before merging `loci.json`.
@@ -655,10 +667,9 @@ them.
 
 ## Open decisions
 
-1. **Implementation:** pending explicit user instruction. Choosing the VM
-   and git push/pull sets how the work will be done, not when it starts.
-2. **`loci.json` changes:** the exact proposed diff needs the user's
-   explicit approval before the file is edited. So does any later change.
+1. **Implementation:** authorized by the user on 2026-11-30.
+2. **`loci.json` changes:** the initial diff was approved on 2026-11-30.
+   Any later change needs the user's explicit approval before the edit.
 3. **Merging `loci.json`:** the Entrez results need the user's approval
    first, and the user decides when to merge. The VM can use the task
    branch, so the rebuild doesn't need a merge.
@@ -682,3 +693,37 @@ check is required before merging `loci.json`, not before the rebuild.
   `cox-2`. Adding `cox2` doesn't fix that.
 - Live query defects P4-D-004 (a stray `)`) and P0-D-001 / D-20 (P0 rejects
   `atpB`, `trnL` and `AChE`) remain. Neither affects the database build.
+
+## Outcomes
+
+In progress. The `loci.json` changes are approved. The VM work is next.
+
+**Done (2026-11-30):**
+- Added the ITS and organelle rules to
+  `database/scripts/2_build_record_locus.py`.
+- Updated `database/README.md` and Step 6 of
+  `database/phase1-offline-locus-counts.md`.
+- flake8: no new problems. W292 (no newline at end of file) was already
+  there. E303 was too, but the edit removed it.
+- Synthetic check (made-up titles; not a test suite, and no test files
+  added): ran Step 6 with DuckDB 1.3.2 on throwaway databases, with the
+  current synonyms and with the proposed ones. There were no mismatches in
+  26 titles per list, or in a 17-title batch with no locus matches. Printed
+  `unknown` totals matched the database. The matcher also builds without
+  `its` or `its1`.
+- Generated the proposed `loci.json` outside the repository: 82 to 113
+  synonyms, none shared between loci after normalisation, no duplicates of
+  existing synonyms, and all additions lowercase.
+
+**Not done:** the title review, the
+Entrez check, the VM rebuild, the database and CSV comparisons, and the
+`database/observations.md` section. User-owned unit tests haven't been
+written or run.
+
+**Approved `loci.json` diffs:**
+- 2026-11-30: the user reviewed the uncommitted diff and approved it. It adds
+  the 31 synonyms in Implementation section 1 (82 to 113) and removes none.
+  SHA-256 of the approved file:
+  `94446074bcf7bc3f98a1007feabbcbf48dcf4b88d998d8c14d65557b703a1819`.
+  Any later change needs new approval. Merging still needs the user's
+  approval of the Entrez results.

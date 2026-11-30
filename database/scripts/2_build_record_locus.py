@@ -6,6 +6,12 @@ from pathlib import Path
 import duckdb
 import pandas as pd
 
+# A title match for a key locus also counts as each listed locus.
+IMPLIED_LOCI = {
+    "its1": ("its",),
+    "its2": ("its",),
+}
+
 
 def parse_arguments():
     """Read command-line arguments."""
@@ -264,6 +270,21 @@ def compile_complete_genome_pattern():
     )
 
 
+def compile_organelle_sequence_pattern():
+    """
+    Compile the pattern for organelle genome titles that name no locus.
+
+    The comma after the organelle name excludes partial regions such as
+    D-loop titles.
+    """
+    return re.compile(
+        r"\b(?:mitochondrion|chloroplast|plastid|apicoplast)(?: dna)?,"
+        r"\s+(?:(?:nearly |almost )?complete sequence"
+        r"|(?:nearly complete|partial) genome)\s*\.?$",
+        re.IGNORECASE,
+    )
+
+
 def normalize_synonym(text):
     """
     Normalize case and separators.
@@ -321,6 +342,16 @@ def build_one_pass_matcher(
         + r")(?!\w)"
     )
 
+    implied_locus_ids = {
+        locus_id_mapping[locus_name]: [
+            locus_id_mapping[implied_name]
+            for implied_name in implied_names
+            if implied_name in locus_id_mapping
+        ]
+        for locus_name, implied_names in IMPLIED_LOCI.items()
+        if locus_name in locus_id_mapping
+    }
+
     # A matched long synonym can satisfy more than one locus.
     # Example: "internal transcribed spacer 1" can also imply ITS.
     match_to_loci = {}
@@ -339,6 +370,11 @@ def build_one_pass_matcher(
                 if synonym_pattern.search(matched_term):
                     matched_loci.append(locus_id)
                     break
+
+        for locus_id in list(matched_loci):
+            for implied_id in implied_locus_ids.get(locus_id, []):
+                if implied_id not in matched_loci:
+                    matched_loci.append(implied_id)
 
         match_to_loci[matched_term] = matched_loci
 
@@ -407,10 +443,24 @@ def create_record_locus_indexes(database_path):
         connection.close()
 
 
+def build_unknown_rows(accessions_df, locus_ids_df):
+    """Create one title-based unknown row per record and locus."""
+    unknown_df = (
+        accessions_df[["accession"]]
+        .reset_index(drop=True)
+        .merge(locus_ids_df, how="cross")
+    )
+
+    unknown_df["status"] = "unknown"
+    unknown_df["evidence_source"] = "title"
+
+    return unknown_df
+
 
 def populate_record_locus(
     database_path,
     complete_genome_pattern,
+    organelle_sequence_pattern,
     combined_locus_pattern,
     match_to_loci,
     locus_ids,
@@ -419,6 +469,10 @@ def populate_record_locus(
 ):
     """
     Build sparse record-locus assessments from record titles.
+
+    Complete-genome titles are unknown for every locus. Other records
+    are matched to loci, and those with no match are unknown for every
+    locus if they have an organelle genome title.
 
     Process records in bounded batches using DuckDB row IDs.
     Missing record-locus pairs represent absent classifications.
@@ -496,25 +550,19 @@ def populate_record_locus(
             batch_present_rows = 0
 
             if unknown_mask.any():
-                unknown_accessions = (
-                    batch_df.loc[unknown_mask, ["accession"]]
-                    .reset_index(drop=True)
-                )
-
-                unknown_df = unknown_accessions.merge(
+                unknown_df = build_unknown_rows(
+                    batch_df.loc[unknown_mask],
                     locus_ids_df,
-                    how="cross",
                 )
 
-                unknown_df["status"] = "unknown"
-                unknown_df["evidence_source"] = "title"
-
-                batch_unknown_rows = len(unknown_df)
+                batch_unknown_rows += len(unknown_df)
                 sparse_frames.append(unknown_df)
 
             assessable_df = batch_df.loc[~unknown_mask].copy()
 
             if not assessable_df.empty:
+                matched_row_ids = []
+
                 normalized_titles = (
                     assessable_df["title"]
                     .fillna("")
@@ -549,6 +597,8 @@ def populate_record_locus(
                             ["row_id", "locus_id"]
                         )
 
+                        matched_row_ids = present_pairs["row_id"]
+
                         present_df = present_pairs.merge(
                             assessable_df[["accession"]],
                             left_on="row_id",
@@ -561,6 +611,28 @@ def populate_record_locus(
 
                         batch_present_rows = len(present_df)
                         sparse_frames.append(present_df)
+
+                # Any locus match takes priority over the organelle pattern.
+                unmatched_df = assessable_df.loc[
+                    ~assessable_df.index.isin(matched_row_ids)
+                ]
+
+                organelle_mask = titles.loc[
+                    unmatched_df.index
+                ].str.contains(
+                    organelle_sequence_pattern,
+                    regex=True,
+                    na=False,
+                )
+
+                if organelle_mask.any():
+                    organelle_df = build_unknown_rows(
+                        unmatched_df.loc[organelle_mask],
+                        locus_ids_df,
+                    )
+
+                    batch_unknown_rows += len(organelle_df)
+                    sparse_frames.append(organelle_df)
 
             classify_seconds = perf_counter() - start
 
@@ -638,6 +710,10 @@ if __name__ == "__main__":
         compile_complete_genome_pattern()
     )
 
+    organelle_sequence_pattern = (
+        compile_organelle_sequence_pattern()
+    )
+
     (
         combined_locus_pattern,
         match_to_loci,
@@ -675,6 +751,7 @@ if __name__ == "__main__":
     ) = populate_record_locus(
         args.db,
         complete_genome_pattern,
+        organelle_sequence_pattern,
         combined_locus_pattern,
         match_to_loci,
         locus_ids,

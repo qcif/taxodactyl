@@ -28,7 +28,8 @@
   },
   "alt-a1": {
     "ambiguous_synonyms": [
-      "alt-a1"
+      "alt-a1",
+      "alt a 1"
     ],
     "non_ambiguous_synonyms": [
       "alt a1"
@@ -54,10 +55,16 @@
   "co2": {
     "ambiguous_synonyms": [
       "co2",
-      "coii"
+      "coii",
+      "cox2",
+      "coxii"
     ],
     "non_ambiguous_synonyms": [
-      "cytochrome oxidase subunit 2"
+      "cytochrome oxidase subunit 2",
+      "cytochrome c oxidase subunit 2",
+      "cytochrome c oxidase subunit ii",
+      "cytochrome oxidase subunit ii",
+      "cytochrome oxidase ii"
     ]
   },
   "coi": {
@@ -65,15 +72,22 @@
       "coi",
       "co1",
       "cox",
-      "cox1"
+      "cox1",
+      "coxi"
     ],
     "non_ambiguous_synonyms": [
-      "cytochrome oxidase subunit 1"
+      "cytochrome oxidase subunit 1",
+      "cytochrome c oxidase subunit 1",
+      "cytochrome c oxidase subunit i",
+      "cytochrome oxidase subunit i",
+      "cytochrome oxidase i",
+      "cytochrome oxidase 1"
     ]
   },
   "cytb": {
     "ambiguous_synonyms": [
-      "cytb"
+      "cytb",
+      "cyt b"
     ],
     "non_ambiguous_synonyms": [
       "cytochrome b"
@@ -91,12 +105,19 @@
   "ef1a": {
     "ambiguous_synonyms": [
       "ef1a",
-      "ef-1a"
+      "ef-1a",
+      "ef1 alpha",
+      "ef 1 alpha",
+      "ef1alpha",
+      "tef1 alpha"
     ],
     "non_ambiguous_synonyms": [
       "elongation factor 1-alpha",
       "tef1a",
-      "tef1α"
+      "tef1α",
+      "elongation factor 1a",
+      "elongation factor 1alpha",
+      "elongation factor alpha 1"
     ]
   },
   "fusa": {
@@ -123,7 +144,8 @@
       "gyrb"
     ],
     "non_ambiguous_synonyms": [
-      "gyrase b"
+      "gyrase b",
+      "gyrase subunit b"
     ]
   },
   "hsp60": {
@@ -139,23 +161,28 @@
       "its"
     ],
     "non_ambiguous_synonyms": [
-      "internal transcribed spacer"
+      "internal transcribed spacer",
+      "internal transcribed spacers"
     ]
   },
   "its1": {
     "ambiguous_synonyms": [
-      "its1"
+      "its1",
+      "its 1"
     ],
     "non_ambiguous_synonyms": [
-      "internal transcribed spacer 1"
+      "internal transcribed spacer 1",
+      "internal transcribed spacer region 1"
     ]
   },
   "its2": {
     "ambiguous_synonyms": [
-      "its2"
+      "its2",
+      "its 2"
     ],
     "non_ambiguous_synonyms": [
-      "internal transcribed spacer 2"
+      "internal transcribed spacer 2",
+      "internal transcribed spacer region 2"
     ]
   },
   "leus": {
@@ -191,7 +218,10 @@
     ],
     "non_ambiguous_synonyms": [
       "rubisco",
-      "ribulose-1,5-bisphosphate carboxylase/oxygenase"
+      "ribulose-1,5-bisphosphate carboxylase/oxygenase",
+      "ribulose 1,5-bisphosphate carboxylase large subunit",
+      "ribulose bisphosphate carboxylase large subunit",
+      "ribulose bisphosphate carboxylase large chain"
     ]
   },
   "recn": {
@@ -240,7 +270,8 @@
       "rpb2"
     ],
     "non_ambiguous_synonyms": [
-      "rna polymerase ii subunit b"
+      "rna polymerase ii subunit b",
+      "rna polymerase ii second largest subunit"
     ]
   },
   "atpB": {
