@@ -728,8 +728,9 @@ check is required before merging `loci.json`, not before the rebuild.
 In progress. The title review is done and the revised `loci.json` diff
 is approved and committed. The rebuild and all comparisons are done.
 The 13 phrases have been moved, as approved. The user hasn't accepted
-the results yet. They asked for an investigation of counts above 10
-that fell by 50% or more.
+the results yet. They asked for an investigation of live counts above
+10 that are below 5 in the new database (this replaced their earlier
+50% rule).
 
 **Done (2026-11-30):**
 - Added the ITS and organelle rules to
@@ -942,3 +943,16 @@ NCBI needs contact details, stop and ask the user.
   # Undo
   ln -sfnT "$OLD" "$HOME/analysis/core_nt.duckdb"
   ```
+
+**Large drops (2026-11-30):**
+- 16 species have live counts above 10 and fewer than 5 in the new database:
+  12 for COI, 1 for matK and 3 with no locus. Their counts are the same in
+  the old database. Details are in `database/observations.md`.
+- The first list also had 107 no-locus species by mistake, because of a
+  lookup bug in `compare_species_counts.py`. It's fixed in `fddfce0`. All 100
+  earlier counts still match, and no COI or matK result changed. Earlier
+  no-locus results were wrong for 205 of the 290 species and have been
+  replaced.
+- No missed COI or matK titles were found for the 13 COI and matK species.
+  Only their live record lists can confirm why records are missing. No
+  further Entrez requests have been sent, and more need the user's approval.
