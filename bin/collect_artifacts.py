@@ -6,12 +6,18 @@ Identifies failed, aborted, or inconsistent tasks from:
     trace.csv
         FAILED or ABORTED tasks
         File is generated during Nextflow run
-    flag_results.txt
-        Tasks responsible for different flags different to test baseline flags
-        File is generated using test_flags.py during nf-test.yml
-    nf-test_errors_summary.csv
-        Tasks responsible for changes to nf-test snapshot from baseline.
-        File is a summary of nf-test_errors.txt created with diff_json_snapshot_to_csv.py
+    nf-test-assertions.json (--assertions)
+        Tasks that produced the files behind failed, errored or unbaselined
+        core assertion checks, matched by sample and producing process.
+        File is written by the core assertion test
+        (test/core/taxodactyl.assertions.nf.test) during nf-test-core-assertions.yml
+    flags_results.txt (--flags_results)
+        Tasks responsible for flags different to the test baseline flags
+        File is generated using test_flags.py (mock-nf-test.yml, bin/nf-test.sh)
+    nf-test_errors_summary.csv (--nft_errors)
+        Tasks responsible for changes to an nf-test snapshot from baseline
+        (snapshot scenarios, e.g. bin/nf-test.sh). File is a summary of
+        nf-test_errors.txt created with diff_json_snapshot_to_csv.py
 
 "Errored" task workdirs are then copied for upload (GH runner) or linked (self-
 hosted runner) formatted as <task_name>/<sample_id> to allow for easy debugging.
@@ -19,13 +25,15 @@ hosted runner) formatted as <task_name>/<sample_id> to allow for easy debugging.
 Usage:
     collect_artifacts.py <trace.csv> \
         --outdir <destination> \
-        --flags_results <flags_results.txt> \
-        --nft_errors <nf-test_errors_summary.csv>
+        [--assertions <nf-test-assertions.json>] \
+        [--flags_results <flags_results.txt>] \
+        [--nft_errors <nf-test_errors_summary.csv>] \
         --mode <copy | link>
 
 Arguments:
-	trace_file   Path the the input trace.csv file.
+    trace_file   Path to the input trace.csv file.
     -o, --outdir  (Optional. Default = pwd). Path where workdirs will be copied.
+    --assertions (Optional) Path to the core nf-test-assertions.json evidence.
     -f, --flags_results (Optional) Path to the flag_results.txt file.
     -n, --nft_errors (Optional) Path to the nf-test_errors_summary.csv file.
     -m, --mode (Optional. Default = copy). Choose to "copy" or "link" files.
@@ -128,7 +136,20 @@ def get_nft_errors(nft_errors: str | Path) -> dict:
 
 
 def get_assertion_errors(assertions: Path, trace_file: Path) -> list:
-    """Route core sidecar failures by sample and producer; retain legacy readers."""
+    """
+    Scans core assertion evidence for checks that need a look.
+
+    Each failed, errored or unbaselined row is routed to the process that
+    produced its file (from the field's channel letter, e.g. "C" =
+    EXTRACT_CANDIDATES) and matched to that process's task for the sample.
+
+    Args:
+        assertions: Path to nf-test-assertions.json (schema_version 2).
+        trace_file: Path to trace.csv, used to find each task's tag.
+
+    Returns:
+        A sorted list of (task, tag) tuples, as for the other readers.
+    """
     with open(assertions, encoding="utf-8") as stream:
         evidence = json.load(stream)
     if evidence.get("schema_version") != 2 or not isinstance(evidence.get("rows"), list):
@@ -298,7 +319,11 @@ def main():
         help="Choose to copy (cp) or link (ln -s) files to outdir (default: copy)."
     )
 
-    parser.add_argument("--assertions", type=Path, help="Core structured assertion evidence")
+    parser.add_argument(
+        "--assertions",
+        type=Path,
+        help="Path to the core nf-test-assertions.json evidence file."
+    )
 
     args = parser.parse_args()
 
