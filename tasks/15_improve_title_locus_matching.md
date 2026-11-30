@@ -717,8 +717,7 @@ full rebuild is running on a copy.
   synonyms, none shared between loci after normalisation, no duplicates of
   existing synonyms, and all additions lowercase.
 
-**Not done:** repeating the title comparison, the
-Entrez check, the VM rebuild, the database and CSV comparisons, and the
+**Not done:** the Entrez check, the rest of the VM rebuild, the database and CSV comparisons, and the
 `database/observations.md` section. User-owned unit tests haven't been
 written or run.
 
