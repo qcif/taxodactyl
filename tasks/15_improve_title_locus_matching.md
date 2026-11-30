@@ -696,7 +696,8 @@ check is required before merging `loci.json`, not before the rebuild.
 
 ## Outcomes
 
-In progress. The `loci.json` changes are approved. The VM work is next.
+In progress. The title review is done. Waiting for the user to approve a
+revised `loci.json` diff. The rebuild hasn't started.
 
 **Done (2026-11-30):**
 - Added the ITS and organelle rules to
@@ -715,7 +716,8 @@ In progress. The `loci.json` changes are approved. The VM work is next.
   synonyms, none shared between loci after normalisation, no duplicates of
   existing synonyms, and all additions lowercase.
 
-**Not done:** the title review, the
+**Not done:** the revised `loci.json` edit and a repeat of the title
+comparison, the
 Entrez check, the VM rebuild, the database and CSV comparisons, and the
 `database/observations.md` section. User-owned unit tests haven't been
 written or run.
@@ -727,3 +729,48 @@ written or run.
   `94446074bcf7bc3f98a1007feabbcbf48dcf4b88d998d8c14d65557b703a1819`.
   Any later change needs new approval. Merging still needs the user's
   approval of the Entrez results.
+
+**Title review (2026-11-30, commit `239344c`, 31 new synonyms):**
+- Files are on the VM in
+  `/mnt/data/blast/phase1_work/task15_build_20261130/review/`, including row
+  ranges, logs, the summary, `review_titles_decided.csv`,
+  `review_organelle_titles_decided.csv` and the scripts. File hashes are in
+  `provenance_review.txt`, one folder up. The random seed is 15. The old
+  baseline is `3690958`.
+- The sample was 250 blocks of 10,000 records. The real old and new Step 6
+  scripts ran on separate copies of it. No `present` or `unknown` rows were
+  lost. There were 10,353 new `present` pairs, all explained by a new synonym
+  or the ITS rule, including 6,396 from the ITS rule. 547 more records
+  became `unknown`.
+- Classification took 50.8 s, up from 41.7 s (+22%).
+- All 50 organelle titles were correct. 15 were single chromosomes of
+  multi-part mitochondrial genomes. All 30 ITS-rule titles were correct.
+- With unclear titles not counted as correct, 21 synonyms scored at least
+  95% and 10 scored less.
+- Weak evidence (fewer than 10 titles): `cytochrome oxidase ii`,
+  `cytochrome oxidase 1`, `cyt b`, `ef1alpha`,
+  `internal transcribed spacer region 2` and the three rbcL synonyms.
+
+**User decisions on unclear titles (2026-11-30):**
+- Bacterial `coxA` counts as correct for COI. cbb3-type doesn't.
+- "-like" titles don't count as correct.
+- Predicted plant gyrase B titles count as correct for gyrB.
+- Drop `ribulose 1,5-bisphosphate carboxylase large subunit` and
+  `ribulose bisphosphate carboxylase large chain`.
+
+**Results of those decisions:**
+- Below 95%, so proposed for dropping: `cox2` (93.3%), `ef 1 alpha` (91.7%),
+  `ef1 alpha` (86.7%), `ef1alpha` (85.7%) and `elongation factor 1alpha`
+  (93.3%). COI `cytochrome c oxidase subunit i` also falls below 95% (93.3%).
+  Still open: drop it or make an exception. It's the only synonym that finds
+  642 of the 2,294 new COI matches in the sample. 17 of its 727 matches are
+  cbb3-type or "-like" (11 and 6); the rest weren't all reviewed.
+- gyrB is still open. The agent's question wrongly said `gyrase subunit b`
+  would score 96.7% without "-like" titles. One of the five accepted plant
+  titles also says "-like". The score is 96.7% if that title counts, or
+  93.3% if it doesn't.
+- No revised `loci.json` diff has been approved, and the file hasn't changed
+  since `8b6d7c1a`. Any change means repeating the title comparison.
+
+**Entrez check:** not started. The local environment sets both `USER_EMAIL`
+and `NCBI_API_KEY`. Don't send either without the user's permission.
