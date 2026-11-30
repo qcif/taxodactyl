@@ -728,9 +728,9 @@ check is required before merging `loci.json`, not before the rebuild.
 In progress. The title review is done and the revised `loci.json` diff
 is approved and committed. The rebuild and all comparisons are done.
 The 13 phrases have been moved, as approved. The user hasn't accepted
-the results yet. They asked for an investigation of live counts above
-10 that are below 5 in the new database (this replaced their earlier
-50% rule).
+the results yet. The investigation they asked for is done. It covered
+live counts above 10 that are below 5 in the new database (this
+replaced their earlier 50% rule).
 
 **Done (2026-11-30):**
 - Added the ITS and organelle rules to
@@ -749,8 +749,7 @@ the results yet. They asked for an investigation of live counts above
   synonyms, none shared between loci after normalisation, no duplicates of
   existing synonyms, and all additions lowercase.
 
-**Not done:** the investigation of large decreases, and the user's
-acceptance of the Entrez and rebuild results. User-owned unit tests haven't
+**Not done:** the user's acceptance of the Entrez and rebuild results. User-owned unit tests haven't
 been written or run.
 
 **Approved `loci.json` diffs:**
@@ -953,6 +952,12 @@ NCBI needs contact details, stop and ask the user.
   earlier counts still match, and no COI or matK result changed. Earlier
   no-locus results were wrong for 205 of the 290 species and have been
   replaced.
-- No missed COI or matK titles were found for the 13 COI and matK species.
-  Only their live record lists can confirm why records are missing. No
-  further Entrez requests have been sent, and more need the user's approval.
+- The user approved up to 35 more Entrez requests to find the cause. All
+  35 were used, with no retries. All 16 live counts still matched the
+  benchmark. Results are on the VM in `drops/`, in the work folder.
+- All 232 live COI and matK records are accounted for: 153 are newer
+  than `core_nt`, 31 are `UNVERIFIED` (the database has no such
+  records), 24 are `present` and 24 are `unknown` genomes. None are
+  `absent`, so the matcher didn't miss any.
+- WGS records account for almost all of the *Xanthomonas* gap.
+  *X. hawaiiensis* still differs by one record.
