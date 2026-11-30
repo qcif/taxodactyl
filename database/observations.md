@@ -272,24 +272,45 @@ gaps. "Unknown" means whole-genome records whose titles don't list genes.
 | *Xanthomonas floridensis* | none | 262 | 4 | 4 | – |
 | *Xanthomonas hawaiiensis* | none | 51 | 3 | 3 | – |
 
-- **The matcher doesn't appear to have missed any titles.** For the 10
-  *Aedes* species, every database record is either `present` or an `unknown`
-  mitochondrial genome. For the other three COI and matK species, all
-  `absent` titles were searched for COI or matK wording, as appropriate, and
-  for related wording. None of the titles found was for the target locus.
-- ***Aedes*:** the database doesn't have enough records under the matched
-  TaxIDs to reach the live counts. Five species have none. The cause hasn't
-  been confirmed.
-- ***D. santomea*:** the 3 `present` and 18 `unknown` records add up to the
-  live count of 21. They may not be the same records. Two of the three
-  `present` records are COX assembly genes, wrongly matched as COI by the
-  existing `cox` synonym, so only one clearly names COI.
-- ***D. prosaltans* and *N. paniculata*:** even with their `unknown` genomes,
-  they have only 7 of 14 and 2 of 14.
-- ***Xanthomonas*:** these have no locus, so title matching can't explain the
-  gaps. Genome assembly (WGS) records may explain them, but this hasn't been
-  tested.
-- The live record lists are needed to confirm why records are missing.
+The live records for these species were looked up on 2026-11-30 using the
+original queries. This took 35 Entrez requests, with no retries. All 16 live
+counts still matched the benchmark. All 232 live COI and matK records were
+then looked up in the new database by accession, ignoring the version number.
+Results are in `drops/` in the work folder:
+
+| Result | Records |
+|---|---:|
+| Missing, created after the `core_nt` date (2026-03-11) | 153 |
+| Missing and older, all `UNVERIFIED` | 31 |
+| In the database, `present` | 24 |
+| In the database, `unknown` (whole genomes) | 24 |
+
+- **This accounts for every live record for the 13 COI and matK species.**
+  None were in the database as `absent`, so the title matcher didn't miss
+  any of them. The `present` records include the two wrong *D. santomea*
+  matches described below.
+- **Newer records:** nine of the 10 *Aedes* species are missing only records
+  created on 2026-08-21 (146 in total). *D. prosaltans* is missing 7 created
+  on 2026-06-12.
+- **`UNVERIFIED` records:** these are all 19 *A. hansfordi* records (2018)
+  and 12 *N. paniculata* records (2023). No title in the database's
+  134,731,779 records contains `UNVERIFIED`, so these records are missing for
+  all species. This looks like a `core_nt` exclusion, but its documentation
+  wasn't checked.
+- **Whole genomes:** 18 for *D. santomea*, 3 for *D. prosaltans*, 2 for
+  *A. nigrithorax* and 1 for *N. paniculata*. Phase 2 feature data is needed
+  to tell whether they contain the locus.
+- ***D. santomea*:** its 3 `present` and 18 `unknown` records are the same 21
+  records found live. Two are COX assembly genes, wrongly matched as COI by
+  the existing `cox` synonym. The live query finds them too. Only one of the
+  `present` records clearly names COI.
+- ***Xanthomonas*:** nearly all of the gap is whole genome shotgun (WGS)
+  records. Without them, the live counts are 3, 4 and 4, and the database has
+  3, 4 and 3. Of the 20 records sampled for each species, 20, 20 and 19 had
+  WGS titles. The one-record difference for *X. hawaiiensis* wasn't
+  investigated.
+- This covers only these 16 species. It doesn't explain the other gaps, such
+  as those for *D. paulistorum* and *S. litura*.
 
 ### Entrez check and work still to do
 
