@@ -232,14 +232,64 @@ count (live / old / new): *Liriomyza bryoniae* (16 / 14 / 18),
   phrases moved. This suggests that missing synonyms explain why the
   benchmark count was low. The individual records weren't compared.
 - Some large shortfalls are still unexplained, e.g. *D. paulistorum*
-  (live 425, database 13) and *Spodoptera litura* (1,981 and 702). So are
-  some with low live counts, e.g. *Aedes hansfordi* (19 and 0).
+  (live 425, database 13) and *Spodoptera litura* (1,981 and 702). The
+  largest relative drops are covered in the next section.
   Differences between GenBank and `core_nt`, redundant records and broad live
   queries could all contribute, but none was tested here.
-- The 290 species with no locus were compared with `n_records`. Their counts
-  didn't change. For example, *Xanthomonas oryzae* has 412,262 live records
-  and 2,725 in the database. What these live counts include wasn't confirmed,
-  so they don't test title matching.
+- The 290 species with no locus were compared with `n_records`, which the
+  rebuild didn't change. The first run (`5fae883`) was wrong for 205 of them.
+  It missed species whose own TaxID had no records, even if their lower-level
+  TaxIDs did. `fddfce0` fixed this and still reproduced all 100 earlier
+  counts. No COI or matK row changed. The corrected results are in
+  `compare_fixed/`. The faulty files in `compare/` are kept for reference. In
+  the corrected results, 105 of 128 species with live counts of 1–19 have the
+  same count as live (live total 723, database 673). For 20+, 32 of 145 do
+  (1,130,968 and 72,350). What these live counts include wasn't confirmed, so
+  they don't test title matching.
+
+### Live counts above 10 that are below 5 in the new database
+
+The user asked for these to be checked first. There are 16 species. All have
+the same count in the old and new databases, so the rebuild didn't cause the
+gaps. "Unknown" means whole-genome records whose titles don't list genes.
+
+| Species | Locus | Live | Database | All records | Unknown |
+|---|---|---:|---:|---:|---:|
+| *Aedes flavifrons* | COI | 17 | 4 | 4 | 0 |
+| *Aedes hansfordi* | COI | 19 | 0 | 0 | 0 |
+| *Aedes milsoni* | COI | 14 | 0 | 0 | 0 |
+| *Aedes multiplex* | COI | 18 | 4 | 4 | 0 |
+| *Aedes nigrithorax* | COI | 27 | 4 | 6 | 2 |
+| *Aedes nivalis* | COI | 26 | 0 | 0 | 0 |
+| *Aedes normanensis* | COI | 14 | 3 | 3 | 0 |
+| *Aedes rupestris* | COI | 19 | 1 | 1 | 0 |
+| *Aedes silvestris* | COI | 12 | 0 | 0 | 0 |
+| *Aedes subbasalis* | COI | 17 | 0 | 0 | 0 |
+| *Drosophila prosaltans* | COI | 14 | 4 | 43 | 3 |
+| *Drosophila santomea* | COI | 21 | 3 | 28,674 | 18 |
+| *Nicotiana paniculata* | matK | 14 | 1 | 82 | 1 |
+| *Xanthomonas cissicola* | none | 1,261 | 3 | 3 | – |
+| *Xanthomonas floridensis* | none | 262 | 4 | 4 | – |
+| *Xanthomonas hawaiiensis* | none | 51 | 3 | 3 | – |
+
+- **The matcher doesn't appear to have missed any titles.** For the 10
+  *Aedes* species, every database record is either `present` or an `unknown`
+  mitochondrial genome. For the other three COI and matK species, all
+  `absent` titles were searched for COI or matK wording, as appropriate, and
+  for related wording. None of the titles found was for the target locus.
+- ***Aedes*:** the database doesn't have enough records under the matched
+  TaxIDs to reach the live counts. Five species have none. The cause hasn't
+  been confirmed.
+- ***D. santomea*:** the 3 `present` and 18 `unknown` records add up to the
+  live count of 21. They may not be the same records. Two of the three
+  `present` records are COX assembly genes, wrongly matched as COI by the
+  existing `cox` synonym, so only one clearly names COI.
+- ***D. prosaltans* and *N. paniculata*:** even with their `unknown` genomes,
+  they have only 7 of 14 and 2 of 14.
+- ***Xanthomonas*:** these have no locus, so title matching can't explain the
+  gaps. Genome assembly (WGS) records may explain them, but this hasn't been
+  tested.
+- The live record lists are needed to confirm why records are missing.
 
 ### Entrez check and work still to do
 
