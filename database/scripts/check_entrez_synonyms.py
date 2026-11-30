@@ -17,6 +17,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[2]
 EMAIL_VARIABLE = "ENTREZ_CONTACT_EMAIL"
 SAMPLE_SIZE = 20
+MAX_REQUESTS_PER_SYNONYM = 5
 AMBIGUOUS = "ambiguous_synonyms"
 NON_AMBIGUOUS = "non_ambiguous_synonyms"
 TAXA = {
@@ -51,6 +52,26 @@ def parse_arguments():
         "--probe",
         action="store_true",
         help="Make one request, print the result, and stop.",
+    )
+    parser.add_argument(
+        "--synonyms",
+        nargs="+",
+        help="Check only these synonyms and their loci.",
+    )
+    parser.add_argument(
+        "--new-only",
+        action="store_true",
+        help="Skip the old taxon counts.",
+    )
+    parser.add_argument(
+        "--max-requests",
+        type=int,
+        help="Stop before sending anything if more could be needed.",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Print the maximum number of requests, and stop.",
     )
     return parser.parse_args()
 
@@ -111,24 +132,45 @@ def synonym_query(synonym: str, synonym_class: str) -> str:
     return f"({synonym})"
 
 
-def compare_taxa(old: dict, new: dict, changed: list[str]) -> list[dict]:
+def find_added(
+    old: dict,
+    new: dict,
+    only: list[str] | None,
+) -> list[tuple[str, str, str]]:
+    """Return the (locus, class, synonym) of each synonym to check."""
+    return [
+        (locus, synonym_class, synonym)
+        for locus in new
+        for synonym_class in (AMBIGUOUS, NON_AMBIGUOUS)
+        for synonym in new[locus][synonym_class]
+        if synonym not in old[locus][synonym_class]
+        and (only is None or synonym in only)
+    ]
+
+
+def compare_taxa(
+    old: dict,
+    new: dict,
+    changed: list[str],
+    new_only: bool,
+) -> list[dict]:
     """Compare old and new counts for each changed locus and taxon."""
     rows = []
+    versions = {"new": new} if new_only else {"old": old, "new": new}
 
     for locus in changed:
         for taxid, name in TAXA.items():
-            old_result, new_result = (
-                search(workflow_term(
-                    taxid, Locus(locus, data[locus]).genbank_query_str))
-                for data in (old, new)
-            )
+            counts = {
+                version: search(workflow_term(
+                    taxid, Locus(locus, data[locus]).genbank_query_str
+                ))["count"]
+                for version, data in versions.items()
+            }
             rows.append({
                 "locus": locus,
                 "taxid": taxid,
                 "name": name,
-                "old": old_result["count"],
-                "new": new_result["count"],
-                "change": new_result["count"] - old_result["count"],
+                **counts,
                 "queried_at": datetime.now(timezone.utc).isoformat(),
             })
 
@@ -139,58 +181,49 @@ def compare_taxa(old: dict, new: dict, changed: list[str]) -> list[dict]:
 
 def check_synonyms(
     old: dict,
-    new: dict,
-    changed: list[str],
+    added: list[tuple[str, str, str]],
 ) -> tuple[list[dict], list[dict]]:
     """Test each added synonym and sample the records it adds."""
     rows = []
     titles = []
     organisms = " OR ".join(f"txid{taxid}[Organism]" for taxid in TAXA)
 
-    for locus in changed:
+    for locus, synonym_class, synonym in added:
         old_query = Locus(locus, old[locus]).genbank_query_str
+        query = synonym_query(synonym, synonym_class)
+        added_query = f"({query}) NOT ({old_query})"
+        alone = search(query)
+        added_all = search(added_query, retmax=SAMPLE_SIZE)
+        added_taxa = search(
+            f"({organisms}) AND ({added_query})", retmax=SAMPLE_SIZE)
+        rows.append({
+            "locus": locus,
+            "synonym": synonym,
+            "class": synonym_class,
+            "count": alone["count"],
+            "added_all": added_all["count"],
+            "added_in_taxa": added_taxa["count"],
+            "translation": alone["translation"],
+            "warnings": alone["warnings"],
+            "queried_at": datetime.now(timezone.utc).isoformat(),
+        })
 
-        for synonym_class in (AMBIGUOUS, NON_AMBIGUOUS):
-            for synonym in new[locus][synonym_class]:
-                if synonym in old[locus][synonym_class]:
-                    continue
+        for scope, result in (("all", added_all), ("taxa", added_taxa)):
+            if not result["ids"]:
+                continue
 
-                query = synonym_query(synonym, synonym_class)
-                added = f"({query}) NOT ({old_query})"
-                alone = search(query)
-                added_all = search(added, retmax=SAMPLE_SIZE)
-                added_taxa = search(
-                    f"({organisms}) AND ({added})", retmax=SAMPLE_SIZE)
-                rows.append({
+            for item in request(
+                Entrez.esummary, id=",".join(result["ids"])
+            ):
+                titles.append({
                     "locus": locus,
                     "synonym": synonym,
-                    "class": synonym_class,
-                    "count": alone["count"],
-                    "added_all": added_all["count"],
-                    "added_in_taxa": added_taxa["count"],
-                    "translation": alone["translation"],
-                    "warnings": alone["warnings"],
-                    "queried_at": datetime.now(timezone.utc).isoformat(),
+                    "scope": scope,
+                    "accession": str(item["AccessionVersion"]),
+                    "title": str(item["Title"]),
                 })
 
-                for scope, result in (
-                    ("all", added_all), ("taxa", added_taxa)
-                ):
-                    if not result["ids"]:
-                        continue
-
-                    for item in request(
-                        Entrez.esummary, id=",".join(result["ids"])
-                    ):
-                        titles.append({
-                            "locus": locus,
-                            "synonym": synonym,
-                            "scope": scope,
-                            "accession": str(item["AccessionVersion"]),
-                            "title": str(item["Title"]),
-                        })
-
-                print(f"Checked {locus}: {synonym}", flush=True)
+        print(f"Checked {locus}: {synonym}", flush=True)
 
     return rows, titles
 
@@ -206,12 +239,37 @@ def write_csv(path: Path, rows: list[dict]):
 def main():
     """Run the Entrez check."""
     args = parse_arguments()
-    configure_contact()
     old, new = (
         json.loads(path.read_text(encoding="utf-8"))
         for path in (args.old_loci, args.new_loci)
     )
-    changed = [locus for locus in new if new[locus] != old[locus]]
+    added = find_added(old, new, args.synonyms)
+
+    if args.synonyms:
+        missing = set(args.synonyms) - {item[2] for item in added}
+
+        if missing:
+            raise ValueError(f"Not added synonyms: {sorted(missing)}")
+
+    changed = list(dict.fromkeys(item[0] for item in added))
+    versions = 1 if args.new_only else 2
+    maximum = (
+        len(changed) * len(TAXA) * versions
+        + len(added) * MAX_REQUESTS_PER_SYNONYM
+    )
+    print(
+        f"{len(changed)} loci, {len(added)} synonyms, "
+        f"up to {maximum} requests (not counting retries)",
+        flush=True,
+    )
+
+    if args.dry_run:
+        return
+
+    if args.max_requests is not None and maximum > args.max_requests:
+        raise RuntimeError("Too many requests could be needed.")
+
+    configure_contact()
 
     if args.probe:
         locus = Locus("coi", new["coi"])
@@ -222,9 +280,9 @@ def main():
     args.results_dir.mkdir(parents=True)
     write_csv(
         args.results_dir / "taxon_counts.csv",
-        compare_taxa(old, new, changed),
+        compare_taxa(old, new, changed, args.new_only),
     )
-    rows, titles = check_synonyms(old, new, changed)
+    rows, titles = check_synonyms(old, added)
     write_csv(args.results_dir / "synonym_checks.csv", rows)
 
     if titles:
