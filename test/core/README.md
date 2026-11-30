@@ -7,8 +7,9 @@ blastdb: 2026-07-29/subset_core_nt
 api-cache: 2026-11-26
 
 This test runs the whole workflow once on a varied set of real samples, listed
-in `metadata.csv`, and then checks every output file. The snapshot, flags and
-`blast_result.xml` were made with the reference data versions above. The
+in `metadata.csv`, and then checks every output file. The flags (used by
+`mock-nf-test.yml`) and `blast_result.xml` were made with the reference data
+versions above. The
 `api-cache:` line names the frozen GBIF/NCBI responses that `nf-test.yml` uses
 (see "API-cache fixture" below).
 
@@ -273,28 +274,33 @@ cover every sample, some of these are compared by neither suite** (spec
   lost `map_Bulimulus_sporadicus.png` that way. Copy runs with the tarball (see
   "In CI").
 
-## Two core tests (for now)
+## Replaced snapshot test
 
-The original snapshot test and the new assertion test run side by side (user
-decision 2026-11-23). Retiring the original is a later decision.
+Until 2026-11-30 the original snapshot test (`taxodactyl.workflow.nf.test` and
+its `.snap`) ran side by side with this one, in `nf-test.yml`, while this one
+ran in `nf-test-core-assertions.yml`. After the PR #368 review the snapshot
+test and its `.snap` were deleted, and `nf-test.yml` now runs this assertion
+test. The workflow keeps everything else the snapshot workflow had: the
+pinned API-cache fixture, the triggers, the runner setup and Selenium.
 
-| | Original | Assertions (task 12) |
+| | Before (snapshot) | Now (assertions) |
 |---|---|---|
 | Test file | `taxodactyl.workflow.nf.test` + `.snap` | `taxodactyl.assertions.nf.test` + `expected/`, `schema.yaml` |
-| CI workflow | `.github/workflows/nf-test.yml` | `.github/workflows/nf-test-core-assertions.yml` |
-| Runs | Sunday 00:00 UTC, manual (callable from `build-pr.yml`, not used at present) | Pull requests to main via `build-pr.yml` (the PR's image, else `:main`), Sunday 12:00 UTC, manual |
-| API responses | Pinned API-cache fixture (live with `use_cache` unticked) | Live APIs: the fixture is not installed yet |
 | Flag check | "Test flags" against `flags/` | none (core checks that 5.x values are allowed; the values themselves are left to Selenium) |
 | Review | snapshot error CSV, Selenium `review.html` | `nf-test-review` artifact and standalone `nf-test-review.html`, run-page summary, Selenium `review.html` |
 
-The original files are byte-identical to commit `0f715e7`. Other scenarios and
-the Selenium code, fixtures and tolerances are unchanged.
+`flags/`, `bin/collect_flags.sh`, `bin/test_flags.py` and
+`bin/diff_json_snapshot_to_csv.py` stay, for `mock-nf-test.yml`,
+`bin/nf-test.sh` and the other scenarios. Other scenarios and the Selenium
+code, fixtures and tolerances are unchanged.
 
 ## In CI
 
-`.github/workflows/nf-test-core-assertions.yml` (Actions →
-nf-test-core-assertions → Run workflow, choosing the branch) runs
-`taxodactyl.assertions.nf.test` with `CORE_REPO_ROOT` set. Then it:
+`.github/workflows/nf-test.yml` runs on pull requests to main (called by
+`build-pr.yml` with the PR's image, else `:main`), on Sundays at 00:00 UTC,
+and by hand (Actions → nf-test → Run workflow, choosing the branch). It
+runs `taxodactyl.assertions.nf.test` with `CORE_REPO_ROOT` set, against the
+pinned API-cache fixture (see below). Then it:
 - writes the verdict, needs-attention and failure-analysis tables to the run's
   summary page;
 - uploads `nf-test-review-<runner>`, a self-contained folder. Open
@@ -305,11 +311,13 @@ nf-test-core-assertions → Run workflow, choosing the branch) runs
   artifact. Browsers can block the zip on reputation alone (Firefox has called
   it a virus), but they don't check a plain `.html` file. Its file links only
   work inside the zip;
+- runs Selenium on the reports. A Selenium failure fails the job, just as a
+  core failure does (spec TST-040);
 - on the self-hosted runner, keeps the run in
-  `/var/runner/assertions-<run_id>-<run_attempt>/` together with
-  `nf-test-run.tar.gz`, e.g. `/var/runner/assertions-12345678901-1/`. The run
-  ID is unique across workflows; the `assertions-` prefix tells these runs
-  apart from `nf-test.yml`'s `<run_id>-<run_attempt>` folders.
+  `/var/runner/<run_id>-<run_attempt>/` together with
+  `nf-test-run.tar.gz`, e.g. `/var/runner/12345678901-1/`. Runs from before
+  2026-11-30 made by `nf-test-core-assertions.yml` are in
+  `/var/runner/assertions-<run_id>-<run_attempt>/`.
 
 To build the same bundle locally:
 
@@ -324,9 +332,10 @@ own says which files are unavailable.
 
 ## API-cache fixture
 
-These steps belong to the snapshot workflow, `nf-test.yml`. The assertion
-workflow, `nf-test-core-assertions.yml`, does not install the fixture yet, so
-it queries the live APIs.
+The stored values in `expected/` were accepted from runs against the live
+APIs, before this workflow installed the fixture. If the first cached run
+reports drift, review it and accept it with `testkit.py promote` (step 8
+below).
 
 ### API-cache fixture in CI
 
@@ -489,9 +498,7 @@ the same job (`gh run rerun <run_id>`, saved as attempt 2). In each run:
 Then compare the two saved runs on `daff-runner`. They should be
 identical, apart from timestamps and durations:
 
-- `flags_results.txt`;
-- `flags/evaluated/`;
-- `nf-test_errors*.csv`;
+- `nf-test-assertions.json` (apart from the run ID and revision);
 - `review.html`.
 
 Investigate any other difference before going on: a reported cache miss,
@@ -499,13 +506,8 @@ something not API-related, or a live request that wasn't reported.
 
 **8. Re-baseline** against the new fixture in the same PR:
 
-- `taxodactyl.workflow.nf.test.snap` (`--update-snapshot`);
-- `flags/` (`bin/collect_flags.sh` over the reviewed run);
 - `test/selenium/expected/`;
-- `test/core/expected/` (assertion test) with `testkit.py promote`, once
-  `nf-test-core-assertions.yml` installs the fixture. Until then the assertion
-  test runs against the live APIs and its stored values are not tied to a
-  fixture version.
+- `test/core/expected/` with `testkit.py promote`.
 
 Review the diff before accepting it (`spec/tests.md` §5.3), and update
 `date:` at the top of this file.

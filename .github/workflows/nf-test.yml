@@ -1,3 +1,7 @@
+# Core nf-test: runs test/core/taxodactyl.assertions.nf.test (named assertion
+# checks with per-sample expectations in test/core/expected/), renders a review
+# page, then runs Selenium on the reports. See test/core/README.md and
+# spec/tests.md (TST-024, TST-039, TST-040).
 name: nf-test
 
 on:
@@ -66,6 +70,9 @@ jobs:
         runner: [self-hosted]
 
     steps:
+      # Singularity (rootfs-*) and Chrome/Selenium (com.google.*) leave dirs
+      # behind in /tmp. Remove any older than 90 minutes so concurrent runs
+      # aren't affected. sudo is needed as rootfs contents may be read-only.
       - name: Clean up stale /tmp dirs
         if: always()
         continue-on-error: true
@@ -104,6 +111,10 @@ jobs:
           echo "API_CACHE_MODE=$mode" >> "$GITHUB_ENV"
           echo "API cache mode: $mode"
 
+      # Record which code was tested, saved with the run files on the
+      # self-hosted runner. On pull_request events the checked-out commit is a
+      # temporary merge commit, so the PR head commit is recorded too.
+      # Values are passed via env (not inlined) as branch names are untrusted.
       - name: Record run info
         env:
           HEAD_REF: ${{ github.head_ref || github.ref_name }}
@@ -242,9 +253,20 @@ jobs:
       - name: Run core nf-test
         id: nf-test
         run: |
-          nf-test test test/core/taxodactyl.workflow.nf.test \
+          # Core assertions read test/core/{schema.yaml,expected/} from the
+          # checkout, and write structured evidence for review.
+          export CORE_REPO_ROOT="$GITHUB_WORKSPACE"
+          export CORE_ASSERTIONS_OUTPUT="$RUNNER_TEMP/nf-test/nf-test-assertions.json"
+          rm -f "$CORE_ASSERTIONS_OUTPUT" "$RUNNER_TEMP/nf-test/nf-test.xml"
+          set +e
+          nf-test test test/core/taxodactyl.assertions.nf.test --ci \
+            --junitxml "$RUNNER_TEMP/nf-test/nf-test.xml" \
             > >(tee $RUNNER_TEMP/nf-test/nf-test_results.txt) \
             2> >(tee $RUNNER_TEMP/nf-test/nf-test_errors.txt)
+          status=$?
+          echo "exit_code=$status" >> "$GITHUB_OUTPUT"
+          # A failed core test fails this step; later review steps still run.
+          exit "$status"
 
       # Rows added to the cache during the run are requests that weren't in
       # the fixture and went to the live APIs (cache misses). Read-only
@@ -320,55 +342,54 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       
-      # Convert nf-test JSON snapshot errors into a CSV review file
-      - name: Summarise nf-test errors
+      # Review page (full HTML), a self-contained bundle to download, and a short
+      # summary on the Actions run page. Render errors fail this step; a failed
+      # core test stays failed in the step above. (No snapshot-error CSV or
+      # flag-baseline step: the snapshot test was replaced, see TST-036.)
+      - name: Render core assertion review
         if: always()
         run: |
-          python $GITHUB_WORKSPACE/bin/diff_json_snapshot_to_csv.py \
-            $RUNNER_TEMP/nf-test/nf-test_errors.txt
-          echo "#### $RUNNER_TEMP/nf-test/nf-test_errors.txt"
-          cat $RUNNER_TEMP/nf-test/nf-test_errors.txt
-          echo "#### $RUNNER_TEMP/nf-test/nf-test_errors_summary.csv"
-          cat $RUNNER_TEMP/nf-test/nf-test_errors_summary.csv
-
-      # Compare the evaluated flags against the baseline test flags.
-      - name: Test flags
-        id: test-flags
-        if: always()
-        run: |
+          python -m pip install --quiet pyyaml
           set +e
+          python test/core/testkit.py render \
+            --junit "$RUNNER_TEMP/nf-test/nf-test.xml" \
+            --assertions "$RUNNER_TEMP/nf-test/nf-test-assertions.json" \
+            --output "$RUNNER_TEMP/nf-test/nf-test-review.html" \
+            --summary "$RUNNER_TEMP/nf-test/nf-test-summary.md" \
+            --bundle-dir "$RUNNER_TEMP/nf-test/nf-test-review" \
+            --include "$RUNNER_TEMP/nf-test/nf-test_results.txt" "$RUNNER_TEMP/nf-test/nf-test_errors.txt" "$RUNNER_TEMP/nf-test/run_info.txt"
+          status=$?
+          if [[ -f "$RUNNER_TEMP/nf-test/nf-test-summary.md" ]]; then
+            cat "$RUNNER_TEMP/nf-test/nf-test-summary.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "## Core nf-test: review could not be rendered (exit $status)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          exit "$status"
 
-          baseline_dir=$GITHUB_WORKSPACE/test/core/flags
-          echo "baseline_dir = $baseline_dir"
+      # Download this artifact and open nf-test-review.html; links point to
+      # copies of the files behind each failure (ordinary files, no symlinks).
+      - name: Upload core assertion review
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: nf-test-review-${{ matrix.runner }}
+          path: ${{ runner.temp }}/nf-test/nf-test-review/
 
-          evaluated_dir=$TEST_DIR
-          echo "evaluated_dir = $evaluated_dir"
+      # The same page on its own, uploaded unzipped: browsers may block the
+      # zipped bundle above on reputation alone, but not a plain .html. Its
+      # links to evidence files only work inside the bundle.
+      # archive: false uploads the file as-is (no zip); the artifact takes
+      # the file's own name and the `name` input is ignored
+      - name: Upload nf-test-review.html
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          path: ${{ runner.temp }}/nf-test/nf-test-review/nf-test-review.html
+          archive: false
 
-          mkdir -p $RUNNER_TEMP/nf-test/flags/evaluated
-          echo "collect_flags.sh: Flags from test run will be collected to $RUNNER_TEMP/nf-test/flags/evaluated"
-
-          bash $GITHUB_WORKSPACE/bin/collect_flags.sh \
-            $evaluated_dir \
-            $RUNNER_TEMP/nf-test/flags/evaluated
-
-          echo "test_flags.py: Flag results and errors will be saved to $RUNNER_TEMP/nf-test/flags_results.txt | flags_errors.txt"
-          python $GITHUB_WORKSPACE/bin/test_flags.py \
-            $baseline_dir \
-            $RUNNER_TEMP/nf-test/flags/evaluated \
-            > $RUNNER_TEMP/nf-test/flags_results.txt \
-            2> $RUNNER_TEMP/nf-test/flags_errors.txt
-          flags_status=$?
-
-          echo "#### $RUNNER_TEMP/nf-test/flags_results.txt"
-          cat $RUNNER_TEMP/nf-test/flags_results.txt
-
-          echo "#### $RUNNER_TEMP/nf-test/flags_errors.txt"
-          cat $RUNNER_TEMP/nf-test/flags_errors.txt
-          exit "$flags_status"
-
-      # Copies work directories for process/samples with failed/aborted nf-test, 
-      # diff flags or diff snapshots (may be large number!) to single dir with
-      # human readable PROCESS/SAMPLE file structure.
+      # Copies work directories for process/samples with failed/aborted tasks
+      # or failed core assertion checks (may be large number!) to single dir
+      # with human readable PROCESS/SAMPLE file structure.
       - name: Copy error workdirs
         id: copy-workdirs
         # Always run, nothing will happen if 
@@ -386,8 +407,7 @@ jobs:
           python $GITHUB_WORKSPACE/bin/collect_artifacts.py \
               $TEST_DIR/meta/trace.csv \
               --outdir=$RUNNER_TEMP/nf-test/collected_errors \
-              --flags_results=$RUNNER_TEMP/nf-test/flags_results.txt \
-              --nft_errors=$RUNNER_TEMP/nf-test/nf-test_errors_summary.csv \
+              --assertions=$RUNNER_TEMP/nf-test/nf-test-assertions.json \
               --mode=$MODE
 
       - name: Debug copy error workdirs
@@ -497,13 +517,17 @@ jobs:
       # Only runs on self-hosted runner
         if: always() && runner.environment == 'self-hosted'
         run: |
-          # Run files saved using key of run number and run attempt
+          # Run files saved using key of run ID and run attempt (unique)
           dir_name="${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
 
           mkdir -p "/var/runner/$dir_name"
 
           cp -a $RUNNER_TEMP/nf-test/. /var/runner/$dir_name/
           mv $TEST_DIR/output/reports.zip /var/runner/$dir_name/
+
+          # Lossless archive for copying the run elsewhere: tar keeps symlinks
+          # and file names that differ only in case (zip/artifact copies may not).
+          tar -czf "/var/runner/$dir_name/nf-test-run.tar.gz" -C "$RUNNER_TEMP" nf-test
 
           echo "Location of files on self-hosted runner:"
           echo "/var/runner/$dir_name/"

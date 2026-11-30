@@ -10,7 +10,7 @@ Identifies failed, aborted, or inconsistent tasks from:
         Tasks that produced the files behind failed, errored or unbaselined
         core assertion checks, matched by sample and producing process.
         File is written by the core assertion test
-        (test/core/taxodactyl.assertions.nf.test) during nf-test-core-assertions.yml
+        (test/core/taxodactyl.assertions.nf.test) during nf-test.yml
     flags_results.txt (--flags_results)
         Tasks responsible for flags different to the test baseline flags
         File is generated using test_flags.py (mock-nf-test.yml, bin/nf-test.sh)

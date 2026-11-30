@@ -13,7 +13,7 @@ import unittest
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-WORKFLOWS = [ROOT/'.github/workflows/nf-test-core-assertions.yml', ROOT/'.github/workflows/nf-test.yml']
+WORKFLOWS = [ROOT/'.github/workflows/nf-test.yml']
 STEP = 'Install and run pytest'
 
 STUB_PYTHON = '''#!/usr/bin/env bash
@@ -64,7 +64,7 @@ class SeleniumGateTests(unittest.TestCase):
                                   capture_output=True, text=True).returncode
 
     def test_step_returns_pytest_status(self):
-        for path in [p for p in WORKFLOWS if p.exists()]:
+        for path in WORKFLOWS:
             with self.subTest(workflow=path.name):
                 self.assertEqual(self.run_step(path, pytest_status=0), 0)
                 self.assertEqual(self.run_step(path, pytest_status=1), 1)
@@ -73,7 +73,7 @@ class SeleniumGateTests(unittest.TestCase):
                 self.assertNotEqual(self.run_step(path, reports=False), 0)
 
     def test_failure_is_not_ignored_by_the_job(self):
-        for path in [p for p in WORKFLOWS if p.exists()]:
+        for path in WORKFLOWS:
             with self.subTest(workflow=path.name):
                 self.assertEqual(step(path)['if'], 'always()')
                 self.assertNotIn('continue-on-error', step(path))

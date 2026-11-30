@@ -130,8 +130,6 @@ download, install and refresh it.
   the job's temp root before nf-test runs. Untick the dispatch input
   "Use cached API responses" (`use_cache`) to query the live APIs instead.
   The run also uses the live APIs while no fixture version is pinned.
-  The core assertion workflow (`nf-test-core-assertions.yml`) does not
-  install the fixture yet, so it always queries the live APIs.
 - After the run, CI warns if any responses were added to the cache. These
   are cache misses: requests that weren't in the fixture and were fetched
   live, so the results may drift.
@@ -408,18 +406,17 @@ review reasons. A failed rule check blocks only values in its own component
 (e.g. a `C.pmi` failure does not block `maps/filenames`); a run-level failure
 blocks everything.
 
-Two core pipelines run side by side for now. The original snapshot test,
-`test/core/taxodactyl.workflow.nf.test`, runs in `.github/workflows/nf-test.yml`
-with its flag check (weekly and by hand). The assertion test,
-`test/core/taxodactyl.assertions.nf.test`, runs in
-`.github/workflows/nf-test-core-assertions.yml`: on pull requests to main
-(called by `build-pr.yml`, with the PR's image), weekly, and from Actions →
-nf-test-core-assertions → Run workflow. Its run page shows
+The core assertion test, `test/core/taxodactyl.assertions.nf.test`, runs in
+`.github/workflows/nf-test.yml`: on pull requests to main (called by
+`build-pr.yml`, with the PR's image), weekly, and from Actions → nf-test →
+Run workflow. It replaced the core snapshot test and its flag check on
+2026-11-30; Selenium still runs on the reports, and a Selenium failure fails
+the job as a core failure does. Its run page shows
 a short summary; the `nf-test-review-<runner>` artifact holds the full page with
 copies of the files behind each failure, and the `nf-test-review.html` artifact
 holds the page alone, unzipped (browsers may block the zip on reputation alone). The page explains each check in plain
 words. Ordinary tests, rendering and CI never accept data. Read the core
 README for exact commands, what core compares, why `ingest`/`promote` may refuse
 (including after any edit to `CoreAssertions.groovy` or `schema.yaml`, which
-needs a new run) and the run history; do not regenerate the core snapshot to
-accept drift.
+needs a new run) and the run history. Accept drift with `promote`; core has no
+snapshot.
