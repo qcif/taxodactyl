@@ -2077,3 +2077,41 @@ one-line `get_assertion_errors` docstring is expanded to the Args/Returns
 style of the other readers, and `--assertions` gets the same multi-line
 `add_argument` form and help text as the other options. No behaviour change.
 - **Validation:** `test_nf_test_artifacts` passed; `--help` checked.
+
+**17.3 `nf-test.yml` runs the assertion test; snapshot removed.** User request:
+replace the original `nf-test.yml` with `nf-test-core-assertions.yml` and remove
+the snapshot. Done by starting from main's `nf-test.yml` (so #369's API-cache
+fixture steps and `use_cache` input, and #372's "Clear Singularity cache"
+instead of a Docker pull, are kept) and swapping in the assertion parts:
+- "Run core nf-test" runs `taxodactyl.assertions.nf.test --ci --junitxml` with
+  `CORE_REPO_ROOT`/`CORE_ASSERTIONS_OUTPUT`; "Summarise nf-test errors" and
+  "Test flags" are replaced by "Render core assertion review" and the two
+  review uploads; "Copy error workdirs" uses `--assertions` instead of
+  `--flags_results`/`--nft_errors`; the saved run also gets
+  `nf-test-run.tar.gz`. Kept from main: `name: nf-test`, job name `core_test`
+  (status-check name unchanged), concurrency group `nf-test-…`, Sunday 00:00
+  schedule, `/tmp` cleanup at 90 min, retention dir `<run_id>-<attempt>`
+  (no `assertions-` prefix now that there is one workflow).
+- Deleted: `.github/workflows/nf-test-core-assertions.yml`,
+  `test/core/taxodactyl.workflow.nf.test`, `test/core/taxodactyl.workflow.nf.test.snap`.
+  Kept (still used by `mock-nf-test.yml`, `bin/nf-test.sh` and scenarios
+  01–04): `test/core/flags/`, `bin/collect_flags.sh`, `bin/test_flags.py`,
+  `bin/diff_json_snapshot_to_csv.py`, and `collect_artifacts.py`'s legacy
+  options. `source_test:` provenance in `test/core/expected/*.yaml` left as
+  recorded history.
+- `build-pr.yml` calls `nf-test.yml`. `test_nf_test_workflow.py` now checks
+  `nf-test.yml` only.
+- Docs: `test/core/README.md` ("Two core tests" → "Replaced snapshot test",
+  "In CI", API-cache section, fixture refresh steps 7–8), `docs/nf-tests.md`,
+  `docs/automated_testing.md` (§1 rewritten for assertions, §2 notes no flag
+  step), `.agents/skills/investigate-runner/SKILL.md` (run directory layout),
+  `bin/collect_artifacts.py` docstring (workflow name).
+- Spec: `spec/tests.md` intro, surface table, TST-022, TST-024, TST-025,
+  §2.3.1 intro, TST-039 (rewritten), coverage matrix, TST-G-005, TST-G-009,
+  TST-D-002, change note; `spec/defects.md` TST-G-009.
+- **Risk:** `test/core/expected/` was accepted from live-API runs. The first
+  run against the pinned fixture may show possible drift in hit fingerprints
+  or map filenames; review and `promote` it (README fixture step 8).
+- **Validation:** 45 Python tests passed (`test_nf_test_*.py`); both workflow
+  files parse as YAML. **Not run:** GitHub Actions, a full core nf-test with
+  the fixture, `actionlint` (not installed).
