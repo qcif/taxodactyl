@@ -52,13 +52,6 @@ fingerprints and map filenames as stored values. Delete Selenium ownership
 (`coverage-ownership.tsv`, ownership code). Phase 12 supersedes the ownership
 rules of Phases 1, 5.2, 6.2 and 8 and the related completion criteria.
 
-**Revision 2026-11-27 (Phase 16):** on the review page, a reviewer can write and
-save a comment next to "What went wrong" in every "Needs attention" row, and a
-new "All checks" section lists every check of the run, passed ones included,
-per sample in the same Check / Expected / Actual / Next step table as "Sample
-details". Phase 16 supersedes "no individual passing rows" in 5.5 item 6 and
-the matching completion criterion.
-
 **Revision 2026-11-30 (Phase 17, PR #368 review):** (1) confirm and test that a
 Selenium failure fails the core CI job; (2) bring the `bin/collect_artifacts.py`
 module docstring up to date; (3) make `.github/workflows/nf-test.yml` the

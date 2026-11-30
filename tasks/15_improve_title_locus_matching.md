@@ -1,0 +1,684 @@
+# Task 15 — Improve title-based locus matching
+
+**Status:** active
+**Scope:** `scripts/config/loci.json` and files under `database/` only, plus
+a rebuild on the `daff-intern` VM using a **copy** of the existing database.
+
+**Scope decision (user, 2026-11-30):** the database is a prototype and isn't
+ready to be integrated with the workflow. Outside `database/` and
+`loci.json`, the only files that may change are this task's tracking files
+under `tasks/`. Don't edit `docs/`, `spec/`, `test/`, `.github/`, Nextflow
+code or any other file under `scripts/`. Refreshing the API-cache fixture
+and updating workflow baselines are out of scope. The focus is the build
+scripts and `loci.json`, so that the database can be rebuilt on the VM. The
+databases aren't available locally.
+
+**Spec exclusion (user decision, 2026-11-30):** this work is not in the spec
+and must stay out of it. Do not edit `spec/` or `CONSTITUTION.md`. This
+overrides the source brief's request to update `spec/contracts/loci.md`, and
+is a user-approved exception to the constitution's "spec before code" rule.
+Existing contracts still apply: LOC-001 to LOC-005 and CFG-042 are
+constraints, not files to update.
+
+**Source material:**
+- User-supplied brief "Improve title-based locus detection" (untracked
+  `task.md`, 2026-11-30). Everything needed from it is included here.
+- `database/README.md`, `database/phase1-offline-locus-counts.md` (Step 6),
+  `database/observations.md`, `database/phase1-final-handover.md`
+- `spec/contracts/loci.md` (LOC-001 to LOC-005) and
+  `spec/python/modules/config.md` (CFG-042), read only
+- No Spec Kit feature directory or `.specify/extensions.yml` exists. This
+  brief is based on the source brief, the code and the existing documents.
+- No existing `tasks/todo.md` item covers this work.
+
+**Implementation authorization:** pending explicit user instruction.
+
+## Overview
+
+**The problem.** The offline GenBank database decides which loci a record
+covers by looking for known names in its title. It misses common wording.
+For example, "cytochrome c oxidase subunit I" isn't recognised as COI,
+because the list lacks that wording ("c" and the Roman numeral). Letter case
+isn't the cause: synonyms and titles are already lowercased, and spaces and
+hyphens are treated alike.
+
+**The fix.**
+1. Add reviewed synonyms to the shared locus list.
+2. In the database build, count every ITS1 or ITS2 match as ITS too.
+3. Mark more organelle genomes `unknown` when their title names no locus.
+4. Check the new matches, then rebuild the database in new files.
+
+**The catch.** The database isn't integrated with the workflow, but
+`loci.json` is shared. The live pipeline uses it for GenBank queries, so
+**merging** this change can alter report counts and flags. Pushing the task
+branch doesn't change `main`. The ITS and organelle rules affect only the
+database build.
+
+**How it will run.** The agent edits the code locally, pushes the task
+branch, pulls it on `daff-intern`, then runs the checks and rebuild there on
+a copy. The existing database is never changed.
+
+**Still open.** Implementation isn't authorized. The user must explicitly
+approve the proposed `loci.json` changes before the file is edited. The
+Entrez check must be done, and its results approved, before `loci.json` is
+merged; it doesn't hold up the rebuild. Switching to the new database needs
+separate approval. See "Open decisions".
+
+### Evidence so far
+
+The source brief reports these results from running the real matcher in
+memory on 2.5M titles (250 blocks spread evenly across `records`). They were
+not reproduced during planning. The trial included some synonyms that are
+now excluded, so final gains will be slightly lower.
+
+| Finding | Reported result |
+|---|---|
+| COI / CO2 | +3.1% / +52.7% (CO2: 1,758 → 2,684) |
+| EF1a / RPB2 / gyrB | +4.2% / +7.9% / +4.3% |
+| Alt-a1 | 31 → 77 |
+| rbcL, cytb, ITS, ITS1, ITS2 | small gains from synonyms |
+| ITS1/ITS2 symbols not counted as ITS | about 6,300 titles, or +12% for ITS |
+| Organelle genomes without `unknown` rows | 595 titles; none matched a locus |
+| Existing matches lost | none |
+
+During planning (2026-11-30), the 31 proposed synonyms were added to the
+locus list in memory and run through the matcher on `main`:
+- The list grows from 82 to 113 synonyms. None is shared between loci after
+  normalisation, and no addition duplicates an existing synonym. `alt-a1`
+  and `alt a1` already normalise to the same text; leave them.
+- Example titles matched as intended. COX III and the Co-1, SCO2, TACO1,
+  rpoC1 and HBS1 false-positive examples did not match.
+- The organelle pattern gave the intended result on seven made-up titles.
+
+These spot checks used made-up titles. They don't replace the validation
+below.
+
+### Expected limits
+
+- *Plantago muelleri* matK still counts 0. Its two likely matK records are
+  whole chloroplast genomes. Both become `unknown`, which isn't counted.
+  Finding matK in them needs Phase 2 feature data.
+- The 99 uncounted *D. simulans* records are titled "cytochrome c oxidase
+  subunit I gene". They are COI records, not whole genomes. Why the CSV
+  count is lower is still unexplained, so a count above the CSV isn't
+  automatically an error.
+
+## Preconditions
+
+- Implementation has been explicitly authorized.
+- Check the current branch, then create the task branch or worktree from
+  up-to-date `main`. The source brief's branch,
+  `offline-genbank-phase1-final`, was merged in #378 (`c89d876`), which also
+  corrected `β-tub` in `locus_ids.json`. Don't branch from the old one.
+- **Git (user decision, 2026-11-30):** use git push/pull to get the code to
+  the VM. This covers the commits it needs, and normal pushes of the task
+  branch to `origin` (`qcif/taxodactyl`). It doesn't cover force-pushing,
+  pushing to `main`, or opening or merging a PR. Make all edits locally; the
+  VM only pulls.
+- For local Python, run `source scripts/venv/bin/activate` from the
+  repository root. Use this for linting support, small synthetic checks and
+  the Entrez check. Don't look for the databases locally.
+
+### The VM
+
+Connect with `ssh daff-intern` (user `ubuntu`). The existing database is in
+`~/analysis`. These details were checked read-only on 2026-11-30; check them
+again before the build:
+
+| Item | Detail |
+|---|---|
+| Existing database | `~/analysis/core_nt.duckdb`, a symlink to `/mnt/data/blast/phase1_work/full_build_20261124/core_nt_step7_full_20261126.duckdb` (23,912,787,968 bytes) |
+| Contents | 134,731,779 `records`; 82 `loci`; 141,704,990 `record_locus`; 2,197,804 `taxid_locus`; 1 `build_info`. Locus ID 5 is already `β-tub` |
+| Resources | 4 CPUs, 7.8 GB RAM, 132 GB free on `/mnt/data`, 17 GB free on `/` |
+| Step 6 environment | `~/phase1-venv`: DuckDB 1.3.2, pandas 2.3.1. It can open the existing database read-only |
+| Step 7 environment | `~/duckdb-verify-env`: DuckDB 2.0.1 |
+| TaxonKit program | `~/.local/bin/taxonkit` (a symlink to `/mnt/data/taxonkit/taxonkit`) |
+| Taxdump | `/mnt/data/taxonkit` |
+| CSV inputs | `~/analysis/related_species_counts.csv` and `~/analysis/related_species_counts_vs_duckdb.csv` (the earlier 100-species comparison) |
+
+Make a new clone for this task. Leave the existing checkouts alone:
+`~/taxodactyl` (another fork), `~/taxodactyl-phase1-build` (has uncommitted
+changes) and `~/taxodactyl-step7-release-20261126`. Also leave the existing
+`tmux` sessions alone.
+
+## Objective
+
+Recognise the reviewed locus names without losing any existing
+`(accession, locus)` match. Count ITS1 and ITS2 as ITS in the database, and
+mark the defined organelle genomes `unknown` only when no locus matches.
+Then produce a separate rebuilt database on the VM for review, starting from
+a copy of the existing one. Show the effect of the new synonyms on GenBank
+queries, because `loci.json` is shared. Leave the existing database in use
+until the user approves the switch.
+
+## Implementation
+
+### 1. Add synonyms: `scripts/config/loci.json`
+
+**Approval required (user decision, 2026-11-30).** Before editing
+`loci.json`, show the user the exact proposed diff, each edited locus's old
+and new GenBank query text, and the workflow effects listed under "Test
+impact and manual review". **Stop until the user explicitly approves the
+changes.** Don't edit, commit or push `loci.json` before then. The table
+below is only a proposal: neither permission to implement this task nor
+permission to use git push/pull approves it. Any later change to the
+approved list, including moving or dropping a synonym, needs new approval
+before the file is edited. Record each approved diff and its date in this
+brief.
+
+"Non-ambiguous" means `non_ambiguous_synonyms`; "ambiguous" means
+`ambiguous_synonyms`. Keep all keys and existing synonyms.
+
+| Locus | Add to non-ambiguous | Add to ambiguous |
+|---|---|---|
+| `coi` | `cytochrome c oxidase subunit 1`; `cytochrome c oxidase subunit i`; `cytochrome oxidase subunit i`; `cytochrome oxidase i`; `cytochrome oxidase 1` | `coxi` |
+| `co2` | `cytochrome c oxidase subunit 2`; `cytochrome c oxidase subunit ii`; `cytochrome oxidase subunit ii`; `cytochrome oxidase ii` | `cox2`; `coxii` |
+| `ef1a` | `elongation factor 1a`; `elongation factor 1alpha`; `elongation factor alpha 1` | `ef1 alpha`; `ef 1 alpha`; `ef1alpha`; `tef1 alpha` |
+| `rpb2` | `rna polymerase ii second largest subunit` | – |
+| `gyrb` | `gyrase subunit b` | – |
+| `rbcl` | `ribulose 1,5-bisphosphate carboxylase large subunit`; `ribulose bisphosphate carboxylase large subunit`; `ribulose bisphosphate carboxylase large chain` | – |
+| `cytb` | – | `cyt b` |
+| `its` | `internal transcribed spacers` | – |
+| `its1` | `internal transcribed spacer region 1` | `its 1` |
+| `its2` | `internal transcribed spacer region 2` | `its 2` |
+| `alt-a1` | – | `alt a 1` |
+
+- New entries must be lowercase, with no surrounding spaces (LOC-002), and
+  belong to only one locus, including after `normalize_synonym()` (LOC-003).
+  Don't add variants that differ only by hyphens. `atpB`, `trnL` and `AChE`
+  already break LOC-002 (P0-D-001); leave them.
+- Both lists work the same way in the database build. Live queries search
+  ambiguous terms only in `[Title]` and `[GENE]`, and non-ambiguous terms
+  **unquoted in all fields** (CFG-042).
+- If a synonym fails the title review, propose dropping it. If a
+  non-ambiguous phrase fails the Entrez check, propose moving it to
+  `ambiguous_synonyms` and test it there, without editing the file. If it
+  still fails, propose dropping it. Get approval as described above before
+  making any change.
+- Moving a synonym doesn't change database matches, but dropping one does.
+  If one is dropped, repeat the title review. If the full rebuild has
+  already run, rebuild again from a fresh copy. Update the documented totals
+  to match the final list.
+
+Don't add these terms, which cause false matches:
+
+| Term | Reason |
+|---|---|
+| `co 1`, `co-1` | also an Arabidopsis ecotype |
+| `cytochrome c oxidase 1`, `cytochrome c oxidase 2` | the `2` form matches SCO2 titles and the `1` form risks the same with SCO1; all four sampled `1` matches were "1-like" environmental records |
+| `cytochrome c oxidase i`, `cytochrome c oxidase ii` | the `i` form matches TACO1; `ii` is left out to match (only 4 gains) |
+| `rna polymerase beta subunit` | matches rpoC1/rpoC2 titles |
+| `ef 1alpha` | matches HBS1 |
+
+Don't change or remove the existing `cox` or `cmda` synonyms. Those
+questions, and the other wording that needs a biologist, are in
+`tasks/todo.md`.
+
+### 2. Count ITS1/ITS2 as ITS: `database/scripts/2_build_record_locus.py`
+
+1. Add this constant below the imports:
+
+   ```python
+   IMPLIED_LOCI = {
+       "its1": ("its",),
+       "its2": ("its",),
+   }
+   ```
+
+2. Apply it in `build_one_pass_matcher()` as each `match_to_loci` entry is
+   built. When a term matches `its1` or `its2`, add the `its` ID if it isn't
+   already there. Look up names in `locus_id_mapping`, and skip the rule if
+   either locus is missing.
+3. Don't add shared synonyms or change `load_loci_registry()`, which still
+   requires exactly 31 loci. The command-line build therefore still rejects
+   smaller panels; the missing-locus rule only matters when the matcher is
+   called directly.
+4. Keep the regex, the hot matching loop, `normalize_synonym()` and the
+   title normalisation as they are. Don't use `casefold()`, because it
+   turns `ß` into `ss`.
+
+This rule is only for the database. Live ITS queries don't apply it.
+
+### 3. Mark organelle genomes `unknown`: `database/scripts/2_build_record_locus.py`
+
+1. Keep `compile_complete_genome_pattern()` as it is, and keep checking it
+   first.
+2. Add `compile_organelle_sequence_pattern()`, which returns this pattern
+   compiled with `re.IGNORECASE`. It's split here only for readability;
+   join the lines without adding spaces:
+
+   ```text
+   \b(?:mitochondrion|chloroplast|plastid|apicoplast)(?: dna)?,
+   \s+(?:(?:nearly |almost )?complete sequence|(?:nearly complete|partial) genome)\s*\.?$
+   ```
+
+3. Compile it once in the main block, and pass it to
+   `populate_record_locus()` as a new argument.
+4. After locus matching, apply it to the original titles of **only** the
+   `assessable_df` rows with no locus match. This must also work when a
+   batch has no matches at all. A `present` result always takes priority.
+5. Move the existing code that creates `unknown` rows into a small helper,
+   and use it for both patterns. Each record gets one `unknown` row per
+   locus, with `evidence_source = "title"`. **Add** the new rows to
+   `batch_unknown_rows` so they're included in the printed totals.
+6. Keep batching, `--limit` handling, insertion and indexes as they are.
+
+Don't match `complete sequence` alone, or chromosomes, plasmids or
+kinetoplasts. "Chromosome … complete sequence" is often a BAC clone. The
+required comma after the organelle name (or its optional `DNA` suffix)
+excludes D-loop titles. "Partial genome" is included because it doesn't
+list the genes either.
+
+Expect roughly 32,000 more genome records × 31 loci, or about 1M more
+`unknown` rows. The trial also included kinetoplasts, so the real number
+should be slightly lower. This rule doesn't change any `locus_N` count.
+
+### 4. Leave Step 7 unchanged
+
+Don't edit `database/scripts/3_build_taxid_locus.py` or
+`database/scripts/config/locus_ids.json`. Step 7 only adds up `present`
+rows, and locus IDs don't change. Rerun it after the Step 6 rebuild to
+update `taxid_locus` and `build_info`.
+
+## Documentation and configuration
+
+- `database/README.md`: say that the build uses both synonym lists, and
+  describe the ITS rule, the organelle rule and the priority order:
+  existing complete-genome pattern, locus match, organelle pattern, absent.
+- `database/phase1-offline-locus-counts.md`, Step 6: replace "do not invent
+  or edit them" in 6a with a rule that synonym changes need review, and
+  explain that they also affect live queries once merged. Update 6b and
+  6c with the ITS and organelle rules and the same priority order. Keep
+  the rule that locus IDs are permanent.
+- `database/observations.md`: add a dated section once there are results.
+  Include the final synonym list and count, code hashes, sample and review
+  results, rebuild totals, and anything that failed or wasn't run. Leave
+  the old results and `database/phase1-final-handover.md` as they are;
+  they're historical records.
+- `tasks/changelog.md`: when the task is complete, add one line in the
+  task's PR, as that file requires. This is task tracking, not a workflow
+  change. Mention the effect of `loci.json` on live queries.
+
+Don't update `docs/`. Include the pages that will go out of date in the
+`loci.json` approval request (see "Test impact and manual review").
+
+## Testing decision
+
+**Decided by the user on 2026-11-30.** The user's choice was "I own all
+testing", with the database tests kept out of CI. They later narrowed this
+task's scope, which leaves workflow tests and baselines out of it.
+
+| Responsibility | Owner |
+|---|---|
+| Writing, changing and running automated tests | user |
+| Reviewing workflow output drift; updating snapshots, flags, Selenium fixtures and the API-cache fixture | user, outside this task |
+| Adding the database tests to CI | out of scope |
+| Title review, Entrez check, VM rebuild, and database and CSV comparisons | agent, with the approvals below |
+
+The agent must not create or change tests, run the test suites, or update
+expected results. It still runs flake8. The VM work is a data build and its
+checks, not automated testing. These decisions don't authorize
+implementation.
+
+## Validation
+
+### 1. Code checks (implementer)
+
+- Run flake8 on the edited Python file:
+
+  ```bash
+  /home/cameron/.local/envs/claude/bin/flake8 \
+    database/scripts/2_build_record_locus.py
+  ```
+
+  Report existing problems separately from new ones. Don't fix unrelated
+  problems.
+- Review the diff: only `database/`, `scripts/config/loci.json` and this
+  task's tracking files have changed, and no existing synonym or locus
+  ID has been removed.
+
+### 2. Unit tests (user)
+
+The suggested new file is
+`database/scripts/tests/test_build_record_locus.py`. Use `unittest`, and
+load the script with `importlib` because its filename starts with a digit.
+Suggested cases:
+- Each new synonym in lowercase, uppercase and mixed case, with different
+  spaces and hyphens.
+- COI and CO2 kept separate for `I`, `II` and `III`, and titles naming both.
+- The Co-1 ecotype, SCO2, TACO1, rpoC and HBS1 false matches.
+- ITS1 and ITS2 also counting as ITS, with no duplicate rows, and a direct
+  matcher call with one of these loci missing.
+- Organelle titles, including both *P. muelleri* genomes; D-loop, BAC,
+  plasmid and kinetoplast titles; a batch with no locus matches; `present`
+  taking priority over the new pattern; and correct `unknown` totals.
+- New synonyms lowercase, and no synonym shared between loci after
+  normalisation. Limit the lowercase check to new entries because of
+  P0-D-001.
+
+Take expected results from the rules in this brief, not from the matcher's
+output. Don't weaken checks, skip failing cases or mock the matcher to get
+a pass. Only change an existing expectation if the agreed behaviour changed
+or evidence shows the test was wrong, and record why. Investigate failures
+and report any that remain.
+
+From the repository root:
+
+```bash
+source scripts/venv/bin/activate
+python -m unittest discover -s database/scripts/tests
+```
+
+The user decides whether to run the existing unit tests that involve
+`loci.json` or `Locus`: `scripts/tests/test_config.py`,
+`scripts/tests/test_validation.py` and `scripts/tests/test_genbank.py`
+(which calls live Entrez). Use the settings in `.vscode/launch.json`. Record
+each result reported by the user, and list the rest as not run.
+
+### 3. Title review on the VM (agent, before the full build)
+
+Follow "Put the code on the VM" in section 5 first. Open the existing
+database **read-only**. Save scripts, logs and results in the dated work
+folder. Keep reusable scripts under `database/scripts/`, and edit them
+locally.
+
+1. Run the old matcher (from the `main` commit the branch started from) and
+   the new one on the same 2.5M titles: 250 blocks of 10,000 row IDs, spread
+   evenly across `records`. Save the row ranges so the sample can be
+   repeated. These may not be the exact trial titles, so expect similar
+   rather than identical gains. Read one block at a time to limit memory
+   use. Include the ITS and organelle rules.
+2. Compare `(accession, locus)` pairs. No existing match may be lost.
+3. For each synonym, review up to 30 randomly chosen new matches, or all of
+   them if there are fewer. Save the random seed, titles, decisions and
+   reasons. Count new matches from the ITS rule separately.
+4. Drop any synonym below 95% correct. Flag those with fewer than 10
+   examples as weak evidence, including those with none. Ask the user about
+   titles that can't be judged; don't count them as correct.
+5. Review 50 organelle titles by hand, and report any wrong matches to the
+   user. Compare the new matcher's speed with the current one.
+6. If a synonym should be moved or dropped, get approval as described in
+   Implementation section 1 before editing `loci.json`. Then run the
+   comparison again.
+
+### 4. Entrez check (agent, before merging `loci.json`)
+
+The database build doesn't use Entrez, so this check doesn't hold up the
+rebuild. It's required before merging because the live pipeline uses
+`loci.json`. Run it locally in `scripts/venv`, which has Biopython. If it
+leads to a dropped synonym, another rebuild will be needed (about 1 hour).
+
+1. For every edited locus, compare old and new query counts for about 10
+   taxa. Include *D. simulans*, *S. exigua*, *A. aegypti* and suitable
+   fungi, plants and bacteria. Record each name, taxid and query date.
+2. Use the real old and new `Locus.genbank_query_str` values. Make calls
+   through the project's shared throttle (constitution rule 14). Don't let
+   cached results stand in for current counts.
+3. Test each new phrase separately. Record its count and Entrez's
+   `QueryTranslation`, and review a sample of the records it adds. Use the
+   rule in Implementation section 1 for phrases that match too broadly, then
+   repeat the affected checks.
+4. Send only taxids and locus terms. Before any call, check whether the
+   helper or environment would add an email address or API key. If it
+   would, or if NCBI needs a contact email, ask the user first.
+5. Give the user a before/after table for each locus and taxon, plus the
+   findings for each phrase. **Don't merge `loci.json` until the user
+   approves these results.**
+
+### 5. Rebuild on the VM, using a copy (agent, after the title review)
+
+**Never open the existing database for writing, and never pass its path or
+the `~/analysis/core_nt.duckdb` symlink to Step 6 or Step 7.** Step 6 drops
+`record_locus` and replaces the rows in `loci`. Step 7 replaces
+`taxid_locus` and `build_info`.
+
+Start the rebuild only when the user has approved the `loci.json` changes
+and the title review is complete.
+
+**Put the code on the VM (needed before the title review).** Commit and push
+the task branch from the local checkout. On the VM, replace `<task-branch>`
+with its name. The clone folder must not already exist:
+
+```bash
+git clone \
+  --branch <task-branch> \
+  https://github.com/qcif/taxodactyl.git \
+  "$HOME/taxodactyl-task-15"
+```
+
+After each later push, update it with:
+
+```bash
+git -C "$HOME/taxodactyl-task-15" pull --ff-only
+```
+
+Before each run, check that the clone has no uncommitted changes and is on
+the pushed commit. Record that commit, and SHA-256 hashes of `loci.json`,
+`locus_ids.json` and both build scripts. Don't change the code during a
+build.
+
+1. **Set up.** Create a dated folder that doesn't already exist, such as
+   `/mnt/data/blast/phase1_work/task15_build_<YYYYMMDD>/`. Save all
+   databases, logs and results there. The root disk (`/`, which includes
+   `~/analysis`) has only 17 GB free, so never copy a
+   database to it. Check that no other process is using the databases, and that at least 60 GB is free: 24 GB
+   for the copy, plus room for it to grow, the trial database and temporary
+   files. The first Step 6 run on 2026-11-24/25 failed because
+   `locus_ids.json` had `ß-tub` instead of `β-tub` (see `step6_full.log`
+   in `full_build_20261124/`). #378 fixed this. Before copying, check
+   that the clone has `β-tub` with ID 5. `step6_retry.log` has the old
+   totals: 28,003,624 `present` and 113,701,366 `unknown` rows.
+2. **Trial run.** Create a small separate database in the dated folder.
+   Attach the existing database with `READ_ONLY`, and copy 200,000 rows of
+   `records` into the new one. Run Step 6 on it with `--limit 200000`, then
+   run Step 7 with `--check-only`. Review the counts and logs.
+3. **Copy the existing database.** Record the source's real path, size and
+   modification time. Check that the new file doesn't exist, then copy the
+   **real file**, not the symlink:
+
+   ```bash
+   SOURCE="$(readlink -f "$HOME/analysis/core_nt.duckdb")"
+   WORK="/mnt/data/blast/phase1_work/task15_build_<YYYYMMDD>"
+   COPY="$WORK/core_nt_task15.duckdb"
+   test ! -e "$COPY" \
+     && cp --no-clobber "$SOURCE" "$COPY" \
+     && cmp "$SOURCE" "$COPY"
+   ```
+
+   Stop if any command fails. Also check that `$COPY` is a regular file and
+   that its real path differs from the source's. There must be no
+   `$SOURCE.wal` file; if there is, stop and ask the user.
+4. **Run Step 6 on the copy**, in a new `tmux` session named
+   `task15_build`, with a log and the exit status saved. Set `COPY` again
+   inside `tmux`. Don't use `--limit`:
+
+   ```bash
+   CODE="$HOME/taxodactyl-task-15"
+   "$HOME/phase1-venv/bin/python" -u \
+     "$CODE/database/scripts/2_build_record_locus.py" \
+     --db "$COPY" \
+     --loci-config "$CODE/scripts/config/loci.json"
+   ```
+
+   Last time, this took about 1 hour. Until Step 7 finishes, the copy still
+   has the old `taxid_locus` and `build_info`, so don't use it for results.
+5. **Run Step 7 on the copy.** Run this command with `--check-only` added
+   first. If that passes, run it as shown, again saving the log and exit
+   status. The provenance values come from `run_step7_full_20261126.sh` and
+   match the existing `build_info`; `records` doesn't change:
+
+   ```bash
+   "$HOME/duckdb-verify-env/bin/python" -u \
+     "$CODE/database/scripts/3_build_taxid_locus.py" \
+     --db "$COPY" \
+     --taxonkit "$HOME/.local/bin/taxonkit" \
+     --taxdb "/mnt/data/taxonkit" \
+     --extraction-date "2026-09-21" \
+     --core-nt-version "core_nt DB dated 2026-03-11, 122597681 sequences, BLASTDB format 5"
+   ```
+
+   Last time, this took about 2.5 minutes. Don't run the old shell script:
+   its paths point to the old code and existing database.
+6. **Symlink the new database.** Once Step 7 succeeds, add a new symlink in
+   `~/analysis` that points to the copy under `/mnt/data/blast/`. Only the
+   symlink goes on the root disk. Set `COPY` to the same path as before:
+
+   ```bash
+   LINK="$HOME/analysis/core_nt_task15.duckdb"
+   ln -sT "$COPY" "$LINK"
+   readlink -f "$LINK"
+   ```
+
+   `ln` fails if the link name is already taken. If that happens, stop and
+   ask the user; don't use `-f`. Check that the link's real path is the copy
+   under `/mnt/data/blast/`. Don't change `core_nt.duckdb`. Open the new
+   link read-only. Until the comparisons have been reviewed, the new
+   database is only for review.
+7. **Check the source.** Confirm that the existing database's path, size
+   and modification time, and the symlink's target, haven't changed. Save
+   the commands, logs, versions, hashes and output paths.
+
+Don't run other database scans during the build, because the VM has limited
+RAM. If a step fails, stop, keep the evidence and report it. Don't reuse a
+partly built copy; start again with a fresh copy under a new name. Don't
+delete any databases without the user's approval.
+
+### 6. Compare the databases (read-only)
+
+- `records` totals are unchanged, and `SUM(n_records)` matches them.
+- No old `present` pairs are missing, and no `(accession, locus_id)` pair is
+  duplicated. Old `unknown` rows are unchanged.
+- No `locus_N` count goes down for any taxid. Every ITS1 or ITS2 `present`
+  row has a matching ITS `present` row.
+- New `unknown` rows come only from the organelle rule, with 31 per record.
+- Both *P. muelleri* genomes are `unknown` for matK, which still counts 0.
+  FJ024677.1 adds 1 to COI.
+- Report old and new totals for each locus, and explain any clear
+  differences from the sample estimates.
+
+### 7. Repeat the CSV comparison
+
+Use the 100 species in `~/analysis/related_species_counts_vs_duckdb.csv`,
+the original counts in `~/analysis/related_species_counts.csv`, and the same
+renamed-genus rules. Check that these rules reproduce the earlier `duckdb`
+column on the old database. If they can't be recovered, ask the user instead
+of inventing new ones.
+
+Save the results to a **new** CSV in the dated work folder. List every
+species now above its original CSV count, including whether *D. simulans* is
+one of them, as expected. Explain the differences where the evidence allows,
+and say which remain unexplained. Leave the files in `~/analysis` as they
+are.
+
+### 8. Switch over (separate approval)
+
+Leave the old database and the `~/analysis/core_nt.duckdb` symlink as they
+are. The new `~/analysis/core_nt_task15.duckdb` symlink is only for review;
+creating it isn't the switch. Record the current target of
+`core_nt.duckdb`. Give the user the comparison results and the exact switch
+and undo commands. Only repoint `core_nt.duckdb` after the user has reviewed
+the results and approved the switch. To undo it, point that symlink back.
+
+## Test impact and manual review
+
+**Database scripts.** They have no automated tests yet. If the user wants
+some, the cases are in Validation section 2. There are no database
+baselines to update.
+
+**Workflow tests are out of scope.** This task doesn't run nf-test or
+Selenium, or update any baselines, reports or the API-cache fixture. Even
+so, merging `loci.json` has the effects below. Include them when asking the
+user to approve the changes:
+
+- **Expected:** GenBank query text changes for the edited loci. Cache keys
+  include the query text, so cached nf-test runs will miss the pinned
+  API-cache fixture for those queries and use live results. P0 will also
+  accept the new names.
+- **Possible:** P4 and P5 counts, returned IDs, flags and reports may
+  change. This could affect `test/core/taxodactyl.workflow.nf.test.snap`,
+  `test/core/flags/*_5.[123].flag`, the snapshots and flags in
+  `test/scenario_{01,02,03,04}/`, `test/selenium/expected/` and the
+  integration tests. In core, 11 samples use COI/CO1: 1–5, 13–17 and 20.
+- **User docs out of date:** the COI example in
+  `docs/src/understanding-the-analysis.md`, and the generated
+  `docs/understanding-the-analysis.html` and `docs/allowed-loci.html`.
+
+The user considers these effects when approving the `loci.json` changes, and
+owns any later **manual review**. That review doesn't block the rebuild or
+completion of this task. By user decision, there is no separate
+`tasks/todo.md` item for it.
+Don't treat those effects as database bugs, or update baselines to hide
+them.
+
+**Agent's handoff to the user:**
+- each approved `loci.json` diff and approval date, old and new query
+  text, pushed branch and commit, and code hashes
+- title review decisions, Entrez table and phrase findings
+- VM commands, logs, versions, source, copy and symlink paths, and the
+  results of the checks that the existing database didn't change
+- database and CSV comparisons, with intended changes, reference-data
+  differences and possible bugs kept separate. `records` and the taxdump
+  should match the old build, so investigate any difference in them
+
+**Implementation status:** not started.
+**`loci.json` approval:** pending; no changes approved yet.
+**Database unit tests:** not written or run; user-owned.
+**Title review, VM rebuild and comparisons:** not run; agent-owned.
+**Entrez check:** not run; agent-owned. Required before merging `loci.json`.
+**User review of results:** pending.
+**Workflow drift review:** not run; user-owned and outside this task.
+
+## Completion criteria
+
+- The user explicitly approved the exact `loci.json` diff, and any later
+  changes to it, before each edit. Approvals and dates are recorded.
+- The final synonyms have passed the title review, and any that were moved
+  or dropped are recorded with reasons.
+- The Entrez check is complete and its results are approved. If not, it's
+  listed as pending, and `loci.json` hasn't been merged. It doesn't have to
+  be done before the rebuild or task completion.
+- The ITS and organelle rules work as described, and no existing match is
+  lost.
+- flake8 reports no new problems.
+- The listed `database/` docs match the final behaviour. Only `database/`,
+  `scripts/config/loci.json` and this task's tracking files have changed.
+- The VM used the recorded commit, pulled with git.
+- The rebuild used a copy, and its database and CSV comparisons are
+  complete, with results in `database/observations.md`.
+- The new database is stored under `/mnt/data/blast/`, and
+  `~/analysis/core_nt_task15.duckdb` links to it. There's no database copy
+  on the root disk.
+- The user has reviewed the results. Any unit tests the user hasn't run are
+  still listed as not run. Don't mark a check as passed without evidence.
+- The current database and its `core_nt.duckdb` symlink are unchanged unless the user separately
+  approved the switch. The switch isn't required to complete this task.
+
+## Open decisions
+
+1. **Implementation:** pending explicit user instruction. Choosing the VM
+   and git push/pull sets how the work will be done, not when it starts.
+2. **`loci.json` changes:** the exact proposed diff needs the user's
+   explicit approval before the file is edited. So does any later change.
+3. **Merging `loci.json`:** the Entrez results need the user's approval
+   first, and the user decides when to merge. The VM can use the task
+   branch, so the rebuild doesn't need a merge.
+4. **Switching databases:** needs separate approval after the comparisons.
+
+Decided on 2026-11-30: the agent runs the checks and rebuild on
+`daff-intern`, using a copy of the existing database; the Entrez check runs
+locally. Code gets to the VM by git push/pull. The copy is stored under
+`/mnt/data/blast/`, with a new symlink to it in `~/analysis`. The Entrez
+check is required before merging `loci.json`, not before the rebuild.
+
+## Risks
+
+- Steps 6 and 7 write to the database they're given, so a wrong `--db`
+  path could damage the existing one. Check the path before each run.
+- Unquoted phrases may match more in Entrez than in titles. Test each one
+  separately, even if its title matches look correct.
+- Live GenBank changes can look like synonym effects. Run old and new
+  queries close together, and record the dates.
+- The existing `cox` synonym still causes false COI matches, including for
+  `cox-2`. Adding `cox2` doesn't fix that.
+- Live query defects P4-D-004 (a stray `)`) and P0-D-001 / D-20 (P0 rejects
+  `atpB`, `trnL` and `AChE`) remain. Neither affects the database build.
