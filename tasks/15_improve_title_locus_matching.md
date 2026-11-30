@@ -698,7 +698,9 @@ Outcomes.
 2. **`loci.json` changes:** the initial diff was approved on 2026-11-30.
    Any later change needs the user's explicit approval before the edit.
 3. **Merging `loci.json`:** the Entrez results need the user's approval
-   first, and the user decides when to merge. The VM can use the task
+   first, and the user decides when to merge. If it looks unsafe to
+   merge, this work can stay on the branch until the workflow fully
+   switches from live to curated queries (user decision, 2026-11-30). The VM can use the task
    branch, so the rebuild doesn't need a merge.
 4. **Switching databases:** needs separate approval after the comparisons.
 
@@ -744,8 +746,8 @@ full rebuild is running on a copy.
   synonyms, none shared between loci after normalisation, no duplicates of
   existing synonyms, and all additions lowercase.
 
-**Not done:** Entrez follow-up tests and the user's approval of the
-results, the rest of the VM rebuild, the database and CSV comparisons, and the
+**Not done:** the user's decision on moving 13 phrases, and their
+approval of the Entrez results, the rest of the VM rebuild, the database and CSV comparisons, and the
 `database/observations.md` section. User-owned unit tests haven't been
 written or run.
 
@@ -868,9 +870,37 @@ NCBI needs contact details, stop and ask the user.
   2,604.
 - **Added no records:** `gyrase subunit b` and the two
   `internal transcribed spacer region` phrases.
-- **Next (needs the user's go-ahead):** test the 13 phrases that are too
-  broad in `ambiguous_synonyms` form (`[Title]` and `[GENE]`), without
-  editing `loci.json`. Then propose moving or dropping each one. Title
+- The user approved up to 120 more requests to test the 13 phrases that
+  are too broad in `ambiguous_synonyms` form, without editing
+  `loci.json`. Title
   matches, and so the `record_locus` and `taxid_locus` counts, don't change
   if a phrase is moved. They do change if it's dropped. A move does change
   its `ambiguity_class` in the database's `loci` table.
+
+**Entrez test of the moved phrases (2026-11-30):**
+- A test copy of `loci.json` moved the 13 phrases to `ambiguous_synonyms`.
+  The test used `check_entrez_synonyms.py` (`f4b06f8`) with a limit of 120
+  requests. There were no retries. Results and the test copy are on the VM in
+  `entrez_moved/`, in the same work folder. Only new taxon counts were
+  requested; the old ones are from the first run, earlier that day.
+- With `[Title]` and `[GENE]`, Entrez kept each phrase together and didn't
+  ignore `i`. Six phrases weren't found in `[GENE]`, so Entrez searched only
+  `[Title]` for those. This doesn't affect the `[Title]` search.
+- The phrases added far fewer records across GenBank. For example,
+  `cytochrome c oxidase subunit 2` went from 304,467 to 11,963,
+  `cytochrome c oxidase subunit i` from 258,924 to 48,280, and
+  `elongation factor alpha 1` from 94,906 to 1,266.
+- EF1a went back to 0 for all three bacteria. COI and CO2 went back to their
+  old counts for those bacteria. rbcL went back to its old counts for all 11
+  taxa. *D. simulans* was 144 (old), 477 (current) and 255 (moved) for COI,
+  and 19, 261 and 106 for CO2. *A. aegypti* CO2 was 257, 500 and 296.
+- Up to 20 added titles were sampled for each search. Most name the right
+  locus. Wrong or unclear ones include an *S. pombe* gene for a COI
+  translational activator, cDNA records described as "similar to" the locus
+  (most of the `cytochrome oxidase 1` sample and about half of the
+  `internal transcribed spacers` sample), and bacterial COI and rbcL. These
+  samples are small and don't give an error rate.
+- The old query's `cytochrome oxidase subunit 1` phrase is still searched as
+  separate words in all fields. This task doesn't change it.
+- The agent proposes moving all 13 phrases. This is waiting for the user's
+  approval, and `loci.json` hasn't changed.
