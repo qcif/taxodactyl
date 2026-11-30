@@ -565,6 +565,19 @@ renamed-genus rules. Check that these rules reproduce the earlier `duckdb`
 column on the old database. If they can't be recovered, ask the user instead
 of inventing new ones.
 
+**Full comparison (added 2026-11-30):** the user said that
+`related_species_counts.csv` holds species and locus counts taken directly
+from workflow reports, and was the benchmark for the source brief. Its
+SHA-256 is
+`95630d5a07b4ed8829c9fe144e78d58094a5dd350a81b7901437b7e543510bca`. The
+user's local copy and the VM copy are identical. It has 5,066 species: 4,418
+for COI, 358 for matK and 290 with no locus. As well as the required
+100-species comparison, compare the old and new databases with all its COI
+and matK rows. Report the rows with no locus separately. Before comparing
+those with `n_records`, check what their counts mean. The counts come from
+live GenBank queries with the old synonyms, and the database covers only
+`core_nt`, so the totals aren't expected to match exactly.
+
 Save the results to a **new** CSV in the dated work folder. List every
 species now above its original CSV count, including whether *D. simulans* is
 one of them, as expected. Explain the differences where the evidence allows,
@@ -792,6 +805,14 @@ synonyms):**
 - The 200,000-row trial ran Step 6 and then Step 7 with `--check-only`. Both
   passed, with 42,747 `present` and 168,578 `unknown` rows.
 
-**Entrez check:** not started. The local environment sets both `USER_EMAIL`
+**Entrez check:** in progress, using
+`database/scripts/check_entrez_synonyms.py` (`ddf7183`). The user agreed on
+2026-11-30 to send the contact address in `NCBI_USER_EMAIL` (`.env.azure`),
+after learning that NCBI requires one. This replaces the earlier plan below
+to send no address. No API key is sent. The address isn't saved in the
+results. The test request showed that Entrez ignores `i` in unquoted
+phrases: `cytochrome oxidase i` becomes `cytochrome oxidase`.
+
+Earlier plan: the local environment sets both `USER_EMAIL`
 and `NCBI_API_KEY`. The user agreed on 2026-11-30 to run the check with both turned off. If
 NCBI needs contact details, stop and ask the user.
