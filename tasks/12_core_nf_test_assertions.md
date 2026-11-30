@@ -2066,3 +2066,14 @@ No behaviour change was needed.
 - **Validation:** 45 Python tests passed (`test_nf_test_*.py`, 2 of them new).
   **Not run:** GitHub Actions.
 
+
+**17.2 `bin/collect_artifacts.py` docstring.** Review comment: update the
+module docstring with the changes, or remove it. Kept and updated (it is the
+script's only usage text): lists `nf-test-assertions.json` (`--assertions`)
+as a source alongside `trace.csv`, `flags_results.txt` and
+`nf-test_errors_summary.csv`, says which workflow or script writes each, and
+adds `--assertions` to Usage/Arguments (typo "Path the the" fixed). The
+one-line `get_assertion_errors` docstring is expanded to the Args/Returns
+style of the other readers, and `--assertions` gets the same multi-line
+`add_argument` form and help text as the other options. No behaviour change.
+- **Validation:** `test_nf_test_artifacts` passed; `--help` checked.
