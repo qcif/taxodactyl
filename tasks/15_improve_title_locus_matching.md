@@ -661,7 +661,7 @@ file scope or test ownership set out in this brief.
 **`loci.json` approval:** approved by the user on 2026-11-30; see
 Outcomes.
 **Database unit tests:** not written or run; user-owned.
-**Title review, VM rebuild and comparisons:** not run; agent-owned.
+**Title review, VM rebuild and comparisons:** done; see Outcomes.
 **Entrez check:** first run done; changes needed before merging
 `loci.json`. See Outcomes.
 **User review of results:** pending.
@@ -726,8 +726,9 @@ check is required before merging `loci.json`, not before the rebuild.
 ## Outcomes
 
 In progress. The title review is done and the revised `loci.json` diff
-is approved and committed. The repeat comparison and trial passed. The
-full rebuild is running on a copy.
+is approved and committed. The rebuild and all comparisons are done.
+Waiting for the user to review the results and decide whether to move
+the 13 phrases.
 
 **Done (2026-11-30):**
 - Added the ITS and organelle rules to
@@ -746,10 +747,9 @@ full rebuild is running on a copy.
   synonyms, none shared between loci after normalisation, no duplicates of
   existing synonyms, and all additions lowercase.
 
-**Not done:** the user's decision on moving 13 phrases, and their
-approval of the Entrez results, the rest of the VM rebuild, the database and CSV comparisons, and the
-`database/observations.md` section. User-owned unit tests haven't been
-written or run.
+**Not done:** the user's decision on moving 13 phrases, their approval of the
+Entrez results and their review of the rebuild. User-owned unit tests haven't
+been written or run.
 
 **Approved `loci.json` diffs:**
 - 2026-11-30: the user reviewed the uncommitted diff and approved it. It adds
@@ -904,3 +904,34 @@ NCBI needs contact details, stop and ask the user.
   separate words in all fields. This task doesn't change it.
 - The agent proposes moving all 13 phrases. This is waiting for the user's
   approval, and `loci.json` hasn't changed.
+
+**Rebuild and comparisons (2026-11-30):**
+- The full rebuild used `ddc8f10` and succeeded. All checks in
+  `compare_databases.py` (`10cedd0`) passed. Full results, including the
+  hashes and totals, are in `database/observations.md`.
+- The rebuilt database is
+  `/mnt/data/blast/phase1_work/task15_build_20261130/core_nt_task15.duckdb`.
+  `~/analysis/core_nt_task15.duckdb` links to it. The old database's size and
+  modification time haven't changed. `core_nt.duckdb` still points to it at
+  `/mnt/data/blast/phase1_work/full_build_20261124/core_nt_step7_full_20261126.duckdb`.
+- Build logs are in the work folder. Comparison logs and CSVs, including
+  `species_100_comparison.csv` and `species_full_comparison.csv`, are in its
+  `compare/` folder.
+- The renamed-genus rules weren't written down. The `names.dmp` lookup in
+  `compare_species_counts.py` (`5fae883`) reproduced all 100 earlier counts.
+- 50 species are newly above the live count. 639 of their 646 new matches
+  name COI; the other 7 are "-like" or "similar to" titles. Some large
+  shortfalls are still unexplained.
+- The switch hasn't been approved. If it is, these commands switch
+  `core_nt.duckdb` to the new database, and back again. Before switching,
+  check that `core_nt.duckdb` still points to the old database:
+
+  ```bash
+  W=/mnt/data/blast/phase1_work
+  OLD="$W/full_build_20261124/core_nt_step7_full_20261126.duckdb"
+  NEW="$W/task15_build_20261130/core_nt_task15.duckdb"
+  # Switch
+  ln -sfnT "$NEW" "$HOME/analysis/core_nt.duckdb"
+  # Undo
+  ln -sfnT "$OLD" "$HOME/analysis/core_nt.duckdb"
+  ```
