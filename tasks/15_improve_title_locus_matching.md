@@ -578,6 +578,19 @@ those with `n_records`, check what their counts mean. The counts come from
 live GenBank queries with the old synonyms, and the database covers only
 `core_nt`, so the totals aren't expected to match exactly.
 
+**Reading the differences (user guidance, 2026-11-30):** live GenBank counts
+are probably too high, because `core_nt` is smaller and live queries can
+match too broadly. The user expects low counts to be similar, and counts of
+20 or more to be inflated by redundant GenBank records. Group the results by
+live count (0, 1–19 and 20+) and test this expectation. Look closely at large
+differences in the first two groups, and at species where the database count
+is higher than the live count. Don't use this expectation alone to explain
+away missing records in the 20+ group. The user also suggested that live
+queries ignore word boundaries (e.g. `coi` matching `coides`). This hasn't
+been confirmed: Entrez normally matches whole indexed words unless a
+wildcard is used. Confirmed so far: Entrez splits unquoted phrases into
+separate words and ignores `i`.
+
 Save the results to a **new** CSV in the dated work folder. List every
 species now above its original CSV count, including whether *D. simulans* is
 one of them, as expected. Explain the differences where the evidence allows,
