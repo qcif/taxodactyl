@@ -59,6 +59,13 @@ per sample in the same Check / Expected / Actual / Next step table as "Sample
 details". Phase 16 supersedes "no individual passing rows" in 5.5 item 6 and
 the matching completion criterion.
 
+**Revision 2026-11-30 (Phase 17, PR #368 review):** (1) confirm and test that a
+Selenium failure fails the core CI job; (2) bring the `bin/collect_artifacts.py`
+module docstring up to date; (3) make `.github/workflows/nf-test.yml` the
+assertion workflow (replacing it with `nf-test-core-assertions.yml`, which is
+deleted) and remove the core snapshot test. Phase 17 supersedes the parallel
+running of Phase 7.
+
 ## Overview
 
 Core currently compares four whole output channels to a snapshot, including
@@ -2034,3 +2041,28 @@ Implemented in the task worktree. **Not committed.**
   **Not run:** the full core nf-test or GitHub Actions. Evidence written before
   this change (e.g. the 2026-11-27 run's `nf-test-assertions.json`) is now
   stale for ingest/promote; render still works.
+
+### Phase 17 implementation — 2026-11-30 (PR #368 review)
+
+Each point is committed separately on `task-12-core-nf-test-assertions`.
+
+**17.1 Selenium failure fails the job.** Review comment: the pytest step runs
+with `if: always()` and `set +e`; check that its exit status reaches the job.
+Finding: it does. The step saves `pytest_status=$?` straight after pytest,
+renders `review.html`, copies it, and ends with `exit "$pytest_status"`; with
+no reports it exits 1. Neither the step nor the job sets `continue-on-error`,
+so the failed step fails the job and, through `build-pr.yml`, the PR check.
+No behaviour change was needed.
+- New `scripts/tests/test_nf_test_workflow.py`: extracts the step's `run:`
+  script from the workflow(s) and runs it under `bash -e` (GitHub's default
+  shell) with stub `python`/`pip`/`pytest`/`testkit.py`. Checks pytest 0 → 0,
+  pytest 1 → 1, pytest 1 with a failing render → 1, no reports → non-zero, and
+  that the step has `if: always()` and no `continue-on-error` (step or job).
+  Mutation check: replacing `exit "$pytest_status"` with `exit 0` makes it fail.
+- Workflow comment on the step (both workflows) pointing to TST-040.
+- `spec/tests.md`: new TST-040; §2.1 unit-test list names the task 12 modules
+  (19 → 24). `docs/automated_testing.md` §3 "Conditions for failure" explains
+  the gate.
+- **Validation:** 45 Python tests passed (`test_nf_test_*.py`, 2 of them new).
+  **Not run:** GitHub Actions.
+

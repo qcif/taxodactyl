@@ -28,12 +28,15 @@ that is replacing it (§2.3.1, TST-039). Pull requests run the assertion test.
 
 ### 2.1 Unit tests
 
-19 modules: `test_blast_parser`, `test_cache`, `test_cache_azure`,
+24 modules: `test_blast_parser`, `test_cache`, `test_cache_azure`,
 `test_coalesce`, `test_config`, `test_coverage_assert`,
 `test_coverage_failure`, `test_coverage_targets`, `test_flags_coverage`,
 `test_gbif`, `test_genbank`, `test_orient`, `test_phylogeny_sampling`,
 `test_report_coverage`, `test_secrets`, `test_taxonkit`, `test_utils`,
-`test_validation`, `test_validation_coverage`. Fixtures in
+`test_validation`, `test_validation_coverage`, and for the core nf-test
+tooling `test_nf_test_artifacts`, `test_nf_test_ingest`,
+`test_nf_test_promote`, `test_nf_test_review` (shared helpers in
+`nf_test_support.py`) and `test_nf_test_workflow` (TST-040). Fixtures in
 `scripts/tests/test-data/`. `test_coverage_assert` tests the integration
 comparison logic, not production code. `test_orient` needs `hmmsearch`,
 which CI does not install (§4).
@@ -100,6 +103,7 @@ unchanged.
 | TST-032 | `--dir` is required so a run states whether it validates new output or the checked-in reference reports (`expected/reports`). |
 | TST-033 | Fields that come from live GenBank counts (`record_count`, `species_count`, `species_total`, `first_bar_count` in database coverage) carry a `flex` tolerance of ±10% (`GENBANK_FLEX_FIELDS`, `lib/database_coverage.py`). `pytest` passes a value within tolerance. `promote` still offers every difference, including ones within tolerance, so fixtures never silently drift. `flex` is set in code and stamped onto fixtures on ingest/promote; it is not edited by hand. |
 | TST-034 | `test/coverage` runs `TAXODACTYL_COVERAGE` on a five-row `coverage.csv` (a species, a genus, a family, an unresolvable name, and a duplicate of the genus row that P0 drops) and asserts success, 1 report, 4 coverage JSONs, 4 flag groups of 3 files each and at least 3 map groups. Outputs are not snapshotted, because they come from live APIs. It is not run by CI. (Numbered TST-025 on the `sync-skills-spec-docs` branch before #369 took that ID.) |
+| TST-040 | Selenium is a CI gate of the core workflow, like the core test itself. Its "Install and run pytest" step runs with `if: always()` and `set +e`, so it still runs after a failed core test and still renders `review.html`, then exits with pytest's own status (or 1 when the run produced no reports). A failed review render does not hide a pytest failure. Neither the step nor the job sets `continue-on-error`, so a Selenium failure fails the job and, through `build-pr.yml`, the pull-request check. `scripts/tests/test_nf_test_workflow.py` runs the step's script under `bash -e` with stub tools and checks this. |
 
 ## 3. Which requirements are exercised
 
@@ -235,6 +239,10 @@ fixture) and #374. Task 12's TST-025–TST-029 renumbered TST-035–TST-039, sin
 #369 took TST-025. TST-024, the surface table, TST-G-005/009 and TST-D-002 note
 that `build-pr.yml` calls the assertion workflow on pull requests during the
 comparison period, and TST-039 that it has no API-cache fixture yet.
+
+**Task 12 review (2026-11-30):** TST-040 added: a Selenium failure fails the
+core CI job, checked by `test_nf_test_workflow`. The unit-test list now names
+the task 12 modules.
 
 **Initially derived from:** `.github/workflows/*.yml`, `scripts/tests/**`, `test/**`, `nf-test.config`, `bin/test_flags.py`, `bin/collect_flags.sh`, `scripts/tests/integration/testkit.py` (the root `testkit.py` symlink to it was removed in `fa8ad21`). Brought forward to `2e024f6` from `a24581f` (`nf-test.yml`, `mock-nf-test.yml`, `bin/collect_artifacts.py`) and `b0be80b` (`test/selenium/lib/*`, fixtures). TST-024, TST-D-001/002 updated from the `nf-test.yml`/`build-pr.yml` changes in `39777ff`..`f778535` (self-hosted runner, PR trigger, image input, run files); TST-014, TST-025 and the unit-test list from `ef96c8f` (#323) and the task 07–11 PRs. See [README.md Version](README.md#version) for the exact commit.
 
