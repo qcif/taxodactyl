@@ -56,7 +56,6 @@
     "ambiguous_synonyms": [
       "co2",
       "coii",
-      "cox2",
       "coxii"
     ],
     "non_ambiguous_synonyms": [
@@ -106,9 +105,6 @@
     "ambiguous_synonyms": [
       "ef1a",
       "ef-1a",
-      "ef1 alpha",
-      "ef 1 alpha",
-      "ef1alpha",
       "tef1 alpha"
     ],
     "non_ambiguous_synonyms": [
@@ -116,7 +112,6 @@
       "tef1a",
       "tef1α",
       "elongation factor 1a",
-      "elongation factor 1alpha",
       "elongation factor alpha 1"
     ]
   },
@@ -219,9 +214,7 @@
     "non_ambiguous_synonyms": [
       "rubisco",
       "ribulose-1,5-bisphosphate carboxylase/oxygenase",
-      "ribulose 1,5-bisphosphate carboxylase large subunit",
-      "ribulose bisphosphate carboxylase large subunit",
-      "ribulose bisphosphate carboxylase large chain"
+      "ribulose bisphosphate carboxylase large subunit"
     ]
   },
   "recn": {

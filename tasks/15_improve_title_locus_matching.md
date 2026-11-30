@@ -696,8 +696,8 @@ check is required before merging `loci.json`, not before the rebuild.
 
 ## Outcomes
 
-In progress. The title review is done. Waiting for the user to approve a
-revised `loci.json` diff. The rebuild hasn't started.
+In progress. The title review is done and the revised `loci.json` diff
+is approved. Next: repeat the comparison, then rebuild.
 
 **Done (2026-11-30):**
 - Added the ITS and organelle rules to
@@ -716,8 +716,7 @@ revised `loci.json` diff. The rebuild hasn't started.
   synonyms, none shared between loci after normalisation, no duplicates of
   existing synonyms, and all additions lowercase.
 
-**Not done:** the revised `loci.json` edit and a repeat of the title
-comparison, the
+**Not done:** repeating the title comparison, the
 Entrez check, the VM rebuild, the database and CSV comparisons, and the
 `database/observations.md` section. User-owned unit tests haven't been
 written or run.
@@ -729,6 +728,14 @@ written or run.
   `94446074bcf7bc3f98a1007feabbcbf48dcf4b88d998d8c14d65557b703a1819`.
   Any later change needs new approval. Merging still needs the user's
   approval of the Entrez results.
+- 2026-11-30: after the title review, the user approved dropping 7 of
+  those synonyms (113 to 106): `cox2`, `ef1 alpha`, `ef 1 alpha`,
+  `ef1alpha`, `elongation factor 1alpha`,
+  `ribulose 1,5-bisphosphate carboxylase large subunit` and
+  `ribulose bisphosphate carboxylase large chain`. 24 new synonyms
+  remain. The table in Implementation section 1 is the original
+  proposal. SHA-256 of the revised file:
+  `47df042e65f930dbeffefb40efb298d81676547df1f222e70b7756459ac682fa`.
 
 **Title review (2026-11-30, commit `239344c`, 31 new synonyms):**
 - Files are on the VM in
@@ -762,15 +769,18 @@ written or run.
 - Below 95%, so proposed for dropping: `cox2` (93.3%), `ef 1 alpha` (91.7%),
   `ef1 alpha` (86.7%), `ef1alpha` (85.7%) and `elongation factor 1alpha`
   (93.3%). COI `cytochrome c oxidase subunit i` also falls below 95% (93.3%).
-  Still open: drop it or make an exception. It's the only synonym that finds
+  The user kept it as an exception (2026-11-30). It's the main wording
+  this task set out to recognise, and it's the only synonym that finds
   642 of the 2,294 new COI matches in the sample. 17 of its 727 matches are
   cbb3-type or "-like" (11 and 6); the rest weren't all reviewed.
-- gyrB is still open. The agent's question wrongly said `gyrase subunit b`
+- The user kept `gyrase subunit b` (2026-11-30) after this correction:
+  the agent's question wrongly said `gyrase subunit b`
   would score 96.7% without "-like" titles. One of the five accepted plant
   titles also says "-like". The score is 96.7% if that title counts, or
   93.3% if it doesn't.
-- No revised `loci.json` diff has been approved, and the file hasn't changed
-  since `8b6d7c1a`. Any change means repeating the title comparison.
+- The user approved the revised diff (see above). The title comparison
+  must be repeated with it before the rebuild.
 
 **Entrez check:** not started. The local environment sets both `USER_EMAIL`
-and `NCBI_API_KEY`. Don't send either without the user's permission.
+and `NCBI_API_KEY`. The user agreed on 2026-11-30 to run the check with both turned off. If
+NCBI needs contact details, stop and ask the user.
