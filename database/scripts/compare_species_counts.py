@@ -1,7 +1,8 @@
 """Compare workflow species counts with the old and new databases.
 
 Each species name, including synonyms, is looked up in NCBI's names.dmp.
-Counts are then summed over the matching TaxIDs and their current species.
+Counts are then summed over the matching TaxIDs and their current species,
+including species whose records all belong to lower-level TaxIDs.
 With --expected-old, the old database must reproduce that file's `duckdb`
 column before any results are written.
 """
@@ -16,6 +17,7 @@ import duckdb
 MEMORY_LIMIT = "3GB"
 HIGH_COUNT = 20
 COUNT_GROUPS = ("0", "1-19", "20+")
+SCIENTIFIC_NAME = "scientific name"
 FIELDS = [
     "species", "locus", "count", "old_duckdb", "new_duckdb", "matched",
     "count_group", "new_above_count",
@@ -40,24 +42,36 @@ def read_csv(path: Path) -> list[dict]:
         return list(csv.DictReader(file))
 
 
-def load_taxids(path: Path, species: set[str]) -> dict[str, set[int]]:
-    """Map each species name to its TaxIDs in names.dmp."""
+def load_taxids(
+    path: Path,
+    species: set[str],
+) -> dict[str, dict[int, str]]:
+    """Map each species name to its TaxIDs and their scientific names."""
     taxids = defaultdict(set)
+    scientific_names = {}
 
     with path.open(encoding="utf-8") as file:
         for line in file:
-            taxid, name = (part.strip() for part in line.split("|")[:2])
+            taxid, name, _, name_class = (
+                part.strip() for part in line.split("|")[:4]
+            )
 
             if name in species:
                 taxids[name].add(int(taxid))
 
-    return taxids
+            if name_class == SCIENTIFIC_NAME:
+                scientific_names[int(taxid)] = name
+
+    return {
+        name: {taxid: scientific_names[taxid] for taxid in values}
+        for name, values in taxids.items()
+    }
 
 
 def sum_counts(
     path: Path,
     rows: list[dict],
-    taxids: dict[str, set[int]],
+    taxids: dict[str, dict[int, str]],
 ) -> list[int]:
     """Sum each row's locus count, or all records if it has no locus."""
     connection = duckdb.connect(
@@ -71,13 +85,18 @@ def sum_counts(
                 "SELECT DISTINCT name, locus_id FROM loci").fetchall()
         }
         connection.execute(
-            "CREATE TEMP TABLE wanted (species TEXT, taxid BIGINT)")
+            """
+            CREATE TEMP TABLE wanted (
+                species TEXT, taxid BIGINT, scientific_name TEXT
+            )
+            """
+        )
         connection.executemany(
-            "INSERT INTO wanted VALUES (?, ?)",
+            "INSERT INTO wanted VALUES (?, ?, ?)",
             [
-                (species, taxid)
+                (species, taxid, scientific_name)
                 for species, values in taxids.items()
-                for taxid in values
+                for taxid, scientific_name in values.items()
             ],
         )
         connection.execute(
@@ -94,6 +113,10 @@ def sum_counts(
             FROM direct AS d
             JOIN taxid_locus AS t ON t.rank_species = d.rank_species
             WHERE d.rank_species <> ''
+            UNION
+            SELECT w.species, t.taxid
+            FROM wanted AS w
+            JOIN taxid_locus AS t ON t.rank_species = w.scientific_name
             """
         )
         columns = {
