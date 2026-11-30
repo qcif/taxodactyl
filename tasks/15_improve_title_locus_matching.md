@@ -697,7 +697,8 @@ check is required before merging `loci.json`, not before the rebuild.
 ## Outcomes
 
 In progress. The title review is done and the revised `loci.json` diff
-is approved. Next: repeat the comparison, then rebuild.
+is approved and committed. The repeat comparison and trial passed. The
+full rebuild is running on a copy.
 
 **Done (2026-11-30):**
 - Added the ITS and organelle rules to
@@ -778,8 +779,19 @@ written or run.
   would score 96.7% without "-like" titles. One of the five accepted plant
   titles also says "-like". The score is 96.7% if that title counts, or
   93.3% if it doesn't.
-- The user approved the revised diff (see above). The title comparison
-  must be repeated with it before the rebuild.
+- The user approved the revised diff (see above).
+
+**Repeat comparison and trial (2026-11-30, commit `ddc8f10`, 24 new
+synonyms):**
+- Results are on the VM in `review2/` and `trial/`, in the same work folder.
+  File hashes are in `provenance_build.txt`.
+- On the same sample, no `present` or `unknown` rows were lost and no new
+  match was unexplained. There were 10,169 new `present` pairs. That's 184
+  fewer than before, matching the 75 CO2, 97 EF1a and 12 rbcL pairs measured
+  for the dropped synonyms. Each remaining synonym had the same number of
+  new matches as before, so the title decisions still apply.
+- The 200,000-row trial ran Step 6 and then Step 7 with `--check-only`. Both
+  passed, with 42,747 `present` and 168,578 `unknown` rows.
 
 **Entrez check:** not started. The local environment sets both `USER_EMAIL`
 and `NCBI_API_KEY`. The user agreed on 2026-11-30 to run the check with both turned off. If
