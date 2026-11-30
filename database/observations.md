@@ -246,12 +246,13 @@ count (live / old / new): *Liriomyza bryoniae* (16 / 14 / 18),
 - In live queries, 13 of the new non-ambiguous phrases match too much.
   Entrez searches for their words separately in all fields and ignores `i`.
   In a test, moving them to `ambiguous_synonyms` kept the phrases together
-  and greatly reduced the extra matches. The user hasn't approved this move,
-  and `loci.json` hasn't changed. `loci.json` shouldn't be merged until this
-  is resolved and the user approves the Entrez results.
-- Moving the phrases wouldn't change any matches or counts. It would change
-  their `ambiguity_class` in the `loci` table, which this build records as
-  `non_ambiguous`.
+  and greatly reduced the extra matches. The user approved this move, and
+  it was made after the rebuild. `loci.json` shouldn't be merged until
+  the user approves the Entrez results. SHA-256 after the move:
+  `c5f48b73d3a8797e5277445fc6647b9ca53330e853cae4cb45bb0250c25a13f7`.
+- The move doesn't change any matches or counts. This review build still
+  lists these phrases as `non_ambiguous` in its `loci` table, because it
+  used the earlier file. The next full rebuild will update them.
 - The first full run of each step succeeded. No database unit tests were
   written or run; they are user-owned. Workflow tests weren't run either.
   The user's review of these results and any switch to the new database are

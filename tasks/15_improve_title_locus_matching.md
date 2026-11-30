@@ -727,8 +727,9 @@ check is required before merging `loci.json`, not before the rebuild.
 
 In progress. The title review is done and the revised `loci.json` diff
 is approved and committed. The rebuild and all comparisons are done.
-Waiting for the user to review the results and decide whether to move
-the 13 phrases.
+The 13 phrases have been moved, as approved. The user hasn't accepted
+the results yet. They asked for an investigation of counts above 10
+that fell by 50% or more.
 
 **Done (2026-11-30):**
 - Added the ITS and organelle rules to
@@ -747,8 +748,8 @@ the 13 phrases.
   synonyms, none shared between loci after normalisation, no duplicates of
   existing synonyms, and all additions lowercase.
 
-**Not done:** the user's decision on moving 13 phrases, their approval of the
-Entrez results and their review of the rebuild. User-owned unit tests haven't
+**Not done:** the investigation of large decreases, and the user's
+acceptance of the Entrez and rebuild results. User-owned unit tests haven't
 been written or run.
 
 **Approved `loci.json` diffs:**
@@ -766,6 +767,10 @@ been written or run.
   remain. The table in Implementation section 1 is the original
   proposal. SHA-256 of the revised file:
   `47df042e65f930dbeffefb40efb298d81676547df1f222e70b7756459ac682fa`.
+- 2026-11-30: after the Entrez test, the user approved moving 13 phrases
+  from `non_ambiguous_synonyms` to `ambiguous_synonyms` (5 COI, 4 CO2,
+  2 EF1a, 1 ITS and 1 rbcL). The total stays at 106. SHA-256 of the
+  file after the move: `c5f48b73d3a8797e5277445fc6647b9ca53330e853cae4cb45bb0250c25a13f7`.
 
 **Title review (2026-11-30, commit `239344c`, 31 new synonyms):**
 - Files are on the VM in
@@ -902,8 +907,9 @@ NCBI needs contact details, stop and ask the user.
   samples are small and don't give an error rate.
 - The old query's `cytochrome oxidase subunit 1` phrase is still searched as
   separate words in all fields. This task doesn't change it.
-- The agent proposes moving all 13 phrases. This is waiting for the user's
-  approval, and `loci.json` hasn't changed.
+- The user approved moving all 13 phrases, and `loci.json` has been
+  updated. They haven't approved merging it or accepted the Entrez
+  results.
 
 **Rebuild and comparisons (2026-11-30):**
 - The full rebuild used `ddc8f10` and succeeded. All checks in
@@ -922,7 +928,8 @@ NCBI needs contact details, stop and ask the user.
 - 50 species are newly above the live count. 639 of their 646 new matches
   name COI; the other 7 are "-like" or "similar to" titles. Some large
   shortfalls are still unexplained.
-- The switch hasn't been approved. If it is, these commands switch
+- The user chose not to switch databases for now (2026-11-30). If they
+  approve it later, these commands switch
   `core_nt.duckdb` to the new database, and back again. Before switching,
   check that `core_nt.duckdb` still points to the old database:
 
