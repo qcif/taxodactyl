@@ -67,3 +67,192 @@
 - During development, the initial matching approach was too slow for larger runs.
 - The implementation was optimized to process records in 50,000-row batches, use Pandas for title processing, use a combined synonym matcher, and bulk insert sparse results into DuckDB.
 - The optimized implementation successfully processed the complete 2,000,000-record development sample.
+
+## 2026-11-30 - Task 15: improved title matching and review rebuild
+
+This is a review build. `core_nt.duckdb` still points to the old database.
+
+### Code and inputs
+
+- The build used commit `ddc8f10`. The old matcher for the sample comparison
+  came from `3690958`. Step 6 used DuckDB 1.3.2 and pandas 2.3.1, and Step 7
+  used DuckDB 2.0.1 and TaxonKit 0.18.0.
+- SHA-256 hashes:
+  - `loci.json`:
+    `47df042e65f930dbeffefb40efb298d81676547df1f222e70b7756459ac682fa`
+  - `locus_ids.json`:
+    `523bc9cd15e7d78c0d0b689e51fd9787cf71daddb85b5518ba9bafb604b8175d`
+  - `2_build_record_locus.py`:
+    `fede3f9fc2c4ac7da7c1e1eb5c106bf8bb4b6a49bfbb3af205ac186ad63f9512`
+  - `3_build_taxid_locus.py`:
+    `4c315ee66d5e6773f76b0f4dad6e0750be46710f35314d1a609d8869bc274069`
+- Work files are on `daff-intern` in
+  `/mnt/data/blast/phase1_work/task15_build_20261130/`. The rebuilt database
+  is `core_nt_task15.duckdb` in that folder (24,366,559,232 bytes).
+  `~/analysis/core_nt_task15.duckdb` links to it.
+
+### Synonyms
+
+There are 106 synonyms, 24 of them new:
+
+- `alt-a1`: `alt a 1`
+- `co2`: `coxii`, `cytochrome c oxidase subunit 2`,
+  `cytochrome c oxidase subunit ii`, `cytochrome oxidase subunit ii`,
+  `cytochrome oxidase ii`
+- `coi`: `coxi`, `cytochrome c oxidase subunit 1`,
+  `cytochrome c oxidase subunit i`, `cytochrome oxidase subunit i`,
+  `cytochrome oxidase i`, `cytochrome oxidase 1`
+- `cytb`: `cyt b`
+- `ef1a`: `tef1 alpha`, `elongation factor 1a`, `elongation factor alpha 1`
+- `gyrb`: `gyrase subunit b`
+- `its`: `internal transcribed spacers`
+- `its1`: `its 1`, `internal transcribed spacer region 1`
+- `its2`: `its 2`, `internal transcribed spacer region 2`
+- `rbcl`: `ribulose bisphosphate carboxylase large subunit`
+- `rpb2`: `rna polymerase ii second largest subunit`
+
+The first version had 31 new synonyms. Seven were dropped after the title
+review: `cox2`, `ef1 alpha`, `ef 1 alpha`, `ef1alpha`,
+`elongation factor 1alpha`,
+`ribulose 1,5-bisphosphate carboxylase large subunit` and
+`ribulose bisphosphate carboxylase large chain`.
+
+### Title review
+
+- The sample was 250 evenly spaced blocks of 10,000 records (2.5M). The real
+  old and new Step 6 scripts ran on separate copies. Up to 30 new matches per
+  synonym were reviewed (random seed 15).
+- With the final list, there were 10,169 new `present` pairs, including 6,396
+  from the ITS rule. No `present` or `unknown` rows were lost, and no new
+  match was unexplained.
+- Synonyms scoring below 95% were dropped, except
+  `cytochrome c oxidase subunit i`. It scored 93.3% (28 of 30), but the user
+  kept it. It's the main wording this task set out to recognise, and without
+  it, 642 of the 2,294 new COI matches with the first list would be lost. Of
+  its 727 matches in the sample, 11 are cbb3-type and 6 are "-like". The rest
+  weren't all reviewed.
+- User decisions: bacterial `coxA` counts as COI, and predicted plant gyrase
+  B counts as gyrB. "-like" titles don't count as correct. `gyrase subunit b`
+  scores 96.7%, including one accepted plant title that also says "-like". It
+  scores 93.3% without that title. The user kept it.
+- Weak evidence (fewer than 10 examples): `cytochrome oxidase ii`,
+  `cytochrome oxidase 1`, `cyt b`, `internal transcribed spacer region 2` and
+  `ribulose bisphosphate carboxylase large subunit`.
+- All 30 ITS-rule titles and all 50 organelle titles reviewed were correct.
+  15 of the organelle titles were single chromosomes of multi-part
+  mitochondrial genomes.
+- With the 31-synonym list, classification took 50.8 s, up from 41.7 s
+  (+22%).
+
+### Rebuild
+
+- The copy matched the source byte for byte. Step 6 took about 63 minutes and
+  Step 7 about 2.5 minutes, including its check. The 200,000-row trial passed
+  first. The old database's path, size, modification time and symlink target
+  didn't change.
+
+| | Old | New |
+|---|---:|---:|
+| `records` | 134,731,779 | 134,731,779 |
+| `loci` rows | 82 | 106 |
+| `present` rows | 28,003,624 | 28,561,226 |
+| `unknown` rows | 113,701,366 | 114,651,020 |
+| `taxid_locus` rows | 2,197,804 | 2,197,804 |
+
+`present` rows for the loci that changed:
+
+| Locus | Old | New | Change | Sample |
+|---|---:|---:|---:|---:|
+| alt-a1 | 1,887 | 5,117 | +171.17% | +233.33% |
+| co2 | 97,405 | 147,628 | +51.56% | +52.01% |
+| coi | 4,719,904 | 4,850,346 | +2.76% | +2.60% |
+| cytb | 805,049 | 805,817 | +0.10% | +0.06% |
+| ef1a | 325,553 | 331,849 | +1.93% | +1.82% |
+| gyrb | 59,825 | 63,068 | +5.42% | +4.86% |
+| its | 2,831,514 | 3,180,381 | +12.32% | +12.27% |
+| its1 | 2,625,924 | 2,628,767 | +0.11% | +0.13% |
+| its2 | 2,457,628 | 2,459,596 | +0.08% | +0.09% |
+| rbcl | 370,882 | 370,937 | +0.01% | +0.03% |
+| rpb2 | 115,499 | 125,166 | +8.37% | +7.86% |
+
+The other 20 loci didn't change. The sample estimate was less reliable for
+Alt-a1, because the sample started with only 24 matches.
+
+### Database checks
+
+All checks in `database/scripts/compare_databases.py` passed:
+
+- The `records` totals match, and so does `SUM(n_records)`. In `taxid_locus`,
+  only locus counts changed, and none went down.
+- No `present` or `unknown` rows were lost or duplicated. Every ITS1 or ITS2
+  `present` row has a matching ITS row.
+- The 949,654 new `unknown` rows are 30,634 records × 31 loci. All their
+  titles match the organelle pattern, and none match the complete-genome
+  pattern.
+- *P. muelleri* genomes `NC_088475.1` and `OR911487.1` are `unknown` for
+  matK, which still counts 0. `FJ024677.1` adds 1 to COI.
+
+### Comparison with workflow report counts
+
+The benchmark is `related_species_counts.csv`, which has live GenBank counts
+from workflow reports. They used the old synonyms. Live GenBank and `core_nt`
+hold different records, so equal totals aren't expected. The earlier
+renamed-genus rules weren't written down. Looking up names and synonyms in
+NCBI's `names.dmp`, then including the current species' TaxIDs, reproduced
+all 100 earlier `duckdb` counts.
+
+**100 species:** 20 counts changed, all upwards. Four are now above the live
+count (live / old / new): *Liriomyza bryoniae* (16 / 14 / 18),
+*Drosophila simulans* (144 / 137 / 248), *Liriomyza brassicae*
+(357 / 357 / 365) and *Spodoptera exigua* (619 / 602 / 689).
+
+**All COI and matK species:**
+
+| Locus | Live count | Species | Live total | Old total | New total | New = live | New below | New above |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| COI | 0 | 3,308 | 0 | 0 | 7 | 3,302 | 0 | 6 |
+| COI | 1–19 | 897 | 3,741 | 3,215 | 3,558 | 643 | 219 | 35 |
+| COI | 20+ | 213 | 50,886 | 44,300 | 45,237 | 78 | 124 | 11 |
+| matK | 0 | 231 | 0 | 75 | 75 | 226 | 0 | 5 |
+| matK | 1–19 | 123 | 338 | 191 | 191 | 59 | 64 | 0 |
+| matK | 20+ | 4 | 133 | 100 | 100 | 0 | 4 | 0 |
+
+- Low COI counts are mostly similar. For live counts of 1–19, 816 of 897
+  species (91%) are within 2 of the live count, down from 826 before. Where
+  the live count is 0, 3,121 of the 3,308 species names aren't in
+  `names.dmp`. Those zeros don't test the matcher.
+- 57 species are above the live count. Seven already were. Their older names
+  are now synonyms of other species, so the total includes the current
+  species' records (e.g. *Plantago japonica* and *P. major*).
+- All 646 new matches for the other 50 species were checked by title. 639
+  name COI. The other 7 are five predicted "-like" genes and two
+  *D. pallidosa* records "similar to" COI.
+- *D. simulans* rose by 111, from 137 to 248. In the Entrez tests, its live
+  count also rose by 111, from 144 with the old synonyms to 255 with the
+  phrases moved. This suggests that missing synonyms explain why the
+  benchmark count was low. The individual records weren't compared.
+- Some large shortfalls are still unexplained, e.g. *D. paulistorum*
+  (live 425, database 13) and *Spodoptera litura* (1,981 and 702). So are
+  some with low live counts, e.g. *Aedes hansfordi* (19 and 0).
+  Differences between GenBank and `core_nt`, redundant records and broad live
+  queries could all contribute, but none was tested here.
+- The 290 species with no locus were compared with `n_records`. Their counts
+  didn't change. For example, *Xanthomonas oryzae* has 412,262 live records
+  and 2,725 in the database. What these live counts include wasn't confirmed,
+  so they don't test title matching.
+
+### Entrez check and work still to do
+
+- In live queries, 13 of the new non-ambiguous phrases match too much.
+  Entrez searches for their words separately in all fields and ignores `i`.
+  In a test, moving them to `ambiguous_synonyms` kept the phrases together
+  and greatly reduced the extra matches. The user hasn't approved this move,
+  and `loci.json` hasn't changed. `loci.json` shouldn't be merged until this
+  is resolved and the user approves the Entrez results.
+- Moving the phrases wouldn't change any matches or counts. It would change
+  their `ambiguity_class` in the `loci` table, which this build records as
+  `non_ambiguous`.
+- The first full run of each step succeeded. No database unit tests were
+  written or run; they are user-owned. Workflow tests weren't run either.
+  The user's review of these results and any switch to the new database are
+  still pending.
