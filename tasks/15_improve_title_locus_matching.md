@@ -662,7 +662,8 @@ file scope or test ownership set out in this brief.
 Outcomes.
 **Database unit tests:** not written or run; user-owned.
 **Title review, VM rebuild and comparisons:** not run; agent-owned.
-**Entrez check:** not run; agent-owned. Required before merging `loci.json`.
+**Entrez check:** first run done; changes needed before merging
+`loci.json`. See Outcomes.
 **User review of results:** pending.
 **Workflow drift review:** not run; user-owned and outside this task.
 
@@ -743,7 +744,8 @@ full rebuild is running on a copy.
   synonyms, none shared between loci after normalisation, no duplicates of
   existing synonyms, and all additions lowercase.
 
-**Not done:** the Entrez check, the rest of the VM rebuild, the database and CSV comparisons, and the
+**Not done:** Entrez follow-up tests and the user's approval of the
+results, the rest of the VM rebuild, the database and CSV comparisons, and the
 `database/observations.md` section. User-owned unit tests haven't been
 written or run.
 
@@ -818,8 +820,9 @@ synonyms):**
 - The 200,000-row trial ran Step 6 and then Step 7 with `--check-only`. Both
   passed, with 42,747 `present` and 168,578 `unknown` rows.
 
-**Entrez check:** in progress, using
-`database/scripts/check_entrez_synonyms.py` (`ddf7183`). The user agreed on
+**Entrez check:** first run done, and its results don't support merging
+`loci.json` as it is. It used `database/scripts/check_entrez_synonyms.py`
+(`ddf7183`). The user agreed on
 2026-11-30 to send the contact address in `NCBI_USER_EMAIL` (`.env.azure`),
 after learning that NCBI requires one. This replaces the earlier plan below
 to send no address. No API key is sent. The address isn't saved in the
@@ -829,3 +832,45 @@ phrases: `cytochrome oxidase i` becomes `cytochrome oxidase`.
 Earlier plan: the local environment sets both `USER_EMAIL`
 and `NCBI_API_KEY`. The user agreed on 2026-11-30 to run the check with both turned off. If
 NCBI needs contact details, stop and ask the user.
+
+**Entrez results (2026-11-30, 06:52–06:58 UTC for the taxon counts):**
+- Results are on the VM in
+  `/mnt/data/blast/phase1_work/task15_build_20261130/entrez/`:
+  `taxon_counts.csv` (11 loci and 11 taxa, with query times),
+  `synonym_checks.csv` (counts and `QueryTranslation`) and
+  `added_titles.csv`. There were no retries.
+- Entrez splits unquoted phrases into separate words or shorter phrases, and
+  searches for them anywhere in all fields. It also ignores `i`. For example,
+  `cytochrome c oxidase subunit 2` becomes `cytochrome c oxidase` AND
+  `subunit` AND `2`.
+- **Too broad, from the sampled titles:**
+  - All 5 new non-ambiguous COI phrases. Sampled additions include COX3,
+    other oxidase subunits and assembly proteins.
+  - All 4 new non-ambiguous CO2 phrases. The two `cytochrome c oxidase`
+    phrases add COI records, other subunits or whole chromosomes. The two
+    `cytochrome oxidase` phrases add real CO2 records, but also bacterial
+    scaffolds.
+  - EF1a `elongation factor 1a` and `elongation factor alpha 1` add some
+    real EF1a records, but also whole chromosomes. EF1a rose from 0 to 168
+    for *P. syringae*, 31 for *X. fastidiosa* and 24 for *L. pneumophila*.
+  - rbcL `ribulose bisphosphate carboxylase large subunit`: whole nuclear
+    chromosomes.
+  - ITS `internal transcribed spacers`: adds COI and rRNA records without
+    ITS in their titles (1,061 across GenBank, none in the 11 taxa).
+- **COI and CO2 counts rose for all 11 taxa.** For example, *D. simulans*
+  COI rose from 144 to 477, and *A. aegypti* CO2 from 257 to 500. These
+  increases include both wanted and unwanted records.
+- **No problems in the sampled titles:** `alt a 1`, `coxi`, `coxii`,
+  `cyt b`, `tef1 alpha` and RPB2
+  `rna polymerase ii second largest subunit`. `its 1` and `its 2` add about
+  110 records each. These include some large-subunit rRNA clones named
+  `ITS_1` or `ITS_2`. `alt a 1` raises *A. alternata* Alt-a1 from 956 to
+  2,604.
+- **Added no records:** `gyrase subunit b` and the two
+  `internal transcribed spacer region` phrases.
+- **Next (needs the user's go-ahead):** test the 13 phrases that are too
+  broad in `ambiguous_synonyms` form (`[Title]` and `[GENE]`), without
+  editing `loci.json`. Then propose moving or dropping each one. Title
+  matches, and so the `record_locus` and `taxid_locus` counts, don't change
+  if a phrase is moved. They do change if it's dropped. A move does change
+  its `ambiguity_class` in the database's `loci` table.
