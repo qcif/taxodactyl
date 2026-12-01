@@ -52,6 +52,13 @@ fingerprints and map filenames as stored values. Delete Selenium ownership
 (`coverage-ownership.tsv`, ownership code). Phase 12 supersedes the ownership
 rules of Phases 1, 5.2, 6.2 and 8 and the related completion criteria.
 
+**Revision 2026-11-30 (Phase 17, PR #368 review):** (1) confirm and test that a
+Selenium failure fails the core CI job; (2) bring the `bin/collect_artifacts.py`
+module docstring up to date; (3) make `.github/workflows/nf-test.yml` the
+assertion workflow (replacing it with `nf-test-core-assertions.yml`, which is
+deleted) and remove the core snapshot test. Phase 17 supersedes the parallel
+running of Phase 7.
+
 ## Overview
 
 Core currently compares four whole output channels to a snapshot, including
@@ -1383,6 +1390,40 @@ Main gained task 14 (`376ab43`, versioned API-cache fixture). The task branch
 5. `docs/nf-tests.md` and `spec/tests.md` (TST-024 text, row 12 summary) also
    conflict; take main's wording and add this task's sections on top.
 
+**Status after the rebase onto main (2026-11-27).** The branch was rebased onto
+`628f31c` (with #369). The conflicted files were then tidied up from main's
+wording plus this task's text, and checked against `origin/main` `175848e`
+(with #374), which the branch does not contain yet:
+
+1. **Done.** Task 12's IDs are now `TST-035`–`TST-039` (025→035, 026→036,
+   027→037, 028→038, 029→039) in `spec/tests.md` (incl. `TST-G-011`,
+   §5.3, provenance) and in the comments of `nf-test-core-assertions.yml`.
+   `docs/nf-tests.md` and `test/core/README.md` cite no IDs. Earlier sections
+   of this brief keep the old numbers as history.
+2. **Still open (user decision).** `build-pr.yml` calls
+   `nf-test-core-assertions.yml` on pull requests. `spec/tests.md` (intro,
+   surface table, TST-024, TST-D-002) and the README say so as a
+   comparison-period choice.
+3. **Still open.** The assertion workflow has no API-cache steps. TST-039, the
+   surface table, TST-G-005, the README ("Two core tests", "API-cache
+   fixture") and `docs/nf-tests.md` ("API response cache") now say that it
+   queries the live APIs. The README's refresh step 8 says to re-baseline
+   `test/core/expected/` only once the fixture is ported.
+4. **Done.** README = the Phase 15/16 text, plus the `api-cache:` line, the
+   fixture download step and `CACHE_TIMEOUT_HOURS` under "Setting up", and
+   main's two sections under a new "API-cache fixture" heading, unchanged apart
+   from step 8. The pre-Phase-15 "Task 12 assertion migration" text, which the
+   merge had brought back, is removed (its facts are in "History and
+   provenance" and "What the test checks"). `nf-test.yml` folders are
+   `<run_id>-<attempt>`.
+5. **Done.** `spec/tests.md` is built on `origin/main`'s text (TST-014, TST-034,
+   TST-D-002, the 19-module list, coverage-mode rows), so rebasing onto
+   `origin/main` again should only need "keep ours" there. Duplicate rows
+   (surface table, TST-010–013, three TST-024s, TST-G-005–009, §3, §5.1 `core`
+   row, §5.3) and a stray paragraph from the brief were removed. In
+   `docs/nf-tests.md`, the merge had changed the flag scripts' location back
+   from `bin` to `test`; this is now `bin` again.
+
 ## Open decisions and risks
 
 - Phase 6 decisions recorded and implementation authorized 2026-11-23 (6.6).
@@ -1891,3 +1932,77 @@ Implemented in the task worktree. **Not committed.**
   **Not run:** the full core nf-test or GitHub Actions. Evidence written before
   this change (e.g. the 2026-11-27 run's `nf-test-assertions.json`) is now
   stale for ingest/promote; render still works.
+
+### Phase 17 implementation — 2026-11-30 (PR #368 review)
+
+Each point is committed separately on `task-12-core-nf-test-assertions`.
+
+**17.1 Selenium failure fails the job.** Review comment: the pytest step runs
+with `if: always()` and `set +e`; check that its exit status reaches the job.
+Finding: it does. The step saves `pytest_status=$?` straight after pytest,
+renders `review.html`, copies it, and ends with `exit "$pytest_status"`; with
+no reports it exits 1. Neither the step nor the job sets `continue-on-error`,
+so the failed step fails the job and, through `build-pr.yml`, the PR check.
+No behaviour change was needed.
+- New `scripts/tests/test_nf_test_workflow.py`: extracts the step's `run:`
+  script from the workflow(s) and runs it under `bash -e` (GitHub's default
+  shell) with stub `python`/`pip`/`pytest`/`testkit.py`. Checks pytest 0 → 0,
+  pytest 1 → 1, pytest 1 with a failing render → 1, no reports → non-zero, and
+  that the step has `if: always()` and no `continue-on-error` (step or job).
+  Mutation check: replacing `exit "$pytest_status"` with `exit 0` makes it fail.
+- Workflow comment on the step (both workflows) pointing to TST-040.
+- `spec/tests.md`: new TST-040; §2.1 unit-test list names the task 12 modules
+  (19 → 24). `docs/automated_testing.md` §3 "Conditions for failure" explains
+  the gate.
+- **Validation:** 45 Python tests passed (`test_nf_test_*.py`, 2 of them new).
+  **Not run:** GitHub Actions.
+
+
+**17.2 `bin/collect_artifacts.py` docstring.** Review comment: update the
+module docstring with the changes, or remove it. Kept and updated (it is the
+script's only usage text): lists `nf-test-assertions.json` (`--assertions`)
+as a source alongside `trace.csv`, `flags_results.txt` and
+`nf-test_errors_summary.csv`, says which workflow or script writes each, and
+adds `--assertions` to Usage/Arguments (typo "Path the the" fixed). The
+one-line `get_assertion_errors` docstring is expanded to the Args/Returns
+style of the other readers, and `--assertions` gets the same multi-line
+`add_argument` form and help text as the other options. No behaviour change.
+- **Validation:** `test_nf_test_artifacts` passed; `--help` checked.
+
+**17.3 `nf-test.yml` runs the assertion test; snapshot removed.** User request:
+replace the original `nf-test.yml` with `nf-test-core-assertions.yml` and remove
+the snapshot. Done by starting from main's `nf-test.yml` (so #369's API-cache
+fixture steps and `use_cache` input, and #372's "Clear Singularity cache"
+instead of a Docker pull, are kept) and swapping in the assertion parts:
+- "Run core nf-test" runs `taxodactyl.assertions.nf.test --ci --junitxml` with
+  `CORE_REPO_ROOT`/`CORE_ASSERTIONS_OUTPUT`; "Summarise nf-test errors" and
+  "Test flags" are replaced by "Render core assertion review" and the two
+  review uploads; "Copy error workdirs" uses `--assertions` instead of
+  `--flags_results`/`--nft_errors`; the saved run also gets
+  `nf-test-run.tar.gz`. Kept from main: `name: nf-test`, job name `core_test`
+  (status-check name unchanged), concurrency group `nf-test-…`, Sunday 00:00
+  schedule, `/tmp` cleanup at 90 min, retention dir `<run_id>-<attempt>`
+  (no `assertions-` prefix now that there is one workflow).
+- Deleted: `.github/workflows/nf-test-core-assertions.yml`,
+  `test/core/taxodactyl.workflow.nf.test`, `test/core/taxodactyl.workflow.nf.test.snap`.
+  Kept (still used by `mock-nf-test.yml`, `bin/nf-test.sh` and scenarios
+  01–04): `test/core/flags/`, `bin/collect_flags.sh`, `bin/test_flags.py`,
+  `bin/diff_json_snapshot_to_csv.py`, and `collect_artifacts.py`'s legacy
+  options. `source_test:` provenance in `test/core/expected/*.yaml` left as
+  recorded history.
+- `build-pr.yml` calls `nf-test.yml`. `test_nf_test_workflow.py` now checks
+  `nf-test.yml` only.
+- Docs: `test/core/README.md` ("Two core tests" → "Replaced snapshot test",
+  "In CI", API-cache section, fixture refresh steps 7–8), `docs/nf-tests.md`,
+  `docs/automated_testing.md` (§1 rewritten for assertions, §2 notes no flag
+  step), `.agents/skills/investigate-runner/SKILL.md` (run directory layout),
+  `bin/collect_artifacts.py` docstring (workflow name).
+- Spec: `spec/tests.md` intro, surface table, TST-022, TST-024, TST-025,
+  §2.3.1 intro, TST-039 (rewritten), coverage matrix, TST-G-005, TST-G-009,
+  TST-D-002, change note; `spec/defects.md` TST-G-009.
+- **Risk:** `test/core/expected/` was accepted from live-API runs. The first
+  run against the pinned fixture may show possible drift in hit fingerprints
+  or map filenames; review and `promote` it (README fixture step 8).
+- **Validation:** 45 Python tests passed (`test_nf_test_*.py`); both workflow
+  files parse as YAML. **Not run:** GitHub Actions, a full core nf-test with
+  the fixture, `actionlint` (not installed).
