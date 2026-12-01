@@ -1,6 +1,6 @@
 # Task 15 — Improve title-based locus matching
 
-**Status:** active
+**Status:** done
 **Scope:** `scripts/config/loci.json` and files under `database/` only, plus
 a rebuild on the `daff-intern` VM using a **copy** of the existing database.
 
@@ -31,7 +31,8 @@ constraints, not files to update.
   brief is based on the source brief, the code and the existing documents.
 - No existing `tasks/todo.md` item covers this work.
 
-**Implementation authorization:** pending explicit user instruction.
+**Implementation authorization:** given by the user on 2026-11-30
+(`/speckit-implement 15`). This doesn't approve the `loci.json` changes.
 
 ## Overview
 
@@ -58,8 +59,8 @@ database build.
 branch, pulls it on `daff-intern`, then runs the checks and rebuild there on
 a copy. The existing database is never changed.
 
-**Still open.** Implementation isn't authorized. The user must explicitly
-approve the proposed `loci.json` changes before the file is edited. The
+**Still open.** The initial `loci.json` changes were approved on
+2026-11-30; any later change needs new approval. The
 Entrez check must be done, and its results approved, before `loci.json` is
 merged; it doesn't hold up the rebuild. Switching to the new database needs
 separate approval. See "Open decisions".
@@ -564,6 +565,32 @@ renamed-genus rules. Check that these rules reproduce the earlier `duckdb`
 column on the old database. If they can't be recovered, ask the user instead
 of inventing new ones.
 
+**Full comparison (added 2026-11-30):** the user said that
+`related_species_counts.csv` holds species and locus counts taken directly
+from workflow reports, and was the benchmark for the source brief. Its
+SHA-256 is
+`95630d5a07b4ed8829c9fe144e78d58094a5dd350a81b7901437b7e543510bca`. The
+user's local copy and the VM copy are identical. It has 5,066 species: 4,418
+for COI, 358 for matK and 290 with no locus. As well as the required
+100-species comparison, compare the old and new databases with all its COI
+and matK rows. Report the rows with no locus separately. Before comparing
+those with `n_records`, check what their counts mean. The counts come from
+live GenBank queries with the old synonyms, and the database covers only
+`core_nt`, so the totals aren't expected to match exactly.
+
+**Reading the differences (user guidance, 2026-11-30):** live GenBank counts
+are probably too high, because `core_nt` is smaller and live queries can
+match too broadly. The user expects low counts to be similar, and counts of
+20 or more to be inflated by redundant GenBank records. Group the results by
+live count (0, 1–19 and 20+) and test this expectation. Look closely at large
+differences in the first two groups, and at species where the database count
+is higher than the live count. Don't use this expectation alone to explain
+away missing records in the 20+ group. The user also suggested that live
+queries ignore word boundaries (e.g. `coi` matching `coides`). This hasn't
+been confirmed: Entrez normally matches whole indexed words unless a
+wildcard is used. Confirmed so far: Entrez splits unquoted phrases into
+separate words and ignores `i`.
+
 Save the results to a **new** CSV in the dated work folder. List every
 species now above its original CSV count, including whether *D. simulans* is
 one of them, as expected. Explain the differences where the evidence allows,
@@ -610,7 +637,17 @@ completion of this task. By user decision, there is no separate
 Don't treat those effects as database bugs, or update baselines to hide
 them.
 
+**When making the PR (user decision, 2026-11-30):** the user accepts that
+GenBank queries change for the 11 edited loci. The test fixtures will need to
+be updated to match when the PR is made. This includes the pinned API-cache
+fixture, which lacks the new queries, and any affected snapshots, flags and
+Selenium fixtures listed above. Review the drift before updating them. Say in
+the PR description that these updates are needed. This doesn't change the
+file scope or test ownership set out in this brief.
+
 **Agent's handoff to the user:**
+- a reminder that the test fixtures need updating when the PR is made (see
+  above)
 - each approved `loci.json` diff and approval date, old and new query
   text, pushed branch and commit, and code hashes
 - title review decisions, Entrez table and phrase findings
@@ -620,12 +657,14 @@ them.
   differences and possible bugs kept separate. `records` and the taxdump
   should match the old build, so investigate any difference in them
 
-**Implementation status:** not started.
-**`loci.json` approval:** pending; no changes approved yet.
+**Implementation status:** done; see Outcomes.
+**`loci.json` approval:** approved by the user on 2026-11-30; see
+Outcomes.
 **Database unit tests:** not written or run; user-owned.
-**Title review, VM rebuild and comparisons:** not run; agent-owned.
-**Entrez check:** not run; agent-owned. Required before merging `loci.json`.
-**User review of results:** pending.
+**Title review, VM rebuild and comparisons:** done; see Outcomes.
+**Entrez check:** done, and its results were accepted on 2026-12-01. See
+Outcomes.
+**User review of results:** accepted on 2026-12-01.
 **Workflow drift review:** not run; user-owned and outside this task.
 
 ## Completion criteria
@@ -655,12 +694,13 @@ them.
 
 ## Open decisions
 
-1. **Implementation:** pending explicit user instruction. Choosing the VM
-   and git push/pull sets how the work will be done, not when it starts.
-2. **`loci.json` changes:** the exact proposed diff needs the user's
-   explicit approval before the file is edited. So does any later change.
-3. **Merging `loci.json`:** the Entrez results need the user's approval
-   first, and the user decides when to merge. The VM can use the task
+1. **Implementation:** authorized by the user on 2026-11-30.
+2. **`loci.json` changes:** the initial diff was approved on 2026-11-30.
+   Any later change needs the user's explicit approval before the edit.
+3. **Merging `loci.json`:** the user accepted the Entrez results on
+   2026-12-01 and decides when to merge. If it looks unsafe to
+   merge, this work can stay on the branch until the workflow fully
+   switches from live to curated queries (user decision, 2026-11-30). The VM can use the task
    branch, so the rebuild doesn't need a merge.
 4. **Switching databases:** needs separate approval after the comparisons.
 
@@ -682,3 +722,255 @@ check is required before merging `loci.json`, not before the rebuild.
   `cox-2`. Adding `cox2` doesn't fix that.
 - Live query defects P4-D-004 (a stray `)`) and P0-D-001 / D-20 (P0 rejects
   `atpB`, `trnL` and `AChE`) remain. Neither affects the database build.
+
+## Outcomes
+
+Done (2026-12-01). The title review is done and the revised `loci.json`
+diff is approved and committed. The rebuild and all comparisons are done.
+The 13 phrases have been moved, as approved. The user accepted
+the rebuild, comparison and Entrez results. The investigation covered
+live counts above 10 that are below 5 in the new database (this
+replaced their earlier 50% rule).
+
+**Done (2026-11-30):**
+- Added the ITS and organelle rules to
+  `database/scripts/2_build_record_locus.py`.
+- Updated `database/README.md` and Step 6 of
+  `database/phase1-offline-locus-counts.md`.
+- flake8: no new problems. W292 (no newline at end of file) was already
+  there. E303 was too, but the edit removed it.
+- Synthetic check (made-up titles; not a test suite, and no test files
+  added): ran Step 6 with DuckDB 1.3.2 on throwaway databases, with the
+  current synonyms and with the proposed ones. There were no mismatches in
+  26 titles per list, or in a 17-title batch with no locus matches. Printed
+  `unknown` totals matched the database. The matcher also builds without
+  `its` or `its1`.
+- Generated the proposed `loci.json` outside the repository: 82 to 113
+  synonyms, none shared between loci after normalisation, no duplicates of
+  existing synonyms, and all additions lowercase.
+
+**Not done:** user-owned unit tests haven't been written or run. The
+workflow drift review and fixture updates are outside this task. The
+database switch wasn't approved, and isn't needed to complete it.
+
+**Approved `loci.json` diffs:**
+- 2026-11-30: the user reviewed the uncommitted diff and approved it. It adds
+  the 31 synonyms in Implementation section 1 (82 to 113) and removes none.
+  SHA-256 of the approved file:
+  `94446074bcf7bc3f98a1007feabbcbf48dcf4b88d998d8c14d65557b703a1819`.
+  Any later change needs new approval. Merging still needs the user's
+  approval of the Entrez results.
+- 2026-11-30: after the title review, the user approved dropping 7 of
+  those synonyms (113 to 106): `cox2`, `ef1 alpha`, `ef 1 alpha`,
+  `ef1alpha`, `elongation factor 1alpha`,
+  `ribulose 1,5-bisphosphate carboxylase large subunit` and
+  `ribulose bisphosphate carboxylase large chain`. 24 new synonyms
+  remain. The table in Implementation section 1 is the original
+  proposal. SHA-256 of the revised file:
+  `47df042e65f930dbeffefb40efb298d81676547df1f222e70b7756459ac682fa`.
+- 2026-11-30: after the Entrez test, the user approved moving 13 phrases
+  from `non_ambiguous_synonyms` to `ambiguous_synonyms` (5 COI, 4 CO2,
+  2 EF1a, 1 ITS and 1 rbcL). The total stays at 106. SHA-256 of the
+  file after the move: `c5f48b73d3a8797e5277445fc6647b9ca53330e853cae4cb45bb0250c25a13f7`.
+
+**Title review (2026-11-30, commit `239344c`, 31 new synonyms):**
+- Files are on the VM in
+  `/mnt/data/blast/phase1_work/task15_build_20261130/review/`, including row
+  ranges, logs, the summary, `review_titles_decided.csv`,
+  `review_organelle_titles_decided.csv` and the scripts. File hashes are in
+  `provenance_review.txt`, one folder up. The random seed is 15. The old
+  baseline is `3690958`.
+- The sample was 250 blocks of 10,000 records. The real old and new Step 6
+  scripts ran on separate copies of it. No `present` or `unknown` rows were
+  lost. There were 10,353 new `present` pairs, all explained by a new synonym
+  or the ITS rule, including 6,396 from the ITS rule. 547 more records
+  became `unknown`.
+- Classification took 50.8 s, up from 41.7 s (+22%).
+- All 50 organelle titles were correct. 15 were single chromosomes of
+  multi-part mitochondrial genomes. All 30 ITS-rule titles were correct.
+- With unclear titles not counted as correct, 21 synonyms scored at least
+  95% and 10 scored less.
+- Weak evidence (fewer than 10 titles): `cytochrome oxidase ii`,
+  `cytochrome oxidase 1`, `cyt b`, `ef1alpha`,
+  `internal transcribed spacer region 2` and the three rbcL synonyms.
+
+**User decisions on unclear titles (2026-11-30):**
+- Bacterial `coxA` counts as correct for COI. cbb3-type doesn't.
+- "-like" titles don't count as correct.
+- Predicted plant gyrase B titles count as correct for gyrB.
+- Drop `ribulose 1,5-bisphosphate carboxylase large subunit` and
+  `ribulose bisphosphate carboxylase large chain`.
+
+**Results of those decisions:**
+- Below 95%, so proposed for dropping: `cox2` (93.3%), `ef 1 alpha` (91.7%),
+  `ef1 alpha` (86.7%), `ef1alpha` (85.7%) and `elongation factor 1alpha`
+  (93.3%). COI `cytochrome c oxidase subunit i` also falls below 95% (93.3%).
+  The user kept it as an exception (2026-11-30). It's the main wording
+  this task set out to recognise, and it's the only synonym that finds
+  642 of the 2,294 new COI matches in the sample. 17 of its 727 matches are
+  cbb3-type or "-like" (11 and 6); the rest weren't all reviewed.
+- The user kept `gyrase subunit b` (2026-11-30) after this correction:
+  the agent's question wrongly said `gyrase subunit b`
+  would score 96.7% without "-like" titles. One of the five accepted plant
+  titles also says "-like". The score is 96.7% if that title counts, or
+  93.3% if it doesn't.
+- The user approved the revised diff (see above).
+
+**Repeat comparison and trial (2026-11-30, commit `ddc8f10`, 24 new
+synonyms):**
+- Results are on the VM in `review2/` and `trial/`, in the same work folder.
+  File hashes are in `provenance_build.txt`.
+- On the same sample, no `present` or `unknown` rows were lost and no new
+  match was unexplained. There were 10,169 new `present` pairs. That's 184
+  fewer than before, matching the 75 CO2, 97 EF1a and 12 rbcL pairs measured
+  for the dropped synonyms. Each remaining synonym had the same number of
+  new matches as before, so the title decisions still apply.
+- The 200,000-row trial ran Step 6 and then Step 7 with `--check-only`. Both
+  passed, with 42,747 `present` and 168,578 `unknown` rows.
+
+**Entrez check:** first run done, and its results don't support merging
+`loci.json` as it is. It used `database/scripts/check_entrez_synonyms.py`
+(`ddf7183`). The user agreed on
+2026-11-30 to send the contact address in `NCBI_USER_EMAIL` (`.env.azure`),
+after learning that NCBI requires one. This replaces the earlier plan below
+to send no address. No API key is sent. The address isn't saved in the
+results. The test request showed that Entrez ignores `i` in unquoted
+phrases: `cytochrome oxidase i` becomes `cytochrome oxidase`.
+
+Earlier plan: the local environment sets both `USER_EMAIL`
+and `NCBI_API_KEY`. The user agreed on 2026-11-30 to run the check with both turned off. If
+NCBI needs contact details, stop and ask the user.
+
+**Entrez results (2026-11-30, 06:52–06:58 UTC for the taxon counts):**
+- Results are on the VM in
+  `/mnt/data/blast/phase1_work/task15_build_20261130/entrez/`:
+  `taxon_counts.csv` (11 loci and 11 taxa, with query times),
+  `synonym_checks.csv` (counts and `QueryTranslation`) and
+  `added_titles.csv`. There were no retries.
+- Entrez splits unquoted phrases into separate words or shorter phrases, and
+  searches for them anywhere in all fields. It also ignores `i`. For example,
+  `cytochrome c oxidase subunit 2` becomes `cytochrome c oxidase` AND
+  `subunit` AND `2`.
+- **Too broad, from the sampled titles:**
+  - All 5 new non-ambiguous COI phrases. Sampled additions include COX3,
+    other oxidase subunits and assembly proteins.
+  - All 4 new non-ambiguous CO2 phrases. The two `cytochrome c oxidase`
+    phrases add COI records, other subunits or whole chromosomes. The two
+    `cytochrome oxidase` phrases add real CO2 records, but also bacterial
+    scaffolds.
+  - EF1a `elongation factor 1a` and `elongation factor alpha 1` add some
+    real EF1a records, but also whole chromosomes. EF1a rose from 0 to 168
+    for *P. syringae*, 31 for *X. fastidiosa* and 24 for *L. pneumophila*.
+  - rbcL `ribulose bisphosphate carboxylase large subunit`: whole nuclear
+    chromosomes.
+  - ITS `internal transcribed spacers`: adds COI and rRNA records without
+    ITS in their titles (1,061 across GenBank, none in the 11 taxa).
+- **COI and CO2 counts rose for all 11 taxa.** For example, *D. simulans*
+  COI rose from 144 to 477, and *A. aegypti* CO2 from 257 to 500. These
+  increases include both wanted and unwanted records.
+- **No problems in the sampled titles:** `alt a 1`, `coxi`, `coxii`,
+  `cyt b`, `tef1 alpha` and RPB2
+  `rna polymerase ii second largest subunit`. `its 1` and `its 2` add about
+  110 records each. These include some large-subunit rRNA clones named
+  `ITS_1` or `ITS_2`. `alt a 1` raises *A. alternata* Alt-a1 from 956 to
+  2,604.
+- **Added no records:** `gyrase subunit b` and the two
+  `internal transcribed spacer region` phrases.
+- The user approved up to 120 more requests to test the 13 phrases that
+  are too broad in `ambiguous_synonyms` form, without editing
+  `loci.json`. Title
+  matches, and so the `record_locus` and `taxid_locus` counts, don't change
+  if a phrase is moved. They do change if it's dropped. A move does change
+  its `ambiguity_class` in the database's `loci` table.
+
+**Entrez test of the moved phrases (2026-11-30):**
+- A test copy of `loci.json` moved the 13 phrases to `ambiguous_synonyms`.
+  The test used `check_entrez_synonyms.py` (`f4b06f8`) with a limit of 120
+  requests. There were no retries. Results and the test copy are on the VM in
+  `entrez_moved/`, in the same work folder. Only new taxon counts were
+  requested; the old ones are from the first run, earlier that day.
+- With `[Title]` and `[GENE]`, Entrez kept each phrase together and didn't
+  ignore `i`. Six phrases weren't found in `[GENE]`, so Entrez searched only
+  `[Title]` for those. This doesn't affect the `[Title]` search.
+- The phrases added far fewer records across GenBank. For example,
+  `cytochrome c oxidase subunit 2` went from 304,467 to 11,963,
+  `cytochrome c oxidase subunit i` from 258,924 to 48,280, and
+  `elongation factor alpha 1` from 94,906 to 1,266.
+- EF1a went back to 0 for all three bacteria. COI and CO2 went back to their
+  old counts for those bacteria. rbcL went back to its old counts for all 11
+  taxa. *D. simulans* was 144 (old), 477 (current) and 255 (moved) for COI,
+  and 19, 261 and 106 for CO2. *A. aegypti* CO2 was 257, 500 and 296.
+- Up to 20 added titles were sampled for each search. Most name the right
+  locus. Wrong or unclear ones include an *S. pombe* gene for a COI
+  translational activator, cDNA records described as "similar to" the locus
+  (most of the `cytochrome oxidase 1` sample and about half of the
+  `internal transcribed spacers` sample), and bacterial COI and rbcL. These
+  samples are small and don't give an error rate.
+- The old query's `cytochrome oxidase subunit 1` phrase is still searched as
+  separate words in all fields. This task doesn't change it.
+- The user approved moving all 13 phrases, and `loci.json` has been
+  updated. They haven't approved merging it or accepted the Entrez
+  results.
+
+**Rebuild and comparisons (2026-11-30):**
+- The full rebuild used `ddc8f10` and succeeded. All checks in
+  `compare_databases.py` (`10cedd0`) passed. Full results, including the
+  hashes and totals, are in `database/observations.md`.
+- The rebuilt database is
+  `/mnt/data/blast/phase1_work/task15_build_20261130/core_nt_task15.duckdb`.
+  `~/analysis/core_nt_task15.duckdb` links to it. The old database's size and
+  modification time haven't changed. `core_nt.duckdb` still points to it at
+  `/mnt/data/blast/phase1_work/full_build_20261124/core_nt_step7_full_20261126.duckdb`.
+- Build logs are in the work folder. Comparison logs and CSVs, including
+  `species_100_comparison.csv` and `species_full_comparison.csv`, are in its
+  `compare/` folder.
+- The renamed-genus rules weren't written down. The `names.dmp` lookup in
+  `compare_species_counts.py` (`5fae883`) reproduced all 100 earlier counts.
+- 50 species are newly above the live count. 639 of their 646 new matches
+  name COI; the other 7 are "-like" or "similar to" titles. Some large
+  shortfalls are still unexplained.
+- The user chose not to switch databases for now (2026-11-30). If they
+  approve it later, these commands switch
+  `core_nt.duckdb` to the new database, and back again. Before switching,
+  check that `core_nt.duckdb` still points to the old database:
+
+  ```bash
+  W=/mnt/data/blast/phase1_work
+  OLD="$W/full_build_20261124/core_nt_step7_full_20261126.duckdb"
+  NEW="$W/task15_build_20261130/core_nt_task15.duckdb"
+  # Switch
+  ln -sfnT "$NEW" "$HOME/analysis/core_nt.duckdb"
+  # Undo
+  ln -sfnT "$OLD" "$HOME/analysis/core_nt.duckdb"
+  ```
+
+**Large drops (2026-11-30):**
+- 16 species have live counts above 10 and fewer than 5 in the new database:
+  12 for COI, 1 for matK and 3 with no locus. Their counts are the same in
+  the old database. Details are in `database/observations.md`.
+- The first list also had 107 no-locus species by mistake, because of a
+  lookup bug in `compare_species_counts.py`. It's fixed in `fddfce0`. All 100
+  earlier counts still match, and no COI or matK result changed. Earlier
+  no-locus results were wrong for 205 of the 290 species and have been
+  replaced.
+- The user approved up to 35 more Entrez requests to find the cause. All
+  35 were used, with no retries. All 16 live counts still matched the
+  benchmark. Results are on the VM in `drops/`, in the work folder.
+- All 232 live COI and matK records are accounted for: 153 are newer
+  than `core_nt`, 31 are `UNVERIFIED` (the database has no such
+  records), 24 are `present` and 24 are `unknown` genomes. None are
+  `absent`, so the matcher didn't miss any.
+- WGS records account for almost all of the *Xanthomonas* gap.
+  *X. hawaiiensis* still differs by one record.
+
+**Completion (2026-12-01):**
+- The user accepted the rebuild and comparison results, and the Entrez
+  results. They chose to keep this work on the branch until the workflow
+  switches to curated queries, and asked for a draft PR with a deployment
+  plan. Nothing has been merged, and `core_nt.duckdb` hasn't been switched.
+- Follow-ups added to `tasks/todo.md`: the switch to curated queries, the
+  remaining gaps between live and database counts, and a review of the `cox`
+  and `cmda` synonyms. This brief said the `cox` and `cmda` questions were
+  already there, but they weren't.
+- The test fixtures still need updating before merging. See the deployment
+  plan in the PR.

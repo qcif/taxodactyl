@@ -271,8 +271,10 @@ SELECT MIN(length), MAX(length) FROM records;
 
 The 31 loci and their synonyms are supplied in
 [scripts/config/loci.json](../scripts/config/loci.json). Load them into the
-`loci` table; do not invent or edit them. Assign `locus_id` in a fixed order
-(alphabetical by name is fine) and **write the mapping down** — it is permanent.
+`loci` table. Synonym changes must be reviewed before they are made: once
+merged, they also change the live workflow's GenBank queries and the locus
+names it accepts. Assign `locus_id` in a fixed order (alphabetical by name is
+fine) and **write the mapping down** — it is permanent.
 
 Each locus has two classes of synonym:
 
@@ -299,17 +301,27 @@ almost never name individual loci, but they contain many of them. Calling them
 Write a conservative title pattern to identify these, and mark them `unknown`
 for every locus, with `evidence_source = 'title'`. Phase 2 resolves them.
 
+Some organelle genome titles don't say "complete genome", for example
+`mitochondrion, complete sequence` or `chloroplast, partial genome`. Mark these
+`unknown` for every locus too, but **only if the title names no locus**. Require
+a comma after the organelle name (or its optional `DNA` suffix), which excludes
+D-loop titles. Don't match `complete sequence` alone, or chromosomes, plasmids
+or kinetoplasts: "chromosome … complete sequence" is often a BAC clone.
+
 Report how many records this catches and eyeball a sample of the titles by hand.
 
 ### 6c. Run the matching pass
 
-For every record, for every locus:
+For every record, for every locus, use the first condition that applies:
 
 | condition | status |
 |---|---|
-| the title looks like a complete genome | `unknown` |
-| a synonym of this locus appears in the title | `present` |
+| the title matches the complete-genome pattern | `unknown` |
+| a synonym of this locus appears in the title, or this locus is ITS and an ITS1 or ITS2 synonym appears | `present` |
+| the title names no locus and matches the organelle pattern | `unknown` |
 | otherwise | `absent` |
+
+The ITS rule applies only to the database build. Live ITS queries don't use it.
 
 Practical notes:
 

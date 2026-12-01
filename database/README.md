@@ -13,6 +13,31 @@ If an `(accession, locus_id)` pair has no row in `record_locus`, it represents
 
 This avoids storing the full records × 31 loci cross product.
 
+## Step 6: title-based locus matching
+
+`database/scripts/2_build_record_locus.py` matches record titles against both
+synonym lists in `scripts/config/loci.json` (`ambiguous_synonyms` and
+`non_ambiguous_synonyms`). Matching ignores case and treats spaces and hyphens
+alike. The live workflow also uses `loci.json`, so synonym changes affect its
+GenBank queries too.
+
+Each title is classified by the first rule that applies:
+
+1. **Complete genome:** a title matching the complete-genome pattern is
+   `unknown` for every locus.
+2. **Locus match:** each locus named in the title is `present`. An ITS1 or
+   ITS2 match also counts as ITS. This ITS rule applies only to the database
+   build, not to live queries.
+3. **Organelle genome:** a title that names no locus is `unknown` for every
+   locus if it ends with wording such as `mitochondrion, complete sequence` or
+   `chloroplast, partial genome`. This covers mitochondria, chloroplasts,
+   plastids and apicoplasts. A comma must follow the organelle name (or its
+   optional `DNA` suffix), which excludes D-loop titles. Chromosomes, plasmids
+   and kinetoplasts aren't included.
+4. **Absent:** no row is stored.
+
+When rule 2 applies, loci that the title doesn't name are absent.
+
 ## Step 7: TaxID-level locus counts
 
 `database/scripts/3_build_taxid_locus.py` builds the `taxid_locus` and
