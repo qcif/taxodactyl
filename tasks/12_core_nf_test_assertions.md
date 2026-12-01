@@ -45,6 +45,20 @@ review page and CI summary that "rule failed" vs "possible drift" is only a
 suggestion based on the kind of check. Phase 10 supersedes the related-species
 membership in 5.2 and the badge wording in 5.5.
 
+**Revision 2026-11-26 (Phase 12):** delete from core every stored value the
+HTML report shows; leave them to Selenium for every sample, but do not add
+Selenium checks yet. Keep all rule checks. Core keeps only hit sequence
+fingerprints and map filenames as stored values. Delete Selenium ownership
+(`coverage-ownership.tsv`, ownership code). Phase 12 supersedes the ownership
+rules of Phases 1, 5.2, 6.2 and 8 and the related completion criteria.
+
+**Revision 2026-11-30 (Phase 17, PR #368 review):** (1) confirm and test that a
+Selenium failure fails the core CI job; (2) bring the `bin/collect_artifacts.py`
+module docstring up to date; (3) make `.github/workflows/nf-test.yml` the
+assertion workflow (replacing it with `nf-test-core-assertions.yml`, which is
+deleted) and remove the core snapshot test. Phase 17 supersedes the parallel
+running of Phase 7.
+
 ## Overview
 
 Core currently compares four whole output channels to a snapshot, including
@@ -435,7 +449,9 @@ in this phase still apply unchanged.
 - Review `.github/workflows/mock-nf-test.yml`: its frozen artifact predates the
   new XML and may only support legacy post-processing. Explicitly report missing
   new evidence; do not claim it validates assertions or manufacture passing XML.
-- Keep self-hosted retention under `/var/runner/<timestamp>/` and existing
+- Keep self-hosted retention under `/var/runner/<timestamp>/` (renamed to
+  `/var/runner/assertions-<run_number>-<run_attempt>/` on 2026-11-25, Phase 11, then
+  `/var/runner/assertions-<run_id>-<run_attempt>/` on 2026-11-27, Phase 13) and existing
   Selenium artifacts working. Provide a copyable targeted rerun command using
   supported nf-test selection and current config. Verify any cache/reexecution
   option against 0.9.5 before documenting it; do not promise assertion-only replay.
@@ -562,6 +578,8 @@ interaction pattern: `test/selenium/` in the same checkout. Do not modify it.
   used (or `null`); a write is refused only when *that* file changed since the
   evaluation. Contract/ownership digest checks and every other Phase 3 rule
   (no invariant failures, no incomplete or errored evidence) remain.
+  **Narrowed 2026-11-27, Phase 14:** an invariant failure blocks only values in
+  its own component of that sample; a run-level (`_run`) failure blocks all.
 
 #### 5.5 Review page (`render`) redesign
 
@@ -744,7 +762,7 @@ contents.
   not checked, as with Selenium's `review.html`. Its evidence links only work
   inside the bundle.
 - **Lossless retention:** keep `cp -a` to `/var/runner/<timestamp>/` and also
-  write `/var/runner/<timestamp>/nf-test-run.tar.gz` with `tar`, which keeps
+  write `/var/runner/<timestamp>/nf-test-run.tar.gz` (directory renamed in Phase 11) with `tar`, which keeps
   symlinks and case. Document using that tarball when copying a run elsewhere.
 - **Retire legacy gates (approved 2026-11-23):** remove the "Test flags"
   step and `--flags_results` from "Copy error workdirs", and delete
@@ -1197,18 +1215,20 @@ checks honestly. Automated passes do not complete manual acceptance.
 - No separate core flag-comparison gate remains after the combined coverage map
   is verified. Required 5.1/5.2/5.3 records, values and associated D counts are
   checked by unchanged Selenium or core, not both. Only core-owned expectations
-  are ingested/promoted by core testkit.
+  are ingested/promoted by core testkit. (Superseded by Phase 12: 5.x records and
+  validity in core, values left to Selenium.)
 - Automated validation results and user manual acceptance are recorded separately;
   all required user review is complete before marking the task complete.
 - Documentation describes exact commands, paths, provenance and approved updates.
 - Core expectations are one YAML file per sample under `test/core/expected/`;
   adding a sample needs only a `metadata.csv` row, a run and a reviewed
   `ingest`; orphan/duplicate files fail clearly; no sample ID in Groovy.
-- No `db_coverage.json` record count (target, related or country) is a core
-  expectation, nor are related-species names (any role); in-country species-name
-  membership and section state are.
+- (Phase 12) Core stores and compares only hit sequence fingerprints and map
+  filenames; no value the HTML report shows is a core expectation. Every rule
+  check stays, and flag values are checked for validity in every sample. No
+  Selenium ownership index or ownership logic remains.
 - The review page and CI summary label problems "rule failed" / "possible drift"
-  and say the label is a suggestion, not a diagnosis. Hit sequences are checked by accession list and fingerprint.
+  and say the label is a suggestion, not a diagnosis.
 - The review page opens with a verdict and a needs-attention table, shows a
   sample × component matrix, and lists no individual passing checks; the page
   for the accepted run is under 1 MB and the user agrees it is usable.
@@ -1237,6 +1257,172 @@ User requests (2026-11-25):
      when there are problems;
    - drift next step: "promote only if expected, otherwise treat it as a
      regression"; the shared `rule_fail` text in `schema.yaml` says "likely cause".
+
+### Phase 11 — Revision 2026-11-25: name retained runs by run number
+
+User request (2026-11-25): in `.github/workflows/nf-test-core-assertions.yml`,
+step "Save run files on self-hosted runner", name the retained directory
+`dir_name="${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}"` instead of
+`timestamp=$(date "+%F_%H%M%S")`, following `.github/workflows/nf-test.yml` on
+`main` (commit `f7fbfd8`). `cp -a`, `reports.zip`, `nf-test-run.tar.gz` and the
+printed `scp` hint all use the new directory. Update `test/core/README.md` and
+`spec/tests.md` (TST-029).
+
+`GITHUB_RUN_NUMBER` is counted per workflow, so run *N* of `nf-test.yml` and
+run *N* of `nf-test-core-assertions.yml` would share `/var/runner/N-1/` and
+`cp -a` would mix them. **Decision (user, 2026-11-26):** prefix the directory:
+`dir_name="assertions-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}"`.
+
+### Phase 12 — Revision 2026-11-26: delete report-visible values from core
+
+User decision (2026-11-26), after a review proposing to move every stored value
+the HTML report shows to Selenium: **delete those assertions from core now; do
+not add Selenium tests yet.**
+
+Reasons (from the review): core's checks depended on Selenium fixture contents
+(`coverage-ownership.tsv`, per-sample `owned()`), so blanking a fixture value
+silently moved or dropped a check; a drifted flag was promoted in Selenium for
+some samples and in core for others. Splitting by kind needs no ownership index.
+
+**Delete (stored values the report shows):**
+
+| Core value | Shown in report as |
+|---|---|
+| `blast_hits/accessions` | Hits modal (fingerprints, keyed by accession, still catch a changed list) |
+| `candidates/flag_1`, `flag_2`, `flag_7` | Flag badges |
+| `phylogeny/selected_sequences` | Tree leaf labels |
+| `source_diversity/source_accessions`, `flag_4` | Publication modal, button colour |
+| `database_coverage/candidate_taxa`, `toi_taxa`, `pmi_taxa`, `target_state`, `related_state`, `country_species`, `country_state`, `target_record_count` (placeholder) | Coverage tables, messages and charts |
+| `coverage_flags/flag_5_1`, `flag_5_2`, `flag_5_3` | Coverage tables and modals |
+
+**Keep:** `blast_hits/sequence_fingerprints` and `maps/filenames` (not shown in
+the report); every rule check. `C.flag.1/2/7` and `F.5.x.records` check value
+validity for every sample, with no Selenium exception. `C.pmi` unchanged.
+
+**Remove ownership:** `test/core/coverage-ownership.tsv`; `owned()`, fixture
+loading, `ownershipDigest`, `owner`/`delegated`/`not_checked`/`stored: false`
+in `CoreAssertions.groovy`; `ownership_digest`, the ownership freshness check
+and hidden statuses in `testkit.py`; `flag`, `state` and `count` value types.
+Strip the deleted entries from `test/core/expected/*.yaml`.
+
+**Coverage gap (accepted for now):** until Selenium compares these values for
+every sample, some are compared by neither suite (spec TST-G-011). Follow-up
+work for Selenium, not started: fill fixtures for all 20 samples (flags 1/2/7,
+5.1/5.2); exact-list comparisons for coverage taxa and hit accessions; extractors
+for flag 5.3 (`flag_text3`), flag 4 and source accessions in the publication
+modal, every in-country bar, coverage-state messages and tree `leafNames`;
+confirm that a Selenium pytest failure fails the CI job (`set +e` step).
+
+### Phase 13 — Revision 2026-11-27: name retained runs by run ID
+
+User request (2026-11-27): in `.github/workflows/nf-test-core-assertions.yml`,
+step "Save run files on self-hosted runner", use `GITHUB_RUN_ID` instead of
+`GITHUB_RUN_NUMBER`:
+`dir_name="assertions-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"`. Review spec,
+docs and skills.
+
+`GITHUB_RUN_ID` is unique across all workflows in the repository, so the
+directory can no longer collide with `nf-test.yml`'s
+`<run_number>-<run_attempt>` directories even without the prefix. The
+`assertions-` prefix is kept so the directory shows which workflow wrote it.
+Update `test/core/README.md` and `spec/tests.md` (TST-029, provenance).
+
+### Phase 14 — Revision 2026-11-27: rule failures block only their component
+
+User request (2026-11-27): `promote barcode_83_P59_Potyviridae_cluster_0_RC205
+--assertion maps/filenames` was refused with "Invariant failures ... (C.pmi)".
+"C.pmi is not promotable but maps should be." Review spec and docs.
+
+- `test/core/testkit.py update`: a failed rule check in a sample blocks only
+  promotable values in the same component (`candidates` for `C.pmi`); a `_run`
+  failure still blocks every value. Blocked values are skipped and named
+  (`<value ids> (<check id>)`); an explicit target errors only when nothing
+  promotable is left, and `--all` skips fully blocked samples as before.
+  Blockers are still checked before per-sample freshness. Invariant failures
+  themselves stay non-promotable and visible.
+- Docs: `spec/tests.md` TST-027, `docs/nf-tests.md`, `test/core/README.md`.
+- C.pmi on that sample is P3-D-008 (`_write_pmi_match` in
+  `scripts/p3_assign_taxonomy.py` writes header and row without a newline);
+  still a separate fix (`tasks/todo.md`).
+
+### Phase 15 — Revision 2026-11-27: simplify, comment, plain-language README
+
+User request (2026-11-27): in `test/core`, simplify `CoreAssertions.groovy` and
+`testkit.py` where possible, add comments explaining which part is for what,
+rewrite `test/core/README.md` so a lay person can read it, review docs and spec.
+
+- No behaviour change: every check, message, status and refusal stays the same;
+  the 23 Groovy scenarios and the Python tests must pass unchanged.
+- Any edit to `CoreAssertions.groovy` (comments included) changes
+  `contract_sha256`, so evidence written before it is refused by
+  `ingest`/`promote` as "Stale assertion code" until a new core run.
+- README: lead with what the test is for, the two kinds of check, everyday tasks
+  (run, read the page, promote, ingest, what each refusal means), then what is
+  checked, known problems, CI, developer notes, and history/provenance last.
+
+### Merge with main after #369 (API-cache fixture) — noted 2026-11-27
+
+Main gained task 14 (`376ab43`, versioned API-cache fixture). The task branch
+(`nf-test-sh-runner` worktree) does not contain it yet. Before merging:
+
+1. **Requirement IDs collide.** On main, `TST-025` is "Updating the core
+   API-cache fixture", and `TST-034` is the `test/coverage` scenario (restored
+   2026-11-27; it was `TST-025` on `sync-skills-spec-docs`). This task's
+   `TST-025`–`TST-029` need new IDs, proposed `TST-035`–`TST-039`. Update
+   `spec/tests.md`, `docs/nf-tests.md`, `test/core/README.md`, this brief and
+   `TST-G-011` references.
+2. **PR trigger.** Main's `build-pr.yml` calls `nf-test.yml` on pull requests
+   (TST-024); this branch calls `nf-test-core-assertions.yml` instead. Decide
+   whether pull requests run one core test or both. **User decision needed.**
+3. **API cache in the assertion workflow.** `nf-test-core-assertions.yml`
+   "mirrors TST-024's workflow" but has none of the fixture steps (download and
+   hash check, `use_cache` input, `api_cache: cached|live` in `run_info.txt`,
+   the cache-miss warning, the saved `api_cache/`). Port them, or TST-029 is no
+   longer true and core runs against live APIs. Stored values (hit fingerprints,
+   map filenames) were baselined from a live run; check them against a cached
+   run before relying on them.
+4. **`test/core/README.md`.** Main added the `api-cache:` header line and the
+   sections "API-cache fixture in CI" and "Refreshing the API-cache fixture";
+   this branch rewrote the README (Phase 15). Merge by keeping main's sections
+   (TST-025 requires the `api-cache:` line to change with the workflow) and
+   linking them from "Setting up". `docs/nf-tests.md` links
+   `#refreshing-the-api-cache-fixture`, so keep that heading.
+5. `docs/nf-tests.md` and `spec/tests.md` (TST-024 text, row 12 summary) also
+   conflict; take main's wording and add this task's sections on top.
+
+**Status after the rebase onto main (2026-11-27).** The branch was rebased onto
+`628f31c` (with #369). The conflicted files were then tidied up from main's
+wording plus this task's text, and checked against `origin/main` `175848e`
+(with #374), which the branch does not contain yet:
+
+1. **Done.** Task 12's IDs are now `TST-035`–`TST-039` (025→035, 026→036,
+   027→037, 028→038, 029→039) in `spec/tests.md` (incl. `TST-G-011`,
+   §5.3, provenance) and in the comments of `nf-test-core-assertions.yml`.
+   `docs/nf-tests.md` and `test/core/README.md` cite no IDs. Earlier sections
+   of this brief keep the old numbers as history.
+2. **Still open (user decision).** `build-pr.yml` calls
+   `nf-test-core-assertions.yml` on pull requests. `spec/tests.md` (intro,
+   surface table, TST-024, TST-D-002) and the README say so as a
+   comparison-period choice.
+3. **Still open.** The assertion workflow has no API-cache steps. TST-039, the
+   surface table, TST-G-005, the README ("Two core tests", "API-cache
+   fixture") and `docs/nf-tests.md` ("API response cache") now say that it
+   queries the live APIs. The README's refresh step 8 says to re-baseline
+   `test/core/expected/` only once the fixture is ported.
+4. **Done.** README = the Phase 15/16 text, plus the `api-cache:` line, the
+   fixture download step and `CACHE_TIMEOUT_HOURS` under "Setting up", and
+   main's two sections under a new "API-cache fixture" heading, unchanged apart
+   from step 8. The pre-Phase-15 "Task 12 assertion migration" text, which the
+   merge had brought back, is removed (its facts are in "History and
+   provenance" and "What the test checks"). `nf-test.yml` folders are
+   `<run_id>-<attempt>`.
+5. **Done.** `spec/tests.md` is built on `origin/main`'s text (TST-014, TST-034,
+   TST-D-002, the 19-module list, coverage-mode rows), so rebasing onto
+   `origin/main` again should only need "keep ours" there. Duplicate rows
+   (surface table, TST-010–013, three TST-024s, TST-G-005–009, §3, §5.1 `core`
+   row, §5.3) and a stray paragraph from the brief were removed. In
+   `docs/nf-tests.md`, the merge had changed the flag scripts' location back
+   from `bin` to `test`; this is now `bin` again.
 
 ## Open decisions and risks
 
@@ -1635,3 +1821,188 @@ Implemented in the task worktree. **Not committed.**
 - **Validation:** 27 Groovy contract scenarios passed; 43 Python tests passed;
   all expected YAML files still load. **Not run:** the full core nf-test or
   GitHub Actions.
+
+### Phase 11 implementation — 2026-11-25
+
+Implemented in the task worktree. **Not committed.**
+
+- `.github/workflows/nf-test-core-assertions.yml`: retained directory is
+  `/var/runner/assertions-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}/`, like
+  `nf-test.yml` on `main` but prefixed so the two workflows never collide. The branch's own `nf-test.yml` still uses a
+  timestamp until it is merged with `main`.
+- Docs: `test/core/README.md` (CI list, bundle note), `spec/tests.md` (TST-029,
+  provenance).
+- **Not run:** GitHub Actions. `.agents/skills/investigate-runner` and
+  `selenium-report` still describe `/var/runner/<timestamp>/`.
+
+### Phase 12 implementation — 2026-11-26
+
+Implemented in the task worktree. **Not committed.**
+
+- `test/core/CoreAssertions.groovy`: deleted the report-visible `data()` values
+  and all ownership code (`owned()`, fixture loading, `ownershipDigest`, `owner`,
+  `delegated`/`not_checked`/`stored`). `C.flag.1/2/7` always run; 5.x values are
+  always validated. `flag`/`state` value types removed.
+- `test/core/schema.yaml`: only `blast_hits.sequence_fingerprints` and
+  `maps.filenames` remain as assertions; groups removed; descriptions and rule
+  explanations say values are left to Selenium.
+- `test/core/expected/*.yaml`: 419 stored entries → 40 (fingerprints and map
+  filenames per sample); provenance unchanged.
+- `test/core/coverage-ownership.tsv` deleted.
+- `test/core/testkit.py`: removed `ownership_digest`, the ownership staleness
+  check, `owner` requirement, hidden statuses and `flag`/`state` types; "What
+  this test checks" intro reworded.
+- Tests: contract scenarios rewritten for ownership removal (27 → 23: changed
+  flag/coverage values not compared; invalid flags fail in every sample whatever
+  the Selenium fixture; a stored value core no longer compares fails as unknown).
+  Python fixtures switched from `flag_5_1` to `sequence_fingerprints`; the
+  Selenium-owned rendering test removed (43 → 42).
+- Docs: `test/core/README.md` ("What core compares" replaces "Coverage
+  ownership"), `docs/nf-tests.md`, `spec/tests.md` (TST-026, TST-028, TST-G-011,
+  provenance); workflow comment in `nf-test-core-assertions.yml`.
+- Group support (`groups` in schema, grouped YAML entries) is kept in the code
+  but unused.
+- **Validation:** 23 Groovy contract scenarios passed; 42 Python tests passed.
+  **Not run:** the full core nf-test or GitHub Actions; the real expected files
+  have not been re-evaluated against a run.
+
+### Phase 13 implementation — 2026-11-27
+
+Implemented in the task worktree. **Not committed.**
+
+- `.github/workflows/nf-test-core-assertions.yml`: retained directory is
+  `/var/runner/assertions-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}/`; comment
+  explains the run ID is unique across workflows and the prefix names the
+  workflow. `cp -a`, `reports.zip`, `nf-test-run.tar.gz` and the `scp` hint use
+  `$dir_name` and needed no change.
+- Docs: `test/core/README.md` (CI list with example
+  `assertions-12345678901-1`, bundle note), `spec/tests.md` (TST-029,
+  provenance). `docs/` has no reference to the directory name.
+- Skills: `.agents/skills/investigate-runner` and `selenium-report` (and their
+  `.claude/skills` copies) still describe `/var/runner/<timestamp>/`; not
+  changed by this phase (already stale since Phase 11).
+- **Not run:** GitHub Actions.
+
+### Phase 14 implementation — 2026-11-27
+
+Implemented in the task worktree. **Not committed.**
+
+- `test/core/testkit.py`: new `_blockers_for(blockers, row)`; `update` builds
+  the selected values first, drops those blocked by their own component or a
+  `_run` failure, prints `Skipping: Invariant failures for <sid> cannot supply
+  an accepted baseline for <ids> (<check>)`, and raises only if an explicit
+  target has nothing left.
+- Tests (`scripts/tests/test_nf_test_ingest.py`):
+  `test_rule_failure_blocks_only_its_sample_and_component` (C.pmi does not block
+  maps; M.files does; `_run` blocks all) and
+  `test_rule_failure_skips_only_its_component_within_a_sample` (M.files skips
+  maps, blast fingerprints still written).
+- Docs: `spec/tests.md` TST-027, `docs/nf-tests.md`, `test/core/README.md`
+  (blocking rule, test count 43).
+- **Validation:** 43 Python tests passed (`test_nf_test_*.py`). Dry run of the
+  user's command offered only `maps/filenames` (+`map_Potyvirus_batataplumei.png`).
+  **Not run:** Groovy contract scenarios (no Groovy change), full core nf-test,
+  GitHub Actions.
+
+### Phase 15 implementation — 2026-11-27
+
+Implemented in the task worktree. **Not committed.**
+
+- `CoreAssertions.groovy`: class overview (call sequence, rule checks vs stored
+  values, sections), comments on every field and helper, a comment per
+  per-sample check, section headers (expectation files, run checks, per-sample
+  checks). Simplified: one `NUCLEOTIDES` pattern (was repeated 3×); removed the
+  unused `brief()`; `shortName in ['H','C','S','D','F','M']` → `shortName != 'T'`.
+- `testkit.py`: module docstring explains nf-test → Groovy → evidence JSON →
+  render/ingest/promote; section comments; docstrings on helpers. `update()`
+  split into `_check_trustworthy`, `_select`, `_review` and `_write`; the two
+  blocker helpers merged into `_blocking_checks(rows, sample, row)`; duplicate
+  `check_title()` removed (uses `check_info()`); `_preview()` replaces repeated
+  list truncation in `describe_change()`. CLI exit codes documented.
+- `test/core/README.md` rewritten for lay readers (order as in the revision),
+  with a table of refusal messages and what to do. Facts kept, including
+  history and provenance (moved to the end).
+- `docs/nf-tests.md`: README anchor updated
+  (`#run-the-test-and-open-the-review-page`); pointer mentions refusals and that
+  editing the Groovy or schema needs a new run. `spec/tests.md` TST-027: the
+  evidence records digests of the Groovy, schema and sample files; any change,
+  comments included, needs a new evaluation.
+- **Validation:** 23 Groovy contract scenarios passed (nf-test 0.9.5 jar);
+  43 Python tests passed (`test_nf_test_*.py`).
+  **Not run:** the full core nf-test or GitHub Actions. Evidence written before
+  this change (e.g. the 2026-11-27 run's `nf-test-assertions.json`) is now
+  stale for ingest/promote; render still works.
+
+### Phase 17 implementation — 2026-11-30 (PR #368 review)
+
+Each point is committed separately on `task-12-core-nf-test-assertions`.
+
+**17.1 Selenium failure fails the job.** Review comment: the pytest step runs
+with `if: always()` and `set +e`; check that its exit status reaches the job.
+Finding: it does. The step saves `pytest_status=$?` straight after pytest,
+renders `review.html`, copies it, and ends with `exit "$pytest_status"`; with
+no reports it exits 1. Neither the step nor the job sets `continue-on-error`,
+so the failed step fails the job and, through `build-pr.yml`, the PR check.
+No behaviour change was needed.
+- New `scripts/tests/test_nf_test_workflow.py`: extracts the step's `run:`
+  script from the workflow(s) and runs it under `bash -e` (GitHub's default
+  shell) with stub `python`/`pip`/`pytest`/`testkit.py`. Checks pytest 0 → 0,
+  pytest 1 → 1, pytest 1 with a failing render → 1, no reports → non-zero, and
+  that the step has `if: always()` and no `continue-on-error` (step or job).
+  Mutation check: replacing `exit "$pytest_status"` with `exit 0` makes it fail.
+- Workflow comment on the step (both workflows) pointing to TST-040.
+- `spec/tests.md`: new TST-040; §2.1 unit-test list names the task 12 modules
+  (19 → 24). `docs/automated_testing.md` §3 "Conditions for failure" explains
+  the gate.
+- **Validation:** 45 Python tests passed (`test_nf_test_*.py`, 2 of them new).
+  **Not run:** GitHub Actions.
+
+
+**17.2 `bin/collect_artifacts.py` docstring.** Review comment: update the
+module docstring with the changes, or remove it. Kept and updated (it is the
+script's only usage text): lists `nf-test-assertions.json` (`--assertions`)
+as a source alongside `trace.csv`, `flags_results.txt` and
+`nf-test_errors_summary.csv`, says which workflow or script writes each, and
+adds `--assertions` to Usage/Arguments (typo "Path the the" fixed). The
+one-line `get_assertion_errors` docstring is expanded to the Args/Returns
+style of the other readers, and `--assertions` gets the same multi-line
+`add_argument` form and help text as the other options. No behaviour change.
+- **Validation:** `test_nf_test_artifacts` passed; `--help` checked.
+
+**17.3 `nf-test.yml` runs the assertion test; snapshot removed.** User request:
+replace the original `nf-test.yml` with `nf-test-core-assertions.yml` and remove
+the snapshot. Done by starting from main's `nf-test.yml` (so #369's API-cache
+fixture steps and `use_cache` input, and #372's "Clear Singularity cache"
+instead of a Docker pull, are kept) and swapping in the assertion parts:
+- "Run core nf-test" runs `taxodactyl.assertions.nf.test --ci --junitxml` with
+  `CORE_REPO_ROOT`/`CORE_ASSERTIONS_OUTPUT`; "Summarise nf-test errors" and
+  "Test flags" are replaced by "Render core assertion review" and the two
+  review uploads; "Copy error workdirs" uses `--assertions` instead of
+  `--flags_results`/`--nft_errors`; the saved run also gets
+  `nf-test-run.tar.gz`. Kept from main: `name: nf-test`, job name `core_test`
+  (status-check name unchanged), concurrency group `nf-test-…`, Sunday 00:00
+  schedule, `/tmp` cleanup at 90 min, retention dir `<run_id>-<attempt>`
+  (no `assertions-` prefix now that there is one workflow).
+- Deleted: `.github/workflows/nf-test-core-assertions.yml`,
+  `test/core/taxodactyl.workflow.nf.test`, `test/core/taxodactyl.workflow.nf.test.snap`.
+  Kept (still used by `mock-nf-test.yml`, `bin/nf-test.sh` and scenarios
+  01–04): `test/core/flags/`, `bin/collect_flags.sh`, `bin/test_flags.py`,
+  `bin/diff_json_snapshot_to_csv.py`, and `collect_artifacts.py`'s legacy
+  options. `source_test:` provenance in `test/core/expected/*.yaml` left as
+  recorded history.
+- `build-pr.yml` calls `nf-test.yml`. `test_nf_test_workflow.py` now checks
+  `nf-test.yml` only.
+- Docs: `test/core/README.md` ("Two core tests" → "Replaced snapshot test",
+  "In CI", API-cache section, fixture refresh steps 7–8), `docs/nf-tests.md`,
+  `docs/automated_testing.md` (§1 rewritten for assertions, §2 notes no flag
+  step), `.agents/skills/investigate-runner/SKILL.md` (run directory layout),
+  `bin/collect_artifacts.py` docstring (workflow name).
+- Spec: `spec/tests.md` intro, surface table, TST-022, TST-024, TST-025,
+  §2.3.1 intro, TST-039 (rewritten), coverage matrix, TST-G-005, TST-G-009,
+  TST-D-002, change note; `spec/defects.md` TST-G-009.
+- **Risk:** `test/core/expected/` was accepted from live-API runs. The first
+  run against the pinned fixture may show possible drift in hit fingerprints
+  or map filenames; review and `promote` it (README fixture step 8).
+- **Validation:** 45 Python tests passed (`test_nf_test_*.py`); both workflow
+  files parse as YAML. **Not run:** GitHub Actions, a full core nf-test with
+  the fixture, `actionlint` (not installed).
