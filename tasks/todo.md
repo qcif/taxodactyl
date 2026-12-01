@@ -51,3 +51,21 @@ One bullet per item: what needs doing and why, its origin
   (P3-D-008). Task 12's core check `C.pmi` deliberately fails, labelled as a
   known defect, until this is fixed (user decision). Add a Python unit test.
   Origin: task 12_core_nf_test_assertions, 2026-11-23.
+- Switch P5's GenBank record counts (`fetch_gb_records`, used in
+  `scripts/src/coverage/fetch.py`) from live Entrez queries to the curated
+  DuckDB database. Use a database built from the same `core_nt` release as
+  the deployed BLAST database. Count records under lower-level and merged
+  TaxIDs, don't show `unknown` whole genomes as "no records", and decide how
+  custom `--allowed_loci_file` panels will work. Coordinate with the task 15
+  PR, which must not be merged on its own. Origin: task
+  15_improve_title_locus_matching, 2026-12-01.
+- Explain the remaining large gaps between live and database counts before
+  the curated-query switch, e.g. *Drosophila paulistorum* COI (425 live, 13
+  in the database) and *Spodoptera litura* COI (1,981 and 702). Only the 16
+  species with live counts above 10 and database counts below 5 have been
+  checked. Origin: task 15_improve_title_locus_matching, 2026-12-01.
+- Ask a biologist to review the existing `cox` and `cmda` synonyms in
+  `scripts/config/loci.json`. `cox` wrongly matches COX assembly genes as COI
+  (e.g. two *Drosophila santomea* records) and also matches `cox-2`. The live
+  query has the same problem. Origin: task
+  15_improve_title_locus_matching, 2026-12-01.

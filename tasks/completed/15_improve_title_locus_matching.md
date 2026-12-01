@@ -1,6 +1,6 @@
 # Task 15 — Improve title-based locus matching
 
-**Status:** active
+**Status:** done
 **Scope:** `scripts/config/loci.json` and files under `database/` only, plus
 a rebuild on the `daff-intern` VM using a **copy** of the existing database.
 
@@ -657,14 +657,14 @@ file scope or test ownership set out in this brief.
   differences and possible bugs kept separate. `records` and the taxdump
   should match the old build, so investigate any difference in them
 
-**Implementation status:** in progress; see Outcomes.
+**Implementation status:** done; see Outcomes.
 **`loci.json` approval:** approved by the user on 2026-11-30; see
 Outcomes.
 **Database unit tests:** not written or run; user-owned.
 **Title review, VM rebuild and comparisons:** done; see Outcomes.
-**Entrez check:** first run done; changes needed before merging
-`loci.json`. See Outcomes.
-**User review of results:** pending.
+**Entrez check:** done, and its results were accepted on 2026-12-01. See
+Outcomes.
+**User review of results:** accepted on 2026-12-01.
 **Workflow drift review:** not run; user-owned and outside this task.
 
 ## Completion criteria
@@ -697,8 +697,8 @@ Outcomes.
 1. **Implementation:** authorized by the user on 2026-11-30.
 2. **`loci.json` changes:** the initial diff was approved on 2026-11-30.
    Any later change needs the user's explicit approval before the edit.
-3. **Merging `loci.json`:** the Entrez results need the user's approval
-   first, and the user decides when to merge. If it looks unsafe to
+3. **Merging `loci.json`:** the user accepted the Entrez results on
+   2026-12-01 and decides when to merge. If it looks unsafe to
    merge, this work can stay on the branch until the workflow fully
    switches from live to curated queries (user decision, 2026-11-30). The VM can use the task
    branch, so the rebuild doesn't need a merge.
@@ -725,10 +725,10 @@ check is required before merging `loci.json`, not before the rebuild.
 
 ## Outcomes
 
-In progress. The title review is done and the revised `loci.json` diff
-is approved and committed. The rebuild and all comparisons are done.
-The 13 phrases have been moved, as approved. The user hasn't accepted
-the results yet. The investigation they asked for is done. It covered
+Done (2026-12-01). The title review is done and the revised `loci.json`
+diff is approved and committed. The rebuild and all comparisons are done.
+The 13 phrases have been moved, as approved. The user accepted
+the rebuild, comparison and Entrez results. The investigation covered
 live counts above 10 that are below 5 in the new database (this
 replaced their earlier 50% rule).
 
@@ -749,8 +749,9 @@ replaced their earlier 50% rule).
   synonyms, none shared between loci after normalisation, no duplicates of
   existing synonyms, and all additions lowercase.
 
-**Not done:** the user's acceptance of the Entrez and rebuild results. User-owned unit tests haven't
-been written or run.
+**Not done:** user-owned unit tests haven't been written or run. The
+workflow drift review and fixture updates are outside this task. The
+database switch wasn't approved, and isn't needed to complete it.
 
 **Approved `loci.json` diffs:**
 - 2026-11-30: the user reviewed the uncommitted diff and approved it. It adds
@@ -961,3 +962,15 @@ NCBI needs contact details, stop and ask the user.
   `absent`, so the matcher didn't miss any.
 - WGS records account for almost all of the *Xanthomonas* gap.
   *X. hawaiiensis* still differs by one record.
+
+**Completion (2026-12-01):**
+- The user accepted the rebuild and comparison results, and the Entrez
+  results. They chose to keep this work on the branch until the workflow
+  switches to curated queries, and asked for a draft PR with a deployment
+  plan. Nothing has been merged, and `core_nt.duckdb` hasn't been switched.
+- Follow-ups added to `tasks/todo.md`: the switch to curated queries, the
+  remaining gaps between live and database counts, and a review of the `cox`
+  and `cmda` synonyms. This brief said the `cox` and `cmda` questions were
+  already there, but they weren't.
+- The test fixtures still need updating before merging. See the deployment
+  plan in the PR.
