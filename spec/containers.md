@@ -107,8 +107,9 @@ they never move `:latest`):
   `scripts/requirements.txt` or `scripts/config/**`, or a manual dispatch,
   builds and pushes `:main`.
 - `.github/workflows/build-pr.yml` (`DEP-025`): for a pull request that
-  changes those paths, builds and pushes `:<branch>` and runs nf-test
-  against it; deletes that tag when the PR closes.
+  changes those paths, builds and pushes `:<branch>`; when the `nf-test`
+  label is added to the PR, runs nf-test against it; deletes that tag
+  when the PR closes.
 
 **Code-only rebuild** (`scripts/Dockerfile.update`, `docker_build.sh -u`):
 builds `FROM neoformit/taxodactyl:latest` and copies the current

@@ -10,9 +10,12 @@ Actions can only return either success or failure. This workflow is designed to 
 
 - It is currently set to run:
 	- scheduled weekly (Sunday 00:00 UTC), against `main`;
-	- on pull requests to `main`: the `build-pr.yml` workflow calls it after building a `neoformit/taxodactyl:<branch>` image if the PR changes the Python scripts (`scripts/**.py`, `scripts/Dockerfile`, `scripts/requirements.txt`, `scripts/config/**`), and the test runs against that image (otherwise against `:main`);
+	- on pull requests to `main`, when the `nf-test` label is added to the PR (see below); or
 	- on manual trigger from the Actions tab, with optional `image` and `use_cache` inputs.
-	- A push trigger for selected branches is present but commented out.
+
+- **Running nf-test on a pull request:** add the `nf-test` label to the PR. Pushing to a PR doesn't run nf-test. The `build-pr` workflow builds the PR's image if needed, runs nf-test, and removes the label when the run passes or fails, so adding the label again starts a new run. Removing and re-adding the label while a run is going cancels it and starts a new one. Pushes and other labels don't cancel a running nf-test, and nor does closing or merging the PR. Only people with triage or write access can add labels. The result shows in the PR's checks.
+
+- A push trigger for selected branches is present but commented out.
 
 - The workflow sets `TAXODACTYL_IMAGE` to the image under test (see [customise.md](customise.md)), and clears the runner's Singularity cache first so the image is pulled fresh.
 
