@@ -33,12 +33,18 @@ change permissions, or run Nextflow, nf-test or pipeline scripts there.
 - Run root - start here for an overview of failures:
   - `run_info.txt` - event, branch, commit SHAs, GitHub Actions run URL,
     image, and API-cache mode (`api_cache: cached|live`) and fixture version
-  - `nf-test_errors_summary.csv`, `nf-test_errors.txt`,
-    `nf-test_errors.csv`, `nf-test_results.txt`
-  - `flags_errors.txt`, `flags_results.txt`; `flags/evaluated/` holds the
-    flags collected from the run
-  - `collected_errors/` - links to the work dirs of failed or drifting tasks
+  - `nf-test_results.txt`, `nf-test_errors.txt` - nf-test stdout/stderr
+  - `nf-test.xml` (JUnit), `nf-test-assertions.json` (core check evidence),
+    `nf-test-summary.md`, and `nf-test-review/nf-test-review.html` - the core
+    review page; start with its "Needs attention" table
+  - `collected_errors/` - links to the work dirs of failed tasks and of the
+    tasks behind failed core checks
   - `review.html` - the Selenium review page
+  - `nf-test-run.tar.gz` - lossless archive of the whole run
+  - Runs from before 2026-11-30 may instead have the snapshot test's
+    `nf-test_errors_summary.csv`, `flags_errors.txt`, `flags_results.txt`
+    and `flags/evaluated/`; runs of the old `nf-test-core-assertions.yml`
+    are in `assertions-<run_id>-<attempt>/` directories
   - `reports.zip` - final HTML reports per sample
   - `api_cache/cache_db.sqlite` - the GBIF/NCBI API cache at the end of the
     run. Its values are Python pickles: inspect it with `sqlite3` only and

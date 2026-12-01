@@ -1,0 +1,84 @@
+"""The core nf-test workflow must fail when Selenium (pytest) fails.
+
+Runs the real "Install and run pytest" step script under GitHub's default
+shell (`bash -e`) with stub python/pip/pytest/testkit, and checks that the
+step's exit status is pytest's, and that nothing lets the job ignore it.
+"""
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+import unittest
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[2]
+WORKFLOWS = [ROOT/'.github/workflows/nf-test.yml']
+STEP = 'Install and run pytest'
+
+STUB_PYTHON = '''#!/usr/bin/env bash
+# python -m venv venv: make an activate script that puts the stubs first on PATH
+if [[ "$1 $2" == "-m venv" ]]; then
+  mkdir -p "$3/bin"; echo 'export PATH="$STUB_BIN:$PATH"' > "$3/bin/activate"
+fi
+'''
+STUB_PYTEST = '#!/usr/bin/env bash\nexit "${FAKE_PYTEST_STATUS:-0}"\n'
+STUB_TESTKIT = '''#!/usr/bin/env bash
+[[ "${FAKE_RENDER_STATUS:-0}" == 0 ]] && echo '<html>' > review.html
+exit "${FAKE_RENDER_STATUS:-0}"
+'''
+
+
+def job(path):
+    return yaml.safe_load(path.read_text())['jobs']['nf-test']
+
+
+def step(path):
+    return next(s for s in job(path)['steps'] if s.get('name') == STEP)
+
+
+class SeleniumGateTests(unittest.TestCase):
+    def run_step(self, path, pytest_status=0, render_status=0, reports=True):
+        with tempfile.TemporaryDirectory() as temp:
+            temp = Path(temp)
+            stubs, work = temp/'stubs', temp/'work'
+            (work/'test/selenium').mkdir(parents=True)
+            stubs.mkdir()
+            for name, body in [('python', STUB_PYTHON), ('pip', '#!/usr/bin/env bash\n'), ('pytest', STUB_PYTEST)]:
+                (stubs/name).write_text(body)
+                (stubs/name).chmod(0o755)
+            (work/'test/selenium/testkit.py').write_text(STUB_TESTKIT)
+            (work/'test/selenium/testkit.py').chmod(0o755)
+            reports_dir = temp/'test_dir/output/reports'
+            reports_dir.mkdir(parents=True)
+            if reports:
+                (reports_dir/'report_A.html').write_text('<html>')
+            (temp/'runner/nf-test').mkdir(parents=True)
+            env = dict(os.environ, PATH=f'{stubs}:{os.environ["PATH"]}', STUB_BIN=str(stubs),
+                       TEST_DIR=str(temp/'test_dir'), RUNNER_TEMP=str(temp/'runner'),
+                       FAKE_PYTEST_STATUS=str(pytest_status), FAKE_RENDER_STATUS=str(render_status))
+            # GitHub runs `run:` scripts with no `shell:` as `bash -e {0}`
+            script = temp/'step.sh'
+            script.write_text(step(path)['run'])
+            return subprocess.run(['bash', '-e', str(script)], cwd=work, env=env,
+                                  capture_output=True, text=True).returncode
+
+    def test_step_returns_pytest_status(self):
+        for path in WORKFLOWS:
+            with self.subTest(workflow=path.name):
+                self.assertEqual(self.run_step(path, pytest_status=0), 0)
+                self.assertEqual(self.run_step(path, pytest_status=1), 1)
+                # A failed review render must not hide a pytest failure
+                self.assertEqual(self.run_step(path, pytest_status=1, render_status=2), 1)
+                self.assertNotEqual(self.run_step(path, reports=False), 0)
+
+    def test_failure_is_not_ignored_by_the_job(self):
+        for path in WORKFLOWS:
+            with self.subTest(workflow=path.name):
+                self.assertEqual(step(path)['if'], 'always()')
+                self.assertNotIn('continue-on-error', step(path))
+                self.assertNotIn('continue-on-error', job(path))
+
+
+if __name__ == '__main__':
+    unittest.main()

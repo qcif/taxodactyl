@@ -1,6 +1,7 @@
 name: build-pr
 # Builds a neoformit/taxodactyl:<branch> image when a PR changes the Python
-# scripts, then runs nf-test against that image (or :main if unchanged).
+# scripts, then runs the core nf-test (nf-test.yml) against that image (or
+# :main if unchanged).
 # The branch tag is deleted from Docker Hub when the PR is closed.
 
 on:
