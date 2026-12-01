@@ -312,6 +312,61 @@ Results are in `drops/` in the work folder:
 - This covers only these 16 species. It doesn't explain the other gaps, such
   as those for *D. paulistorum* and *S. litura*.
 
+### Estimated effect of whole genomes
+
+Title matching can't tell which loci a whole genome contains. This estimate
+shows how much that could matter if only `present` records are counted. It
+uses the review database and **assumes every candidate genome contains the
+locus**, so it isn't a measured miss rate. It only covers whole genomes. The
+script and full output are in `genome_share/` in the work folder.
+
+There are 3,698,420 `unknown` whole-genome records (2.75% of all records).
+Most (3,380,894) are in the "other" group and have no domain in
+`taxid_locus`. They are probably mostly viruses, but this wasn't checked. The
+table compares each locus only with the `unknown` genomes likely to contain
+it: mitochondrial for animals (Metazoa), plastid for green plants
+(Viridiplantae), and genomes not labelled as organelles or plasmids for
+bacteria. Genomes were grouped by title wording and taxonomy.
+
+| Locus | Group | Title matches | Candidate genomes | Records potentially missed | Species with a genome but no title match |
+|---|---|---:|---:|---:|---:|
+| COI | Animals | 4,718,759 | 166,051 | 3.4% | 9,329 (1.1%) |
+| cytb | Animals | 757,479 | 166,051 | 18.0% | 18,068 (22.0%) |
+| CO2 | Animals | 128,109 | 166,051 | 56.4% | 25,374 (46.2%) |
+| trnL | Green plants | 361,009 | 64,019 | 15.1% | 8,979 (7.9%) |
+| rbcL | Green plants | 297,586 | 64,019 | 17.7% | 8,821 (9.4%) |
+| matK | Green plants | 231,246 | 64,019 | 21.7% | 9,100 (10.1%) |
+| atpB | Green plants | 55,327 | 64,019 | 53.6% | 17,106 (40.6%) |
+| gyrB | Bacteria | 62,304 | 62,246 | 50.0% | 11,211 (50.2%) |
+| rpoB | Bacteria | 58,188 | 62,246 | 51.7% | 11,069 (45.8%) |
+| recA | Bacteria | 49,444 | 62,246 | 55.7% | 11,810 (46.8%) |
+| rpoD | Bacteria | 20,382 | 62,246 | 75.3% | 12,537 (76.8%) |
+
+- **Percentages:** records are candidate genomes / (title matches + candidate
+  genomes). Species are those with a candidate genome but no title match,
+  divided by that number plus the species with a title match. Both use only
+  the group shown, and species counts need a `rank_species` value.
+- **The species figures matter most.** These species have a candidate genome,
+  but their `present` count for the locus is zero.
+- **The effect depends on the locus.** Animal COI is affected least. Whole
+  genomes are at least half of the potential evidence for CO2, atpB and the
+  four bacterial loci checked. The other loci weren't estimated.
+- **Possible overestimates:** some genomes don't contain the locus, are
+  partial or mislabelled, or may be in the wrong group. Species counts can
+  include unnamed species.
+- **Possible underestimates:** genomes whose titles don't match the patterns
+  are left out. For example, "chromosome, complete sequence" titles are
+  deliberately not marked `unknown`.
+- **Not covered:** ordinary records whose titles don't name a locus that's in
+  their `gene` annotations. Of the 232 live records checked above, 48 are in
+  the database: 24 `present` and 24 `unknown`, with none `absent`. They come
+  from 13 species chosen for large drops, so they can't give an overall rate.
+- **Next step:** Phase 2 could measure the true rate by checking annotations
+  for a random sample of `absent` and `unknown` records, covering each locus
+  and major taxonomic group. Missing annotations don't prove that a locus is
+  absent. Phase 2's organelle genome rule could help with the animal and
+  plant loci, but not with bacterial chromosomes.
+
 ### Entrez check and work still to do
 
 - In live queries, 13 of the new non-ambiguous phrases match too much.
