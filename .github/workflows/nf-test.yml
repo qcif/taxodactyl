@@ -252,6 +252,8 @@ jobs:
       # so this job doesn't silently pick up whatever nf-test.config last pointed to
       # print both standard output and errors to file and console 
       - name: Run core nf-test
+        env:
+          HOME: /tmp/taxodactyl/config
         id: nf-test
         run: |
           # Core assertions read test/core/{schema.yaml,expected/} from the
