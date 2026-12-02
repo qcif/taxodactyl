@@ -23,3 +23,6 @@ __pycache__/
 test/core/expected/.backups/
 .worktrees/
 .nf-test*
+
+# Cloudgene usage reports (cloudgene-report skill)
+deployment/reporting/reports/
