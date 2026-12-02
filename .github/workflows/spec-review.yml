@@ -1,0 +1,157 @@
+# Runs an agent on the spec-review skill (.agents/skills/spec-review/SKILL.md).
+# - PR mode: add the "spec-review" label to a PR. The agent suggests spec/,
+#   docs/, README.md and tasks/ updates for the PR's changes; the workflow
+#   puts them on the branch spec-review/pr-<N>, opens a PR from it into the
+#   PR's branch, comments a link and removes the label. The author merges
+#   (accepts) or closes (rejects) that PR; a reviewer then adds "closed-out".
+# - Weekly mode: reviews commits that reached main in the past 7 days without
+#   a pull request and opens a PR with any fixes. It never pushes to main.
+# The agent is chosen by the repository variable SPEC_REVIEW_AGENT (claude or
+# codex); see .github/scripts/run-spec-review-agent.sh.
+# See spec/deployment.md DEP-028 and spec/README.md "Keeping the spec up to date".
+name: spec-review
+
+on:
+  pull_request:
+    branches:
+      - main
+    types: [labeled]
+  schedule:
+    # Mondays 02:00 UTC
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+# Only a "spec-review" label run shares a group, so adding other labels
+# doesn't cancel a review in progress
+concurrency:
+  group: spec-review-${{ github.event.pull_request.number || github.ref }}-${{ github.event.label.name == 'spec-review' && 'run' || github.run_id }}
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  pr:
+    # Fork PRs get no secrets and can't be pushed to
+    if: >-
+      github.event_name == 'pull_request'
+      && github.event.label.name == 'spec-review'
+      && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      HEAD_REF: ${{ github.event.pull_request.head.ref }}
+      REPO: ${{ github.repository }}
+    steps:
+      # No stored credentials, so the agent can't push; the commit step does
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Run spec-review agent
+        env:
+          SPEC_REVIEW_AGENT: ${{ vars.SPEC_REVIEW_AGENT || 'claude' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          CODEX_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SUMMARY_FILE: ${{ runner.temp }}/spec-review-summary.md
+        run: .github/scripts/run-spec-review-agent.sh pr "$PR_NUMBER"
+
+      # The PR author's branch is never pushed to: suggestions go to the bot's
+      # own branch, as a PR into the author's branch, to merge or close
+      - name: Open or update the suggestions PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SUMMARY_FILE: ${{ runner.temp }}/spec-review-summary.md
+        run: |
+          git add -- spec docs tasks README.md
+          if git diff --cached --quiet; then
+            gh pr comment "$PR_NUMBER" --repo "$REPO" --body-file "$SUMMARY_FILE"
+            exit 0
+          fi
+
+          bot_branch="spec-review/pr-$PR_NUMBER"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$bot_branch"
+          git commit -m "Spec review: suggested spec and docs updates for #$PR_NUMBER"
+          # Force: a re-run replaces the previous suggestions
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" "HEAD:refs/heads/$bot_branch"
+
+          existing=$(gh pr list --repo "$REPO" --head "$bot_branch" --base "$HEAD_REF" --state open \
+            --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh pr edit "$existing" --repo "$REPO" --body-file "$SUMMARY_FILE"
+            url=$(gh pr view "$existing" --repo "$REPO" --json url --jq .url)
+          else
+            url=$(gh pr create --repo "$REPO" --base "$HEAD_REF" --head "$bot_branch" \
+              --title "Spec review suggestions for #$PR_NUMBER" \
+              --body-file "$SUMMARY_FILE")
+          fi
+
+          {
+            echo "Suggested spec and docs updates: $url"
+            echo
+            echo "To accept them, review and merge that PR into this branch (edit it first if you like). To reject them, close it. Then a reviewer adds the \`closed-out\` label."
+          } | gh pr comment "$PR_NUMBER" --repo "$REPO" --body-file -
+
+      - name: Remove spec-review label
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # 404 if someone already removed it
+        run: gh api -X DELETE "repos/$REPO/issues/$PR_NUMBER/labels/spec-review" || true
+
+  weekly:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Run spec-review agent
+        env:
+          SPEC_REVIEW_AGENT: ${{ vars.SPEC_REVIEW_AGENT || 'claude' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          CODEX_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SUMMARY_FILE: ${{ runner.temp }}/spec-review-summary.md
+        run: |
+          .github/scripts/run-spec-review-agent.sh weekly
+          cat "$SUMMARY_FILE" >> "$GITHUB_STEP_SUMMARY"
+
+      # A PR opened with the default GITHUB_TOKEN doesn't trigger other
+      # workflows (including close-out-check), so use SPEC_REVIEW_TOKEN when set
+      - name: Open a PR with the fixes
+        env:
+          GH_TOKEN: ${{ secrets.SPEC_REVIEW_TOKEN || github.token }}
+          SUMMARY_FILE: ${{ runner.temp }}/spec-review-summary.md
+        run: |
+          git add -- spec docs tasks README.md
+          if git diff --cached --quiet; then
+            echo "Nothing to fix."
+            exit 0
+          fi
+          today=$(date -u +%F)
+          branch="spec-review/weekly-${GITHUB_RUN_ID}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git commit -m "Spec review: week to $today"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" "HEAD:refs/heads/$branch"
+          gh pr create --repo "$REPO" --base main --head "$branch" \
+            --title "Spec review: week to $today" \
+            --body-file "$SUMMARY_FILE" \
+            --label closed-out

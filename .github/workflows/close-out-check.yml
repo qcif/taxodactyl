@@ -1,0 +1,32 @@
+# Fails until the pull request has the "closed-out" label, so a PR can't be
+# merged with its spec, docs, changelog or task status forgotten. Make the
+# "close-out" job a required status check in branch protection.
+# See spec/deployment.md DEP-027 and spec/README.md "Keeping the spec up to date".
+name: close-out-check
+
+on:
+  pull_request:
+    branches:
+      - main
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+concurrency:
+  group: close-out-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  close-out:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for the closed-out label
+        env:
+          CLOSED_OUT: ${{ contains(github.event.pull_request.labels.*.name, 'closed-out') }}
+        run: |
+          if [ "$CLOSED_OUT" = "true" ]; then
+            echo "PR is closed out."
+            exit 0
+          fi
+          echo "::error::This PR has not been closed out (spec, docs, changelog, task status). Run the close-out skill locally, commit and push its edits, then add the 'closed-out' label. Or add the 'spec-review' label: an agent opens a PR of suggested spec and docs updates into this branch; merge or close it, then add 'closed-out'."
+          exit 1

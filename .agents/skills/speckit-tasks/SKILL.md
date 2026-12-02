@@ -38,6 +38,21 @@ Task-planning hooks obey this boundary too: if a hook would implement code or
 change test expectations, leave that action pending and explain why rather
 than running it as an automatic consequence of planning.
 
+## Required issue link
+
+Every task links to a GitHub issue. Before writing a new brief, ask the user
+which issue in `qcif/taxodactyl` the task addresses, unless they already gave
+it for this task. Check it with `gh issue view <N>` when `gh` is available.
+
+If there is no issue, remind the user that each task should have one and
+offer to draft it from the matching template in `.github/ISSUE_TEMPLATE/`
+(`enhancement.md`, `bug_report.md`, `bug_workflow.md`). Create it with
+`gh issue create` only once the user confirms the draft.
+
+Record it in the brief header as `**Issue:** [#N — <issue title>](<issue url>)`.
+If the user decides against an issue, record `**Issue:** none — <reason>`.
+Until answered, record `**Issue:** pending user input`.
+
 ## Overview
 
 After scope, the task brief should begin with an overview section that should
@@ -73,6 +88,43 @@ results, and the scope/date of the decision. Until answered, mark the decision
 that choice or implement dependent tests/fixtures. No reply is not consent.
 The testing decision is separate from implementation authorization.
 
+## Required close-out decision
+
+"Close-out" is one word for updating the spec, docs, fixed defects, changelog
+and task status together (the `close-out` skill). For every new task, ask the
+user when close-out should happen, unless they already said for this task. Do
+not choose for them:
+
+- **with-code**: speckit-implement runs close-out right after the code, before
+  the PR is reviewed.
+- **after-code-review**: speckit-implement stops after the code and tests and
+  opens the PR. Once reviewers agree the code in a PR comment, the user runs
+  close-out, which edits only `spec/`, `docs/`, `tasks/` and `README.md`.
+
+Close-out never commits or pushes: the user reviews, commits and pushes its
+edits, then adds the `closed-out` label to the PR.
+
+Record the answer in the header as `**Close-out:** with-code` or
+`**Close-out:** after-code-review`. Until answered, record
+`**Close-out:** pending user input`.
+
+Whatever the answer, plan the spec change first. Fill in `## Close-out` in
+the brief now, as a checklist:
+
+```markdown
+## Close-out
+
+- [ ] `spec/<file>.md` <REQ-ID>: <planned wording or change>
+- [ ] `docs/<file>.md` / `README.md`: <user-visible change, in plain language>
+- [ ] `spec/defects.md`: remove <DEFECT-ID> (fixed)
+- [ ] `tasks/changelog.md`: <release-note line> (#<issue>)
+- [ ] Task status: done, brief moved to `tasks/completed/`, removed from `tasks/active.md`
+```
+
+Use exact paths, the table in `spec/README.md` ("Keeping the spec up to date")
+and the plain-language rules in `AGENTS.md`. Write "None — <reason>" for an
+item that doesn't apply, rather than leaving it out.
+
 ## Repository Customization (local): Task Brief Convention
 
 This repository keeps task briefs directly under the top-level `tasks/`
@@ -94,6 +146,9 @@ directory, following the convention used by `qcif/daff-mito-assembly`:
   `tasks/<NN>_<short_name>.md` with `**Status:** planned` and are not listed
   in any index; completed and shelved tasks belong in their respective
   directories. Do not alter unrelated entries.
+- Lifecycle statuses: `planned` → `active` → `awaiting-close-out` (code done,
+  waiting for close-out after code review; still listed in `tasks/active.md`)
+  → `done` (in `tasks/completed/`), or `shelved`.
 
 ### `tasks/todo.md`: out-of-scope spin-offs
 
@@ -181,15 +236,20 @@ when both are present.
    - `# Task NN — <short title>`
    - `**Status:** active`
    - `**Priority:**` when known
+   - `**Issue:**` (see "Required issue link")
+   - `**Close-out:**` (see "Required close-out decision")
    - `**Scope:**` and source-material references
    - `## Preconditions`
    - `## Objective`
-   - `## Implementation`
-   - `## Documentation and configuration` when relevant
+   - `## Implementation`, which tells the implementer to follow "Writing
+     standards" in `AGENTS.md`
+   - `## Configuration` when relevant
    - `## Testing decision`
    - `## Validation`
    - `## Test impact and manual review`
-   - `## Completion criteria`
+   - `## Close-out` (spec, docs, defects, changelog and task-status checklist)
+   - `## Completion criteria`, including that every `## Close-out` item is
+     ticked or has a reason
    - `## Open decision` or `## Risks` when relevant
    Use exact repository file paths throughout. If the status is `active`, add
    the task to `tasks/active.md`; a `planned` brief needs no index entry.
@@ -237,6 +297,8 @@ Check if `.specify/extensions.yml` exists in the project root.
 Output path to generated task brief and summary:
 - Task brief path and numeric task ID
 - Active-index update path
+- Linked issue (or why there is none, or the pending question)
+- Close-out decision (or pending question) and the planned `## Close-out` items
 - Scope and implementation summary
 - Recorded testing decision (or pending question), implementation authorization,
   validation criteria, affected expected-output paths, and pending manual checks
@@ -337,6 +399,10 @@ Every generated brief MUST:
 7. Identify test impact, required preparation, and ownership of manual review.
 8. Record the explicit testing decision or pending user question, separately
    from authorization to implement.
+9. Record the linked issue (`**Issue:**`) and the close-out decision
+   (`**Close-out:**`), or that they are pending user input.
+10. Plan the spec, docs, defect, changelog and task-status changes in
+    `## Close-out`, with exact paths and requirement IDs.
 
 ### Task Organization
 
@@ -379,6 +445,11 @@ Every generated brief MUST:
       the user’s answer; do not claim the testing plan is finalized while pending
 - [ ] Implementation authorization is recorded separately; planning has not
       triggered unrequested implementation
+- [ ] The linked issue is recorded (or why there is none), or the brief says
+      it is pending the user's answer
+- [ ] The close-out decision is recorded, or pending the user's answer, and
+      `## Close-out` lists the planned spec, docs, defect, changelog and
+      task-status changes
 
 - [ ] Numbered task brief generated under `tasks/`
 - [ ] `tasks/active.md` is updated if the task is active (planned briefs are
