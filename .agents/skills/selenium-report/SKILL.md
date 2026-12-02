@@ -15,7 +15,7 @@ Ask the user for anything missing:
 - **Scope**: all failures, or specific fixtures (by numeric prefix of
   `test/selenium/expected/N_*.yaml`). Ask which fixtures the user has
   already reviewed, and skip those.
-- **The nf-test run** (optional): the `/var/runner/<timestamp>/` run that
+- **The nf-test run** (optional): the `/var/runner/<run_id>-<attempt>/` run that
   produced the reports. Needed only when the HTML alone can't explain a diff
   (see [Runner](#runner-work-dirs)).
 
@@ -123,7 +123,10 @@ filename and in the fixture's `date:`.
 When the HTML doesn't explain a diff (unclear exception, a need to see the
 API requests made, or which parameters a task ran with), invoke the
 `investigate-runner` skill for the nf-test run that produced the reports.
-The report timestamp, e.g. `2026-11-17_01_27_54`, helps you pick the run.
+The report timestamp, e.g. `2026-11-17_01_27_54`, is a few minutes after
+that run started. `ls -lt /var/runner/` lists runs by when they finished,
+so pick the run that started just before the timestamp, and confirm with its
+`run_info.txt` (run URL).
 Grep the run for the sample ID or the error message to find the task's
 `.command.log` (it includes GBIF/Entrez request URLs) and `errors/*.json`.
 
@@ -139,13 +142,21 @@ Grep the run for the sample ID or the error message to find the task's
 - Things a merged fix changed on purpose. Name the commit or PR.
 
 **Known issue** (cite the issue, don't re-raise it). Check what's still
-open with `gh issue list --search "<keyword>"` and `gh issue view <n>`.
-Examples from Nov 2026:
-- #353: targets missing from COL (unclassified-virus placeholders, and also
-  virus common names such as "Apple hammerhead viroid") are dropped, so
-  5.1–5.3 have no data.
-- #351: ties between duplicate COL genus records (e.g. *Drosophila*) give
-  intermittent 5.2 ERR.
+open with `gh issue list --search "<keyword>"` and `gh issue view <n>`, and
+the out-of-scope items in `tasks/todo.md`.
+
+**Fixed issues that cause expected drift** when a fixture predates the fix
+(classify as an improvement, citing the fix):
+- #353 (task 09): targets missing from COL (unclassified-virus placeholders,
+  virus common names such as "Apple hammerhead viroid") are now assessed
+  through their NCBI taxid instead of being dropped.
+- #351 (task 08): ties between duplicate COL records with the same name
+  (e.g. *Drosophila*) are broken deterministically, so the intermittent 5.2
+  ERR is gone.
+- #354 (task 07): kingdom- or domain-level targets report 5.1–5.3 as NA
+  (not assessed) instead of ERR.
+- Task 11: near-miss COL names and duplicate genera (e.g. *Vitivirus*) now
+  resolve to the right genus, changing related-species sets.
 
 **Rig/fixture problem**: `[CONTROL]` drifts and collector exceptions. Give
 the file and line in `test/selenium/lib/` and a suggested fix.
