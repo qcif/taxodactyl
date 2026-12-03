@@ -58,7 +58,9 @@ jobs:
       - name: Run spec-review agent
         env:
           SPEC_REVIEW_AGENT: ${{ vars.SPEC_REVIEW_AGENT || 'copilot' }}
-          COPILOT_GITHUB_TOKEN: ${{ github.token }}
+          # A personal token (secret COPILOT_TOKEN) bills that person's Copilot
+          # plan; without it, the organisation's plan is used
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_TOKEN || github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CODEX_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -130,7 +132,9 @@ jobs:
       - name: Run spec-review agent
         env:
           SPEC_REVIEW_AGENT: ${{ vars.SPEC_REVIEW_AGENT || 'copilot' }}
-          COPILOT_GITHUB_TOKEN: ${{ github.token }}
+          # A personal token (secret COPILOT_TOKEN) bills that person's Copilot
+          # plan; without it, the organisation's plan is used
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_TOKEN || github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CODEX_API_KEY: ${{ secrets.OPENAI_API_KEY }}

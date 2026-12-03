@@ -5,9 +5,9 @@
 # Usage: run-spec-review-agent.sh pr <number> | weekly
 # Env:   SPEC_REVIEW_AGENT  copilot (default), claude or codex
 #        SUMMARY_FILE       where to put the agent's summary
-#        COPILOT_GITHUB_TOKEN (copilot: the workflow token, with the
-#        copilot-requests: write permission), ANTHROPIC_API_KEY (claude)
-#        or OPENAI_API_KEY (codex)
+#        COPILOT_GITHUB_TOKEN (copilot: a personal fine-grained token with
+#        "Copilot Requests", or the workflow token with copilot-requests:
+#        write), ANTHROPIC_API_KEY (claude) or OPENAI_API_KEY (codex)
 # See spec/deployment.md DEP-028.
 set -euo pipefail
 
