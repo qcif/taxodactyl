@@ -6,8 +6,9 @@
 #   (accepts) or closes (rejects) that PR; a reviewer then adds "closed-out".
 # - Weekly mode: reviews commits that reached main in the past 7 days without
 #   a pull request and opens a PR with any fixes. It never pushes to main.
-# The agent is chosen by the repository variable SPEC_REVIEW_AGENT (claude or
-# codex); see .github/scripts/run-spec-review-agent.sh.
+# The agent is chosen by the repository variable SPEC_REVIEW_AGENT: copilot
+# (default, billed to the organisation's Copilot plan, no API key), claude or
+# codex; see .github/scripts/run-spec-review-agent.sh.
 # See spec/deployment.md DEP-028 and spec/README.md "Keeping the spec up to date".
 name: spec-review
 
@@ -40,6 +41,8 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      # Lets the copilot agent use the organisation's Copilot plan
+      copilot-requests: write
     env:
       PR_NUMBER: ${{ github.event.pull_request.number }}
       HEAD_REF: ${{ github.event.pull_request.head.ref }}
@@ -54,7 +57,8 @@ jobs:
 
       - name: Run spec-review agent
         env:
-          SPEC_REVIEW_AGENT: ${{ vars.SPEC_REVIEW_AGENT || 'claude' }}
+          SPEC_REVIEW_AGENT: ${{ vars.SPEC_REVIEW_AGENT || 'copilot' }}
+          COPILOT_GITHUB_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CODEX_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -112,6 +116,8 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      # Lets the copilot agent use the organisation's Copilot plan
+      copilot-requests: write
     env:
       REPO: ${{ github.repository }}
     steps:
@@ -123,7 +129,8 @@ jobs:
 
       - name: Run spec-review agent
         env:
-          SPEC_REVIEW_AGENT: ${{ vars.SPEC_REVIEW_AGENT || 'claude' }}
+          SPEC_REVIEW_AGENT: ${{ vars.SPEC_REVIEW_AGENT || 'copilot' }}
+          COPILOT_GITHUB_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CODEX_API_KEY: ${{ secrets.OPENAI_API_KEY }}

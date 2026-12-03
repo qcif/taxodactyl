@@ -3,9 +3,11 @@
 # anything other than spec/, docs/, tasks/ and README.md.
 #
 # Usage: run-spec-review-agent.sh pr <number> | weekly
-# Env:   SPEC_REVIEW_AGENT  claude (default) or codex
+# Env:   SPEC_REVIEW_AGENT  copilot (default), claude or codex
 #        SUMMARY_FILE       where to put the agent's summary
-#        ANTHROPIC_API_KEY (claude) or OPENAI_API_KEY (codex)
+#        COPILOT_GITHUB_TOKEN (copilot: the workflow token, with the
+#        copilot-requests: write permission), ANTHROPIC_API_KEY (claude)
+#        or OPENAI_API_KEY (codex)
 # See spec/deployment.md DEP-028.
 set -euo pipefail
 
@@ -21,7 +23,11 @@ prompt="Follow the instructions in .agents/skills/spec-review/SKILL.md in ${targ
 You are running in CI: do not commit, push or run gh. \
 Write your summary to ${agent_summary} in the repository root."
 
-case "${SPEC_REVIEW_AGENT:-claude}" in
+case "${SPEC_REVIEW_AGENT:-copilot}" in
+  copilot)
+    npx -y @github/copilot -p "$prompt" -s --no-ask-user \
+      --allow-tool='read, write, shell(git log:*), shell(git diff:*), shell(git show:*), shell(git status:*), shell(git rev-parse:*), shell(git merge-base:*), shell(git ls-files:*)'
+    ;;
   claude)
     npx -y @anthropic-ai/claude-code -p "$prompt" \
       --allowedTools "Read,Edit,Write,Glob,Grep,Bash(git log:*),Bash(git diff:*),Bash(git show:*),Bash(git status:*),Bash(git rev-parse:*),Bash(git merge-base:*),Bash(git ls-files:*)"
@@ -30,7 +36,7 @@ case "${SPEC_REVIEW_AGENT:-claude}" in
     npx -y @openai/codex exec --full-auto "$prompt"
     ;;
   *)
-    echo "Unknown SPEC_REVIEW_AGENT '${SPEC_REVIEW_AGENT}': use claude or codex" >&2
+    echo "Unknown SPEC_REVIEW_AGENT '${SPEC_REVIEW_AGENT}': use copilot, claude or codex" >&2
     exit 2
     ;;
 esac
