@@ -1,16 +1,16 @@
 # Task 16 — Complete Selenium report-value assertions
 
-**Status:** planned
+**Status:** active
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
-**Implementation authorization:** pending explicit user instruction
+**Implementation authorization:** authorized by user via speckit-implement on 2026-12-04
 **Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve every existing Selenium assertion value, including blank values and values that differ from those reports.
 
 ## Overview
 
 Core now checks workflow rules and file relationships, but leaves report values to Selenium. Selenium checks some of these only partially, and others not at all. Add complete checks of the report's tables, flags, source records, coverage results and tree labels. Keep the existing core checks and Selenium baselines. A failure against an old baseline remains evidence for review; it is not permission to update that baseline.
 
-The user chose implementer-run validation and user review of drift and new expectations on 2026-12-04. Implementation has not been authorized. Close-out happens after code review.
+The user chose implementer-run validation and user review of drift and new expectations on 2026-12-04. Implementation authorized on 2026-12-04. Close-out happens after code review.
 
 ## Source material
 

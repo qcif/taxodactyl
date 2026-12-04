@@ -3,3 +3,4 @@
 - 04_expand_blast_hit_context branch:task-04-expand-blast-hit-context worktree:.worktrees/task-04-expand-blast-hit-context
 - 13_print_friendly_workflow_report branch:task-13-print-friendly-workflow-report worktree:.worktrees/task-13-print-friendly-workflow-report
 - 15_improve_title_locus_matching branch:task-15-improve-title-locus-matching worktree:.worktrees/task-15-improve-title-locus-matching
+- 16_complete_selenium_report_assertions
