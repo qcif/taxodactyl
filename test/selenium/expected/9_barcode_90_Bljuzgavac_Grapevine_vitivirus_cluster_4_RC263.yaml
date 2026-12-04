@@ -359,3 +359,3954 @@ components:
   - id: match_identity
     type: list
     value: []
+- id: report_values
+  assertions:
+  - id: input_sequence
+    type: exact
+    value:
+      header: '>barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263'
+      sequence: GAAAGGGGTTCATTTGAGTAGTGCACCTTTGCCTTCAAGGTCAGGCTCTTGATCACCTCATCATACTCATGCTTCTGTTTGAGGGTACCTGGGCTGTACATGTCATCTCCGGCGAAGCAGAGTGGGGTTTCTTTAGTTACATGATAGCGCATGCATGTGAAAGCCATGTTGCATATCGTGTTAAAAAAAAA
+  - id: input_metadata
+    type: exact
+    value:
+    - - Sample ID
+      - barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263
+    - - Locus
+      - NA
+    - - Preliminary ID
+      - Grapevine vitivirus
+    - - Taxa of interest
+      - Grapevine vitivirus
+    - - Country
+      - ''
+    - - Host
+      - ''
+    - - Classification
+      - viruses
+    - - Sequencing platform
+      - ''
+    - - Sequencing read coverage
+      - ''
+    - - Query DNA sequence
+      - View
+  - id: overview
+    type: exact
+    value:
+      tables:
+      - - - Vitivirus etavitis
+          - '101'
+          - '4'
+          - 99.5%
+          - 96.7%
+          - '-'
+          - NCBI BLAST
+      - - - Grapevine vitivirus
+          - ''
+          - '-'
+          - '-'
+          - ''
+          - NA
+        - - 'Flag 7B Outcome: The molecular data contradicts the preliminary identification. Reasoning: Identified
+            species is not consistent with preliminary ID.'
+      - - - Grapevine vitivirus
+          - ''
+          - '-'
+          - '-'
+          - ''
+          - NA
+        - - 'Flag 2B Outcome: None of the taxa of interest matched the candidates species. Reasoning: Taxon of interest
+            NOT detected in candidate species.'
+      flags:
+      - Flag 1A
+      - Flag 7B
+      - Flag 2B
+      messages:
+      - 'Vitivirus etavitis Flag 1A Outcome: Positive species identification, pending verification of reference
+        data. Reasoning: 1 candidate species matched with high stringency (identity ≥ 98.5%), but reference sequences
+        lack independent publications.'
+  - id: candidates
+    type: exact
+    value:
+      tables:
+      - - - Minimum alignment length
+          - 300bp
+        - - Minimum query coverage
+          - 85.0%
+      - - - STRONG MATCH
+          - ≥ 98.5%
+          - '23'
+          - '1'
+        - - MODERATE MATCH
+          - ≥ 93.5%
+          - '78'
+          - '1'
+        - - NO MATCH
+          - < 93.5%
+          - '0'
+          - '0'
+      - - - Vitivirus etavitis
+          - '101'
+          - 99.5%
+          - 98.4%
+          - 96.7%
+          - '1.87186e-95'
+          - ''
+          - '4'
+      flags:
+      - Flag 1A
+      messages:
+      - 'Flag 1A Outcome: Positive species identification. Reasoning: 1 candidate species matched with high stringency
+        (identity ≥ 98.5%).'
+      - NO MATCH < 93.5% 0 0
+  - id: toi
+    type: exact
+    value:
+      tables:
+      - - - Grapevine vitivirus
+          - Did not match any candidate
+          - ''
+      flags:
+      - Flag 2B
+      messages:
+      - 'Flag 2B Outcome: None of the taxa of interest matched the candidates species. Reasoning: Taxon of interest
+        NOT detected in candidate species.'
+  - id: hits
+    type: exact
+    value:
+    - - '1'
+      - OR031870
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, and coat protein genes,
+        complete cds'
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '2'
+      - OR031864
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '3'
+      - OR031875
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '4'
+      - OR031872
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '5'
+      - NC_040545
+      - Grapevine virus H isolate TT2016-3, complete genome
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '6'
+      - OR031860
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '7'
+      - OR031865
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '8'
+      - OR031911
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '9'
+      - OR031899
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '10'
+      - OR031914
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '11'
+      - MW309682
+      - Grapevine virus H strain RSA-22-12_Muller_Thurgau_GVH replicase, hypothetical protein, movement protein,
+        coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '12'
+      - OR031902
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '13'
+      - OR031882
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '14'
+      - OR031913
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '15'
+      - MW309673
+      - Grapevine virus H strain RSA-05-08_Baroque_GVH replicase, hypothetical protein, movement protein, coat protein,
+        and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '16'
+      - OR031907
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '17'
+      - MW309692
+      - Grapevine virus H strain RSA-33-06_Teoulier_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '18'
+      - MW309702
+      - Grapevine virus H strain RSA-38-10_Kuhlmann_188-2_Marechal_Foch_GVH replicase, hypothetical protein, movement
+        protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '19'
+      - MW309695
+      - Grapevine virus H strain RSA-35-08_Vital_GVH replicase, hypothetical protein, movement protein, coat protein,
+        and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '20'
+      - OR031905
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '21'
+      - PX501548
+      - Grapevine virus H isolate N76, complete genome
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '22'
+      - OR031862
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '179'
+      - 98.9%
+      - '339.459'
+      - '2.81e-91'
+      - 93.7%
+    - - '23'
+      - MW309697
+      - Grapevine virus H strain RSA-35-15_Weisser_Vernatsch_GVH replicase, hypothetical protein, movement protein,
+        coat protein, and RNA-binding protein genes, complete cds
+      - '179'
+      - 98.9%
+      - '339.459'
+      - '2.81e-91'
+      - 93.7%
+    - - '24'
+      - OR031863
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '25'
+      - OR031881
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '26'
+      - OR031871
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '27'
+      - OR031897
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '28'
+      - OR031874
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '29'
+      - MW309701
+      - Grapevine virus H strain RSA-36-13_Welschriesling_GVH replicase, hypothetical protein, movement protein,
+        coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '30'
+      - MW309674
+      - Grapevine virus H strain RSA-05-09_Barrocal_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '31'
+      - OR031891
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '32'
+      - OR031906
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '33'
+      - OR031909
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '34'
+      - OR031866
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '35'
+      - OR031904
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '36'
+      - OR031901
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '37'
+      - MW309687
+      - Grapevine virus H strain RSA-29-01_Savagnin_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '38'
+      - MW309688
+      - Grapevine virus H strain RSA-29-02_Sauvignon_Blanc_GVH replicase, hypothetical protein, movement protein,
+        coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '39'
+      - OR031898
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '40'
+      - MW309708
+      - Grapevine virus H strain RSA-54-13_Merzling_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '41'
+      - OR031855
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '42'
+      - OR031896
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '43'
+      - MW309699
+      - Grapevine virus H strain RSA-36-06_Zinfandel_2_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '44'
+      - OR031861
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '45'
+      - MW309678
+      - Grapevine virus H strain RSA-14-14_Gamay_Hatif_des_Vosges_GVH replicase, hypothetical protein, movement
+        protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '46'
+      - OR031878
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '47'
+      - MW309672
+      - Grapevine virus H strain RSA-04-15_Aligote_GVH replicase, hypothetical protein, movement protein, coat protein,
+        and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '48'
+      - OR031910
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '49'
+      - OR031885
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '50'
+      - MN716768
+      - Grapevine virus H strain Cultivated-TN1 putative replicase (ORF1), hypothetical protein (ORF2), putative
+        movement protein (ORF3), putative coat protein (ORF4), and putative nucleic acid binding protein (ORF5)
+        genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '51'
+      - OR031877
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '52'
+      - MW309689
+      - Grapevine virus H strain RSA-29-04_Sangioveto_Chiantigiani_GVH replicase, hypothetical protein, movement
+        protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '53'
+      - OR031900
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '54'
+      - MW309677
+      - Grapevine virus H strain RSA-14-07_Gobernador_Benegas_GVH replicase, hypothetical protein, movement protein,
+        coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '55'
+      - MW309700
+      - Grapevine virus H strain RSA-36-12_Witberger_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '56'
+      - OR031859
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '57'
+      - OR031858
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '58'
+      - MW309679
+      - Grapevine virus H strain RSA-15-01_Graciano_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '59'
+      - MW309696
+      - Grapevine virus H strain RSA-35-14_Riesling_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '60'
+      - OR031903
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '61'
+      - OR031873
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '62'
+      - MW309676
+      - Grapevine virus H strain RSA-07-15_Cataratto_2_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '63'
+      - OR031883
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '64'
+      - MW309704
+      - Grapevine virus H strain RSA-44-05_White_Sultana_Sugraone_GVH replicase, hypothetical protein, movement
+        protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '65'
+      - OR031868
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '66'
+      - OR031867
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '67'
+      - OR031917
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '68'
+      - OR031856
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '69'
+      - OR031908
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '70'
+      - MW309694
+      - Grapevine virus H strain RSA-35-02_Valse_Inzolia_GVH replicase, hypothetical protein, movement protein,
+        coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '71'
+      - MW309680
+      - Grapevine virus H strain RSA-18-02_Limberger_GVH replicase, hypothetical protein, movement protein, and
+        coat protein genes, complete cds; and RNA-binding protein gene, partial cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '72'
+      - OR031857
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '73'
+      - OQ079124
+      - Grapevine virus H isolate AN, complete genome
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '74'
+      - MW309709
+      - Grapevine virus H strain RSA-55-01_Staufer_GVH replicase, hypothetical protein, movement protein, coat protein,
+        and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '75'
+      - OR031894
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '76'
+      - MW309707
+      - Grapevine virus H strain RSA-48-03_Auxerrois_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '77'
+      - OQ079123
+      - Grapevine virus H isolate SS, complete genome
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '78'
+      - MW309690
+      - Grapevine virus H strain RSA-30-05_Schonberger_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '79'
+      - MW309693
+      - Grapevine virus H strain RSA-34-10_Tinta_Roriz_GVH replicase, hypothetical protein, movement protein, coat
+        protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '80'
+      - MW309705
+      - Grapevine virus H strain RSA-45-01_Touriga_Nacional_GVH replicase, hypothetical protein, movement protein,
+        coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '81'
+      - MW309691
+      - Grapevine virus H strain RSA-30-07_Emperor_Seedless_GVH replicase, hypothetical protein, movement protein,
+        coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '82'
+      - MW309681
+      - Grapevine virus H strain RSA-21-05_Merlot_GVH replicase, hypothetical protein, movement protein, coat protein,
+        and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '83'
+      - OR031888
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '84'
+      - OR031912
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '85'
+      - OR031879
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '86'
+      - OR031890
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '87'
+      - OR031895
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '88'
+      - OR031915
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '89'
+      - MW309703
+      - Grapevine virus H strain RSA-44-02_Katta_Khurgan_GVH replicase, hypothetical protein, movement protein,
+        coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '90'
+      - OR031889
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '91'
+      - OR031869
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '92'
+      - OR031892
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '93'
+      - OR031887
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '94'
+      - OR031886
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '95'
+      - MW309706
+      - Grapevine virus H strain RSA-47-01_Deckrot_GVH replicase, hypothetical protein, movement protein, coat protein,
+        and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '96'
+      - OR031884
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '97'
+      - OR031893
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.3%
+      - '321.619'
+      - '6.60e-86'
+      - 95.3%
+    - - '98'
+      - OR031916
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.3%
+      - '321.619'
+      - '6.60e-86'
+      - 95.3%
+    - - '99'
+      - OR031880
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 97.3%
+      - '321.619'
+      - '6.60e-86'
+      - 95.3%
+    - - '100'
+      - OR031876
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding
+        protein genes, complete cds'
+      - '182'
+      - 96.7%
+      - '313.69'
+      - '1.61e-83'
+      - 95.3%
+    - - '101'
+      - MW309683
+      - Grapevine virus H strain RSA-23-15_Muscat_St_Laurent_GVH replicase, hypothetical protein, movement protein,
+        coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 96.7%
+      - '313.69'
+      - '1.61e-83'
+      - 95.3%
+  - id: publications
+    type: exact
+    value:
+    - title: Publications supporting taxonomic association - Vitivirus etavitis
+      flags:
+      - Flag 4B
+      messages:
+      - 'Flag 4B Outcome: Reference sequence sources lack diversity and may therefore be unreliable. Reasoning:
+        Matching sequence records for this species have only 1-5 independent sources. (Found 4 sources)'
+      sources:
+      - - - OR031870
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031870
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031864
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031864
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031875
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031875
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031872
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031872
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031860
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031860
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031865
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031865
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031911
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031911
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031899
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031899
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031914
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031914
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031902
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031902
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031882
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031882
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031913
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031913
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031907
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031907
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031905
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031905
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - OR031862
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+          - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection
+            in South Africa
+          - Viruses 15 (7), 1474 (2023)
+        - - OR031862
+          - 'False'
+          - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+          - Direct Submission
+          - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology
+            Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+      - - - NC_040545
+          - 'False'
+          - Candresse,T. Theil,S. Faure,C. Marais,A.
+          - Determination of the complete genomic sequence of grapevine virus H, a novel vitivirus infecting grapevine
+          - Arch. Virol. (2017) In press
+        - - NC_040545
+          - 'False'
+          - ''
+          - Direct Submission
+          - Submitted (12-FEB-2019) National Center for Biotechnology Information, NIH, Bethesda, MD 20894, USA
+        - - NC_040545
+          - 'False'
+          - Marais,A. Faure,C. Theil,S. Candresse,T.
+          - Direct Submission
+          - Submitted (20-JUL-2017) Virology, INRA, 71 avenue E. Bourlaux CS20032, Villenave d'Ornon Cedex, Villenave
+            d'Ornon 33882, France
+      - - - MW309682
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+          - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South
+            Africa
+          - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+        - - MW309682
+          - 'False'
+          - Read,D.A. Pietersen,G.
+          - Direct Submission
+          - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road,
+            Pretoria, Gauteng 0110, South Africa
+        - - MW309673
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+          - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South
+            Africa
+          - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+        - - MW309673
+          - 'False'
+          - Read,D.A. Pietersen,G.
+          - Direct Submission
+          - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road,
+            Pretoria, Gauteng 0110, South Africa
+        - - MW309692
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+          - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South
+            Africa
+          - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+        - - MW309692
+          - 'False'
+          - Read,D.A. Pietersen,G.
+          - Direct Submission
+          - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road,
+            Pretoria, Gauteng 0110, South Africa
+        - - MW309702
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+          - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South
+            Africa
+          - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+        - - MW309702
+          - 'False'
+          - Read,D.A. Pietersen,G.
+          - Direct Submission
+          - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road,
+            Pretoria, Gauteng 0110, South Africa
+        - - MW309695
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+          - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South
+            Africa
+          - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+        - - MW309695
+          - 'False'
+          - Read,D.A. Pietersen,G.
+          - Direct Submission
+          - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road,
+            Pretoria, Gauteng 0110, South Africa
+        - - MW309697
+          - 'False'
+          - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+          - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South
+            Africa
+          - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+        - - MW309697
+          - 'False'
+          - Read,D.A. Pietersen,G.
+          - Direct Submission
+          - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road,
+            Pretoria, Gauteng 0110, South Africa
+      - - - PX501548
+          - 'False'
+          - Karpova,D. Belkina,D. Porotikova,E. Yurchenko,E. Vinogradova,S.
+          - Comprehensive microbiome analysis of the grapevine with decline symptoms revealed Grapevine flavescence
+            doree phytoplasma in Russia
+          - Unpublished
+        - - PX501548
+          - 'False'
+          - Karpova,D. Belkina,D. Porotikova,E. Yurchenko,E. Vinogradova,S.
+          - Direct Submission
+          - Submitted (08-OCT-2025) Group of Molecular Plant Pathology, Institute of Bioengineering, Research Center
+            of Biotechnology of the Russian Academy of Sciences, Leninsky Prospect 33-2, Moscow 119071, Russia
+  - id: coverage
+    type: exact
+    value:
+    - role: pmi
+      title: Database coverage of Preliminary Morphology ID Grapevine vitivirus
+      messages:
+      - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided
+        for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon,
+        and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore,
+        it is possible that the database has no representation of this taxon, which means that it cannot be confidently
+        excluded as an identity for the sample based on sequence alignment alone.'
+      - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species
+        records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly
+        and a genus of fungus).'
+      - 'Issues encountered: No GBIF record found for target taxon ''Grapevine vitivirus''. This target could not
+        be evaluated. Exception: No GBIF record found for ''Grapevine vitivirus''. Taxonomic records cannot be retrieved.
+        Please check that this species name is correct. Show more'
+      - No database coverage information is available for this taxon. This is likely because the data are insufficient
+        or inappropriate for this analysis, or because an error was encountered during the analysis.
+      target:
+        present: false
+      related:
+        present: false
+      country:
+        present: false
+      maps: []
+    - role: candidate
+      title: Database coverage of Candidate Vitivirus etavitis
+      messages:
+      - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided
+        for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon,
+        and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore,
+        it is possible that the database has no representation of this taxon, which means that it cannot be confidently
+        excluded as an identity for the sample based on sequence alignment alone.'
+      - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species
+        records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly
+        and a genus of fungus).'
+      - 'Issues encountered: No GBIF record found for target taxon ''Vitivirus etavitis''. This target could not
+        be evaluated. Exception: No GBIF record found for ''Vitivirus etavitis''. Taxonomic records cannot be retrieved.
+        Please check that this species name is correct. Show more'
+      - No database coverage information is available for this taxon. This is likely because the data are insufficient
+        or inappropriate for this analysis, or because an error was encountered during the analysis.
+      target:
+        present: false
+      related:
+        present: false
+      country:
+        present: false
+      maps: []
+    - role: toi
+      title: Database coverage of Taxon of Interest Grapevine vitivirus
+      messages:
+      - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided
+        for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon,
+        and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore,
+        it is possible that the database has no representation of this taxon, which means that it cannot be confidently
+        excluded as an identity for the sample based on sequence alignment alone.'
+      - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species
+        records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly
+        and a genus of fungus).'
+      - 'Issues encountered: No GBIF record found for target taxon ''Grapevine vitivirus''. This target could not
+        be evaluated. Exception: No GBIF record found for ''Grapevine vitivirus''. Taxonomic records cannot be retrieved.
+        Please check that this species name is correct. Show more'
+      - No database coverage information is available for this taxon. This is likely because the data are insufficient
+        or inappropriate for this analysis, or because an error was encountered during the analysis.
+      target:
+        present: false
+      related:
+        present: false
+      country:
+        present: false
+      maps: []
+  - id: tree
+    type: exact
+    value:
+      present: true
+      leaves:
+      - - MW309683
+        - Vitivirus etavitis MW309683
+      - - MW309707
+        - Vitivirus etavitis MW309707
+      - - OR031870
+        - Vitivirus etavitis OR031870
+      - - OR031871
+        - Vitivirus etavitis OR031871
+      - - OR031877
+        - Vitivirus etavitis OR031877
+      query: true
+      canvas: true
+  - id: candidate_plot
+    type: exact
+    value: []
+  - id: hit_details
+    type: exact
+    value:
+    - accession: OR031870
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 99.5% E-value: 1.87186e-95 Bitscore: 353.335 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4883 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4963 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5043 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031864
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 99.5% E-value: 1.87186e-95 Bitscore: 353.335 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4894 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4974 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5054 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031875
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 99.5% E-value: 1.87186e-95 Bitscore: 353.335 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031872
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 99.5% E-value: 1.87186e-95 Bitscore: 353.335 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: NC_040545
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 99.5% E-value: 1.87186e-95 Bitscore: 353.335 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031860
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 99.5% E-value: 1.87186e-95 Bitscore: 353.335 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031865
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||| | |||||||||| ||||||||||
+        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTCG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031911
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031899
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | ||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031914
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309682
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | ||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031902
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | ||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031882
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031913
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4865 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4945 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5025 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309673
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||| | |||||||||| ||||||||||
+        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4901 GGTTCATTCG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4981 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5061 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031907
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | ||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309692
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4894 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4974 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5054 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309702
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309695
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031905
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | ||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4872 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4952 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5032 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: PX501548
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4872 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4952 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||| ||| || Sbjct 5032 TGTTGCATAT CGTGTTGAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031862
+      alignment: 'HSP 1/1 Alignment length: 179 Identity: 98.9% E-value: 2.81396e-91 Bitscore: 339.459 Query 10 TCATTTGAGT
+        AGTGCACCTT TGCCTTCAAG GTCAGGCTCT TGATCACCTC ATCATACTCA TGCTTCTGTT TGAGGGTACC ||||| |||| |||||||||| ||||||||||
+        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4891 TCATTCGAGT AGTGCACCTT TGCCTTCAAG GTCAGGCTCT
+        TGATCACCTC ATCATACTCA TGCTTCTGTT TGAGGGTACC Query 90 TGGGCTGTAC ATGTCATCTC CGGCGAAGCA GAGTGGGGTT TCTTTAGTTA
+        CATGATAGCG CATGCATGTG AAAGCCATGT ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4971 TGGACTGTAC ATGTCATCTC CGGCGAAGCA GAGTGGGGTT TCTTTAGTTA CATGATAGCG CATGCATGTG AAAGCCATGT
+        Query 170 TGCATATCGT GTTAAAAAA |||||||||| ||||||||| Sbjct 5051 TGCATATCGT GTTAAAAAA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309697
+      alignment: 'HSP 1/1 Alignment length: 179 Identity: 98.9% E-value: 2.81396e-91 Bitscore: 339.459 Query 10 TCATTTGAGT
+        AGTGCACCTT TGCCTTCAAG GTCAGGCTCT TGATCACCTC ATCATACTCA TGCTTCTGTT TGAGGGTACC |||||||||| |||||||||| ||||||||
+        | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4889 TCATTTGAGT AGTGCACCTT TGCCTTCAGG GTCAGGCTCT
+        TGATCACCTC ATCATACTCA TGCTTCTGTT TGAGGGTACC Query 90 TGGGCTGTAC ATGTCATCTC CGGCGAAGCA GAGTGGGGTT TCTTTAGTTA
+        CATGATAGCG CATGCATGTG AAAGCCATGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || ||||||||||
+        |||||||||| Sbjct 4969 TGGGCTGTAC ATGTCATCTC CGGCGAAGCA GAGTGGGGTT TCTTTAGTTA CATGATAACG CATGCATGTG AAAGCCATGT
+        Query 170 TGCATATCGT GTTAAAAAA |||||||||| ||||||||| Sbjct 5049 TGCATATCGT GTTAAAAAA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031863
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4872 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4952 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5032 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031881
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031871
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5053 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031897
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031874
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5053 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309701
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309674
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||| | |||||||||| ||||||||||
+        ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4894 GGTTCATTCG AGTAGTGCAC CTTTGCCTTC AAGGTTAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4974 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5054 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031891
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4883 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4963 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5043 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031906
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031909
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031866
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||| | |||||||||| ||||||||||
+        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTCG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA ||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 GCCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031904
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT ||||| |||| |||||||||| ||||||||||
+        | ||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4882 GGTTCGTTTG AGTAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4962 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5042 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031901
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309687
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGA GTTTCTTTAG TTACATGATA ACGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309688
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031898
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309708
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||| ||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTAGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031855
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5052 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031896
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4891 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4971 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5051 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309699
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031861
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309678
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031878
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309672
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5052 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031910
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031885
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MN716768
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 4877 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGTTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        ||||| |||| Sbjct 4957 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAATGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5037 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031877
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309689
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031900
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309677
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309700
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031859
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5052 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031858
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5052 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309679
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309696
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031903
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4876 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4956 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5036 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031873
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309676
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5052 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031883
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5052 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309704
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031868
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031867
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5052 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031917
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031856
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | || ||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAATGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5052 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031908
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||||| || |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAAGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309694
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309680
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | || ||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4894 GGTTCATTTG AATAATGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4974 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5054 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031857
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT ||||| |||| |||||||||| ||||||||||
+        | ||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCGTTTG AGTAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGCGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OQ079124
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4915 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA ||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| ||||||||||
+        ||||| |||| Sbjct 4995 GCCTGGGCTG TACATGTCAT CTCCGGCAAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAATGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5075 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309709
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4894 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4974 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5054 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031894
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309707
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OQ079123
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4895 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA ||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        ||||| |||| Sbjct 4975 GCCTGGGCTG TACATGTCGT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAATGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5055 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309690
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTATATGATA ACGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| ||| |||||| || Sbjct 5052 TGTTGCATAT CGTATTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309693
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CCCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309705
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309691
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309681
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||||| || |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAAGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031888
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TCACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031912
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4891 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||
+        |||||||||| Sbjct 4971 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGA GTTTCTTTAG TTACATGATA ACGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5051 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031879
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT ||||| |||| |||||||||| ||||||||||
+        | ||| | || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCGTTTG AGTAGTGCAC CTTTGCCTTC AGGGTTAAGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031890
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031895
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| || |||||| |||||||||| |||||||||| Sbjct 4888 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCGTCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4968 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5048 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031915
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309703
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031889
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031869
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | || ||||| ||||||||||
+        | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAATGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5052 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031892
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4889 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGAGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4969 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5049 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031887
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        || ||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTAAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031886
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGAGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309706
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4894 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4974 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5054 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031884
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | ||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGAGTCAGGC
+        TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031893
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.3% E-value: 6.60395e-86 Bitscore: 321.619 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | |||||||| |||||||||| ||| |||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC CTCGTCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||
+        |||||||||| Sbjct 4972 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGA GTTTCTTTAG TTACATGATA ACGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031916
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.3% E-value: 6.60395e-86 Bitscore: 321.619 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4887 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGAGTCAGGC
+        TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||
+        |||||||||| Sbjct 4967 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGA GTTTCTTTAG TTACATGATA ACGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5047 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031880
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.3% E-value: 6.60395e-86 Bitscore: 321.619 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| ||||||||||
+        | |||||||| |||||||||| || |||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC
+        TCTTGATCAC TTCGTCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGA GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: OR031876
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 96.7% E-value: 1.60948e-83 Bitscore: 313.69 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | ||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGAGTCAGGC
+        TCTTGATCAC CTCATCGTAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||
+        |||||||||| Sbjct 4972 ACCTGGGCTA TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA ACGCATACAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+    - accession: MW309683
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 96.7% E-value: 1.60948e-83 Bitscore: 313.69 Query 7 GGTTCATTTG
+        AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| ||||||||||
+        | ||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 4894 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGAGTCAGGC
+        TCTTGATCAC CTCATCGTAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG
+        TTACATGATA GCGCATGCAT GTGAAAGCCA ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||
+        |||||||||| Sbjct 4974 ACCTGGGCTA TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA ACGCATACAT GTGAAAGCCA
+        Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5054 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+provenance:
+  report_values:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
+    sha256: 7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    fields:
+    - input_sequence
+    - input_metadata
+    - overview
+    - candidates
+    - toi
+    - hits
+    - publications
+    - coverage
+    - tree
+    - candidate_plot
+    - hit_details
+    null_taxonomy_contract: "Require No data instead of stale taxonomy; user decision 2026-12-04"

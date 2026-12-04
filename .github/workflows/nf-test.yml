@@ -474,7 +474,7 @@ jobs:
           # Check if the folder contains at least one report
           if [ -n "$(find "$reports_dir" -mindepth 1 -print -quit)" ]; then
             echo "Running pytest"
-            pytest test_reports.py -v --dir "$reports_dir"
+            pytest test_reports.py test_assertions.py test_report_mutations.py -v --dir "$reports_dir"
             pytest_status=$?
             echo "Running ./testkit.py render"
             ./testkit.py render

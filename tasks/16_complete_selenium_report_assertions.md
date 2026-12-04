@@ -72,7 +72,7 @@ Extend `test/selenium/lib/report.py` and `test/selenium/lib/schema.py` with expl
 - `test/selenium/lib/overview.py`, `test/selenium/lib/toi.py` and `test/selenium/lib/sample_metadata.py`: add missing complete fields found by the inventory, retaining current expectations and collectors.
 - `test/selenium/lib/collect.py` and `test/selenium/test_reports.py`: ensure all required new fields are collected and asserted for all 20 samples. Use stable sample/role/taxon keys and explicit waits for modals/charts, not fixed sleeps. No sample-specific exceptions that silently omit coverage.
 
-The supplied Scenario_01 HTML visibly includes flags 1B, 2A, 7NA, 4A, 4B, 5.1A, 5.2B and 5.3A (across different subjects). This confirms visibility, not the per-subject baseline: determine the subject of each value before adding it. Relevant templates are `scripts/src/report/templates/macros/db-coverage-target-modal.html`, `scripts/src/report/templates/components/results/3-source-diversity-modal.html` and `scripts/src/report/templates/components/results/1c-distance-tree-modal.html`. Read them to understand selectors; no production report changes are planned.
+The supplied Scenario_01 HTML visibly includes flags 1B, 2A, 7NA, 4A, 4B, 5.1A, 5.2B and 5.3A (across different subjects). This confirms visibility, not the per-subject baseline: determine the subject of each value before adding it. Relevant templates are `scripts/src/report/templates/macros/db-coverage-target-modal.html`, `scripts/src/report/templates/components/results/3-source-diversity-modal.html` and `scripts/src/report/templates/components/results/1c-distance-tree-modal.html`. Read them to understand selectors; no production report changes are planned. Complete observations are implemented in `test/selenium/lib/complete.py`, invoked before the unchanged legacy collectors, so the original extraction behavior and expectations remain intact.
 
 ### 4. Add only new expectations
 
@@ -87,6 +87,7 @@ Dependency order: inventory → strict comparison support → collectors → new
 Decision dated **2026-12-04**, scoped to issue #380:
 
 - The implementer writes the additional automated Selenium assertions and runs Selenium plus relevant existing checks after implementation is authorized.
+- Follow-up decision 2026-12-04: retain a failing per-hit regression check for null taxonomy and document the production defect; require explicit No data instead of the previous hit's taxonomy. Production rendering remains outside this task.
 - The user reviews output drift and new-field expectations. Manual review remains pending until the user supplies evidence of acceptance.
 - The implementer may add new-field values from the specified reports as part of authorized implementation. Neither drift nor a failing old assertion authorizes changing any existing baseline. Snapshot acceptance, flag-baseline replacement, core expectation promotion and Selenium reference-report replacement are outside scope.
 - Existing core nf-test rule checks remain intact; implementation status and manual-validation status are reported separately.
@@ -106,7 +107,7 @@ Decision dated **2026-12-04**, scoped to issue #380:
    Retain `test/selenium/test-report.json`, `test/selenium/review.html`, test output and the sample-by-field inventory for review. Existing assertion differences against this historical run may remain; classify and report them without changing baselines. New assertions must validate against independently reviewed source values.
 3. Add focused regression tests in `test/selenium/test_assertions.py` for exact collection comparison, empty versus missing values, duplicate/extra/missing rows, wrong taxon associations and serialization. Run from `test/selenium/` with `pytest test_assertions.py -v --dir <source-reports-directory>` (the suite's conftest requires `--dir`). Use small controlled inputs; these tests verify failure behavior, not a second copy of extraction logic.
 4. Demonstrate negative browser checks using disposable report copies under `/tmp`: change a non-first hit accession, one source accession, flag 4/5.3, a later chart bar and a tree leaf; remove a required section and add an unexpected target row. Each mutation must fail the appropriate new assertion and appear in the review output. Do not mutate source or reference reports.
-5. Run the existing CI-gate regression test from the repository root after activation: `PYTHONPATH=scripts python -m unittest discover -s scripts/tests -p 'test_nf_test_workflow.py' -b`. `.github/workflows/nf-test.yml` already exits with pytest's status and runs core on the self-hosted runner; no CI rewrite is expected.
+5. Run the existing CI-gate regression test from the repository root after activation: `PYTHONPATH=scripts python -m unittest discover -s scripts/tests -p 'test_nf_test_workflow.py' -b`. `.github/workflows/nf-test.yml` already exits with pytest's status and runs core on the self-hosted runner; the existing CI step also runs the new comparison and mutation tests; its exit-status handling is preserved.
 6. Run the existing `pytest test_reports.py -v --dir expected/reports/` compatibility check, preserving its artifacts separately from the source-run artifacts. Older reference HTMLs may lack new fields or differ: report those failures; do not refresh reports to hide them.
 7. Core workflow validation, when a configured environment is available, uses `nf-test test test/core/taxodactyl.assertions.nf.test --ci --junitxml <run-dir>/nf-test.xml`, with `CORE_REPO_ROOT`, `CORE_ASSERTIONS_OUTPUT` and path settings prepared per `test/core/README.md`. Use the existing CI route for full workflow evidence rather than creating a new scenario. Record any unavailable run; do not claim core passed from reading its code.
 
@@ -142,3 +143,80 @@ Close-out never commits or pushes. The user reviews, commits and pushes those ed
 - Some internal coverage states may share a visible message. Assert the visible contract and document ambiguity rather than asserting hidden JSON through Selenium. If a value is not exposed, do not modify production templates without a separate scope decision.
 - Some source states may not occur in the 20 reports. Record that limit and test comparison failure behavior with controlled inputs; do not invent a source-derived baseline for an absent case.
 - `scripts/venv/bin/activate` was unavailable during planning; no test execution is claimed for this planning-only change.
+
+
+## Outcomes
+
+Implementation authorized and performed on 2026-12-04 in
+`.worktrees/task-16-complete-selenium-report-assertions`, branch
+`task-16-complete-selenium-report-assertions`.
+
+- Added 11 required exact fields for all 20 samples in the existing Selenium
+  fixture framework. `test/selenium/lib/complete.py` collects full scientific
+  tables, all hits and displayed hit details, source groups, coverage charts
+  and states, map outcomes and tree labels. It restores the Inputs tab before
+  the legacy collectors run. The legacy collectors remain unchanged.
+- Added strict structured comparison, missing-field enforcement, typed YAML
+  serialization and leaf-level drift diagnostics. The safe C YAML loader is
+  used when available because the complete per-hit expectations are large.
+- Appended source-derived fields and provenance to the existing 20 fixtures.
+  Verified that each original file is a byte-for-byte prefix of its extended
+  file; all existing values, types, tolerances and dates are preserved.
+  Core expectations, flag baselines, scenario snapshots and reference HTMLs
+  have no changes.
+- Recorded the sample/field inventory in `test/selenium/coverage.md` and usage
+  in `test/selenium/README.md`. The supplied run's parameter metadata confirms
+  taxdump `2026-05-08` and BLAST `2026-07-29/subset_core_nt`; its API-cache
+  version remains unknown. Parameter dumps and their potentially sensitive
+  contents are not stored as assertion baselines.
+- Added comparison and browser mutation tests to the existing CI pytest
+  command in `.github/workflows/nf-test.yml`. Its pytest exit-status handling
+  remains unchanged. This is a minimal test-selection change, not a workflow
+  rewrite.
+- User decision: keep the failing null-taxonomy regression. Source reports
+  leave a preceding hit's taxonomy visible for some hits with null taxonomy.
+  New expectations require No data for those unavailable ranks; the
+  production fix is a separate `tasks/todo.md` item. Historical multi-HSP
+  reports display only their last HSP; expectations cover that visible
+  segment, not hidden segments.
+- Prepared an ignored local virtual environment and temporary Chrome 158
+  binaries under `/tmp/task16-browser`. Added optional explicit browser/driver
+  paths and sandbox override to the existing driver factory; defaults remain
+  unchanged.
+
+Validation completed so far: 22 comparison tests and eight browser mutation
+checks passed (30 total); both existing CI-gate tests passed; Python syntax
+and `git diff --check` passed. Mutations test the injected value itself,
+not just any unrelated baseline difference, and save differences plus review
+HTML under `/tmp/task16-mutations-final`.
+
+Initial full-suite attempts exposed two implementation errors: a missing
+JSON-result initialization hook and failure to restore the Inputs tab before
+legacy collection. Both were fixed. The full-sample smoke check then completed
+without a collector error; its only failure was the preserved Fungi record
+count expectation (0 versus 193873 in the source report).
+
+Final source suite: all 20 reports completed, 7 passed and 13 failed, with
+zero collector errors. Failures comprise 102 unchanged legacy-assertion
+differences and 151 unavailable-taxonomy rank differences across four samples
+(the user-approved regression). Every other new field matched its
+independently audited source expectation. Reference compatibility: all 20 reports completed, 1 passed and 19 failed,
+with zero collector errors. All original assertions passed against their
+reference HTMLs; all 15129 reference differences belong to the new fields
+whose expectations come from the designated November source reports. Validation uses disjoint pytest selections in isolated working
+directories, with one merged result per sample. Evidence directories: `/tmp/task16-source-validation` and
+`/tmp/task16-reference-validation`, each containing the merged
+`test-report.json`, `review.html`, `summary.json` and per-selection logs.
+The canonical `test/selenium/test-report.json` and `test/selenium/review.html`
+also contain the final source-run results (ignored artifacts). Old interrupted-run evidence is explicitly
+named `initial-*-error.*` and is not final validation evidence.
+
+Full core nf-test was not run: `nf-test.config` and
+`test/core/nextflow.config` retain CUSTOMISE paths and this checkout has no
+`test/core/refdata` directory. Existing core checks were not changed. No
+Nextflow files were edited, so Nextflow lint is not applicable. No extension
+hooks are configured.
+
+Manual user review of new expectations and output drift remains pending.
+Close-out is deferred until after code review, as requested; spec, public
+docs, defect index and changelog have not been closed out.

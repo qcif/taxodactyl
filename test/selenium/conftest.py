@@ -5,6 +5,7 @@ from pathlib import Path
 import pytest
 
 from lib.driver import make_driver
+from lib.report import exact_differences
 
 
 JSON_REPORT_PATH = Path("test-report.json")
@@ -58,6 +59,8 @@ def driver(request):
 def _serialise_value(value):
     if isinstance(value, Path):
         return str(value)
+    if isinstance(value, dict):
+        return {str(k): _serialise_value(v) for k, v in value.items()}
     if isinstance(value, (list, tuple)):
         return [_serialise_value(v) for v in value]
     if isinstance(value, (str, int, float, bool)) or value is None:
@@ -66,21 +69,27 @@ def _serialise_value(value):
 
 
 def _drift_records(report) -> list:
-    return [
-        {
-            "component": a.component,
-            "assertion_id": a.assertion_id,
-            "subject": a.subject,
-            "type": a.assertion_type,
-            "flex": a.flex,
-            "expected": _serialise_value(a.expected),
-            "observed": _serialise_value(a.observed),
-        }
-        for a in report.drifted()
-    ]
+    """Report changed leaves rather than repeating whole scientific tables."""
+    records = []
+    for assertion in report.drifted():
+        differences = [("", assertion.expected, assertion.observed)]
+        if assertion.assertion_type == "exact":
+            differences = list(exact_differences(assertion.expected, assertion.observed)) or differences
+        for path, expected, observed in differences:
+            records.append({
+                "component": assertion.component,
+                "assertion_id": assertion.assertion_id + (f".{path}" if path else ""),
+                "subject": assertion.subject,
+                "type": assertion.assertion_type,
+                "flex": assertion.flex,
+                "expected": _serialise_value(expected),
+                "observed": _serialise_value(observed),
+            })
+    return records
 
 
 def pytest_configure(config):
+    """Initialize the per-session collection of browser test outcomes."""
     config._selenium_json_results = []
 
 

@@ -189,3 +189,67 @@ Fields that reflect a live, non-static resource (e.g. GenBank record counts unde
 ```
 
 `flex` is **not** something to hand-edit in a fixture. It's declared once, in code, next to the collector that extracts the field (see `GENBANK_FLEX_FIELDS` in [lib/database_coverage.py](lib/database_coverage.py)), and is stamped onto the fixture by `testkit ingest`/`testkit promote` purely so reviewers can see the tolerance in effect. `testkit promote` always offers every value that differs from the observed report — including ones within tolerance — so a fixture never silently drifts out of sync with the real report; `flex` only relaxes pass/fail for `pytest`.
+
+## Complete report values
+
+The [coverage inventory](coverage.md) maps fields to all 20 samples.
+
+The `report_values` component adds exact checks alongside the existing
+assertions. It checks complete input and result tables, every BLAST hit,
+publication groups, coverage sections and charts, map captions, and tree
+labels. Lists retain their order and duplicates. Empty lists and false values
+are checked; a missing expectation or missing observation fails. These new
+fields do not use the older count tolerances.
+
+Failures identify the changed field inside a table or collection. The review
+page shows only changed values and includes the accession or taxon where it
+is available. The original assertions keep their existing values and rules.
+
+The first values for these fields come from the reports in
+`2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports`.
+Each fixture records the source path, file digest and reference-data versions
+under `provenance.report_values`. This historical run used taxdump
+`2026-05-08` and the `2026-07-29/subset_core_nt` BLAST database. Its API-cache
+version is unknown. Its values may differ from older reference HTMLs and
+from a current workflow run.
+
+When adding a field, inspect the source report independently of its collector.
+Append only the new assertion and record its source. Preserve all existing
+assertions, including blank values, dates, types and tolerances. For task 16,
+do not use `promote`, rewrite existing expectations or replace reference HTMLs
+to make a run pass. Review legacy differences separately from new-field
+failures.
+
+Run the comparison tests and browser mutation checks from this directory:
+
+```bash
+pytest test_assertions.py -v --dir /path/to/reports
+pytest test_report_mutations.py -v --dir /path/to/reports
+```
+
+The mutation checks need the Scenario_01 report. They change disposable copies
+in pytest's temporary directory and verify that changes beyond the first hit
+or chart bar, wrong flags, missing sections and extra rows are detected. Each
+case saves `differences.txt` and `review.html` next to its temporary report.
+The source report stays unchanged.
+
+To use locally installed browser binaries, set `SELENIUM_CHROME_BINARY` and
+`SELENIUM_CHROMEDRIVER` to their full paths. Without overrides the existing
+ChromeDriverManager setup is used. `SELENIUM_NO_SANDBOX=1` is an explicit
+option for environments that cannot start Chrome's sandbox; it is off by
+default. Activate the repository's `scripts/venv/bin/activate` before Python
+commands, as required by `AGENTS.md`.
+
+### Known selected-hit taxonomy regression
+
+The complete per-hit check requires `No data` for a rank when the source hit
+has no taxonomy. Some reports instead retain the previously selected hit's
+taxonomy because their click handler throws on a null taxonomy record. The
+user chose to keep this regression failing on 2026-12-04. Do not accept the
+stale values, skip those hits or mark this check as an expected failure.
+The production fix is tracked in `tasks/todo.md` separately from task 16.
+
+The supplied historical reports show only the last alignment segment for a
+hit with multiple segments. Their new alignment expectations describe that
+visible segment. Current reports can show all segments; differences from the
+historical display need review, not automatic promotion.
