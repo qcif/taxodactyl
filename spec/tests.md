@@ -69,8 +69,7 @@ directory exist; the BOLD case cannot pass (P1B-D-001..003).
 #### 2.3.1 Core assertion test (replacing the core snapshot)
 
 `test/core/taxodactyl.assertions.nf.test` checks the same single core run with
-named contracts instead of channel-snapshot hashes. Task brief:
-`tasks/12_core_nf_test_assertions.md`; details and commands:
+named contracts instead of channel-snapshot hashes. See task 12_core_nf_test_assertions; details and commands:
 [core README](../test/core/README.md). After a comparison period in which both
 ran, the core snapshot test (`taxodactyl.workflow.nf.test` and its `.snap`) was
 deleted on 2026-11-30, and with it TST-021/TST-022 for `core` in CI. TST-035–TST-039 were numbered
@@ -84,14 +83,14 @@ TST-025–TST-029 on the task branch until #369 took TST-025.
 | TST-038 | Native JUnit is the test-status authority. Because the pinned nf-test collapses `assertAll` failures, the checks also flush structured JSON evidence (`nf-test-assertions.json`); Python renders it and does not re-implement any check. Every failure reads `<file>: <rule>` / `Expected:` / `Actual:` (plus `Difference:` for lists), printing values as they are. `testkit.py render` writes the review page (verdict, run health, needs-attention table, failure-analysis table grouping problems across samples by kind and area, sample × check matrix, cards for problem samples only, static reference list). A failed rule check is labelled "rule failed" and a changed stored value "possible drift"; the label comes only from the kind of check and the page and CI summary state that it is a suggestion, not a diagnosis of the cause. Missing, unexecuted or malformed evidence never renders as a pass; rendering is repeatable offline and cannot change a test result. |
 | TST-039 | `.github/workflows/nf-test.yml` (TST-024) runs the assertion test (`test/core/taxodactyl.assertions.nf.test --ci --junitxml`, with `CORE_REPO_ROOT` and `CORE_ASSERTIONS_OUTPUT` set) against the pinned API-cache fixture. Until 2026-11-30 it ran in its own workflow, `nf-test-core-assertions.yml`, beside the snapshot test; that workflow was deleted and its steps moved into `nf-test.yml`. After the test it writes a summary to the Actions run page, uploads a self-contained `nf-test-review-<runner>` artifact (page plus copies of the files behind each failure, no symlinks) and the page alone, unzipped, as `nf-test-review.html` (browsers may block the zip), routes failed checks to their producing tasks (`bin/collect_artifacts.py --assertions`), runs Selenium (TST-030, TST-040), and on the self-hosted runner also keeps `nf-test-run.tar.gz` in the run's `/var/runner/<run_id>-<attempt>/` (tar keeps symlinks and case-only filename differences; runs of the old workflow are in `/var/runner/assertions-<run_id>-<attempt>/`). It has no flag-baseline step (TST-022) and no snapshot-error CSV. A render failure fails its own step and cannot clear an nf-test failure. |
 
-**Status (2026-11-24).** The user validated the 2026-11-23 core run; its
+**Historical baseline evaluation (2026-11-24).** The user validated the 2026-11-23 core run; its
 core-owned values are the baseline in `test/core/expected/`. Re-evaluating that
 retained run gives three rule failures. Two are `preliminary_id_match.csv` for
 Scenario_04 and barcode_83_P59_Potyviridae_cluster_0_RC205, from production
 defect P3-D-008 (header and row written without a line break). They stay failing
 until a separate fix. The third is a coverage map lost when the run was copied,
-not by the workflow. No full run of the assertion workflow has been recorded
-yet. Data acceptance is recorded separately from those failures and does not
+not by the workflow. This evaluation predates the final assertion workflow and does not establish
+a passing run of it. Data acceptance is recorded separately from those failures and does not
 make them pass. Other scenario snapshots and all Selenium code and fixtures are
 unchanged.
 
@@ -133,9 +132,9 @@ unchanged.
 | TST-G-006 | CI does not install `hmmsearch` or `taxonkit`, so `test_orient` / taxonkit-dependent tests behave differently in CI and locally (*to confirm which are skipped or mocked*). |
 | TST-G-007 | No test that `default.yml` filenames match `conf/filenames.config` usage, or that `default.yml` equals what `dev/generate_default_config.py` would emit (CFG-D-001). |
 | TST-G-008 | No test for the input-validation web service (`services/`). |
-| TST-G-009 | nf-test snapshots contain file hashes of live-API-derived content, so they drift when GBIF/NCBI data change, and nothing distinguishes that drift from a regression. Selenium now tolerates ±10% on GenBank counts (TST-033), but that does not help the snapshots. When an API-cache fixture is pinned (TST-024), the `core` scenario reads frozen responses. Drift then comes only from cache misses (uncached `None`/error results, or code changes to request parameters that create new cache keys, both reported as a warning), live-mode runs (`use_cache=false` or no fixture pinned), or a fixture version bump, which needs a re-baseline. For `core` this gap is closed: the assertion test (§2.3.1) replaced the snapshot (deleted 2026-11-30) with named contracts and leaves report values to Selenium. The scenario_01–04 snapshots are unchanged. |
-| TST-G-010 | `bin/test_flags.py` is documented (`docs/nf-tests.md`) as living in `test/`; it is in `bin/`, and is therefore auto-added to every Nextflow task's `PATH`. The same applies to the other CI-only helpers kept there: `collect_artifacts.py` (new with TST-024), `diff_json_snapshot_to_csv.py`, `collect_flags.sh`. |
-| TST-G-011 | Core stopped comparing the values the report shows on 2026-11-26 (TST-036), before Selenium covers them all. Until Selenium compares them for every sample, these are not compared by either suite where a fixture leaves them empty: flags 1/2/7 and 5.1/5.2 (fixtures incomplete), flag 5.3 and flag 4 (no extractor), source accessions (count only), in-country species (first bar only), coverage taxa per role (substring match), coverage states (partly via `country_message`), tree leaves (title and minimum nodes only) and the full hit accession list (first BLAST row only; a changed list still changes the core fingerprint map). Selenium's pytest step also runs with `set +e`; that its failure fails the job is unconfirmed. |
+| TST-G-009 | The scenario_01–04 snapshots contain hashes of live-API-derived files, so upstream data changes and regressions both appear as hash differences. Selenium count tolerance does not resolve those snapshot differences. Core uses named rule checks and reviewed sequence fingerprints and map filenames instead (TST-035–TST-039); its drift/failure labels describe the kind of check, not the cause. |
+| TST-G-010 | `bin/test_flags.py` lives in `bin/` and is therefore auto-added to every Nextflow task's `PATH`. The same applies to the other CI-only helpers kept there: `collect_artifacts.py` (new with TST-024), `diff_json_snapshot_to_csv.py`, `collect_flags.sh`. |
+| TST-G-011 | Core stopped comparing the values the report shows on 2026-11-26 (TST-036), before Selenium covers them all. Until Selenium compares them for every sample, these are not compared by either suite where a fixture leaves them empty: flags 1/2/7 and 5.1/5.2 (fixtures incomplete), flag 5.3 and flag 4 (no extractor), source accessions (count only), in-country species (first bar only), coverage taxa per role (substring match), coverage states (partly via `country_message`), tree leaves (title and minimum nodes only) and the full hit accession list (first BLAST row only; a changed list still changes the core fingerprint map). Selenium failures fail the CI job (TST-040). |
 
 ## 4a. Defects
 

@@ -26,10 +26,11 @@ workflow used by `qcif/daff-mito-assembly`:
 - Record the task ID, branch, and worktree in `tasks/active.md` on the main
   worktree.
 - Write implementation outcomes into the task brief.
-- On completion, set the brief to `**Status:** done`, move it to
-  `tasks/completed/`, remove its active entry in the created task worktree,
-  and add a line to `tasks/changelog.md`. Commit these lifecycle changes
-  with the implementation and ask the user to merge it.
+- Write code to "Writing standards" in `AGENTS.md`.
+- Close out the task (spec, docs, fixed defects, changelog and task status)
+  with the `close-out` skill, at the time the brief's `**Close-out:**` field
+  says: `with-code` (straight after the code) or `after-code-review` (the user
+  runs it once reviewers agree the code). See "Task completion and handoff".
 - The main worktree may retain its branch/worktree record pending merge; this
   must not leave the completed task marked active in the task worktree.
 
@@ -218,7 +219,15 @@ when the repository has a top-level `tasks/` directory.
    - **Tests before code**: If you need to write tests for contracts, entities, and integration scenarios
    - **Core development**: Implement models, services, CLI commands, endpoints
    - **Integration work**: Database connections, middleware, logging, external services
-   - **Polish and validation**: Unit tests, performance optimization, documentation
+   - **Polish and validation**: Unit tests, performance optimization
+   - **Writing standards**: follow `AGENTS.md`. Aim for code that needs no
+     comments, through clear names and a logical structure. Comment only as a
+     last resort, where the logic is genuinely complicated and a docstring
+     can't say it; never repeat the code or narrate a line's history. Give
+     new Python functions a docstring and new Nextflow processes a short
+     header comment.
+   - Spec, docs, defect and changelog edits belong to close-out (see "Task
+     completion and handoff"), not to this step.
 
 12. Progress tracking and error handling:
    - Report progress after each completed task
@@ -289,50 +298,34 @@ When implementation, required validation, and mandatory hooks are complete,
 finish the task lifecycle in the same dedicated worktree created for the task.
 Resolve all paths below relative to that worktree, not the main checkout.
 
-1. Verify the task's completion criteria are satisfied. If required work or
-   validation remains unresolved, keep the task active and report the blocker.
+1. Verify the task's completion criteria other than close-out are satisfied.
+   If required work or validation remains unresolved, keep the task active
+   and report the blocker.
 2. Update the task brief's `## Outcomes` section with completed work,
    validation results, deviations, and any separate follow-up tasks. Mark
-   completed implementation checklist items where the brief uses them, and
-   replace the brief's lifecycle status with `**Status:** done`.
-3. Move the brief from `tasks/<NN>_<short_name>.md` to
-   `tasks/completed/<NN>_<short_name>.md` within the task worktree.
-4. Remove this task's entry from the task worktree's `tasks/active.md`.
-   Update `tasks/todo.md`, which records only out-of-scope spin-offs, not
-   planned tasks. Remove the items this task addressed. Add one item for
-   each out-of-scope spin-off found during implementation that isn't
-   already covered by a task brief: what needs doing and why, the origin
-   (`task NN_short_name`, issue) and the date. Also list them in the brief's
-   Outcomes. Leave unrelated items alone.
-5. Update links to the moved brief to point to `tasks/completed/`; when
-   modifying specs, prefer saying `task NN_short_name` rather than linking to
-   the movable task file.
-6. If the task fixes defects listed in `spec/defects.md`, delete each fixed
-   defect's row there and in its module spec, and update the severity counts
-   in the summary table. Then `git grep` the defect ID across `spec/` and
-   remove or correct every reference. Where the surrounding text describes
-   the defect or its fix, rewrite it to describe current behaviour rather
-   than history. Do not mark rows as fixed: git history and the linked issue
-   keep the record. Include these edits in the task's commit and PR.
-7. Append one line to `tasks/changelog.md` (create it with a short heading
-   if missing) in the form
-   `- <summary> (task <NN>_<short_name>, #<issue>)`. Write the summary as a
-   release note for users or operators: what changed, not how. Omit the
-   issue reference if there is none. The file is read and cleared at release
-   time, so do not edit or reorder other entries.
-8. Before committing, verify in the task worktree that the completed brief
-   exists with status `done`, the original brief is absent, and the task is no
-   longer listed as active or to-do, and that `tasks/changelog.md` has this
-   task's line. Completion includes these lifecycle edits;
-   do not defer them until merge or leave them only in the main checkout.
-9. Commit the implementation, documentation, tests, and lifecycle changes
-   together in the task worktree. Check the commit includes the completed
-   brief, index and changelog changes, with no uncommitted task changes remaining.
-10. Report the commit, branch, worktree, completed brief path and tests to the user. Do not merge into main automatically, offer to open a pull-request in https://github.com/qcif/taxodactyl instead.
-11. After the user merges the branch (locally or via PR), verify the main worktree reflects the
-   completed lifecycle and remove any remaining tracking entry for this task
-   from its `tasks/active.md`. A pending merge does not keep the task active
-   in the implementation worktree.
+   completed implementation checklist items where the brief uses them.
+3. Commit the implementation and tests, with the brief's Outcomes, in the
+   task worktree.
+4. Read the brief's `**Close-out:**` field. If it is missing or pending, ask
+   the user whether close-out should be done with the code or after code
+   review, and record the answer in the brief.
+5. **with-code:** run the `close-out` skill now, in the task worktree. It
+   edits the spec, docs, fixed defects, changelog and task status, and leaves
+   them uncommitted. Tell the user to review, commit and push them, open the
+   pull request (with `Closes #<issue>`) if there isn't one, and add the
+   `closed-out` label.
+6. **after-code-review:** set `**Status:** awaiting-close-out` in the brief
+   (the task stays in `tasks/active.md`) and commit it. Push and offer to
+   open the pull request in https://github.com/qcif/taxodactyl, with
+   `Closes #<issue>` in its description. Tell the user: "The close-out check
+   on this PR will fail until it's closed out. Once reviewers agree the code,
+   ask me to run close-out for task <NN>." Don't run close-out yourself in
+   this mode.
+7. Report the commits, branch, worktree, brief path, tests and close-out
+   state to the user. Do not merge into main.
+8. After the user merges the branch (locally or via PR), verify the main
+   worktree reflects the completed lifecycle and remove any remaining
+   tracking entry for this task from its `tasks/active.md`.
 
 ## Completion Report
 
@@ -344,15 +337,14 @@ the task active and report the blocker rather than moving it to completed.
 
 - [ ] The selected numbered task brief is complete and contains an `Outcomes`
       section
-- [ ] Implementation was performed in a dedicated branch/worktree
-- [ ] The task brief was moved to `tasks/completed/` only after successful
-      validation
-- [ ] In the created task worktree, the completed brief has `**Status:** done`,
-      the original brief is absent, and the task is absent from `tasks/active.md`
-- [ ] `tasks/todo.md` no longer lists spin-offs this task addressed, and
-      lists any new out-of-scope spin-offs found during implementation
-- [ ] Lifecycle changes were committed with the implementation, and the user
-      received the completed brief path and a merge handoff
+- [ ] Implementation was performed in a dedicated branch/worktree, following
+      "Writing standards" in `AGENTS.md`
+- [ ] with-code: the `close-out` skill ran after successful validation, and
+      the user was told to review, commit and push its edits and add the
+      `closed-out` label
+- [ ] after-code-review: the brief has `**Status:** awaiting-close-out`, and
+      the user was told to run close-out once reviewers agree the code
+- [ ] The user received the brief path and a merge handoff
 - [ ] Implementation validated against specification, plan, and test coverage
 - [ ] Extension hooks dispatched or skipped according to the rules in Mandatory Post-Execution Hooks above
 - [ ] Completion reported to user with summary of completed work

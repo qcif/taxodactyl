@@ -51,3 +51,10 @@ One bullet per item: what needs doing and why, its origin
   (P3-D-008). Task 12's core check `C.pmi` deliberately fails until this is
   fixed (user decision). Add a Python unit test. Origin: task
   12_core_nf_test_assertions, 2026-11-23.
+
+- Extend Selenium checks to cover report values for every core sample
+  (TST-G-011), including flags 4 and 5.3, source accessions, coverage taxa,
+  states and species lists, and tree leaves. Core now checks their structure
+  but does not compare these values with saved expectations. Audit existing
+  fixtures and add the missing checks so changes cannot go unnoticed.
+  Origin: task 12_core_nf_test_assertions, PR #368, 2026-12-04.

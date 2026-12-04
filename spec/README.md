@@ -57,9 +57,48 @@ Where it says "the spec version" or quotes footer provenance, it means
 re-verify against current `main` before trusting this spec on anything
 newer commits may have touched.
 
-Use this spec for spec-driven development: change the spec first, then
-the code; cite requirement IDs (e.g. `NF-WF-061`) in tasks, commits and
-tests.
+Use this spec for spec-driven development: plan the spec change first, in
+the task brief's `## Close-out` checklist (requirement IDs and the planned
+wording), then write the code. The spec files themselves are updated at
+close-out, either with the code or after code review, as the brief records
+(see "Keeping the spec up to date" below). Cite requirement IDs (e.g.
+`NF-WF-061`) in tasks, commits and tests.
+
+## Keeping the spec up to date
+
+Every pull request is closed out before it merges: its spec, docs, fixed
+defects, changelog line and task status are updated together.
+
+- Locally, the `close-out` skill makes these edits in `spec/`, `docs/`,
+  `tasks/` and `README.md` only. It never commits or pushes: the developer
+  reviews, commits and pushes them, then adds the `closed-out` label.
+- Alternatively, adding the `spec-review` label to a PR makes an agent in CI
+  run the `spec-review` skill. It never pushes to the PR's branch: it opens
+  a separate PR of suggested spec and docs updates into that branch, which
+  the author merges (accepts) or closes (rejects). A reviewer then adds
+  `closed-out`.
+- `.github/workflows/close-out-check.yml` fails until the PR has the
+  `closed-out` label (DEP-027).
+- `.github/workflows/spec-review.yml` also runs weekly on `main`, for
+  changes that reached `main` without a pull request, and opens a PR with
+  any fixes (DEP-028).
+
+Where a change usually needs spec or docs updates:
+
+| Changed | Spec | Docs |
+|---|---|---|
+| `scripts/p<N>_*.py` | `python/p<N>-*.md` | `docs/output.md`, `docs/understanding-the-analysis.html` (edit `docs/src/`) |
+| `scripts/src/**` | the `python/p<N>-*.md` of each calling script; `python/modules/*.md` for config, throttle, cache, errors, secrets, flags; `contracts/*.md` for files passed between steps | as above |
+| `scripts/src/report/**` | `python/p6-report.md` | `docs/output.md`, `docs/example_report.html` |
+| `main.nf`, `workflows/`, `subworkflows/`, `modules/` | `nextflow/workflow.md`, `nextflow/processes.md`, `nextflow/error-handling.md` | `docs/detailed_tech.md`, `docs/step_by_step.md` |
+| `nextflow_schema.json`, `conf/`, `nextflow.config` | `nextflow/params.md`, `nextflow/config-profiles.md` | `docs/params.md`, `README.md` |
+| inputs or outputs (folder layout, file names, columns) | `contracts/*.md` | `docs/output.md`, `README.md` |
+| `.github/workflows/` | `tests.md` (test workflows), `deployment.md` (build and process workflows) | `docs/automated_testing.md`, `docs/nf-tests.md` |
+| `test/`, `scripts/tests/`, `bin/` | `tests.md` | `docs/automated_testing.md`, `docs/nf-tests.md` |
+| `scripts/Dockerfile`, `deployment/`, container tags | `deployment.md`, `containers.md`, `reference-data.md` | `docs/azure/` |
+| a fixed bug listed in `defects.md` | remove its row from `defects.md` and its module spec | — |
+
+Docs follow the plain-language rules in `AGENTS.md` ("Writing standards").
 
 ## Conventions
 

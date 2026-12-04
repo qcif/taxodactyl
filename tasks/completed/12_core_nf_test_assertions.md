@@ -1,6 +1,6 @@
 # Task 12 — Core nf-test assertions and HTML failure review
 
-**Status:** active
+**Status:** done
 
 **Scope:** Replace the core workflow channel snapshot with maintainable assertions
 that complement existing Selenium; replace the separate core 5.x flags check with
@@ -1452,7 +1452,57 @@ wording plus this task's text, and checked against `origin/main` `175848e`
   depends on the sidecar's full sequences to show what changed.
 
 
+## Close-out
+
+- [x] Reconcile `spec/tests.md` with the final implementation: TST-035–TST-039
+  cover core assertions, expectations, review and CI; TST-040 covers the
+  Selenium failure gate. Correct the stale gate uncertainty in TST-G-011.
+- [x] Update `docs/nf-tests.md` and verify `docs/automated_testing.md` describes
+  the final core workflow. Replace the obsolete core snapshot refresh guidance
+  with reviewed per-sample promotion. README needs no change: the user-facing
+  analysis workflow is unchanged.
+- [x] Review defects: no production defect is fixed by this task. Retain
+  P3-D-008 and the scenario_01–04 portion of TST-G-009; describe the latter's
+  current scope in both testing spec and defect register. Severity counts
+  are unchanged.
+- [x] Append the operator-facing changelog entry for PR #368.
+- [x] Record final outcomes and validation, move this brief to `tasks/completed/`,
+  remove its active entry and update the spec reference.
+- [x] Preserve the PMI CSV and map-name follow-ups; add the uncovered Selenium
+  values (TST-G-011) to `tasks/todo.md`. No existing to-do item was completed.
+
 ## Outcomes
+
+### Close-out — 2026-12-04
+
+The final implementation uses one core assertion workflow in `nf-test.yml`;
+its snapshot and separate flag gate are removed. Stored expectations contain
+only sequence fingerprints and map filenames. Rule checks remain, and the
+review tool supports offline rendering and explicit ingest/promote. Selenium
+remains unchanged and its failures fail the CI job.
+
+The dated checkpoints below preserve implementation history; their pending
+migration steps and earlier ownership scheme are superseded by Phases 12 and
+17. Baseline acceptance is recorded in the 2026-11-23 update. Subsequent
+reviewed expectation updates are committed, including `a32785c`.
+
+Validation recorded in the task worktree close-out: all 45 focused Python tests passed with
+`PYTHONPATH=scripts GENBANK_CONCURRENCY_TEST=0 python -m unittest discover
+-s scripts/tests -p 'test_nf_test_*.py' -b`, after activating `scripts/venv`.
+Earlier validation records 23 passing Groovy contract scenarios. No production
+code was changed during close-out. A full core run and Selenium were not rerun;
+GitHub Actions status was not verified in that close-out.
+These unit results do not establish a passing end-to-end run.
+
+The close-out edits were applied to `spec-review` at the user's request.
+Validation here was limited to `git diff --check`, task status and reference
+checks; tests were not rerun for these documentation-only edits.
+
+The user-approved scope leaves report-visible values to Selenium without
+extending its fixtures in this task (TST-G-011). That work is now an explicit
+to-do item. The known PMI CSV defect and case-only map filename collision also
+remain separate follow-ups. No new production defect was identified.
+
 
 Implementation checkpoint, 2026-11-23. **Task remains active; manual acceptance
 and full core rerun are outstanding.**
