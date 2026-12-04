@@ -9,6 +9,13 @@ lives here in code. Consumed by:
 
 
 SIMPLE_COMPONENTS = {
+    "report_values": {
+        field: "exact" for field in (
+            "input_sequence", "input_metadata", "overview", "candidates",
+            "toi", "hits", "hit_details", "publications", "coverage",
+            "tree", "candidate_plot",
+        )
+    },
     "input_sequence_modal": {
         "sample_id": "contains",
         "dna_sequence": "contains",
@@ -116,6 +123,7 @@ GROUPED_COMPONENTS = {
 
 
 COMPONENT_ORDER = (
+    "report_values",
     "input_sequence_modal",
     "overview_tab",
     "candidate_tab",

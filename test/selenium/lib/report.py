@@ -1,10 +1,13 @@
 import math
+import json
+from copy import deepcopy
 import re
 from types import SimpleNamespace
 from pathlib import Path
 from typing import Any, Iterator, Optional
 
-from yaml import safe_load, safe_dump
+import yaml
+from yaml import safe_dump
 
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
@@ -231,6 +234,31 @@ def _set_row_subject(ns, subject: str) -> None:
             a.subject = subject
 
 
+def exact_differences(expected, observed, path=""):
+    """Yield changed leaves with row identity for review and failure messages."""
+    if type(expected) is not type(observed):
+        yield path, expected, observed
+    elif isinstance(expected, dict):
+        for key in sorted(expected.keys() | observed.keys()):
+            child = f"{path}.{key}" if path else key
+            if key not in expected or key not in observed:
+                yield child, expected.get(key, "<missing>"), observed.get(key, "<missing>")
+            else:
+                yield from exact_differences(expected[key], observed[key], child)
+    elif isinstance(expected, list):
+        for index in range(max(len(expected), len(observed))):
+            left = expected[index] if index < len(expected) else "<missing>"
+            right = observed[index] if index < len(observed) else "<missing>"
+            identity = left if isinstance(left, dict) else right
+            label = ""
+            if isinstance(identity, dict):
+                label = identity.get("title") or identity.get("accession") or ""
+            child = f"{path}[{index}]" + (f" ({label})" if label else "")
+            yield from exact_differences(left, right, child)
+    elif expected != observed:
+        yield path, expected, observed
+
+
 class Assertion:
     """A single leaf in a Report: id, type, expected value, observed value.
 
@@ -292,6 +320,8 @@ class Assertion:
         self.observed = value
 
     def _parse_value(self) -> Any:
+        if self.assertion_type == "exact":
+            return deepcopy(self.raw_value)
         if self.raw_value is None:
             return None
 
@@ -474,6 +504,14 @@ class Assertion:
     def assert_value(self, actual=_SENTINEL, strict: bool = False, **kwargs):
         """Assert observed against expected. `strict=True` ignores flex
         (used by promote, which should offer every changed value)."""
+        if self.assertion_type == "exact":
+            actual = self._resolve_actual(actual)
+            assert self.expected is not None, f"{self.display_id}: missing expectation"
+            assert actual is not None, f"{self.display_id}: missing observation"
+            assert json.dumps(actual, sort_keys=True) == json.dumps(self.expected, sort_keys=True), (
+                f"{self.display_id}: exact value differs"
+            )
+            return
         if self.expected is None:
             return
 
@@ -503,6 +541,12 @@ class Assertion:
         reports a blank expected value that now has an observed value, so
         promote can fill in fields that were empty when the fixture was
         written."""
+        if self.assertion_type == "exact":
+            try:
+                self.assert_value()
+            except AssertionError:
+                return True
+            return False
         if self.expected is None:
             return strict and not _is_blank(self.observed)
         if self.observed is None:
@@ -516,6 +560,8 @@ class Assertion:
     def observed_for_yaml(self) -> Any:
         """Return the observed value shaped for YAML serialisation."""
         val = self.observed
+        if self.assertion_type == "exact":
+            return deepcopy(val)
         if val is None:
             return None
         if self.assertion_type == "list":
@@ -659,10 +705,19 @@ class Report:
             return
         lines = ["Drifted assertions:"]
         for a in drifted:
-            lines.append(
-                f"  [{a.display_id}] "
-                f"expected {a.expected!r}, observed {a.observed!r}"
-            )
+            if a.assertion_type == "exact":
+                differences = list(exact_differences(a.expected, a.observed))
+                if not differences:
+                    differences = [("", a.expected, a.observed)]
+                for path, expected, observed in differences:
+                    lines.append(
+                        f"  [{a.display_id}.{path}] expected {expected!r}, observed {observed!r}"
+                    )
+            else:
+                lines.append(
+                    f"  [{a.display_id}] "
+                    f"expected {a.expected!r}, observed {a.observed!r}"
+                )
         raise AssertionError("\n".join(lines))
 
     def drifted(self, strict: bool = False) -> list:
@@ -731,6 +786,8 @@ class Report:
         data = {"sample_id": self.sample_id}
         if self.date:
             data["date"] = self.date
+        if getattr(self, "provenance", None):
+            data["provenance"] = self.provenance
         data["components"] = components
         with open(path, "w") as f:
             safe_dump(
@@ -855,7 +912,7 @@ def _build_ns_from_yaml_assertions(
 
 def parse_yaml(path: Path):
     with open(path, "r") as f:
-        data = safe_load(f)
+        data = yaml.load(f, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
 
     sample_id = data.get('sample_id')
     if not sample_id:
@@ -880,6 +937,18 @@ def parse_yaml(path: Path):
             )
 
     report = Report(sample_id, assertions, date=date)
+    report.provenance = data.get("provenance")
+    if not hasattr(report, "report_values"):
+        report.report_values = SimpleNamespace()
+    for field, kind in SIMPLE_COMPONENTS["report_values"].items():
+        existing = getattr(report.report_values, field, None)
+        if existing is not None and existing.assertion_type != kind:
+            raise ValueError(f"{path}: report_values.{field} must use {kind}")
+        if existing is None:
+            setattr(report.report_values, field, Assertion(
+                None, "report_values", sample_id,
+                assertion_id=field, assertion_type=kind,
+            ))
 
     for component in special_components:
         component_id = component['id']
