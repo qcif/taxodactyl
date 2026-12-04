@@ -304,9 +304,9 @@ nf-test test test/scenario_01/taxodactyl.workflow.nf.test --update-snapshot
 
 This will regenerate the `.snap` file with new expected outputs.
 
-For the `core` scenario, regenerate the snapshot, flag baselines and
-Selenium expected reports from a **cached** run against the pinned
-API-cache fixture (see [API response cache](#api-response-cache)), never
+For the `core` scenario, review and update the per-sample expectations with
+`test/core/testkit.py promote`, and update the Selenium expected reports,
+from a **cached** run against the pinned API-cache fixture (see [API response cache](#api-response-cache)), never
 from a live run. Otherwise the baselines contain live API data and the
 next cached run drifts. A new fixture version always needs a re-baseline
 in the same PR.
@@ -353,9 +353,11 @@ To run a different test scenario (e.g., scenario_02):
 Point `nf-test.config` at it (`testsDir "test/coverage"`, `configFile "test/coverage/nextflow.config"`)
 and see `test/coverage/README.md`. It needs the taxdump but no BLAST database.
 
-## Core assertion review (task 12)
+## Core assertion review
 
-Core now uses named workflow/file contracts and a structured assertion sidecar.
+The core review page shows which sample and file failed a check, with the
+expected and actual result. Core checks the files and their relationships,
+and saves the results in `nf-test-assertions.json`.
 Use the explicit core configuration and `--ci --junitxml` invocation in
 [test/core/README.md](../test/core/README.md#run-the-test-and-open-the-review-page); the root
 configuration currently selects scenario_04 and has unresolved placeholders.
