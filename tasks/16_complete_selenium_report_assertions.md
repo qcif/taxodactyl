@@ -1,6 +1,6 @@
 # Task 16 — Complete Selenium report-value assertions
 
-**Status:** active
+**Status:** awaiting-close-out
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
 **Implementation authorization:** authorized by user via speckit-implement on 2026-12-04
@@ -220,3 +220,15 @@ hooks are configured.
 Manual user review of new expectations and output drift remains pending.
 Close-out is deferred until after code review, as requested; spec, public
 docs, defect index and changelog have not been closed out.
+
+Implementation and required local validation are complete. Implementation
+commit: `c683fab`. The task is awaiting close-out after code review; manual
+review of new values and existing differences remains pending. The
+intentionally failing taxonomy check is retained by explicit user decision,
+not skipped or marked xfail. The PR close-out check will fail until the user
+reviews, commits and pushes close-out changes and adds `closed-out`.
+
+Push is pending explicit destination approval. Automatic approval review
+rejected pushing this branch to `https://github.com/qcif/taxodactyl.git`
+because it would export implementation and fixture data to an origin the
+reviewer considered unverified. No push or PR creation has occurred.
