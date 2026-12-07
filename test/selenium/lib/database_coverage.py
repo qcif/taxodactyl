@@ -236,3 +236,13 @@ class DatabaseCoverageCollector:
                 button_attr="onclick",
                 min_cells=8,
             )
+
+        from lib.complete import pane_values, collect_coverage
+        from lib.additions import coverage_targets, observe_group_details
+        summary = pane_values(driver, SUMMARY_TAB_ID, SUMMARY_PANE_ID)
+        candidates = pane_values(driver, CANDIDATE_TAB_ID, CANDIDATE_PANE_ID)
+        report.set_observed('database_coverage', {'targets': coverage_targets(summary, candidates)})
+        coverage = collect_coverage(driver)
+        for group in ('pmi', 'toi', 'candidate'):
+            observe_group_details(report, 'database_coverage', group,
+                                  [item for item in coverage if item['role'] == group])

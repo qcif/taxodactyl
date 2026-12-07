@@ -9,6 +9,25 @@ components:
   - id: dna_sequence
     type: contains
     value: GTTGGGTGTTGTAGGCTTGG
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - NA
+    - - Preliminary ID
+      - Tospovirus
+    - - Taxa of interest
+      - Tospovirus
+    - - Country
+      - ''
+    - - Host
+      - ''
+    - - Classification
+      - viruses
+    - - Sequencing platform
+      - ''
+    - - Sequencing read coverage
+      - ''
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -43,6 +62,32 @@ components:
   - id: matching_species_weak
     type: int
     value: '0'
+  - id: summary_rows
+    type: exact
+    value:
+    - - No candidates identified
+  - id: target_rows
+    type: exact
+    value:
+    - - taxon: Tospovirus
+        cells:
+        - '10071'
+        - '-'
+        - ''
+        - NCBI BLAST
+        match: NA
+    - - taxon: Tospovirus
+        cells:
+        - '10071'
+        - '-'
+        - ''
+        - NCBI BLAST
+  - id: explanations
+    type: exact
+    value:
+    - 'Outcome: Identification not possible (potential unknown species). Reasoning: No candidate species matched.'
+    - 'Outcome: Cannot confirm or reject the preliminary ID. Reasoning: Insufficient evidence due to inconclusive taxonomy of the sample.'
+    - 'Outcome: None of the taxa of interest matched the candidates species. Reasoning: Taxon of interest NOT detected in candidate species.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -72,6 +117,20 @@ components:
   - id: lowest_hit
     type: float
     value: '83.6'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - 'Outcome: Identification not possible (potential unknown species). Reasoning: No candidate species matched.'
+  - id: plot
+    type: exact
+    value: []
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -95,6 +154,10 @@ components:
   - id: publication
     type: list
     value: []
+  - id: row_order
+    type: exact
+    value:
+    - No candidate species identified
 - id: database_coverage
   pmi:
   - assertions:
@@ -141,6 +204,38 @@ components:
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Tospovirus. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        target:
+          present: true
+          heading: Database coverage of Tospovirus
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Tospovirus
+          coverage_percent: []
+          species_order: []
+          counts: []
+          messages:
+          - 'The analysis could not be completed because an error occurred Reasoning: Please see error messages displayed in the Database Coverage report'
+          - 'Issues encountered: No related species found in genus ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target species to be present. No related species found in genus ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target species to be present.'
+        country:
+          present: true
+          heading: Database coverage of species in genus Tospovirus that occur in country of origin
+          flag3: []
+          numbers: []
+          species: []
+          messages: []
   toi:
   - assertions:
     - id: title
@@ -186,9 +281,55 @@ components:
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Tospovirus. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        target:
+          present: true
+          heading: Database coverage of Tospovirus
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Tospovirus
+          coverage_percent: []
+          species_order: []
+          counts: []
+          messages:
+          - 'The analysis could not be completed because an error occurred Reasoning: Please see error messages displayed in the Database Coverage report'
+          - 'Issues encountered: No related species found in genus ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target species to be present. No related species found in genus ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target species to be present.'
+        country:
+          present: true
+          heading: Database coverage of species in genus Tospovirus that occur in country of origin
+          flag3: []
+          numbers: []
+          species: []
+          messages: []
   candidate: []
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Tospovirus
+      state: ''
+    - role: toi
+      taxon: Tospovirus
+      state: ''
 - id: publication_modal
   candidates: []
+  assertions:
+  - id: subjects
+    type: exact
+    value: []
 - id: blast_modal
   assertions:
   - id: title
@@ -248,6 +389,48 @@ components:
   - id: species
     type: contains
     value: Nicotiana sylvestris
+  - id: accessions
+    type: exact
+    value:
+    - XM_070154973
+    - XM_070160998
+  - id: later_rows
+    type: exact
+    value:
+    - - '2'
+      - XM_070160998
+      - 'PREDICTED: Nicotiana sylvestris uncharacterized protein (LOC138880819), mRNA'
+      - '159'
+      - 83.6%
+      - '109.517'
+      - '6.74e-22'
+      - 59.6%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: XM_070154973
+      alignment: 'HSP 1/1 Alignment length: 38 Identity: 100% E-value: 9.39423e-12 Bitscore: 75.8181 Query 225 TCCCTTTTCT TGGACGTGCC ACCAGACTGT AGAGCCTT |||||||||| |||||||||| |||||||||| |||||||| Sbjct 749 TCCCTTTTCT TGGACGTGCC ACCAGACTGT AGAGCCTT'
+      rank: 1
+    - accession: XM_070160998
+      alignment: 'HSP 1/1 Alignment length: 159 Identity: 83.6% E-value: 6.73924e-22 Bitscore: 109.517 Query 1 GTTGGGTGTT GTAGGCTTGG TAGACGTGTG CGGGTTGGGA GTATCTGGGT GAAGTAGGTT GATATGTGGG TGGTGGAGGT |||||| ||| || |||||| || || |||| || ||||| ||||| ||| ||||| | || |||||||||| |||||||||| Sbjct 1216 GTTGGGAGTT ATATGCTTGG TACACATGTG CGTCATGGGA ATATCTTGGT GAAGTGGATT GATATGTGGG TGGTGGAGGT Query 81 GATTGGTAAG TAGGTGGTGG AGCTTGGTAA GAGGGCGAGG GTGCTTGGTA ATTTGGGGTA GGTTGATATG TGAGTGGAG |||||||| | |||||||| | |||||| ||| |||| |||||||||| | |||||| |||||||||| | ||| ||| Sbjct 1296 GATTGGTAGG CGGGTGGTGG AATTTGGTAT ATGGGTGAGG GTGCTTGGTA ACTTGGGGAG GGTTGATATG TTAGTAGAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Viridiplantae
+      - - Phylum
+        - Streptophyta
+      - - Class
+        - Magnoliopsida
+      - - Order
+        - Solanales
+      - - Family
+        - Solanaceae
+      - - Genus
+        - Nicotiana
+      - - Species
+        - Nicotiana sylvestris
+      rank: 2
 - id: tree_modal
   assertions:
   - id: title
@@ -256,6 +439,11 @@ components:
   - id: min_node
     type: min
     value: null
+  - id: tree
+    type: exact
+    value:
+      present: false
+      leaves: []
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -294,312 +482,107 @@ components:
   - id: match_identity
     type: list
     value: []
-- id: report_values
-  assertions:
-  - id: input_sequence
+  - id: row_order
     type: exact
     value:
-      header: '>barcode_71_RID8937-1_MOL-016_cluster_14_RC424'
-      sequence: GTTGGGTGTTGTAGGCTTGGTAGACGTGTGCGGGTTGGGAGTATCTGGGTGAAGTAGGTTGATATGTGGGTGGTGGAGGTGATTGGTAAGTAGGTGGTGGAGCTTGGTAAGAGGGCGAGGGTGCTTGGTAATTTGGGGTAGGTTGATATGTGAGTGGAGGTATTGGGTAGGTTCGGTATTTGATTGGGGATTTTGTTCTCTGTGCAACCATCACGGCACTTACGTCCCTTTTCTTGGACGTGCCACCAGACTGTAGAGCCTTCATTG
-  - id: input_metadata
-    type: exact
-    value:
-    - - Sample ID
-      - barcode_71_RID8937-1_MOL-016_cluster_14_RC424
-    - - Locus
-      - NA
-    - - Preliminary ID
-      - Tospovirus
-    - - Taxa of interest
-      - Tospovirus
-    - - Country
-      - ''
-    - - Host
-      - ''
-    - - Classification
-      - viruses
-    - - Sequencing platform
-      - ''
-    - - Sequencing read coverage
-      - ''
-    - - Query DNA sequence
-      - View
-  - id: overview
-    type: exact
-    value:
-      tables:
-      - - - No candidates identified
-      - - - Tospovirus
-          - NA
-          - '10071'
-          - '-'
-          - ''
-          - NCBI BLAST
-        - - 'Flag 7NA Outcome: Cannot confirm or reject the preliminary ID. Reasoning: Insufficient evidence due
-            to inconclusive taxonomy of the sample.'
-      - - - Tospovirus
-          - ''
-          - '10071'
-          - '-'
-          - ''
-          - NCBI BLAST
-        - - 'Flag 2B Outcome: None of the taxa of interest matched the candidates species. Reasoning: Taxon of interest
-            NOT detected in candidate species.'
-      flags:
-      - Flag 1E
-      - Flag 7NA
-      - Flag 2B
-      messages:
-      - 'Inconclusive Flag 1E Outcome: Identification not possible (potential unknown species). Reasoning: No candidate
-        species matched.'
-  - id: candidates
-    type: exact
-    value:
-      tables:
-      - - - Minimum alignment length
-          - 300bp
-        - - Minimum query coverage
-          - 85.0%
-      - - - STRONG MATCH
-          - ≥ 98.5%
-          - '0'
-          - '0'
-        - - MODERATE MATCH
-          - ≥ 93.5%
-          - '0'
-          - '0'
-        - - NO MATCH
-          - < 93.5%
-          - '0'
-          - '0'
-      - - - No candidate species identified
-      flags:
-      - Flag 1E
-      messages:
-      - 'Flag 1E Outcome: Identification not possible (potential unknown species). Reasoning: No candidate species
-        matched.'
-      - NO MATCH < 93.5% 0 0
-  - id: toi
-    type: exact
-    value:
-      tables:
-      - - - Tospovirus
-          - Did not match any candidate
-          - ''
-      flags:
-      - Flag 2B
-      messages:
-      - 'Flag 2B Outcome: None of the taxa of interest matched the candidates species. Reasoning: Taxon of interest
-        NOT detected in candidate species.'
-  - id: hits
-    type: exact
-    value:
-    - - '1'
-      - XM_070154973
-      - 'PREDICTED: Nicotiana sylvestris uncharacterized protein (LOC138876080), mRNA'
-      - '38'
-      - 100.0%
-      - '75.8181'
-      - '9.39e-12'
-      - 14.2%
-    - - '2'
-      - XM_070160998
-      - 'PREDICTED: Nicotiana sylvestris uncharacterized protein (LOC138880819), mRNA'
-      - '159'
-      - 83.6%
-      - '109.517'
-      - '6.74e-22'
-      - 59.6%
-  - id: publications
-    type: exact
-    value: []
-  - id: coverage
-    type: exact
-    value:
-    - role: pmi
-      title: Database coverage of Preliminary Morphology ID Tospovirus
-      messages:
-      - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided
-        for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon,
-        and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore,
-        it is possible that the database has no representation of this taxon, which means that it cannot be confidently
-        excluded as an identity for the sample based on sequence alignment alone.'
-      - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species
-        records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly
-        and a genus of fungus).'
-      - 'Flag 5.1A: The reference data supports this taxon well Reasoning: The taxon is well represented in reference
-        database (>5 entries)'
-      - 'Flag 5.2ERR: The analysis could not be completed because an error occurred Reasoning: Please see error
-        messages displayed in the Database Coverage report'
-      - 'Issues encountered: No related species found in genus ''Tospovirus''. This indicates an error in the GBIF
-        API, since we would expect at least the target species to be present. No related species found in genus
-        ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target species
-        to be present.'
-      - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
-      target:
-        present: true
-        heading: Database coverage of Tospovirus
-        messages:
-        - 'Flag 5.1A: The reference data supports this taxon well Reasoning: The taxon is well represented in reference
-          database (>5 entries)'
-        numbers:
-        - 10,071 records
-        species: []
-      related:
-        present: true
-        heading: Database coverage of species in genus Tospovirus
-        messages:
-        - 'Flag 5.2ERR: The analysis could not be completed because an error occurred Reasoning: Please see error
-          messages displayed in the Database Coverage report'
-        - 'Issues encountered: No related species found in genus ''Tospovirus''. This indicates an error in the
-          GBIF API, since we would expect at least the target species to be present. No related species found in
-          genus ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target
-          species to be present.'
-        numbers: []
-        species: []
-      country:
-        present: true
-        heading: Database coverage of species in genus Tospovirus that occur in country of origin
-        messages:
-        - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
-        numbers: []
-        species: []
-      maps:
-      - caption: Global occurrence records for Tospovirus. Note that the occurrence data are not exhaustive, since
-          the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to
-          occur in regions not shown on the map.
-        images:
-        - alt: Map of database coverage
-          loaded: true
-    - role: toi
-      title: Database coverage of Taxon of Interest Tospovirus
-      messages:
-      - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided
-        for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon,
-        and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore,
-        it is possible that the database has no representation of this taxon, which means that it cannot be confidently
-        excluded as an identity for the sample based on sequence alignment alone.'
-      - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species
-        records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly
-        and a genus of fungus).'
-      - 'Flag 5.1A: The reference data supports this taxon well Reasoning: The taxon is well represented in reference
-        database (>5 entries)'
-      - 'Flag 5.2ERR: The analysis could not be completed because an error occurred Reasoning: Please see error
-        messages displayed in the Database Coverage report'
-      - 'Issues encountered: No related species found in genus ''Tospovirus''. This indicates an error in the GBIF
-        API, since we would expect at least the target species to be present. No related species found in genus
-        ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target species
-        to be present.'
-      - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
-      target:
-        present: true
-        heading: Database coverage of Tospovirus
-        messages:
-        - 'Flag 5.1A: The reference data supports this taxon well Reasoning: The taxon is well represented in reference
-          database (>5 entries)'
-        numbers:
-        - 10,071 records
-        species: []
-      related:
-        present: true
-        heading: Database coverage of species in genus Tospovirus
-        messages:
-        - 'Flag 5.2ERR: The analysis could not be completed because an error occurred Reasoning: Please see error
-          messages displayed in the Database Coverage report'
-        - 'Issues encountered: No related species found in genus ''Tospovirus''. This indicates an error in the
-          GBIF API, since we would expect at least the target species to be present. No related species found in
-          genus ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target
-          species to be present.'
-        numbers: []
-        species: []
-      country:
-        present: true
-        heading: Database coverage of species in genus Tospovirus that occur in country of origin
-        messages:
-        - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
-        numbers: []
-        species: []
-      maps:
-      - caption: Global occurrence records for Tospovirus. Note that the occurrence data are not exhaustive, since
-          the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to
-          occur in regions not shown on the map.
-        images:
-        - alt: Map of database coverage
-          loaded: true
-  - id: tree
-    type: exact
-    value:
-      present: false
-      leaves: []
-  - id: candidate_plot
-    type: exact
-    value: []
-  - id: hit_details
-    type: exact
-    value:
-    - accession: XM_070154973
-      alignment: 'HSP 1/1 Alignment length: 38 Identity: 100% E-value: 9.39423e-12 Bitscore: 75.8181 Query 225 TCCCTTTTCT
-        TGGACGTGCC ACCAGACTGT AGAGCCTT |||||||||| |||||||||| |||||||||| |||||||| Sbjct 749 TCCCTTTTCT TGGACGTGCC ACCAGACTGT
-        AGAGCCTT'
-      taxonomy:
-      - - Domain
-        - Eukaryota
-      - - Kingdom
-        - Viridiplantae
-      - - Phylum
-        - Streptophyta
-      - - Class
-        - Magnoliopsida
-      - - Order
-        - Solanales
-      - - Family
-        - Solanaceae
-      - - Genus
-        - Nicotiana
-      - - Species
-        - Nicotiana sylvestris
-    - accession: XM_070160998
-      alignment: 'HSP 1/1 Alignment length: 159 Identity: 83.6% E-value: 6.73924e-22 Bitscore: 109.517 Query 1 GTTGGGTGTT
-        GTAGGCTTGG TAGACGTGTG CGGGTTGGGA GTATCTGGGT GAAGTAGGTT GATATGTGGG TGGTGGAGGT |||||| ||| || |||||| || || ||||
-        || ||||| ||||| ||| ||||| | || |||||||||| |||||||||| Sbjct 1216 GTTGGGAGTT ATATGCTTGG TACACATGTG CGTCATGGGA
-        ATATCTTGGT GAAGTGGATT GATATGTGGG TGGTGGAGGT Query 81 GATTGGTAAG TAGGTGGTGG AGCTTGGTAA GAGGGCGAGG GTGCTTGGTA
-        ATTTGGGGTA GGTTGATATG TGAGTGGAG |||||||| | |||||||| | |||||| ||| |||| |||||||||| | |||||| |||||||||| | |||
-        ||| Sbjct 1296 GATTGGTAGG CGGGTGGTGG AATTTGGTAT ATGGGTGAGG GTGCTTGGTA ACTTGGGGAG GGTTGATATG TTAGTAGAG'
-      taxonomy:
-      - - Domain
-        - Eukaryota
-      - - Kingdom
-        - Viridiplantae
-      - - Phylum
-        - Streptophyta
-      - - Class
-        - Magnoliopsida
-      - - Order
-        - Solanales
-      - - Family
-        - Solanaceae
-      - - Genus
-        - Nicotiana
-      - - Species
-        - Nicotiana sylvestris
+    - Tospovirus
+
 provenance:
-  report_values:
+  input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
     sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
     source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
     taxdump: '2026-05-08'
     blastdb: 2026-07-29/subset_core_nt
     api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
     fields:
-    - input_sequence
-    - input_metadata
-    - overview
-    - candidates
-    - toi
-    - hits
-    - publications
-    - coverage
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
     - tree
-    - candidate_plot
-    - hit_details
-    null_taxonomy_contract: "Require No data instead of stale taxonomy; user decision 2026-12-04"
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)

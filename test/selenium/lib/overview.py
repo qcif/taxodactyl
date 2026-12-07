@@ -31,6 +31,14 @@ class OverviewCollector(TabCollector):
     tab_id = "results-summary-tab"
     pane_id = "results-summary"
 
+    def collect(self, driver, report):
+        """Collect legacy summary fields and the previously uncovered cells."""
+        from lib.complete import pane_values
+        from lib.additions import overview_additions
+        super().collect(driver, report)
+        report.set_observed(self.component_id, overview_additions(
+            pane_values(driver, self.tab_id, self.pane_id)))
+
     def _extract_conclusion_text(self, pane):
         alerts = pane.find_elements(By.CSS_SELECTOR, "div.alert")
         if not alerts:

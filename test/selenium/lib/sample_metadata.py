@@ -54,6 +54,11 @@ class InputSequenceModalCollector(Collector):
         self._sequence = sequence
         report.set_observed(self.component_id, self._collect_dict(modal))
         _close_input_modal(modal, driver)
+        from lib.complete import evaluate
+        report.set_observed(self.component_id, {'metadata': evaluate(driver, """
+            return rows(document.querySelector('#overview table.table-striped'))
+                .filter(row => !['Sample ID', 'Query DNA sequence'].includes(row[0]));
+        """)})
 
     def _extract_sample_id(self, modal):
         return self._sample_id

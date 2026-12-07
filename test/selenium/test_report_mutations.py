@@ -5,14 +5,17 @@ from pathlib import Path
 import pytest
 
 from lib.complete import (
-    collect_coverage, collect_hits, collect_publications, collect_tree, pane_values,
+    collect_coverage, collect_hits, collect_publications, collect_tree, pane_values, hit_selection,
 )
 from lib.report import Report, exact_differences, find_report_html, parse_yaml
 from lib.render import render_html
+from lib.additions import hit_additions, publication_additions, coverage_additions, overview_additions
 from conftest import _drift_records
 
 
 MUTATIONS = [
+    ('hit_details', "const original = showBlastHit; showBlastHit = function(i) { original(i); if (i === 4) document.querySelector('#selectedHitAlignment').textContent = 'WRONG_ALIGNMENT'; };"),
+    ('hit_details', "const original = showBlastHit; showBlastHit = function(i) { original(i); if (i === 4) document.querySelector('#selectedHitTaxonomy td').textContent = 'WRONG_TAXONOMY'; };"),
     ('hits', "document.querySelectorAll('#blastHitsModal tr.interactive')[1].children[1].textContent = 'WRONG_ACCESSION';"),
     ('publications', "document.querySelector('.source tbody tr td a').textContent = 'WRONG_SOURCE';"),
     ('publications', "const e = document.querySelector('.modal[id^=publicationsModal] .badge'); e.textContent = 'Flag 4Z';"),
@@ -25,7 +28,7 @@ MUTATIONS = [
 
 
 @pytest.mark.parametrize('field,mutation', MUTATIONS, ids=[
-    'second-hit', 'source-accession', 'flag-4', 'flag-5-3',
+    'selected-alignment', 'selected-taxonomy', 'unselected-hit', 'source-accession', 'flag-4', 'flag-5-3',
     'later-country-bar', 'tree-leaf', 'missing-section', 'extra-target',
 ])
 def test_changed_report_value_fails(driver, reports_dir, tmp_path, field, mutation):
@@ -37,18 +40,29 @@ def test_changed_report_value_fails(driver, reports_dir, tmp_path, field, mutati
     mutated = tmp_path / original.name
     mutated.write_text(html.replace('</body>', injection + '</body>'))
     driver.get(mutated.as_uri())
-    if field == 'hits':
-        observed = collect_hits(driver)[0]
+    if field == 'hit_details':
+        observed = hit_additions(*collect_hits(driver, hit_selection('Scenario_01')))['selected_details']
+    elif field == 'hits':
+        observed = hit_additions(*collect_hits(driver, hit_selection('Scenario_01')))['later_rows']
     elif field == 'publications':
-        observed = collect_publications(driver)
+        observed = publication_additions(collect_publications(driver)[0])
     elif field == 'coverage':
-        observed = collect_coverage(driver)
+        observed = coverage_additions(collect_coverage(driver)[0])
     elif field == 'tree':
         observed = collect_tree(driver)
     else:
-        observed = pane_values(driver, 'results-summary-tab', 'results-summary')
-    report = parse_yaml(Path('expected/13_Scenario_01.yaml'))
-    assertion = getattr(report.report_values, field)
+        observed = overview_additions(pane_values(driver, 'results-summary-tab', 'results-summary'))['target_rows']
+    report = parse_yaml(Path(__file__).resolve().parent / 'expected/13_Scenario_01.yaml')
+    if field == 'publications':
+        assertion = report.publication_modal.candidates[0].details
+    elif field == 'coverage':
+        assertion = report.database_coverage.pmi[0].details
+    else:
+        component, name = {'hits': ('blast_modal', 'later_rows'),
+                           'tree': ('tree_modal', 'tree'),
+                           'overview': ('overview_tab', 'target_rows'),
+                           'hit_details': ('blast_modal', 'selected_details')}[field]
+        assertion = getattr(getattr(report, component), name)
     assert assertion.expected is not None, f"Missing baseline: {field}"
     assertion.set_observed(observed)
     assert assertion.is_drifted(), f'Mutation escaped {field}'
@@ -59,6 +73,8 @@ def test_changed_report_value_fails(driver, reports_dir, tmp_path, field, mutati
         'overview': 'Unexpected target',
     }
     marker = markers.get(field)
+    if field == 'hit_details':
+        marker = 'WRONG_ALIGNMENT' if 'WRONG_ALIGNMENT' in mutation else 'WRONG_TAXONOMY'
     if field == 'publications':
         marker = 'WRONG_SOURCE' if 'WRONG_SOURCE' in mutation else 'Flag 4Z'
     if field == 'coverage':

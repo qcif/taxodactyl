@@ -26,23 +26,42 @@ the fixture provenance. Existing assertions remain unchanged.
 | SME25-221 | 500 | 0 | 2 | 0 |
 | VE24-1351_COI | 500 | 15 | 5 | 22 |
 
-Every sample has complete input sequence and metadata, overview/candidate/TOI
-table rows and visible flags/messages, all hit rows, publication groups,
-coverage sections and charts, map outcomes, tree presence/labels and candidate
-boxplot availability. An empty collection is an asserted result, not an omitted
-check. Targets without modal buttons remain covered by the complete table rows.
+Every sample keeps its original assertions and adds missing checks in the
+same sections. [consolidation.json](consolidation.json) records source hashes,
+legacy preservation, independently audited values, selected counts, every
+available missing-rank pattern and preserved legacy differences. The fixed
+selection is in [hit_selection.json](hit_selection.json). All 20 sources were
+matched by sample ID. The independent audit compared E-values numerically
+where decimal and scientific notation differed; browser expectations retain
+the literal displayed notation.
 
-Historical snapshot families map to these fields as follows:
-
-| Snapshot or issue area | New field | Existing responsibility retained |
+| Earlier aggregate | Destination and retained checks | Overlap removed |
 |---|---|---|
-| Query title / input | `input_sequence`, `input_metadata` | Input identity checks |
-| Hits JSON | `hits`, `hit_details` | First-hit checks; core sequence fingerprints and file relationships |
-| Candidates / taxonomy / TOIs / flags 1, 2, 7 | `overview`, `candidates`, `toi` | Legacy summary/table/flag checks; core rule checks |
-| Aggregated sources / flag 4 | `publications` | Legacy source counts; core source rules |
-| Coverage roles, flags 5.x, states, charts, maps | `coverage` plus complete table rows | Legacy count tolerances; core structure and map filenames |
-| Phylogeny | `tree` | Legacy title/minimum nodes; core FASTA/Newick rules |
-| Candidate identity boxplot | `candidate_plot` | No pixel/hash snapshot |
+| Input sequence/metadata | `input_sequence_modal.metadata` | Existing sample ID and sequence preview remain authoritative; no second full-sequence assertion |
+| Overview | `overview_tab.summary_rows`, `target_rows`, `explanations` | Flag codes, conclusion label and the first TOI match icon; species membership/order is retained |
+| Candidates | `candidate_tab.analysis_settings`, `explanations`, `plot`; `candidate_tab_table.row_order` | Legacy table cell values, threshold/count cells, and flag code |
+| TOIs | `toi_table.row_order` | Existing outcome/reasoning, flag, and table cell values |
+| Hits/details | `blast_modal.accessions`, `later_rows`, `selected_details` | First-row cell values and first-hit taxonomy remain in legacy fields; alignment detail is new |
+| Publications | `publication_modal.subjects` and `candidates[].details`, keyed by candidate name | Existing modal title/source count; flag 4 occurs once, outside explanatory text |
+| Coverage | `database_coverage.targets` and each role's `details`, keyed by target | Titles, target/related totals, flags 5.1/5.2, the maximum related-chart count and legacy country message |
+| Tree | `tree_modal.tree` | Legacy title/minimum node checks remain; exact leaf mapping and explicit absence are new |
+
+The related section retains its displayed percentage. Its chart retains full species order and all counts except the maximum
+count already checked by the legacy field. Country series retain complete
+species/count pairs. Section messages omit separately checked flag codes.
+Membership checks retain duplicates and order; they do not replace legacy
+partial cell assertions. Every preserved conflicting value is listed in
+`consolidation.json`, including blanks and count differences. Existing
+assertions in separate original UI sections remain separate.
+
+Targets without modal buttons are checked in `database_coverage.targets`.
+Publication modals without legacy rows get new named rows, including empty
+source lists. A missing tree has an explicit `present: false` expectation.
+The supplied reports do not render a separate reason for an absent tree or
+boxplot, so none is invented. No no-hit sample exists in this source run.
+
+Core retains raw-file integrity, hit fingerprints, map filenames and the
+workflow rules. Browser checks do not compare file hashes or hidden values.
 
 The historical multi-HSP hit renderer displays only the final HSP. Additional
 segments are not visible in these source reports and are not assigned a

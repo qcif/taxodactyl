@@ -5,7 +5,6 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
 from lib.report import open_tab
-from lib.candidate import close_modal
 
 
 DOM_HELPERS = r"""
@@ -66,8 +65,8 @@ def pane_values(driver, tab, pane_id):
     """, pane)
 
 
-def collect_hits(driver):
-    """Read every unfiltered hit row and exercise each row's detail renderer."""
+def collect_hits(driver, selection):
+    """Read every unfiltered hit row and exercise fixed accession/rank selections."""
     if not driver.find_elements(By.ID, 'blastHitsModal'):
         return [], []
     modal = open_report_modal(driver, 'blastHitsModal')
@@ -77,17 +76,21 @@ def collect_hits(driver):
         const hitRows = Array.from(table.querySelectorAll('tr.interactive'));
         if (hitRows.some(row => row.style.display === 'none'))
             throw Error('All-hits modal is unexpectedly filtered');
-        const details = hitRows.map(row => {
+        const details = arguments[1].map(selected => {
+            const row = hitRows.find(row => text(row.children[1]) === selected.accession);
+            if (!row) return {accession: selected.accession, missing: true};
             row.click();
             return {
                 accession: text(row.children[1]),
+                rank: Number(text(row.children[0])),
                 alignment: text(modal.querySelector('#selectedHitAlignment')),
                 taxonomy: Array.from(modal.querySelectorAll('#selectedHitTaxonomy tr'))
                     .map(r => Array.from(r.children).map(text)),
             };
         });
         return [rows(table), details];
-    """, modal)
+    """, modal, selection)
+    from lib.candidate import close_modal
     close_modal(modal, driver)
     return result
 
@@ -111,6 +114,7 @@ def collect_publications(driver):
                     s => rows(s.querySelector('table'))),
             };
         """, modal))
+        from lib.candidate import close_modal
         close_modal(modal, driver)
     return result
 
@@ -161,6 +165,7 @@ def collect_coverage(driver):
                 })),
             };
         """, modal))
+        from lib.candidate import close_modal
         close_modal(modal, driver)
     return result
 
@@ -180,41 +185,13 @@ def collect_tree(driver):
             canvas: !!document.querySelector('#phylotree-modal canvas'),
         };
     """)
+    from lib.candidate import close_modal
     close_modal(modal, driver)
     return result
 
 
-class CompleteReportCollector:
-    """Populate independently baselined fields without altering legacy checks."""
-
-    def collect(self, driver, report):
-        """Collect all complete fields before the legacy collectors run."""
-        component = 'report_values'
-        modal = open_report_modal(driver, 'inputFastaModal')
-        fasta = modal.find_element(By.TAG_NAME, 'pre').text.splitlines()
-        report.set_observed(component, {'input_sequence': {
-            'header': fasta[0], 'sequence': ''.join(fasta[1:]),
-        }})
-        close_modal(modal, driver)
-        pane = open_tab(driver, 'overview-tab', 'overview')
-        report.set_observed(component, {'input_metadata': evaluate(driver, """
-            return rows(arguments[0].querySelector('table.table-striped'));
-        """, pane)})
-        for field, tab, pane_id in (
-            ('overview', 'results-summary-tab', 'results-summary'),
-            ('candidates', 'candidate-species-tab', 'results-candidate-species'),
-            ('toi', 'taxa-of-interest-tab', 'results-taxa-of-interest'),
-        ):
-            report.set_observed(component, {field: pane_values(driver, tab, pane_id)})
-        open_tab(driver, 'candidate-species-tab', 'results-candidate-species')
-        hits, details = collect_hits(driver)
-        report.set_observed(component, {'hits': hits, 'hit_details': details})
-        report.set_observed(component, {'publications': collect_publications(driver)})
-        report.set_observed(component, {'coverage': collect_coverage(driver)})
-        report.set_observed(component, {'tree': collect_tree(driver)})
-        report.set_observed(component, {'candidate_plot': evaluate(driver, """
-            return Array.from(document.querySelectorAll('img[alt^="Boxplot of BLAST"]')).map(img => ({
-                alt: img.alt, loaded: img.complete && img.naturalWidth > 0,
-            }));
-        """)})
-        open_tab(driver, 'overview-tab', 'overview')
+def hit_selection(sample_id):
+    """Load the fixed accession/rank selection reviewed in task 16."""
+    import json
+    from pathlib import Path
+    return json.loads((Path(__file__).resolve().parents[1] / 'hit_selection.json').read_text())[sample_id]

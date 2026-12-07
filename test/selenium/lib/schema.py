@@ -9,13 +9,6 @@ lives here in code. Consumed by:
 
 
 SIMPLE_COMPONENTS = {
-    "report_values": {
-        field: "exact" for field in (
-            "input_sequence", "input_metadata", "overview", "candidates",
-            "toi", "hits", "hit_details", "publications", "coverage",
-            "tree", "candidate_plot",
-        )
-    },
     "input_sequence_modal": {
         "sample_id": "contains",
         "dna_sequence": "contains",
@@ -123,7 +116,6 @@ GROUPED_COMPONENTS = {
 
 
 COMPONENT_ORDER = (
-    "report_values",
     "input_sequence_modal",
     "overview_tab",
     "candidate_tab",
@@ -135,3 +127,21 @@ COMPONENT_ORDER = (
     "toi_tab",
     "toi_table",
 )
+
+
+REQUIRED_FIELDS = {
+    "input_sequence_modal": ("metadata",),
+    "overview_tab": ("summary_rows", "target_rows", "explanations"),
+    "candidate_tab": ("analysis_settings", "explanations", "plot"),
+    "candidate_tab_table": ("row_order",),
+    "blast_modal": ("accessions", "later_rows", "selected_details"),
+    "tree_modal": ("tree",),
+    "toi_table": ("row_order",),
+    "database_coverage": ("targets",),
+    "publication_modal": ("subjects",),
+}
+
+for component, fields in REQUIRED_FIELDS.items():
+    SIMPLE_COMPONENTS.setdefault(component, {}).update({field: "exact" for field in fields})
+GROUPED_COMPONENTS["database_coverage"]["fields"]["details"] = "exact"
+GROUPED_COMPONENTS["publication_modal"]["fields"]["details"] = "exact"
