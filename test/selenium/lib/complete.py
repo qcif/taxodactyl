@@ -144,9 +144,12 @@ def collect_coverage(driver):
                     heading: text(scope.querySelector('h3')),
                     messages: modalAlerts(scope),
                     numbers: Array.from(scope.querySelectorAll('.big-number, .small-number')).map(text),
-                    species: Array.from(scope.querySelectorAll('.verticalScrollChart')).map(plot => {
+                    charts: Array.from(scope.querySelectorAll('.verticalScrollChart')).map(plot => {
                         if (!plot.data || plot.data.length !== 1) throw Error('Missing or unexpected chart series');
-                        return plot.data[0].y.map((name, i) => [name, plot.data[0].x[i]]);
+                        const axis = plot._fullLayout.yaxis;
+                        const rows = plot.data[0].y.map((name, i) => [name, plot.data[0].x[i]]);
+                        rows.sort((a, b) => axis.l2p(axis._categories.indexOf(a[0])) - axis.l2p(axis._categories.indexOf(b[0])));
+                        return {id: plot.id, rows};
                     }),
                 };
             };

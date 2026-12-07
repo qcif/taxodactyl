@@ -342,18 +342,6 @@ components:
       flex: 0.1
       value:
       - '245'
-    - id: min_bar_count
-      type: min
-      value: '245'
-    - id: first_bar_species
-      type: list
-      value:
-      - Plantago major
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '38'
     - id: country_message
       type: list
       value:
@@ -379,906 +367,6 @@ components:
           heading: Database coverage of species in genus Plantago
           coverage_percent:
           - 22%
-          species_order:
-          - - Lagopus arvensis
-            - Plantago africana
-            - Plantago akkensis
-            - Plantago albicans
-            - Plantago algarbiensis
-            - Plantago alismatifolia
-            - Plantago alopecuroides
-            - Plantago alpestris
-            - Plantago alpina x Plantago holosteum
-            - Plantago altissima
-            - Plantago amblodes
-            - Plantago anatolica
-            - Plantago annua
-            - Plantago antarctica
-            - Plantago argentina
-            - Plantago argyrea
-            - Plantago argyrostachys
-            - Plantago arvensis
-            - Plantago asperrima
-            - Plantago aucklandica
-            - Plantago aundensis
-            - Plantago baltistanica
-            - Plantago barbata
-            - Plantago bellardi
-            - Plantago bellidioides
-            - Plantago benisnassenii
-            - Plantago berroi
-            - Plantago bigelowii
-            - Plantago bismarckii
-            - Plantago bradei
-            - Plantago brongniartii
-            - Plantago brownii
-            - Plantago buchtienii
-            - Plantago cadevallii
-            - Plantago cafra
-            - Plantago campestris
-            - Plantago canaliculata
-            - Plantago cantagullensis
-            - Plantago capillifolia
-            - Plantago capitata
-            - Plantago capitellata
-            - Plantago catharinea
-            - Plantago centralis
-            - Plantago ceretana
-            - Plantago cladarophylla
-            - Plantago collipubens
-            - Plantago commersoniana
-            - Plantago compressa
-            - Plantago cordata
-            - Plantago correae
-            - Plantago corvensis
-            - Plantago cretica
-            - Plantago crypsoides
-            - Plantago cumingiana
-            - Plantago cunninghamii
-            - Plantago cyrenaica
-            - Plantago densa
-            - Plantago depauperata
-            - Plantago desertorum
-            - Plantago dielsiana
-            - Plantago diffusa
-            - Plantago drummondii
-            - Plantago euana
-            - Plantago euphratica
-            - Plantago euryphylla
-            - Plantago exigua
-            - Plantago exilis
-            - Plantago famarae
-            - Plantago fernandezia
-            - Plantago filifolia
-            - Plantago firma
-            - Plantago fischeri
-            - Plantago floccosa
-            - Plantago galapagensis
-            - Plantago garganica
-            - Plantago gaudichaudii
-            - Plantago gentianoides
-            - Plantago glabrata
-            - Plantago glacialis
-            - Plantago glomerata
-            - Plantago grandiflora
-            - Plantago griffithii
-            - Plantago guilleminiana
-            - Plantago gunnii
-            - Plantago hasskarlii
-            - Plantago hatschbachiana
-            - Plantago hawaiensis
-            - Plantago hedleyi
-            - Plantago helleri
-            - Plantago heterophylla
-            - Plantago hispida
-            - Plantago hispidula
-            - Plantago hookeriana
-            - Plantago humboldtiana
-            - Plantago incana
-            - Plantago incisa
-            - Plantago intermedia
-            - Plantago japonica
-            - Plantago johnstonii
-            - Plantago jujuyensis
-            - Plantago juncoides
-            - Plantago jurtzevii
-            - Plantago kamtschatica
-            - Plantago krajinai
-            - Plantago krascheninnikovii
-            - Plantago kuntzei
-            - Plantago lachnantha
-            - Plantago lamprophylla
-            - Plantago lanceolata x media
-            - Plantago lanuginosa
-            - Plantago laxiflora
-            - Plantago leptostachys
-            - Plantago linearifolia
-            - Plantago linearis
-            - Plantago litorea
-            - Plantago littoralis
-            - Plantago loeflingii
-            - Plantago longissima
-            - Plantago longistyla
-            - Plantago ludoviciana
-            - Plantago lunarensis
-            - Plantago lundborgii
-            - Plantago macrocarpa
-            - Plantago macrophylla
-            - Plantago maireana
-            - Plantago major subsp. major x media
-            - Plantago malato-belizii
-            - Plantago maris-mortui
-            - Plantago maritime
-            - Plantago mauritanica
-            - Plantago micrantha
-            - Plantago mixta
-            - Plantago mohnikei
-            - Plantago mollis
-            - Plantago monosperma
-            - Plantago montisdicksonii
-            - Plantago moorei
-            - Plantago moravica
-            - Plantago multiscapa
-            - Plantago myosurus
-            - Plantago napiformis
-            - Plantago nebularis
-            - Plantago nivalis
-            - Plantago notata
-            - Plantago novae-zelandiae
-            - Plantago nuda
-            - Plantago obconica
-            - Plantago oelandica
-            - Plantago olizanka
-            - Plantago orbignyana
-            - Plantago oreades
-            - Plantago orispa
-            - Plantago orzuiensis
-            - Plantago pachyneura
-            - Plantago palmata
-            - Plantago palustris
-            - Plantago papuana
-            - Plantago paradoxa
-            - Plantago penantha
-            - Plantago pentasperma
-            - Plantago perssonii
-            - Plantago phaeostoma
-            - Plantago picta
-            - Plantago pilgeriana
-            - Plantago polita
-            - Plantago polysperma
-            - Plantago pretoana
-            - Plantago princeps
-            - Plantago psammophila
-            - Plantago pulla
-            - Plantago pulvinata
-            - Plantago pusilla
-            - Plantago pyrophila
-            - Plantago rahniana
-            - Plantago rancaguae
-            - Plantago remota
-            - Plantago reniformis
-            - Plantago rhizoxylon
-            - Plantago rhodosperma
-            - Plantago robusta
-            - Plantago salicifolia
-            - Plantago salsa
-            - Plantago schrenkii
-            - Plantago schwarzenbergiana
-            - Plantago sempervirens
-            - Plantago sempervivoides
-            - Plantago septanervis
-            - Plantago serraria
-            - Plantago sharifii
-            - Plantago sibirica
-            - Plantago sparsiflora
-            - Plantago squamosa
-            - Plantago stenophylla
-            - Plantago stocksii
-            - Plantago strictissima
-            - Plantago strigosa
-            - Plantago strutia
-            - Plantago subnuda
-            - Plantago subspathulata
-            - Plantago tanalensis
-            - Plantago tandilensis
-            - Plantago tasmanica
-            - Plantago tatarica
-            - Plantago tehuelca
-            - Plantago tehuelcha
-            - Plantago tehuydllcha
-            - Plantago tenuipala
-            - Plantago timbali
-            - Plantago tolucensis
-            - Plantago tomentosa
-            - Plantago triandra
-            - Plantago trichophora
-            - Plantago trinitatis
-            - Plantago truncata
-            - Plantago tubulosa
-            - Plantago tunetana
-            - Plantago turficola
-            - Plantago turrifera
-            - Plantago tweedyi
-            - Plantago udicola
-            - Plantago uliginosa
-            - Plantago unibracteata
-            - Plantago uniglumis
-            - Plantago valbusae
-            - Plantago varia
-            - Plantago veadeirensis
-            - Plantago ventanensis
-            - Plantago venturii
-            - Plantago viridis
-            - Plantago weddelliana
-            - Plantago weldenii
-            - Plantago wrightiana
-            - Plantago yakushimensis
-            - Plantago zoellneriana
-            - Plantago afra
-            - Plantago alpina
-            - Plantago asphodeloides
-            - Plantago bellardii
-            - Plantago brasiliensis
-            - Plantago carnosa
-            - Plantago ciliata
-            - Plantago crassifolia
-            - Plantago cylindrica
-            - Plantago debilis
-            - Plantago elongata
-            - Plantago eriopoda
-            - Plantago limensis
-            - Plantago macrorhiza
-            - Plantago nivea
-            - Plantago nubicola
-            - Plantago raoulii
-            - Plantago sericea
-            - Plantago sinaica
-            - Plantago spathulata
-            - Plantago squarrosa
-            - Plantago stauntonii
-            - Plantago subulata
-            - Plantago tenuiflora
-            - Plantago arachnoidea
-            - Plantago arenaria
-            - Plantago argentea
-            - Plantago erecta
-            - Plantago himalaica
-            - Plantago komarovii
-            - Plantago lagocephala
-            - Plantago lanigera
-            - Plantago muelleri
-            - Plantago myosuros
-            - Plantago pachyphylla
-            - Plantago patagonica
-            - Plantago psyllium
-            - Plantago rapensis
-            - Plantago rupicola
-            - Plantago urvillei
-            - Plantago webbii
-            - Plantago amplexicaulis
-            - Plantago arborescens
-            - Plantago atrata
-            - Plantago camtschatica
-            - Plantago cornuti
-            - Plantago fengdouensis
-            - Plantago rigida
-            - Plantago cavaleriei
-            - Plantago maxima
-            - Plantago aristata
-            - Plantago boissieri
-            - Plantago canescens
-            - Plantago coronopus
-            - Plantago lagopus
-            - Plantago virginica
-            - Plantago australis
-            - Plantago depressa
-            - Plantago maritima
-            - Plantago ovata
-            - Plantago media
-            - Plantago rugelii
-            - Plantago minuta
-            - Plantago asiatica
-            - Plantago lanceolata
-            - Plantago major
-          counts:
-          - - - Lagopus arvensis
-              - 0
-            - - Plantago africana
-              - 0
-            - - Plantago akkensis
-              - 0
-            - - Plantago albicans
-              - 0
-            - - Plantago algarbiensis
-              - 0
-            - - Plantago alismatifolia
-              - 0
-            - - Plantago alopecuroides
-              - 0
-            - - Plantago alpestris
-              - 0
-            - - Plantago alpina x Plantago holosteum
-              - 0
-            - - Plantago altissima
-              - 0
-            - - Plantago amblodes
-              - 0
-            - - Plantago anatolica
-              - 0
-            - - Plantago annua
-              - 0
-            - - Plantago antarctica
-              - 0
-            - - Plantago argentina
-              - 0
-            - - Plantago argyrea
-              - 0
-            - - Plantago argyrostachys
-              - 0
-            - - Plantago arvensis
-              - 0
-            - - Plantago asperrima
-              - 0
-            - - Plantago aucklandica
-              - 0
-            - - Plantago aundensis
-              - 0
-            - - Plantago baltistanica
-              - 0
-            - - Plantago barbata
-              - 0
-            - - Plantago bellardi
-              - 0
-            - - Plantago bellidioides
-              - 0
-            - - Plantago benisnassenii
-              - 0
-            - - Plantago berroi
-              - 0
-            - - Plantago bigelowii
-              - 0
-            - - Plantago bismarckii
-              - 0
-            - - Plantago bradei
-              - 0
-            - - Plantago brongniartii
-              - 0
-            - - Plantago brownii
-              - 0
-            - - Plantago buchtienii
-              - 0
-            - - Plantago cadevallii
-              - 0
-            - - Plantago cafra
-              - 0
-            - - Plantago campestris
-              - 0
-            - - Plantago canaliculata
-              - 0
-            - - Plantago cantagullensis
-              - 0
-            - - Plantago capillifolia
-              - 0
-            - - Plantago capitata
-              - 0
-            - - Plantago capitellata
-              - 0
-            - - Plantago catharinea
-              - 0
-            - - Plantago centralis
-              - 0
-            - - Plantago ceretana
-              - 0
-            - - Plantago cladarophylla
-              - 0
-            - - Plantago collipubens
-              - 0
-            - - Plantago commersoniana
-              - 0
-            - - Plantago compressa
-              - 0
-            - - Plantago cordata
-              - 0
-            - - Plantago correae
-              - 0
-            - - Plantago corvensis
-              - 0
-            - - Plantago cretica
-              - 0
-            - - Plantago crypsoides
-              - 0
-            - - Plantago cumingiana
-              - 0
-            - - Plantago cunninghamii
-              - 0
-            - - Plantago cyrenaica
-              - 0
-            - - Plantago densa
-              - 0
-            - - Plantago depauperata
-              - 0
-            - - Plantago desertorum
-              - 0
-            - - Plantago dielsiana
-              - 0
-            - - Plantago diffusa
-              - 0
-            - - Plantago drummondii
-              - 0
-            - - Plantago euana
-              - 0
-            - - Plantago euphratica
-              - 0
-            - - Plantago euryphylla
-              - 0
-            - - Plantago exigua
-              - 0
-            - - Plantago exilis
-              - 0
-            - - Plantago famarae
-              - 0
-            - - Plantago fernandezia
-              - 0
-            - - Plantago filifolia
-              - 0
-            - - Plantago firma
-              - 0
-            - - Plantago fischeri
-              - 0
-            - - Plantago floccosa
-              - 0
-            - - Plantago galapagensis
-              - 0
-            - - Plantago garganica
-              - 0
-            - - Plantago gaudichaudii
-              - 0
-            - - Plantago gentianoides
-              - 0
-            - - Plantago glabrata
-              - 0
-            - - Plantago glacialis
-              - 0
-            - - Plantago glomerata
-              - 0
-            - - Plantago grandiflora
-              - 0
-            - - Plantago griffithii
-              - 0
-            - - Plantago guilleminiana
-              - 0
-            - - Plantago gunnii
-              - 0
-            - - Plantago hasskarlii
-              - 0
-            - - Plantago hatschbachiana
-              - 0
-            - - Plantago hawaiensis
-              - 0
-            - - Plantago hedleyi
-              - 0
-            - - Plantago helleri
-              - 0
-            - - Plantago heterophylla
-              - 0
-            - - Plantago hispida
-              - 0
-            - - Plantago hispidula
-              - 0
-            - - Plantago hookeriana
-              - 0
-            - - Plantago humboldtiana
-              - 0
-            - - Plantago incana
-              - 0
-            - - Plantago incisa
-              - 0
-            - - Plantago intermedia
-              - 0
-            - - Plantago japonica
-              - 0
-            - - Plantago johnstonii
-              - 0
-            - - Plantago jujuyensis
-              - 0
-            - - Plantago juncoides
-              - 0
-            - - Plantago jurtzevii
-              - 0
-            - - Plantago kamtschatica
-              - 0
-            - - Plantago krajinai
-              - 0
-            - - Plantago krascheninnikovii
-              - 0
-            - - Plantago kuntzei
-              - 0
-            - - Plantago lachnantha
-              - 0
-            - - Plantago lamprophylla
-              - 0
-            - - Plantago lanceolata x media
-              - 0
-            - - Plantago lanuginosa
-              - 0
-            - - Plantago laxiflora
-              - 0
-            - - Plantago leptostachys
-              - 0
-            - - Plantago linearifolia
-              - 0
-            - - Plantago linearis
-              - 0
-            - - Plantago litorea
-              - 0
-            - - Plantago littoralis
-              - 0
-            - - Plantago loeflingii
-              - 0
-            - - Plantago longissima
-              - 0
-            - - Plantago longistyla
-              - 0
-            - - Plantago ludoviciana
-              - 0
-            - - Plantago lunarensis
-              - 0
-            - - Plantago lundborgii
-              - 0
-            - - Plantago macrocarpa
-              - 0
-            - - Plantago macrophylla
-              - 0
-            - - Plantago maireana
-              - 0
-            - - Plantago major subsp. major x media
-              - 0
-            - - Plantago malato-belizii
-              - 0
-            - - Plantago maris-mortui
-              - 0
-            - - Plantago maritime
-              - 0
-            - - Plantago mauritanica
-              - 0
-            - - Plantago micrantha
-              - 0
-            - - Plantago mixta
-              - 0
-            - - Plantago mohnikei
-              - 0
-            - - Plantago mollis
-              - 0
-            - - Plantago monosperma
-              - 0
-            - - Plantago montisdicksonii
-              - 0
-            - - Plantago moorei
-              - 0
-            - - Plantago moravica
-              - 0
-            - - Plantago multiscapa
-              - 0
-            - - Plantago myosurus
-              - 0
-            - - Plantago napiformis
-              - 0
-            - - Plantago nebularis
-              - 0
-            - - Plantago nivalis
-              - 0
-            - - Plantago notata
-              - 0
-            - - Plantago novae-zelandiae
-              - 0
-            - - Plantago nuda
-              - 0
-            - - Plantago obconica
-              - 0
-            - - Plantago oelandica
-              - 0
-            - - Plantago olizanka
-              - 0
-            - - Plantago orbignyana
-              - 0
-            - - Plantago oreades
-              - 0
-            - - Plantago orispa
-              - 0
-            - - Plantago orzuiensis
-              - 0
-            - - Plantago pachyneura
-              - 0
-            - - Plantago palmata
-              - 0
-            - - Plantago palustris
-              - 0
-            - - Plantago papuana
-              - 0
-            - - Plantago paradoxa
-              - 0
-            - - Plantago penantha
-              - 0
-            - - Plantago pentasperma
-              - 0
-            - - Plantago perssonii
-              - 0
-            - - Plantago phaeostoma
-              - 0
-            - - Plantago picta
-              - 0
-            - - Plantago pilgeriana
-              - 0
-            - - Plantago polita
-              - 0
-            - - Plantago polysperma
-              - 0
-            - - Plantago pretoana
-              - 0
-            - - Plantago princeps
-              - 0
-            - - Plantago psammophila
-              - 0
-            - - Plantago pulla
-              - 0
-            - - Plantago pulvinata
-              - 0
-            - - Plantago pusilla
-              - 0
-            - - Plantago pyrophila
-              - 0
-            - - Plantago rahniana
-              - 0
-            - - Plantago rancaguae
-              - 0
-            - - Plantago remota
-              - 0
-            - - Plantago reniformis
-              - 0
-            - - Plantago rhizoxylon
-              - 0
-            - - Plantago rhodosperma
-              - 0
-            - - Plantago robusta
-              - 0
-            - - Plantago salicifolia
-              - 0
-            - - Plantago salsa
-              - 0
-            - - Plantago schrenkii
-              - 0
-            - - Plantago schwarzenbergiana
-              - 0
-            - - Plantago sempervirens
-              - 0
-            - - Plantago sempervivoides
-              - 0
-            - - Plantago septanervis
-              - 0
-            - - Plantago serraria
-              - 0
-            - - Plantago sharifii
-              - 0
-            - - Plantago sibirica
-              - 0
-            - - Plantago sparsiflora
-              - 0
-            - - Plantago squamosa
-              - 0
-            - - Plantago stenophylla
-              - 0
-            - - Plantago stocksii
-              - 0
-            - - Plantago strictissima
-              - 0
-            - - Plantago strigosa
-              - 0
-            - - Plantago strutia
-              - 0
-            - - Plantago subnuda
-              - 0
-            - - Plantago subspathulata
-              - 0
-            - - Plantago tanalensis
-              - 0
-            - - Plantago tandilensis
-              - 0
-            - - Plantago tasmanica
-              - 0
-            - - Plantago tatarica
-              - 0
-            - - Plantago tehuelca
-              - 0
-            - - Plantago tehuelcha
-              - 0
-            - - Plantago tehuydllcha
-              - 0
-            - - Plantago tenuipala
-              - 0
-            - - Plantago timbali
-              - 0
-            - - Plantago tolucensis
-              - 0
-            - - Plantago tomentosa
-              - 0
-            - - Plantago triandra
-              - 0
-            - - Plantago trichophora
-              - 0
-            - - Plantago trinitatis
-              - 0
-            - - Plantago truncata
-              - 0
-            - - Plantago tubulosa
-              - 0
-            - - Plantago tunetana
-              - 0
-            - - Plantago turficola
-              - 0
-            - - Plantago turrifera
-              - 0
-            - - Plantago tweedyi
-              - 0
-            - - Plantago udicola
-              - 0
-            - - Plantago uliginosa
-              - 0
-            - - Plantago unibracteata
-              - 0
-            - - Plantago uniglumis
-              - 0
-            - - Plantago valbusae
-              - 0
-            - - Plantago varia
-              - 0
-            - - Plantago veadeirensis
-              - 0
-            - - Plantago ventanensis
-              - 0
-            - - Plantago venturii
-              - 0
-            - - Plantago viridis
-              - 0
-            - - Plantago weddelliana
-              - 0
-            - - Plantago weldenii
-              - 0
-            - - Plantago wrightiana
-              - 0
-            - - Plantago yakushimensis
-              - 0
-            - - Plantago zoellneriana
-              - 0
-            - - Plantago afra
-              - 1
-            - - Plantago alpina
-              - 1
-            - - Plantago asphodeloides
-              - 1
-            - - Plantago bellardii
-              - 1
-            - - Plantago brasiliensis
-              - 1
-            - - Plantago carnosa
-              - 1
-            - - Plantago ciliata
-              - 1
-            - - Plantago crassifolia
-              - 1
-            - - Plantago cylindrica
-              - 1
-            - - Plantago debilis
-              - 1
-            - - Plantago elongata
-              - 1
-            - - Plantago eriopoda
-              - 1
-            - - Plantago limensis
-              - 1
-            - - Plantago macrorhiza
-              - 1
-            - - Plantago nivea
-              - 1
-            - - Plantago nubicola
-              - 1
-            - - Plantago raoulii
-              - 1
-            - - Plantago sericea
-              - 1
-            - - Plantago sinaica
-              - 1
-            - - Plantago spathulata
-              - 1
-            - - Plantago squarrosa
-              - 1
-            - - Plantago stauntonii
-              - 1
-            - - Plantago subulata
-              - 1
-            - - Plantago tenuiflora
-              - 1
-            - - Plantago arachnoidea
-              - 2
-            - - Plantago arenaria
-              - 2
-            - - Plantago argentea
-              - 2
-            - - Plantago erecta
-              - 2
-            - - Plantago himalaica
-              - 2
-            - - Plantago komarovii
-              - 2
-            - - Plantago lagocephala
-              - 2
-            - - Plantago lanigera
-              - 2
-            - - Plantago muelleri
-              - 2
-            - - Plantago myosuros
-              - 2
-            - - Plantago pachyphylla
-              - 2
-            - - Plantago patagonica
-              - 2
-            - - Plantago psyllium
-              - 2
-            - - Plantago rapensis
-              - 2
-            - - Plantago rupicola
-              - 2
-            - - Plantago urvillei
-              - 2
-            - - Plantago webbii
-              - 2
-            - - Plantago amplexicaulis
-              - 3
-            - - Plantago arborescens
-              - 3
-            - - Plantago atrata
-              - 3
-            - - Plantago camtschatica
-              - 3
-            - - Plantago cornuti
-              - 3
-            - - Plantago fengdouensis
-              - 3
-            - - Plantago rigida
-              - 3
-            - - Plantago cavaleriei
-              - 4
-            - - Plantago maxima
-              - 4
-            - - Plantago aristata
-              - 5
-            - - Plantago boissieri
-              - 5
-            - - Plantago canescens
-              - 5
-            - - Plantago coronopus
-              - 5
-            - - Plantago lagopus
-              - 5
-            - - Plantago virginica
-              - 5
-            - - Plantago australis
-              - 6
-            - - Plantago depressa
-              - 9
-            - - Plantago maritima
-              - 9
-            - - Plantago ovata
-              - 9
-            - - Plantago media
-              - 12
-            - - Plantago rugelii
-              - 13
-            - - Plantago minuta
-              - 14
-            - - Plantago asiatica
-              - 16
-            - - Plantago lanceolata
-              - 34
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -1288,35 +376,338 @@ components:
           - Flag 5.3B
           numbers:
           - 6/13 (46%)
-          species:
-          - - - Plantago aundensis
-              - 0
-            - - Plantago centralis
-              - 0
-            - - Plantago depauperata
-              - 0
-            - - Plantago hasskarlii
-              - 0
-            - - Plantago incisa
-              - 0
-            - - Plantago polita
-              - 0
-            - - Plantago stenophylla
-              - 0
-            - - Plantago arenaria
-              - 2
-            - - Plantago depressa
-              - 9
-            - - Plantago media
-              - 12
-            - - Plantago asiatica
-              - 16
-            - - Plantago lanceolata
-              - 34
-            - - Plantago major
-              - 38
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-pmi-4d667de7b3:
+        - Plantago major
+        - Plantago lanceolata
+        - Plantago asiatica
+        - Plantago minuta
+        - Plantago rugelii
+        - Plantago media
+        - Plantago ovata
+        - Plantago maritima
+        - Plantago depressa
+        - Plantago australis
+        - Plantago virginica
+        - Plantago lagopus
+        - Plantago coronopus
+        - Plantago canescens
+        - Plantago boissieri
+        - Plantago aristata
+        - Plantago maxima
+        - Plantago cavaleriei
+        - Plantago rigida
+        - Plantago fengdouensis
+        - Plantago cornuti
+        - Plantago camtschatica
+        - Plantago atrata
+        - Plantago arborescens
+        - Plantago amplexicaulis
+        - Plantago webbii
+        - Plantago urvillei
+        - Plantago rupicola
+        - Plantago rapensis
+        - Plantago psyllium
+        - Plantago patagonica
+        - Plantago pachyphylla
+        - Plantago myosuros
+        - Plantago muelleri
+        - Plantago lanigera
+        - Plantago lagocephala
+        - Plantago komarovii
+        - Plantago himalaica
+        - Plantago erecta
+        - Plantago argentea
+        - Plantago arenaria
+        - Plantago arachnoidea
+        - Plantago tenuiflora
+        - Plantago subulata
+        - Plantago stauntonii
+        - Plantago squarrosa
+        - Plantago spathulata
+        - Plantago sinaica
+        - Plantago sericea
+        - Plantago raoulii
+        - Plantago nubicola
+        - Plantago nivea
+        - Plantago macrorhiza
+        - Plantago limensis
+        - Plantago eriopoda
+        - Plantago elongata
+        - Plantago debilis
+        - Plantago cylindrica
+        - Plantago crassifolia
+        - Plantago ciliata
+        - Plantago carnosa
+        - Plantago brasiliensis
+        - Plantago bellardii
+        - Plantago asphodeloides
+        - Plantago alpina
+        - Plantago afra
+        - Plantago zoellneriana
+        - Plantago yakushimensis
+        - Plantago wrightiana
+        - Plantago weldenii
+        - Plantago weddelliana
+        - Plantago viridis
+        - Plantago venturii
+        - Plantago ventanensis
+        - Plantago veadeirensis
+        - Plantago varia
+        - Plantago valbusae
+        - Plantago uniglumis
+        - Plantago unibracteata
+        - Plantago uliginosa
+        - Plantago udicola
+        - Plantago tweedyi
+        - Plantago turrifera
+        - Plantago turficola
+        - Plantago tunetana
+        - Plantago tubulosa
+        - Plantago truncata
+        - Plantago trinitatis
+        - Plantago trichophora
+        - Plantago triandra
+        - Plantago tomentosa
+        - Plantago tolucensis
+        - Plantago timbali
+        - Plantago tenuipala
+        - Plantago tehuydllcha
+        - Plantago tehuelcha
+        - Plantago tehuelca
+        - Plantago tatarica
+        - Plantago tasmanica
+        - Plantago tandilensis
+        - Plantago tanalensis
+        - Plantago subspathulata
+        - Plantago subnuda
+        - Plantago strutia
+        - Plantago strigosa
+        - Plantago strictissima
+        - Plantago stocksii
+        - Plantago stenophylla
+        - Plantago squamosa
+        - Plantago sparsiflora
+        - Plantago sibirica
+        - Plantago sharifii
+        - Plantago serraria
+        - Plantago septanervis
+        - Plantago sempervivoides
+        - Plantago sempervirens
+        - Plantago schwarzenbergiana
+        - Plantago schrenkii
+        - Plantago salsa
+        - Plantago salicifolia
+        - Plantago robusta
+        - Plantago rhodosperma
+        - Plantago rhizoxylon
+        - Plantago reniformis
+        - Plantago remota
+        - Plantago rancaguae
+        - Plantago rahniana
+        - Plantago pyrophila
+        - Plantago pusilla
+        - Plantago pulvinata
+        - Plantago pulla
+        - Plantago psammophila
+        - Plantago princeps
+        - Plantago pretoana
+        - Plantago polysperma
+        - Plantago polita
+        - Plantago pilgeriana
+        - Plantago picta
+        - Plantago phaeostoma
+        - Plantago perssonii
+        - Plantago pentasperma
+        - Plantago penantha
+        - Plantago paradoxa
+        - Plantago papuana
+        - Plantago palustris
+        - Plantago palmata
+        - Plantago pachyneura
+        - Plantago orzuiensis
+        - Plantago orispa
+        - Plantago oreades
+        - Plantago orbignyana
+        - Plantago olizanka
+        - Plantago oelandica
+        - Plantago obconica
+        - Plantago nuda
+        - Plantago novae-zelandiae
+        - Plantago notata
+        - Plantago nivalis
+        - Plantago nebularis
+        - Plantago napiformis
+        - Plantago myosurus
+        - Plantago multiscapa
+        - Plantago moravica
+        - Plantago moorei
+        - Plantago montisdicksonii
+        - Plantago monosperma
+        - Plantago mollis
+        - Plantago mohnikei
+        - Plantago mixta
+        - Plantago micrantha
+        - Plantago mauritanica
+        - Plantago maritime
+        - Plantago maris-mortui
+        - Plantago malato-belizii
+        - Plantago major subsp. major x media
+        - Plantago maireana
+        - Plantago macrophylla
+        - Plantago macrocarpa
+        - Plantago lundborgii
+        - Plantago lunarensis
+        - Plantago ludoviciana
+        - Plantago longistyla
+        - Plantago longissima
+        - Plantago loeflingii
+        - Plantago littoralis
+        - Plantago litorea
+        - Plantago linearis
+        - Plantago linearifolia
+        - Plantago leptostachys
+        - Plantago laxiflora
+        - Plantago lanuginosa
+        - Plantago lanceolata x media
+        - Plantago lamprophylla
+        - Plantago lachnantha
+        - Plantago kuntzei
+        - Plantago krascheninnikovii
+        - Plantago krajinai
+        - Plantago kamtschatica
+        - Plantago jurtzevii
+        - Plantago juncoides
+        - Plantago jujuyensis
+        - Plantago johnstonii
+        - Plantago japonica
+        - Plantago intermedia
+        - Plantago incisa
+        - Plantago incana
+        - Plantago humboldtiana
+        - Plantago hookeriana
+        - Plantago hispidula
+        - Plantago hispida
+        - Plantago heterophylla
+        - Plantago helleri
+        - Plantago hedleyi
+        - Plantago hawaiensis
+        - Plantago hatschbachiana
+        - Plantago hasskarlii
+        - Plantago gunnii
+        - Plantago guilleminiana
+        - Plantago griffithii
+        - Plantago grandiflora
+        - Plantago glomerata
+        - Plantago glacialis
+        - Plantago glabrata
+        - Plantago gentianoides
+        - Plantago gaudichaudii
+        - Plantago garganica
+        - Plantago galapagensis
+        - Plantago floccosa
+        - Plantago fischeri
+        - Plantago firma
+        - Plantago filifolia
+        - Plantago fernandezia
+        - Plantago famarae
+        - Plantago exilis
+        - Plantago exigua
+        - Plantago euryphylla
+        - Plantago euphratica
+        - Plantago euana
+        - Plantago drummondii
+        - Plantago diffusa
+        - Plantago dielsiana
+        - Plantago desertorum
+        - Plantago depauperata
+        - Plantago densa
+        - Plantago cyrenaica
+        - Plantago cunninghamii
+        - Plantago cumingiana
+        - Plantago crypsoides
+        - Plantago cretica
+        - Plantago corvensis
+        - Plantago correae
+        - Plantago cordata
+        - Plantago compressa
+        - Plantago commersoniana
+        - Plantago collipubens
+        - Plantago cladarophylla
+        - Plantago ceretana
+        - Plantago centralis
+        - Plantago catharinea
+        - Plantago capitellata
+        - Plantago capitata
+        - Plantago capillifolia
+        - Plantago cantagullensis
+        - Plantago canaliculata
+        - Plantago campestris
+        - Plantago cafra
+        - Plantago cadevallii
+        - Plantago buchtienii
+        - Plantago brownii
+        - Plantago brongniartii
+        - Plantago bradei
+        - Plantago bismarckii
+        - Plantago bigelowii
+        - Plantago berroi
+        - Plantago benisnassenii
+        - Plantago bellidioides
+        - Plantago bellardi
+        - Plantago barbata
+        - Plantago baltistanica
+        - Plantago aundensis
+        - Plantago aucklandica
+        - Plantago asperrima
+        - Plantago arvensis
+        - Plantago argyrostachys
+        - Plantago argyrea
+        - Plantago argentina
+        - Plantago antarctica
+        - Plantago annua
+        - Plantago anatolica
+        - Plantago amblodes
+        - Plantago altissima
+        - Plantago alpina x Plantago holosteum
+        - Plantago alpestris
+        - Plantago alopecuroides
+        - Plantago alismatifolia
+        - Plantago algarbiensis
+        - Plantago albicans
+        - Plantago akkensis
+        - Plantago africana
+        - Lagopus arvensis
+        country/dbcov-plot-relatedCountry-pmi-4d667de7b3:
+        - Plantago major
+        - Plantago lanceolata
+        - Plantago asiatica
+        - Plantago media
+        - Plantago depressa
+        - Plantago arenaria
+        - Plantago stenophylla
+        - Plantago polita
+        - Plantago incisa
+        - Plantago hasskarlii
+        - Plantago depauperata
+        - Plantago centralis
+        - Plantago aundensis
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-pmi-4d667de7b3:
+          Plantago major: 38
+          Plantago oreades: 0
+          Lagopus arvensis: 0
+        country/dbcov-plot-relatedCountry-pmi-4d667de7b3:
+          Plantago major: 38
+          Plantago stenophylla: 0
+          Plantago aundensis: 0
   toi:
   - assertions:
     - id: title
@@ -1346,18 +737,6 @@ components:
       flex: 0.1
       value:
       - '113'
-    - id: min_bar_count
-      type: min
-      value: '113'
-    - id: first_bar_species
-      type: list
-      value:
-      - Nicotiana benthamiana
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '34'
     - id: country_message
       type: list
       value:
@@ -1382,444 +761,6 @@ components:
           heading: Database coverage of species in genus Nicotiana
           coverage_percent:
           - 42%
-          species_order:
-          - - Amphipleis fetida
-            - Nicotiana acutifolia
-            - Nicotiana alata x forgetiana
-            - Nicotiana ameghinoi
-            - Nicotiana anisoloba
-            - Nicotiana auriculata
-            - Nicotiana azambujae
-            - Nicotiana berteroana
-            - Nicotiana bilybara
-            - Nicotiana buccinans
-            - Nicotiana caesia
-            - Nicotiana californica
-            - Nicotiana calyciflora
-            - Nicotiana candelabra
-            - Nicotiana capensis
-            - Nicotiana chinensis
-            - Nicotiana commutata
-            - Nicotiana crispa
-            - Nicotiana cutleri
-            - Nicotiana diversifolia
-            - Nicotiana eastii
-            - Nicotiana edwardsonii
-            - Nicotiana fatuhivensis
-            - Nicotiana faucicola
-            - Nicotiana flindersiensis
-            - Nicotiana forsteri
-            - Nicotiana friesii
-            - Nicotiana frigida
-            - Nicotiana fruticosa
-            - Nicotiana gandarela
-            - Nicotiana gascoynica
-            - Nicotiana graciliflora
-            - Nicotiana hesperis
-            - Nicotiana heterantha
-            - Nicotiana hoskingii
-            - Nicotiana hybr
-            - Nicotiana ingulba
-            - Nicotiana insecticida
-            - Nicotiana ipomopsiflora
-            - Nicotiana irregularis
-            - Nicotiana karijini
-            - "Nicotiana langsdorffii \xD7 sanderae"
-            - Nicotiana longibrateata
-            - Nicotiana longicauda
-            - Nicotiana marylandica
-            - Nicotiana maxima
-            - Nicotiana mendozensis
-            - Nicotiana mierata
-            - Nicotiana modesta
-            - Nicotiana monoschizocarpa
-            - Nicotiana murchisonica
-            - Nicotiana mutabilis
-            - Nicotiana nepalensis
-            - Nicotiana notha
-            - Nicotiana obtusiata
-            - Nicotiana paa
-            - Nicotiana parvula
-            - Nicotiana picilla
-            - Nicotiana pila
-            - Nicotiana plumbaginiflora
-            - Nicotiana propinqua
-            - Nicotiana repens
-            - Nicotiana rubra
-            - Nicotiana rupestris
-            - Nicotiana rusbyi
-            - Nicotiana salina
-            - Nicotiana sanderi
-            - Nicotiana sanguinea
-            - Nicotiana scopulorum
-            - Nicotiana sellowii
-            - Nicotiana sessilifolia
-            - Nicotiana setchellii
-            - Nicotiana spegazzinii
-            - Nicotiana stenocarpa
-            - Nicotiana truncata
-            - Nicotiana tuberculata
-            - Nicotiana ulophylla
-            - Nicotiana uspallabensis
-            - Nicotiana vincaeflora
-            - Nicotiana walpa
-            - Nicotiana wuttkei
-            - Nicotiana yandinga
-            - Tabacus viscidue
-            - Waddingtonia coquimbana
-            - Nicotiana acaulis
-            - Nicotiana acuminata
-            - Nicotiana africana
-            - Nicotiana arentsii
-            - Nicotiana benavidesii
-            - Nicotiana bonariensis
-            - Nicotiana burbidgeae
-            - Nicotiana cavicola
-            - Nicotiana clevelandii
-            - Nicotiana cordifolia
-            - Nicotiana corymbosa
-            - Nicotiana excelsior
-            - Nicotiana forgetiana
-            - Nicotiana fragrans
-            - Nicotiana glutinosa
-            - Nicotiana goodspeedii
-            - Nicotiana gossei
-            - Nicotiana kawakamii
-            - Nicotiana linearis
-            - Nicotiana maritima
-            - Nicotiana nudicaulis
-            - Nicotiana obtusifolia
-            - Nicotiana occidentalis
-            - Nicotiana pauciflora
-            - Nicotiana paulineana
-            - Nicotiana quadrivalvis
-            - Nicotiana raimondii
-            - Nicotiana rosulata
-            - Nicotiana rotundifolia
-            - Nicotiana rupicola
-            - Nicotiana sanderae
-            - Nicotiana simulans
-            - Nicotiana thyrsiflora
-            - Nicotiana tomentosa
-            - Nicotiana umbratica
-            - Nicotiana velutina
-            - Nicotiana wigandioides
-            - Nicotiana alata
-            - Nicotiana exigua
-            - Nicotiana langsdorffii
-            - Nicotiana longiflora
-            - Nicotiana megalosiphon
-            - Nicotiana miersii
-            - Nicotiana plumbaginifolia
-            - Nicotiana solanifolia
-            - Nicotiana amplexicaulis
-            - Nicotiana petunioides
-            - Nicotiana repanda
-            - Nicotiana rustica
-            - Nicotiana stocktonii
-            - Nicotiana undulata
-            - Nicotiana knightiana
-            - Nicotiana noctiflora
-            - Nicotiana otophora
-            - Nicotiana suaveolens
-            - Nicotiana tomentosiformis
-            - Nicotiana sylvestris
-            - Nicotiana attenuata
-            - Nicotiana paniculata
-            - Nicotiana glauca
-            - Nicotiana tabacum
-            - Nicotiana benthamiana
-          counts:
-          - - - Amphipleis fetida
-              - 0
-            - - Nicotiana acutifolia
-              - 0
-            - - Nicotiana alata x forgetiana
-              - 0
-            - - Nicotiana ameghinoi
-              - 0
-            - - Nicotiana anisoloba
-              - 0
-            - - Nicotiana auriculata
-              - 0
-            - - Nicotiana azambujae
-              - 0
-            - - Nicotiana berteroana
-              - 0
-            - - Nicotiana bilybara
-              - 0
-            - - Nicotiana buccinans
-              - 0
-            - - Nicotiana caesia
-              - 0
-            - - Nicotiana californica
-              - 0
-            - - Nicotiana calyciflora
-              - 0
-            - - Nicotiana candelabra
-              - 0
-            - - Nicotiana capensis
-              - 0
-            - - Nicotiana chinensis
-              - 0
-            - - Nicotiana commutata
-              - 0
-            - - Nicotiana crispa
-              - 0
-            - - Nicotiana cutleri
-              - 0
-            - - Nicotiana diversifolia
-              - 0
-            - - Nicotiana eastii
-              - 0
-            - - Nicotiana edwardsonii
-              - 0
-            - - Nicotiana fatuhivensis
-              - 0
-            - - Nicotiana faucicola
-              - 0
-            - - Nicotiana flindersiensis
-              - 0
-            - - Nicotiana forsteri
-              - 0
-            - - Nicotiana friesii
-              - 0
-            - - Nicotiana frigida
-              - 0
-            - - Nicotiana fruticosa
-              - 0
-            - - Nicotiana gandarela
-              - 0
-            - - Nicotiana gascoynica
-              - 0
-            - - Nicotiana graciliflora
-              - 0
-            - - Nicotiana hesperis
-              - 0
-            - - Nicotiana heterantha
-              - 0
-            - - Nicotiana hoskingii
-              - 0
-            - - Nicotiana hybr
-              - 0
-            - - Nicotiana ingulba
-              - 0
-            - - Nicotiana insecticida
-              - 0
-            - - Nicotiana ipomopsiflora
-              - 0
-            - - Nicotiana irregularis
-              - 0
-            - - Nicotiana karijini
-              - 0
-            - - "Nicotiana langsdorffii \xD7 sanderae"
-              - 0
-            - - Nicotiana longibrateata
-              - 0
-            - - Nicotiana longicauda
-              - 0
-            - - Nicotiana marylandica
-              - 0
-            - - Nicotiana maxima
-              - 0
-            - - Nicotiana mendozensis
-              - 0
-            - - Nicotiana mierata
-              - 0
-            - - Nicotiana modesta
-              - 0
-            - - Nicotiana monoschizocarpa
-              - 0
-            - - Nicotiana murchisonica
-              - 0
-            - - Nicotiana mutabilis
-              - 0
-            - - Nicotiana nepalensis
-              - 0
-            - - Nicotiana notha
-              - 0
-            - - Nicotiana obtusiata
-              - 0
-            - - Nicotiana paa
-              - 0
-            - - Nicotiana parvula
-              - 0
-            - - Nicotiana picilla
-              - 0
-            - - Nicotiana pila
-              - 0
-            - - Nicotiana plumbaginiflora
-              - 0
-            - - Nicotiana propinqua
-              - 0
-            - - Nicotiana repens
-              - 0
-            - - Nicotiana rubra
-              - 0
-            - - Nicotiana rupestris
-              - 0
-            - - Nicotiana rusbyi
-              - 0
-            - - Nicotiana salina
-              - 0
-            - - Nicotiana sanderi
-              - 0
-            - - Nicotiana sanguinea
-              - 0
-            - - Nicotiana scopulorum
-              - 0
-            - - Nicotiana sellowii
-              - 0
-            - - Nicotiana sessilifolia
-              - 0
-            - - Nicotiana setchellii
-              - 0
-            - - Nicotiana spegazzinii
-              - 0
-            - - Nicotiana stenocarpa
-              - 0
-            - - Nicotiana truncata
-              - 0
-            - - Nicotiana tuberculata
-              - 0
-            - - Nicotiana ulophylla
-              - 0
-            - - Nicotiana uspallabensis
-              - 0
-            - - Nicotiana vincaeflora
-              - 0
-            - - Nicotiana walpa
-              - 0
-            - - Nicotiana wuttkei
-              - 0
-            - - Nicotiana yandinga
-              - 0
-            - - Tabacus viscidue
-              - 0
-            - - Waddingtonia coquimbana
-              - 0
-            - - Nicotiana acaulis
-              - 1
-            - - Nicotiana acuminata
-              - 1
-            - - Nicotiana africana
-              - 1
-            - - Nicotiana arentsii
-              - 1
-            - - Nicotiana benavidesii
-              - 1
-            - - Nicotiana bonariensis
-              - 1
-            - - Nicotiana burbidgeae
-              - 1
-            - - Nicotiana cavicola
-              - 1
-            - - Nicotiana clevelandii
-              - 1
-            - - Nicotiana cordifolia
-              - 1
-            - - Nicotiana corymbosa
-              - 1
-            - - Nicotiana excelsior
-              - 1
-            - - Nicotiana forgetiana
-              - 1
-            - - Nicotiana fragrans
-              - 1
-            - - Nicotiana glutinosa
-              - 1
-            - - Nicotiana goodspeedii
-              - 1
-            - - Nicotiana gossei
-              - 1
-            - - Nicotiana kawakamii
-              - 1
-            - - Nicotiana linearis
-              - 1
-            - - Nicotiana maritima
-              - 1
-            - - Nicotiana nudicaulis
-              - 1
-            - - Nicotiana obtusifolia
-              - 1
-            - - Nicotiana occidentalis
-              - 1
-            - - Nicotiana pauciflora
-              - 1
-            - - Nicotiana paulineana
-              - 1
-            - - Nicotiana quadrivalvis
-              - 1
-            - - Nicotiana raimondii
-              - 1
-            - - Nicotiana rosulata
-              - 1
-            - - Nicotiana rotundifolia
-              - 1
-            - - Nicotiana rupicola
-              - 1
-            - - Nicotiana sanderae
-              - 1
-            - - Nicotiana simulans
-              - 1
-            - - Nicotiana thyrsiflora
-              - 1
-            - - Nicotiana tomentosa
-              - 1
-            - - Nicotiana umbratica
-              - 1
-            - - Nicotiana velutina
-              - 1
-            - - Nicotiana wigandioides
-              - 1
-            - - Nicotiana alata
-              - 2
-            - - Nicotiana exigua
-              - 2
-            - - Nicotiana langsdorffii
-              - 2
-            - - Nicotiana longiflora
-              - 2
-            - - Nicotiana megalosiphon
-              - 2
-            - - Nicotiana miersii
-              - 2
-            - - Nicotiana plumbaginifolia
-              - 2
-            - - Nicotiana solanifolia
-              - 2
-            - - Nicotiana amplexicaulis
-              - 3
-            - - Nicotiana petunioides
-              - 3
-            - - Nicotiana repanda
-              - 3
-            - - Nicotiana rustica
-              - 3
-            - - Nicotiana stocktonii
-              - 3
-            - - Nicotiana undulata
-              - 3
-            - - Nicotiana knightiana
-              - 4
-            - - Nicotiana noctiflora
-              - 4
-            - - Nicotiana otophora
-              - 4
-            - - Nicotiana suaveolens
-              - 4
-            - - Nicotiana tomentosiformis
-              - 5
-            - - Nicotiana sylvestris
-              - 6
-            - - Nicotiana attenuata
-              - 8
-            - - Nicotiana paniculata
-              - 14
-            - - Nicotiana glauca
-              - 15
-            - - Nicotiana tabacum
-              - 27
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -1829,15 +770,174 @@ components:
           - Flag 5.3A
           numbers:
           - 3/3 (100%)
-          species:
-          - - - Nicotiana plumbaginifolia
-              - 2
-            - - Nicotiana attenuata
-              - 8
-            - - Nicotiana tabacum
-              - 27
           messages:
           - 'The reference data supports species in this genus well, when we evaluate only species that occur in the sample''s country of origin Reasoning: All species in genus from country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-f6ef1de930:
+        - Nicotiana benthamiana
+        - Nicotiana tabacum
+        - Nicotiana glauca
+        - Nicotiana paniculata
+        - Nicotiana attenuata
+        - Nicotiana sylvestris
+        - Nicotiana tomentosiformis
+        - Nicotiana suaveolens
+        - Nicotiana otophora
+        - Nicotiana noctiflora
+        - Nicotiana knightiana
+        - Nicotiana undulata
+        - Nicotiana stocktonii
+        - Nicotiana rustica
+        - Nicotiana repanda
+        - Nicotiana petunioides
+        - Nicotiana amplexicaulis
+        - Nicotiana solanifolia
+        - Nicotiana plumbaginifolia
+        - Nicotiana miersii
+        - Nicotiana megalosiphon
+        - Nicotiana longiflora
+        - Nicotiana langsdorffii
+        - Nicotiana exigua
+        - Nicotiana alata
+        - Nicotiana wigandioides
+        - Nicotiana velutina
+        - Nicotiana umbratica
+        - Nicotiana tomentosa
+        - Nicotiana thyrsiflora
+        - Nicotiana simulans
+        - Nicotiana sanderae
+        - Nicotiana rupicola
+        - Nicotiana rotundifolia
+        - Nicotiana rosulata
+        - Nicotiana raimondii
+        - Nicotiana quadrivalvis
+        - Nicotiana paulineana
+        - Nicotiana pauciflora
+        - Nicotiana occidentalis
+        - Nicotiana obtusifolia
+        - Nicotiana nudicaulis
+        - Nicotiana maritima
+        - Nicotiana linearis
+        - Nicotiana kawakamii
+        - Nicotiana gossei
+        - Nicotiana goodspeedii
+        - Nicotiana glutinosa
+        - Nicotiana fragrans
+        - Nicotiana forgetiana
+        - Nicotiana excelsior
+        - Nicotiana corymbosa
+        - Nicotiana cordifolia
+        - Nicotiana clevelandii
+        - Nicotiana cavicola
+        - Nicotiana burbidgeae
+        - Nicotiana bonariensis
+        - Nicotiana benavidesii
+        - Nicotiana arentsii
+        - Nicotiana africana
+        - Nicotiana acuminata
+        - Nicotiana acaulis
+        - Waddingtonia coquimbana
+        - Tabacus viscidue
+        - Nicotiana yandinga
+        - Nicotiana wuttkei
+        - Nicotiana walpa
+        - Nicotiana vincaeflora
+        - Nicotiana uspallabensis
+        - Nicotiana ulophylla
+        - Nicotiana tuberculata
+        - Nicotiana truncata
+        - Nicotiana stenocarpa
+        - Nicotiana spegazzinii
+        - Nicotiana setchellii
+        - Nicotiana sessilifolia
+        - Nicotiana sellowii
+        - Nicotiana scopulorum
+        - Nicotiana sanguinea
+        - Nicotiana sanderi
+        - Nicotiana salina
+        - Nicotiana rusbyi
+        - Nicotiana rupestris
+        - Nicotiana rubra
+        - Nicotiana repens
+        - Nicotiana propinqua
+        - Nicotiana plumbaginiflora
+        - Nicotiana pila
+        - Nicotiana picilla
+        - Nicotiana parvula
+        - Nicotiana paa
+        - Nicotiana obtusiata
+        - Nicotiana notha
+        - Nicotiana nepalensis
+        - Nicotiana mutabilis
+        - Nicotiana murchisonica
+        - Nicotiana monoschizocarpa
+        - Nicotiana modesta
+        - Nicotiana mierata
+        - Nicotiana mendozensis
+        - Nicotiana maxima
+        - Nicotiana marylandica
+        - Nicotiana longicauda
+        - Nicotiana longibrateata
+        - "Nicotiana langsdorffii \xD7 sanderae"
+        - Nicotiana karijini
+        - Nicotiana irregularis
+        - Nicotiana ipomopsiflora
+        - Nicotiana insecticida
+        - Nicotiana ingulba
+        - Nicotiana hybr
+        - Nicotiana hoskingii
+        - Nicotiana heterantha
+        - Nicotiana hesperis
+        - Nicotiana graciliflora
+        - Nicotiana gascoynica
+        - Nicotiana gandarela
+        - Nicotiana fruticosa
+        - Nicotiana frigida
+        - Nicotiana friesii
+        - Nicotiana forsteri
+        - Nicotiana flindersiensis
+        - Nicotiana faucicola
+        - Nicotiana fatuhivensis
+        - Nicotiana edwardsonii
+        - Nicotiana eastii
+        - Nicotiana diversifolia
+        - Nicotiana cutleri
+        - Nicotiana crispa
+        - Nicotiana commutata
+        - Nicotiana chinensis
+        - Nicotiana capensis
+        - Nicotiana candelabra
+        - Nicotiana calyciflora
+        - Nicotiana californica
+        - Nicotiana caesia
+        - Nicotiana buccinans
+        - Nicotiana bilybara
+        - Nicotiana berteroana
+        - Nicotiana azambujae
+        - Nicotiana auriculata
+        - Nicotiana anisoloba
+        - Nicotiana ameghinoi
+        - Nicotiana alata x forgetiana
+        - Nicotiana acutifolia
+        - Amphipleis fetida
+        country/dbcov-plot-relatedCountry-toi-f6ef1de930:
+        - Nicotiana tabacum
+        - Nicotiana attenuata
+        - Nicotiana plumbaginifolia
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-f6ef1de930:
+          Nicotiana benthamiana: 34
+          Nicotiana stenocarpa: 0
+          Amphipleis fetida: 0
+        country/dbcov-plot-relatedCountry-toi-f6ef1de930:
+          Nicotiana tabacum: 27
+          Nicotiana attenuata: 8
+          Nicotiana plumbaginifolia: 2
   candidate: []
   assertions:
   - id: targets
@@ -7252,6 +6352,68 @@ provenance:
     fields:
     - targets
     - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Planta
+      charts:
+      - chart: related/dbcov-plot-related-pmi-4d667de7b3
+        display_order: top to bottom
+        rows: 300
+        selected:
+        - position: 1
+          species: Plantago major
+          count: 38
+        - position: 150
+          species: Plantago oreades
+          count: 0
+        - position: 300
+          species: Lagopus arvensis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-pmi-4d667de7b3
+        display_order: top to bottom
+        rows: 13
+        selected:
+        - position: 1
+          species: Plantago major
+          count: 38
+        - position: 7
+          species: Plantago stenophylla
+          count: 0
+        - position: 13
+          species: Plantago aundensis
+          count: 0
+    - role: toi
+      taxon: Nicotiana tabacum
+      charts:
+      - chart: related/dbcov-plot-related-toi-f6ef1de930
+        display_order: top to bottom
+        rows: 146
+        selected:
+        - position: 1
+          species: Nicotiana benthamiana
+          count: 34
+        - position: 73
+          species: Nicotiana stenocarpa
+          count: 0
+        - position: 146
+          species: Amphipleis fetida
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-toi-f6ef1de930
+        display_order: top to bottom
+        rows: 3
+        selected:
+        - position: 1
+          species: Nicotiana tabacum
+          count: 27
+        - position: 2
+          species: Nicotiana attenuata
+          count: 8
+        - position: 3
+          species: Nicotiana plumbaginifolia
+          count: 2
   publication_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
     sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3

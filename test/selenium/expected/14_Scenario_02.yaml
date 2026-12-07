@@ -202,18 +202,6 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
@@ -237,8 +225,6 @@ components:
           present: true
           heading: Database coverage of species in genus
           coverage_percent: []
-          species_order: []
-          counts: []
           messages:
           - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
         country:
@@ -247,9 +233,15 @@ components:
           flag3:
           - Flag 5.3NA
           numbers: []
-          species: []
           messages:
           - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   toi:
   - assertions:
     - id: title
@@ -279,18 +271,6 @@ components:
       flex: 0.1
       value:
       - '497'
-    - id: min_bar_count
-      type: min
-      value: '466'
-    - id: first_bar_species
-      type: list
-      value:
-      - Liriomyza sativae
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '862'
     - id: country_message
       type: list
       value:
@@ -315,1404 +295,6 @@ components:
           heading: Database coverage of species in genus Liriomyza
           coverage_percent:
           - 6%
-          species_order:
-          - - Liriomyza abnormis
-            - Liriomyza aclepiadis
-            - Liriomyza acrostichalis
-            - Liriomyza aculeolata
-            - Liriomyza admiranda
-            - Liriomyza aestiva
-            - Liriomyza agrios
-            - Liriomyza alaskensis
-            - Liriomyza albispina
-            - Liriomyza allia
-            - Liriomyza alticola
-            - Liriomyza alyssi
-            - Liriomyza amarellae
-            - Liriomyza americana
-            - Liriomyza amoena
-            - Liriomyza anaphalidis
-            - Liriomyza anatolis
-            - Liriomyza andina
-            - Liriomyza andryalae
-            - Liriomyza angulicornis
-            - Liriomyza anthemidis
-            - Liriomyza antipoda
-            - Liriomyza antiquaria
-            - Liriomyza aphila
-            - Liriomyza apilaca
-            - Liriomyza aposeridis
-            - Liriomyza approximata
-            - Liriomyza apsara
-            - Liriomyza aquapolis
-            - Liriomyza archboldi
-            - Liriomyza arctii
-            - Liriomyza arenarium
-            - Liriomyza arida
-            - Liriomyza arnaudi
-            - Liriomyza artemisiae
-            - Liriomyza asphodeli
-            - Liriomyza assimilis
-            - Liriomyza asteriphila
-            - Liriomyza asteris
-            - Liriomyza aterrima
-            - Liriomyza atrassimilis
-            - Liriomyza atrescens
-            - Liriomyza avicenniae
-            - Liriomyza baccharidis
-            - Liriomyza balcanica
-            - Liriomyza balcanicoides
-            - Liriomyza barrocoloradensis
-            - Liriomyza bartaki
-            - Liriomyza beata
-            - Liriomyza belcanicoides
-            - Liriomyza bella
-            - Liriomyza bellissima
-            - Liriomyza bessarabica
-            - Liriomyza bharati
-            - Liriomyza bicolumbis
-            - Liriomyza biensis
-            - Liriomyza biformata
-            - Liriomyza bifurcata
-            - Liriomyza bispinosa
-            - Liriomyza bispinula
-            - Liriomyza bituberculata
-            - Liriomyza blechi
-            - Liriomyza bogotensis
-            - Liriomyza braziliae
-            - Liriomyza brazilliensis
-            - Liriomyza brunnifrons
-            - Liriomyza buhri
-            - Liriomyza bulbata
-            - Liriomyza bulbipalpis
-            - Liriomyza bulgarica
-            - Liriomyza bulnesiae
-            - Liriomyza caesalpiniae
-            - Liriomyza californiensis
-            - Liriomyza canescens
-            - Liriomyza cannabis
-            - Liriomyza cardamines
-            - Liriomyza cardariae
-            - Liriomyza carphephori
-            - Liriomyza cassiniae
-            - Liriomyza caulophaga
-            - Liriomyza cekalovici
-            - Liriomyza centaureae
-            - Liriomyza cepae
-            - Liriomyza certosa
-            - Liriomyza cestri
-            - Liriomyza charada
-            - Liriomyza chemsaki
-            - Liriomyza chiensis
-            - Liriomyza chilensis
-            - Liriomyza chlamydata
-            - Liriomyza cilicornis
-            - Liriomyza cirriformis
-            - Liriomyza citreifemorata
-            - Liriomyza clarae
-            - Liriomyza clianthi
-            - Liriomyza cocculi
-            - Liriomyza colombiella
-            - Liriomyza commelinae
-            - Liriomyza concepcionensis
-            - Liriomyza conclavis
-            - Liriomyza congesta
-            - Liriomyza cordillerana
-            - Liriomyza coronillae
-            - Liriomyza cortesi
-            - Liriomyza costaricana
-            - Liriomyza cracentis
-            - Liriomyza craspediae
-            - Liriomyza cruciferarum
-            - Liriomyza cunicularia
-            - Liriomyza cyclaminis
-            - Liriomyza debilis
-            - Liriomyza decempunctata
-            - Liriomyza deceptiva
-            - Liriomyza deficiens
-            - Liriomyza demeijerei
-            - Liriomyza dendranthemae
-            - Liriomyza denudata
-            - Liriomyza dianthicola
-            - Liriomyza diminuella
-            - Liriomyza discalis
-            - Liriomyza domestica
-            - Liriomyza dracunculi
-            - Liriomyza eboni
-            - Liriomyza edmontonensis
-            - Liriomyza electa
-            - Liriomyza elevaster
-            - Liriomyza elevata
-            - Liriomyza elquensis
-            - Liriomyza emaciata
-            - Liriomyza emiliae
-            - Liriomyza endiviae
-            - Liriomyza equiseti
-            - Liriomyza erucifolii
-            - Liriomyza eupatoriana
-            - Liriomyza eupatoriella
-            - Liriomyza euphorbiae
-            - Liriomyza euphorbiana
-            - Liriomyza euphorbiella
-            - Liriomyza euphorbivora
-            - Liriomyza europaea
-            - Liriomyza fasciola
-            - Liriomyza fasciventris
-            - Liriomyza flavalis
-            - Liriomyza flaviantennata
-            - Liriomyza flavicola
-            - Liriomyza flavocentralis
-            - Liriomyza flavolateralis
-            - Liriomyza flavonigra
-            - Liriomyza flavopicta
-            - Liriomyza freidbergi
-            - Liriomyza freyella
-            - Liriomyza frickella
-            - Liriomyza frigida
-            - Liriomyza frommeri
-            - Liriomyza frontella
-            - Liriomyza fumeola
-            - Liriomyza furva
-            - Liriomyza galiivora
-            - Liriomyza garryae
-            - Liriomyza gayi
-            - Liriomyza geniculata
-            - Liriomyza gibsoni
-            - Liriomyza globulariae
-            - Liriomyza graminacea
-            - Liriomyza graminivora
-            - Liriomyza grandis
-            - Liriomyza griffithsi
-            - Liriomyza groschkei
-            - Liriomyza guadeloupensis
-            - Liriomyza gudmanni
-            - Liriomyza gypsophilae
-            - Liriomyza hampsteadensis
-            - Liriomyza haploneura
-            - Liriomyza hebae
-            - Liriomyza helenii
-            - Liriomyza helichrysi
-            - Liriomyza helichrysivora
-            - Liriomyza hemerocallis
-            - Liriomyza heringi
-            - Liriomyza herrerai
-            - Liriomyza hieracii
-            - Liriomyza hieracivora
-            - Liriomyza hilairensis
-            - Liriomyza himalayana
-            - Liriomyza homeri
-            - Liriomyza hordei
-            - Liriomyza hypopolymnia
-            - Liriomyza impolita
-            - Liriomyza imurai
-            - Liriomyza inca
-            - Liriomyza inopinata
-            - Liriomyza insignis
-            - Liriomyza inti
-            - Liriomyza intonsa
-            - Liriomyza irazui
-            - Liriomyza irwini
-            - Liriomyza ivanauskasi
-            - Liriomyza ivorcutleri
-            - Liriomyza jezoensis
-            - Liriomyza katoi
-            - Liriomyza kerteszi
-            - Liriomyza khekhtsirica
-            - Liriomyza kleiniae
-            - Liriomyza korytkowskii
-            - Liriomyza kovalevi
-            - Liriomyza kumaonensis
-            - Liriomyza kuscheli
-            - Liriomyza labanoro
-            - Liriomyza lacertella
-            - Liriomyza languida
-            - Liriomyza lathyri
-            - Liriomyza lathyroides
-            - Liriomyza latigenis
-            - Liriomyza latipalpis
-            - Liriomyza lepida
-            - Liriomyza lepidii
-            - Liriomyza lesinensis
-            - Liriomyza limopsis
-            - Liriomyza limpida
-            - Liriomyza litorea
-            - Liriomyza lituanica
-            - Liriomyza lolii
-            - Liriomyza lupinella
-            - Liriomyza lupini
-            - Liriomyza lupiniphaga
-            - Liriomyza lusatiensis
-            - Liriomyza lutea
-            - Liriomyza maai
-            - Liriomyza madridensis
-            - Liriomyza maipuensis
-            - Liriomyza manii
-            - Liriomyza manni
-            - Liriomyza marginalis
-            - Liriomyza mariaecamilae
-            - Liriomyza mattyi
-            - Liriomyza mediterranea
-            - Liriomyza melantherae
-            - Liriomyza melitensis
-            - Liriomyza menthavora
-            - Liriomyza meracula
-            - Liriomyza merga
-            - Liriomyza mesocanadensis
-            - Liriomyza michaeli
-            - Liriomyza microglossae
-            - Liriomyza mikaniopsidis
-            - Liriomyza mikanivora
-            - Liriomyza minor
-            - Liriomyza mirifica
-            - Liriomyza miserabilis
-            - Liriomyza monoensis
-            - Liriomyza montana
-            - Liriomyza montella
-            - Liriomyza montis
-            - Liriomyza montserratensis
-            - Liriomyza mosquerensis
-            - Liriomyza mosselensis
-            - Liriomyza muranica
-            - Liriomyza myrsinitae
-            - Liriomyza mystica
-            - Liriomyza nana
-            - Liriomyza nares
-            - Liriomyza navarinensis
-            - Liriomyza nebulosa
-            - Liriomyza nietzkei
-            - Liriomyza nigra
-            - Liriomyza nigriscutellata
-            - Liriomyza nigrissima
-            - Liriomyza nordica
-            - Liriomyza novissima
-            - Liriomyza obliqua
-            - Liriomyza obscurata
-            - Liriomyza occipitalis
-            - Liriomyza okrae
-            - Liriomyza oldenbergi
-            - Liriomyza oleariae
-            - Liriomyza oleariana
-            - Liriomyza orbona
-            - Liriomyza orilliensis
-            - Liriomyza ornatipennata
-            - Liriomyza ortizi
-            - Liriomyza pagana
-            - Liriomyza palauensis
-            - Liriomyza parabella
-            - Liriomyza paradigma
-            - Liriomyza paranaensis
-            - Liriomyza parapuella
-            - Liriomyza pascuum
-            - Liriomyza patagonica
-            - Liriomyza patagoniensis
-            - Liriomyza paumensis
-            - Liriomyza pechumani
-            - Liriomyza pectinimentula
-            - Liriomyza peleensis
-            - Liriomyza penella
-            - Liriomyza penita
-            - Liriomyza pereziae
-            - Liriomyza periorbita
-            - Liriomyza persica
-            - Liriomyza peruensis
-            - Liriomyza peruviana
-            - Liriomyza peullae
-            - Liriomyza philadelphi
-            - Liriomyza phloxiphaga
-            - Liriomyza phyllodes
-            - Liriomyza pictella
-            - Liriomyza pilicornis
-            - Liriomyza pilosa
-            - Liriomyza pirinensis
-            - Liriomyza pisivora
-            - Liriomyza pistilla
-            - Liriomyza plantaginella
-            - Liriomyza politella
-            - Liriomyza polygalae
-            - Liriomyza polygalivora
-            - Liriomyza praeusta
-            - Liriomyza primitiva
-            - Liriomyza projecta
-            - Liriomyza prompta
-            - Liriomyza prostrata
-            - Liriomyza pseudopygmina
-            - Liriomyza puella
-            - Liriomyza pulchella
-            - Liriomyza pulloides
-            - Liriomyza pusilla
-            - Liriomyza pusio
-            - Liriomyza quadrata
-            - Liriomyza quadrisetosa
-            - Liriomyza quichuana
-            - Liriomyza quiquevittata
-            - Liriomyza rigaudensis
-            - Liriomyza robustae
-            - Liriomyza rotundiphallus
-            - Liriomyza sabanae
-            - Liriomyza sabaziae
-            - Liriomyza salpingion
-            - Liriomyza samogitica
-            - Liriomyza santafecina
-            - Liriomyza scaevolae
-            - Liriomyza schlingeri
-            - Liriomyza schmidti
-            - Liriomyza schmidtiana
-            - Liriomyza schwabei
-            - Liriomyza scorzonerae
-            - Liriomyza securicornis
-            - Liriomyza seneciella
-            - Liriomyza senecionivora
-            - Liriomyza serrana
-            - Liriomyza serriolae
-            - Liriomyza setistylus
-            - Liriomyza similis
-            - Liriomyza simulator
-            - Liriomyza singula
-            - Liriomyza sinuata
-            - Liriomyza smilacinae
-            - Liriomyza socialis
-            - Liriomyza solani
-            - Liriomyza solanita
-            - Liriomyza solanivora
-            - Liriomyza solivaga
-            - Liriomyza sonchi
-            - Liriomyza soror
-            - Liriomyza sorosis
-            - Liriomyza specifica
-            - Liriomyza spencerella
-            - Liriomyza splendens
-            - Liriomyza stachyos
-            - Liriomyza strigata
-            - Liriomyza strigosa
-            - Liriomyza strumosa
-            - Liriomyza subachoquensis
-            - Liriomyza subartemisicola
-            - Liriomyza subasclepiadis
-            - Liriomyza subflavopicta
-            - Liriomyza subinsignis
-            - Liriomyza subobliqua
-            - Liriomyza subpusilla
-            - Liriomyza subsativae
-            - Liriomyza subvirgo
-            - Liriomyza suecica
-            - Liriomyza synedrellae
-            - Liriomyza tanaceti
-            - Liriomyza taraxaci
-            - Liriomyza taraxanox
-            - Liriomyza taraxanuda
-            - Liriomyza taurica
-            - Liriomyza temperata
-            - Liriomyza tenera
-            - Liriomyza tequendamae
-            - Liriomyza tetrachaeta
-            - Liriomyza texella
-            - Liriomyza thalhammeri
-            - Liriomyza thalictri
-            - Liriomyza thesii
-            - Liriomyza tibidabensis
-            - Liriomyza togata
-            - Liriomyza tragopogonis
-            - Liriomyza tricornis
-            - Liriomyza triodanidis
-            - Liriomyza trivialis
-            - Liriomyza trixivora
-            - Liriomyza tropaeoli
-            - Liriomyza tryssos
-            - Liriomyza tubifer
-            - Liriomyza tubula
-            - Liriomyza tumbrensis
-            - Liriomyza umbilici
-            - Liriomyza umbrina
-            - Liriomyza umbrinella
-            - Liriomyza umbrosa
-            - Liriomyza undulatimentula
-            - Liriomyza urophorina
-            - Liriomyza urticae
-            - Liriomyza valerianae
-            - Liriomyza valerianellae
-            - Liriomyza valerianivora
-            - Liriomyza valladaresae
-            - Liriomyza variata
-            - Liriomyza veluta
-            - Liriomyza venegasiae
-            - Liriomyza venturensis
-            - Liriomyza vicina
-            - Liriomyza vicunella
-            - Liriomyza violicaulis
-            - Liriomyza violiphaga
-            - Liriomyza virgo
-            - Liriomyza virgula
-            - Liriomyza viticola
-            - Liriomyza vitrimentula
-            - Liriomyza volatilis
-            - Liriomyza vulcanica
-            - Liriomyza wachtlii
-            - Liriomyza wahlenbergiae
-            - Liriomyza watti
-            - Liriomyza xanthocera
-            - Liriomyza yasumatsui
-            - Liriomyza zinniae
-            - Liriomyza artemisicola
-            - Liriomyza asterivora
-            - Liriomyza borealis
-            - Liriomyza eupatorii
-            - Liriomyza infuscata
-            - Liriomyza lima
-            - Liriomyza phryne
-            - Liriomyza ranunculoides
-            - Liriomyza richteri
-            - Liriomyza violivora
-            - Liriomyza philadelphivora
-            - Liriomyza ptarmicae
-            - Liriomyza asclepiadis
-            - Liriomyza flaveola
-            - Liriomyza kenti
-            - Liriomyza septentrionalis
-            - Liriomyza trifoliearum
-            - Liriomyza sylvatica
-            - Liriomyza helianthi
-            - Liriomyza bryoniae
-            - Liriomyza chenopodii
-            - Liriomyza cicerina
-            - Liriomyza baptisiae
-            - Liriomyza langei
-            - Liriomyza chinensis
-            - Liriomyza fricki
-            - Liriomyza brassicae
-            - Liriomyza huidobrensis
-            - Liriomyza trifolii
-            - Liriomyza sativae
-          counts:
-          - - - Liriomyza abnormis
-              - 0
-            - - Liriomyza aclepiadis
-              - 0
-            - - Liriomyza acrostichalis
-              - 0
-            - - Liriomyza aculeolata
-              - 0
-            - - Liriomyza admiranda
-              - 0
-            - - Liriomyza aestiva
-              - 0
-            - - Liriomyza agrios
-              - 0
-            - - Liriomyza alaskensis
-              - 0
-            - - Liriomyza albispina
-              - 0
-            - - Liriomyza allia
-              - 0
-            - - Liriomyza alticola
-              - 0
-            - - Liriomyza alyssi
-              - 0
-            - - Liriomyza amarellae
-              - 0
-            - - Liriomyza americana
-              - 0
-            - - Liriomyza amoena
-              - 0
-            - - Liriomyza anaphalidis
-              - 0
-            - - Liriomyza anatolis
-              - 0
-            - - Liriomyza andina
-              - 0
-            - - Liriomyza andryalae
-              - 0
-            - - Liriomyza angulicornis
-              - 0
-            - - Liriomyza anthemidis
-              - 0
-            - - Liriomyza antipoda
-              - 0
-            - - Liriomyza antiquaria
-              - 0
-            - - Liriomyza aphila
-              - 0
-            - - Liriomyza apilaca
-              - 0
-            - - Liriomyza aposeridis
-              - 0
-            - - Liriomyza approximata
-              - 0
-            - - Liriomyza apsara
-              - 0
-            - - Liriomyza aquapolis
-              - 0
-            - - Liriomyza archboldi
-              - 0
-            - - Liriomyza arctii
-              - 0
-            - - Liriomyza arenarium
-              - 0
-            - - Liriomyza arida
-              - 0
-            - - Liriomyza arnaudi
-              - 0
-            - - Liriomyza artemisiae
-              - 0
-            - - Liriomyza asphodeli
-              - 0
-            - - Liriomyza assimilis
-              - 0
-            - - Liriomyza asteriphila
-              - 0
-            - - Liriomyza asteris
-              - 0
-            - - Liriomyza aterrima
-              - 0
-            - - Liriomyza atrassimilis
-              - 0
-            - - Liriomyza atrescens
-              - 0
-            - - Liriomyza avicenniae
-              - 0
-            - - Liriomyza baccharidis
-              - 0
-            - - Liriomyza balcanica
-              - 0
-            - - Liriomyza balcanicoides
-              - 0
-            - - Liriomyza barrocoloradensis
-              - 0
-            - - Liriomyza bartaki
-              - 0
-            - - Liriomyza beata
-              - 0
-            - - Liriomyza belcanicoides
-              - 0
-            - - Liriomyza bella
-              - 0
-            - - Liriomyza bellissima
-              - 0
-            - - Liriomyza bessarabica
-              - 0
-            - - Liriomyza bharati
-              - 0
-            - - Liriomyza bicolumbis
-              - 0
-            - - Liriomyza biensis
-              - 0
-            - - Liriomyza biformata
-              - 0
-            - - Liriomyza bifurcata
-              - 0
-            - - Liriomyza bispinosa
-              - 0
-            - - Liriomyza bispinula
-              - 0
-            - - Liriomyza bituberculata
-              - 0
-            - - Liriomyza blechi
-              - 0
-            - - Liriomyza bogotensis
-              - 0
-            - - Liriomyza braziliae
-              - 0
-            - - Liriomyza brazilliensis
-              - 0
-            - - Liriomyza brunnifrons
-              - 0
-            - - Liriomyza buhri
-              - 0
-            - - Liriomyza bulbata
-              - 0
-            - - Liriomyza bulbipalpis
-              - 0
-            - - Liriomyza bulgarica
-              - 0
-            - - Liriomyza bulnesiae
-              - 0
-            - - Liriomyza caesalpiniae
-              - 0
-            - - Liriomyza californiensis
-              - 0
-            - - Liriomyza canescens
-              - 0
-            - - Liriomyza cannabis
-              - 0
-            - - Liriomyza cardamines
-              - 0
-            - - Liriomyza cardariae
-              - 0
-            - - Liriomyza carphephori
-              - 0
-            - - Liriomyza cassiniae
-              - 0
-            - - Liriomyza caulophaga
-              - 0
-            - - Liriomyza cekalovici
-              - 0
-            - - Liriomyza centaureae
-              - 0
-            - - Liriomyza cepae
-              - 0
-            - - Liriomyza certosa
-              - 0
-            - - Liriomyza cestri
-              - 0
-            - - Liriomyza charada
-              - 0
-            - - Liriomyza chemsaki
-              - 0
-            - - Liriomyza chiensis
-              - 0
-            - - Liriomyza chilensis
-              - 0
-            - - Liriomyza chlamydata
-              - 0
-            - - Liriomyza cilicornis
-              - 0
-            - - Liriomyza cirriformis
-              - 0
-            - - Liriomyza citreifemorata
-              - 0
-            - - Liriomyza clarae
-              - 0
-            - - Liriomyza clianthi
-              - 0
-            - - Liriomyza cocculi
-              - 0
-            - - Liriomyza colombiella
-              - 0
-            - - Liriomyza commelinae
-              - 0
-            - - Liriomyza concepcionensis
-              - 0
-            - - Liriomyza conclavis
-              - 0
-            - - Liriomyza congesta
-              - 0
-            - - Liriomyza cordillerana
-              - 0
-            - - Liriomyza coronillae
-              - 0
-            - - Liriomyza cortesi
-              - 0
-            - - Liriomyza costaricana
-              - 0
-            - - Liriomyza cracentis
-              - 0
-            - - Liriomyza craspediae
-              - 0
-            - - Liriomyza cruciferarum
-              - 0
-            - - Liriomyza cunicularia
-              - 0
-            - - Liriomyza cyclaminis
-              - 0
-            - - Liriomyza debilis
-              - 0
-            - - Liriomyza decempunctata
-              - 0
-            - - Liriomyza deceptiva
-              - 0
-            - - Liriomyza deficiens
-              - 0
-            - - Liriomyza demeijerei
-              - 0
-            - - Liriomyza dendranthemae
-              - 0
-            - - Liriomyza denudata
-              - 0
-            - - Liriomyza dianthicola
-              - 0
-            - - Liriomyza diminuella
-              - 0
-            - - Liriomyza discalis
-              - 0
-            - - Liriomyza domestica
-              - 0
-            - - Liriomyza dracunculi
-              - 0
-            - - Liriomyza eboni
-              - 0
-            - - Liriomyza edmontonensis
-              - 0
-            - - Liriomyza electa
-              - 0
-            - - Liriomyza elevaster
-              - 0
-            - - Liriomyza elevata
-              - 0
-            - - Liriomyza elquensis
-              - 0
-            - - Liriomyza emaciata
-              - 0
-            - - Liriomyza emiliae
-              - 0
-            - - Liriomyza endiviae
-              - 0
-            - - Liriomyza equiseti
-              - 0
-            - - Liriomyza erucifolii
-              - 0
-            - - Liriomyza eupatoriana
-              - 0
-            - - Liriomyza eupatoriella
-              - 0
-            - - Liriomyza euphorbiae
-              - 0
-            - - Liriomyza euphorbiana
-              - 0
-            - - Liriomyza euphorbiella
-              - 0
-            - - Liriomyza euphorbivora
-              - 0
-            - - Liriomyza europaea
-              - 0
-            - - Liriomyza fasciola
-              - 0
-            - - Liriomyza fasciventris
-              - 0
-            - - Liriomyza flavalis
-              - 0
-            - - Liriomyza flaviantennata
-              - 0
-            - - Liriomyza flavicola
-              - 0
-            - - Liriomyza flavocentralis
-              - 0
-            - - Liriomyza flavolateralis
-              - 0
-            - - Liriomyza flavonigra
-              - 0
-            - - Liriomyza flavopicta
-              - 0
-            - - Liriomyza freidbergi
-              - 0
-            - - Liriomyza freyella
-              - 0
-            - - Liriomyza frickella
-              - 0
-            - - Liriomyza frigida
-              - 0
-            - - Liriomyza frommeri
-              - 0
-            - - Liriomyza frontella
-              - 0
-            - - Liriomyza fumeola
-              - 0
-            - - Liriomyza furva
-              - 0
-            - - Liriomyza galiivora
-              - 0
-            - - Liriomyza garryae
-              - 0
-            - - Liriomyza gayi
-              - 0
-            - - Liriomyza geniculata
-              - 0
-            - - Liriomyza gibsoni
-              - 0
-            - - Liriomyza globulariae
-              - 0
-            - - Liriomyza graminacea
-              - 0
-            - - Liriomyza graminivora
-              - 0
-            - - Liriomyza grandis
-              - 0
-            - - Liriomyza griffithsi
-              - 0
-            - - Liriomyza groschkei
-              - 0
-            - - Liriomyza guadeloupensis
-              - 0
-            - - Liriomyza gudmanni
-              - 0
-            - - Liriomyza gypsophilae
-              - 0
-            - - Liriomyza hampsteadensis
-              - 0
-            - - Liriomyza haploneura
-              - 0
-            - - Liriomyza hebae
-              - 0
-            - - Liriomyza helenii
-              - 0
-            - - Liriomyza helichrysi
-              - 0
-            - - Liriomyza helichrysivora
-              - 0
-            - - Liriomyza hemerocallis
-              - 0
-            - - Liriomyza heringi
-              - 0
-            - - Liriomyza herrerai
-              - 0
-            - - Liriomyza hieracii
-              - 0
-            - - Liriomyza hieracivora
-              - 0
-            - - Liriomyza hilairensis
-              - 0
-            - - Liriomyza himalayana
-              - 0
-            - - Liriomyza homeri
-              - 0
-            - - Liriomyza hordei
-              - 0
-            - - Liriomyza hypopolymnia
-              - 0
-            - - Liriomyza impolita
-              - 0
-            - - Liriomyza imurai
-              - 0
-            - - Liriomyza inca
-              - 0
-            - - Liriomyza inopinata
-              - 0
-            - - Liriomyza insignis
-              - 0
-            - - Liriomyza inti
-              - 0
-            - - Liriomyza intonsa
-              - 0
-            - - Liriomyza irazui
-              - 0
-            - - Liriomyza irwini
-              - 0
-            - - Liriomyza ivanauskasi
-              - 0
-            - - Liriomyza ivorcutleri
-              - 0
-            - - Liriomyza jezoensis
-              - 0
-            - - Liriomyza katoi
-              - 0
-            - - Liriomyza kerteszi
-              - 0
-            - - Liriomyza khekhtsirica
-              - 0
-            - - Liriomyza kleiniae
-              - 0
-            - - Liriomyza korytkowskii
-              - 0
-            - - Liriomyza kovalevi
-              - 0
-            - - Liriomyza kumaonensis
-              - 0
-            - - Liriomyza kuscheli
-              - 0
-            - - Liriomyza labanoro
-              - 0
-            - - Liriomyza lacertella
-              - 0
-            - - Liriomyza languida
-              - 0
-            - - Liriomyza lathyri
-              - 0
-            - - Liriomyza lathyroides
-              - 0
-            - - Liriomyza latigenis
-              - 0
-            - - Liriomyza latipalpis
-              - 0
-            - - Liriomyza lepida
-              - 0
-            - - Liriomyza lepidii
-              - 0
-            - - Liriomyza lesinensis
-              - 0
-            - - Liriomyza limopsis
-              - 0
-            - - Liriomyza limpida
-              - 0
-            - - Liriomyza litorea
-              - 0
-            - - Liriomyza lituanica
-              - 0
-            - - Liriomyza lolii
-              - 0
-            - - Liriomyza lupinella
-              - 0
-            - - Liriomyza lupini
-              - 0
-            - - Liriomyza lupiniphaga
-              - 0
-            - - Liriomyza lusatiensis
-              - 0
-            - - Liriomyza lutea
-              - 0
-            - - Liriomyza maai
-              - 0
-            - - Liriomyza madridensis
-              - 0
-            - - Liriomyza maipuensis
-              - 0
-            - - Liriomyza manii
-              - 0
-            - - Liriomyza manni
-              - 0
-            - - Liriomyza marginalis
-              - 0
-            - - Liriomyza mariaecamilae
-              - 0
-            - - Liriomyza mattyi
-              - 0
-            - - Liriomyza mediterranea
-              - 0
-            - - Liriomyza melantherae
-              - 0
-            - - Liriomyza melitensis
-              - 0
-            - - Liriomyza menthavora
-              - 0
-            - - Liriomyza meracula
-              - 0
-            - - Liriomyza merga
-              - 0
-            - - Liriomyza mesocanadensis
-              - 0
-            - - Liriomyza michaeli
-              - 0
-            - - Liriomyza microglossae
-              - 0
-            - - Liriomyza mikaniopsidis
-              - 0
-            - - Liriomyza mikanivora
-              - 0
-            - - Liriomyza minor
-              - 0
-            - - Liriomyza mirifica
-              - 0
-            - - Liriomyza miserabilis
-              - 0
-            - - Liriomyza monoensis
-              - 0
-            - - Liriomyza montana
-              - 0
-            - - Liriomyza montella
-              - 0
-            - - Liriomyza montis
-              - 0
-            - - Liriomyza montserratensis
-              - 0
-            - - Liriomyza mosquerensis
-              - 0
-            - - Liriomyza mosselensis
-              - 0
-            - - Liriomyza muranica
-              - 0
-            - - Liriomyza myrsinitae
-              - 0
-            - - Liriomyza mystica
-              - 0
-            - - Liriomyza nana
-              - 0
-            - - Liriomyza nares
-              - 0
-            - - Liriomyza navarinensis
-              - 0
-            - - Liriomyza nebulosa
-              - 0
-            - - Liriomyza nietzkei
-              - 0
-            - - Liriomyza nigra
-              - 0
-            - - Liriomyza nigriscutellata
-              - 0
-            - - Liriomyza nigrissima
-              - 0
-            - - Liriomyza nordica
-              - 0
-            - - Liriomyza novissima
-              - 0
-            - - Liriomyza obliqua
-              - 0
-            - - Liriomyza obscurata
-              - 0
-            - - Liriomyza occipitalis
-              - 0
-            - - Liriomyza okrae
-              - 0
-            - - Liriomyza oldenbergi
-              - 0
-            - - Liriomyza oleariae
-              - 0
-            - - Liriomyza oleariana
-              - 0
-            - - Liriomyza orbona
-              - 0
-            - - Liriomyza orilliensis
-              - 0
-            - - Liriomyza ornatipennata
-              - 0
-            - - Liriomyza ortizi
-              - 0
-            - - Liriomyza pagana
-              - 0
-            - - Liriomyza palauensis
-              - 0
-            - - Liriomyza parabella
-              - 0
-            - - Liriomyza paradigma
-              - 0
-            - - Liriomyza paranaensis
-              - 0
-            - - Liriomyza parapuella
-              - 0
-            - - Liriomyza pascuum
-              - 0
-            - - Liriomyza patagonica
-              - 0
-            - - Liriomyza patagoniensis
-              - 0
-            - - Liriomyza paumensis
-              - 0
-            - - Liriomyza pechumani
-              - 0
-            - - Liriomyza pectinimentula
-              - 0
-            - - Liriomyza peleensis
-              - 0
-            - - Liriomyza penella
-              - 0
-            - - Liriomyza penita
-              - 0
-            - - Liriomyza pereziae
-              - 0
-            - - Liriomyza periorbita
-              - 0
-            - - Liriomyza persica
-              - 0
-            - - Liriomyza peruensis
-              - 0
-            - - Liriomyza peruviana
-              - 0
-            - - Liriomyza peullae
-              - 0
-            - - Liriomyza philadelphi
-              - 0
-            - - Liriomyza phloxiphaga
-              - 0
-            - - Liriomyza phyllodes
-              - 0
-            - - Liriomyza pictella
-              - 0
-            - - Liriomyza pilicornis
-              - 0
-            - - Liriomyza pilosa
-              - 0
-            - - Liriomyza pirinensis
-              - 0
-            - - Liriomyza pisivora
-              - 0
-            - - Liriomyza pistilla
-              - 0
-            - - Liriomyza plantaginella
-              - 0
-            - - Liriomyza politella
-              - 0
-            - - Liriomyza polygalae
-              - 0
-            - - Liriomyza polygalivora
-              - 0
-            - - Liriomyza praeusta
-              - 0
-            - - Liriomyza primitiva
-              - 0
-            - - Liriomyza projecta
-              - 0
-            - - Liriomyza prompta
-              - 0
-            - - Liriomyza prostrata
-              - 0
-            - - Liriomyza pseudopygmina
-              - 0
-            - - Liriomyza puella
-              - 0
-            - - Liriomyza pulchella
-              - 0
-            - - Liriomyza pulloides
-              - 0
-            - - Liriomyza pusilla
-              - 0
-            - - Liriomyza pusio
-              - 0
-            - - Liriomyza quadrata
-              - 0
-            - - Liriomyza quadrisetosa
-              - 0
-            - - Liriomyza quichuana
-              - 0
-            - - Liriomyza quiquevittata
-              - 0
-            - - Liriomyza rigaudensis
-              - 0
-            - - Liriomyza robustae
-              - 0
-            - - Liriomyza rotundiphallus
-              - 0
-            - - Liriomyza sabanae
-              - 0
-            - - Liriomyza sabaziae
-              - 0
-            - - Liriomyza salpingion
-              - 0
-            - - Liriomyza samogitica
-              - 0
-            - - Liriomyza santafecina
-              - 0
-            - - Liriomyza scaevolae
-              - 0
-            - - Liriomyza schlingeri
-              - 0
-            - - Liriomyza schmidti
-              - 0
-            - - Liriomyza schmidtiana
-              - 0
-            - - Liriomyza schwabei
-              - 0
-            - - Liriomyza scorzonerae
-              - 0
-            - - Liriomyza securicornis
-              - 0
-            - - Liriomyza seneciella
-              - 0
-            - - Liriomyza senecionivora
-              - 0
-            - - Liriomyza serrana
-              - 0
-            - - Liriomyza serriolae
-              - 0
-            - - Liriomyza setistylus
-              - 0
-            - - Liriomyza similis
-              - 0
-            - - Liriomyza simulator
-              - 0
-            - - Liriomyza singula
-              - 0
-            - - Liriomyza sinuata
-              - 0
-            - - Liriomyza smilacinae
-              - 0
-            - - Liriomyza socialis
-              - 0
-            - - Liriomyza solani
-              - 0
-            - - Liriomyza solanita
-              - 0
-            - - Liriomyza solanivora
-              - 0
-            - - Liriomyza solivaga
-              - 0
-            - - Liriomyza sonchi
-              - 0
-            - - Liriomyza soror
-              - 0
-            - - Liriomyza sorosis
-              - 0
-            - - Liriomyza specifica
-              - 0
-            - - Liriomyza spencerella
-              - 0
-            - - Liriomyza splendens
-              - 0
-            - - Liriomyza stachyos
-              - 0
-            - - Liriomyza strigata
-              - 0
-            - - Liriomyza strigosa
-              - 0
-            - - Liriomyza strumosa
-              - 0
-            - - Liriomyza subachoquensis
-              - 0
-            - - Liriomyza subartemisicola
-              - 0
-            - - Liriomyza subasclepiadis
-              - 0
-            - - Liriomyza subflavopicta
-              - 0
-            - - Liriomyza subinsignis
-              - 0
-            - - Liriomyza subobliqua
-              - 0
-            - - Liriomyza subpusilla
-              - 0
-            - - Liriomyza subsativae
-              - 0
-            - - Liriomyza subvirgo
-              - 0
-            - - Liriomyza suecica
-              - 0
-            - - Liriomyza synedrellae
-              - 0
-            - - Liriomyza tanaceti
-              - 0
-            - - Liriomyza taraxaci
-              - 0
-            - - Liriomyza taraxanox
-              - 0
-            - - Liriomyza taraxanuda
-              - 0
-            - - Liriomyza taurica
-              - 0
-            - - Liriomyza temperata
-              - 0
-            - - Liriomyza tenera
-              - 0
-            - - Liriomyza tequendamae
-              - 0
-            - - Liriomyza tetrachaeta
-              - 0
-            - - Liriomyza texella
-              - 0
-            - - Liriomyza thalhammeri
-              - 0
-            - - Liriomyza thalictri
-              - 0
-            - - Liriomyza thesii
-              - 0
-            - - Liriomyza tibidabensis
-              - 0
-            - - Liriomyza togata
-              - 0
-            - - Liriomyza tragopogonis
-              - 0
-            - - Liriomyza tricornis
-              - 0
-            - - Liriomyza triodanidis
-              - 0
-            - - Liriomyza trivialis
-              - 0
-            - - Liriomyza trixivora
-              - 0
-            - - Liriomyza tropaeoli
-              - 0
-            - - Liriomyza tryssos
-              - 0
-            - - Liriomyza tubifer
-              - 0
-            - - Liriomyza tubula
-              - 0
-            - - Liriomyza tumbrensis
-              - 0
-            - - Liriomyza umbilici
-              - 0
-            - - Liriomyza umbrina
-              - 0
-            - - Liriomyza umbrinella
-              - 0
-            - - Liriomyza umbrosa
-              - 0
-            - - Liriomyza undulatimentula
-              - 0
-            - - Liriomyza urophorina
-              - 0
-            - - Liriomyza urticae
-              - 0
-            - - Liriomyza valerianae
-              - 0
-            - - Liriomyza valerianellae
-              - 0
-            - - Liriomyza valerianivora
-              - 0
-            - - Liriomyza valladaresae
-              - 0
-            - - Liriomyza variata
-              - 0
-            - - Liriomyza veluta
-              - 0
-            - - Liriomyza venegasiae
-              - 0
-            - - Liriomyza venturensis
-              - 0
-            - - Liriomyza vicina
-              - 0
-            - - Liriomyza vicunella
-              - 0
-            - - Liriomyza violicaulis
-              - 0
-            - - Liriomyza violiphaga
-              - 0
-            - - Liriomyza virgo
-              - 0
-            - - Liriomyza virgula
-              - 0
-            - - Liriomyza viticola
-              - 0
-            - - Liriomyza vitrimentula
-              - 0
-            - - Liriomyza volatilis
-              - 0
-            - - Liriomyza vulcanica
-              - 0
-            - - Liriomyza wachtlii
-              - 0
-            - - Liriomyza wahlenbergiae
-              - 0
-            - - Liriomyza watti
-              - 0
-            - - Liriomyza xanthocera
-              - 0
-            - - Liriomyza yasumatsui
-              - 0
-            - - Liriomyza zinniae
-              - 0
-            - - Liriomyza artemisicola
-              - 1
-            - - Liriomyza asterivora
-              - 1
-            - - Liriomyza borealis
-              - 1
-            - - Liriomyza eupatorii
-              - 1
-            - - Liriomyza infuscata
-              - 1
-            - - Liriomyza lima
-              - 1
-            - - Liriomyza phryne
-              - 1
-            - - Liriomyza ranunculoides
-              - 1
-            - - Liriomyza richteri
-              - 1
-            - - Liriomyza violivora
-              - 1
-            - - Liriomyza philadelphivora
-              - 2
-            - - Liriomyza ptarmicae
-              - 2
-            - - Liriomyza asclepiadis
-              - 3
-            - - Liriomyza flaveola
-              - 3
-            - - Liriomyza kenti
-              - 6
-            - - Liriomyza septentrionalis
-              - 7
-            - - Liriomyza trifoliearum
-              - 7
-            - - Liriomyza sylvatica
-              - 10
-            - - Liriomyza helianthi
-              - 15
-            - - Liriomyza bryoniae
-              - 16
-            - - Liriomyza chenopodii
-              - 22
-            - - Liriomyza cicerina
-              - 23
-            - - Liriomyza baptisiae
-              - 29
-            - - Liriomyza langei
-              - 51
-            - - Liriomyza chinensis
-              - 77
-            - - Liriomyza fricki
-              - 132
-            - - Liriomyza brassicae
-              - 357
-            - - Liriomyza huidobrensis
-              - 714
-            - - Liriomyza trifolii
-              - 745
           messages:
           - "The reference data offers little support for species in this genus Reasoning: \u226410% of taxon have reference sequence(s) at the given locus"
         country:
@@ -1722,59 +304,516 @@ components:
           - Flag 5.3B
           numbers:
           - 7/25 (28%)
-          species:
-          - - - Liriomyza baccharidis
-              - 0
-            - - Liriomyza cassiniae
-              - 0
-            - - Liriomyza caulophaga
-              - 0
-            - - Liriomyza electa
-              - 0
-            - - Liriomyza helichrysi
-              - 0
-            - - Liriomyza impolita
-              - 0
-            - - Liriomyza inopinata
-              - 0
-            - - Liriomyza languida
-              - 0
-            - - Liriomyza melantherae
-              - 0
-            - - Liriomyza meracula
-              - 0
-            - - Liriomyza obscurata
-              - 0
-            - - Liriomyza oleariana
-              - 0
-            - - Liriomyza primitiva
-              - 0
-            - - Liriomyza scaevolae
-              - 0
-            - - Liriomyza strigata
-              - 0
-            - - Liriomyza tenera
-              - 0
-            - - Liriomyza togata
-              - 0
-            - - Liriomyza zinniae
-              - 0
-            - - Liriomyza eupatorii
-              - 1
-            - - Liriomyza chenopodii
-              - 22
-            - - Liriomyza cicerina
-              - 23
-            - - Liriomyza brassicae
-              - 357
-            - - Liriomyza huidobrensis
-              - 714
-            - - Liriomyza trifolii
-              - 745
-            - - Liriomyza sativae
-              - 862
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-33cdb2472c:
+        - Liriomyza sativae
+        - Liriomyza trifolii
+        - Liriomyza huidobrensis
+        - Liriomyza brassicae
+        - Liriomyza fricki
+        - Liriomyza chinensis
+        - Liriomyza langei
+        - Liriomyza baptisiae
+        - Liriomyza cicerina
+        - Liriomyza chenopodii
+        - Liriomyza bryoniae
+        - Liriomyza helianthi
+        - Liriomyza sylvatica
+        - Liriomyza trifoliearum
+        - Liriomyza septentrionalis
+        - Liriomyza kenti
+        - Liriomyza flaveola
+        - Liriomyza asclepiadis
+        - Liriomyza ptarmicae
+        - Liriomyza philadelphivora
+        - Liriomyza violivora
+        - Liriomyza richteri
+        - Liriomyza ranunculoides
+        - Liriomyza phryne
+        - Liriomyza lima
+        - Liriomyza infuscata
+        - Liriomyza eupatorii
+        - Liriomyza borealis
+        - Liriomyza asterivora
+        - Liriomyza artemisicola
+        - Liriomyza zinniae
+        - Liriomyza yasumatsui
+        - Liriomyza xanthocera
+        - Liriomyza watti
+        - Liriomyza wahlenbergiae
+        - Liriomyza wachtlii
+        - Liriomyza vulcanica
+        - Liriomyza volatilis
+        - Liriomyza vitrimentula
+        - Liriomyza viticola
+        - Liriomyza virgula
+        - Liriomyza virgo
+        - Liriomyza violiphaga
+        - Liriomyza violicaulis
+        - Liriomyza vicunella
+        - Liriomyza vicina
+        - Liriomyza venturensis
+        - Liriomyza venegasiae
+        - Liriomyza veluta
+        - Liriomyza variata
+        - Liriomyza valladaresae
+        - Liriomyza valerianivora
+        - Liriomyza valerianellae
+        - Liriomyza valerianae
+        - Liriomyza urticae
+        - Liriomyza urophorina
+        - Liriomyza undulatimentula
+        - Liriomyza umbrosa
+        - Liriomyza umbrinella
+        - Liriomyza umbrina
+        - Liriomyza umbilici
+        - Liriomyza tumbrensis
+        - Liriomyza tubula
+        - Liriomyza tubifer
+        - Liriomyza tryssos
+        - Liriomyza tropaeoli
+        - Liriomyza trixivora
+        - Liriomyza trivialis
+        - Liriomyza triodanidis
+        - Liriomyza tricornis
+        - Liriomyza tragopogonis
+        - Liriomyza togata
+        - Liriomyza tibidabensis
+        - Liriomyza thesii
+        - Liriomyza thalictri
+        - Liriomyza thalhammeri
+        - Liriomyza texella
+        - Liriomyza tetrachaeta
+        - Liriomyza tequendamae
+        - Liriomyza tenera
+        - Liriomyza temperata
+        - Liriomyza taurica
+        - Liriomyza taraxanuda
+        - Liriomyza taraxanox
+        - Liriomyza taraxaci
+        - Liriomyza tanaceti
+        - Liriomyza synedrellae
+        - Liriomyza suecica
+        - Liriomyza subvirgo
+        - Liriomyza subsativae
+        - Liriomyza subpusilla
+        - Liriomyza subobliqua
+        - Liriomyza subinsignis
+        - Liriomyza subflavopicta
+        - Liriomyza subasclepiadis
+        - Liriomyza subartemisicola
+        - Liriomyza subachoquensis
+        - Liriomyza strumosa
+        - Liriomyza strigosa
+        - Liriomyza strigata
+        - Liriomyza stachyos
+        - Liriomyza splendens
+        - Liriomyza spencerella
+        - Liriomyza specifica
+        - Liriomyza sorosis
+        - Liriomyza soror
+        - Liriomyza sonchi
+        - Liriomyza solivaga
+        - Liriomyza solanivora
+        - Liriomyza solanita
+        - Liriomyza solani
+        - Liriomyza socialis
+        - Liriomyza smilacinae
+        - Liriomyza sinuata
+        - Liriomyza singula
+        - Liriomyza simulator
+        - Liriomyza similis
+        - Liriomyza setistylus
+        - Liriomyza serriolae
+        - Liriomyza serrana
+        - Liriomyza senecionivora
+        - Liriomyza seneciella
+        - Liriomyza securicornis
+        - Liriomyza scorzonerae
+        - Liriomyza schwabei
+        - Liriomyza schmidtiana
+        - Liriomyza schmidti
+        - Liriomyza schlingeri
+        - Liriomyza scaevolae
+        - Liriomyza santafecina
+        - Liriomyza samogitica
+        - Liriomyza salpingion
+        - Liriomyza sabaziae
+        - Liriomyza sabanae
+        - Liriomyza rotundiphallus
+        - Liriomyza robustae
+        - Liriomyza rigaudensis
+        - Liriomyza quiquevittata
+        - Liriomyza quichuana
+        - Liriomyza quadrisetosa
+        - Liriomyza quadrata
+        - Liriomyza pusio
+        - Liriomyza pusilla
+        - Liriomyza pulloides
+        - Liriomyza pulchella
+        - Liriomyza puella
+        - Liriomyza pseudopygmina
+        - Liriomyza prostrata
+        - Liriomyza prompta
+        - Liriomyza projecta
+        - Liriomyza primitiva
+        - Liriomyza praeusta
+        - Liriomyza polygalivora
+        - Liriomyza polygalae
+        - Liriomyza politella
+        - Liriomyza plantaginella
+        - Liriomyza pistilla
+        - Liriomyza pisivora
+        - Liriomyza pirinensis
+        - Liriomyza pilosa
+        - Liriomyza pilicornis
+        - Liriomyza pictella
+        - Liriomyza phyllodes
+        - Liriomyza phloxiphaga
+        - Liriomyza philadelphi
+        - Liriomyza peullae
+        - Liriomyza peruviana
+        - Liriomyza peruensis
+        - Liriomyza persica
+        - Liriomyza periorbita
+        - Liriomyza pereziae
+        - Liriomyza penita
+        - Liriomyza penella
+        - Liriomyza peleensis
+        - Liriomyza pectinimentula
+        - Liriomyza pechumani
+        - Liriomyza paumensis
+        - Liriomyza patagoniensis
+        - Liriomyza patagonica
+        - Liriomyza pascuum
+        - Liriomyza parapuella
+        - Liriomyza paranaensis
+        - Liriomyza paradigma
+        - Liriomyza parabella
+        - Liriomyza palauensis
+        - Liriomyza pagana
+        - Liriomyza ortizi
+        - Liriomyza ornatipennata
+        - Liriomyza orilliensis
+        - Liriomyza orbona
+        - Liriomyza oleariana
+        - Liriomyza oleariae
+        - Liriomyza oldenbergi
+        - Liriomyza okrae
+        - Liriomyza occipitalis
+        - Liriomyza obscurata
+        - Liriomyza obliqua
+        - Liriomyza novissima
+        - Liriomyza nordica
+        - Liriomyza nigrissima
+        - Liriomyza nigriscutellata
+        - Liriomyza nigra
+        - Liriomyza nietzkei
+        - Liriomyza nebulosa
+        - Liriomyza navarinensis
+        - Liriomyza nares
+        - Liriomyza nana
+        - Liriomyza mystica
+        - Liriomyza myrsinitae
+        - Liriomyza muranica
+        - Liriomyza mosselensis
+        - Liriomyza mosquerensis
+        - Liriomyza montserratensis
+        - Liriomyza montis
+        - Liriomyza montella
+        - Liriomyza montana
+        - Liriomyza monoensis
+        - Liriomyza miserabilis
+        - Liriomyza mirifica
+        - Liriomyza minor
+        - Liriomyza mikanivora
+        - Liriomyza mikaniopsidis
+        - Liriomyza microglossae
+        - Liriomyza michaeli
+        - Liriomyza mesocanadensis
+        - Liriomyza merga
+        - Liriomyza meracula
+        - Liriomyza menthavora
+        - Liriomyza melitensis
+        - Liriomyza melantherae
+        - Liriomyza mediterranea
+        - Liriomyza mattyi
+        - Liriomyza mariaecamilae
+        - Liriomyza marginalis
+        - Liriomyza manni
+        - Liriomyza manii
+        - Liriomyza maipuensis
+        - Liriomyza madridensis
+        - Liriomyza maai
+        - Liriomyza lutea
+        - Liriomyza lusatiensis
+        - Liriomyza lupiniphaga
+        - Liriomyza lupini
+        - Liriomyza lupinella
+        - Liriomyza lolii
+        - Liriomyza lituanica
+        - Liriomyza litorea
+        - Liriomyza limpida
+        - Liriomyza limopsis
+        - Liriomyza lesinensis
+        - Liriomyza lepidii
+        - Liriomyza lepida
+        - Liriomyza latipalpis
+        - Liriomyza latigenis
+        - Liriomyza lathyroides
+        - Liriomyza lathyri
+        - Liriomyza languida
+        - Liriomyza lacertella
+        - Liriomyza labanoro
+        - Liriomyza kuscheli
+        - Liriomyza kumaonensis
+        - Liriomyza kovalevi
+        - Liriomyza korytkowskii
+        - Liriomyza kleiniae
+        - Liriomyza khekhtsirica
+        - Liriomyza kerteszi
+        - Liriomyza katoi
+        - Liriomyza jezoensis
+        - Liriomyza ivorcutleri
+        - Liriomyza ivanauskasi
+        - Liriomyza irwini
+        - Liriomyza irazui
+        - Liriomyza intonsa
+        - Liriomyza inti
+        - Liriomyza insignis
+        - Liriomyza inopinata
+        - Liriomyza inca
+        - Liriomyza imurai
+        - Liriomyza impolita
+        - Liriomyza hypopolymnia
+        - Liriomyza hordei
+        - Liriomyza homeri
+        - Liriomyza himalayana
+        - Liriomyza hilairensis
+        - Liriomyza hieracivora
+        - Liriomyza hieracii
+        - Liriomyza herrerai
+        - Liriomyza heringi
+        - Liriomyza hemerocallis
+        - Liriomyza helichrysivora
+        - Liriomyza helichrysi
+        - Liriomyza helenii
+        - Liriomyza hebae
+        - Liriomyza haploneura
+        - Liriomyza hampsteadensis
+        - Liriomyza gypsophilae
+        - Liriomyza gudmanni
+        - Liriomyza guadeloupensis
+        - Liriomyza groschkei
+        - Liriomyza griffithsi
+        - Liriomyza grandis
+        - Liriomyza graminivora
+        - Liriomyza graminacea
+        - Liriomyza globulariae
+        - Liriomyza gibsoni
+        - Liriomyza geniculata
+        - Liriomyza gayi
+        - Liriomyza garryae
+        - Liriomyza galiivora
+        - Liriomyza furva
+        - Liriomyza fumeola
+        - Liriomyza frontella
+        - Liriomyza frommeri
+        - Liriomyza frigida
+        - Liriomyza frickella
+        - Liriomyza freyella
+        - Liriomyza freidbergi
+        - Liriomyza flavopicta
+        - Liriomyza flavonigra
+        - Liriomyza flavolateralis
+        - Liriomyza flavocentralis
+        - Liriomyza flavicola
+        - Liriomyza flaviantennata
+        - Liriomyza flavalis
+        - Liriomyza fasciventris
+        - Liriomyza fasciola
+        - Liriomyza europaea
+        - Liriomyza euphorbivora
+        - Liriomyza euphorbiella
+        - Liriomyza euphorbiana
+        - Liriomyza euphorbiae
+        - Liriomyza eupatoriella
+        - Liriomyza eupatoriana
+        - Liriomyza erucifolii
+        - Liriomyza equiseti
+        - Liriomyza endiviae
+        - Liriomyza emiliae
+        - Liriomyza emaciata
+        - Liriomyza elquensis
+        - Liriomyza elevata
+        - Liriomyza elevaster
+        - Liriomyza electa
+        - Liriomyza edmontonensis
+        - Liriomyza eboni
+        - Liriomyza dracunculi
+        - Liriomyza domestica
+        - Liriomyza discalis
+        - Liriomyza diminuella
+        - Liriomyza dianthicola
+        - Liriomyza denudata
+        - Liriomyza dendranthemae
+        - Liriomyza demeijerei
+        - Liriomyza deficiens
+        - Liriomyza deceptiva
+        - Liriomyza decempunctata
+        - Liriomyza debilis
+        - Liriomyza cyclaminis
+        - Liriomyza cunicularia
+        - Liriomyza cruciferarum
+        - Liriomyza craspediae
+        - Liriomyza cracentis
+        - Liriomyza costaricana
+        - Liriomyza cortesi
+        - Liriomyza coronillae
+        - Liriomyza cordillerana
+        - Liriomyza congesta
+        - Liriomyza conclavis
+        - Liriomyza concepcionensis
+        - Liriomyza commelinae
+        - Liriomyza colombiella
+        - Liriomyza cocculi
+        - Liriomyza clianthi
+        - Liriomyza clarae
+        - Liriomyza citreifemorata
+        - Liriomyza cirriformis
+        - Liriomyza cilicornis
+        - Liriomyza chlamydata
+        - Liriomyza chilensis
+        - Liriomyza chiensis
+        - Liriomyza chemsaki
+        - Liriomyza charada
+        - Liriomyza cestri
+        - Liriomyza certosa
+        - Liriomyza cepae
+        - Liriomyza centaureae
+        - Liriomyza cekalovici
+        - Liriomyza caulophaga
+        - Liriomyza cassiniae
+        - Liriomyza carphephori
+        - Liriomyza cardariae
+        - Liriomyza cardamines
+        - Liriomyza cannabis
+        - Liriomyza canescens
+        - Liriomyza californiensis
+        - Liriomyza caesalpiniae
+        - Liriomyza bulnesiae
+        - Liriomyza bulgarica
+        - Liriomyza bulbipalpis
+        - Liriomyza bulbata
+        - Liriomyza buhri
+        - Liriomyza brunnifrons
+        - Liriomyza brazilliensis
+        - Liriomyza braziliae
+        - Liriomyza bogotensis
+        - Liriomyza blechi
+        - Liriomyza bituberculata
+        - Liriomyza bispinula
+        - Liriomyza bispinosa
+        - Liriomyza bifurcata
+        - Liriomyza biformata
+        - Liriomyza biensis
+        - Liriomyza bicolumbis
+        - Liriomyza bharati
+        - Liriomyza bessarabica
+        - Liriomyza bellissima
+        - Liriomyza bella
+        - Liriomyza belcanicoides
+        - Liriomyza beata
+        - Liriomyza bartaki
+        - Liriomyza barrocoloradensis
+        - Liriomyza balcanicoides
+        - Liriomyza balcanica
+        - Liriomyza baccharidis
+        - Liriomyza avicenniae
+        - Liriomyza atrescens
+        - Liriomyza atrassimilis
+        - Liriomyza aterrima
+        - Liriomyza asteris
+        - Liriomyza asteriphila
+        - Liriomyza assimilis
+        - Liriomyza asphodeli
+        - Liriomyza artemisiae
+        - Liriomyza arnaudi
+        - Liriomyza arida
+        - Liriomyza arenarium
+        - Liriomyza arctii
+        - Liriomyza archboldi
+        - Liriomyza aquapolis
+        - Liriomyza apsara
+        - Liriomyza approximata
+        - Liriomyza aposeridis
+        - Liriomyza apilaca
+        - Liriomyza aphila
+        - Liriomyza antiquaria
+        - Liriomyza antipoda
+        - Liriomyza anthemidis
+        - Liriomyza angulicornis
+        - Liriomyza andryalae
+        - Liriomyza andina
+        - Liriomyza anatolis
+        - Liriomyza anaphalidis
+        - Liriomyza amoena
+        - Liriomyza americana
+        - Liriomyza amarellae
+        - Liriomyza alyssi
+        - Liriomyza alticola
+        - Liriomyza allia
+        - Liriomyza albispina
+        - Liriomyza alaskensis
+        - Liriomyza agrios
+        - Liriomyza aestiva
+        - Liriomyza admiranda
+        - Liriomyza aculeolata
+        - Liriomyza acrostichalis
+        - Liriomyza aclepiadis
+        - Liriomyza abnormis
+        country/dbcov-plot-relatedCountry-toi-33cdb2472c:
+        - Liriomyza sativae
+        - Liriomyza trifolii
+        - Liriomyza huidobrensis
+        - Liriomyza brassicae
+        - Liriomyza cicerina
+        - Liriomyza chenopodii
+        - Liriomyza eupatorii
+        - Liriomyza zinniae
+        - Liriomyza togata
+        - Liriomyza tenera
+        - Liriomyza strigata
+        - Liriomyza scaevolae
+        - Liriomyza primitiva
+        - Liriomyza oleariana
+        - Liriomyza obscurata
+        - Liriomyza meracula
+        - Liriomyza melantherae
+        - Liriomyza languida
+        - Liriomyza inopinata
+        - Liriomyza impolita
+        - Liriomyza helichrysi
+        - Liriomyza electa
+        - Liriomyza caulophaga
+        - Liriomyza cassiniae
+        - Liriomyza baccharidis
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-33cdb2472c:
+          Liriomyza sativae: 862
+          Liriomyza mariaecamilae: 0
+          Liriomyza abnormis: 0
+        country/dbcov-plot-relatedCountry-toi-33cdb2472c:
+          Liriomyza sativae: 862
+          Liriomyza primitiva: 0
+          Liriomyza baccharidis: 0
   candidate:
   - assertions:
     - id: title
@@ -1804,18 +843,6 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
@@ -1834,6 +861,13 @@ components:
           present: false
         country:
           present: false
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   assertions:
   - id: targets
     type: exact
@@ -7112,6 +6146,45 @@ provenance:
     fields:
     - targets
     - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Diptera
+      charts: []
+    - role: toi
+      taxon: Liriomyza trifolii
+      charts:
+      - chart: related/dbcov-plot-related-toi-33cdb2472c
+        display_order: top to bottom
+        rows: 466
+        selected:
+        - position: 1
+          species: Liriomyza sativae
+          count: 862
+        - position: 233
+          species: Liriomyza mariaecamilae
+          count: 0
+        - position: 466
+          species: Liriomyza abnormis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-toi-33cdb2472c
+        display_order: top to bottom
+        rows: 25
+        selected:
+        - position: 1
+          species: Liriomyza sativae
+          count: 862
+        - position: 13
+          species: Liriomyza primitiva
+          count: 0
+        - position: 25
+          species: Liriomyza baccharidis
+          count: 0
+    - role: candidate
+      taxon: Phyllocnistinae sp. BOLD:ABZ3983
+      charts: []
   publication_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_02_2026-11-23_04_32_25.html
     sha256: 22eea50784f897253e4ce5e3272ad2914384c486a424f1615910046ea62b112d

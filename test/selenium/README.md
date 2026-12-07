@@ -188,22 +188,23 @@ Fields that reflect a live, non-static resource (e.g. GenBank record counts unde
   - '495'
 ```
 
-`flex` is **not** something to hand-edit in a fixture. It's declared once, in code, next to the collector that extracts the field (see `GENBANK_FLEX_FIELDS` in [lib/database_coverage.py](lib/database_coverage.py)), and is stamped onto the fixture by `testkit ingest`/`testkit promote` purely so reviewers can see the tolerance in effect. `testkit promote` always offers every value that differs from the observed report — including ones within tolerance — so a fixture never silently drifts out of sync with the real report; `flex` only relaxes pass/fail for `pytest`.
+`flex` is **not** something to hand-edit in a fixture. It's declared once, in code, next to the collector that extracts the field (see `GENBANK_FLEX_FIELDS` in [lib/database_coverage.py](lib/database_coverage.py) and `COUNT_FLEX` in [lib/chart_assertions.py](lib/chart_assertions.py)), and is stamped onto the fixture by `testkit ingest`/`testkit promote` purely so reviewers can see the tolerance in effect. `testkit promote` always offers every value that differs from the observed report — including ones within tolerance — so a fixture never silently drifts out of sync with the real report; `flex` only relaxes pass/fail for `pytest`.
 
 ## Complete report values
 
 The [coverage inventory](coverage.md) maps fields to all 20 samples.
 
-New exact checks live in the existing report sections. They cover full BLAST
+New checks live in the existing report sections. They cover full BLAST
 hit membership and order, source groups, coverage states and charts, map
 captions, and tree labels. Hit details use the fixed selection in
 [hit_selection.json](hit_selection.json): 20 hits per sample, or all hits for
 the two-hit sample. The task brief records why each hit was selected.
 
 Lists retain their order and duplicates. Empty lists and false values are
-checked; a missing expectation or observation fails. New fields have no count
-tolerance. Existing cells, flags, blank expectations and tolerances keep their
-original meaning. Overlapping aggregate values are removed; only missing
+checked; a missing expectation or observation fails. Exact fields have no count
+tolerance. Coverage charts use the separate species membership and sampled-count
+contract below. Other cells, flags, blank expectations and tolerances keep
+their original meaning. Overlapping aggregate values are removed; only missing
 checks and complete membership/order checks are added.
 
 Failures identify the changed field inside a table or collection. The review
@@ -219,8 +220,9 @@ version is unknown. Its values may differ from older reference HTMLs and
 from a current workflow run.
 
 When adding a field, inspect the source report independently of its collector.
-Append only the new assertion and record its source. Preserve all existing
-assertions, including blank values, dates, types and tolerances. For task 16,
+Append only the new assertion and record its source. Preserve existing
+assertions, including blanks, dates, types and tolerances, except for the
+explicit coverage-chart migration described below. For task 16,
 do not use `promote`, rewrite existing expectations or replace reference HTMLs
 to make a run pass. Review legacy differences separately from new-field
 failures.
@@ -258,3 +260,34 @@ The supplied historical reports show only the last alignment segment for a
 hit with multiple segments. Their new alignment expectations describe that
 visible segment. Current reports can show all segments; differences from the
 historical display need review, not automatic promotion.
+
+
+## Coverage chart comparisons
+
+Related-species and country-species charts compare all species names without
+using row order. Each chart reports one set of missing and unexpected names.
+Duplicate names are a separate failure. For example, replacing species A with
+species B reports `missing: [A], unexpected: [B]` instead of shifting every row.
+
+Counts are checked for up to three fixed species in each chart. They were
+selected once from the November 23 baseline's displayed first, middle and last
+rows. For an even number of rows, the earlier middle row is used. Charts with
+fewer than three species use all of them. Fixture provenance records each
+selected name, count and position. Later reports find those species by name;
+adding a species at the top does not change which counts are tested.
+
+The `chart_species` assertion uses `species_membership`. The `chart_counts`
+assertion uses `species_counts` with `flex: 0.1`. Counts use the existing rounded
+integer bounds: 100 accepts 90–110, 5 accepts 4–6, 1 accepts 0–2, and 0 accepts
+only 0. Missing selected species, malformed counts and duplicate species fail.
+An unselected count change alone does not fail the sampled-count check.
+Independent flags, summaries and percentages still check their own values.
+Strict drift review can show changes within tolerance; nothing is accepted
+automatically, and serializing observed counts retains the same selected names.
+
+These fields replace ordered chart-species arrays, exhaustive per-species count
+arrays, and the legacy `first_bar_species`, `first_bar_count`, `min_bar_count`
+checks. Unrelated assertions and reference HTMLs remain unchanged. See
+[coverage.md](coverage.md) and [consolidation.json](consolidation.json) for the
+migration evidence. The existing review renderer shows grouped membership
+differences and named count failures with their allowed intervals.

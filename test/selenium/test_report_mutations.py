@@ -9,7 +9,7 @@ from lib.complete import (
 )
 from lib.report import Report, exact_differences, find_report_html, parse_yaml
 from lib.render import render_html
-from lib.additions import hit_additions, publication_additions, coverage_additions, overview_additions
+from lib.additions import hit_additions, publication_additions, coverage_additions, overview_additions, coverage_charts
 from conftest import _drift_records
 
 
@@ -47,7 +47,8 @@ def test_changed_report_value_fails(driver, reports_dir, tmp_path, field, mutati
     elif field == 'publications':
         observed = publication_additions(collect_publications(driver)[0])
     elif field == 'coverage':
-        observed = coverage_additions(collect_coverage(driver)[0])
+        value = collect_coverage(driver)[0]
+        observed = coverage_charts(value)['chart_species'] if 'Wrong species' in mutation else coverage_additions(value)
     elif field == 'tree':
         observed = collect_tree(driver)
     else:
@@ -56,7 +57,8 @@ def test_changed_report_value_fails(driver, reports_dir, tmp_path, field, mutati
     if field == 'publications':
         assertion = report.publication_modal.candidates[0].details
     elif field == 'coverage':
-        assertion = report.database_coverage.pmi[0].details
+        assertion = (report.database_coverage.pmi[0].chart_species if 'Wrong species' in mutation
+                     else report.database_coverage.pmi[0].details)
     else:
         component, name = {'hits': ('blast_modal', 'later_rows'),
                            'tree': ('tree_modal', 'tree'),
@@ -66,7 +68,7 @@ def test_changed_report_value_fails(driver, reports_dir, tmp_path, field, mutati
     assert assertion.expected is not None, f"Missing baseline: {field}"
     assertion.set_observed(observed)
     assert assertion.is_drifted(), f'Mutation escaped {field}'
-    differences = list(exact_differences(assertion.expected, observed))
+    differences = assertion.differences()
     markers = {
         'hits': 'WRONG_ACCESSION',
         'tree': 'Wrong leaf',
@@ -94,3 +96,95 @@ def test_changed_report_value_fails(driver, reports_dir, tmp_path, field, mutati
         'drifted': _drift_records(Report(report.sample_id, [assertion])),
     }]}
     (tmp_path / 'review.html').write_text(render_html(review))
+
+
+def save_chart_review(tmp_path, report, assertions, observed_html, label):
+    """Save only the chart assertions exercised by a disposable mutation."""
+    import json
+    from types import SimpleNamespace
+    isolated = Report(report.sample_id, [])
+    isolated.database_coverage = SimpleNamespace(pmi=[SimpleNamespace(**{a.assertion_id: a for a in assertions})], toi=[], candidate=[])
+    payload = {'results': [{'sample_id': report.sample_id, 'outcome': 'failed' if isolated.drifted() else 'passed',
+                           'observed_html': str(observed_html), 'drifted': _drift_records(isolated)}]}
+    (tmp_path / f'{label}.json').write_text(json.dumps(payload, indent=2))
+    (tmp_path / f'{label}.html').write_text(render_html(payload))
+
+
+@pytest.mark.parametrize('section', ['related', 'country'])
+@pytest.mark.parametrize('selection_index', [0, 1, 2], ids=['first', 'middle', 'last'])
+def test_selected_chart_count_after_reorder(driver, reports_dir, tmp_path, section, selection_index):
+    """Reordering cannot retarget any fixed first/middle/last species count."""
+    import math
+    original = find_report_html('Scenario_01', reports_dir)
+    assert original is not None
+    copied = tmp_path / original.name
+    copied.write_bytes(original.read_bytes())
+    driver.get(copied.as_uri())
+    report = parse_yaml(Path(__file__).resolve().parent / 'expected/13_Scenario_01.yaml')
+    row = report.database_coverage.pmi[0]
+    chart = next(key for key in row.chart_counts.expected if key.startswith(section + '/'))
+    selected = row.chart_counts.expected[chart]
+    species = list(selected)[selection_index]
+    value = collect_coverage(driver)[0]
+    observed = coverage_charts(value)
+    rows = observed['chart_counts'][chart]
+    positions = [0, (len(rows)-1)//2, len(rows)-1]
+    assert [rows[index][0] for index in positions] == list(selected)
+    driver.execute_script('''
+        const p = document.getElementById(arguments[0]);
+        const pairs = p.data[0].y.map((name, i) => [name, p.data[0].x[i]]).reverse();
+        pairs.find(row => row[0] === arguments[1])[1] = arguments[2];
+        return Plotly.restyle(p, {y: [pairs.map(row => row[0])], x: [pairs.map(row => row[1])]});
+    ''', chart.split('/', 1)[1], species, math.ceil(selected[species] + selected[species]*0.1) + 1)
+    observed = coverage_charts(collect_coverage(driver)[0])
+    row.chart_species.set_observed(observed['chart_species'])
+    row.chart_counts.set_observed(observed['chart_counts'])
+    assert not row.chart_species.is_drifted()
+    assert row.chart_counts.is_drifted()
+    differences = row.chart_counts.differences()
+    assert len(differences) == 1 and f'({species})' in differences[0][0]
+    save_chart_review(tmp_path, report, [row.chart_species, row.chart_counts], copied, 'selected-count')
+
+
+@pytest.mark.parametrize('section', ['related', 'country'])
+def test_chart_membership_and_unselected_counts(driver, reports_dir, tmp_path, section):
+    """Exercise order, extra/missing/duplicate species and unselected counts."""
+    from copy import deepcopy
+    original = find_report_html('Scenario_01', reports_dir)
+    assert original is not None
+    copied = tmp_path / original.name
+    copied.write_bytes(original.read_bytes())
+    driver.get(copied.as_uri())
+    report = parse_yaml(Path(__file__).resolve().parent / 'expected/13_Scenario_01.yaml')
+    row = report.database_coverage.pmi[0]
+    initial = coverage_charts(collect_coverage(driver)[0])
+    chart = next(key for key in row.chart_counts.expected if key.startswith(section + '/'))
+    selected = row.chart_counts.expected[chart]
+    rows = initial['chart_counts'][chart]
+    unselected = next(name for name, count in rows if name not in selected)
+    selected_name = next(iter(selected))
+    for change in ('reorder', 'insert', 'replace', 'duplicate', 'unselected-count', 'missing-selected'):
+        pairs = deepcopy(rows)[::-1]
+        if change == 'insert':
+            pairs.insert(0, ['Unexpected species', 123])
+        elif change == 'replace':
+            pairs = [pair for pair in pairs if pair[0] != unselected] + [['Unexpected species', 123]]
+        elif change == 'duplicate':
+            pairs.append(next(pair for pair in pairs if pair[0] == selected_name))
+        elif change == 'unselected-count':
+            next(pair for pair in pairs if pair[0] == unselected)[1] += 1000
+        elif change == 'missing-selected':
+            pairs = [pair for pair in pairs if pair[0] != selected_name]
+        driver.execute_script('''
+            return Plotly.restyle(document.getElementById(arguments[0]),
+                {y: [arguments[1].map(row => row[0])], x: [arguments[1].map(row => row[1])]});
+        ''', chart.split('/', 1)[1], pairs)
+        observed = coverage_charts(collect_coverage(driver)[0])
+        row.chart_species.set_observed(observed['chart_species'])
+        row.chart_counts.set_observed(observed['chart_counts'])
+        assert row.chart_species.is_drifted() == (change not in ('reorder', 'unselected-count'))
+        assert row.chart_counts.is_drifted() == (change in ('duplicate', 'missing-selected'))
+        if change == 'replace':
+            assert row.chart_species.differences()[0][2] == {
+                'missing': [unselected], 'unexpected': ['Unexpected species'], 'duplicates': []}
+        save_chart_review(tmp_path, report, [row.chart_species, row.chart_counts], copied, change)

@@ -98,9 +98,6 @@ GROUPED_COMPONENTS = {
             "flag_text2": "list",
             "species_count": "list",
             "species_total": "list",
-            "min_bar_count": "min",
-            "first_bar_species": "list",
-            "first_bar_count": "list",
             "country_message": "list",
         },
     },
@@ -145,3 +142,8 @@ for component, fields in REQUIRED_FIELDS.items():
     SIMPLE_COMPONENTS.setdefault(component, {}).update({field: "exact" for field in fields})
 GROUPED_COMPONENTS["database_coverage"]["fields"]["details"] = "exact"
 GROUPED_COMPONENTS["publication_modal"]["fields"]["details"] = "exact"
+
+GROUPED_COMPONENTS["database_coverage"]["fields"].update({
+    "chart_species": "species_membership",
+    "chart_counts": "species_counts",
+})

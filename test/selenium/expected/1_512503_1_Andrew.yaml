@@ -202,18 +202,6 @@ components:
       flex: 0.1
       value:
       - '72'
-    - id: min_bar_count
-      type: min
-      value: '72'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bulimulus guadalupensis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '19'
     - id: country_message
       type: list
       value:
@@ -238,309 +226,6 @@ components:
           heading: Database coverage of species in genus Bulimulus
           coverage_percent:
           - 9%
-          species_order:
-          - - Adzharia renschi
-            - Bulimulus adserseni
-            - Bulimulus albermalensis
-            - Bulimulus albus
-            - Bulimulus ambarinus
-            - Bulimulus angustus
-            - Bulimulus approximatus
-            - Bulimulus asperatus
-            - Bulimulus baroni
-            - Bulimulus bonariensis
-            - Bulimulus brunoi
-            - Bulimulus buckleyi
-            - Bulimulus buenavistensis
-            - Bulimulus cacticolus
-            - Bulimulus carmen
-            - Bulimulus castelneaui
-            - Bulimulus chemitzioides
-            - Bulimulus corderoi
-            - Bulimulus coriaceus
-            - Bulimulus dentritis
-            - Bulimulus deridderi
-            - Bulimulus dukenfieldi
-            - Bulimulus dysoni
-            - Bulimulus effeminatus
-            - Bulimulus eganus
-            - Bulimulus elatior
-            - Bulimulus erectus
-            - Bulimulus eyriesii
-            - Bulimulus fazendicus
-            - Bulimulus fourmiersi
-            - Bulimulus frenguellii
-            - Bulimulus fuscus
-            - Bulimulus gilderoyi
-            - Bulimulus gittenbergeri
-            - Bulimulus glandiniformis
-            - Bulimulus gorritiensis
-            - Bulimulus haplochrous
-            - Bulimulus hendersoni
-            - Bulimulus hoodensis
-            - Bulimulus inconspicuus
-            - Bulimulus inermis
-            - Bulimulus inutilis
-            - Bulimulus istapensis
-            - Bulimulus joergenseni
-            - Bulimulus juvenilis
-            - Bulimulus klappenbachi
-            - Bulimulus krebsianus
-            - Bulimulus lehmanni
-            - Bulimulus levini
-            - Bulimulus lherminieri
-            - Bulimulus limnoides
-            - Bulimulus lucidus
-            - Bulimulus marcidus
-            - Bulimulus mollicellus
-            - Bulimulus monachus
-            - Bulimulus montivagus
-            - Bulimulus orbignyi
-            - Bulimulus ouallensis
-            - Bulimulus pervius
-            - Bulimulus phlegonis
-            - Bulimulus pliculatus
-            - Bulimulus pliculosus
-            - Bulimulus pouysseguri
-            - Bulimulus prosopidis
-            - Bulimulus proteiformis
-            - Bulimulus psidii
-            - Bulimulus ptyalum
-            - Bulimulus pygmaeus
-            - Bulimulus rawsonis
-            - Bulimulus riisei
-            - Bulimulus rugulosus
-            - Bulimulus rushii
-            - Bulimulus sacrochrous
-            - Bulimulus sanctacruzensis
-            - Bulimulus sanmarcosensis
-            - Bulimulus sarcodes
-            - Bulimulus schadei
-            - Bulimulus sepulcralis
-            - Bulimulus stilbe
-            - Bulimulus subpellucidus
-            - Bulimulus sula
-            - Bulimulus transparens
-            - Bulimulus trindadeae
-            - Bulimulus trogonius
-            - Bulimulus turritella
-            - Bulimulus ucayalensis
-            - Bulimulus unicolor
-            - Bulimulus versicolor
-            - Bulimulus vesicalis
-            - Bulimulus wiebesi
-            - Bulimulus ximenez
-            - Cochlogena fossilis
-            - Bulimulus fraterculus
-            - Bulimulus gracilis
-            - Bulimulus hummelincki
-            - Bulimulus corneus
-            - Bulimulus corumbaensis
-            - Bulimulus eschariferus
-            - Bulimulus indefatigabilis
-            - Bulimulus tenuissimus
-            - Bulimulus guadalupensis
-          counts:
-          - - - Adzharia renschi
-              - 0
-            - - Bulimulus adserseni
-              - 0
-            - - Bulimulus albermalensis
-              - 0
-            - - Bulimulus albus
-              - 0
-            - - Bulimulus ambarinus
-              - 0
-            - - Bulimulus angustus
-              - 0
-            - - Bulimulus approximatus
-              - 0
-            - - Bulimulus asperatus
-              - 0
-            - - Bulimulus baroni
-              - 0
-            - - Bulimulus bonariensis
-              - 0
-            - - Bulimulus brunoi
-              - 0
-            - - Bulimulus buckleyi
-              - 0
-            - - Bulimulus buenavistensis
-              - 0
-            - - Bulimulus cacticolus
-              - 0
-            - - Bulimulus carmen
-              - 0
-            - - Bulimulus castelneaui
-              - 0
-            - - Bulimulus chemitzioides
-              - 0
-            - - Bulimulus corderoi
-              - 0
-            - - Bulimulus coriaceus
-              - 0
-            - - Bulimulus dentritis
-              - 0
-            - - Bulimulus deridderi
-              - 0
-            - - Bulimulus dukenfieldi
-              - 0
-            - - Bulimulus dysoni
-              - 0
-            - - Bulimulus effeminatus
-              - 0
-            - - Bulimulus eganus
-              - 0
-            - - Bulimulus elatior
-              - 0
-            - - Bulimulus erectus
-              - 0
-            - - Bulimulus eyriesii
-              - 0
-            - - Bulimulus fazendicus
-              - 0
-            - - Bulimulus fourmiersi
-              - 0
-            - - Bulimulus frenguellii
-              - 0
-            - - Bulimulus fuscus
-              - 0
-            - - Bulimulus gilderoyi
-              - 0
-            - - Bulimulus gittenbergeri
-              - 0
-            - - Bulimulus glandiniformis
-              - 0
-            - - Bulimulus gorritiensis
-              - 0
-            - - Bulimulus haplochrous
-              - 0
-            - - Bulimulus hendersoni
-              - 0
-            - - Bulimulus hoodensis
-              - 0
-            - - Bulimulus inconspicuus
-              - 0
-            - - Bulimulus inermis
-              - 0
-            - - Bulimulus inutilis
-              - 0
-            - - Bulimulus istapensis
-              - 0
-            - - Bulimulus joergenseni
-              - 0
-            - - Bulimulus juvenilis
-              - 0
-            - - Bulimulus klappenbachi
-              - 0
-            - - Bulimulus krebsianus
-              - 0
-            - - Bulimulus lehmanni
-              - 0
-            - - Bulimulus levini
-              - 0
-            - - Bulimulus lherminieri
-              - 0
-            - - Bulimulus limnoides
-              - 0
-            - - Bulimulus lucidus
-              - 0
-            - - Bulimulus marcidus
-              - 0
-            - - Bulimulus mollicellus
-              - 0
-            - - Bulimulus monachus
-              - 0
-            - - Bulimulus montivagus
-              - 0
-            - - Bulimulus orbignyi
-              - 0
-            - - Bulimulus ouallensis
-              - 0
-            - - Bulimulus pervius
-              - 0
-            - - Bulimulus phlegonis
-              - 0
-            - - Bulimulus pliculatus
-              - 0
-            - - Bulimulus pliculosus
-              - 0
-            - - Bulimulus pouysseguri
-              - 0
-            - - Bulimulus prosopidis
-              - 0
-            - - Bulimulus proteiformis
-              - 0
-            - - Bulimulus psidii
-              - 0
-            - - Bulimulus ptyalum
-              - 0
-            - - Bulimulus pygmaeus
-              - 0
-            - - Bulimulus rawsonis
-              - 0
-            - - Bulimulus riisei
-              - 0
-            - - Bulimulus rugulosus
-              - 0
-            - - Bulimulus rushii
-              - 0
-            - - Bulimulus sacrochrous
-              - 0
-            - - Bulimulus sanctacruzensis
-              - 0
-            - - Bulimulus sanmarcosensis
-              - 0
-            - - Bulimulus sarcodes
-              - 0
-            - - Bulimulus schadei
-              - 0
-            - - Bulimulus sepulcralis
-              - 0
-            - - Bulimulus stilbe
-              - 0
-            - - Bulimulus subpellucidus
-              - 0
-            - - Bulimulus sula
-              - 0
-            - - Bulimulus transparens
-              - 0
-            - - Bulimulus trindadeae
-              - 0
-            - - Bulimulus trogonius
-              - 0
-            - - Bulimulus turritella
-              - 0
-            - - Bulimulus ucayalensis
-              - 0
-            - - Bulimulus unicolor
-              - 0
-            - - Bulimulus versicolor
-              - 0
-            - - Bulimulus vesicalis
-              - 0
-            - - Bulimulus wiebesi
-              - 0
-            - - Bulimulus ximenez
-              - 0
-            - - Cochlogena fossilis
-              - 0
-            - - Bulimulus fraterculus
-              - 1
-            - - Bulimulus gracilis
-              - 1
-            - - Bulimulus hummelincki
-              - 1
-            - - Bulimulus corneus
-              - 2
-            - - Bulimulus corumbaensis
-              - 2
-            - - Bulimulus eschariferus
-              - 2
-            - - Bulimulus indefatigabilis
-              - 2
-            - - Bulimulus tenuissimus
-              - 4
           messages:
           - "The reference data offers little support for species in this genus Reasoning: \u226410% of taxon have reference sequence(s) at the given locus"
         country:
@@ -548,8 +233,120 @@ components:
           heading: Database coverage of species in genus Bulimulus that occur in country of origin
           flag3: []
           numbers: []
-          species: []
           messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-pmi-218c410158:
+        - Bulimulus guadalupensis
+        - Bulimulus tenuissimus
+        - Bulimulus indefatigabilis
+        - Bulimulus eschariferus
+        - Bulimulus corumbaensis
+        - Bulimulus corneus
+        - Bulimulus hummelincki
+        - Bulimulus gracilis
+        - Bulimulus fraterculus
+        - Cochlogena fossilis
+        - Bulimulus ximenez
+        - Bulimulus wiebesi
+        - Bulimulus vesicalis
+        - Bulimulus versicolor
+        - Bulimulus unicolor
+        - Bulimulus ucayalensis
+        - Bulimulus turritella
+        - Bulimulus trogonius
+        - Bulimulus trindadeae
+        - Bulimulus transparens
+        - Bulimulus sula
+        - Bulimulus subpellucidus
+        - Bulimulus stilbe
+        - Bulimulus sepulcralis
+        - Bulimulus schadei
+        - Bulimulus sarcodes
+        - Bulimulus sanmarcosensis
+        - Bulimulus sanctacruzensis
+        - Bulimulus sacrochrous
+        - Bulimulus rushii
+        - Bulimulus rugulosus
+        - Bulimulus riisei
+        - Bulimulus rawsonis
+        - Bulimulus pygmaeus
+        - Bulimulus ptyalum
+        - Bulimulus psidii
+        - Bulimulus proteiformis
+        - Bulimulus prosopidis
+        - Bulimulus pouysseguri
+        - Bulimulus pliculosus
+        - Bulimulus pliculatus
+        - Bulimulus phlegonis
+        - Bulimulus pervius
+        - Bulimulus ouallensis
+        - Bulimulus orbignyi
+        - Bulimulus montivagus
+        - Bulimulus monachus
+        - Bulimulus mollicellus
+        - Bulimulus marcidus
+        - Bulimulus lucidus
+        - Bulimulus limnoides
+        - Bulimulus lherminieri
+        - Bulimulus levini
+        - Bulimulus lehmanni
+        - Bulimulus krebsianus
+        - Bulimulus klappenbachi
+        - Bulimulus juvenilis
+        - Bulimulus joergenseni
+        - Bulimulus istapensis
+        - Bulimulus inutilis
+        - Bulimulus inermis
+        - Bulimulus inconspicuus
+        - Bulimulus hoodensis
+        - Bulimulus hendersoni
+        - Bulimulus haplochrous
+        - Bulimulus gorritiensis
+        - Bulimulus glandiniformis
+        - Bulimulus gittenbergeri
+        - Bulimulus gilderoyi
+        - Bulimulus fuscus
+        - Bulimulus frenguellii
+        - Bulimulus fourmiersi
+        - Bulimulus fazendicus
+        - Bulimulus eyriesii
+        - Bulimulus erectus
+        - Bulimulus elatior
+        - Bulimulus eganus
+        - Bulimulus effeminatus
+        - Bulimulus dysoni
+        - Bulimulus dukenfieldi
+        - Bulimulus deridderi
+        - Bulimulus dentritis
+        - Bulimulus coriaceus
+        - Bulimulus corderoi
+        - Bulimulus chemitzioides
+        - Bulimulus castelneaui
+        - Bulimulus carmen
+        - Bulimulus cacticolus
+        - Bulimulus buenavistensis
+        - Bulimulus buckleyi
+        - Bulimulus brunoi
+        - Bulimulus bonariensis
+        - Bulimulus baroni
+        - Bulimulus asperatus
+        - Bulimulus approximatus
+        - Bulimulus angustus
+        - Bulimulus ambarinus
+        - Bulimulus albus
+        - Bulimulus albermalensis
+        - Bulimulus adserseni
+        - Adzharia renschi
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-pmi-218c410158:
+          Bulimulus guadalupensis: 19
+          Bulimulus limnoides: 0
+          Adzharia renschi: 0
   toi:
   - assertions:
     - id: title
@@ -579,18 +376,6 @@ components:
       flex: 0.1
       value:
       - '72'
-    - id: min_bar_count
-      type: min
-      value: '72'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bulimulus guadalupensis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '19'
     - id: country_message
       type: list
       value:
@@ -615,309 +400,6 @@ components:
           heading: Database coverage of species in genus Bulimulus
           coverage_percent:
           - 9%
-          species_order:
-          - - Adzharia renschi
-            - Bulimulus adserseni
-            - Bulimulus albermalensis
-            - Bulimulus albus
-            - Bulimulus ambarinus
-            - Bulimulus angustus
-            - Bulimulus approximatus
-            - Bulimulus asperatus
-            - Bulimulus baroni
-            - Bulimulus bonariensis
-            - Bulimulus brunoi
-            - Bulimulus buckleyi
-            - Bulimulus buenavistensis
-            - Bulimulus cacticolus
-            - Bulimulus carmen
-            - Bulimulus castelneaui
-            - Bulimulus chemitzioides
-            - Bulimulus corderoi
-            - Bulimulus coriaceus
-            - Bulimulus dentritis
-            - Bulimulus deridderi
-            - Bulimulus dukenfieldi
-            - Bulimulus dysoni
-            - Bulimulus effeminatus
-            - Bulimulus eganus
-            - Bulimulus elatior
-            - Bulimulus erectus
-            - Bulimulus eyriesii
-            - Bulimulus fazendicus
-            - Bulimulus fourmiersi
-            - Bulimulus frenguellii
-            - Bulimulus fuscus
-            - Bulimulus gilderoyi
-            - Bulimulus gittenbergeri
-            - Bulimulus glandiniformis
-            - Bulimulus gorritiensis
-            - Bulimulus haplochrous
-            - Bulimulus hendersoni
-            - Bulimulus hoodensis
-            - Bulimulus inconspicuus
-            - Bulimulus inermis
-            - Bulimulus inutilis
-            - Bulimulus istapensis
-            - Bulimulus joergenseni
-            - Bulimulus juvenilis
-            - Bulimulus klappenbachi
-            - Bulimulus krebsianus
-            - Bulimulus lehmanni
-            - Bulimulus levini
-            - Bulimulus lherminieri
-            - Bulimulus limnoides
-            - Bulimulus lucidus
-            - Bulimulus marcidus
-            - Bulimulus mollicellus
-            - Bulimulus monachus
-            - Bulimulus montivagus
-            - Bulimulus orbignyi
-            - Bulimulus ouallensis
-            - Bulimulus pervius
-            - Bulimulus phlegonis
-            - Bulimulus pliculatus
-            - Bulimulus pliculosus
-            - Bulimulus pouysseguri
-            - Bulimulus prosopidis
-            - Bulimulus proteiformis
-            - Bulimulus psidii
-            - Bulimulus ptyalum
-            - Bulimulus pygmaeus
-            - Bulimulus rawsonis
-            - Bulimulus riisei
-            - Bulimulus rugulosus
-            - Bulimulus rushii
-            - Bulimulus sacrochrous
-            - Bulimulus sanctacruzensis
-            - Bulimulus sanmarcosensis
-            - Bulimulus sarcodes
-            - Bulimulus schadei
-            - Bulimulus sepulcralis
-            - Bulimulus stilbe
-            - Bulimulus subpellucidus
-            - Bulimulus sula
-            - Bulimulus transparens
-            - Bulimulus trindadeae
-            - Bulimulus trogonius
-            - Bulimulus turritella
-            - Bulimulus ucayalensis
-            - Bulimulus unicolor
-            - Bulimulus versicolor
-            - Bulimulus vesicalis
-            - Bulimulus wiebesi
-            - Bulimulus ximenez
-            - Cochlogena fossilis
-            - Bulimulus fraterculus
-            - Bulimulus gracilis
-            - Bulimulus hummelincki
-            - Bulimulus corneus
-            - Bulimulus corumbaensis
-            - Bulimulus eschariferus
-            - Bulimulus indefatigabilis
-            - Bulimulus tenuissimus
-            - Bulimulus guadalupensis
-          counts:
-          - - - Adzharia renschi
-              - 0
-            - - Bulimulus adserseni
-              - 0
-            - - Bulimulus albermalensis
-              - 0
-            - - Bulimulus albus
-              - 0
-            - - Bulimulus ambarinus
-              - 0
-            - - Bulimulus angustus
-              - 0
-            - - Bulimulus approximatus
-              - 0
-            - - Bulimulus asperatus
-              - 0
-            - - Bulimulus baroni
-              - 0
-            - - Bulimulus bonariensis
-              - 0
-            - - Bulimulus brunoi
-              - 0
-            - - Bulimulus buckleyi
-              - 0
-            - - Bulimulus buenavistensis
-              - 0
-            - - Bulimulus cacticolus
-              - 0
-            - - Bulimulus carmen
-              - 0
-            - - Bulimulus castelneaui
-              - 0
-            - - Bulimulus chemitzioides
-              - 0
-            - - Bulimulus corderoi
-              - 0
-            - - Bulimulus coriaceus
-              - 0
-            - - Bulimulus dentritis
-              - 0
-            - - Bulimulus deridderi
-              - 0
-            - - Bulimulus dukenfieldi
-              - 0
-            - - Bulimulus dysoni
-              - 0
-            - - Bulimulus effeminatus
-              - 0
-            - - Bulimulus eganus
-              - 0
-            - - Bulimulus elatior
-              - 0
-            - - Bulimulus erectus
-              - 0
-            - - Bulimulus eyriesii
-              - 0
-            - - Bulimulus fazendicus
-              - 0
-            - - Bulimulus fourmiersi
-              - 0
-            - - Bulimulus frenguellii
-              - 0
-            - - Bulimulus fuscus
-              - 0
-            - - Bulimulus gilderoyi
-              - 0
-            - - Bulimulus gittenbergeri
-              - 0
-            - - Bulimulus glandiniformis
-              - 0
-            - - Bulimulus gorritiensis
-              - 0
-            - - Bulimulus haplochrous
-              - 0
-            - - Bulimulus hendersoni
-              - 0
-            - - Bulimulus hoodensis
-              - 0
-            - - Bulimulus inconspicuus
-              - 0
-            - - Bulimulus inermis
-              - 0
-            - - Bulimulus inutilis
-              - 0
-            - - Bulimulus istapensis
-              - 0
-            - - Bulimulus joergenseni
-              - 0
-            - - Bulimulus juvenilis
-              - 0
-            - - Bulimulus klappenbachi
-              - 0
-            - - Bulimulus krebsianus
-              - 0
-            - - Bulimulus lehmanni
-              - 0
-            - - Bulimulus levini
-              - 0
-            - - Bulimulus lherminieri
-              - 0
-            - - Bulimulus limnoides
-              - 0
-            - - Bulimulus lucidus
-              - 0
-            - - Bulimulus marcidus
-              - 0
-            - - Bulimulus mollicellus
-              - 0
-            - - Bulimulus monachus
-              - 0
-            - - Bulimulus montivagus
-              - 0
-            - - Bulimulus orbignyi
-              - 0
-            - - Bulimulus ouallensis
-              - 0
-            - - Bulimulus pervius
-              - 0
-            - - Bulimulus phlegonis
-              - 0
-            - - Bulimulus pliculatus
-              - 0
-            - - Bulimulus pliculosus
-              - 0
-            - - Bulimulus pouysseguri
-              - 0
-            - - Bulimulus prosopidis
-              - 0
-            - - Bulimulus proteiformis
-              - 0
-            - - Bulimulus psidii
-              - 0
-            - - Bulimulus ptyalum
-              - 0
-            - - Bulimulus pygmaeus
-              - 0
-            - - Bulimulus rawsonis
-              - 0
-            - - Bulimulus riisei
-              - 0
-            - - Bulimulus rugulosus
-              - 0
-            - - Bulimulus rushii
-              - 0
-            - - Bulimulus sacrochrous
-              - 0
-            - - Bulimulus sanctacruzensis
-              - 0
-            - - Bulimulus sanmarcosensis
-              - 0
-            - - Bulimulus sarcodes
-              - 0
-            - - Bulimulus schadei
-              - 0
-            - - Bulimulus sepulcralis
-              - 0
-            - - Bulimulus stilbe
-              - 0
-            - - Bulimulus subpellucidus
-              - 0
-            - - Bulimulus sula
-              - 0
-            - - Bulimulus transparens
-              - 0
-            - - Bulimulus trindadeae
-              - 0
-            - - Bulimulus trogonius
-              - 0
-            - - Bulimulus turritella
-              - 0
-            - - Bulimulus ucayalensis
-              - 0
-            - - Bulimulus unicolor
-              - 0
-            - - Bulimulus versicolor
-              - 0
-            - - Bulimulus vesicalis
-              - 0
-            - - Bulimulus wiebesi
-              - 0
-            - - Bulimulus ximenez
-              - 0
-            - - Cochlogena fossilis
-              - 0
-            - - Bulimulus fraterculus
-              - 1
-            - - Bulimulus gracilis
-              - 1
-            - - Bulimulus hummelincki
-              - 1
-            - - Bulimulus corneus
-              - 2
-            - - Bulimulus corumbaensis
-              - 2
-            - - Bulimulus eschariferus
-              - 2
-            - - Bulimulus indefatigabilis
-              - 2
-            - - Bulimulus tenuissimus
-              - 4
           messages:
           - "The reference data offers little support for species in this genus Reasoning: \u226410% of taxon have reference sequence(s) at the given locus"
         country:
@@ -925,8 +407,120 @@ components:
           heading: Database coverage of species in genus Bulimulus that occur in country of origin
           flag3: []
           numbers: []
-          species: []
           messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-cc4d940b6e:
+        - Bulimulus guadalupensis
+        - Bulimulus tenuissimus
+        - Bulimulus indefatigabilis
+        - Bulimulus eschariferus
+        - Bulimulus corumbaensis
+        - Bulimulus corneus
+        - Bulimulus hummelincki
+        - Bulimulus gracilis
+        - Bulimulus fraterculus
+        - Cochlogena fossilis
+        - Bulimulus ximenez
+        - Bulimulus wiebesi
+        - Bulimulus vesicalis
+        - Bulimulus versicolor
+        - Bulimulus unicolor
+        - Bulimulus ucayalensis
+        - Bulimulus turritella
+        - Bulimulus trogonius
+        - Bulimulus trindadeae
+        - Bulimulus transparens
+        - Bulimulus sula
+        - Bulimulus subpellucidus
+        - Bulimulus stilbe
+        - Bulimulus sepulcralis
+        - Bulimulus schadei
+        - Bulimulus sarcodes
+        - Bulimulus sanmarcosensis
+        - Bulimulus sanctacruzensis
+        - Bulimulus sacrochrous
+        - Bulimulus rushii
+        - Bulimulus rugulosus
+        - Bulimulus riisei
+        - Bulimulus rawsonis
+        - Bulimulus pygmaeus
+        - Bulimulus ptyalum
+        - Bulimulus psidii
+        - Bulimulus proteiformis
+        - Bulimulus prosopidis
+        - Bulimulus pouysseguri
+        - Bulimulus pliculosus
+        - Bulimulus pliculatus
+        - Bulimulus phlegonis
+        - Bulimulus pervius
+        - Bulimulus ouallensis
+        - Bulimulus orbignyi
+        - Bulimulus montivagus
+        - Bulimulus monachus
+        - Bulimulus mollicellus
+        - Bulimulus marcidus
+        - Bulimulus lucidus
+        - Bulimulus limnoides
+        - Bulimulus lherminieri
+        - Bulimulus levini
+        - Bulimulus lehmanni
+        - Bulimulus krebsianus
+        - Bulimulus klappenbachi
+        - Bulimulus juvenilis
+        - Bulimulus joergenseni
+        - Bulimulus istapensis
+        - Bulimulus inutilis
+        - Bulimulus inermis
+        - Bulimulus inconspicuus
+        - Bulimulus hoodensis
+        - Bulimulus hendersoni
+        - Bulimulus haplochrous
+        - Bulimulus gorritiensis
+        - Bulimulus glandiniformis
+        - Bulimulus gittenbergeri
+        - Bulimulus gilderoyi
+        - Bulimulus fuscus
+        - Bulimulus frenguellii
+        - Bulimulus fourmiersi
+        - Bulimulus fazendicus
+        - Bulimulus eyriesii
+        - Bulimulus erectus
+        - Bulimulus elatior
+        - Bulimulus eganus
+        - Bulimulus effeminatus
+        - Bulimulus dysoni
+        - Bulimulus dukenfieldi
+        - Bulimulus deridderi
+        - Bulimulus dentritis
+        - Bulimulus coriaceus
+        - Bulimulus corderoi
+        - Bulimulus chemitzioides
+        - Bulimulus castelneaui
+        - Bulimulus carmen
+        - Bulimulus cacticolus
+        - Bulimulus buenavistensis
+        - Bulimulus buckleyi
+        - Bulimulus brunoi
+        - Bulimulus bonariensis
+        - Bulimulus baroni
+        - Bulimulus asperatus
+        - Bulimulus approximatus
+        - Bulimulus angustus
+        - Bulimulus ambarinus
+        - Bulimulus albus
+        - Bulimulus albermalensis
+        - Bulimulus adserseni
+        - Adzharia renschi
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-cc4d940b6e:
+          Bulimulus guadalupensis: 19
+          Bulimulus limnoides: 0
+          Adzharia renschi: 0
   candidate:
   - assertions:
     - id: title
@@ -956,18 +550,6 @@ components:
       flex: 0.1
       value:
       - '72'
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bulimulus guadalupensis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '19'
     - id: country_message
       type: list
       value:
@@ -985,6 +567,13 @@ components:
           present: false
         country:
           present: false
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   assertions:
   - id: targets
     type: exact
@@ -6192,6 +5781,45 @@ provenance:
     fields:
     - targets
     - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Bulimulus Sporadicus
+      charts:
+      - chart: related/dbcov-plot-related-pmi-218c410158
+        display_order: top to bottom
+        rows: 101
+        selected:
+        - position: 1
+          species: Bulimulus guadalupensis
+          count: 19
+        - position: 51
+          species: Bulimulus limnoides
+          count: 0
+        - position: 101
+          species: Adzharia renschi
+          count: 0
+    - role: toi
+      taxon: Bulimulus sporadicus
+      charts:
+      - chart: related/dbcov-plot-related-toi-cc4d940b6e
+        display_order: top to bottom
+        rows: 101
+        selected:
+        - position: 1
+          species: Bulimulus guadalupensis
+          count: 19
+        - position: 51
+          species: Bulimulus limnoides
+          count: 0
+        - position: 101
+          species: Adzharia renschi
+          count: 0
+    - role: candidate
+      taxon: Bulimulus aff. sporadicus ASHB-2015
+      charts: []
   publication_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
     sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461

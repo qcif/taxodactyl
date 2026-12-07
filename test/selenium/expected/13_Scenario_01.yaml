@@ -216,18 +216,6 @@ components:
       flex: 0.1
       value:
       - '35'
-    - id: min_bar_count
-      type: min
-      value: '35'
-    - id: first_bar_species
-      type: list
-      value:
-      - Spodoptera frugiperda
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '4471'
     - id: country_message
       type: list
       value:
@@ -252,123 +240,6 @@ components:
           heading: Database coverage of species in genus Spodoptera
           coverage_percent:
           - 74%
-          species_order:
-          - - Prodenia laysanensis
-            - Spodoptera abyssinia
-            - Spodoptera compta
-            - Spodoptera connexa
-            - Spodoptera deprivata
-            - Spodoptera excelsa
-            - Spodoptera malagasy
-            - Spodoptera obstans
-            - Spodoptera roseae
-            - Spodoptera trajiciens
-            - Spodoptera hipparis
-            - Spodoptera apertura
-            - Spodoptera pulchella
-            - Spodoptera marima
-            - Spodoptera teferii
-            - Spodoptera pectinicornis
-            - Spodoptera triturata
-            - Spodoptera umbraculata
-            - Spodoptera ochrea
-            - Spodoptera descoinsi
-            - Spodoptera evanida
-            - Spodoptera praefica
-            - Spodoptera picta
-            - Spodoptera pecten
-            - Spodoptera cilium
-            - Spodoptera mauritia
-            - Spodoptera albula
-            - Spodoptera littoralis
-            - Spodoptera cosmioides
-            - Spodoptera depravata
-            - Spodoptera ornithogalli
-            - Spodoptera androgea
-            - Spodoptera dolichos
-            - Spodoptera latifascia
-            - Spodoptera exempta
-            - Spodoptera eridania
-            - Spodoptera exigua
-            - Spodoptera litura
-            - Spodoptera frugiperda
-          counts:
-          - - - Prodenia laysanensis
-              - 0
-            - - Spodoptera abyssinia
-              - 0
-            - - Spodoptera compta
-              - 0
-            - - Spodoptera connexa
-              - 0
-            - - Spodoptera deprivata
-              - 0
-            - - Spodoptera excelsa
-              - 0
-            - - Spodoptera malagasy
-              - 0
-            - - Spodoptera obstans
-              - 0
-            - - Spodoptera roseae
-              - 0
-            - - Spodoptera trajiciens
-              - 0
-            - - Spodoptera hipparis
-              - 2
-            - - Spodoptera apertura
-              - 3
-            - - Spodoptera pulchella
-              - 3
-            - - Spodoptera marima
-              - 4
-            - - Spodoptera teferii
-              - 4
-            - - Spodoptera pectinicornis
-              - 5
-            - - Spodoptera triturata
-              - 6
-            - - Spodoptera umbraculata
-              - 6
-            - - Spodoptera ochrea
-              - 8
-            - - Spodoptera descoinsi
-              - 10
-            - - Spodoptera evanida
-              - 10
-            - - Spodoptera praefica
-              - 10
-            - - Spodoptera picta
-              - 11
-            - - Spodoptera pecten
-              - 23
-            - - Spodoptera cilium
-              - 26
-            - - Spodoptera mauritia
-              - 26
-            - - Spodoptera albula
-              - 36
-            - - Spodoptera littoralis
-              - 44
-            - - Spodoptera cosmioides
-              - 46
-            - - Spodoptera depravata
-              - 49
-            - - Spodoptera ornithogalli
-              - 58
-            - - Spodoptera androgea
-              - 65
-            - - Spodoptera dolichos
-              - 78
-            - - Spodoptera latifascia
-              - 93
-            - - Spodoptera exempta
-              - 119
-            - - Spodoptera eridania
-              - 146
-            - - Spodoptera exigua
-              - 620
-            - - Spodoptera litura
-              - 1981
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -378,27 +249,73 @@ components:
           - Flag 5.3A
           numbers:
           - 9/9 (100%)
-          species:
-          - - - Spodoptera apertura
-              - 3
-            - - Spodoptera pectinicornis
-              - 5
-            - - Spodoptera umbraculata
-              - 6
-            - - Spodoptera picta
-              - 11
-            - - Spodoptera mauritia
-              - 26
-            - - Spodoptera exempta
-              - 119
-            - - Spodoptera exigua
-              - 620
-            - - Spodoptera litura
-              - 1981
-            - - Spodoptera frugiperda
-              - 4471
           messages:
           - 'The reference data supports species in this genus well, when we evaluate only species that occur in the sample''s country of origin Reasoning: All species in genus from country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-pmi-a9164223ee:
+        - Spodoptera frugiperda
+        - Spodoptera litura
+        - Spodoptera exigua
+        - Spodoptera eridania
+        - Spodoptera exempta
+        - Spodoptera latifascia
+        - Spodoptera dolichos
+        - Spodoptera androgea
+        - Spodoptera ornithogalli
+        - Spodoptera depravata
+        - Spodoptera cosmioides
+        - Spodoptera littoralis
+        - Spodoptera albula
+        - Spodoptera mauritia
+        - Spodoptera cilium
+        - Spodoptera pecten
+        - Spodoptera picta
+        - Spodoptera praefica
+        - Spodoptera evanida
+        - Spodoptera descoinsi
+        - Spodoptera ochrea
+        - Spodoptera umbraculata
+        - Spodoptera triturata
+        - Spodoptera pectinicornis
+        - Spodoptera teferii
+        - Spodoptera marima
+        - Spodoptera pulchella
+        - Spodoptera apertura
+        - Spodoptera hipparis
+        - Spodoptera trajiciens
+        - Spodoptera roseae
+        - Spodoptera obstans
+        - Spodoptera malagasy
+        - Spodoptera excelsa
+        - Spodoptera deprivata
+        - Spodoptera connexa
+        - Spodoptera compta
+        - Spodoptera abyssinia
+        - Prodenia laysanensis
+        country/dbcov-plot-relatedCountry-pmi-a9164223ee:
+        - Spodoptera frugiperda
+        - Spodoptera litura
+        - Spodoptera exigua
+        - Spodoptera exempta
+        - Spodoptera mauritia
+        - Spodoptera picta
+        - Spodoptera umbraculata
+        - Spodoptera pectinicornis
+        - Spodoptera apertura
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-pmi-a9164223ee:
+          Spodoptera frugiperda: 4471
+          Spodoptera descoinsi: 10
+          Prodenia laysanensis: 0
+        country/dbcov-plot-relatedCountry-pmi-a9164223ee:
+          Spodoptera frugiperda: 4471
+          Spodoptera mauritia: 26
+          Spodoptera apertura: 3
   toi:
   - assertions:
     - id: title
@@ -428,18 +345,6 @@ components:
       flex: 0.1
       value:
       - '35'
-    - id: min_bar_count
-      type: min
-      value: '35'
-    - id: first_bar_species
-      type: list
-      value:
-      - Spodoptera frugiperda
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '4471'
     - id: country_message
       type: list
       value:
@@ -464,123 +369,6 @@ components:
           heading: Database coverage of species in genus Spodoptera
           coverage_percent:
           - 74%
-          species_order:
-          - - Prodenia laysanensis
-            - Spodoptera abyssinia
-            - Spodoptera compta
-            - Spodoptera connexa
-            - Spodoptera deprivata
-            - Spodoptera excelsa
-            - Spodoptera malagasy
-            - Spodoptera obstans
-            - Spodoptera roseae
-            - Spodoptera trajiciens
-            - Spodoptera hipparis
-            - Spodoptera apertura
-            - Spodoptera pulchella
-            - Spodoptera marima
-            - Spodoptera teferii
-            - Spodoptera pectinicornis
-            - Spodoptera triturata
-            - Spodoptera umbraculata
-            - Spodoptera ochrea
-            - Spodoptera descoinsi
-            - Spodoptera evanida
-            - Spodoptera praefica
-            - Spodoptera picta
-            - Spodoptera pecten
-            - Spodoptera cilium
-            - Spodoptera mauritia
-            - Spodoptera albula
-            - Spodoptera littoralis
-            - Spodoptera cosmioides
-            - Spodoptera depravata
-            - Spodoptera ornithogalli
-            - Spodoptera androgea
-            - Spodoptera dolichos
-            - Spodoptera latifascia
-            - Spodoptera exempta
-            - Spodoptera eridania
-            - Spodoptera exigua
-            - Spodoptera litura
-            - Spodoptera frugiperda
-          counts:
-          - - - Prodenia laysanensis
-              - 0
-            - - Spodoptera abyssinia
-              - 0
-            - - Spodoptera compta
-              - 0
-            - - Spodoptera connexa
-              - 0
-            - - Spodoptera deprivata
-              - 0
-            - - Spodoptera excelsa
-              - 0
-            - - Spodoptera malagasy
-              - 0
-            - - Spodoptera obstans
-              - 0
-            - - Spodoptera roseae
-              - 0
-            - - Spodoptera trajiciens
-              - 0
-            - - Spodoptera hipparis
-              - 2
-            - - Spodoptera apertura
-              - 3
-            - - Spodoptera pulchella
-              - 3
-            - - Spodoptera marima
-              - 4
-            - - Spodoptera teferii
-              - 4
-            - - Spodoptera pectinicornis
-              - 5
-            - - Spodoptera triturata
-              - 6
-            - - Spodoptera umbraculata
-              - 6
-            - - Spodoptera ochrea
-              - 8
-            - - Spodoptera descoinsi
-              - 10
-            - - Spodoptera evanida
-              - 10
-            - - Spodoptera praefica
-              - 10
-            - - Spodoptera picta
-              - 11
-            - - Spodoptera pecten
-              - 23
-            - - Spodoptera cilium
-              - 26
-            - - Spodoptera mauritia
-              - 26
-            - - Spodoptera albula
-              - 36
-            - - Spodoptera littoralis
-              - 44
-            - - Spodoptera cosmioides
-              - 46
-            - - Spodoptera depravata
-              - 49
-            - - Spodoptera ornithogalli
-              - 58
-            - - Spodoptera androgea
-              - 65
-            - - Spodoptera dolichos
-              - 78
-            - - Spodoptera latifascia
-              - 93
-            - - Spodoptera exempta
-              - 119
-            - - Spodoptera eridania
-              - 146
-            - - Spodoptera exigua
-              - 620
-            - - Spodoptera litura
-              - 1981
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -590,27 +378,73 @@ components:
           - Flag 5.3A
           numbers:
           - 9/9 (100%)
-          species:
-          - - - Spodoptera apertura
-              - 3
-            - - Spodoptera pectinicornis
-              - 5
-            - - Spodoptera umbraculata
-              - 6
-            - - Spodoptera picta
-              - 11
-            - - Spodoptera mauritia
-              - 26
-            - - Spodoptera exempta
-              - 119
-            - - Spodoptera exigua
-              - 620
-            - - Spodoptera litura
-              - 1981
-            - - Spodoptera frugiperda
-              - 4471
           messages:
           - 'The reference data supports species in this genus well, when we evaluate only species that occur in the sample''s country of origin Reasoning: All species in genus from country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-a9164223ee:
+        - Spodoptera frugiperda
+        - Spodoptera litura
+        - Spodoptera exigua
+        - Spodoptera eridania
+        - Spodoptera exempta
+        - Spodoptera latifascia
+        - Spodoptera dolichos
+        - Spodoptera androgea
+        - Spodoptera ornithogalli
+        - Spodoptera depravata
+        - Spodoptera cosmioides
+        - Spodoptera littoralis
+        - Spodoptera albula
+        - Spodoptera mauritia
+        - Spodoptera cilium
+        - Spodoptera pecten
+        - Spodoptera picta
+        - Spodoptera praefica
+        - Spodoptera evanida
+        - Spodoptera descoinsi
+        - Spodoptera ochrea
+        - Spodoptera umbraculata
+        - Spodoptera triturata
+        - Spodoptera pectinicornis
+        - Spodoptera teferii
+        - Spodoptera marima
+        - Spodoptera pulchella
+        - Spodoptera apertura
+        - Spodoptera hipparis
+        - Spodoptera trajiciens
+        - Spodoptera roseae
+        - Spodoptera obstans
+        - Spodoptera malagasy
+        - Spodoptera excelsa
+        - Spodoptera deprivata
+        - Spodoptera connexa
+        - Spodoptera compta
+        - Spodoptera abyssinia
+        - Prodenia laysanensis
+        country/dbcov-plot-relatedCountry-toi-a9164223ee:
+        - Spodoptera frugiperda
+        - Spodoptera litura
+        - Spodoptera exigua
+        - Spodoptera exempta
+        - Spodoptera mauritia
+        - Spodoptera picta
+        - Spodoptera umbraculata
+        - Spodoptera pectinicornis
+        - Spodoptera apertura
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-a9164223ee:
+          Spodoptera frugiperda: 4471
+          Spodoptera descoinsi: 10
+          Prodenia laysanensis: 0
+        country/dbcov-plot-relatedCountry-toi-a9164223ee:
+          Spodoptera frugiperda: 4471
+          Spodoptera mauritia: 26
+          Spodoptera apertura: 3
   candidate:
   - assertions:
     - id: title
@@ -640,18 +474,6 @@ components:
       flex: 0.1
       value:
       - '35'
-    - id: min_bar_count
-      type: min
-      value: '35'
-    - id: first_bar_species
-      type: list
-      value:
-      - Spodoptera frugiperda
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '4471'
     - id: country_message
       type: list
       value:
@@ -676,123 +498,6 @@ components:
           heading: Database coverage of species in genus Spodoptera
           coverage_percent:
           - 74%
-          species_order:
-          - - Prodenia laysanensis
-            - Spodoptera abyssinia
-            - Spodoptera compta
-            - Spodoptera connexa
-            - Spodoptera deprivata
-            - Spodoptera excelsa
-            - Spodoptera malagasy
-            - Spodoptera obstans
-            - Spodoptera roseae
-            - Spodoptera trajiciens
-            - Spodoptera hipparis
-            - Spodoptera apertura
-            - Spodoptera pulchella
-            - Spodoptera marima
-            - Spodoptera teferii
-            - Spodoptera pectinicornis
-            - Spodoptera triturata
-            - Spodoptera umbraculata
-            - Spodoptera ochrea
-            - Spodoptera descoinsi
-            - Spodoptera evanida
-            - Spodoptera praefica
-            - Spodoptera picta
-            - Spodoptera pecten
-            - Spodoptera cilium
-            - Spodoptera mauritia
-            - Spodoptera albula
-            - Spodoptera littoralis
-            - Spodoptera cosmioides
-            - Spodoptera depravata
-            - Spodoptera ornithogalli
-            - Spodoptera androgea
-            - Spodoptera dolichos
-            - Spodoptera latifascia
-            - Spodoptera exempta
-            - Spodoptera eridania
-            - Spodoptera exigua
-            - Spodoptera litura
-            - Spodoptera frugiperda
-          counts:
-          - - - Prodenia laysanensis
-              - 0
-            - - Spodoptera abyssinia
-              - 0
-            - - Spodoptera compta
-              - 0
-            - - Spodoptera connexa
-              - 0
-            - - Spodoptera deprivata
-              - 0
-            - - Spodoptera excelsa
-              - 0
-            - - Spodoptera malagasy
-              - 0
-            - - Spodoptera obstans
-              - 0
-            - - Spodoptera roseae
-              - 0
-            - - Spodoptera trajiciens
-              - 0
-            - - Spodoptera hipparis
-              - 2
-            - - Spodoptera apertura
-              - 3
-            - - Spodoptera pulchella
-              - 3
-            - - Spodoptera marima
-              - 4
-            - - Spodoptera teferii
-              - 4
-            - - Spodoptera pectinicornis
-              - 5
-            - - Spodoptera triturata
-              - 6
-            - - Spodoptera umbraculata
-              - 6
-            - - Spodoptera ochrea
-              - 8
-            - - Spodoptera descoinsi
-              - 10
-            - - Spodoptera evanida
-              - 10
-            - - Spodoptera praefica
-              - 10
-            - - Spodoptera picta
-              - 11
-            - - Spodoptera pecten
-              - 23
-            - - Spodoptera cilium
-              - 26
-            - - Spodoptera mauritia
-              - 26
-            - - Spodoptera albula
-              - 36
-            - - Spodoptera littoralis
-              - 44
-            - - Spodoptera cosmioides
-              - 46
-            - - Spodoptera depravata
-              - 49
-            - - Spodoptera ornithogalli
-              - 58
-            - - Spodoptera androgea
-              - 65
-            - - Spodoptera dolichos
-              - 78
-            - - Spodoptera latifascia
-              - 93
-            - - Spodoptera exempta
-              - 119
-            - - Spodoptera eridania
-              - 146
-            - - Spodoptera exigua
-              - 620
-            - - Spodoptera litura
-              - 1981
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -802,27 +507,73 @@ components:
           - Flag 5.3A
           numbers:
           - 9/9 (100%)
-          species:
-          - - - Spodoptera apertura
-              - 3
-            - - Spodoptera pectinicornis
-              - 5
-            - - Spodoptera umbraculata
-              - 6
-            - - Spodoptera picta
-              - 11
-            - - Spodoptera mauritia
-              - 26
-            - - Spodoptera exempta
-              - 119
-            - - Spodoptera exigua
-              - 620
-            - - Spodoptera litura
-              - 1981
-            - - Spodoptera frugiperda
-              - 4471
           messages:
           - 'The reference data supports species in this genus well, when we evaluate only species that occur in the sample''s country of origin Reasoning: All species in genus from country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-candidate-a9164223ee:
+        - Spodoptera frugiperda
+        - Spodoptera litura
+        - Spodoptera exigua
+        - Spodoptera eridania
+        - Spodoptera exempta
+        - Spodoptera latifascia
+        - Spodoptera dolichos
+        - Spodoptera androgea
+        - Spodoptera ornithogalli
+        - Spodoptera depravata
+        - Spodoptera cosmioides
+        - Spodoptera littoralis
+        - Spodoptera albula
+        - Spodoptera mauritia
+        - Spodoptera cilium
+        - Spodoptera pecten
+        - Spodoptera picta
+        - Spodoptera praefica
+        - Spodoptera evanida
+        - Spodoptera descoinsi
+        - Spodoptera ochrea
+        - Spodoptera umbraculata
+        - Spodoptera triturata
+        - Spodoptera pectinicornis
+        - Spodoptera teferii
+        - Spodoptera marima
+        - Spodoptera pulchella
+        - Spodoptera apertura
+        - Spodoptera hipparis
+        - Spodoptera trajiciens
+        - Spodoptera roseae
+        - Spodoptera obstans
+        - Spodoptera malagasy
+        - Spodoptera excelsa
+        - Spodoptera deprivata
+        - Spodoptera connexa
+        - Spodoptera compta
+        - Spodoptera abyssinia
+        - Prodenia laysanensis
+        country/dbcov-plot-relatedCountry-candidate-a9164223ee:
+        - Spodoptera frugiperda
+        - Spodoptera litura
+        - Spodoptera exigua
+        - Spodoptera exempta
+        - Spodoptera mauritia
+        - Spodoptera picta
+        - Spodoptera umbraculata
+        - Spodoptera pectinicornis
+        - Spodoptera apertura
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-candidate-a9164223ee:
+          Spodoptera frugiperda: 4471
+          Spodoptera descoinsi: 10
+          Prodenia laysanensis: 0
+        country/dbcov-plot-relatedCountry-candidate-a9164223ee:
+          Spodoptera frugiperda: 4471
+          Spodoptera mauritia: 26
+          Spodoptera apertura: 3
   - assertions:
     - id: title
       type: list
@@ -851,18 +602,6 @@ components:
       flex: 0.1
       value:
       - '35'
-    - id: min_bar_count
-      type: min
-      value: '35'
-    - id: first_bar_species
-      type: list
-      value:
-      - Spodoptera frugiperda
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '4471'
     - id: country_message
       type: list
       value:
@@ -887,123 +626,6 @@ components:
           heading: Database coverage of species in genus Spodoptera
           coverage_percent:
           - 74%
-          species_order:
-          - - Prodenia laysanensis
-            - Spodoptera abyssinia
-            - Spodoptera compta
-            - Spodoptera connexa
-            - Spodoptera deprivata
-            - Spodoptera excelsa
-            - Spodoptera malagasy
-            - Spodoptera obstans
-            - Spodoptera roseae
-            - Spodoptera trajiciens
-            - Spodoptera hipparis
-            - Spodoptera apertura
-            - Spodoptera pulchella
-            - Spodoptera marima
-            - Spodoptera teferii
-            - Spodoptera pectinicornis
-            - Spodoptera triturata
-            - Spodoptera umbraculata
-            - Spodoptera ochrea
-            - Spodoptera descoinsi
-            - Spodoptera evanida
-            - Spodoptera praefica
-            - Spodoptera picta
-            - Spodoptera pecten
-            - Spodoptera cilium
-            - Spodoptera mauritia
-            - Spodoptera albula
-            - Spodoptera littoralis
-            - Spodoptera cosmioides
-            - Spodoptera depravata
-            - Spodoptera ornithogalli
-            - Spodoptera androgea
-            - Spodoptera dolichos
-            - Spodoptera latifascia
-            - Spodoptera exempta
-            - Spodoptera eridania
-            - Spodoptera exigua
-            - Spodoptera litura
-            - Spodoptera frugiperda
-          counts:
-          - - - Prodenia laysanensis
-              - 0
-            - - Spodoptera abyssinia
-              - 0
-            - - Spodoptera compta
-              - 0
-            - - Spodoptera connexa
-              - 0
-            - - Spodoptera deprivata
-              - 0
-            - - Spodoptera excelsa
-              - 0
-            - - Spodoptera malagasy
-              - 0
-            - - Spodoptera obstans
-              - 0
-            - - Spodoptera roseae
-              - 0
-            - - Spodoptera trajiciens
-              - 0
-            - - Spodoptera hipparis
-              - 2
-            - - Spodoptera apertura
-              - 3
-            - - Spodoptera pulchella
-              - 3
-            - - Spodoptera marima
-              - 4
-            - - Spodoptera teferii
-              - 4
-            - - Spodoptera pectinicornis
-              - 5
-            - - Spodoptera triturata
-              - 6
-            - - Spodoptera umbraculata
-              - 6
-            - - Spodoptera ochrea
-              - 8
-            - - Spodoptera descoinsi
-              - 10
-            - - Spodoptera evanida
-              - 10
-            - - Spodoptera praefica
-              - 10
-            - - Spodoptera picta
-              - 11
-            - - Spodoptera pecten
-              - 23
-            - - Spodoptera cilium
-              - 26
-            - - Spodoptera mauritia
-              - 26
-            - - Spodoptera albula
-              - 36
-            - - Spodoptera littoralis
-              - 44
-            - - Spodoptera cosmioides
-              - 46
-            - - Spodoptera depravata
-              - 49
-            - - Spodoptera ornithogalli
-              - 58
-            - - Spodoptera androgea
-              - 65
-            - - Spodoptera dolichos
-              - 78
-            - - Spodoptera latifascia
-              - 93
-            - - Spodoptera exempta
-              - 119
-            - - Spodoptera eridania
-              - 146
-            - - Spodoptera exigua
-              - 620
-            - - Spodoptera litura
-              - 1981
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -1013,27 +635,73 @@ components:
           - Flag 5.3A
           numbers:
           - 9/9 (100%)
-          species:
-          - - - Spodoptera apertura
-              - 3
-            - - Spodoptera pectinicornis
-              - 5
-            - - Spodoptera umbraculata
-              - 6
-            - - Spodoptera picta
-              - 11
-            - - Spodoptera mauritia
-              - 26
-            - - Spodoptera exempta
-              - 119
-            - - Spodoptera exigua
-              - 620
-            - - Spodoptera litura
-              - 1981
-            - - Spodoptera frugiperda
-              - 4471
           messages:
           - 'The reference data supports species in this genus well, when we evaluate only species that occur in the sample''s country of origin Reasoning: All species in genus from country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-candidate-500699e713:
+        - Spodoptera frugiperda
+        - Spodoptera litura
+        - Spodoptera exigua
+        - Spodoptera eridania
+        - Spodoptera exempta
+        - Spodoptera latifascia
+        - Spodoptera dolichos
+        - Spodoptera androgea
+        - Spodoptera ornithogalli
+        - Spodoptera depravata
+        - Spodoptera cosmioides
+        - Spodoptera littoralis
+        - Spodoptera albula
+        - Spodoptera mauritia
+        - Spodoptera cilium
+        - Spodoptera pecten
+        - Spodoptera picta
+        - Spodoptera praefica
+        - Spodoptera evanida
+        - Spodoptera descoinsi
+        - Spodoptera ochrea
+        - Spodoptera umbraculata
+        - Spodoptera triturata
+        - Spodoptera pectinicornis
+        - Spodoptera teferii
+        - Spodoptera marima
+        - Spodoptera pulchella
+        - Spodoptera apertura
+        - Spodoptera hipparis
+        - Spodoptera trajiciens
+        - Spodoptera roseae
+        - Spodoptera obstans
+        - Spodoptera malagasy
+        - Spodoptera excelsa
+        - Spodoptera deprivata
+        - Spodoptera connexa
+        - Spodoptera compta
+        - Spodoptera abyssinia
+        - Prodenia laysanensis
+        country/dbcov-plot-relatedCountry-candidate-500699e713:
+        - Spodoptera frugiperda
+        - Spodoptera litura
+        - Spodoptera exigua
+        - Spodoptera exempta
+        - Spodoptera mauritia
+        - Spodoptera picta
+        - Spodoptera umbraculata
+        - Spodoptera pectinicornis
+        - Spodoptera apertura
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-candidate-500699e713:
+          Spodoptera frugiperda: 4471
+          Spodoptera descoinsi: 10
+          Prodenia laysanensis: 0
+        country/dbcov-plot-relatedCountry-candidate-500699e713:
+          Spodoptera frugiperda: 4471
+          Spodoptera mauritia: 26
+          Spodoptera apertura: 3
   assertions:
   - id: targets
     type: exact
@@ -11026,6 +10694,126 @@ provenance:
     fields:
     - targets
     - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Spodoptera frugiperda
+      charts:
+      - chart: related/dbcov-plot-related-pmi-a9164223ee
+        display_order: top to bottom
+        rows: 39
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 20
+          species: Spodoptera descoinsi
+          count: 10
+        - position: 39
+          species: Prodenia laysanensis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-pmi-a9164223ee
+        display_order: top to bottom
+        rows: 9
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 5
+          species: Spodoptera mauritia
+          count: 26
+        - position: 9
+          species: Spodoptera apertura
+          count: 3
+    - role: toi
+      taxon: Spodoptera frugiperda
+      charts:
+      - chart: related/dbcov-plot-related-toi-a9164223ee
+        display_order: top to bottom
+        rows: 39
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 20
+          species: Spodoptera descoinsi
+          count: 10
+        - position: 39
+          species: Prodenia laysanensis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-toi-a9164223ee
+        display_order: top to bottom
+        rows: 9
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 5
+          species: Spodoptera mauritia
+          count: 26
+        - position: 9
+          species: Spodoptera apertura
+          count: 3
+    - role: candidate
+      taxon: Spodoptera frugiperda
+      charts:
+      - chart: related/dbcov-plot-related-candidate-a9164223ee
+        display_order: top to bottom
+        rows: 39
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 20
+          species: Spodoptera descoinsi
+          count: 10
+        - position: 39
+          species: Prodenia laysanensis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-candidate-a9164223ee
+        display_order: top to bottom
+        rows: 9
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 5
+          species: Spodoptera mauritia
+          count: 26
+        - position: 9
+          species: Spodoptera apertura
+          count: 3
+    - role: candidate
+      taxon: Spodoptera exigua
+      charts:
+      - chart: related/dbcov-plot-related-candidate-500699e713
+        display_order: top to bottom
+        rows: 39
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 20
+          species: Spodoptera descoinsi
+          count: 10
+        - position: 39
+          species: Prodenia laysanensis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-candidate-500699e713
+        display_order: top to bottom
+        rows: 9
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 5
+          species: Spodoptera mauritia
+          count: 26
+        - position: 9
+          species: Spodoptera apertura
+          count: 3
   publication_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
     sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca

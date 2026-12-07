@@ -1,7 +1,7 @@
 # Report-value coverage inventory
 
 Task 16 / issue #380. All rows use the historical report source recorded in
-the fixture provenance. Existing assertions remain unchanged.
+the fixture provenance. Assertions outside the scoped chart migration remain unchanged.
 
 | Sample | Hit rows | Source groups | Coverage targets | Tree leaves |
 |---|---:|---:|---:|---:|
@@ -43,16 +43,19 @@ the literal displayed notation.
 | TOIs | `toi_table.row_order` | Existing outcome/reasoning, flag, and table cell values |
 | Hits/details | `blast_modal.accessions`, `later_rows`, `selected_details` | First-row cell values and first-hit taxonomy remain in legacy fields; alignment detail is new |
 | Publications | `publication_modal.subjects` and `candidates[].details`, keyed by candidate name | Existing modal title/source count; flag 4 occurs once, outside explanatory text |
-| Coverage | `database_coverage.targets` and each role's `details`, keyed by target | Titles, target/related totals, flags 5.1/5.2, the maximum related-chart count and legacy country message |
+| Coverage | `database_coverage.targets`, each role's `details`, `chart_species` and `chart_counts`, keyed by target and chart | Titles, target/related totals, flags 5.1/5.2 and legacy country message remain; positional chart checks are replaced |
 | Tree | `tree_modal.tree` | Legacy title/minimum node checks remain; exact leaf mapping and explicit absence are new |
 
-The related section retains its displayed percentage. Its chart retains full species order and all counts except the maximum
-count already checked by the legacy field. Country series retain complete
-species/count pairs. Section messages omit separately checked flag codes.
-Membership checks retain duplicates and order; they do not replace legacy
-partial cell assertions. Every preserved conflicting value is listed in
-`consolidation.json`, including blanks and count differences. Existing
-assertions in separate original UI sections remain separate.
+The related section retains its displayed percentage. Each related and country
+chart has full unordered species membership and up to three fixed species count
+expectations. Count assertions use the same rounded ±10% margin as existing
+counts. Section messages omit separately checked flag codes. Other membership
+checks retain their existing order and duplicate semantics.
+
+The 2026-12-07 chart revision supersedes the earlier exact chart arrays and
+first/max-bar checks. `consolidation.json` retains historical evidence and adds
+`coverage_chart_revision`, with every source digest, chart identity and fixed
+selection. Existing assertions outside that migration remain authoritative.
 
 Targets without modal buttons are checked in `database_coverage.targets`.
 Publication modals without legacy rows get new named rows, including empty
@@ -87,4 +90,37 @@ visible NA/no-data message or table cell instead of inventing a raw flag code.
 For example, flag 5.3 is not displayed when no country is provided. Identical
 visible messages cannot distinguish hidden internal states; the core rules
 continue to validate those structures. Coverage checks read every related and
-country chart, preserving each species/count pair and display order.
+country chart, preserve species/count associations, and compare by species name.
+
+## Fixed coverage-chart selections
+
+The baseline uses ascending count arrays with Plotly’s default horizontal-bar
+axis. Display order is top to bottom, the reverse of those arrays. The collector
+uses rendered axis coordinates; browser mutation tests verify this order.
+
+| Sample | Charts | Selected counts |
+|---|---:|---:|
+| FungusB_Btub | 0 | 0 |
+| MG220521_3 | 4 | 12 |
+| MP23-0432_matK | 4 | 12 |
+| Scenario_01 | 8 | 24 |
+| Scenario_02 | 2 | 6 |
+| Scenario_03 | 0 | 0 |
+| Scenario_04 | 10 | 30 |
+| Scenario_05 | 4 | 8 |
+| SME25-218 | 4 | 12 |
+| SME25-221 | 0 | 0 |
+| 512503_1_Andrew | 2 | 6 |
+| VE24-1351_COI | 8 | 24 |
+| barcode_57_1916-01_Grapevine_virus_E_cluster_0_RC2300 | 3 | 9 |
+| barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653 | 2 | 6 |
+| barcode_71_RID8937-1_MOL-016_cluster_14_RC424 | 0 | 0 |
+| barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62 | 0 | 0 |
+| barcode_83_P59_Potyviridae_cluster_0_RC205 | 0 | 0 |
+| barcode84_contig1_PE250203-B_REP1_KAPA | 3 | 5 |
+| barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199 | 4 | 12 |
+| barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263 | 0 | 0 |
+
+Full species names, selected positions and counts are recorded per sample, role,
+target and chart in fixture provenance and `consolidation.json`. Empty chart
+collections are explicit expectations, separate from absent sections.

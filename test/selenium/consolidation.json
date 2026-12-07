@@ -21483,5 +21483,1741 @@
         }
       ]
     }
-  ]
+  ],
+  "coverage_chart_revision": {
+    "date": "2026-12-07",
+    "source_order": "top to bottom; default Plotly y axis reverses ascending count arrays",
+    "replaced_fields": [
+      "details.related.species_order",
+      "details.related.counts",
+      "details.country.species",
+      "first_bar_species",
+      "first_bar_count",
+      "min_bar_count"
+    ],
+    "replacement_fields": [
+      "chart_species (species_membership)",
+      "chart_counts (species_counts, flex 0.1)"
+    ],
+    "samples": [
+      {
+        "sample_id": "FungusB_Btub",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html",
+        "sha256": "1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Fungi",
+            "charts": []
+          }
+        ]
+      },
+      {
+        "sample_id": "MG220521_3",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MG220521_3_2026-11-23_04_32_25.html",
+        "sha256": "39e39addc250fab58c3b00cf995296d1bd7185467d6391926c9ce84bf5246dcf",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Pseudococcus",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-pmi-550c46a9c2",
+                "display_order": "top to bottom",
+                "rows": 187,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Pseudococcus comstocki",
+                    "count": 86
+                  },
+                  {
+                    "position": 94,
+                    "species": "Pseudococcus markharveyi",
+                    "count": 0
+                  },
+                  {
+                    "position": 187,
+                    "species": "Pseudococcus aberrans",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-pmi-550c46a9c2",
+                "display_order": "top to bottom",
+                "rows": 27,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Pseudococcus viburni",
+                    "count": 83
+                  },
+                  {
+                    "position": 14,
+                    "species": "Pseudococcus eucalypticus",
+                    "count": 0
+                  },
+                  {
+                    "position": 27,
+                    "species": "Pseudococcus anestios",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Pseudococcus",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-550c46a9c2",
+                "display_order": "top to bottom",
+                "rows": 187,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Pseudococcus comstocki",
+                    "count": 86
+                  },
+                  {
+                    "position": 94,
+                    "species": "Pseudococcus markharveyi",
+                    "count": 0
+                  },
+                  {
+                    "position": 187,
+                    "species": "Pseudococcus aberrans",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-toi-550c46a9c2",
+                "display_order": "top to bottom",
+                "rows": 27,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Pseudococcus viburni",
+                    "count": 83
+                  },
+                  {
+                    "position": 14,
+                    "species": "Pseudococcus eucalypticus",
+                    "count": 0
+                  },
+                  {
+                    "position": 27,
+                    "species": "Pseudococcus anestios",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_id": "MP23-0432_matK",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html",
+        "sha256": "f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Planta",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-pmi-4d667de7b3",
+                "display_order": "top to bottom",
+                "rows": 300,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Plantago major",
+                    "count": 38
+                  },
+                  {
+                    "position": 150,
+                    "species": "Plantago oreades",
+                    "count": 0
+                  },
+                  {
+                    "position": 300,
+                    "species": "Lagopus arvensis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-pmi-4d667de7b3",
+                "display_order": "top to bottom",
+                "rows": 13,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Plantago major",
+                    "count": 38
+                  },
+                  {
+                    "position": 7,
+                    "species": "Plantago stenophylla",
+                    "count": 0
+                  },
+                  {
+                    "position": 13,
+                    "species": "Plantago aundensis",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Nicotiana tabacum",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-f6ef1de930",
+                "display_order": "top to bottom",
+                "rows": 146,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Nicotiana benthamiana",
+                    "count": 34
+                  },
+                  {
+                    "position": 73,
+                    "species": "Nicotiana stenocarpa",
+                    "count": 0
+                  },
+                  {
+                    "position": 146,
+                    "species": "Amphipleis fetida",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-toi-f6ef1de930",
+                "display_order": "top to bottom",
+                "rows": 3,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Nicotiana tabacum",
+                    "count": 27
+                  },
+                  {
+                    "position": 2,
+                    "species": "Nicotiana attenuata",
+                    "count": 8
+                  },
+                  {
+                    "position": 3,
+                    "species": "Nicotiana plumbaginifolia",
+                    "count": 2
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_id": "Scenario_01",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html",
+        "sha256": "ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Spodoptera frugiperda",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-pmi-a9164223ee",
+                "display_order": "top to bottom",
+                "rows": 39,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Spodoptera frugiperda",
+                    "count": 4471
+                  },
+                  {
+                    "position": 20,
+                    "species": "Spodoptera descoinsi",
+                    "count": 10
+                  },
+                  {
+                    "position": 39,
+                    "species": "Prodenia laysanensis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-pmi-a9164223ee",
+                "display_order": "top to bottom",
+                "rows": 9,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Spodoptera frugiperda",
+                    "count": 4471
+                  },
+                  {
+                    "position": 5,
+                    "species": "Spodoptera mauritia",
+                    "count": 26
+                  },
+                  {
+                    "position": 9,
+                    "species": "Spodoptera apertura",
+                    "count": 3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Spodoptera frugiperda",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-a9164223ee",
+                "display_order": "top to bottom",
+                "rows": 39,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Spodoptera frugiperda",
+                    "count": 4471
+                  },
+                  {
+                    "position": 20,
+                    "species": "Spodoptera descoinsi",
+                    "count": 10
+                  },
+                  {
+                    "position": 39,
+                    "species": "Prodenia laysanensis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-toi-a9164223ee",
+                "display_order": "top to bottom",
+                "rows": 9,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Spodoptera frugiperda",
+                    "count": 4471
+                  },
+                  {
+                    "position": 5,
+                    "species": "Spodoptera mauritia",
+                    "count": 26
+                  },
+                  {
+                    "position": 9,
+                    "species": "Spodoptera apertura",
+                    "count": 3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Spodoptera frugiperda",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-a9164223ee",
+                "display_order": "top to bottom",
+                "rows": 39,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Spodoptera frugiperda",
+                    "count": 4471
+                  },
+                  {
+                    "position": 20,
+                    "species": "Spodoptera descoinsi",
+                    "count": 10
+                  },
+                  {
+                    "position": 39,
+                    "species": "Prodenia laysanensis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-candidate-a9164223ee",
+                "display_order": "top to bottom",
+                "rows": 9,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Spodoptera frugiperda",
+                    "count": 4471
+                  },
+                  {
+                    "position": 5,
+                    "species": "Spodoptera mauritia",
+                    "count": 26
+                  },
+                  {
+                    "position": 9,
+                    "species": "Spodoptera apertura",
+                    "count": 3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Spodoptera exigua",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-500699e713",
+                "display_order": "top to bottom",
+                "rows": 39,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Spodoptera frugiperda",
+                    "count": 4471
+                  },
+                  {
+                    "position": 20,
+                    "species": "Spodoptera descoinsi",
+                    "count": 10
+                  },
+                  {
+                    "position": 39,
+                    "species": "Prodenia laysanensis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-candidate-500699e713",
+                "display_order": "top to bottom",
+                "rows": 9,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Spodoptera frugiperda",
+                    "count": 4471
+                  },
+                  {
+                    "position": 5,
+                    "species": "Spodoptera mauritia",
+                    "count": 26
+                  },
+                  {
+                    "position": 9,
+                    "species": "Spodoptera apertura",
+                    "count": 3
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_id": "Scenario_02",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_02_2026-11-23_04_32_25.html",
+        "sha256": "22eea50784f897253e4ce5e3272ad2914384c486a424f1615910046ea62b112d",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Diptera",
+            "charts": []
+          },
+          {
+            "role": "toi",
+            "taxon": "Liriomyza trifolii",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-33cdb2472c",
+                "display_order": "top to bottom",
+                "rows": 466,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Liriomyza sativae",
+                    "count": 862
+                  },
+                  {
+                    "position": 233,
+                    "species": "Liriomyza mariaecamilae",
+                    "count": 0
+                  },
+                  {
+                    "position": 466,
+                    "species": "Liriomyza abnormis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-toi-33cdb2472c",
+                "display_order": "top to bottom",
+                "rows": 25,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Liriomyza sativae",
+                    "count": 862
+                  },
+                  {
+                    "position": 13,
+                    "species": "Liriomyza primitiva",
+                    "count": 0
+                  },
+                  {
+                    "position": 25,
+                    "species": "Liriomyza baccharidis",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Phyllocnistinae sp. BOLD:ABZ3983",
+            "charts": []
+          }
+        ]
+      },
+      {
+        "sample_id": "Scenario_03",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html",
+        "sha256": "8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Lepidoptera",
+            "charts": []
+          },
+          {
+            "role": "toi",
+            "taxon": "Lepidoptera",
+            "charts": []
+          }
+        ]
+      },
+      {
+        "sample_id": "Scenario_04",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_04_2026-11-23_04_32_25.html",
+        "sha256": "a407e98c6c5aeba360f0d21dba56b1f75c37499686fa3edeff721c48ca43008b",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Bruchophagus",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-pmi-4454cfce16",
+                "display_order": "top to bottom",
+                "rows": 124,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bruchophagus roddi",
+                    "count": 18
+                  },
+                  {
+                    "position": 62,
+                    "species": "Bruchophagus noctua",
+                    "count": 0
+                  },
+                  {
+                    "position": 124,
+                    "species": "Bruchophagus abnormis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-pmi-4454cfce16",
+                "display_order": "top to bottom",
+                "rows": 23,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bruchophagus roddi",
+                    "count": 18
+                  },
+                  {
+                    "position": 12,
+                    "species": "Bruchophagus orarius",
+                    "count": 0
+                  },
+                  {
+                    "position": 23,
+                    "species": "Bruchophagus acaciae",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Bruchophagus abnormis",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-b5c8d7daa7",
+                "display_order": "top to bottom",
+                "rows": 124,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bruchophagus roddi",
+                    "count": 18
+                  },
+                  {
+                    "position": 62,
+                    "species": "Bruchophagus noctua",
+                    "count": 0
+                  },
+                  {
+                    "position": 124,
+                    "species": "Bruchophagus abnormis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-toi-b5c8d7daa7",
+                "display_order": "top to bottom",
+                "rows": 23,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bruchophagus roddi",
+                    "count": 18
+                  },
+                  {
+                    "position": 12,
+                    "species": "Bruchophagus orarius",
+                    "count": 0
+                  },
+                  {
+                    "position": 23,
+                    "species": "Bruchophagus acaciae",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Bruchophagus abscedus",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-0fb824b5bd",
+                "display_order": "top to bottom",
+                "rows": 124,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bruchophagus roddi",
+                    "count": 18
+                  },
+                  {
+                    "position": 62,
+                    "species": "Bruchophagus noctua",
+                    "count": 0
+                  },
+                  {
+                    "position": 124,
+                    "species": "Bruchophagus abnormis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-toi-0fb824b5bd",
+                "display_order": "top to bottom",
+                "rows": 23,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bruchophagus roddi",
+                    "count": 18
+                  },
+                  {
+                    "position": 12,
+                    "species": "Bruchophagus orarius",
+                    "count": 0
+                  },
+                  {
+                    "position": 23,
+                    "species": "Bruchophagus acaciae",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Bruchophagus muli",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-d1aeb278aa",
+                "display_order": "top to bottom",
+                "rows": 124,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bruchophagus roddi",
+                    "count": 18
+                  },
+                  {
+                    "position": 62,
+                    "species": "Bruchophagus noctua",
+                    "count": 0
+                  },
+                  {
+                    "position": 124,
+                    "species": "Bruchophagus abnormis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-toi-d1aeb278aa",
+                "display_order": "top to bottom",
+                "rows": 23,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bruchophagus roddi",
+                    "count": 18
+                  },
+                  {
+                    "position": 12,
+                    "species": "Bruchophagus orarius",
+                    "count": 0
+                  },
+                  {
+                    "position": 23,
+                    "species": "Bruchophagus acaciae",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Bruchophagus muli",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-d1aeb278aa",
+                "display_order": "top to bottom",
+                "rows": 124,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bruchophagus roddi",
+                    "count": 18
+                  },
+                  {
+                    "position": 62,
+                    "species": "Bruchophagus noctua",
+                    "count": 0
+                  },
+                  {
+                    "position": 124,
+                    "species": "Bruchophagus abnormis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-candidate-d1aeb278aa",
+                "display_order": "top to bottom",
+                "rows": 23,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bruchophagus roddi",
+                    "count": 18
+                  },
+                  {
+                    "position": 12,
+                    "species": "Bruchophagus orarius",
+                    "count": 0
+                  },
+                  {
+                    "position": 23,
+                    "species": "Bruchophagus acaciae",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_id": "Scenario_05",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_05_2026-11-23_04_32_25.html",
+        "sha256": "28e8945aa14c36495f5045fa5c7affadec3aeb4b90e5ef187fa38ea3cdea5b10",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Aedes scutellaris",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-pmi-c982dc1bfe",
+                "display_order": "top to bottom",
+                "rows": 956,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Aedes albopictus",
+                    "count": 5954
+                  },
+                  {
+                    "position": 478,
+                    "species": "Aedes pollinctor",
+                    "count": 0
+                  },
+                  {
+                    "position": 956,
+                    "species": "Aedes abnormalis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-pmi-c982dc1bfe",
+                "display_order": "top to bottom",
+                "rows": 1,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Aedes albopictus",
+                    "count": 5954
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Aedes scutellaris",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-c982dc1bfe",
+                "display_order": "top to bottom",
+                "rows": 956,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Aedes albopictus",
+                    "count": 5954
+                  },
+                  {
+                    "position": 478,
+                    "species": "Aedes pollinctor",
+                    "count": 0
+                  },
+                  {
+                    "position": 956,
+                    "species": "Aedes abnormalis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-toi-c982dc1bfe",
+                "display_order": "top to bottom",
+                "rows": 1,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Aedes albopictus",
+                    "count": 5954
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_id": "SME25-218",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-218_2026-11-23_04_32_25.html",
+        "sha256": "7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Drosophila",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-pmi-300192dc36",
+                "display_order": "top to bottom",
+                "rows": 1680,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Drosophila affinis",
+                    "count": 1162
+                  },
+                  {
+                    "position": 840,
+                    "species": "Drosophila repletoides",
+                    "count": 0
+                  },
+                  {
+                    "position": 1680,
+                    "species": "Drosophila abjuncta",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Drosophila simulans",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-b5d2671bb0",
+                "display_order": "top to bottom",
+                "rows": 1680,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Drosophila affinis",
+                    "count": 1162
+                  },
+                  {
+                    "position": 840,
+                    "species": "Drosophila repletoides",
+                    "count": 0
+                  },
+                  {
+                    "position": 1680,
+                    "species": "Drosophila abjuncta",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Drosophila simulans",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-b5d2671bb0",
+                "display_order": "top to bottom",
+                "rows": 1680,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Drosophila affinis",
+                    "count": 1162
+                  },
+                  {
+                    "position": 840,
+                    "species": "Drosophila repletoides",
+                    "count": 0
+                  },
+                  {
+                    "position": 1680,
+                    "species": "Drosophila abjuncta",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Drosophila mauritiana",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-033f2a4b13",
+                "display_order": "top to bottom",
+                "rows": 1680,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Drosophila affinis",
+                    "count": 1162
+                  },
+                  {
+                    "position": 840,
+                    "species": "Drosophila repletoides",
+                    "count": 0
+                  },
+                  {
+                    "position": 1680,
+                    "species": "Drosophila abjuncta",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_id": "SME25-221",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-221_2026-11-23_04_32_25.html",
+        "sha256": "ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Eupodidae",
+            "charts": []
+          },
+          {
+            "role": "toi",
+            "taxon": "Eupodidae",
+            "charts": []
+          }
+        ]
+      },
+      {
+        "sample_id": "512503_1_Andrew",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html",
+        "sha256": "66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Bulimulus Sporadicus",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-pmi-218c410158",
+                "display_order": "top to bottom",
+                "rows": 101,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bulimulus guadalupensis",
+                    "count": 19
+                  },
+                  {
+                    "position": 51,
+                    "species": "Bulimulus limnoides",
+                    "count": 0
+                  },
+                  {
+                    "position": 101,
+                    "species": "Adzharia renschi",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Bulimulus sporadicus",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-cc4d940b6e",
+                "display_order": "top to bottom",
+                "rows": 101,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bulimulus guadalupensis",
+                    "count": 19
+                  },
+                  {
+                    "position": 51,
+                    "species": "Bulimulus limnoides",
+                    "count": 0
+                  },
+                  {
+                    "position": 101,
+                    "species": "Adzharia renschi",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Bulimulus aff. sporadicus ASHB-2015",
+            "charts": []
+          }
+        ]
+      },
+      {
+        "sample_id": "VE24-1351_COI",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html",
+        "sha256": "a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Sciaridae",
+            "charts": []
+          },
+          {
+            "role": "toi",
+            "taxon": "Lycoriella ingenua",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-2b0d526396",
+                "display_order": "top to bottom",
+                "rows": 132,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Lycoriella sativae",
+                    "count": 750
+                  },
+                  {
+                    "position": 66,
+                    "species": "Lycoriella longispina",
+                    "count": 0
+                  },
+                  {
+                    "position": 132,
+                    "species": "Lycoriella abbreviata",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-toi-2b0d526396",
+                "display_order": "top to bottom",
+                "rows": 5,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Lycoriella castanescens",
+                    "count": 63
+                  },
+                  {
+                    "position": 3,
+                    "species": "Lycoriella modesta",
+                    "count": 3
+                  },
+                  {
+                    "position": 5,
+                    "species": "Lycoriella auripila",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Lycoriella ingenua",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-2b0d526396",
+                "display_order": "top to bottom",
+                "rows": 132,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Lycoriella sativae",
+                    "count": 750
+                  },
+                  {
+                    "position": 66,
+                    "species": "Lycoriella longispina",
+                    "count": 0
+                  },
+                  {
+                    "position": 132,
+                    "species": "Lycoriella abbreviata",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-candidate-2b0d526396",
+                "display_order": "top to bottom",
+                "rows": 5,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Lycoriella castanescens",
+                    "count": 63
+                  },
+                  {
+                    "position": 3,
+                    "species": "Lycoriella modesta",
+                    "count": 3
+                  },
+                  {
+                    "position": 5,
+                    "species": "Lycoriella auripila",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Bradysia impatiens",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-ea08427ade",
+                "display_order": "top to bottom",
+                "rows": 606,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bradysia placida",
+                    "count": 938
+                  },
+                  {
+                    "position": 303,
+                    "species": "Bradysia monacantha",
+                    "count": 0
+                  },
+                  {
+                    "position": 606,
+                    "species": "Bradysia abnormalis",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-candidate-ea08427ade",
+                "display_order": "top to bottom",
+                "rows": 22,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Bradysia placida",
+                    "count": 938
+                  },
+                  {
+                    "position": 11,
+                    "species": "Bradysia pallipes",
+                    "count": 54
+                  },
+                  {
+                    "position": 22,
+                    "species": "Bradysia bicolor",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Lycoriella mali",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-7404711adf",
+                "display_order": "top to bottom",
+                "rows": 132,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Lycoriella sativae",
+                    "count": 750
+                  },
+                  {
+                    "position": 66,
+                    "species": "Lycoriella longispina",
+                    "count": 0
+                  },
+                  {
+                    "position": 132,
+                    "species": "Lycoriella abbreviata",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-candidate-7404711adf",
+                "display_order": "top to bottom",
+                "rows": 5,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Lycoriella castanescens",
+                    "count": 63
+                  },
+                  {
+                    "position": 3,
+                    "species": "Lycoriella modesta",
+                    "count": 3
+                  },
+                  {
+                    "position": 5,
+                    "species": "Lycoriella auripila",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_id": "barcode_57_1916-01_Grapevine_virus_E_cluster_0_RC2300",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_57_1916-01_Grapevine_virus_E_cluster_0_RC2300_2026-11-23_04_32_25.html",
+        "sha256": "282bd6cd90fd25ad995f860715c71d7e406e99ef92726236d2940e01a49ee5e5",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Grapevine virus",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-pmi-2b780bdc15",
+                "display_order": "top to bottom",
+                "rows": 17,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Grapevine virus A",
+                    "count": 754
+                  },
+                  {
+                    "position": 9,
+                    "species": "Grapevine virus I",
+                    "count": 61
+                  },
+                  {
+                    "position": 17,
+                    "species": "Grapevine virus J",
+                    "count": 2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Grapevine virus",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-2b780bdc15",
+                "display_order": "top to bottom",
+                "rows": 17,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Grapevine virus A",
+                    "count": 754
+                  },
+                  {
+                    "position": 9,
+                    "species": "Grapevine virus I",
+                    "count": 61
+                  },
+                  {
+                    "position": 17,
+                    "species": "Grapevine virus J",
+                    "count": 2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Vitivirus epsilonvitis",
+            "charts": []
+          },
+          {
+            "role": "candidate",
+            "taxon": "Vitivirus GVL",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-88cbbf1c08",
+                "display_order": "top to bottom",
+                "rows": 17,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Grapevine virus A",
+                    "count": 754
+                  },
+                  {
+                    "position": 9,
+                    "species": "Grapevine virus I",
+                    "count": 61
+                  },
+                  {
+                    "position": 17,
+                    "species": "Grapevine virus J",
+                    "count": 2
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_id": "barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653_2026-11-23_04_32_25.html",
+        "sha256": "7dabe0a63d08ce91b9c7c958658e5a8ac07238cd98ecb9bab8a1b8a09d61ff34",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Apple hammerhead viroid",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-pmi-b044a9bdf9",
+                "display_order": "top to bottom",
+                "rows": 3,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Peach latent mosaic viroid",
+                    "count": 7272
+                  },
+                  {
+                    "position": 2,
+                    "species": "Chrysanthemum chlorotic mottle viroid",
+                    "count": 585
+                  },
+                  {
+                    "position": 3,
+                    "species": "Apple hammerhead viroid",
+                    "count": 230
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Apple hammerhead viroid",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-b044a9bdf9",
+                "display_order": "top to bottom",
+                "rows": 3,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Peach latent mosaic viroid",
+                    "count": 7272
+                  },
+                  {
+                    "position": 2,
+                    "species": "Chrysanthemum chlorotic mottle viroid",
+                    "count": 585
+                  },
+                  {
+                    "position": 3,
+                    "species": "Apple hammerhead viroid",
+                    "count": 230
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Pelamoviroid malleusmali",
+            "charts": []
+          }
+        ]
+      },
+      {
+        "sample_id": "barcode_71_RID8937-1_MOL-016_cluster_14_RC424",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html",
+        "sha256": "db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Tospovirus",
+            "charts": []
+          },
+          {
+            "role": "toi",
+            "taxon": "Tospovirus",
+            "charts": []
+          }
+        ]
+      },
+      {
+        "sample_id": "barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html",
+        "sha256": "369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Xanthomonas gyrase B",
+            "charts": []
+          },
+          {
+            "role": "toi",
+            "taxon": "Xanthomonas gyrase B",
+            "charts": []
+          }
+        ]
+      },
+      {
+        "sample_id": "barcode_83_P59_Potyviridae_cluster_0_RC205",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html",
+        "sha256": "ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Potyviridae",
+            "charts": []
+          },
+          {
+            "role": "toi",
+            "taxon": "Potyviridae",
+            "charts": []
+          },
+          {
+            "role": "candidate",
+            "taxon": "Potyvirus batataplumei",
+            "charts": []
+          }
+        ]
+      },
+      {
+        "sample_id": "barcode84_contig1_PE250203-B_REP1_KAPA",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode84_contig1_PE250203-B_REP1_KAPA_2026-11-23_04_32_25.html",
+        "sha256": "f19b987cf0b8770133d054a998c887bc7d2d8b3dc532bb169c72087a33e0ecc5",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Lycaenidae",
+            "charts": []
+          },
+          {
+            "role": "toi",
+            "taxon": "Chilades pandava",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-80d0574491",
+                "display_order": "top to bottom",
+                "rows": 1,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Edales pandava",
+                    "count": 198
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Euchrysops cnejus",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-2662fdf99c",
+                "display_order": "top to bottom",
+                "rows": 33,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Euchrysops cnejus",
+                    "count": 43
+                  },
+                  {
+                    "position": 17,
+                    "species": "Euchrysops lois",
+                    "count": 0
+                  },
+                  {
+                    "position": 33,
+                    "species": "Euchrysops abyssinica",
+                    "count": 0
+                  }
+                ]
+              },
+              {
+                "chart": "country/dbcov-plot-relatedCountry-candidate-2662fdf99c",
+                "display_order": "top to bottom",
+                "rows": 1,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Euchrysops cnejus",
+                    "count": 43
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Lycaenidae sp. SSG-2014a",
+            "charts": []
+          }
+        ]
+      },
+      {
+        "sample_id": "barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html",
+        "sha256": "5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Xanthomonas citri",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-pmi-8585e3294d",
+                "display_order": "top to bottom",
+                "rows": 38,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Xanthomonas oryzae",
+                    "count": 412262
+                  },
+                  {
+                    "position": 19,
+                    "species": "Xanthomonas hyacinthi",
+                    "count": 1682
+                  },
+                  {
+                    "position": 38,
+                    "species": "Xanthomonas juglandis",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "toi",
+            "taxon": "Xanthomonas citri",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-toi-8585e3294d",
+                "display_order": "top to bottom",
+                "rows": 38,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Xanthomonas oryzae",
+                    "count": 412262
+                  },
+                  {
+                    "position": 19,
+                    "species": "Xanthomonas hyacinthi",
+                    "count": 1682
+                  },
+                  {
+                    "position": 38,
+                    "species": "Xanthomonas juglandis",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Xanthomonas citri",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-8585e3294d",
+                "display_order": "top to bottom",
+                "rows": 38,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Xanthomonas oryzae",
+                    "count": 412262
+                  },
+                  {
+                    "position": 19,
+                    "species": "Xanthomonas hyacinthi",
+                    "count": 1682
+                  },
+                  {
+                    "position": 38,
+                    "species": "Xanthomonas juglandis",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "candidate",
+            "taxon": "Xanthomonas sp. WG16",
+            "charts": []
+          },
+          {
+            "role": "candidate",
+            "taxon": "Xanthomonas axonopodis",
+            "charts": [
+              {
+                "chart": "related/dbcov-plot-related-candidate-2e31416f16",
+                "display_order": "top to bottom",
+                "rows": 38,
+                "selected": [
+                  {
+                    "position": 1,
+                    "species": "Xanthomonas oryzae",
+                    "count": 412262
+                  },
+                  {
+                    "position": 19,
+                    "species": "Xanthomonas hyacinthi",
+                    "count": 1682
+                  },
+                  {
+                    "position": 38,
+                    "species": "Xanthomonas juglandis",
+                    "count": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_id": "barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263",
+        "source_html": "/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html",
+        "sha256": "7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f",
+        "targets": [
+          {
+            "role": "pmi",
+            "taxon": "Grapevine vitivirus",
+            "charts": []
+          },
+          {
+            "role": "toi",
+            "taxon": "Grapevine vitivirus",
+            "charts": []
+          },
+          {
+            "role": "candidate",
+            "taxon": "Vitivirus etavitis",
+            "charts": []
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -5,7 +5,6 @@ from pathlib import Path
 import pytest
 
 from lib.driver import make_driver
-from lib.report import exact_differences
 
 
 JSON_REPORT_PATH = Path("test-report.json")
@@ -72,9 +71,7 @@ def _drift_records(report) -> list:
     """Report changed leaves rather than repeating whole scientific tables."""
     records = []
     for assertion in report.drifted():
-        differences = [("", assertion.expected, assertion.observed)]
-        if assertion.assertion_type == "exact":
-            differences = list(exact_differences(assertion.expected, assertion.observed)) or differences
+        differences = assertion.differences()
         for path, expected, observed in differences:
             records.append({
                 "component": assertion.component,
