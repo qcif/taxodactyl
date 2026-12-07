@@ -17,6 +17,7 @@ from selenium.webdriver.remote.webelement import WebElement
 
 from lib.schema import (
     SIMPLE_COMPONENTS,
+    REQUIRED_FIELDS,
     GROUPED_COMPONENTS,
     COMPONENT_ORDER,
 )
@@ -630,6 +631,10 @@ class Report:
                 continue
 
             if component_id in GROUPED_COMPONENTS:
+                for field in REQUIRED_FIELDS.get(component_id, ()):
+                    a = getattr(comp, field, None)
+                    if isinstance(a, Assertion):
+                        yield a
                 for group_key in GROUPED_COMPONENTS[component_id]["groups"]:
                     items = getattr(comp, group_key, [])
                     for item_ns in items:
@@ -703,7 +708,7 @@ class Report:
         drifted = self.drifted()
         if not drifted:
             return
-        lines = ["Drifted assertions:"]
+        lines = [f"Drifted assertions for {self.sample_id}:"]
         for a in drifted:
             if a.assertion_type == "exact":
                 differences = list(exact_differences(a.expected, a.observed))
@@ -758,7 +763,7 @@ class Report:
 
             if component_id in GROUPED_COMPONENTS:
                 spec = GROUPED_COMPONENTS[component_id]
-                block = {"id": component_id}
+                block = {"id": component_id, "assertions": self._assertions_for_ns(comp, SIMPLE_COMPONENTS.get(component_id, {}), source)}
                 for group_key in spec["groups"]:
                     items = getattr(comp, group_key, [])
                     block[group_key] = []
@@ -850,7 +855,7 @@ class Report:
             setattr(report, component_id, ns)
 
         for component_id, spec in GROUPED_COMPONENTS.items():
-            group_ns = SimpleNamespace()
+            group_ns = getattr(report, component_id, SimpleNamespace())
             for group_key in spec["groups"]:
                 setattr(group_ns, group_key, [])
             setattr(report, component_id, group_ns)
@@ -938,23 +943,11 @@ def parse_yaml(path: Path):
 
     report = Report(sample_id, assertions, date=date)
     report.provenance = data.get("provenance")
-    if not hasattr(report, "report_values"):
-        report.report_values = SimpleNamespace()
-    for field, kind in SIMPLE_COMPONENTS["report_values"].items():
-        existing = getattr(report.report_values, field, None)
-        if existing is not None and existing.assertion_type != kind:
-            raise ValueError(f"{path}: report_values.{field} must use {kind}")
-        if existing is None:
-            setattr(report.report_values, field, Assertion(
-                None, "report_values", sample_id,
-                assertion_id=field, assertion_type=kind,
-            ))
-
     for component in special_components:
         component_id = component['id']
 
         if component_id == 'database_coverage':
-            db_ns = SimpleNamespace()
+            db_ns = _build_ns_from_yaml_assertions(component.get('assertions', []), component_id, sample_id)
             for group_key in ('pmi', 'toi', 'candidate'):
                 items = component.get(group_key, [])
                 setattr(db_ns, group_key, [
@@ -969,7 +962,7 @@ def parse_yaml(path: Path):
             setattr(report, 'database_coverage', db_ns)
 
         elif 'candidates' in component:
-            comp_ns = SimpleNamespace()
+            comp_ns = _build_ns_from_yaml_assertions(component.get('assertions', []), component_id, sample_id)
             comp_ns.candidates = [
                 _build_ns_from_yaml_assertions(
                     item.get('assertions', []),
@@ -981,4 +974,29 @@ def parse_yaml(path: Path):
             ]
             setattr(report, component_id, comp_ns)
 
+    for component_id, fields in REQUIRED_FIELDS.items():
+        ns = getattr(report, component_id, None)
+        if ns is None:
+            ns = SimpleNamespace()
+            setattr(report, component_id, ns)
+        for field in fields:
+            _require_exact(ns, component_id, field, sample_id, path)
+    for component_id, spec in GROUPED_COMPONENTS.items():
+        ns = getattr(report, component_id)
+        for group in spec['groups']:
+            if not hasattr(ns, group):
+                setattr(ns, group, [])
+            for row in getattr(ns, group):
+                _require_exact(row, component_id, 'details', sample_id, path)
+
     return report
+
+
+def _require_exact(ns, component, field, sample_id, path):
+    """Make omitted required fields fail without changing legacy assertions."""
+    existing = getattr(ns, field, None)
+    if existing is not None and existing.assertion_type != 'exact':
+        raise ValueError(f"{path}: {component}.{field} must use exact")
+    if existing is None:
+        setattr(ns, field, Assertion(None, component, sample_id,
+                                    assertion_id=field, assertion_type='exact'))
