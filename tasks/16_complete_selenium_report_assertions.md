@@ -1,6 +1,6 @@
 # Task 16 — Complete Selenium report-value assertions
 
-**Status:** active
+**Status:** awaiting-close-out
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
 **Implementation authorization:** revision authorised by the user on 2026-12-06.
@@ -814,3 +814,6 @@ validation directory also contains `summary.json` and
 `classified-differences.json`, separating legacy, selected-taxonomy and other
 new-field differences. Implementation and required available local validation
 are complete; manual acceptance and close-out remain pending.
+
+Implementation revision commit: `368367b`. Close-out is deferred until code
+review is accepted. The PR close-out check will fail until close-out is done.
