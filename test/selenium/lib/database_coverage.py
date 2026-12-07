@@ -26,7 +26,6 @@ GENBANK_FLEX_FIELDS = {
     "record_count": GENBANK_FLEX,
     "species_count": GENBANK_FLEX,
     "species_total": GENBANK_FLEX,
-    "first_bar_count": GENBANK_FLEX,
 }
 
 
@@ -61,16 +60,6 @@ def _big_number(modal):
     return 0
 
 
-def _plotly_chart_data(modal, driver):
-    plot_divs = modal.find_elements(By.CSS_SELECTOR, "div.js-plotly-plot")
-    if not plot_divs:
-        return None
-    return driver.execute_script("""
-        const plot = arguments[0];
-        return { x: plot.data[0].x, y: plot.data[0].y };
-    """, plot_divs[0])
-
-
 class CoverageRowCollector:
     """Extracts one database_coverage row from an opened modal.
 
@@ -81,7 +70,6 @@ class CoverageRowCollector:
 
     def __init__(self, driver):
         self._driver = driver
-        self._chart_cache = None
         self._modal = None
 
     def _fields(self):
@@ -89,7 +77,6 @@ class CoverageRowCollector:
 
     def collect_row(self, modal) -> dict:
         self._modal = modal
-        self._chart_cache = _plotly_chart_data(modal, self._driver)
         return {
             field: getattr(self, f"_extract_{field}")(modal)
             for field in self._fields()
@@ -134,23 +121,6 @@ class CoverageRowCollector:
     def _extract_species_total(self, modal):
         return [_find_text(
             modal, "span.small-number span[class^='relatedCount']")]
-
-    def _extract_min_bar_count(self, modal):
-        if self._chart_cache is None:
-            return 0
-        return len([int(v) for v in self._chart_cache["x"]])
-
-    def _extract_first_bar_species(self, modal):
-        if self._chart_cache is None:
-            return [""]
-        y = [str(v).strip() for v in self._chart_cache["y"]]
-        return [y[-1] if y else ""]
-
-    def _extract_first_bar_count(self, modal):
-        if self._chart_cache is None:
-            return ["0"]
-        x = [int(v) for v in self._chart_cache["x"]]
-        return [str(max(x)) if x else "0"]
 
     def _extract_country_message(self, modal):
         return [_find_text(

@@ -67,14 +67,9 @@ def coverage_additions(value):
                 section['flag3'] = [match.group(0) for text in source['messages']
                                     for match in re.finditer(r'Flag 5\.3[A-Z]+', text)]
                 section['numbers'] = source['numbers']
-                section['species'] = source['species']
             elif name == 'related':
                 section['coverage_percent'] = [match.group(0) for text in source['numbers']
                                                for match in re.finditer(r'[0-9.]+%', text)]
-                section['species_order'] = [[row[0] for row in series] for series in source['species']]
-                section['counts'] = [[row for i, row in enumerate(series)
-                                      if series_index != 0 or i != max(range(len(series)), key=lambda j: series[j][1])]
-                                     for series_index, series in enumerate(source['species'])]
             section['messages'] = [re.sub(r'^Flag [0-9.]+[A-Z]+: ?', '', text)
                                    for text in source['messages']
                                    if name != 'country' or text.startswith('Flag ')]
@@ -110,3 +105,19 @@ def observe_group_details(report, component, group, values):
                    coverage_additions(found) if component == 'database_coverage'
                    else publication_additions(found))
         report.set_observed(component, {'details': details}, group=group, index=index)
+        if component == 'database_coverage':
+            observations = coverage_charts(found) if found is not None else {'chart_species': None, 'chart_counts': None}
+            report.set_observed(component, observations, group=group, index=index)
+
+
+def coverage_charts(value):
+    """Keep chart identity and every observed row for named comparisons."""
+    charts = {}
+    for section in ('related', 'country'):
+        for chart in value[section].get('charts', []):
+            key = f"{section}/{chart['id']}"
+            if key in charts:
+                raise ValueError(f"Duplicate coverage chart {key}")
+            charts[key] = chart['rows']
+    return {'chart_species': {key: [row[0] for row in rows] for key, rows in charts.items()},
+            'chart_counts': charts}

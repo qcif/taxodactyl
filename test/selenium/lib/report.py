@@ -7,6 +7,9 @@ from pathlib import Path
 from typing import Any, Iterator, Optional
 
 import yaml
+
+from lib.chart_assertions import (CHART_TYPES, COUNT_FLEX, membership_differences,
+                                  count_differences, selected_counts_for_yaml)
 from yaml import safe_dump
 
 from selenium.webdriver.common.by import By
@@ -28,7 +31,7 @@ _SENTINEL = object()
 FLAG_BADGE_PREFIX = "Flag "
 
 # Drift labels name the target taxon of each grouped row, e.g.
-# "database_coverage.min_bar_count (Homo sapiens)". Coverage rows take the
+# "database_coverage.chart_counts (Homo sapiens)". Coverage rows take the
 # taxon from the modal title; publication rows from the row name.
 COVERAGE_COMPONENT_ID = "database_coverage"
 PUBLICATION_COMPONENT_ID = "publication_modal"
@@ -307,6 +310,11 @@ class Assertion:
                 self.fixture_flex = float(raw_flex)
                 self.flex = self.fixture_flex
 
+        if self.assertion_type == 'species_counts':
+            if self.fixture_flex not in (None, COUNT_FLEX):
+                raise ValueError('species_counts must use flex 0.1')
+            self.flex = COUNT_FLEX
+
         self.label = self.assertion_id.replace("_", " ").strip()
         self.expected = self._parse_value()
 
@@ -321,7 +329,7 @@ class Assertion:
         self.observed = value
 
     def _parse_value(self) -> Any:
-        if self.assertion_type == "exact":
+        if self.assertion_type in ("exact", *CHART_TYPES):
             return deepcopy(self.raw_value)
         if self.raw_value is None:
             return None
@@ -505,6 +513,13 @@ class Assertion:
     def assert_value(self, actual=_SENTINEL, strict: bool = False, **kwargs):
         """Assert observed against expected. `strict=True` ignores flex
         (used by promote, which should offer every changed value)."""
+        if self.assertion_type in CHART_TYPES:
+            actual = self._resolve_actual(actual)
+            differences = (membership_differences(self.expected, actual)
+                           if self.assertion_type == 'species_membership'
+                           else count_differences(self.expected, actual, self._within_flex, strict))
+            assert not differences, f"{self.report_sample_id} {self.display_id}: {differences}"
+            return
         if self.assertion_type == "exact":
             actual = self._resolve_actual(actual)
             assert self.expected is not None, f"{self.display_id}: missing expectation"
@@ -542,9 +557,9 @@ class Assertion:
         reports a blank expected value that now has an observed value, so
         promote can fill in fields that were empty when the fixture was
         written."""
-        if self.assertion_type == "exact":
+        if self.assertion_type in ("exact", *CHART_TYPES):
             try:
-                self.assert_value()
+                self.assert_value(strict=strict)
             except AssertionError:
                 return True
             return False
@@ -558,10 +573,22 @@ class Assertion:
             return True
         return False
 
+    def differences(self, strict=False):
+        """Return compact typed differences for CLI, JSON and HTML review."""
+        if self.assertion_type == 'species_membership':
+            return membership_differences(self.expected, self.observed)
+        if self.assertion_type == 'species_counts':
+            return count_differences(self.expected, self.observed, self._within_flex, strict)
+        if self.assertion_type == 'exact':
+            return list(exact_differences(self.expected, self.observed)) or [('', self.expected, self.observed)]
+        return [('', self.expected, self.observed)]
+
     def observed_for_yaml(self) -> Any:
         """Return the observed value shaped for YAML serialisation."""
         val = self.observed
-        if self.assertion_type == "exact":
+        if self.assertion_type == 'species_counts':
+            return selected_counts_for_yaml(self.expected, val)
+        if self.assertion_type in ('exact', 'species_membership'):
             return deepcopy(val)
         if val is None:
             return None
@@ -710,8 +737,8 @@ class Report:
             return
         lines = [f"Drifted assertions for {self.sample_id}:"]
         for a in drifted:
-            if a.assertion_type == "exact":
-                differences = list(exact_differences(a.expected, a.observed))
+            if a.assertion_type in ("exact", *CHART_TYPES):
+                differences = a.differences()
                 if not differences:
                     differences = [("", a.expected, a.observed)]
                 for path, expected, observed in differences:
@@ -988,15 +1015,18 @@ def parse_yaml(path: Path):
                 setattr(ns, group, [])
             for row in getattr(ns, group):
                 _require_exact(row, component_id, 'details', sample_id, path)
+                if component_id == 'database_coverage':
+                    for field, kind in (('chart_species', 'species_membership'), ('chart_counts', 'species_counts')):
+                        _require_exact(row, component_id, field, sample_id, path, kind)
 
     return report
 
 
-def _require_exact(ns, component, field, sample_id, path):
+def _require_exact(ns, component, field, sample_id, path, kind="exact"):
     """Make omitted required fields fail without changing legacy assertions."""
     existing = getattr(ns, field, None)
-    if existing is not None and existing.assertion_type != 'exact':
-        raise ValueError(f"{path}: {component}.{field} must use exact")
+    if existing is not None and existing.assertion_type != kind:
+        raise ValueError(f"{path}: {component}.{field} must use {kind}")
     if existing is None:
         setattr(ns, field, Assertion(None, component, sample_id,
-                                    assertion_id=field, assertion_type='exact'))
+                                    assertion_id=field, assertion_type=kind))

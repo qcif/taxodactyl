@@ -3,7 +3,7 @@
 **Status:** active
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
-**Implementation authorization:** pending explicit user instruction for the 2026-12-07 coverage-chart revision in section 6. The implementation authorised on 2026-12-06 remains complete for its earlier scope.
+**Implementation authorization:** authorised by the user on 2026-12-07 for the coverage-chart revision in section 6. The implementation authorised on 2026-12-06 remains complete for its earlier scope.
 **Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve existing Selenium assertion values, including blanks, except the explicitly superseded related/country chart assertions in section 6. For those charts, check complete unordered species membership and up to three fixed species counts with the existing ±10% integer tolerance.
 
 ## Overview
@@ -973,3 +973,61 @@ comparison diagnostics, CI selection and existing spec directly. No configured
 feature directory or extension hooks apply. No todo spin-off was taken on.
 This update changed only the task brief: no test/code/fixture edits, Selenium
 execution, baseline promotion, commit or push were performed for this revision.
+
+
+## Outcomes — coverage-chart revision, 2026-12-07
+
+The user authorised implementation of the newest brief on 2026-12-07. The
+planning brief was committed on main as `1b8fe12` and merged into the existing
+task branch as `ece4781`. Implementation and these outcomes are in the task
+worktree; main's planning brief remains unchanged by this implementation.
+
+Related-species and country charts now compare complete species membership
+without depending on row order. Review output groups missing, unexpected and
+duplicate species per chart. Each chart checks up to three fixed species,
+selected once from the baseline's displayed first, middle and last rows.
+Runtime observations resolve these species by name. Counts use the existing
+rounded ±10% interval, including the existing small-count rounding behavior.
+
+All 20 fixtures were migrated from the designated November report directory.
+Independent HTML extraction verified displayed order and recorded selected
+species, positions, counts and source digests. A semantic audit against
+`de3d360` verified that only the superseded chart assertions and corresponding
+provenance changed. Existing aggregate counts, flags, percentages, messages,
+maps and BLAST selections remain intact. Core fixtures, reference HTML,
+production code and CI configuration were not changed.
+
+Validation:
+
+- All 59 focused assertion/fixture tests passed, following an initial failing
+  test run. All 18 browser mutation cases and both CI-gate tests passed.
+- All 20 source reports completed without collector errors: 7 passed and 13
+  failed. There are zero new chart failures and zero other exact differences.
+  Remaining failures comprise 83 preserved legacy differences and the 31
+  known selected-hit taxonomy differences. The reduction from 102 legacy
+  differences comes solely from replacing 19 positional chart checks.
+- All 20 reference reports completed without collector errors: 1 passed and
+  19 failed. Every retained legacy assertion passed. The November-derived
+  expectations produce 31 selected-taxonomy, 53 grouped membership, 29 sampled
+  count and 283 other exact differences against these older reports.
+- Source and reference results are separate in
+  `/tmp/task16-chart-source-validation/` and
+  `/tmp/task16-chart-reference-validation/`, including per-part pytest logs,
+  merged JSON/HTML reviews, summaries and classified differences.
+  `/tmp/task16-chart-mutations/` contains negative-case review artifacts.
+  The canonical `test/selenium/test-report.json` and `review.html` show the
+  source run. Baseline-preservation audit: `/tmp/task16-chart-audit.json`.
+- Full core nf-test remains unavailable locally because its configurations
+  contain `CUSTOMISE` paths and `test/core/refdata` is absent. Configured CI
+  remains necessary for core validation. No Nextflow files were edited.
+  No extension hooks are configured.
+
+Implementation and available local validation are complete. Manual review of
+expectations and existing drift remains pending. Close-out is deferred until
+code review; no spec, public documentation, defect or changelog close-out edits
+were made. The close-out check will fail until close-out is done.
+
+Push remains blocked by the previously recorded automatic approval rejection;
+this revision did not retry the push. Explicit approval to push the concrete
+branch to `https://github.com/qcif/taxodactyl.git` is still required. No PR was
+created and the branch has not been merged into main.
