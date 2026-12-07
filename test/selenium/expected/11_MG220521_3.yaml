@@ -277,18 +277,6 @@ components:
       flex: 0.1
       value:
       - '191'
-    - id: min_bar_count
-      type: min
-      value: '187'
-    - id: first_bar_species
-      type: list
-      value:
-      - Pseudococcus comstocki
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '86'
     - id: country_message
       type: list
       value:
@@ -312,567 +300,6 @@ components:
           heading: Database coverage of species in genus Pseudococcus
           coverage_percent:
           - 11%
-          species_order:
-          - - Pseudococcus aberrans
-            - Pseudococcus acaena
-            - Pseudococcus acirculus
-            - Pseudococcus africanus
-            - Pseudococcus agavis
-            - Pseudococcus agropyri
-            - Pseudococcus anestios
-            - Pseudococcus aneurae
-            - Pseudococcus angkorensis
-            - Pseudococcus antricolens
-            - Pseudococcus apomicrocirculus
-            - Pseudococcus araucariarum
-            - Pseudococcus aridorum
-            - Pseudococcus atalestus
-            - Pseudococcus bahiensis
-            - Pseudococcus bambusicola
-            - Pseudococcus bambusifolii
-            - Pseudococcus barleriae
-            - Pseudococcus beardsleyi
-            - Pseudococcus bermudensis
-            - Pseudococcus bingervillensis
-            - Pseudococcus brevicornis
-            - Pseudococcus bryberia
-            - Pseudococcus calchaquii
-            - Pseudococcus callitris
-            - Pseudococcus caricus
-            - Pseudococcus carrietoniensis
-            - Pseudococcus carthami
-            - Pseudococcus casuarinae
-            - Pseudococcus chaquensis
-            - Pseudococcus chenopodii
-            - Pseudococcus cimensis
-            - Pseudococcus colliculosus
-            - Pseudococcus colombiensis
-            - Pseudococcus cubaensis
-            - Pseudococcus cunninghamii
-            - Pseudococcus cuyoensis
-            - Pseudococcus darwiniensis
-            - Pseudococcus dasyliriae
-            - Pseudococcus daymananus
-            - Pseudococcus debilis
-            - Pseudococcus debregeasiae
-            - Pseudococcus defluiteri
-            - Pseudococcus dendrobiorum
-            - Pseudococcus dispar
-            - Pseudococcus diversus
-            - Pseudococcus dolichomelos
-            - Pseudococcus donrileyi
-            - Pseudococcus dorsospinosus
-            - Pseudococcus dumetum
-            - Pseudococcus dybasi
-            - Pseudococcus dysmicus
-            - Pseudococcus edgeworthiae
-            - Pseudococcus elscholtriae
-            - Pseudococcus epidendrus
-            - Pseudococcus eremophilae
-            - Pseudococcus eremosus
-            - Pseudococcus eriocerei
-            - Pseudococcus espeletiae
-            - Pseudococcus eucalypticus
-            - Pseudococcus farnesianae
-            - Pseudococcus floriger
-            - Pseudococcus formicarius
-            - Pseudococcus galapagoensis
-            - Pseudococcus gallicola
-            - Pseudococcus gilbertensis
-            - Pseudococcus goodeniae
-            - Pseudococcus gouxi
-            - Pseudococcus graminivorus
-            - Pseudococcus grayi
-            - Pseudococcus hypergaeus
-            - Pseudococcus importatus
-            - Pseudococcus insuetus
-            - Pseudococcus insularis
-            - Pseudococcus kawecki
-            - Pseudococcus kikuyuensis
-            - Pseudococcus kingii
-            - Pseudococcus kosztarabi
-            - Pseudococcus kozari
-            - Pseudococcus kraussi
-            - Pseudococcus kusaiensis
-            - Pseudococcus lanatii
-            - Pseudococcus landoi
-            - Pseudococcus lepelleyi
-            - Pseudococcus linearis
-            - Pseudococcus longipes
-            - Pseudococcus longisetosus
-            - Pseudococcus longispimus
-            - Pseudococcus luciae
-            - Pseudococcus lycopodii
-            - Pseudococcus macrocirculus
-            - Pseudococcus macswaini
-            - Pseudococcus mandio
-            - Pseudococcus markharveyi
-            - Pseudococcus marshallensis
-            - Pseudococcus masakensis
-            - Pseudococcus mascarensis
-            - Pseudococcus megasetosus
-            - Pseudococcus mendiculus
-            - Pseudococcus microadonidum
-            - Pseudococcus microcirculus
-            - Pseudococcus microosteoli
-            - Pseudococcus mintaroicus
-            - Pseudococcus moldavicus
-            - Pseudococcus montanus
-            - Pseudococcus monticola
-            - Pseudococcus moribensis
-            - Pseudococcus multiductus
-            - Pseudococcus multiporus
-            - Pseudococcus nakaharai
-            - Pseudococcus neomaritimus
-            - Pseudococcus neomicrocirculus
-            - Pseudococcus neuquenensis
-            - Pseudococcus nitidus
-            - Pseudococcus notabilis
-            - Pseudococcus nudus
-            - Pseudococcus occultus
-            - Pseudococcus ogasawarensis
-            - Pseudococcus onustus
-            - Pseudococcus pabulum
-            - Pseudococcus pahanensis
-            - Pseudococcus panamaensis
-            - Pseudococcus peregrinabundus
-            - Pseudococcus perforatus
-            - Pseudococcus pertusus
-            - Pseudococcus pipturicolus
-            - Pseudococcus pithecellobii
-            - Pseudococcus pittospori
-            - Pseudococcus portiludovici
-            - Pseudococcus prunicolus
-            - Pseudococcus pseudobscurus
-            - Pseudococcus pseudocitriculus
-            - Pseudococcus pseudofilamentosus
-            - Pseudococcus pseudoperrisii
-            - Pseudococcus puertoricensis
-            - Pseudococcus queenslandicus
-            - Pseudococcus quinyambiensis
-            - Pseudococcus rosangelae
-            - Pseudococcus salazari
-            - Pseudococcus savescui
-            - Pseudococcus scatoterrae
-            - Pseudococcus schusteri
-            - Pseudococcus scrobicularum
-            - Pseudococcus similans
-            - Pseudococcus simplex
-            - Pseudococcus solani
-            - Pseudococcus solenedyos
-            - Pseudococcus solomonensis
-            - Pseudococcus sorghiellus
-            - Pseudococcus spanocera
-            - Pseudococcus sparsus
-            - Pseudococcus spathoglottidis
-            - Pseudococcus swezeyi
-            - Pseudococcus symoni
-            - Pseudococcus syringae
-            - Pseudococcus syzygii
-            - Pseudococcus theobromae
-            - Pseudococcus tirolensis
-            - Pseudococcus transylvanicus
-            - Pseudococcus trukensis
-            - Pseudococcus tympanistus
-            - Pseudococcus wachendorfiae
-            - Pseudococcus xanthorrhoeae
-            - Pseudococcus yapensis
-            - Pseudococcus zahradniki
-            - Pseudococcus zamiae
-            - Pseudococcus zelandicus
-            - Pseudococcus annonae
-            - Pseudococcus orchidicola
-            - Pseudococcus saccharicola
-            - Pseudococcus concavocerarii
-            - Pseudococcus cribata
-            - Pseudococcus hirsutus
-            - Pseudococcus occiduus
-            - Pseudococcus maritimus
-            - Pseudococcus meridionalis
-            - Pseudococcus sociabilis
-            - Pseudococcus odermatti
-            - Pseudococcus variabilis
-            - Pseudococcus elisae
-            - Pseudococcus calceolariae
-            - Pseudococcus baliteus
-            - Pseudococcus cryptus
-            - Pseudococcus jackbeardsleyi
-            - Pseudococcus longispinus
-            - Pseudococcus viburni
-            - Pseudococcus comstocki
-          counts:
-          - - - Pseudococcus aberrans
-              - 0
-            - - Pseudococcus acaena
-              - 0
-            - - Pseudococcus acirculus
-              - 0
-            - - Pseudococcus africanus
-              - 0
-            - - Pseudococcus agavis
-              - 0
-            - - Pseudococcus agropyri
-              - 0
-            - - Pseudococcus anestios
-              - 0
-            - - Pseudococcus aneurae
-              - 0
-            - - Pseudococcus angkorensis
-              - 0
-            - - Pseudococcus antricolens
-              - 0
-            - - Pseudococcus apomicrocirculus
-              - 0
-            - - Pseudococcus araucariarum
-              - 0
-            - - Pseudococcus aridorum
-              - 0
-            - - Pseudococcus atalestus
-              - 0
-            - - Pseudococcus bahiensis
-              - 0
-            - - Pseudococcus bambusicola
-              - 0
-            - - Pseudococcus bambusifolii
-              - 0
-            - - Pseudococcus barleriae
-              - 0
-            - - Pseudococcus beardsleyi
-              - 0
-            - - Pseudococcus bermudensis
-              - 0
-            - - Pseudococcus bingervillensis
-              - 0
-            - - Pseudococcus brevicornis
-              - 0
-            - - Pseudococcus bryberia
-              - 0
-            - - Pseudococcus calchaquii
-              - 0
-            - - Pseudococcus callitris
-              - 0
-            - - Pseudococcus caricus
-              - 0
-            - - Pseudococcus carrietoniensis
-              - 0
-            - - Pseudococcus carthami
-              - 0
-            - - Pseudococcus casuarinae
-              - 0
-            - - Pseudococcus chaquensis
-              - 0
-            - - Pseudococcus chenopodii
-              - 0
-            - - Pseudococcus cimensis
-              - 0
-            - - Pseudococcus colliculosus
-              - 0
-            - - Pseudococcus colombiensis
-              - 0
-            - - Pseudococcus cubaensis
-              - 0
-            - - Pseudococcus cunninghamii
-              - 0
-            - - Pseudococcus cuyoensis
-              - 0
-            - - Pseudococcus darwiniensis
-              - 0
-            - - Pseudococcus dasyliriae
-              - 0
-            - - Pseudococcus daymananus
-              - 0
-            - - Pseudococcus debilis
-              - 0
-            - - Pseudococcus debregeasiae
-              - 0
-            - - Pseudococcus defluiteri
-              - 0
-            - - Pseudococcus dendrobiorum
-              - 0
-            - - Pseudococcus dispar
-              - 0
-            - - Pseudococcus diversus
-              - 0
-            - - Pseudococcus dolichomelos
-              - 0
-            - - Pseudococcus donrileyi
-              - 0
-            - - Pseudococcus dorsospinosus
-              - 0
-            - - Pseudococcus dumetum
-              - 0
-            - - Pseudococcus dybasi
-              - 0
-            - - Pseudococcus dysmicus
-              - 0
-            - - Pseudococcus edgeworthiae
-              - 0
-            - - Pseudococcus elscholtriae
-              - 0
-            - - Pseudococcus epidendrus
-              - 0
-            - - Pseudococcus eremophilae
-              - 0
-            - - Pseudococcus eremosus
-              - 0
-            - - Pseudococcus eriocerei
-              - 0
-            - - Pseudococcus espeletiae
-              - 0
-            - - Pseudococcus eucalypticus
-              - 0
-            - - Pseudococcus farnesianae
-              - 0
-            - - Pseudococcus floriger
-              - 0
-            - - Pseudococcus formicarius
-              - 0
-            - - Pseudococcus galapagoensis
-              - 0
-            - - Pseudococcus gallicola
-              - 0
-            - - Pseudococcus gilbertensis
-              - 0
-            - - Pseudococcus goodeniae
-              - 0
-            - - Pseudococcus gouxi
-              - 0
-            - - Pseudococcus graminivorus
-              - 0
-            - - Pseudococcus grayi
-              - 0
-            - - Pseudococcus hypergaeus
-              - 0
-            - - Pseudococcus importatus
-              - 0
-            - - Pseudococcus insuetus
-              - 0
-            - - Pseudococcus insularis
-              - 0
-            - - Pseudococcus kawecki
-              - 0
-            - - Pseudococcus kikuyuensis
-              - 0
-            - - Pseudococcus kingii
-              - 0
-            - - Pseudococcus kosztarabi
-              - 0
-            - - Pseudococcus kozari
-              - 0
-            - - Pseudococcus kraussi
-              - 0
-            - - Pseudococcus kusaiensis
-              - 0
-            - - Pseudococcus lanatii
-              - 0
-            - - Pseudococcus landoi
-              - 0
-            - - Pseudococcus lepelleyi
-              - 0
-            - - Pseudococcus linearis
-              - 0
-            - - Pseudococcus longipes
-              - 0
-            - - Pseudococcus longisetosus
-              - 0
-            - - Pseudococcus longispimus
-              - 0
-            - - Pseudococcus luciae
-              - 0
-            - - Pseudococcus lycopodii
-              - 0
-            - - Pseudococcus macrocirculus
-              - 0
-            - - Pseudococcus macswaini
-              - 0
-            - - Pseudococcus mandio
-              - 0
-            - - Pseudococcus markharveyi
-              - 0
-            - - Pseudococcus marshallensis
-              - 0
-            - - Pseudococcus masakensis
-              - 0
-            - - Pseudococcus mascarensis
-              - 0
-            - - Pseudococcus megasetosus
-              - 0
-            - - Pseudococcus mendiculus
-              - 0
-            - - Pseudococcus microadonidum
-              - 0
-            - - Pseudococcus microcirculus
-              - 0
-            - - Pseudococcus microosteoli
-              - 0
-            - - Pseudococcus mintaroicus
-              - 0
-            - - Pseudococcus moldavicus
-              - 0
-            - - Pseudococcus montanus
-              - 0
-            - - Pseudococcus monticola
-              - 0
-            - - Pseudococcus moribensis
-              - 0
-            - - Pseudococcus multiductus
-              - 0
-            - - Pseudococcus multiporus
-              - 0
-            - - Pseudococcus nakaharai
-              - 0
-            - - Pseudococcus neomaritimus
-              - 0
-            - - Pseudococcus neomicrocirculus
-              - 0
-            - - Pseudococcus neuquenensis
-              - 0
-            - - Pseudococcus nitidus
-              - 0
-            - - Pseudococcus notabilis
-              - 0
-            - - Pseudococcus nudus
-              - 0
-            - - Pseudococcus occultus
-              - 0
-            - - Pseudococcus ogasawarensis
-              - 0
-            - - Pseudococcus onustus
-              - 0
-            - - Pseudococcus pabulum
-              - 0
-            - - Pseudococcus pahanensis
-              - 0
-            - - Pseudococcus panamaensis
-              - 0
-            - - Pseudococcus peregrinabundus
-              - 0
-            - - Pseudococcus perforatus
-              - 0
-            - - Pseudococcus pertusus
-              - 0
-            - - Pseudococcus pipturicolus
-              - 0
-            - - Pseudococcus pithecellobii
-              - 0
-            - - Pseudococcus pittospori
-              - 0
-            - - Pseudococcus portiludovici
-              - 0
-            - - Pseudococcus prunicolus
-              - 0
-            - - Pseudococcus pseudobscurus
-              - 0
-            - - Pseudococcus pseudocitriculus
-              - 0
-            - - Pseudococcus pseudofilamentosus
-              - 0
-            - - Pseudococcus pseudoperrisii
-              - 0
-            - - Pseudococcus puertoricensis
-              - 0
-            - - Pseudococcus queenslandicus
-              - 0
-            - - Pseudococcus quinyambiensis
-              - 0
-            - - Pseudococcus rosangelae
-              - 0
-            - - Pseudococcus salazari
-              - 0
-            - - Pseudococcus savescui
-              - 0
-            - - Pseudococcus scatoterrae
-              - 0
-            - - Pseudococcus schusteri
-              - 0
-            - - Pseudococcus scrobicularum
-              - 0
-            - - Pseudococcus similans
-              - 0
-            - - Pseudococcus simplex
-              - 0
-            - - Pseudococcus solani
-              - 0
-            - - Pseudococcus solenedyos
-              - 0
-            - - Pseudococcus solomonensis
-              - 0
-            - - Pseudococcus sorghiellus
-              - 0
-            - - Pseudococcus spanocera
-              - 0
-            - - Pseudococcus sparsus
-              - 0
-            - - Pseudococcus spathoglottidis
-              - 0
-            - - Pseudococcus swezeyi
-              - 0
-            - - Pseudococcus symoni
-              - 0
-            - - Pseudococcus syringae
-              - 0
-            - - Pseudococcus syzygii
-              - 0
-            - - Pseudococcus theobromae
-              - 0
-            - - Pseudococcus tirolensis
-              - 0
-            - - Pseudococcus transylvanicus
-              - 0
-            - - Pseudococcus trukensis
-              - 0
-            - - Pseudococcus tympanistus
-              - 0
-            - - Pseudococcus wachendorfiae
-              - 0
-            - - Pseudococcus xanthorrhoeae
-              - 0
-            - - Pseudococcus yapensis
-              - 0
-            - - Pseudococcus zahradniki
-              - 0
-            - - Pseudococcus zamiae
-              - 0
-            - - Pseudococcus zelandicus
-              - 0
-            - - Pseudococcus annonae
-              - 1
-            - - Pseudococcus orchidicola
-              - 1
-            - - Pseudococcus saccharicola
-              - 1
-            - - Pseudococcus concavocerarii
-              - 2
-            - - Pseudococcus cribata
-              - 2
-            - - Pseudococcus hirsutus
-              - 2
-            - - Pseudococcus occiduus
-              - 3
-            - - Pseudococcus maritimus
-              - 4
-            - - Pseudococcus meridionalis
-              - 5
-            - - Pseudococcus sociabilis
-              - 5
-            - - Pseudococcus odermatti
-              - 6
-            - - Pseudococcus variabilis
-              - 6
-            - - Pseudococcus elisae
-              - 8
-            - - Pseudococcus calceolariae
-              - 15
-            - - Pseudococcus baliteus
-              - 45
-            - - Pseudococcus cryptus
-              - 53
-            - - Pseudococcus jackbeardsleyi
-              - 60
-            - - Pseudococcus longispinus
-              - 63
-            - - Pseudococcus viburni
-              - 83
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -882,63 +309,239 @@ components:
           - Flag 5.3B
           numbers:
           - 3/27 (11%)
-          species:
-          - - - Pseudococcus anestios
-              - 0
-            - - Pseudococcus aneurae
-              - 0
-            - - Pseudococcus araucariarum
-              - 0
-            - - Pseudococcus atalestus
-              - 0
-            - - Pseudococcus callitris
-              - 0
-            - - Pseudococcus carrietoniensis
-              - 0
-            - - Pseudococcus casuarinae
-              - 0
-            - - Pseudococcus chenopodii
-              - 0
-            - - Pseudococcus cunninghamii
-              - 0
-            - - Pseudococcus darwiniensis
-              - 0
-            - - Pseudococcus dendrobiorum
-              - 0
-            - - Pseudococcus epidendrus
-              - 0
-            - - Pseudococcus eremophilae
-              - 0
-            - - Pseudococcus eucalypticus
-              - 0
-            - - Pseudococcus goodeniae
-              - 0
-            - - Pseudococcus hypergaeus
-              - 0
-            - - Pseudococcus markharveyi
-              - 0
-            - - Pseudococcus mintaroicus
-              - 0
-            - - Pseudococcus onustus
-              - 0
-            - - Pseudococcus queenslandicus
-              - 0
-            - - Pseudococcus quinyambiensis
-              - 0
-            - - Pseudococcus symoni
-              - 0
-            - - Pseudococcus xanthorrhoeae
-              - 0
-            - - Pseudococcus zamiae
-              - 0
-            - - Pseudococcus calceolariae
-              - 15
-            - - Pseudococcus longispinus
-              - 63
-            - - Pseudococcus viburni
-              - 83
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-pmi-550c46a9c2:
+        - Pseudococcus comstocki
+        - Pseudococcus viburni
+        - Pseudococcus longispinus
+        - Pseudococcus jackbeardsleyi
+        - Pseudococcus cryptus
+        - Pseudococcus baliteus
+        - Pseudococcus calceolariae
+        - Pseudococcus elisae
+        - Pseudococcus variabilis
+        - Pseudococcus odermatti
+        - Pseudococcus sociabilis
+        - Pseudococcus meridionalis
+        - Pseudococcus maritimus
+        - Pseudococcus occiduus
+        - Pseudococcus hirsutus
+        - Pseudococcus cribata
+        - Pseudococcus concavocerarii
+        - Pseudococcus saccharicola
+        - Pseudococcus orchidicola
+        - Pseudococcus annonae
+        - Pseudococcus zelandicus
+        - Pseudococcus zamiae
+        - Pseudococcus zahradniki
+        - Pseudococcus yapensis
+        - Pseudococcus xanthorrhoeae
+        - Pseudococcus wachendorfiae
+        - Pseudococcus tympanistus
+        - Pseudococcus trukensis
+        - Pseudococcus transylvanicus
+        - Pseudococcus tirolensis
+        - Pseudococcus theobromae
+        - Pseudococcus syzygii
+        - Pseudococcus syringae
+        - Pseudococcus symoni
+        - Pseudococcus swezeyi
+        - Pseudococcus spathoglottidis
+        - Pseudococcus sparsus
+        - Pseudococcus spanocera
+        - Pseudococcus sorghiellus
+        - Pseudococcus solomonensis
+        - Pseudococcus solenedyos
+        - Pseudococcus solani
+        - Pseudococcus simplex
+        - Pseudococcus similans
+        - Pseudococcus scrobicularum
+        - Pseudococcus schusteri
+        - Pseudococcus scatoterrae
+        - Pseudococcus savescui
+        - Pseudococcus salazari
+        - Pseudococcus rosangelae
+        - Pseudococcus quinyambiensis
+        - Pseudococcus queenslandicus
+        - Pseudococcus puertoricensis
+        - Pseudococcus pseudoperrisii
+        - Pseudococcus pseudofilamentosus
+        - Pseudococcus pseudocitriculus
+        - Pseudococcus pseudobscurus
+        - Pseudococcus prunicolus
+        - Pseudococcus portiludovici
+        - Pseudococcus pittospori
+        - Pseudococcus pithecellobii
+        - Pseudococcus pipturicolus
+        - Pseudococcus pertusus
+        - Pseudococcus perforatus
+        - Pseudococcus peregrinabundus
+        - Pseudococcus panamaensis
+        - Pseudococcus pahanensis
+        - Pseudococcus pabulum
+        - Pseudococcus onustus
+        - Pseudococcus ogasawarensis
+        - Pseudococcus occultus
+        - Pseudococcus nudus
+        - Pseudococcus notabilis
+        - Pseudococcus nitidus
+        - Pseudococcus neuquenensis
+        - Pseudococcus neomicrocirculus
+        - Pseudococcus neomaritimus
+        - Pseudococcus nakaharai
+        - Pseudococcus multiporus
+        - Pseudococcus multiductus
+        - Pseudococcus moribensis
+        - Pseudococcus monticola
+        - Pseudococcus montanus
+        - Pseudococcus moldavicus
+        - Pseudococcus mintaroicus
+        - Pseudococcus microosteoli
+        - Pseudococcus microcirculus
+        - Pseudococcus microadonidum
+        - Pseudococcus mendiculus
+        - Pseudococcus megasetosus
+        - Pseudococcus mascarensis
+        - Pseudococcus masakensis
+        - Pseudococcus marshallensis
+        - Pseudococcus markharveyi
+        - Pseudococcus mandio
+        - Pseudococcus macswaini
+        - Pseudococcus macrocirculus
+        - Pseudococcus lycopodii
+        - Pseudococcus luciae
+        - Pseudococcus longispimus
+        - Pseudococcus longisetosus
+        - Pseudococcus longipes
+        - Pseudococcus linearis
+        - Pseudococcus lepelleyi
+        - Pseudococcus landoi
+        - Pseudococcus lanatii
+        - Pseudococcus kusaiensis
+        - Pseudococcus kraussi
+        - Pseudococcus kozari
+        - Pseudococcus kosztarabi
+        - Pseudococcus kingii
+        - Pseudococcus kikuyuensis
+        - Pseudococcus kawecki
+        - Pseudococcus insularis
+        - Pseudococcus insuetus
+        - Pseudococcus importatus
+        - Pseudococcus hypergaeus
+        - Pseudococcus grayi
+        - Pseudococcus graminivorus
+        - Pseudococcus gouxi
+        - Pseudococcus goodeniae
+        - Pseudococcus gilbertensis
+        - Pseudococcus gallicola
+        - Pseudococcus galapagoensis
+        - Pseudococcus formicarius
+        - Pseudococcus floriger
+        - Pseudococcus farnesianae
+        - Pseudococcus eucalypticus
+        - Pseudococcus espeletiae
+        - Pseudococcus eriocerei
+        - Pseudococcus eremosus
+        - Pseudococcus eremophilae
+        - Pseudococcus epidendrus
+        - Pseudococcus elscholtriae
+        - Pseudococcus edgeworthiae
+        - Pseudococcus dysmicus
+        - Pseudococcus dybasi
+        - Pseudococcus dumetum
+        - Pseudococcus dorsospinosus
+        - Pseudococcus donrileyi
+        - Pseudococcus dolichomelos
+        - Pseudococcus diversus
+        - Pseudococcus dispar
+        - Pseudococcus dendrobiorum
+        - Pseudococcus defluiteri
+        - Pseudococcus debregeasiae
+        - Pseudococcus debilis
+        - Pseudococcus daymananus
+        - Pseudococcus dasyliriae
+        - Pseudococcus darwiniensis
+        - Pseudococcus cuyoensis
+        - Pseudococcus cunninghamii
+        - Pseudococcus cubaensis
+        - Pseudococcus colombiensis
+        - Pseudococcus colliculosus
+        - Pseudococcus cimensis
+        - Pseudococcus chenopodii
+        - Pseudococcus chaquensis
+        - Pseudococcus casuarinae
+        - Pseudococcus carthami
+        - Pseudococcus carrietoniensis
+        - Pseudococcus caricus
+        - Pseudococcus callitris
+        - Pseudococcus calchaquii
+        - Pseudococcus bryberia
+        - Pseudococcus brevicornis
+        - Pseudococcus bingervillensis
+        - Pseudococcus bermudensis
+        - Pseudococcus beardsleyi
+        - Pseudococcus barleriae
+        - Pseudococcus bambusifolii
+        - Pseudococcus bambusicola
+        - Pseudococcus bahiensis
+        - Pseudococcus atalestus
+        - Pseudococcus aridorum
+        - Pseudococcus araucariarum
+        - Pseudococcus apomicrocirculus
+        - Pseudococcus antricolens
+        - Pseudococcus angkorensis
+        - Pseudococcus aneurae
+        - Pseudococcus anestios
+        - Pseudococcus agropyri
+        - Pseudococcus agavis
+        - Pseudococcus africanus
+        - Pseudococcus acirculus
+        - Pseudococcus acaena
+        - Pseudococcus aberrans
+        country/dbcov-plot-relatedCountry-pmi-550c46a9c2:
+        - Pseudococcus viburni
+        - Pseudococcus longispinus
+        - Pseudococcus calceolariae
+        - Pseudococcus zamiae
+        - Pseudococcus xanthorrhoeae
+        - Pseudococcus symoni
+        - Pseudococcus quinyambiensis
+        - Pseudococcus queenslandicus
+        - Pseudococcus onustus
+        - Pseudococcus mintaroicus
+        - Pseudococcus markharveyi
+        - Pseudococcus hypergaeus
+        - Pseudococcus goodeniae
+        - Pseudococcus eucalypticus
+        - Pseudococcus eremophilae
+        - Pseudococcus epidendrus
+        - Pseudococcus dendrobiorum
+        - Pseudococcus darwiniensis
+        - Pseudococcus cunninghamii
+        - Pseudococcus chenopodii
+        - Pseudococcus casuarinae
+        - Pseudococcus carrietoniensis
+        - Pseudococcus callitris
+        - Pseudococcus atalestus
+        - Pseudococcus araucariarum
+        - Pseudococcus aneurae
+        - Pseudococcus anestios
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-pmi-550c46a9c2:
+          Pseudococcus comstocki: 86
+          Pseudococcus markharveyi: 0
+          Pseudococcus aberrans: 0
+        country/dbcov-plot-relatedCountry-pmi-550c46a9c2:
+          Pseudococcus viburni: 83
+          Pseudococcus eucalypticus: 0
+          Pseudococcus anestios: 0
   toi:
   - assertions:
     - id: title
@@ -968,18 +571,6 @@ components:
       flex: 0.1
       value:
       - '191'
-    - id: min_bar_count
-      type: min
-      value: '187'
-    - id: first_bar_species
-      type: list
-      value:
-      - Pseudococcus comstocki
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '86'
     - id: country_message
       type: list
       value:
@@ -1003,567 +594,6 @@ components:
           heading: Database coverage of species in genus Pseudococcus
           coverage_percent:
           - 11%
-          species_order:
-          - - Pseudococcus aberrans
-            - Pseudococcus acaena
-            - Pseudococcus acirculus
-            - Pseudococcus africanus
-            - Pseudococcus agavis
-            - Pseudococcus agropyri
-            - Pseudococcus anestios
-            - Pseudococcus aneurae
-            - Pseudococcus angkorensis
-            - Pseudococcus antricolens
-            - Pseudococcus apomicrocirculus
-            - Pseudococcus araucariarum
-            - Pseudococcus aridorum
-            - Pseudococcus atalestus
-            - Pseudococcus bahiensis
-            - Pseudococcus bambusicola
-            - Pseudococcus bambusifolii
-            - Pseudococcus barleriae
-            - Pseudococcus beardsleyi
-            - Pseudococcus bermudensis
-            - Pseudococcus bingervillensis
-            - Pseudococcus brevicornis
-            - Pseudococcus bryberia
-            - Pseudococcus calchaquii
-            - Pseudococcus callitris
-            - Pseudococcus caricus
-            - Pseudococcus carrietoniensis
-            - Pseudococcus carthami
-            - Pseudococcus casuarinae
-            - Pseudococcus chaquensis
-            - Pseudococcus chenopodii
-            - Pseudococcus cimensis
-            - Pseudococcus colliculosus
-            - Pseudococcus colombiensis
-            - Pseudococcus cubaensis
-            - Pseudococcus cunninghamii
-            - Pseudococcus cuyoensis
-            - Pseudococcus darwiniensis
-            - Pseudococcus dasyliriae
-            - Pseudococcus daymananus
-            - Pseudococcus debilis
-            - Pseudococcus debregeasiae
-            - Pseudococcus defluiteri
-            - Pseudococcus dendrobiorum
-            - Pseudococcus dispar
-            - Pseudococcus diversus
-            - Pseudococcus dolichomelos
-            - Pseudococcus donrileyi
-            - Pseudococcus dorsospinosus
-            - Pseudococcus dumetum
-            - Pseudococcus dybasi
-            - Pseudococcus dysmicus
-            - Pseudococcus edgeworthiae
-            - Pseudococcus elscholtriae
-            - Pseudococcus epidendrus
-            - Pseudococcus eremophilae
-            - Pseudococcus eremosus
-            - Pseudococcus eriocerei
-            - Pseudococcus espeletiae
-            - Pseudococcus eucalypticus
-            - Pseudococcus farnesianae
-            - Pseudococcus floriger
-            - Pseudococcus formicarius
-            - Pseudococcus galapagoensis
-            - Pseudococcus gallicola
-            - Pseudococcus gilbertensis
-            - Pseudococcus goodeniae
-            - Pseudococcus gouxi
-            - Pseudococcus graminivorus
-            - Pseudococcus grayi
-            - Pseudococcus hypergaeus
-            - Pseudococcus importatus
-            - Pseudococcus insuetus
-            - Pseudococcus insularis
-            - Pseudococcus kawecki
-            - Pseudococcus kikuyuensis
-            - Pseudococcus kingii
-            - Pseudococcus kosztarabi
-            - Pseudococcus kozari
-            - Pseudococcus kraussi
-            - Pseudococcus kusaiensis
-            - Pseudococcus lanatii
-            - Pseudococcus landoi
-            - Pseudococcus lepelleyi
-            - Pseudococcus linearis
-            - Pseudococcus longipes
-            - Pseudococcus longisetosus
-            - Pseudococcus longispimus
-            - Pseudococcus luciae
-            - Pseudococcus lycopodii
-            - Pseudococcus macrocirculus
-            - Pseudococcus macswaini
-            - Pseudococcus mandio
-            - Pseudococcus markharveyi
-            - Pseudococcus marshallensis
-            - Pseudococcus masakensis
-            - Pseudococcus mascarensis
-            - Pseudococcus megasetosus
-            - Pseudococcus mendiculus
-            - Pseudococcus microadonidum
-            - Pseudococcus microcirculus
-            - Pseudococcus microosteoli
-            - Pseudococcus mintaroicus
-            - Pseudococcus moldavicus
-            - Pseudococcus montanus
-            - Pseudococcus monticola
-            - Pseudococcus moribensis
-            - Pseudococcus multiductus
-            - Pseudococcus multiporus
-            - Pseudococcus nakaharai
-            - Pseudococcus neomaritimus
-            - Pseudococcus neomicrocirculus
-            - Pseudococcus neuquenensis
-            - Pseudococcus nitidus
-            - Pseudococcus notabilis
-            - Pseudococcus nudus
-            - Pseudococcus occultus
-            - Pseudococcus ogasawarensis
-            - Pseudococcus onustus
-            - Pseudococcus pabulum
-            - Pseudococcus pahanensis
-            - Pseudococcus panamaensis
-            - Pseudococcus peregrinabundus
-            - Pseudococcus perforatus
-            - Pseudococcus pertusus
-            - Pseudococcus pipturicolus
-            - Pseudococcus pithecellobii
-            - Pseudococcus pittospori
-            - Pseudococcus portiludovici
-            - Pseudococcus prunicolus
-            - Pseudococcus pseudobscurus
-            - Pseudococcus pseudocitriculus
-            - Pseudococcus pseudofilamentosus
-            - Pseudococcus pseudoperrisii
-            - Pseudococcus puertoricensis
-            - Pseudococcus queenslandicus
-            - Pseudococcus quinyambiensis
-            - Pseudococcus rosangelae
-            - Pseudococcus salazari
-            - Pseudococcus savescui
-            - Pseudococcus scatoterrae
-            - Pseudococcus schusteri
-            - Pseudococcus scrobicularum
-            - Pseudococcus similans
-            - Pseudococcus simplex
-            - Pseudococcus solani
-            - Pseudococcus solenedyos
-            - Pseudococcus solomonensis
-            - Pseudococcus sorghiellus
-            - Pseudococcus spanocera
-            - Pseudococcus sparsus
-            - Pseudococcus spathoglottidis
-            - Pseudococcus swezeyi
-            - Pseudococcus symoni
-            - Pseudococcus syringae
-            - Pseudococcus syzygii
-            - Pseudococcus theobromae
-            - Pseudococcus tirolensis
-            - Pseudococcus transylvanicus
-            - Pseudococcus trukensis
-            - Pseudococcus tympanistus
-            - Pseudococcus wachendorfiae
-            - Pseudococcus xanthorrhoeae
-            - Pseudococcus yapensis
-            - Pseudococcus zahradniki
-            - Pseudococcus zamiae
-            - Pseudococcus zelandicus
-            - Pseudococcus annonae
-            - Pseudococcus orchidicola
-            - Pseudococcus saccharicola
-            - Pseudococcus concavocerarii
-            - Pseudococcus cribata
-            - Pseudococcus hirsutus
-            - Pseudococcus occiduus
-            - Pseudococcus maritimus
-            - Pseudococcus meridionalis
-            - Pseudococcus sociabilis
-            - Pseudococcus odermatti
-            - Pseudococcus variabilis
-            - Pseudococcus elisae
-            - Pseudococcus calceolariae
-            - Pseudococcus baliteus
-            - Pseudococcus cryptus
-            - Pseudococcus jackbeardsleyi
-            - Pseudococcus longispinus
-            - Pseudococcus viburni
-            - Pseudococcus comstocki
-          counts:
-          - - - Pseudococcus aberrans
-              - 0
-            - - Pseudococcus acaena
-              - 0
-            - - Pseudococcus acirculus
-              - 0
-            - - Pseudococcus africanus
-              - 0
-            - - Pseudococcus agavis
-              - 0
-            - - Pseudococcus agropyri
-              - 0
-            - - Pseudococcus anestios
-              - 0
-            - - Pseudococcus aneurae
-              - 0
-            - - Pseudococcus angkorensis
-              - 0
-            - - Pseudococcus antricolens
-              - 0
-            - - Pseudococcus apomicrocirculus
-              - 0
-            - - Pseudococcus araucariarum
-              - 0
-            - - Pseudococcus aridorum
-              - 0
-            - - Pseudococcus atalestus
-              - 0
-            - - Pseudococcus bahiensis
-              - 0
-            - - Pseudococcus bambusicola
-              - 0
-            - - Pseudococcus bambusifolii
-              - 0
-            - - Pseudococcus barleriae
-              - 0
-            - - Pseudococcus beardsleyi
-              - 0
-            - - Pseudococcus bermudensis
-              - 0
-            - - Pseudococcus bingervillensis
-              - 0
-            - - Pseudococcus brevicornis
-              - 0
-            - - Pseudococcus bryberia
-              - 0
-            - - Pseudococcus calchaquii
-              - 0
-            - - Pseudococcus callitris
-              - 0
-            - - Pseudococcus caricus
-              - 0
-            - - Pseudococcus carrietoniensis
-              - 0
-            - - Pseudococcus carthami
-              - 0
-            - - Pseudococcus casuarinae
-              - 0
-            - - Pseudococcus chaquensis
-              - 0
-            - - Pseudococcus chenopodii
-              - 0
-            - - Pseudococcus cimensis
-              - 0
-            - - Pseudococcus colliculosus
-              - 0
-            - - Pseudococcus colombiensis
-              - 0
-            - - Pseudococcus cubaensis
-              - 0
-            - - Pseudococcus cunninghamii
-              - 0
-            - - Pseudococcus cuyoensis
-              - 0
-            - - Pseudococcus darwiniensis
-              - 0
-            - - Pseudococcus dasyliriae
-              - 0
-            - - Pseudococcus daymananus
-              - 0
-            - - Pseudococcus debilis
-              - 0
-            - - Pseudococcus debregeasiae
-              - 0
-            - - Pseudococcus defluiteri
-              - 0
-            - - Pseudococcus dendrobiorum
-              - 0
-            - - Pseudococcus dispar
-              - 0
-            - - Pseudococcus diversus
-              - 0
-            - - Pseudococcus dolichomelos
-              - 0
-            - - Pseudococcus donrileyi
-              - 0
-            - - Pseudococcus dorsospinosus
-              - 0
-            - - Pseudococcus dumetum
-              - 0
-            - - Pseudococcus dybasi
-              - 0
-            - - Pseudococcus dysmicus
-              - 0
-            - - Pseudococcus edgeworthiae
-              - 0
-            - - Pseudococcus elscholtriae
-              - 0
-            - - Pseudococcus epidendrus
-              - 0
-            - - Pseudococcus eremophilae
-              - 0
-            - - Pseudococcus eremosus
-              - 0
-            - - Pseudococcus eriocerei
-              - 0
-            - - Pseudococcus espeletiae
-              - 0
-            - - Pseudococcus eucalypticus
-              - 0
-            - - Pseudococcus farnesianae
-              - 0
-            - - Pseudococcus floriger
-              - 0
-            - - Pseudococcus formicarius
-              - 0
-            - - Pseudococcus galapagoensis
-              - 0
-            - - Pseudococcus gallicola
-              - 0
-            - - Pseudococcus gilbertensis
-              - 0
-            - - Pseudococcus goodeniae
-              - 0
-            - - Pseudococcus gouxi
-              - 0
-            - - Pseudococcus graminivorus
-              - 0
-            - - Pseudococcus grayi
-              - 0
-            - - Pseudococcus hypergaeus
-              - 0
-            - - Pseudococcus importatus
-              - 0
-            - - Pseudococcus insuetus
-              - 0
-            - - Pseudococcus insularis
-              - 0
-            - - Pseudococcus kawecki
-              - 0
-            - - Pseudococcus kikuyuensis
-              - 0
-            - - Pseudococcus kingii
-              - 0
-            - - Pseudococcus kosztarabi
-              - 0
-            - - Pseudococcus kozari
-              - 0
-            - - Pseudococcus kraussi
-              - 0
-            - - Pseudococcus kusaiensis
-              - 0
-            - - Pseudococcus lanatii
-              - 0
-            - - Pseudococcus landoi
-              - 0
-            - - Pseudococcus lepelleyi
-              - 0
-            - - Pseudococcus linearis
-              - 0
-            - - Pseudococcus longipes
-              - 0
-            - - Pseudococcus longisetosus
-              - 0
-            - - Pseudococcus longispimus
-              - 0
-            - - Pseudococcus luciae
-              - 0
-            - - Pseudococcus lycopodii
-              - 0
-            - - Pseudococcus macrocirculus
-              - 0
-            - - Pseudococcus macswaini
-              - 0
-            - - Pseudococcus mandio
-              - 0
-            - - Pseudococcus markharveyi
-              - 0
-            - - Pseudococcus marshallensis
-              - 0
-            - - Pseudococcus masakensis
-              - 0
-            - - Pseudococcus mascarensis
-              - 0
-            - - Pseudococcus megasetosus
-              - 0
-            - - Pseudococcus mendiculus
-              - 0
-            - - Pseudococcus microadonidum
-              - 0
-            - - Pseudococcus microcirculus
-              - 0
-            - - Pseudococcus microosteoli
-              - 0
-            - - Pseudococcus mintaroicus
-              - 0
-            - - Pseudococcus moldavicus
-              - 0
-            - - Pseudococcus montanus
-              - 0
-            - - Pseudococcus monticola
-              - 0
-            - - Pseudococcus moribensis
-              - 0
-            - - Pseudococcus multiductus
-              - 0
-            - - Pseudococcus multiporus
-              - 0
-            - - Pseudococcus nakaharai
-              - 0
-            - - Pseudococcus neomaritimus
-              - 0
-            - - Pseudococcus neomicrocirculus
-              - 0
-            - - Pseudococcus neuquenensis
-              - 0
-            - - Pseudococcus nitidus
-              - 0
-            - - Pseudococcus notabilis
-              - 0
-            - - Pseudococcus nudus
-              - 0
-            - - Pseudococcus occultus
-              - 0
-            - - Pseudococcus ogasawarensis
-              - 0
-            - - Pseudococcus onustus
-              - 0
-            - - Pseudococcus pabulum
-              - 0
-            - - Pseudococcus pahanensis
-              - 0
-            - - Pseudococcus panamaensis
-              - 0
-            - - Pseudococcus peregrinabundus
-              - 0
-            - - Pseudococcus perforatus
-              - 0
-            - - Pseudococcus pertusus
-              - 0
-            - - Pseudococcus pipturicolus
-              - 0
-            - - Pseudococcus pithecellobii
-              - 0
-            - - Pseudococcus pittospori
-              - 0
-            - - Pseudococcus portiludovici
-              - 0
-            - - Pseudococcus prunicolus
-              - 0
-            - - Pseudococcus pseudobscurus
-              - 0
-            - - Pseudococcus pseudocitriculus
-              - 0
-            - - Pseudococcus pseudofilamentosus
-              - 0
-            - - Pseudococcus pseudoperrisii
-              - 0
-            - - Pseudococcus puertoricensis
-              - 0
-            - - Pseudococcus queenslandicus
-              - 0
-            - - Pseudococcus quinyambiensis
-              - 0
-            - - Pseudococcus rosangelae
-              - 0
-            - - Pseudococcus salazari
-              - 0
-            - - Pseudococcus savescui
-              - 0
-            - - Pseudococcus scatoterrae
-              - 0
-            - - Pseudococcus schusteri
-              - 0
-            - - Pseudococcus scrobicularum
-              - 0
-            - - Pseudococcus similans
-              - 0
-            - - Pseudococcus simplex
-              - 0
-            - - Pseudococcus solani
-              - 0
-            - - Pseudococcus solenedyos
-              - 0
-            - - Pseudococcus solomonensis
-              - 0
-            - - Pseudococcus sorghiellus
-              - 0
-            - - Pseudococcus spanocera
-              - 0
-            - - Pseudococcus sparsus
-              - 0
-            - - Pseudococcus spathoglottidis
-              - 0
-            - - Pseudococcus swezeyi
-              - 0
-            - - Pseudococcus symoni
-              - 0
-            - - Pseudococcus syringae
-              - 0
-            - - Pseudococcus syzygii
-              - 0
-            - - Pseudococcus theobromae
-              - 0
-            - - Pseudococcus tirolensis
-              - 0
-            - - Pseudococcus transylvanicus
-              - 0
-            - - Pseudococcus trukensis
-              - 0
-            - - Pseudococcus tympanistus
-              - 0
-            - - Pseudococcus wachendorfiae
-              - 0
-            - - Pseudococcus xanthorrhoeae
-              - 0
-            - - Pseudococcus yapensis
-              - 0
-            - - Pseudococcus zahradniki
-              - 0
-            - - Pseudococcus zamiae
-              - 0
-            - - Pseudococcus zelandicus
-              - 0
-            - - Pseudococcus annonae
-              - 1
-            - - Pseudococcus orchidicola
-              - 1
-            - - Pseudococcus saccharicola
-              - 1
-            - - Pseudococcus concavocerarii
-              - 2
-            - - Pseudococcus cribata
-              - 2
-            - - Pseudococcus hirsutus
-              - 2
-            - - Pseudococcus occiduus
-              - 3
-            - - Pseudococcus maritimus
-              - 4
-            - - Pseudococcus meridionalis
-              - 5
-            - - Pseudococcus sociabilis
-              - 5
-            - - Pseudococcus odermatti
-              - 6
-            - - Pseudococcus variabilis
-              - 6
-            - - Pseudococcus elisae
-              - 8
-            - - Pseudococcus calceolariae
-              - 15
-            - - Pseudococcus baliteus
-              - 45
-            - - Pseudococcus cryptus
-              - 53
-            - - Pseudococcus jackbeardsleyi
-              - 60
-            - - Pseudococcus longispinus
-              - 63
-            - - Pseudococcus viburni
-              - 83
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -1573,63 +603,239 @@ components:
           - Flag 5.3B
           numbers:
           - 3/27 (11%)
-          species:
-          - - - Pseudococcus anestios
-              - 0
-            - - Pseudococcus aneurae
-              - 0
-            - - Pseudococcus araucariarum
-              - 0
-            - - Pseudococcus atalestus
-              - 0
-            - - Pseudococcus callitris
-              - 0
-            - - Pseudococcus carrietoniensis
-              - 0
-            - - Pseudococcus casuarinae
-              - 0
-            - - Pseudococcus chenopodii
-              - 0
-            - - Pseudococcus cunninghamii
-              - 0
-            - - Pseudococcus darwiniensis
-              - 0
-            - - Pseudococcus dendrobiorum
-              - 0
-            - - Pseudococcus epidendrus
-              - 0
-            - - Pseudococcus eremophilae
-              - 0
-            - - Pseudococcus eucalypticus
-              - 0
-            - - Pseudococcus goodeniae
-              - 0
-            - - Pseudococcus hypergaeus
-              - 0
-            - - Pseudococcus markharveyi
-              - 0
-            - - Pseudococcus mintaroicus
-              - 0
-            - - Pseudococcus onustus
-              - 0
-            - - Pseudococcus queenslandicus
-              - 0
-            - - Pseudococcus quinyambiensis
-              - 0
-            - - Pseudococcus symoni
-              - 0
-            - - Pseudococcus xanthorrhoeae
-              - 0
-            - - Pseudococcus zamiae
-              - 0
-            - - Pseudococcus calceolariae
-              - 15
-            - - Pseudococcus longispinus
-              - 63
-            - - Pseudococcus viburni
-              - 83
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-550c46a9c2:
+        - Pseudococcus comstocki
+        - Pseudococcus viburni
+        - Pseudococcus longispinus
+        - Pseudococcus jackbeardsleyi
+        - Pseudococcus cryptus
+        - Pseudococcus baliteus
+        - Pseudococcus calceolariae
+        - Pseudococcus elisae
+        - Pseudococcus variabilis
+        - Pseudococcus odermatti
+        - Pseudococcus sociabilis
+        - Pseudococcus meridionalis
+        - Pseudococcus maritimus
+        - Pseudococcus occiduus
+        - Pseudococcus hirsutus
+        - Pseudococcus cribata
+        - Pseudococcus concavocerarii
+        - Pseudococcus saccharicola
+        - Pseudococcus orchidicola
+        - Pseudococcus annonae
+        - Pseudococcus zelandicus
+        - Pseudococcus zamiae
+        - Pseudococcus zahradniki
+        - Pseudococcus yapensis
+        - Pseudococcus xanthorrhoeae
+        - Pseudococcus wachendorfiae
+        - Pseudococcus tympanistus
+        - Pseudococcus trukensis
+        - Pseudococcus transylvanicus
+        - Pseudococcus tirolensis
+        - Pseudococcus theobromae
+        - Pseudococcus syzygii
+        - Pseudococcus syringae
+        - Pseudococcus symoni
+        - Pseudococcus swezeyi
+        - Pseudococcus spathoglottidis
+        - Pseudococcus sparsus
+        - Pseudococcus spanocera
+        - Pseudococcus sorghiellus
+        - Pseudococcus solomonensis
+        - Pseudococcus solenedyos
+        - Pseudococcus solani
+        - Pseudococcus simplex
+        - Pseudococcus similans
+        - Pseudococcus scrobicularum
+        - Pseudococcus schusteri
+        - Pseudococcus scatoterrae
+        - Pseudococcus savescui
+        - Pseudococcus salazari
+        - Pseudococcus rosangelae
+        - Pseudococcus quinyambiensis
+        - Pseudococcus queenslandicus
+        - Pseudococcus puertoricensis
+        - Pseudococcus pseudoperrisii
+        - Pseudococcus pseudofilamentosus
+        - Pseudococcus pseudocitriculus
+        - Pseudococcus pseudobscurus
+        - Pseudococcus prunicolus
+        - Pseudococcus portiludovici
+        - Pseudococcus pittospori
+        - Pseudococcus pithecellobii
+        - Pseudococcus pipturicolus
+        - Pseudococcus pertusus
+        - Pseudococcus perforatus
+        - Pseudococcus peregrinabundus
+        - Pseudococcus panamaensis
+        - Pseudococcus pahanensis
+        - Pseudococcus pabulum
+        - Pseudococcus onustus
+        - Pseudococcus ogasawarensis
+        - Pseudococcus occultus
+        - Pseudococcus nudus
+        - Pseudococcus notabilis
+        - Pseudococcus nitidus
+        - Pseudococcus neuquenensis
+        - Pseudococcus neomicrocirculus
+        - Pseudococcus neomaritimus
+        - Pseudococcus nakaharai
+        - Pseudococcus multiporus
+        - Pseudococcus multiductus
+        - Pseudococcus moribensis
+        - Pseudococcus monticola
+        - Pseudococcus montanus
+        - Pseudococcus moldavicus
+        - Pseudococcus mintaroicus
+        - Pseudococcus microosteoli
+        - Pseudococcus microcirculus
+        - Pseudococcus microadonidum
+        - Pseudococcus mendiculus
+        - Pseudococcus megasetosus
+        - Pseudococcus mascarensis
+        - Pseudococcus masakensis
+        - Pseudococcus marshallensis
+        - Pseudococcus markharveyi
+        - Pseudococcus mandio
+        - Pseudococcus macswaini
+        - Pseudococcus macrocirculus
+        - Pseudococcus lycopodii
+        - Pseudococcus luciae
+        - Pseudococcus longispimus
+        - Pseudococcus longisetosus
+        - Pseudococcus longipes
+        - Pseudococcus linearis
+        - Pseudococcus lepelleyi
+        - Pseudococcus landoi
+        - Pseudococcus lanatii
+        - Pseudococcus kusaiensis
+        - Pseudococcus kraussi
+        - Pseudococcus kozari
+        - Pseudococcus kosztarabi
+        - Pseudococcus kingii
+        - Pseudococcus kikuyuensis
+        - Pseudococcus kawecki
+        - Pseudococcus insularis
+        - Pseudococcus insuetus
+        - Pseudococcus importatus
+        - Pseudococcus hypergaeus
+        - Pseudococcus grayi
+        - Pseudococcus graminivorus
+        - Pseudococcus gouxi
+        - Pseudococcus goodeniae
+        - Pseudococcus gilbertensis
+        - Pseudococcus gallicola
+        - Pseudococcus galapagoensis
+        - Pseudococcus formicarius
+        - Pseudococcus floriger
+        - Pseudococcus farnesianae
+        - Pseudococcus eucalypticus
+        - Pseudococcus espeletiae
+        - Pseudococcus eriocerei
+        - Pseudococcus eremosus
+        - Pseudococcus eremophilae
+        - Pseudococcus epidendrus
+        - Pseudococcus elscholtriae
+        - Pseudococcus edgeworthiae
+        - Pseudococcus dysmicus
+        - Pseudococcus dybasi
+        - Pseudococcus dumetum
+        - Pseudococcus dorsospinosus
+        - Pseudococcus donrileyi
+        - Pseudococcus dolichomelos
+        - Pseudococcus diversus
+        - Pseudococcus dispar
+        - Pseudococcus dendrobiorum
+        - Pseudococcus defluiteri
+        - Pseudococcus debregeasiae
+        - Pseudococcus debilis
+        - Pseudococcus daymananus
+        - Pseudococcus dasyliriae
+        - Pseudococcus darwiniensis
+        - Pseudococcus cuyoensis
+        - Pseudococcus cunninghamii
+        - Pseudococcus cubaensis
+        - Pseudococcus colombiensis
+        - Pseudococcus colliculosus
+        - Pseudococcus cimensis
+        - Pseudococcus chenopodii
+        - Pseudococcus chaquensis
+        - Pseudococcus casuarinae
+        - Pseudococcus carthami
+        - Pseudococcus carrietoniensis
+        - Pseudococcus caricus
+        - Pseudococcus callitris
+        - Pseudococcus calchaquii
+        - Pseudococcus bryberia
+        - Pseudococcus brevicornis
+        - Pseudococcus bingervillensis
+        - Pseudococcus bermudensis
+        - Pseudococcus beardsleyi
+        - Pseudococcus barleriae
+        - Pseudococcus bambusifolii
+        - Pseudococcus bambusicola
+        - Pseudococcus bahiensis
+        - Pseudococcus atalestus
+        - Pseudococcus aridorum
+        - Pseudococcus araucariarum
+        - Pseudococcus apomicrocirculus
+        - Pseudococcus antricolens
+        - Pseudococcus angkorensis
+        - Pseudococcus aneurae
+        - Pseudococcus anestios
+        - Pseudococcus agropyri
+        - Pseudococcus agavis
+        - Pseudococcus africanus
+        - Pseudococcus acirculus
+        - Pseudococcus acaena
+        - Pseudococcus aberrans
+        country/dbcov-plot-relatedCountry-toi-550c46a9c2:
+        - Pseudococcus viburni
+        - Pseudococcus longispinus
+        - Pseudococcus calceolariae
+        - Pseudococcus zamiae
+        - Pseudococcus xanthorrhoeae
+        - Pseudococcus symoni
+        - Pseudococcus quinyambiensis
+        - Pseudococcus queenslandicus
+        - Pseudococcus onustus
+        - Pseudococcus mintaroicus
+        - Pseudococcus markharveyi
+        - Pseudococcus hypergaeus
+        - Pseudococcus goodeniae
+        - Pseudococcus eucalypticus
+        - Pseudococcus eremophilae
+        - Pseudococcus epidendrus
+        - Pseudococcus dendrobiorum
+        - Pseudococcus darwiniensis
+        - Pseudococcus cunninghamii
+        - Pseudococcus chenopodii
+        - Pseudococcus casuarinae
+        - Pseudococcus carrietoniensis
+        - Pseudococcus callitris
+        - Pseudococcus atalestus
+        - Pseudococcus araucariarum
+        - Pseudococcus aneurae
+        - Pseudococcus anestios
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-550c46a9c2:
+          Pseudococcus comstocki: 86
+          Pseudococcus markharveyi: 0
+          Pseudococcus aberrans: 0
+        country/dbcov-plot-relatedCountry-toi-550c46a9c2:
+          Pseudococcus viburni: 83
+          Pseudococcus eucalypticus: 0
+          Pseudococcus anestios: 0
   candidate: []
   assertions:
   - id: targets
@@ -6896,6 +6102,68 @@ provenance:
     fields:
     - targets
     - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Pseudococcus
+      charts:
+      - chart: related/dbcov-plot-related-pmi-550c46a9c2
+        display_order: top to bottom
+        rows: 187
+        selected:
+        - position: 1
+          species: Pseudococcus comstocki
+          count: 86
+        - position: 94
+          species: Pseudococcus markharveyi
+          count: 0
+        - position: 187
+          species: Pseudococcus aberrans
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-pmi-550c46a9c2
+        display_order: top to bottom
+        rows: 27
+        selected:
+        - position: 1
+          species: Pseudococcus viburni
+          count: 83
+        - position: 14
+          species: Pseudococcus eucalypticus
+          count: 0
+        - position: 27
+          species: Pseudococcus anestios
+          count: 0
+    - role: toi
+      taxon: Pseudococcus
+      charts:
+      - chart: related/dbcov-plot-related-toi-550c46a9c2
+        display_order: top to bottom
+        rows: 187
+        selected:
+        - position: 1
+          species: Pseudococcus comstocki
+          count: 86
+        - position: 94
+          species: Pseudococcus markharveyi
+          count: 0
+        - position: 187
+          species: Pseudococcus aberrans
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-toi-550c46a9c2
+        display_order: top to bottom
+        rows: 27
+        selected:
+        - position: 1
+          species: Pseudococcus viburni
+          count: 83
+        - position: 14
+          species: Pseudococcus eucalypticus
+          count: 0
+        - position: 27
+          species: Pseudococcus anestios
+          count: 0
   publication_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MG220521_3_2026-11-23_04_32_25.html
     sha256: 39e39addc250fab58c3b00cf995296d1bd7185467d6391926c9ce84bf5246dcf

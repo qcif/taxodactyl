@@ -217,18 +217,6 @@ components:
       flex: 0.1
       value:
       - '182'
-    - id: min_bar_count
-      type: min
-      value: '124'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bruchophagus roddi
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '18'
     - id: country_message
       type: list
       value:
@@ -253,378 +241,6 @@ components:
           heading: Database coverage of species in genus Bruchophagus
           coverage_percent:
           - 12%
-          species_order:
-          - - Bruchophagus abnormis
-            - Bruchophagus acaciae
-            - Bruchophagus albivena
-            - Bruchophagus annamalaicus
-            - Bruchophagus apoorvus
-            - Bruchophagus astragali
-            - Bruchophagus ater
-            - Bruchophagus bajarii
-            - Bruchophagus beijingensis
-            - Bruchophagus binotatus
-            - Bruchophagus borealis
-            - Bruchophagus brachyscelidis
-            - Bruchophagus brasiliensis
-            - Bruchophagus brevipetiolatus
-            - Bruchophagus bruchophagoides
-            - Bruchophagus capitaticornis
-            - Bruchophagus cecili
-            - Bruchophagus chauceri
-            - Bruchophagus ciriventris
-            - Bruchophagus clelandi
-            - Bruchophagus coluteae
-            - Bruchophagus coronillae
-            - Bruchophagus davidi
-            - Bruchophagus dorycnii
-            - Bruchophagus eleuther
-            - Bruchophagus evolans
-            - Bruchophagus filisilvae
-            - Bruchophagus glycyrrhizae
-            - Bruchophagus grassius
-            - Bruchophagus grewiae
-            - Bruchophagus grisselli
-            - Bruchophagus haydni
-            - Bruchophagus hedysari
-            - Bruchophagus hippocrepidis
-            - Bruchophagus houardi
-            - Bruchophagus houstoniai
-            - Bruchophagus huangchei
-            - Bruchophagus incrassatus
-            - Bruchophagus indigoferae
-            - Bruchophagus interior
-            - Bruchophagus intermedius
-            - Bruchophagus justitia
-            - Bruchophagus kononovae
-            - Bruchophagus luteobasis
-            - Bruchophagus lyubai
-            - Bruchophagus macronycis
-            - Bruchophagus macronyis
-            - Bruchophagus maeterlincki
-            - Bruchophagus mandelai
-            - Bruchophagus manii
-            - Bruchophagus maurus
-            - Bruchophagus medicaginis
-            - Bruchophagus mellipes
-            - Bruchophagus microphtholmus
-            - Bruchophagus mongolicus
-            - Bruchophagus murrayi
-            - Bruchophagus mutabilis
-            - Bruchophagus natheni
-            - Bruchophagus neepalensis
-            - Bruchophagus negriensis
-            - Bruchophagus niger
-            - Bruchophagus nigrinotatus
-            - Bruchophagus noctua
-            - Bruchophagus noyesi
-            - Bruchophagus ollenbachi
-            - Bruchophagus opus
-            - Bruchophagus orarius
-            - Bruchophagus oxytropidis
-            - Bruchophagus peethavarnus
-            - Bruchophagus pidytes
-            - Bruchophagus platypterus
-            - Bruchophagus ponticus
-            - Bruchophagus prathiaegus
-            - Bruchophagus pseudobeijingensis
-            - Bruchophagus quadriguttatus
-            - Bruchophagus queenslandensis
-            - Bruchophagus quinlani
-            - Bruchophagus ravola
-            - Bruchophagus rexus
-            - Bruchophagus ribesi
-            - Bruchophagus robiniae
-            - Bruchophagus rostandi
-            - Bruchophagus saxatilis
-            - Bruchophagus scaposus
-            - Bruchophagus sculptus
-            - Bruchophagus secundus
-            - Bruchophagus sensoriae
-            - Bruchophagus seravschanicus
-            - Bruchophagus seyali
-            - Bruchophagus shonagatrus
-            - Bruchophagus shonanethrus
-            - Bruchophagus silvensis
-            - Bruchophagus smirnoviae
-            - Bruchophagus soror
-            - Bruchophagus spotus
-            - Bruchophagus striatifemur
-            - Bruchophagus subsulcatus
-            - Bruchophagus tagorei
-            - Bruchophagus tasmanicus
-            - Bruchophagus tasmaniensis
-            - Bruchophagus tauricus
-            - Bruchophagus terrae
-            - Bruchophagus trigonellae
-            - Bruchophagus verbasci
-            - Bruchophagus vignae
-            - Bruchophagus virginicus
-            - Bruchophagus volux
-            - Bruchophagus vulgaris
-            - Bruchophagus yasumatsui
-            - Bruchophagus abscedus
-            - Bruchophagus asphodelinae
-            - Bruchophagus caucasicus
-            - Bruchophagus fellis
-            - Bruchophagus gijswijti
-            - Bruchophagus insulare
-            - Bruchophagus mexicanus
-            - Bruchophagus muli
-            - Bruchophagus ononis
-            - Bruchophagus phlei
-            - Bruchophagus sophorae
-            - Bruchophagus timaspidis
-            - Bruchophagus gibbus
-            - Bruchophagus lecomtei
-            - Bruchophagus roddi
-          counts:
-          - - - Bruchophagus abnormis
-              - 0
-            - - Bruchophagus acaciae
-              - 0
-            - - Bruchophagus albivena
-              - 0
-            - - Bruchophagus annamalaicus
-              - 0
-            - - Bruchophagus apoorvus
-              - 0
-            - - Bruchophagus astragali
-              - 0
-            - - Bruchophagus ater
-              - 0
-            - - Bruchophagus bajarii
-              - 0
-            - - Bruchophagus beijingensis
-              - 0
-            - - Bruchophagus binotatus
-              - 0
-            - - Bruchophagus borealis
-              - 0
-            - - Bruchophagus brachyscelidis
-              - 0
-            - - Bruchophagus brasiliensis
-              - 0
-            - - Bruchophagus brevipetiolatus
-              - 0
-            - - Bruchophagus bruchophagoides
-              - 0
-            - - Bruchophagus capitaticornis
-              - 0
-            - - Bruchophagus cecili
-              - 0
-            - - Bruchophagus chauceri
-              - 0
-            - - Bruchophagus ciriventris
-              - 0
-            - - Bruchophagus clelandi
-              - 0
-            - - Bruchophagus coluteae
-              - 0
-            - - Bruchophagus coronillae
-              - 0
-            - - Bruchophagus davidi
-              - 0
-            - - Bruchophagus dorycnii
-              - 0
-            - - Bruchophagus eleuther
-              - 0
-            - - Bruchophagus evolans
-              - 0
-            - - Bruchophagus filisilvae
-              - 0
-            - - Bruchophagus glycyrrhizae
-              - 0
-            - - Bruchophagus grassius
-              - 0
-            - - Bruchophagus grewiae
-              - 0
-            - - Bruchophagus grisselli
-              - 0
-            - - Bruchophagus haydni
-              - 0
-            - - Bruchophagus hedysari
-              - 0
-            - - Bruchophagus hippocrepidis
-              - 0
-            - - Bruchophagus houardi
-              - 0
-            - - Bruchophagus houstoniai
-              - 0
-            - - Bruchophagus huangchei
-              - 0
-            - - Bruchophagus incrassatus
-              - 0
-            - - Bruchophagus indigoferae
-              - 0
-            - - Bruchophagus interior
-              - 0
-            - - Bruchophagus intermedius
-              - 0
-            - - Bruchophagus justitia
-              - 0
-            - - Bruchophagus kononovae
-              - 0
-            - - Bruchophagus luteobasis
-              - 0
-            - - Bruchophagus lyubai
-              - 0
-            - - Bruchophagus macronycis
-              - 0
-            - - Bruchophagus macronyis
-              - 0
-            - - Bruchophagus maeterlincki
-              - 0
-            - - Bruchophagus mandelai
-              - 0
-            - - Bruchophagus manii
-              - 0
-            - - Bruchophagus maurus
-              - 0
-            - - Bruchophagus medicaginis
-              - 0
-            - - Bruchophagus mellipes
-              - 0
-            - - Bruchophagus microphtholmus
-              - 0
-            - - Bruchophagus mongolicus
-              - 0
-            - - Bruchophagus murrayi
-              - 0
-            - - Bruchophagus mutabilis
-              - 0
-            - - Bruchophagus natheni
-              - 0
-            - - Bruchophagus neepalensis
-              - 0
-            - - Bruchophagus negriensis
-              - 0
-            - - Bruchophagus niger
-              - 0
-            - - Bruchophagus nigrinotatus
-              - 0
-            - - Bruchophagus noctua
-              - 0
-            - - Bruchophagus noyesi
-              - 0
-            - - Bruchophagus ollenbachi
-              - 0
-            - - Bruchophagus opus
-              - 0
-            - - Bruchophagus orarius
-              - 0
-            - - Bruchophagus oxytropidis
-              - 0
-            - - Bruchophagus peethavarnus
-              - 0
-            - - Bruchophagus pidytes
-              - 0
-            - - Bruchophagus platypterus
-              - 0
-            - - Bruchophagus ponticus
-              - 0
-            - - Bruchophagus prathiaegus
-              - 0
-            - - Bruchophagus pseudobeijingensis
-              - 0
-            - - Bruchophagus quadriguttatus
-              - 0
-            - - Bruchophagus queenslandensis
-              - 0
-            - - Bruchophagus quinlani
-              - 0
-            - - Bruchophagus ravola
-              - 0
-            - - Bruchophagus rexus
-              - 0
-            - - Bruchophagus ribesi
-              - 0
-            - - Bruchophagus robiniae
-              - 0
-            - - Bruchophagus rostandi
-              - 0
-            - - Bruchophagus saxatilis
-              - 0
-            - - Bruchophagus scaposus
-              - 0
-            - - Bruchophagus sculptus
-              - 0
-            - - Bruchophagus secundus
-              - 0
-            - - Bruchophagus sensoriae
-              - 0
-            - - Bruchophagus seravschanicus
-              - 0
-            - - Bruchophagus seyali
-              - 0
-            - - Bruchophagus shonagatrus
-              - 0
-            - - Bruchophagus shonanethrus
-              - 0
-            - - Bruchophagus silvensis
-              - 0
-            - - Bruchophagus smirnoviae
-              - 0
-            - - Bruchophagus soror
-              - 0
-            - - Bruchophagus spotus
-              - 0
-            - - Bruchophagus striatifemur
-              - 0
-            - - Bruchophagus subsulcatus
-              - 0
-            - - Bruchophagus tagorei
-              - 0
-            - - Bruchophagus tasmanicus
-              - 0
-            - - Bruchophagus tasmaniensis
-              - 0
-            - - Bruchophagus tauricus
-              - 0
-            - - Bruchophagus terrae
-              - 0
-            - - Bruchophagus trigonellae
-              - 0
-            - - Bruchophagus verbasci
-              - 0
-            - - Bruchophagus vignae
-              - 0
-            - - Bruchophagus virginicus
-              - 0
-            - - Bruchophagus volux
-              - 0
-            - - Bruchophagus vulgaris
-              - 0
-            - - Bruchophagus yasumatsui
-              - 0
-            - - Bruchophagus abscedus
-              - 1
-            - - Bruchophagus asphodelinae
-              - 1
-            - - Bruchophagus caucasicus
-              - 1
-            - - Bruchophagus fellis
-              - 1
-            - - Bruchophagus gijswijti
-              - 1
-            - - Bruchophagus insulare
-              - 1
-            - - Bruchophagus mexicanus
-              - 1
-            - - Bruchophagus muli
-              - 1
-            - - Bruchophagus ononis
-              - 1
-            - - Bruchophagus phlei
-              - 1
-            - - Bruchophagus sophorae
-              - 1
-            - - Bruchophagus timaspidis
-              - 1
-            - - Bruchophagus gibbus
-              - 4
-            - - Bruchophagus lecomtei
-              - 9
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -634,55 +250,172 @@ components:
           - Flag 5.3B
           numbers:
           - 2/23 (9%)
-          species:
-          - - - Bruchophagus acaciae
-              - 0
-            - - Bruchophagus albivena
-              - 0
-            - - Bruchophagus binotatus
-              - 0
-            - - Bruchophagus brachyscelidis
-              - 0
-            - - Bruchophagus chauceri
-              - 0
-            - - Bruchophagus clelandi
-              - 0
-            - - Bruchophagus davidi
-              - 0
-            - - Bruchophagus eleuther
-              - 0
-            - - Bruchophagus interior
-              - 0
-            - - Bruchophagus niger
-              - 0
-            - - Bruchophagus opus
-              - 0
-            - - Bruchophagus orarius
-              - 0
-            - - Bruchophagus pidytes
-              - 0
-            - - Bruchophagus ravola
-              - 0
-            - - Bruchophagus rostandi
-              - 0
-            - - Bruchophagus secundus
-              - 0
-            - - Bruchophagus silvensis
-              - 0
-            - - Bruchophagus soror
-              - 0
-            - - Bruchophagus tasmanicus
-              - 0
-            - - Bruchophagus volux
-              - 0
-            - - Bruchophagus vulgaris
-              - 0
-            - - Bruchophagus fellis
-              - 1
-            - - Bruchophagus roddi
-              - 18
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-pmi-4454cfce16:
+        - Bruchophagus roddi
+        - Bruchophagus lecomtei
+        - Bruchophagus gibbus
+        - Bruchophagus timaspidis
+        - Bruchophagus sophorae
+        - Bruchophagus phlei
+        - Bruchophagus ononis
+        - Bruchophagus muli
+        - Bruchophagus mexicanus
+        - Bruchophagus insulare
+        - Bruchophagus gijswijti
+        - Bruchophagus fellis
+        - Bruchophagus caucasicus
+        - Bruchophagus asphodelinae
+        - Bruchophagus abscedus
+        - Bruchophagus yasumatsui
+        - Bruchophagus vulgaris
+        - Bruchophagus volux
+        - Bruchophagus virginicus
+        - Bruchophagus vignae
+        - Bruchophagus verbasci
+        - Bruchophagus trigonellae
+        - Bruchophagus terrae
+        - Bruchophagus tauricus
+        - Bruchophagus tasmaniensis
+        - Bruchophagus tasmanicus
+        - Bruchophagus tagorei
+        - Bruchophagus subsulcatus
+        - Bruchophagus striatifemur
+        - Bruchophagus spotus
+        - Bruchophagus soror
+        - Bruchophagus smirnoviae
+        - Bruchophagus silvensis
+        - Bruchophagus shonanethrus
+        - Bruchophagus shonagatrus
+        - Bruchophagus seyali
+        - Bruchophagus seravschanicus
+        - Bruchophagus sensoriae
+        - Bruchophagus secundus
+        - Bruchophagus sculptus
+        - Bruchophagus scaposus
+        - Bruchophagus saxatilis
+        - Bruchophagus rostandi
+        - Bruchophagus robiniae
+        - Bruchophagus ribesi
+        - Bruchophagus rexus
+        - Bruchophagus ravola
+        - Bruchophagus quinlani
+        - Bruchophagus queenslandensis
+        - Bruchophagus quadriguttatus
+        - Bruchophagus pseudobeijingensis
+        - Bruchophagus prathiaegus
+        - Bruchophagus ponticus
+        - Bruchophagus platypterus
+        - Bruchophagus pidytes
+        - Bruchophagus peethavarnus
+        - Bruchophagus oxytropidis
+        - Bruchophagus orarius
+        - Bruchophagus opus
+        - Bruchophagus ollenbachi
+        - Bruchophagus noyesi
+        - Bruchophagus noctua
+        - Bruchophagus nigrinotatus
+        - Bruchophagus niger
+        - Bruchophagus negriensis
+        - Bruchophagus neepalensis
+        - Bruchophagus natheni
+        - Bruchophagus mutabilis
+        - Bruchophagus murrayi
+        - Bruchophagus mongolicus
+        - Bruchophagus microphtholmus
+        - Bruchophagus mellipes
+        - Bruchophagus medicaginis
+        - Bruchophagus maurus
+        - Bruchophagus manii
+        - Bruchophagus mandelai
+        - Bruchophagus maeterlincki
+        - Bruchophagus macronyis
+        - Bruchophagus macronycis
+        - Bruchophagus lyubai
+        - Bruchophagus luteobasis
+        - Bruchophagus kononovae
+        - Bruchophagus justitia
+        - Bruchophagus intermedius
+        - Bruchophagus interior
+        - Bruchophagus indigoferae
+        - Bruchophagus incrassatus
+        - Bruchophagus huangchei
+        - Bruchophagus houstoniai
+        - Bruchophagus houardi
+        - Bruchophagus hippocrepidis
+        - Bruchophagus hedysari
+        - Bruchophagus haydni
+        - Bruchophagus grisselli
+        - Bruchophagus grewiae
+        - Bruchophagus grassius
+        - Bruchophagus glycyrrhizae
+        - Bruchophagus filisilvae
+        - Bruchophagus evolans
+        - Bruchophagus eleuther
+        - Bruchophagus dorycnii
+        - Bruchophagus davidi
+        - Bruchophagus coronillae
+        - Bruchophagus coluteae
+        - Bruchophagus clelandi
+        - Bruchophagus ciriventris
+        - Bruchophagus chauceri
+        - Bruchophagus cecili
+        - Bruchophagus capitaticornis
+        - Bruchophagus bruchophagoides
+        - Bruchophagus brevipetiolatus
+        - Bruchophagus brasiliensis
+        - Bruchophagus brachyscelidis
+        - Bruchophagus borealis
+        - Bruchophagus binotatus
+        - Bruchophagus beijingensis
+        - Bruchophagus bajarii
+        - Bruchophagus ater
+        - Bruchophagus astragali
+        - Bruchophagus apoorvus
+        - Bruchophagus annamalaicus
+        - Bruchophagus albivena
+        - Bruchophagus acaciae
+        - Bruchophagus abnormis
+        country/dbcov-plot-relatedCountry-pmi-4454cfce16:
+        - Bruchophagus roddi
+        - Bruchophagus fellis
+        - Bruchophagus vulgaris
+        - Bruchophagus volux
+        - Bruchophagus tasmanicus
+        - Bruchophagus soror
+        - Bruchophagus silvensis
+        - Bruchophagus secundus
+        - Bruchophagus rostandi
+        - Bruchophagus ravola
+        - Bruchophagus pidytes
+        - Bruchophagus orarius
+        - Bruchophagus opus
+        - Bruchophagus niger
+        - Bruchophagus interior
+        - Bruchophagus eleuther
+        - Bruchophagus davidi
+        - Bruchophagus clelandi
+        - Bruchophagus chauceri
+        - Bruchophagus brachyscelidis
+        - Bruchophagus binotatus
+        - Bruchophagus albivena
+        - Bruchophagus acaciae
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-pmi-4454cfce16:
+          Bruchophagus roddi: 18
+          Bruchophagus noctua: 0
+          Bruchophagus abnormis: 0
+        country/dbcov-plot-relatedCountry-pmi-4454cfce16:
+          Bruchophagus roddi: 18
+          Bruchophagus orarius: 0
+          Bruchophagus acaciae: 0
   toi:
   - assertions:
     - id: title
@@ -712,18 +445,6 @@ components:
       flex: 0.1
       value:
       - '182'
-    - id: min_bar_count
-      type: min
-      value: '124'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bruchophagus roddi
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '18'
     - id: country_message
       type: list
       value:
@@ -749,378 +470,6 @@ components:
           heading: Database coverage of species in genus Bruchophagus
           coverage_percent:
           - 12%
-          species_order:
-          - - Bruchophagus abnormis
-            - Bruchophagus acaciae
-            - Bruchophagus albivena
-            - Bruchophagus annamalaicus
-            - Bruchophagus apoorvus
-            - Bruchophagus astragali
-            - Bruchophagus ater
-            - Bruchophagus bajarii
-            - Bruchophagus beijingensis
-            - Bruchophagus binotatus
-            - Bruchophagus borealis
-            - Bruchophagus brachyscelidis
-            - Bruchophagus brasiliensis
-            - Bruchophagus brevipetiolatus
-            - Bruchophagus bruchophagoides
-            - Bruchophagus capitaticornis
-            - Bruchophagus cecili
-            - Bruchophagus chauceri
-            - Bruchophagus ciriventris
-            - Bruchophagus clelandi
-            - Bruchophagus coluteae
-            - Bruchophagus coronillae
-            - Bruchophagus davidi
-            - Bruchophagus dorycnii
-            - Bruchophagus eleuther
-            - Bruchophagus evolans
-            - Bruchophagus filisilvae
-            - Bruchophagus glycyrrhizae
-            - Bruchophagus grassius
-            - Bruchophagus grewiae
-            - Bruchophagus grisselli
-            - Bruchophagus haydni
-            - Bruchophagus hedysari
-            - Bruchophagus hippocrepidis
-            - Bruchophagus houardi
-            - Bruchophagus houstoniai
-            - Bruchophagus huangchei
-            - Bruchophagus incrassatus
-            - Bruchophagus indigoferae
-            - Bruchophagus interior
-            - Bruchophagus intermedius
-            - Bruchophagus justitia
-            - Bruchophagus kononovae
-            - Bruchophagus luteobasis
-            - Bruchophagus lyubai
-            - Bruchophagus macronycis
-            - Bruchophagus macronyis
-            - Bruchophagus maeterlincki
-            - Bruchophagus mandelai
-            - Bruchophagus manii
-            - Bruchophagus maurus
-            - Bruchophagus medicaginis
-            - Bruchophagus mellipes
-            - Bruchophagus microphtholmus
-            - Bruchophagus mongolicus
-            - Bruchophagus murrayi
-            - Bruchophagus mutabilis
-            - Bruchophagus natheni
-            - Bruchophagus neepalensis
-            - Bruchophagus negriensis
-            - Bruchophagus niger
-            - Bruchophagus nigrinotatus
-            - Bruchophagus noctua
-            - Bruchophagus noyesi
-            - Bruchophagus ollenbachi
-            - Bruchophagus opus
-            - Bruchophagus orarius
-            - Bruchophagus oxytropidis
-            - Bruchophagus peethavarnus
-            - Bruchophagus pidytes
-            - Bruchophagus platypterus
-            - Bruchophagus ponticus
-            - Bruchophagus prathiaegus
-            - Bruchophagus pseudobeijingensis
-            - Bruchophagus quadriguttatus
-            - Bruchophagus queenslandensis
-            - Bruchophagus quinlani
-            - Bruchophagus ravola
-            - Bruchophagus rexus
-            - Bruchophagus ribesi
-            - Bruchophagus robiniae
-            - Bruchophagus rostandi
-            - Bruchophagus saxatilis
-            - Bruchophagus scaposus
-            - Bruchophagus sculptus
-            - Bruchophagus secundus
-            - Bruchophagus sensoriae
-            - Bruchophagus seravschanicus
-            - Bruchophagus seyali
-            - Bruchophagus shonagatrus
-            - Bruchophagus shonanethrus
-            - Bruchophagus silvensis
-            - Bruchophagus smirnoviae
-            - Bruchophagus soror
-            - Bruchophagus spotus
-            - Bruchophagus striatifemur
-            - Bruchophagus subsulcatus
-            - Bruchophagus tagorei
-            - Bruchophagus tasmanicus
-            - Bruchophagus tasmaniensis
-            - Bruchophagus tauricus
-            - Bruchophagus terrae
-            - Bruchophagus trigonellae
-            - Bruchophagus verbasci
-            - Bruchophagus vignae
-            - Bruchophagus virginicus
-            - Bruchophagus volux
-            - Bruchophagus vulgaris
-            - Bruchophagus yasumatsui
-            - Bruchophagus abscedus
-            - Bruchophagus asphodelinae
-            - Bruchophagus caucasicus
-            - Bruchophagus fellis
-            - Bruchophagus gijswijti
-            - Bruchophagus insulare
-            - Bruchophagus mexicanus
-            - Bruchophagus muli
-            - Bruchophagus ononis
-            - Bruchophagus phlei
-            - Bruchophagus sophorae
-            - Bruchophagus timaspidis
-            - Bruchophagus gibbus
-            - Bruchophagus lecomtei
-            - Bruchophagus roddi
-          counts:
-          - - - Bruchophagus abnormis
-              - 0
-            - - Bruchophagus acaciae
-              - 0
-            - - Bruchophagus albivena
-              - 0
-            - - Bruchophagus annamalaicus
-              - 0
-            - - Bruchophagus apoorvus
-              - 0
-            - - Bruchophagus astragali
-              - 0
-            - - Bruchophagus ater
-              - 0
-            - - Bruchophagus bajarii
-              - 0
-            - - Bruchophagus beijingensis
-              - 0
-            - - Bruchophagus binotatus
-              - 0
-            - - Bruchophagus borealis
-              - 0
-            - - Bruchophagus brachyscelidis
-              - 0
-            - - Bruchophagus brasiliensis
-              - 0
-            - - Bruchophagus brevipetiolatus
-              - 0
-            - - Bruchophagus bruchophagoides
-              - 0
-            - - Bruchophagus capitaticornis
-              - 0
-            - - Bruchophagus cecili
-              - 0
-            - - Bruchophagus chauceri
-              - 0
-            - - Bruchophagus ciriventris
-              - 0
-            - - Bruchophagus clelandi
-              - 0
-            - - Bruchophagus coluteae
-              - 0
-            - - Bruchophagus coronillae
-              - 0
-            - - Bruchophagus davidi
-              - 0
-            - - Bruchophagus dorycnii
-              - 0
-            - - Bruchophagus eleuther
-              - 0
-            - - Bruchophagus evolans
-              - 0
-            - - Bruchophagus filisilvae
-              - 0
-            - - Bruchophagus glycyrrhizae
-              - 0
-            - - Bruchophagus grassius
-              - 0
-            - - Bruchophagus grewiae
-              - 0
-            - - Bruchophagus grisselli
-              - 0
-            - - Bruchophagus haydni
-              - 0
-            - - Bruchophagus hedysari
-              - 0
-            - - Bruchophagus hippocrepidis
-              - 0
-            - - Bruchophagus houardi
-              - 0
-            - - Bruchophagus houstoniai
-              - 0
-            - - Bruchophagus huangchei
-              - 0
-            - - Bruchophagus incrassatus
-              - 0
-            - - Bruchophagus indigoferae
-              - 0
-            - - Bruchophagus interior
-              - 0
-            - - Bruchophagus intermedius
-              - 0
-            - - Bruchophagus justitia
-              - 0
-            - - Bruchophagus kononovae
-              - 0
-            - - Bruchophagus luteobasis
-              - 0
-            - - Bruchophagus lyubai
-              - 0
-            - - Bruchophagus macronycis
-              - 0
-            - - Bruchophagus macronyis
-              - 0
-            - - Bruchophagus maeterlincki
-              - 0
-            - - Bruchophagus mandelai
-              - 0
-            - - Bruchophagus manii
-              - 0
-            - - Bruchophagus maurus
-              - 0
-            - - Bruchophagus medicaginis
-              - 0
-            - - Bruchophagus mellipes
-              - 0
-            - - Bruchophagus microphtholmus
-              - 0
-            - - Bruchophagus mongolicus
-              - 0
-            - - Bruchophagus murrayi
-              - 0
-            - - Bruchophagus mutabilis
-              - 0
-            - - Bruchophagus natheni
-              - 0
-            - - Bruchophagus neepalensis
-              - 0
-            - - Bruchophagus negriensis
-              - 0
-            - - Bruchophagus niger
-              - 0
-            - - Bruchophagus nigrinotatus
-              - 0
-            - - Bruchophagus noctua
-              - 0
-            - - Bruchophagus noyesi
-              - 0
-            - - Bruchophagus ollenbachi
-              - 0
-            - - Bruchophagus opus
-              - 0
-            - - Bruchophagus orarius
-              - 0
-            - - Bruchophagus oxytropidis
-              - 0
-            - - Bruchophagus peethavarnus
-              - 0
-            - - Bruchophagus pidytes
-              - 0
-            - - Bruchophagus platypterus
-              - 0
-            - - Bruchophagus ponticus
-              - 0
-            - - Bruchophagus prathiaegus
-              - 0
-            - - Bruchophagus pseudobeijingensis
-              - 0
-            - - Bruchophagus quadriguttatus
-              - 0
-            - - Bruchophagus queenslandensis
-              - 0
-            - - Bruchophagus quinlani
-              - 0
-            - - Bruchophagus ravola
-              - 0
-            - - Bruchophagus rexus
-              - 0
-            - - Bruchophagus ribesi
-              - 0
-            - - Bruchophagus robiniae
-              - 0
-            - - Bruchophagus rostandi
-              - 0
-            - - Bruchophagus saxatilis
-              - 0
-            - - Bruchophagus scaposus
-              - 0
-            - - Bruchophagus sculptus
-              - 0
-            - - Bruchophagus secundus
-              - 0
-            - - Bruchophagus sensoriae
-              - 0
-            - - Bruchophagus seravschanicus
-              - 0
-            - - Bruchophagus seyali
-              - 0
-            - - Bruchophagus shonagatrus
-              - 0
-            - - Bruchophagus shonanethrus
-              - 0
-            - - Bruchophagus silvensis
-              - 0
-            - - Bruchophagus smirnoviae
-              - 0
-            - - Bruchophagus soror
-              - 0
-            - - Bruchophagus spotus
-              - 0
-            - - Bruchophagus striatifemur
-              - 0
-            - - Bruchophagus subsulcatus
-              - 0
-            - - Bruchophagus tagorei
-              - 0
-            - - Bruchophagus tasmanicus
-              - 0
-            - - Bruchophagus tasmaniensis
-              - 0
-            - - Bruchophagus tauricus
-              - 0
-            - - Bruchophagus terrae
-              - 0
-            - - Bruchophagus trigonellae
-              - 0
-            - - Bruchophagus verbasci
-              - 0
-            - - Bruchophagus vignae
-              - 0
-            - - Bruchophagus virginicus
-              - 0
-            - - Bruchophagus volux
-              - 0
-            - - Bruchophagus vulgaris
-              - 0
-            - - Bruchophagus yasumatsui
-              - 0
-            - - Bruchophagus abscedus
-              - 1
-            - - Bruchophagus asphodelinae
-              - 1
-            - - Bruchophagus caucasicus
-              - 1
-            - - Bruchophagus fellis
-              - 1
-            - - Bruchophagus gijswijti
-              - 1
-            - - Bruchophagus insulare
-              - 1
-            - - Bruchophagus mexicanus
-              - 1
-            - - Bruchophagus muli
-              - 1
-            - - Bruchophagus ononis
-              - 1
-            - - Bruchophagus phlei
-              - 1
-            - - Bruchophagus sophorae
-              - 1
-            - - Bruchophagus timaspidis
-              - 1
-            - - Bruchophagus gibbus
-              - 4
-            - - Bruchophagus lecomtei
-              - 9
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -1130,55 +479,172 @@ components:
           - Flag 5.3B
           numbers:
           - 2/23 (9%)
-          species:
-          - - - Bruchophagus acaciae
-              - 0
-            - - Bruchophagus albivena
-              - 0
-            - - Bruchophagus binotatus
-              - 0
-            - - Bruchophagus brachyscelidis
-              - 0
-            - - Bruchophagus chauceri
-              - 0
-            - - Bruchophagus clelandi
-              - 0
-            - - Bruchophagus davidi
-              - 0
-            - - Bruchophagus eleuther
-              - 0
-            - - Bruchophagus interior
-              - 0
-            - - Bruchophagus niger
-              - 0
-            - - Bruchophagus opus
-              - 0
-            - - Bruchophagus orarius
-              - 0
-            - - Bruchophagus pidytes
-              - 0
-            - - Bruchophagus ravola
-              - 0
-            - - Bruchophagus rostandi
-              - 0
-            - - Bruchophagus secundus
-              - 0
-            - - Bruchophagus silvensis
-              - 0
-            - - Bruchophagus soror
-              - 0
-            - - Bruchophagus tasmanicus
-              - 0
-            - - Bruchophagus volux
-              - 0
-            - - Bruchophagus vulgaris
-              - 0
-            - - Bruchophagus fellis
-              - 1
-            - - Bruchophagus roddi
-              - 18
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-b5c8d7daa7:
+        - Bruchophagus roddi
+        - Bruchophagus lecomtei
+        - Bruchophagus gibbus
+        - Bruchophagus timaspidis
+        - Bruchophagus sophorae
+        - Bruchophagus phlei
+        - Bruchophagus ononis
+        - Bruchophagus muli
+        - Bruchophagus mexicanus
+        - Bruchophagus insulare
+        - Bruchophagus gijswijti
+        - Bruchophagus fellis
+        - Bruchophagus caucasicus
+        - Bruchophagus asphodelinae
+        - Bruchophagus abscedus
+        - Bruchophagus yasumatsui
+        - Bruchophagus vulgaris
+        - Bruchophagus volux
+        - Bruchophagus virginicus
+        - Bruchophagus vignae
+        - Bruchophagus verbasci
+        - Bruchophagus trigonellae
+        - Bruchophagus terrae
+        - Bruchophagus tauricus
+        - Bruchophagus tasmaniensis
+        - Bruchophagus tasmanicus
+        - Bruchophagus tagorei
+        - Bruchophagus subsulcatus
+        - Bruchophagus striatifemur
+        - Bruchophagus spotus
+        - Bruchophagus soror
+        - Bruchophagus smirnoviae
+        - Bruchophagus silvensis
+        - Bruchophagus shonanethrus
+        - Bruchophagus shonagatrus
+        - Bruchophagus seyali
+        - Bruchophagus seravschanicus
+        - Bruchophagus sensoriae
+        - Bruchophagus secundus
+        - Bruchophagus sculptus
+        - Bruchophagus scaposus
+        - Bruchophagus saxatilis
+        - Bruchophagus rostandi
+        - Bruchophagus robiniae
+        - Bruchophagus ribesi
+        - Bruchophagus rexus
+        - Bruchophagus ravola
+        - Bruchophagus quinlani
+        - Bruchophagus queenslandensis
+        - Bruchophagus quadriguttatus
+        - Bruchophagus pseudobeijingensis
+        - Bruchophagus prathiaegus
+        - Bruchophagus ponticus
+        - Bruchophagus platypterus
+        - Bruchophagus pidytes
+        - Bruchophagus peethavarnus
+        - Bruchophagus oxytropidis
+        - Bruchophagus orarius
+        - Bruchophagus opus
+        - Bruchophagus ollenbachi
+        - Bruchophagus noyesi
+        - Bruchophagus noctua
+        - Bruchophagus nigrinotatus
+        - Bruchophagus niger
+        - Bruchophagus negriensis
+        - Bruchophagus neepalensis
+        - Bruchophagus natheni
+        - Bruchophagus mutabilis
+        - Bruchophagus murrayi
+        - Bruchophagus mongolicus
+        - Bruchophagus microphtholmus
+        - Bruchophagus mellipes
+        - Bruchophagus medicaginis
+        - Bruchophagus maurus
+        - Bruchophagus manii
+        - Bruchophagus mandelai
+        - Bruchophagus maeterlincki
+        - Bruchophagus macronyis
+        - Bruchophagus macronycis
+        - Bruchophagus lyubai
+        - Bruchophagus luteobasis
+        - Bruchophagus kononovae
+        - Bruchophagus justitia
+        - Bruchophagus intermedius
+        - Bruchophagus interior
+        - Bruchophagus indigoferae
+        - Bruchophagus incrassatus
+        - Bruchophagus huangchei
+        - Bruchophagus houstoniai
+        - Bruchophagus houardi
+        - Bruchophagus hippocrepidis
+        - Bruchophagus hedysari
+        - Bruchophagus haydni
+        - Bruchophagus grisselli
+        - Bruchophagus grewiae
+        - Bruchophagus grassius
+        - Bruchophagus glycyrrhizae
+        - Bruchophagus filisilvae
+        - Bruchophagus evolans
+        - Bruchophagus eleuther
+        - Bruchophagus dorycnii
+        - Bruchophagus davidi
+        - Bruchophagus coronillae
+        - Bruchophagus coluteae
+        - Bruchophagus clelandi
+        - Bruchophagus ciriventris
+        - Bruchophagus chauceri
+        - Bruchophagus cecili
+        - Bruchophagus capitaticornis
+        - Bruchophagus bruchophagoides
+        - Bruchophagus brevipetiolatus
+        - Bruchophagus brasiliensis
+        - Bruchophagus brachyscelidis
+        - Bruchophagus borealis
+        - Bruchophagus binotatus
+        - Bruchophagus beijingensis
+        - Bruchophagus bajarii
+        - Bruchophagus ater
+        - Bruchophagus astragali
+        - Bruchophagus apoorvus
+        - Bruchophagus annamalaicus
+        - Bruchophagus albivena
+        - Bruchophagus acaciae
+        - Bruchophagus abnormis
+        country/dbcov-plot-relatedCountry-toi-b5c8d7daa7:
+        - Bruchophagus roddi
+        - Bruchophagus fellis
+        - Bruchophagus vulgaris
+        - Bruchophagus volux
+        - Bruchophagus tasmanicus
+        - Bruchophagus soror
+        - Bruchophagus silvensis
+        - Bruchophagus secundus
+        - Bruchophagus rostandi
+        - Bruchophagus ravola
+        - Bruchophagus pidytes
+        - Bruchophagus orarius
+        - Bruchophagus opus
+        - Bruchophagus niger
+        - Bruchophagus interior
+        - Bruchophagus eleuther
+        - Bruchophagus davidi
+        - Bruchophagus clelandi
+        - Bruchophagus chauceri
+        - Bruchophagus brachyscelidis
+        - Bruchophagus binotatus
+        - Bruchophagus albivena
+        - Bruchophagus acaciae
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-b5c8d7daa7:
+          Bruchophagus roddi: 18
+          Bruchophagus noctua: 0
+          Bruchophagus abnormis: 0
+        country/dbcov-plot-relatedCountry-toi-b5c8d7daa7:
+          Bruchophagus roddi: 18
+          Bruchophagus orarius: 0
+          Bruchophagus acaciae: 0
   - assertions:
     - id: title
       type: list
@@ -1207,18 +673,6 @@ components:
       flex: 0.1
       value:
       - '182'
-    - id: min_bar_count
-      type: min
-      value: '124'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bruchophagus roddi
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '18'
     - id: country_message
       type: list
       value:
@@ -1243,378 +697,6 @@ components:
           heading: Database coverage of species in genus Bruchophagus
           coverage_percent:
           - 12%
-          species_order:
-          - - Bruchophagus abnormis
-            - Bruchophagus acaciae
-            - Bruchophagus albivena
-            - Bruchophagus annamalaicus
-            - Bruchophagus apoorvus
-            - Bruchophagus astragali
-            - Bruchophagus ater
-            - Bruchophagus bajarii
-            - Bruchophagus beijingensis
-            - Bruchophagus binotatus
-            - Bruchophagus borealis
-            - Bruchophagus brachyscelidis
-            - Bruchophagus brasiliensis
-            - Bruchophagus brevipetiolatus
-            - Bruchophagus bruchophagoides
-            - Bruchophagus capitaticornis
-            - Bruchophagus cecili
-            - Bruchophagus chauceri
-            - Bruchophagus ciriventris
-            - Bruchophagus clelandi
-            - Bruchophagus coluteae
-            - Bruchophagus coronillae
-            - Bruchophagus davidi
-            - Bruchophagus dorycnii
-            - Bruchophagus eleuther
-            - Bruchophagus evolans
-            - Bruchophagus filisilvae
-            - Bruchophagus glycyrrhizae
-            - Bruchophagus grassius
-            - Bruchophagus grewiae
-            - Bruchophagus grisselli
-            - Bruchophagus haydni
-            - Bruchophagus hedysari
-            - Bruchophagus hippocrepidis
-            - Bruchophagus houardi
-            - Bruchophagus houstoniai
-            - Bruchophagus huangchei
-            - Bruchophagus incrassatus
-            - Bruchophagus indigoferae
-            - Bruchophagus interior
-            - Bruchophagus intermedius
-            - Bruchophagus justitia
-            - Bruchophagus kononovae
-            - Bruchophagus luteobasis
-            - Bruchophagus lyubai
-            - Bruchophagus macronycis
-            - Bruchophagus macronyis
-            - Bruchophagus maeterlincki
-            - Bruchophagus mandelai
-            - Bruchophagus manii
-            - Bruchophagus maurus
-            - Bruchophagus medicaginis
-            - Bruchophagus mellipes
-            - Bruchophagus microphtholmus
-            - Bruchophagus mongolicus
-            - Bruchophagus murrayi
-            - Bruchophagus mutabilis
-            - Bruchophagus natheni
-            - Bruchophagus neepalensis
-            - Bruchophagus negriensis
-            - Bruchophagus niger
-            - Bruchophagus nigrinotatus
-            - Bruchophagus noctua
-            - Bruchophagus noyesi
-            - Bruchophagus ollenbachi
-            - Bruchophagus opus
-            - Bruchophagus orarius
-            - Bruchophagus oxytropidis
-            - Bruchophagus peethavarnus
-            - Bruchophagus pidytes
-            - Bruchophagus platypterus
-            - Bruchophagus ponticus
-            - Bruchophagus prathiaegus
-            - Bruchophagus pseudobeijingensis
-            - Bruchophagus quadriguttatus
-            - Bruchophagus queenslandensis
-            - Bruchophagus quinlani
-            - Bruchophagus ravola
-            - Bruchophagus rexus
-            - Bruchophagus ribesi
-            - Bruchophagus robiniae
-            - Bruchophagus rostandi
-            - Bruchophagus saxatilis
-            - Bruchophagus scaposus
-            - Bruchophagus sculptus
-            - Bruchophagus secundus
-            - Bruchophagus sensoriae
-            - Bruchophagus seravschanicus
-            - Bruchophagus seyali
-            - Bruchophagus shonagatrus
-            - Bruchophagus shonanethrus
-            - Bruchophagus silvensis
-            - Bruchophagus smirnoviae
-            - Bruchophagus soror
-            - Bruchophagus spotus
-            - Bruchophagus striatifemur
-            - Bruchophagus subsulcatus
-            - Bruchophagus tagorei
-            - Bruchophagus tasmanicus
-            - Bruchophagus tasmaniensis
-            - Bruchophagus tauricus
-            - Bruchophagus terrae
-            - Bruchophagus trigonellae
-            - Bruchophagus verbasci
-            - Bruchophagus vignae
-            - Bruchophagus virginicus
-            - Bruchophagus volux
-            - Bruchophagus vulgaris
-            - Bruchophagus yasumatsui
-            - Bruchophagus abscedus
-            - Bruchophagus asphodelinae
-            - Bruchophagus caucasicus
-            - Bruchophagus fellis
-            - Bruchophagus gijswijti
-            - Bruchophagus insulare
-            - Bruchophagus mexicanus
-            - Bruchophagus muli
-            - Bruchophagus ononis
-            - Bruchophagus phlei
-            - Bruchophagus sophorae
-            - Bruchophagus timaspidis
-            - Bruchophagus gibbus
-            - Bruchophagus lecomtei
-            - Bruchophagus roddi
-          counts:
-          - - - Bruchophagus abnormis
-              - 0
-            - - Bruchophagus acaciae
-              - 0
-            - - Bruchophagus albivena
-              - 0
-            - - Bruchophagus annamalaicus
-              - 0
-            - - Bruchophagus apoorvus
-              - 0
-            - - Bruchophagus astragali
-              - 0
-            - - Bruchophagus ater
-              - 0
-            - - Bruchophagus bajarii
-              - 0
-            - - Bruchophagus beijingensis
-              - 0
-            - - Bruchophagus binotatus
-              - 0
-            - - Bruchophagus borealis
-              - 0
-            - - Bruchophagus brachyscelidis
-              - 0
-            - - Bruchophagus brasiliensis
-              - 0
-            - - Bruchophagus brevipetiolatus
-              - 0
-            - - Bruchophagus bruchophagoides
-              - 0
-            - - Bruchophagus capitaticornis
-              - 0
-            - - Bruchophagus cecili
-              - 0
-            - - Bruchophagus chauceri
-              - 0
-            - - Bruchophagus ciriventris
-              - 0
-            - - Bruchophagus clelandi
-              - 0
-            - - Bruchophagus coluteae
-              - 0
-            - - Bruchophagus coronillae
-              - 0
-            - - Bruchophagus davidi
-              - 0
-            - - Bruchophagus dorycnii
-              - 0
-            - - Bruchophagus eleuther
-              - 0
-            - - Bruchophagus evolans
-              - 0
-            - - Bruchophagus filisilvae
-              - 0
-            - - Bruchophagus glycyrrhizae
-              - 0
-            - - Bruchophagus grassius
-              - 0
-            - - Bruchophagus grewiae
-              - 0
-            - - Bruchophagus grisselli
-              - 0
-            - - Bruchophagus haydni
-              - 0
-            - - Bruchophagus hedysari
-              - 0
-            - - Bruchophagus hippocrepidis
-              - 0
-            - - Bruchophagus houardi
-              - 0
-            - - Bruchophagus houstoniai
-              - 0
-            - - Bruchophagus huangchei
-              - 0
-            - - Bruchophagus incrassatus
-              - 0
-            - - Bruchophagus indigoferae
-              - 0
-            - - Bruchophagus interior
-              - 0
-            - - Bruchophagus intermedius
-              - 0
-            - - Bruchophagus justitia
-              - 0
-            - - Bruchophagus kononovae
-              - 0
-            - - Bruchophagus luteobasis
-              - 0
-            - - Bruchophagus lyubai
-              - 0
-            - - Bruchophagus macronycis
-              - 0
-            - - Bruchophagus macronyis
-              - 0
-            - - Bruchophagus maeterlincki
-              - 0
-            - - Bruchophagus mandelai
-              - 0
-            - - Bruchophagus manii
-              - 0
-            - - Bruchophagus maurus
-              - 0
-            - - Bruchophagus medicaginis
-              - 0
-            - - Bruchophagus mellipes
-              - 0
-            - - Bruchophagus microphtholmus
-              - 0
-            - - Bruchophagus mongolicus
-              - 0
-            - - Bruchophagus murrayi
-              - 0
-            - - Bruchophagus mutabilis
-              - 0
-            - - Bruchophagus natheni
-              - 0
-            - - Bruchophagus neepalensis
-              - 0
-            - - Bruchophagus negriensis
-              - 0
-            - - Bruchophagus niger
-              - 0
-            - - Bruchophagus nigrinotatus
-              - 0
-            - - Bruchophagus noctua
-              - 0
-            - - Bruchophagus noyesi
-              - 0
-            - - Bruchophagus ollenbachi
-              - 0
-            - - Bruchophagus opus
-              - 0
-            - - Bruchophagus orarius
-              - 0
-            - - Bruchophagus oxytropidis
-              - 0
-            - - Bruchophagus peethavarnus
-              - 0
-            - - Bruchophagus pidytes
-              - 0
-            - - Bruchophagus platypterus
-              - 0
-            - - Bruchophagus ponticus
-              - 0
-            - - Bruchophagus prathiaegus
-              - 0
-            - - Bruchophagus pseudobeijingensis
-              - 0
-            - - Bruchophagus quadriguttatus
-              - 0
-            - - Bruchophagus queenslandensis
-              - 0
-            - - Bruchophagus quinlani
-              - 0
-            - - Bruchophagus ravola
-              - 0
-            - - Bruchophagus rexus
-              - 0
-            - - Bruchophagus ribesi
-              - 0
-            - - Bruchophagus robiniae
-              - 0
-            - - Bruchophagus rostandi
-              - 0
-            - - Bruchophagus saxatilis
-              - 0
-            - - Bruchophagus scaposus
-              - 0
-            - - Bruchophagus sculptus
-              - 0
-            - - Bruchophagus secundus
-              - 0
-            - - Bruchophagus sensoriae
-              - 0
-            - - Bruchophagus seravschanicus
-              - 0
-            - - Bruchophagus seyali
-              - 0
-            - - Bruchophagus shonagatrus
-              - 0
-            - - Bruchophagus shonanethrus
-              - 0
-            - - Bruchophagus silvensis
-              - 0
-            - - Bruchophagus smirnoviae
-              - 0
-            - - Bruchophagus soror
-              - 0
-            - - Bruchophagus spotus
-              - 0
-            - - Bruchophagus striatifemur
-              - 0
-            - - Bruchophagus subsulcatus
-              - 0
-            - - Bruchophagus tagorei
-              - 0
-            - - Bruchophagus tasmanicus
-              - 0
-            - - Bruchophagus tasmaniensis
-              - 0
-            - - Bruchophagus tauricus
-              - 0
-            - - Bruchophagus terrae
-              - 0
-            - - Bruchophagus trigonellae
-              - 0
-            - - Bruchophagus verbasci
-              - 0
-            - - Bruchophagus vignae
-              - 0
-            - - Bruchophagus virginicus
-              - 0
-            - - Bruchophagus volux
-              - 0
-            - - Bruchophagus vulgaris
-              - 0
-            - - Bruchophagus yasumatsui
-              - 0
-            - - Bruchophagus abscedus
-              - 1
-            - - Bruchophagus asphodelinae
-              - 1
-            - - Bruchophagus caucasicus
-              - 1
-            - - Bruchophagus fellis
-              - 1
-            - - Bruchophagus gijswijti
-              - 1
-            - - Bruchophagus insulare
-              - 1
-            - - Bruchophagus mexicanus
-              - 1
-            - - Bruchophagus muli
-              - 1
-            - - Bruchophagus ononis
-              - 1
-            - - Bruchophagus phlei
-              - 1
-            - - Bruchophagus sophorae
-              - 1
-            - - Bruchophagus timaspidis
-              - 1
-            - - Bruchophagus gibbus
-              - 4
-            - - Bruchophagus lecomtei
-              - 9
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -1624,55 +706,172 @@ components:
           - Flag 5.3B
           numbers:
           - 2/23 (9%)
-          species:
-          - - - Bruchophagus acaciae
-              - 0
-            - - Bruchophagus albivena
-              - 0
-            - - Bruchophagus binotatus
-              - 0
-            - - Bruchophagus brachyscelidis
-              - 0
-            - - Bruchophagus chauceri
-              - 0
-            - - Bruchophagus clelandi
-              - 0
-            - - Bruchophagus davidi
-              - 0
-            - - Bruchophagus eleuther
-              - 0
-            - - Bruchophagus interior
-              - 0
-            - - Bruchophagus niger
-              - 0
-            - - Bruchophagus opus
-              - 0
-            - - Bruchophagus orarius
-              - 0
-            - - Bruchophagus pidytes
-              - 0
-            - - Bruchophagus ravola
-              - 0
-            - - Bruchophagus rostandi
-              - 0
-            - - Bruchophagus secundus
-              - 0
-            - - Bruchophagus silvensis
-              - 0
-            - - Bruchophagus soror
-              - 0
-            - - Bruchophagus tasmanicus
-              - 0
-            - - Bruchophagus volux
-              - 0
-            - - Bruchophagus vulgaris
-              - 0
-            - - Bruchophagus fellis
-              - 1
-            - - Bruchophagus roddi
-              - 18
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-0fb824b5bd:
+        - Bruchophagus roddi
+        - Bruchophagus lecomtei
+        - Bruchophagus gibbus
+        - Bruchophagus timaspidis
+        - Bruchophagus sophorae
+        - Bruchophagus phlei
+        - Bruchophagus ononis
+        - Bruchophagus muli
+        - Bruchophagus mexicanus
+        - Bruchophagus insulare
+        - Bruchophagus gijswijti
+        - Bruchophagus fellis
+        - Bruchophagus caucasicus
+        - Bruchophagus asphodelinae
+        - Bruchophagus abscedus
+        - Bruchophagus yasumatsui
+        - Bruchophagus vulgaris
+        - Bruchophagus volux
+        - Bruchophagus virginicus
+        - Bruchophagus vignae
+        - Bruchophagus verbasci
+        - Bruchophagus trigonellae
+        - Bruchophagus terrae
+        - Bruchophagus tauricus
+        - Bruchophagus tasmaniensis
+        - Bruchophagus tasmanicus
+        - Bruchophagus tagorei
+        - Bruchophagus subsulcatus
+        - Bruchophagus striatifemur
+        - Bruchophagus spotus
+        - Bruchophagus soror
+        - Bruchophagus smirnoviae
+        - Bruchophagus silvensis
+        - Bruchophagus shonanethrus
+        - Bruchophagus shonagatrus
+        - Bruchophagus seyali
+        - Bruchophagus seravschanicus
+        - Bruchophagus sensoriae
+        - Bruchophagus secundus
+        - Bruchophagus sculptus
+        - Bruchophagus scaposus
+        - Bruchophagus saxatilis
+        - Bruchophagus rostandi
+        - Bruchophagus robiniae
+        - Bruchophagus ribesi
+        - Bruchophagus rexus
+        - Bruchophagus ravola
+        - Bruchophagus quinlani
+        - Bruchophagus queenslandensis
+        - Bruchophagus quadriguttatus
+        - Bruchophagus pseudobeijingensis
+        - Bruchophagus prathiaegus
+        - Bruchophagus ponticus
+        - Bruchophagus platypterus
+        - Bruchophagus pidytes
+        - Bruchophagus peethavarnus
+        - Bruchophagus oxytropidis
+        - Bruchophagus orarius
+        - Bruchophagus opus
+        - Bruchophagus ollenbachi
+        - Bruchophagus noyesi
+        - Bruchophagus noctua
+        - Bruchophagus nigrinotatus
+        - Bruchophagus niger
+        - Bruchophagus negriensis
+        - Bruchophagus neepalensis
+        - Bruchophagus natheni
+        - Bruchophagus mutabilis
+        - Bruchophagus murrayi
+        - Bruchophagus mongolicus
+        - Bruchophagus microphtholmus
+        - Bruchophagus mellipes
+        - Bruchophagus medicaginis
+        - Bruchophagus maurus
+        - Bruchophagus manii
+        - Bruchophagus mandelai
+        - Bruchophagus maeterlincki
+        - Bruchophagus macronyis
+        - Bruchophagus macronycis
+        - Bruchophagus lyubai
+        - Bruchophagus luteobasis
+        - Bruchophagus kononovae
+        - Bruchophagus justitia
+        - Bruchophagus intermedius
+        - Bruchophagus interior
+        - Bruchophagus indigoferae
+        - Bruchophagus incrassatus
+        - Bruchophagus huangchei
+        - Bruchophagus houstoniai
+        - Bruchophagus houardi
+        - Bruchophagus hippocrepidis
+        - Bruchophagus hedysari
+        - Bruchophagus haydni
+        - Bruchophagus grisselli
+        - Bruchophagus grewiae
+        - Bruchophagus grassius
+        - Bruchophagus glycyrrhizae
+        - Bruchophagus filisilvae
+        - Bruchophagus evolans
+        - Bruchophagus eleuther
+        - Bruchophagus dorycnii
+        - Bruchophagus davidi
+        - Bruchophagus coronillae
+        - Bruchophagus coluteae
+        - Bruchophagus clelandi
+        - Bruchophagus ciriventris
+        - Bruchophagus chauceri
+        - Bruchophagus cecili
+        - Bruchophagus capitaticornis
+        - Bruchophagus bruchophagoides
+        - Bruchophagus brevipetiolatus
+        - Bruchophagus brasiliensis
+        - Bruchophagus brachyscelidis
+        - Bruchophagus borealis
+        - Bruchophagus binotatus
+        - Bruchophagus beijingensis
+        - Bruchophagus bajarii
+        - Bruchophagus ater
+        - Bruchophagus astragali
+        - Bruchophagus apoorvus
+        - Bruchophagus annamalaicus
+        - Bruchophagus albivena
+        - Bruchophagus acaciae
+        - Bruchophagus abnormis
+        country/dbcov-plot-relatedCountry-toi-0fb824b5bd:
+        - Bruchophagus roddi
+        - Bruchophagus fellis
+        - Bruchophagus vulgaris
+        - Bruchophagus volux
+        - Bruchophagus tasmanicus
+        - Bruchophagus soror
+        - Bruchophagus silvensis
+        - Bruchophagus secundus
+        - Bruchophagus rostandi
+        - Bruchophagus ravola
+        - Bruchophagus pidytes
+        - Bruchophagus orarius
+        - Bruchophagus opus
+        - Bruchophagus niger
+        - Bruchophagus interior
+        - Bruchophagus eleuther
+        - Bruchophagus davidi
+        - Bruchophagus clelandi
+        - Bruchophagus chauceri
+        - Bruchophagus brachyscelidis
+        - Bruchophagus binotatus
+        - Bruchophagus albivena
+        - Bruchophagus acaciae
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-0fb824b5bd:
+          Bruchophagus roddi: 18
+          Bruchophagus noctua: 0
+          Bruchophagus abnormis: 0
+        country/dbcov-plot-relatedCountry-toi-0fb824b5bd:
+          Bruchophagus roddi: 18
+          Bruchophagus orarius: 0
+          Bruchophagus acaciae: 0
   - assertions:
     - id: title
       type: list
@@ -1701,18 +900,6 @@ components:
       flex: 0.1
       value:
       - '182'
-    - id: min_bar_count
-      type: min
-      value: '124'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bruchophagus roddi
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '18'
     - id: country_message
       type: list
       value:
@@ -1737,378 +924,6 @@ components:
           heading: Database coverage of species in genus Bruchophagus
           coverage_percent:
           - 12%
-          species_order:
-          - - Bruchophagus abnormis
-            - Bruchophagus acaciae
-            - Bruchophagus albivena
-            - Bruchophagus annamalaicus
-            - Bruchophagus apoorvus
-            - Bruchophagus astragali
-            - Bruchophagus ater
-            - Bruchophagus bajarii
-            - Bruchophagus beijingensis
-            - Bruchophagus binotatus
-            - Bruchophagus borealis
-            - Bruchophagus brachyscelidis
-            - Bruchophagus brasiliensis
-            - Bruchophagus brevipetiolatus
-            - Bruchophagus bruchophagoides
-            - Bruchophagus capitaticornis
-            - Bruchophagus cecili
-            - Bruchophagus chauceri
-            - Bruchophagus ciriventris
-            - Bruchophagus clelandi
-            - Bruchophagus coluteae
-            - Bruchophagus coronillae
-            - Bruchophagus davidi
-            - Bruchophagus dorycnii
-            - Bruchophagus eleuther
-            - Bruchophagus evolans
-            - Bruchophagus filisilvae
-            - Bruchophagus glycyrrhizae
-            - Bruchophagus grassius
-            - Bruchophagus grewiae
-            - Bruchophagus grisselli
-            - Bruchophagus haydni
-            - Bruchophagus hedysari
-            - Bruchophagus hippocrepidis
-            - Bruchophagus houardi
-            - Bruchophagus houstoniai
-            - Bruchophagus huangchei
-            - Bruchophagus incrassatus
-            - Bruchophagus indigoferae
-            - Bruchophagus interior
-            - Bruchophagus intermedius
-            - Bruchophagus justitia
-            - Bruchophagus kononovae
-            - Bruchophagus luteobasis
-            - Bruchophagus lyubai
-            - Bruchophagus macronycis
-            - Bruchophagus macronyis
-            - Bruchophagus maeterlincki
-            - Bruchophagus mandelai
-            - Bruchophagus manii
-            - Bruchophagus maurus
-            - Bruchophagus medicaginis
-            - Bruchophagus mellipes
-            - Bruchophagus microphtholmus
-            - Bruchophagus mongolicus
-            - Bruchophagus murrayi
-            - Bruchophagus mutabilis
-            - Bruchophagus natheni
-            - Bruchophagus neepalensis
-            - Bruchophagus negriensis
-            - Bruchophagus niger
-            - Bruchophagus nigrinotatus
-            - Bruchophagus noctua
-            - Bruchophagus noyesi
-            - Bruchophagus ollenbachi
-            - Bruchophagus opus
-            - Bruchophagus orarius
-            - Bruchophagus oxytropidis
-            - Bruchophagus peethavarnus
-            - Bruchophagus pidytes
-            - Bruchophagus platypterus
-            - Bruchophagus ponticus
-            - Bruchophagus prathiaegus
-            - Bruchophagus pseudobeijingensis
-            - Bruchophagus quadriguttatus
-            - Bruchophagus queenslandensis
-            - Bruchophagus quinlani
-            - Bruchophagus ravola
-            - Bruchophagus rexus
-            - Bruchophagus ribesi
-            - Bruchophagus robiniae
-            - Bruchophagus rostandi
-            - Bruchophagus saxatilis
-            - Bruchophagus scaposus
-            - Bruchophagus sculptus
-            - Bruchophagus secundus
-            - Bruchophagus sensoriae
-            - Bruchophagus seravschanicus
-            - Bruchophagus seyali
-            - Bruchophagus shonagatrus
-            - Bruchophagus shonanethrus
-            - Bruchophagus silvensis
-            - Bruchophagus smirnoviae
-            - Bruchophagus soror
-            - Bruchophagus spotus
-            - Bruchophagus striatifemur
-            - Bruchophagus subsulcatus
-            - Bruchophagus tagorei
-            - Bruchophagus tasmanicus
-            - Bruchophagus tasmaniensis
-            - Bruchophagus tauricus
-            - Bruchophagus terrae
-            - Bruchophagus trigonellae
-            - Bruchophagus verbasci
-            - Bruchophagus vignae
-            - Bruchophagus virginicus
-            - Bruchophagus volux
-            - Bruchophagus vulgaris
-            - Bruchophagus yasumatsui
-            - Bruchophagus abscedus
-            - Bruchophagus asphodelinae
-            - Bruchophagus caucasicus
-            - Bruchophagus fellis
-            - Bruchophagus gijswijti
-            - Bruchophagus insulare
-            - Bruchophagus mexicanus
-            - Bruchophagus muli
-            - Bruchophagus ononis
-            - Bruchophagus phlei
-            - Bruchophagus sophorae
-            - Bruchophagus timaspidis
-            - Bruchophagus gibbus
-            - Bruchophagus lecomtei
-            - Bruchophagus roddi
-          counts:
-          - - - Bruchophagus abnormis
-              - 0
-            - - Bruchophagus acaciae
-              - 0
-            - - Bruchophagus albivena
-              - 0
-            - - Bruchophagus annamalaicus
-              - 0
-            - - Bruchophagus apoorvus
-              - 0
-            - - Bruchophagus astragali
-              - 0
-            - - Bruchophagus ater
-              - 0
-            - - Bruchophagus bajarii
-              - 0
-            - - Bruchophagus beijingensis
-              - 0
-            - - Bruchophagus binotatus
-              - 0
-            - - Bruchophagus borealis
-              - 0
-            - - Bruchophagus brachyscelidis
-              - 0
-            - - Bruchophagus brasiliensis
-              - 0
-            - - Bruchophagus brevipetiolatus
-              - 0
-            - - Bruchophagus bruchophagoides
-              - 0
-            - - Bruchophagus capitaticornis
-              - 0
-            - - Bruchophagus cecili
-              - 0
-            - - Bruchophagus chauceri
-              - 0
-            - - Bruchophagus ciriventris
-              - 0
-            - - Bruchophagus clelandi
-              - 0
-            - - Bruchophagus coluteae
-              - 0
-            - - Bruchophagus coronillae
-              - 0
-            - - Bruchophagus davidi
-              - 0
-            - - Bruchophagus dorycnii
-              - 0
-            - - Bruchophagus eleuther
-              - 0
-            - - Bruchophagus evolans
-              - 0
-            - - Bruchophagus filisilvae
-              - 0
-            - - Bruchophagus glycyrrhizae
-              - 0
-            - - Bruchophagus grassius
-              - 0
-            - - Bruchophagus grewiae
-              - 0
-            - - Bruchophagus grisselli
-              - 0
-            - - Bruchophagus haydni
-              - 0
-            - - Bruchophagus hedysari
-              - 0
-            - - Bruchophagus hippocrepidis
-              - 0
-            - - Bruchophagus houardi
-              - 0
-            - - Bruchophagus houstoniai
-              - 0
-            - - Bruchophagus huangchei
-              - 0
-            - - Bruchophagus incrassatus
-              - 0
-            - - Bruchophagus indigoferae
-              - 0
-            - - Bruchophagus interior
-              - 0
-            - - Bruchophagus intermedius
-              - 0
-            - - Bruchophagus justitia
-              - 0
-            - - Bruchophagus kononovae
-              - 0
-            - - Bruchophagus luteobasis
-              - 0
-            - - Bruchophagus lyubai
-              - 0
-            - - Bruchophagus macronycis
-              - 0
-            - - Bruchophagus macronyis
-              - 0
-            - - Bruchophagus maeterlincki
-              - 0
-            - - Bruchophagus mandelai
-              - 0
-            - - Bruchophagus manii
-              - 0
-            - - Bruchophagus maurus
-              - 0
-            - - Bruchophagus medicaginis
-              - 0
-            - - Bruchophagus mellipes
-              - 0
-            - - Bruchophagus microphtholmus
-              - 0
-            - - Bruchophagus mongolicus
-              - 0
-            - - Bruchophagus murrayi
-              - 0
-            - - Bruchophagus mutabilis
-              - 0
-            - - Bruchophagus natheni
-              - 0
-            - - Bruchophagus neepalensis
-              - 0
-            - - Bruchophagus negriensis
-              - 0
-            - - Bruchophagus niger
-              - 0
-            - - Bruchophagus nigrinotatus
-              - 0
-            - - Bruchophagus noctua
-              - 0
-            - - Bruchophagus noyesi
-              - 0
-            - - Bruchophagus ollenbachi
-              - 0
-            - - Bruchophagus opus
-              - 0
-            - - Bruchophagus orarius
-              - 0
-            - - Bruchophagus oxytropidis
-              - 0
-            - - Bruchophagus peethavarnus
-              - 0
-            - - Bruchophagus pidytes
-              - 0
-            - - Bruchophagus platypterus
-              - 0
-            - - Bruchophagus ponticus
-              - 0
-            - - Bruchophagus prathiaegus
-              - 0
-            - - Bruchophagus pseudobeijingensis
-              - 0
-            - - Bruchophagus quadriguttatus
-              - 0
-            - - Bruchophagus queenslandensis
-              - 0
-            - - Bruchophagus quinlani
-              - 0
-            - - Bruchophagus ravola
-              - 0
-            - - Bruchophagus rexus
-              - 0
-            - - Bruchophagus ribesi
-              - 0
-            - - Bruchophagus robiniae
-              - 0
-            - - Bruchophagus rostandi
-              - 0
-            - - Bruchophagus saxatilis
-              - 0
-            - - Bruchophagus scaposus
-              - 0
-            - - Bruchophagus sculptus
-              - 0
-            - - Bruchophagus secundus
-              - 0
-            - - Bruchophagus sensoriae
-              - 0
-            - - Bruchophagus seravschanicus
-              - 0
-            - - Bruchophagus seyali
-              - 0
-            - - Bruchophagus shonagatrus
-              - 0
-            - - Bruchophagus shonanethrus
-              - 0
-            - - Bruchophagus silvensis
-              - 0
-            - - Bruchophagus smirnoviae
-              - 0
-            - - Bruchophagus soror
-              - 0
-            - - Bruchophagus spotus
-              - 0
-            - - Bruchophagus striatifemur
-              - 0
-            - - Bruchophagus subsulcatus
-              - 0
-            - - Bruchophagus tagorei
-              - 0
-            - - Bruchophagus tasmanicus
-              - 0
-            - - Bruchophagus tasmaniensis
-              - 0
-            - - Bruchophagus tauricus
-              - 0
-            - - Bruchophagus terrae
-              - 0
-            - - Bruchophagus trigonellae
-              - 0
-            - - Bruchophagus verbasci
-              - 0
-            - - Bruchophagus vignae
-              - 0
-            - - Bruchophagus virginicus
-              - 0
-            - - Bruchophagus volux
-              - 0
-            - - Bruchophagus vulgaris
-              - 0
-            - - Bruchophagus yasumatsui
-              - 0
-            - - Bruchophagus abscedus
-              - 1
-            - - Bruchophagus asphodelinae
-              - 1
-            - - Bruchophagus caucasicus
-              - 1
-            - - Bruchophagus fellis
-              - 1
-            - - Bruchophagus gijswijti
-              - 1
-            - - Bruchophagus insulare
-              - 1
-            - - Bruchophagus mexicanus
-              - 1
-            - - Bruchophagus muli
-              - 1
-            - - Bruchophagus ononis
-              - 1
-            - - Bruchophagus phlei
-              - 1
-            - - Bruchophagus sophorae
-              - 1
-            - - Bruchophagus timaspidis
-              - 1
-            - - Bruchophagus gibbus
-              - 4
-            - - Bruchophagus lecomtei
-              - 9
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -2118,55 +933,172 @@ components:
           - Flag 5.3B
           numbers:
           - 2/23 (9%)
-          species:
-          - - - Bruchophagus acaciae
-              - 0
-            - - Bruchophagus albivena
-              - 0
-            - - Bruchophagus binotatus
-              - 0
-            - - Bruchophagus brachyscelidis
-              - 0
-            - - Bruchophagus chauceri
-              - 0
-            - - Bruchophagus clelandi
-              - 0
-            - - Bruchophagus davidi
-              - 0
-            - - Bruchophagus eleuther
-              - 0
-            - - Bruchophagus interior
-              - 0
-            - - Bruchophagus niger
-              - 0
-            - - Bruchophagus opus
-              - 0
-            - - Bruchophagus orarius
-              - 0
-            - - Bruchophagus pidytes
-              - 0
-            - - Bruchophagus ravola
-              - 0
-            - - Bruchophagus rostandi
-              - 0
-            - - Bruchophagus secundus
-              - 0
-            - - Bruchophagus silvensis
-              - 0
-            - - Bruchophagus soror
-              - 0
-            - - Bruchophagus tasmanicus
-              - 0
-            - - Bruchophagus volux
-              - 0
-            - - Bruchophagus vulgaris
-              - 0
-            - - Bruchophagus fellis
-              - 1
-            - - Bruchophagus roddi
-              - 18
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-d1aeb278aa:
+        - Bruchophagus roddi
+        - Bruchophagus lecomtei
+        - Bruchophagus gibbus
+        - Bruchophagus timaspidis
+        - Bruchophagus sophorae
+        - Bruchophagus phlei
+        - Bruchophagus ononis
+        - Bruchophagus muli
+        - Bruchophagus mexicanus
+        - Bruchophagus insulare
+        - Bruchophagus gijswijti
+        - Bruchophagus fellis
+        - Bruchophagus caucasicus
+        - Bruchophagus asphodelinae
+        - Bruchophagus abscedus
+        - Bruchophagus yasumatsui
+        - Bruchophagus vulgaris
+        - Bruchophagus volux
+        - Bruchophagus virginicus
+        - Bruchophagus vignae
+        - Bruchophagus verbasci
+        - Bruchophagus trigonellae
+        - Bruchophagus terrae
+        - Bruchophagus tauricus
+        - Bruchophagus tasmaniensis
+        - Bruchophagus tasmanicus
+        - Bruchophagus tagorei
+        - Bruchophagus subsulcatus
+        - Bruchophagus striatifemur
+        - Bruchophagus spotus
+        - Bruchophagus soror
+        - Bruchophagus smirnoviae
+        - Bruchophagus silvensis
+        - Bruchophagus shonanethrus
+        - Bruchophagus shonagatrus
+        - Bruchophagus seyali
+        - Bruchophagus seravschanicus
+        - Bruchophagus sensoriae
+        - Bruchophagus secundus
+        - Bruchophagus sculptus
+        - Bruchophagus scaposus
+        - Bruchophagus saxatilis
+        - Bruchophagus rostandi
+        - Bruchophagus robiniae
+        - Bruchophagus ribesi
+        - Bruchophagus rexus
+        - Bruchophagus ravola
+        - Bruchophagus quinlani
+        - Bruchophagus queenslandensis
+        - Bruchophagus quadriguttatus
+        - Bruchophagus pseudobeijingensis
+        - Bruchophagus prathiaegus
+        - Bruchophagus ponticus
+        - Bruchophagus platypterus
+        - Bruchophagus pidytes
+        - Bruchophagus peethavarnus
+        - Bruchophagus oxytropidis
+        - Bruchophagus orarius
+        - Bruchophagus opus
+        - Bruchophagus ollenbachi
+        - Bruchophagus noyesi
+        - Bruchophagus noctua
+        - Bruchophagus nigrinotatus
+        - Bruchophagus niger
+        - Bruchophagus negriensis
+        - Bruchophagus neepalensis
+        - Bruchophagus natheni
+        - Bruchophagus mutabilis
+        - Bruchophagus murrayi
+        - Bruchophagus mongolicus
+        - Bruchophagus microphtholmus
+        - Bruchophagus mellipes
+        - Bruchophagus medicaginis
+        - Bruchophagus maurus
+        - Bruchophagus manii
+        - Bruchophagus mandelai
+        - Bruchophagus maeterlincki
+        - Bruchophagus macronyis
+        - Bruchophagus macronycis
+        - Bruchophagus lyubai
+        - Bruchophagus luteobasis
+        - Bruchophagus kononovae
+        - Bruchophagus justitia
+        - Bruchophagus intermedius
+        - Bruchophagus interior
+        - Bruchophagus indigoferae
+        - Bruchophagus incrassatus
+        - Bruchophagus huangchei
+        - Bruchophagus houstoniai
+        - Bruchophagus houardi
+        - Bruchophagus hippocrepidis
+        - Bruchophagus hedysari
+        - Bruchophagus haydni
+        - Bruchophagus grisselli
+        - Bruchophagus grewiae
+        - Bruchophagus grassius
+        - Bruchophagus glycyrrhizae
+        - Bruchophagus filisilvae
+        - Bruchophagus evolans
+        - Bruchophagus eleuther
+        - Bruchophagus dorycnii
+        - Bruchophagus davidi
+        - Bruchophagus coronillae
+        - Bruchophagus coluteae
+        - Bruchophagus clelandi
+        - Bruchophagus ciriventris
+        - Bruchophagus chauceri
+        - Bruchophagus cecili
+        - Bruchophagus capitaticornis
+        - Bruchophagus bruchophagoides
+        - Bruchophagus brevipetiolatus
+        - Bruchophagus brasiliensis
+        - Bruchophagus brachyscelidis
+        - Bruchophagus borealis
+        - Bruchophagus binotatus
+        - Bruchophagus beijingensis
+        - Bruchophagus bajarii
+        - Bruchophagus ater
+        - Bruchophagus astragali
+        - Bruchophagus apoorvus
+        - Bruchophagus annamalaicus
+        - Bruchophagus albivena
+        - Bruchophagus acaciae
+        - Bruchophagus abnormis
+        country/dbcov-plot-relatedCountry-toi-d1aeb278aa:
+        - Bruchophagus roddi
+        - Bruchophagus fellis
+        - Bruchophagus vulgaris
+        - Bruchophagus volux
+        - Bruchophagus tasmanicus
+        - Bruchophagus soror
+        - Bruchophagus silvensis
+        - Bruchophagus secundus
+        - Bruchophagus rostandi
+        - Bruchophagus ravola
+        - Bruchophagus pidytes
+        - Bruchophagus orarius
+        - Bruchophagus opus
+        - Bruchophagus niger
+        - Bruchophagus interior
+        - Bruchophagus eleuther
+        - Bruchophagus davidi
+        - Bruchophagus clelandi
+        - Bruchophagus chauceri
+        - Bruchophagus brachyscelidis
+        - Bruchophagus binotatus
+        - Bruchophagus albivena
+        - Bruchophagus acaciae
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-d1aeb278aa:
+          Bruchophagus roddi: 18
+          Bruchophagus noctua: 0
+          Bruchophagus abnormis: 0
+        country/dbcov-plot-relatedCountry-toi-d1aeb278aa:
+          Bruchophagus roddi: 18
+          Bruchophagus orarius: 0
+          Bruchophagus acaciae: 0
   candidate:
   - assertions:
     - id: title
@@ -2196,18 +1128,6 @@ components:
       flex: 0.1
       value:
       - '182'
-    - id: min_bar_count
-      type: min
-      value: '124'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bruchophagus roddi
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '18'
     - id: country_message
       type: list
       value:
@@ -2232,378 +1152,6 @@ components:
           heading: Database coverage of species in genus Bruchophagus
           coverage_percent:
           - 12%
-          species_order:
-          - - Bruchophagus abnormis
-            - Bruchophagus acaciae
-            - Bruchophagus albivena
-            - Bruchophagus annamalaicus
-            - Bruchophagus apoorvus
-            - Bruchophagus astragali
-            - Bruchophagus ater
-            - Bruchophagus bajarii
-            - Bruchophagus beijingensis
-            - Bruchophagus binotatus
-            - Bruchophagus borealis
-            - Bruchophagus brachyscelidis
-            - Bruchophagus brasiliensis
-            - Bruchophagus brevipetiolatus
-            - Bruchophagus bruchophagoides
-            - Bruchophagus capitaticornis
-            - Bruchophagus cecili
-            - Bruchophagus chauceri
-            - Bruchophagus ciriventris
-            - Bruchophagus clelandi
-            - Bruchophagus coluteae
-            - Bruchophagus coronillae
-            - Bruchophagus davidi
-            - Bruchophagus dorycnii
-            - Bruchophagus eleuther
-            - Bruchophagus evolans
-            - Bruchophagus filisilvae
-            - Bruchophagus glycyrrhizae
-            - Bruchophagus grassius
-            - Bruchophagus grewiae
-            - Bruchophagus grisselli
-            - Bruchophagus haydni
-            - Bruchophagus hedysari
-            - Bruchophagus hippocrepidis
-            - Bruchophagus houardi
-            - Bruchophagus houstoniai
-            - Bruchophagus huangchei
-            - Bruchophagus incrassatus
-            - Bruchophagus indigoferae
-            - Bruchophagus interior
-            - Bruchophagus intermedius
-            - Bruchophagus justitia
-            - Bruchophagus kononovae
-            - Bruchophagus luteobasis
-            - Bruchophagus lyubai
-            - Bruchophagus macronycis
-            - Bruchophagus macronyis
-            - Bruchophagus maeterlincki
-            - Bruchophagus mandelai
-            - Bruchophagus manii
-            - Bruchophagus maurus
-            - Bruchophagus medicaginis
-            - Bruchophagus mellipes
-            - Bruchophagus microphtholmus
-            - Bruchophagus mongolicus
-            - Bruchophagus murrayi
-            - Bruchophagus mutabilis
-            - Bruchophagus natheni
-            - Bruchophagus neepalensis
-            - Bruchophagus negriensis
-            - Bruchophagus niger
-            - Bruchophagus nigrinotatus
-            - Bruchophagus noctua
-            - Bruchophagus noyesi
-            - Bruchophagus ollenbachi
-            - Bruchophagus opus
-            - Bruchophagus orarius
-            - Bruchophagus oxytropidis
-            - Bruchophagus peethavarnus
-            - Bruchophagus pidytes
-            - Bruchophagus platypterus
-            - Bruchophagus ponticus
-            - Bruchophagus prathiaegus
-            - Bruchophagus pseudobeijingensis
-            - Bruchophagus quadriguttatus
-            - Bruchophagus queenslandensis
-            - Bruchophagus quinlani
-            - Bruchophagus ravola
-            - Bruchophagus rexus
-            - Bruchophagus ribesi
-            - Bruchophagus robiniae
-            - Bruchophagus rostandi
-            - Bruchophagus saxatilis
-            - Bruchophagus scaposus
-            - Bruchophagus sculptus
-            - Bruchophagus secundus
-            - Bruchophagus sensoriae
-            - Bruchophagus seravschanicus
-            - Bruchophagus seyali
-            - Bruchophagus shonagatrus
-            - Bruchophagus shonanethrus
-            - Bruchophagus silvensis
-            - Bruchophagus smirnoviae
-            - Bruchophagus soror
-            - Bruchophagus spotus
-            - Bruchophagus striatifemur
-            - Bruchophagus subsulcatus
-            - Bruchophagus tagorei
-            - Bruchophagus tasmanicus
-            - Bruchophagus tasmaniensis
-            - Bruchophagus tauricus
-            - Bruchophagus terrae
-            - Bruchophagus trigonellae
-            - Bruchophagus verbasci
-            - Bruchophagus vignae
-            - Bruchophagus virginicus
-            - Bruchophagus volux
-            - Bruchophagus vulgaris
-            - Bruchophagus yasumatsui
-            - Bruchophagus abscedus
-            - Bruchophagus asphodelinae
-            - Bruchophagus caucasicus
-            - Bruchophagus fellis
-            - Bruchophagus gijswijti
-            - Bruchophagus insulare
-            - Bruchophagus mexicanus
-            - Bruchophagus muli
-            - Bruchophagus ononis
-            - Bruchophagus phlei
-            - Bruchophagus sophorae
-            - Bruchophagus timaspidis
-            - Bruchophagus gibbus
-            - Bruchophagus lecomtei
-            - Bruchophagus roddi
-          counts:
-          - - - Bruchophagus abnormis
-              - 0
-            - - Bruchophagus acaciae
-              - 0
-            - - Bruchophagus albivena
-              - 0
-            - - Bruchophagus annamalaicus
-              - 0
-            - - Bruchophagus apoorvus
-              - 0
-            - - Bruchophagus astragali
-              - 0
-            - - Bruchophagus ater
-              - 0
-            - - Bruchophagus bajarii
-              - 0
-            - - Bruchophagus beijingensis
-              - 0
-            - - Bruchophagus binotatus
-              - 0
-            - - Bruchophagus borealis
-              - 0
-            - - Bruchophagus brachyscelidis
-              - 0
-            - - Bruchophagus brasiliensis
-              - 0
-            - - Bruchophagus brevipetiolatus
-              - 0
-            - - Bruchophagus bruchophagoides
-              - 0
-            - - Bruchophagus capitaticornis
-              - 0
-            - - Bruchophagus cecili
-              - 0
-            - - Bruchophagus chauceri
-              - 0
-            - - Bruchophagus ciriventris
-              - 0
-            - - Bruchophagus clelandi
-              - 0
-            - - Bruchophagus coluteae
-              - 0
-            - - Bruchophagus coronillae
-              - 0
-            - - Bruchophagus davidi
-              - 0
-            - - Bruchophagus dorycnii
-              - 0
-            - - Bruchophagus eleuther
-              - 0
-            - - Bruchophagus evolans
-              - 0
-            - - Bruchophagus filisilvae
-              - 0
-            - - Bruchophagus glycyrrhizae
-              - 0
-            - - Bruchophagus grassius
-              - 0
-            - - Bruchophagus grewiae
-              - 0
-            - - Bruchophagus grisselli
-              - 0
-            - - Bruchophagus haydni
-              - 0
-            - - Bruchophagus hedysari
-              - 0
-            - - Bruchophagus hippocrepidis
-              - 0
-            - - Bruchophagus houardi
-              - 0
-            - - Bruchophagus houstoniai
-              - 0
-            - - Bruchophagus huangchei
-              - 0
-            - - Bruchophagus incrassatus
-              - 0
-            - - Bruchophagus indigoferae
-              - 0
-            - - Bruchophagus interior
-              - 0
-            - - Bruchophagus intermedius
-              - 0
-            - - Bruchophagus justitia
-              - 0
-            - - Bruchophagus kononovae
-              - 0
-            - - Bruchophagus luteobasis
-              - 0
-            - - Bruchophagus lyubai
-              - 0
-            - - Bruchophagus macronycis
-              - 0
-            - - Bruchophagus macronyis
-              - 0
-            - - Bruchophagus maeterlincki
-              - 0
-            - - Bruchophagus mandelai
-              - 0
-            - - Bruchophagus manii
-              - 0
-            - - Bruchophagus maurus
-              - 0
-            - - Bruchophagus medicaginis
-              - 0
-            - - Bruchophagus mellipes
-              - 0
-            - - Bruchophagus microphtholmus
-              - 0
-            - - Bruchophagus mongolicus
-              - 0
-            - - Bruchophagus murrayi
-              - 0
-            - - Bruchophagus mutabilis
-              - 0
-            - - Bruchophagus natheni
-              - 0
-            - - Bruchophagus neepalensis
-              - 0
-            - - Bruchophagus negriensis
-              - 0
-            - - Bruchophagus niger
-              - 0
-            - - Bruchophagus nigrinotatus
-              - 0
-            - - Bruchophagus noctua
-              - 0
-            - - Bruchophagus noyesi
-              - 0
-            - - Bruchophagus ollenbachi
-              - 0
-            - - Bruchophagus opus
-              - 0
-            - - Bruchophagus orarius
-              - 0
-            - - Bruchophagus oxytropidis
-              - 0
-            - - Bruchophagus peethavarnus
-              - 0
-            - - Bruchophagus pidytes
-              - 0
-            - - Bruchophagus platypterus
-              - 0
-            - - Bruchophagus ponticus
-              - 0
-            - - Bruchophagus prathiaegus
-              - 0
-            - - Bruchophagus pseudobeijingensis
-              - 0
-            - - Bruchophagus quadriguttatus
-              - 0
-            - - Bruchophagus queenslandensis
-              - 0
-            - - Bruchophagus quinlani
-              - 0
-            - - Bruchophagus ravola
-              - 0
-            - - Bruchophagus rexus
-              - 0
-            - - Bruchophagus ribesi
-              - 0
-            - - Bruchophagus robiniae
-              - 0
-            - - Bruchophagus rostandi
-              - 0
-            - - Bruchophagus saxatilis
-              - 0
-            - - Bruchophagus scaposus
-              - 0
-            - - Bruchophagus sculptus
-              - 0
-            - - Bruchophagus secundus
-              - 0
-            - - Bruchophagus sensoriae
-              - 0
-            - - Bruchophagus seravschanicus
-              - 0
-            - - Bruchophagus seyali
-              - 0
-            - - Bruchophagus shonagatrus
-              - 0
-            - - Bruchophagus shonanethrus
-              - 0
-            - - Bruchophagus silvensis
-              - 0
-            - - Bruchophagus smirnoviae
-              - 0
-            - - Bruchophagus soror
-              - 0
-            - - Bruchophagus spotus
-              - 0
-            - - Bruchophagus striatifemur
-              - 0
-            - - Bruchophagus subsulcatus
-              - 0
-            - - Bruchophagus tagorei
-              - 0
-            - - Bruchophagus tasmanicus
-              - 0
-            - - Bruchophagus tasmaniensis
-              - 0
-            - - Bruchophagus tauricus
-              - 0
-            - - Bruchophagus terrae
-              - 0
-            - - Bruchophagus trigonellae
-              - 0
-            - - Bruchophagus verbasci
-              - 0
-            - - Bruchophagus vignae
-              - 0
-            - - Bruchophagus virginicus
-              - 0
-            - - Bruchophagus volux
-              - 0
-            - - Bruchophagus vulgaris
-              - 0
-            - - Bruchophagus yasumatsui
-              - 0
-            - - Bruchophagus abscedus
-              - 1
-            - - Bruchophagus asphodelinae
-              - 1
-            - - Bruchophagus caucasicus
-              - 1
-            - - Bruchophagus fellis
-              - 1
-            - - Bruchophagus gijswijti
-              - 1
-            - - Bruchophagus insulare
-              - 1
-            - - Bruchophagus mexicanus
-              - 1
-            - - Bruchophagus muli
-              - 1
-            - - Bruchophagus ononis
-              - 1
-            - - Bruchophagus phlei
-              - 1
-            - - Bruchophagus sophorae
-              - 1
-            - - Bruchophagus timaspidis
-              - 1
-            - - Bruchophagus gibbus
-              - 4
-            - - Bruchophagus lecomtei
-              - 9
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -2613,55 +1161,172 @@ components:
           - Flag 5.3B
           numbers:
           - 2/23 (9%)
-          species:
-          - - - Bruchophagus acaciae
-              - 0
-            - - Bruchophagus albivena
-              - 0
-            - - Bruchophagus binotatus
-              - 0
-            - - Bruchophagus brachyscelidis
-              - 0
-            - - Bruchophagus chauceri
-              - 0
-            - - Bruchophagus clelandi
-              - 0
-            - - Bruchophagus davidi
-              - 0
-            - - Bruchophagus eleuther
-              - 0
-            - - Bruchophagus interior
-              - 0
-            - - Bruchophagus niger
-              - 0
-            - - Bruchophagus opus
-              - 0
-            - - Bruchophagus orarius
-              - 0
-            - - Bruchophagus pidytes
-              - 0
-            - - Bruchophagus ravola
-              - 0
-            - - Bruchophagus rostandi
-              - 0
-            - - Bruchophagus secundus
-              - 0
-            - - Bruchophagus silvensis
-              - 0
-            - - Bruchophagus soror
-              - 0
-            - - Bruchophagus tasmanicus
-              - 0
-            - - Bruchophagus volux
-              - 0
-            - - Bruchophagus vulgaris
-              - 0
-            - - Bruchophagus fellis
-              - 1
-            - - Bruchophagus roddi
-              - 18
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-candidate-d1aeb278aa:
+        - Bruchophagus roddi
+        - Bruchophagus lecomtei
+        - Bruchophagus gibbus
+        - Bruchophagus timaspidis
+        - Bruchophagus sophorae
+        - Bruchophagus phlei
+        - Bruchophagus ononis
+        - Bruchophagus muli
+        - Bruchophagus mexicanus
+        - Bruchophagus insulare
+        - Bruchophagus gijswijti
+        - Bruchophagus fellis
+        - Bruchophagus caucasicus
+        - Bruchophagus asphodelinae
+        - Bruchophagus abscedus
+        - Bruchophagus yasumatsui
+        - Bruchophagus vulgaris
+        - Bruchophagus volux
+        - Bruchophagus virginicus
+        - Bruchophagus vignae
+        - Bruchophagus verbasci
+        - Bruchophagus trigonellae
+        - Bruchophagus terrae
+        - Bruchophagus tauricus
+        - Bruchophagus tasmaniensis
+        - Bruchophagus tasmanicus
+        - Bruchophagus tagorei
+        - Bruchophagus subsulcatus
+        - Bruchophagus striatifemur
+        - Bruchophagus spotus
+        - Bruchophagus soror
+        - Bruchophagus smirnoviae
+        - Bruchophagus silvensis
+        - Bruchophagus shonanethrus
+        - Bruchophagus shonagatrus
+        - Bruchophagus seyali
+        - Bruchophagus seravschanicus
+        - Bruchophagus sensoriae
+        - Bruchophagus secundus
+        - Bruchophagus sculptus
+        - Bruchophagus scaposus
+        - Bruchophagus saxatilis
+        - Bruchophagus rostandi
+        - Bruchophagus robiniae
+        - Bruchophagus ribesi
+        - Bruchophagus rexus
+        - Bruchophagus ravola
+        - Bruchophagus quinlani
+        - Bruchophagus queenslandensis
+        - Bruchophagus quadriguttatus
+        - Bruchophagus pseudobeijingensis
+        - Bruchophagus prathiaegus
+        - Bruchophagus ponticus
+        - Bruchophagus platypterus
+        - Bruchophagus pidytes
+        - Bruchophagus peethavarnus
+        - Bruchophagus oxytropidis
+        - Bruchophagus orarius
+        - Bruchophagus opus
+        - Bruchophagus ollenbachi
+        - Bruchophagus noyesi
+        - Bruchophagus noctua
+        - Bruchophagus nigrinotatus
+        - Bruchophagus niger
+        - Bruchophagus negriensis
+        - Bruchophagus neepalensis
+        - Bruchophagus natheni
+        - Bruchophagus mutabilis
+        - Bruchophagus murrayi
+        - Bruchophagus mongolicus
+        - Bruchophagus microphtholmus
+        - Bruchophagus mellipes
+        - Bruchophagus medicaginis
+        - Bruchophagus maurus
+        - Bruchophagus manii
+        - Bruchophagus mandelai
+        - Bruchophagus maeterlincki
+        - Bruchophagus macronyis
+        - Bruchophagus macronycis
+        - Bruchophagus lyubai
+        - Bruchophagus luteobasis
+        - Bruchophagus kononovae
+        - Bruchophagus justitia
+        - Bruchophagus intermedius
+        - Bruchophagus interior
+        - Bruchophagus indigoferae
+        - Bruchophagus incrassatus
+        - Bruchophagus huangchei
+        - Bruchophagus houstoniai
+        - Bruchophagus houardi
+        - Bruchophagus hippocrepidis
+        - Bruchophagus hedysari
+        - Bruchophagus haydni
+        - Bruchophagus grisselli
+        - Bruchophagus grewiae
+        - Bruchophagus grassius
+        - Bruchophagus glycyrrhizae
+        - Bruchophagus filisilvae
+        - Bruchophagus evolans
+        - Bruchophagus eleuther
+        - Bruchophagus dorycnii
+        - Bruchophagus davidi
+        - Bruchophagus coronillae
+        - Bruchophagus coluteae
+        - Bruchophagus clelandi
+        - Bruchophagus ciriventris
+        - Bruchophagus chauceri
+        - Bruchophagus cecili
+        - Bruchophagus capitaticornis
+        - Bruchophagus bruchophagoides
+        - Bruchophagus brevipetiolatus
+        - Bruchophagus brasiliensis
+        - Bruchophagus brachyscelidis
+        - Bruchophagus borealis
+        - Bruchophagus binotatus
+        - Bruchophagus beijingensis
+        - Bruchophagus bajarii
+        - Bruchophagus ater
+        - Bruchophagus astragali
+        - Bruchophagus apoorvus
+        - Bruchophagus annamalaicus
+        - Bruchophagus albivena
+        - Bruchophagus acaciae
+        - Bruchophagus abnormis
+        country/dbcov-plot-relatedCountry-candidate-d1aeb278aa:
+        - Bruchophagus roddi
+        - Bruchophagus fellis
+        - Bruchophagus vulgaris
+        - Bruchophagus volux
+        - Bruchophagus tasmanicus
+        - Bruchophagus soror
+        - Bruchophagus silvensis
+        - Bruchophagus secundus
+        - Bruchophagus rostandi
+        - Bruchophagus ravola
+        - Bruchophagus pidytes
+        - Bruchophagus orarius
+        - Bruchophagus opus
+        - Bruchophagus niger
+        - Bruchophagus interior
+        - Bruchophagus eleuther
+        - Bruchophagus davidi
+        - Bruchophagus clelandi
+        - Bruchophagus chauceri
+        - Bruchophagus brachyscelidis
+        - Bruchophagus binotatus
+        - Bruchophagus albivena
+        - Bruchophagus acaciae
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-candidate-d1aeb278aa:
+          Bruchophagus roddi: 18
+          Bruchophagus noctua: 0
+          Bruchophagus abnormis: 0
+        country/dbcov-plot-relatedCountry-candidate-d1aeb278aa:
+          Bruchophagus roddi: 18
+          Bruchophagus orarius: 0
+          Bruchophagus acaciae: 0
   assertions:
   - id: targets
     type: exact
@@ -7892,6 +6557,155 @@ provenance:
     fields:
     - targets
     - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Bruchophagus
+      charts:
+      - chart: related/dbcov-plot-related-pmi-4454cfce16
+        display_order: top to bottom
+        rows: 124
+        selected:
+        - position: 1
+          species: Bruchophagus roddi
+          count: 18
+        - position: 62
+          species: Bruchophagus noctua
+          count: 0
+        - position: 124
+          species: Bruchophagus abnormis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-pmi-4454cfce16
+        display_order: top to bottom
+        rows: 23
+        selected:
+        - position: 1
+          species: Bruchophagus roddi
+          count: 18
+        - position: 12
+          species: Bruchophagus orarius
+          count: 0
+        - position: 23
+          species: Bruchophagus acaciae
+          count: 0
+    - role: toi
+      taxon: Bruchophagus abnormis
+      charts:
+      - chart: related/dbcov-plot-related-toi-b5c8d7daa7
+        display_order: top to bottom
+        rows: 124
+        selected:
+        - position: 1
+          species: Bruchophagus roddi
+          count: 18
+        - position: 62
+          species: Bruchophagus noctua
+          count: 0
+        - position: 124
+          species: Bruchophagus abnormis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-toi-b5c8d7daa7
+        display_order: top to bottom
+        rows: 23
+        selected:
+        - position: 1
+          species: Bruchophagus roddi
+          count: 18
+        - position: 12
+          species: Bruchophagus orarius
+          count: 0
+        - position: 23
+          species: Bruchophagus acaciae
+          count: 0
+    - role: toi
+      taxon: Bruchophagus abscedus
+      charts:
+      - chart: related/dbcov-plot-related-toi-0fb824b5bd
+        display_order: top to bottom
+        rows: 124
+        selected:
+        - position: 1
+          species: Bruchophagus roddi
+          count: 18
+        - position: 62
+          species: Bruchophagus noctua
+          count: 0
+        - position: 124
+          species: Bruchophagus abnormis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-toi-0fb824b5bd
+        display_order: top to bottom
+        rows: 23
+        selected:
+        - position: 1
+          species: Bruchophagus roddi
+          count: 18
+        - position: 12
+          species: Bruchophagus orarius
+          count: 0
+        - position: 23
+          species: Bruchophagus acaciae
+          count: 0
+    - role: toi
+      taxon: Bruchophagus muli
+      charts:
+      - chart: related/dbcov-plot-related-toi-d1aeb278aa
+        display_order: top to bottom
+        rows: 124
+        selected:
+        - position: 1
+          species: Bruchophagus roddi
+          count: 18
+        - position: 62
+          species: Bruchophagus noctua
+          count: 0
+        - position: 124
+          species: Bruchophagus abnormis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-toi-d1aeb278aa
+        display_order: top to bottom
+        rows: 23
+        selected:
+        - position: 1
+          species: Bruchophagus roddi
+          count: 18
+        - position: 12
+          species: Bruchophagus orarius
+          count: 0
+        - position: 23
+          species: Bruchophagus acaciae
+          count: 0
+    - role: candidate
+      taxon: Bruchophagus muli
+      charts:
+      - chart: related/dbcov-plot-related-candidate-d1aeb278aa
+        display_order: top to bottom
+        rows: 124
+        selected:
+        - position: 1
+          species: Bruchophagus roddi
+          count: 18
+        - position: 62
+          species: Bruchophagus noctua
+          count: 0
+        - position: 124
+          species: Bruchophagus abnormis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-candidate-d1aeb278aa
+        display_order: top to bottom
+        rows: 23
+        selected:
+        - position: 1
+          species: Bruchophagus roddi
+          count: 18
+        - position: 12
+          species: Bruchophagus orarius
+          count: 0
+        - position: 23
+          species: Bruchophagus acaciae
+          count: 0
   publication_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_04_2026-11-23_04_32_25.html
     sha256: a407e98c6c5aeba360f0d21dba56b1f75c37499686fa3edeff721c48ca43008b

@@ -201,18 +201,6 @@ components:
       flex: 0.1
       value:
       - '3'
-    - id: min_bar_count
-      type: min
-      value: '3'
-    - id: first_bar_species
-      type: list
-      value:
-      - Pelamoviroid latenspruni
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '7272'
     - id: country_message
       type: list
       value:
@@ -238,15 +226,6 @@ components:
           heading: Database coverage of species in genus Pelamoviroid
           coverage_percent:
           - 100%
-          species_order:
-          - - Apple hammerhead viroid
-            - Chrysanthemum chlorotic mottle viroid
-            - Peach latent mosaic viroid
-          counts:
-          - - - Apple hammerhead viroid
-              - 230
-            - - Chrysanthemum chlorotic mottle viroid
-              - 585
           messages:
           - 'The reference data supports species in this genus well Reasoning: >90% of related taxa have reference sequence(s)'
         country:
@@ -254,8 +233,22 @@ components:
           heading: Database coverage of species in genus Pelamoviroid that occur in country of origin
           flag3: []
           numbers: []
-          species: []
           messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-pmi-b044a9bdf9:
+        - Peach latent mosaic viroid
+        - Chrysanthemum chlorotic mottle viroid
+        - Apple hammerhead viroid
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-pmi-b044a9bdf9:
+          Peach latent mosaic viroid: 7272
+          Chrysanthemum chlorotic mottle viroid: 585
+          Apple hammerhead viroid: 230
   toi:
   - assertions:
     - id: title
@@ -285,18 +278,6 @@ components:
       flex: 0.1
       value:
       - '3'
-    - id: min_bar_count
-      type: min
-      value: '3'
-    - id: first_bar_species
-      type: list
-      value:
-      - Pelamoviroid latenspruni
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '7272'
     - id: country_message
       type: list
       value:
@@ -322,15 +303,6 @@ components:
           heading: Database coverage of species in genus Pelamoviroid
           coverage_percent:
           - 100%
-          species_order:
-          - - Apple hammerhead viroid
-            - Chrysanthemum chlorotic mottle viroid
-            - Peach latent mosaic viroid
-          counts:
-          - - - Apple hammerhead viroid
-              - 230
-            - - Chrysanthemum chlorotic mottle viroid
-              - 585
           messages:
           - 'The reference data supports species in this genus well Reasoning: >90% of related taxa have reference sequence(s)'
         country:
@@ -338,8 +310,22 @@ components:
           heading: Database coverage of species in genus Pelamoviroid that occur in country of origin
           flag3: []
           numbers: []
-          species: []
           messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-b044a9bdf9:
+        - Peach latent mosaic viroid
+        - Chrysanthemum chlorotic mottle viroid
+        - Apple hammerhead viroid
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-b044a9bdf9:
+          Peach latent mosaic viroid: 7272
+          Chrysanthemum chlorotic mottle viroid: 585
+          Apple hammerhead viroid: 230
   candidate:
   - assertions:
     - id: title
@@ -369,18 +355,6 @@ components:
       flex: 0.1
       value:
       - '3'
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - Pelamoviroid latenspruni
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '7272'
     - id: country_message
       type: list
       value:
@@ -400,6 +374,13 @@ components:
           present: false
         country:
           present: false
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   assertions:
   - id: targets
     type: exact
@@ -2754,6 +2735,45 @@ provenance:
     fields:
     - targets
     - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Apple hammerhead viroid
+      charts:
+      - chart: related/dbcov-plot-related-pmi-b044a9bdf9
+        display_order: top to bottom
+        rows: 3
+        selected:
+        - position: 1
+          species: Peach latent mosaic viroid
+          count: 7272
+        - position: 2
+          species: Chrysanthemum chlorotic mottle viroid
+          count: 585
+        - position: 3
+          species: Apple hammerhead viroid
+          count: 230
+    - role: toi
+      taxon: Apple hammerhead viroid
+      charts:
+      - chart: related/dbcov-plot-related-toi-b044a9bdf9
+        display_order: top to bottom
+        rows: 3
+        selected:
+        - position: 1
+          species: Peach latent mosaic viroid
+          count: 7272
+        - position: 2
+          species: Chrysanthemum chlorotic mottle viroid
+          count: 585
+        - position: 3
+          species: Apple hammerhead viroid
+          count: 230
+    - role: candidate
+      taxon: Pelamoviroid malleusmali
+      charts: []
   publication_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653_2026-11-23_04_32_25.html
     sha256: 7dabe0a63d08ce91b9c7c958658e5a8ac07238cd98ecb9bab8a1b8a09d61ff34

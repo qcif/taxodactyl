@@ -134,13 +134,124 @@ def test_all_sample_selections_match_fixture_membership():
 
 
 def test_later_chart_maximum_is_not_treated_as_legacy():
-    """Only the first chart has a maximum count covered by a legacy check."""
-    from copy import deepcopy
-    from lib.additions import coverage_additions
-    value = {'maps': [], 'messages': [], 'target': {'present': False},
-             'country': {'present': False},
-             'related': {'present': True, 'heading': 'Related', 'numbers': [],
-                         'messages': [], 'species': [[['A', 4]], [['B', 8]]]}}
-    changed = deepcopy(value)
-    changed['related']['species'][1][0][1] = 9
-    assert exact(coverage_additions(value), coverage_additions(changed)).is_drifted()
+    """A selected maximum in a later chart is still checked by species."""
+    assertion = chart_assertion('species_counts', {'related/second': {'B': 100}},
+                                {'related/first': [['A', 4]], 'related/second': [['B', 111]]})
+    assert assertion.is_drifted()
+    assert assertion.differences()[0][1]['allowed'] == [90, 110]
+
+
+def chart_assertion(kind, expected, observed):
+    """Build a typed chart assertion from controlled inputs."""
+    assertion = Assertion({'id': 'chart', 'type': kind, 'value': expected}, 'database_coverage', 'sample')
+    assertion.set_observed(observed)
+    return assertion
+
+
+def test_species_membership_is_unordered_and_grouped():
+    """Reordering passes and membership drift reports names once."""
+    assertion = chart_assertion('species_membership', {'related/chart': ['A', 'B']}, {'related/chart': ['B', 'A']})
+    assert not assertion.is_drifted()
+    assertion.set_observed({'related/chart': ['B', 'C']})
+    assert assertion.is_drifted()
+    differences = assertion.differences()
+    assert len(differences) == 1
+    assert differences[0][2] == {'missing': ['A'], 'unexpected': ['C'], 'duplicates': []}
+
+
+@pytest.mark.parametrize('observed', [None, {}, {'country/chart': ['A']}, {'related/chart': ['A', 'A']}])
+def test_species_membership_rejects_missing_wrong_chart_and_duplicates(observed):
+    """Missing observations, wrong associations and duplicate names fail."""
+    assert chart_assertion('species_membership', {'related/chart': ['A']}, observed).is_drifted()
+
+
+@pytest.mark.parametrize('expected,observed,passes', [
+    (0, 0, True), (0, 1, False), (1, 0, True), (1, 2, True), (1, 3, False),
+    (5, 4, True), (5, 6, True), (5, 3, False), (5, 7, False),
+    (100, 90, True), (100, 110, True), (100, 89, False), (100, 111, False),
+    (1, -1, False), (5, None, False), (5, '5', False), (5, True, False), (5, 5.5, False),
+])
+def test_sampled_counts_use_existing_integer_tolerance(expected, observed, passes):
+    """Named count checks use the existing rounded inclusive bounds."""
+    assertion = chart_assertion('species_counts', {'related/chart': {'A': expected}}, {'related/chart': [['B', 999], ['A', observed]]})
+    assert assertion.is_drifted() is not passes
+    assert assertion.flex == 0.1
+
+
+def test_sampled_counts_ignore_unselected_counts_but_keep_species_identity():
+    """New or reordered rows never retarget an existing count assertion."""
+    assertion = chart_assertion('species_counts', {'related/chart': {'A': 100}}, {'related/chart': [['B', 1000], ['A', 105]]})
+    assert not assertion.is_drifted()
+    assert assertion.is_drifted(strict=True)
+    assertion.set_observed({'related/chart': [['B', 100]]})
+    assert assertion.is_drifted()
+    assert 'A' in assertion.differences()[0][0]
+
+
+@pytest.mark.parametrize('kind', ['species_membership', 'species_counts'])
+def test_chart_empty_and_missing_are_distinct(kind):
+    """An empty chart contract passes only with a collected empty result."""
+    assert not chart_assertion(kind, {}, {}).is_drifted()
+    assert chart_assertion(kind, {}, None).is_drifted()
+    assert chart_assertion(kind, None, {}).is_drifted()
+
+
+def test_chart_contract_round_trip_and_review(tmp_path):
+    """Typed chart fields retain fixed names and tolerance in YAML and review."""
+    from conftest import _drift_records
+    from lib.render import render_html
+    report = Report.from_schema('sample')
+    row = report.extend_group('database_coverage', 'pmi', name='Target')
+    row.chart_species.raw_value = {'related/chart': ['A', 'B']}
+    row.chart_counts.raw_value = {'related/chart': {'A': 100}}
+    path = tmp_path / 'charts.yaml'
+    report.to_yaml(path, source='expected')
+    restored = parse_yaml(path)
+    row = restored.database_coverage.pmi[0]
+    assert row.chart_counts.expected == {'related/chart': {'A': 100}}
+    assert row.chart_counts.flex == 0.1
+    row.chart_species.set_observed({'related/chart': ['B', 'C']})
+    row.chart_counts.set_observed({'related/chart': [['A', 111], ['C', 200]]})
+    partial = Report('sample', [row.chart_species, row.chart_counts])
+    partial.database_coverage.pmi = [row]
+    partial.database_coverage.toi = []
+    partial.database_coverage.candidate = []
+    records = [r for r in _drift_records(partial) if r['type'] in ('species_counts', 'species_membership')]
+    assert len(records) == 2
+    page = render_html({'results': [{'sample_id': 'sample', 'outcome': 'failed', 'drifted': records}]})
+    assert 'missing' in page and 'unexpected' in page and 'allowed' in page
+    assert row.chart_counts.observed_for_yaml() == {'related/chart': {'A': 111}}
+
+
+@pytest.mark.parametrize('names', [[], ['A'], ['A', 'B'], ['A', 'B', 'C'], ['A', 'B', 'C', 'D']])
+def test_ingest_selection_cardinality(names):
+    """Initial selection covers small charts without selecting a species twice."""
+    assertion = chart_assertion('species_counts', None, {'related/chart': [[name, 10] for name in names]})
+    selected = assertion.observed_for_yaml()['related/chart']
+    assert len(selected) == min(3, len(names))
+    if names:
+        assert list(selected) == list(dict.fromkeys([names[0], names[(len(names)-1)//2], names[-1]]))
+
+
+def test_coverage_fixture_selections_are_complete_and_fixed():
+    """Every chart retains full membership and its provenance-backed selection."""
+    from pathlib import Path
+    paths = sorted((Path(__file__).resolve().parent / 'expected').glob('*.yaml'))
+    assert len(paths) == 20
+    for path in paths:
+        report = parse_yaml(path)
+        provenance = report.provenance['database_coverage']['chart_selection']
+        for role in ('pmi', 'toi', 'candidate'):
+            for row in getattr(report.database_coverage, role):
+                from lib.report import coverage_subject
+                target = coverage_subject(row.title.expected)
+                evidence = next(record for record in provenance if record['role'] == role and record['taxon'] == target)
+                assert row.chart_counts.flex == 0.1
+                assert row.chart_counts.expected.keys() == row.chart_species.expected.keys()
+                for chart, species in row.chart_species.expected.items():
+                    counts = row.chart_counts.expected[chart]
+                    assert len(counts) == min(3, len(species))
+                    assert set(counts) <= set(species)
+                    record = next(record for record in evidence['charts'] if record['chart'] == chart)
+                    assert counts == {entry['species']: entry['count'] for entry in record['selected']}
+                    assert [species[entry['position'] - 1] for entry in record['selected']] == list(counts)
