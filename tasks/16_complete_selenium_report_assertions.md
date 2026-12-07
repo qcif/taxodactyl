@@ -1,6 +1,6 @@
 # Task 16 — Complete Selenium report-value assertions
 
-**Status:** active
+**Status:** awaiting-close-out
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
 **Implementation authorization:** authorised by the user on 2026-12-07 for the coverage-chart revision in section 6. The implementation authorised on 2026-12-06 remains complete for its earlier scope.
@@ -1031,3 +1031,6 @@ Push remains blocked by the previously recorded automatic approval rejection;
 this revision did not retry the push. Explicit approval to push the concrete
 branch to `https://github.com/qcif/taxodactyl.git` is still required. No PR was
 created and the branch has not been merged into main.
+
+Coverage-chart implementation commit: `892a497`. Status: awaiting close-out
+after code review.
