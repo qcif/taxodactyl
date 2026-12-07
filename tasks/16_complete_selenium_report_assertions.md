@@ -1,6 +1,6 @@
 # Task 16 — Complete Selenium report-value assertions
 
-**Status:** active
+**Status:** awaiting-close-out
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
 **Implementation authorization:** sections 7–10 authorised on 2026-12-08; sections 11 and 12 explicitly authorised on 2026-12-10 through speckit-implement.
