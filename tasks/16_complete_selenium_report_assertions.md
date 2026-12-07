@@ -1,16 +1,25 @@
 # Task 16 — Complete Selenium report-value assertions
 
-**Status:** awaiting-close-out
+**Status:** active
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
-**Implementation authorization:** revision authorised by the user on 2026-12-06.
-**Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve every existing Selenium assertion value, including blank values and values that differ from those reports.
+**Implementation authorization:** pending explicit user instruction for the 2026-12-07 coverage-chart revision in section 6. The implementation authorised on 2026-12-06 remains complete for its earlier scope.
+**Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve existing Selenium assertion values, including blanks, except the explicitly superseded related/country chart assertions in section 6. For those charts, check complete unordered species membership and up to three fixed species counts with the existing ±10% integer tolerance.
 
 ## Overview
 
 Core now checks workflow rules and file relationships, but leaves report values to Selenium. Selenium checks some of these only partially, and others not at all. Add complete checks of the report's tables, flags, source records, coverage results and tree labels. Keep the existing core checks and Selenium baselines. A failure against an old baseline remains evidence for review; it is not permission to update that baseline.
 
 The user chose implementer-run validation and user review of drift and new expectations on 2026-12-04. The earlier implementation was authorised on 2026-12-04; this revision was authorised for implementation on 2026-12-06. Close-out happens after code review.
+
+The 2026-12-07 revision addresses noisy coverage-chart differences: adding or
+reordering a species must not shift every later comparison. Compare the full
+species membership once per related or country chart, showing missing and
+unexpected names. Check counts for three species chosen once from the baseline
+(first, middle and last), then find those species by name in later reports.
+Apply the existing 10% count tolerance. This request revises the task only;
+implementation of this new scope is pending. Earlier validation in Outcomes
+belongs to the previous revision.
 
 ## Source material
 
@@ -48,7 +57,7 @@ Create a sample-by-field coverage inventory in the implementation evidence. Map 
 | `candidates.csv`, `candidates.json`, `candidates_count.txt`, `assigned_taxonomy.csv`, `taxa_of_concern_detected.csv` | Overview, candidate and TOI tables: complete rows, species/taxa, displayed counts/identities and match results. Audit existing checks before adding missing fields. |
 | `1.flag`, `2.flag`, `7.flag` | Exact displayed flag codes for every sample, including explicit NA states. Keep existing flag assertions, including blanks. Add only missing flags under the existing subject/section; do not add a second aggregate flag assertion. |
 | `4.flag`, `aggregated_sources.json` | Per-candidate flag 4 and complete displayed source accession groups, preserving which accession belongs to which publication/source. Include available publication metadata; retain existing source counts. |
-| Coverage in issue #380 (not stored as readable values in the scenario snapshot) | Exact PMI/TOI/candidate target membership, flags 5.1/5.2/5.3, target/related/country states and messages, displayed record counts, all related and in-country species/count pairs, map presence and no-map explanation. |
+| Coverage in issue #380 (not stored as readable values in the scenario snapshot) | Exact PMI/TOI/candidate target membership, flags 5.1/5.2/5.3, target/related/country states and messages, displayed record counts, all related and in-country species membership plus fixed sampled counts (section 6), map presence and no-map explanation. |
 | `candidates_phylogeny.nwk`, `candidates_phylogeny.fasta` | Complete displayed leaf accession/label mapping and query leaf, plus explicit no-tree outcome. Keep title/minimum-node checks. |
 | `candidates_identity_boxplot.png` | Check the report's image/plot availability and alternative message where applicable; do not snapshot pixels or infer hidden scientific values from the image. |
 | `all_hits.fasta`, `candidates.fasta`, other raw/intermediate files | Keep raw-file integrity and relationships in core. Do not reproduce file hashes as browser assertions. |
@@ -59,32 +68,32 @@ Audit other exposed report sections (input metadata/sequence, result explanation
 
 Extend `test/selenium/lib/report.py` and `test/selenium/lib/schema.py` with explicit exact scalar/collection comparison as needed. Existing `list` means substring membership, allows extra items, and parses an empty list as no expectation; `drifted()` ignores an unobserved value. These semantics cannot enforce the new contract.
 
-- New collection fields must detect missing, additional, duplicate and changed entries. Compare ordered rows where presentation order is meaningful; for unordered collections, normalize order while retaining multiplicity. Keep species/count and source/accession associations intact.
+- New collection fields must detect missing, additional, duplicate and changed entries. Coverage-chart species membership uses the order-independent contract in section 6; count checks there cover only its fixed selections. Compare ordered rows where presentation order is meaningful; for unordered collections, normalize order while retaining multiplicity. Keep species/count and source/accession associations intact.
 - Distinguish an expected empty list from an absent expectation, and a legitimate absent UI section from a collector that did not run. Missing new required expectations/observations must fail with sample, component, role/taxon and field context.
 - Preserve existing assertion values, types and tolerances. Do not globally tighten legacy `list` behavior to disguise a baseline migration. Add only missing checks in the existing components. Do not shadow partial or blank legacy assertions with a duplicate complete assertion; retain their existing values and semantics.
-- New exact fields must not inherit the existing ±10% GenBank count tolerance by accident. Keep legacy tolerance fields untouched; use explicit expectations for new displayed values and report drift.
+- New exact fields must not inherit the existing ±10% GenBank count tolerance by accident. Section 6 explicitly applies that tolerance to sampled related/country species counts; retain the other existing tolerances and exact fields.
 - Ensure new structured values survive YAML parsing, serialization and `test-report.json`/review rendering. Update `test/selenium/lib/render.py` and `test/selenium/lib/templates/review.html.j2` only if needed for readable differences. Avoid introducing a separate fixture framework.
 
 ### 3. Extend existing collectors
 
 - `test/selenium/lib/candidate.py`: extract every row in `#blastHitsModal`, not just the first. The template `scripts/src/report/templates/components/results/1a-blast-hits-modal.html` loops over all `hits`; verify the global modal is unfiltered before extraction. Exercise alignment/taxonomy details only for the fixed per-sample selection below (20 hits, or all when fewer exist), retaining full table membership/order checks. Collect complete source groups from each publication modal, including flag 4. Read the tree's `leafNames` mapping through the browser after opening the tree modal, and verify the displayed tree or its explicit absence.
-- `test/selenium/lib/database_coverage.py`: enumerate every role/target row, including NA rows with no modal button. Add flag 5.3 from `dbCovCountry-*`, and full related/country chart series instead of the first plot/first bar. Read actual displayed section messages for target, related and country states; do not guess raw JSON states from ambiguous messages. Validate map loading/presence and the displayed fallback caption rather than filenames.
+- `test/selenium/lib/database_coverage.py`: enumerate every role/target row, including NA rows with no modal button. Add flag 5.3 from `dbCovCountry-*`, and enumerate all related/country chart species, checking their membership and fixed sampled counts as specified in section 6. Read actual displayed section messages for target, related and country states; do not guess raw JSON states from ambiguous messages. Validate map loading/presence and the displayed fallback caption rather than filenames.
 - `test/selenium/lib/overview.py`, `test/selenium/lib/toi.py` and `test/selenium/lib/sample_metadata.py`: add missing complete fields found by the inventory, retaining current expectations and collectors.
 - `test/selenium/lib/collect.py` and `test/selenium/test_reports.py`: ensure all required new fields are collected and asserted for all 20 samples. Use stable sample/role/taxon keys and explicit waits for modals/charts, not fixed sleeps. No sample-specific exceptions that silently omit coverage.
 
 The supplied Scenario_01 HTML visibly includes flags 1B, 2A, 7NA, 4A, 4B, 5.1A, 5.2B and 5.3A (across different subjects). This confirms visibility, not the per-subject baseline: determine the subject of each value before adding it. Relevant templates are `scripts/src/report/templates/macros/db-coverage-target-modal.html`, `scripts/src/report/templates/components/results/3-source-diversity-modal.html` and `scripts/src/report/templates/components/results/1c-distance-tree-modal.html`. Read them to understand selectors; no production report changes are planned.
 
-### 4. Add only new expectations
+### 4. Add expectations and apply the scoped chart migration
 
-Merge missing assertion fields into the existing sections of the 20 files in `test/selenium/expected/*.yaml`, using the user-designated HTML run. Review source HTML independently of the collector before accepting values; do not derive expectations with production scientific logic or copy a failing test's actual value merely to obtain a pass. Preserve all pre-existing keys and values, even blank ones. Do not regenerate whole fixtures, run bulk promotion, replace reference HTMLs or edit `test/core/expected/*.yaml`, `test/core/flags/*.flag` or scenario snapshots.
+Merge missing assertion fields into the existing sections of the 20 files in `test/selenium/expected/*.yaml`, using the user-designated HTML run. Review source HTML independently of the collector before accepting values; do not derive expectations with production scientific logic or copy a failing test's actual value merely to obtain a pass. Preserve pre-existing keys and values, even blanks, outside the explicitly superseded chart fields in section 6. Do not regenerate whole fixtures, run bulk promotion, replace reference HTMLs or edit `test/core/expected/*.yaml`, `test/core/flags/*.flag` or scenario snapshots.
 
-Record per-field provenance for the additions without replacing existing fixture dates/provenance. Update `test/selenium/README.md` during implementation with the new assertion semantics, historical source and additive-only procedure (this test README is outside the close-out skill's editable paths).
+Record per-field provenance for the additions without replacing existing fixture dates/provenance. Update `test/selenium/README.md` during implementation with the new assertion semantics, historical source, additive-only procedure outside section 6, and the scoped chart migration (this test README is outside the close-out skill's editable paths).
 
 Dependency order: inventory → strict comparison support → collectors → new expectations → validation and review → close-out after code review. After shared schema decisions, hit/tree/source collectors and coverage collectors can be developed independently; no parallel agents are required. All 20 samples and all identified visible gaps are the minimum completion scope, not a subset of sample fixtures.
 
 ### 5. Consolidate the existing implementation into established sections
 
-The implementation worktree `.worktrees/task-16-complete-selenium-report-assertions/` currently adds `test/selenium/lib/complete.py` and a `report_values` fixture component. Inspect it read-only during planning. When this revision is authorised, refactor that implementation; do not retain `report_values` in fixtures, observed results, provenance grouping or review output. Helpers in `lib/complete.py` may remain if useful, but observations belong to the original components and their collectors.
+The earlier implementation in `.worktrees/task-16-complete-selenium-report-assertions/` added `test/selenium/lib/complete.py` and a `report_values` fixture component. This consolidation was implemented before the 2026-12-07 revision; retain its result and inspect it read-only during planning. Its contract is: do not retain `report_values` in fixtures, observed results, provenance grouping or review output. Helpers in `lib/complete.py` may remain if useful, but observations belong to the original components and their collectors.
 
 | Current `report_values` field | Destination in `test/selenium/expected/*.yaml` |
 |---|---|
@@ -100,22 +109,146 @@ The implementation worktree `.worktrees/task-16-complete-selenium-report-asserti
 
 Merge by semantic subject and field, not just spelling. For example, `overview.flags` duplicates `overview_tab.conclusion_flag`, `toi_flag` and `preliminary_flag`: keep those original assertions and values, and discard the duplicate list. Apply the same rule to flags 4/5.1/5.2/5.3 and to flags embedded in aggregate messages/tables. Split aggregates into missing fields rather than retaining a second assertion over values already covered. Existing assertions in distinct original UI sections stay; remove only duplication introduced by the new portion.
 
-Where an existing expected value differs from a new value, **the existing value wins**, including empty values, types and tolerances. Do not copy historical values over it or retain a contradictory duplicate. Move only genuinely new data from the new portion. Preserve complete membership/order checks where they add missing coverage, but avoid reasserting overlapping legacy cell values in an aggregate. Document the field-to-component mapping and each discarded conflicting duplicate in review evidence.
+Outside the explicit coverage-chart replacement in section 6, where an existing expected value differs from a new value, **the existing value wins**, including empty values, types and tolerances. Do not copy historical values over it or retain a contradictory duplicate. Move only genuinely new data from the new portion. Preserve complete membership/order checks where they add missing coverage, but avoid reasserting overlapping legacy cell values in an aggregate. Document the field-to-component mapping and each discarded conflicting duplicate in review evidence.
 
-Validation must establish: no `report_values` component remains; every unique new check has a destination; existing assertion values/types/tolerances are unchanged; duplicate flags are gone; each sample has exactly the listed detail selection (20, except the two-hit sample); every available missing-rank pattern is represented. Use selected non-first hits for negative detail mutations, plus an unselected row for the full membership check. Do not weaken unrelated assertions to make the consolidation pass.
+Validation must establish: no `report_values` component remains; every unique new check has a destination; existing assertion values/types/tolerances outside section 6 are unchanged; duplicate flags are gone; each sample has exactly the listed detail selection (20, except the two-hit sample); every available missing-rank pattern is represented. Use selected non-first hits for negative detail mutations, plus an unselected row for the full membership check. Do not weaken unrelated assertions to make the consolidation pass.
+
+### 6. Compare coverage species by membership and sample counts by name (2026-12-07)
+
+This section supersedes earlier requirements for ordered coverage-chart arrays,
+all per-species count checks and first/max-bar assertions. It applies to every
+related-species and country-species chart for every PMI, TOI and candidate
+target in all 20 reports. Other report sections, including the fixed BLAST
+hit selections, retain their current contracts.
+
+**Baseline and selection.** Use only
+`/mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports`.
+Match files by `sample_id`, and confirm source SHA-256 digests independently.
+For each chart, read its displayed species/count pairs and select its first,
+middle and last species once. For `n` displayed rows, use zero-based positions
+`0`, `(n - 1) // 2`, and `n - 1`, deduplicated; this chooses the earlier middle
+row for an even-sized chart. Use all rows for one or two species and an explicit
+empty selection for zero species. Confirm the chart's displayed order rather
+than assuming Plotly's raw array order equals its visual order (axis reversal
+can change that). Record source position, species name, expected count and
+source path/digest for each selection in the fixture provenance and coverage
+inventory. Never choose new first/middle/last species from a report under test.
+
+**Species membership.** Collect every species in each chart. Compare the
+complete expected and observed name sets without regard to order, reporting
+one grouped result per sample/role/target/section/chart with sorted
+`missing = expected - observed` and `unexpected = observed - expected` lists.
+Use the diagnostic style of `sameSet` in `test/core/CoreAssertions.groovy` as
+reference, without changing core. Check duplicate species separately before
+building a map or set; do not silently overwrite or deduplicate a broken chart.
+Keep names exact apart from existing whitespace normalization; do not silently
+merge case differences or taxonomic synonyms. Distinguish missing/uncollected
+sections from valid empty charts. Never combine different target, role,
+related/country or chart identities into one comparison. If a section contains
+multiple charts, use stable DOM identifiers or semantic chart labels rather
+than their runtime ordinal positions.
+
+**Sampled counts.** Store expected counts keyed by the selected species names.
+For each observed chart, resolve each fixed species to its row and compare
+that species' count. A row added before it, a sort change, or another species
+becoming the largest bar must not retarget the check. A missing selected species
+fails membership and is reported as an unavailable selected count, never
+replaced with another row or interpreted as zero. Check only these up-to-three
+per-species counts in each chart; an unselected count change alone is outside
+this sampled contract. Keep independent existing aggregate, state, percentage,
+flag and map assertions, which may still detect changes to their own values.
+
+Reuse the existing `Assertion._within_flex` integer bounds in
+`test/selenium/lib/report.py`: for non-negative expected integer count `e`,
+accept observed count `a` when `floor(e - 0.1*e) <= a <= ceil(e + 0.1*e)`.
+This intentionally matches existing rounding: `0` accepts only `0`, `1` accepts
+`0..2`, `5` accepts `4..6`, and `100` accepts `90..110`. Reject missing,
+negative or malformed counts; do not apply this tolerance to names or unrelated
+exact values. Set the 0.1 tolerance in code and preserve it in YAML/JSON review
+serialization, as for other count fields. Report count failures by species,
+with expected, observed and allowed interval; do not emit an indexed diff for
+every unchanged row. Keep the existing strict review/promotion behavior able
+to show count differences within tolerance without automatically accepting them.
+
+**Implementation and migration paths.** Extend the existing Selenium framework:
+`test/selenium/lib/schema.py`, `lib/report.py`, `lib/database_coverage.py`,
+`lib/complete.py` and `lib/additions.py`; keep observations in
+`database_coverage`. Introduce explicit membership and species-keyed sampled
+count assertions rather than hiding a tolerant comparison inside an `exact`
+aggregate. Adapt `test/selenium/conftest.py`, `lib/render.py` and
+`lib/templates/review.html.j2` where necessary so JSON and HTML show grouped
+missing/unexpected names, duplicates, and named count failures. Do not globally
+change legacy list matching or exact-field comparison semantics.
+
+Migrate only the superseded chart portions of
+`test/selenium/expected/*.yaml`: `details.related.species_order`,
+`details.related.counts`, `details.country.species`, and positional
+`first_bar_species` / `first_bar_count` checks. Replace the chart
+`min_bar_count` check where full membership now covers cardinality, so it
+cannot cause duplicate count-only noise. Do not retain old exact count arrays,
+first/max-bar count checks, or order-sensitive species arrays alongside their
+replacements: that would defeat this explicitly requested contract. This is a
+scoped user-requested expectation change, not permission to refresh unrelated
+baselines. Preserve `record_count`, `species_count`, `species_total`, flags,
+messages, percentages, map results, target membership and non-coverage fields.
+Record every removed/replaced field and its replacement in
+`test/selenium/coverage.md` and `test/selenium/consolidation.json`; update
+`test/selenium/README.md` and per-field fixture provenance. Keep reference HTMLs,
+core expectations, flag baselines and snapshots unchanged.
+
+**Order and validation.** First audit chart identity/order and baseline species;
+then define the typed membership/count contract, add comparison tests, adapt
+collectors/rendering, migrate the scoped fixture fields, and run validation.
+After the shared contract is settled, rendering and fixture audit can proceed
+independently; no parallel agents or new suites are required. Full coverage of
+all 20 samples and both chart sections is the minimum scope.
+
+Extend `test/selenium/test_assertions.py` and
+`test/selenium/test_report_mutations.py` with the following evidence, using the
+existing commands in Validation and disposable HTML copies:
+
+- Pure row reordering passes membership and sampled counts. Insert an unexpected
+  species before a selected row: report only the new membership problem while
+  still comparing the fixed selected species' counts correctly.
+- Remove one species and add another: show their names once in missing and
+  unexpected lists, with no cascade of positional differences. Detect duplicates
+  and wrong role/target/section associations independently.
+- Exercise each first/middle/last selected species in both related and country
+  charts. Reorder rows before changing a selected count beyond tolerance; the
+  diagnostic must still name the selected species. Check exact lower/upper
+  bounds and one integer outside each, including counts 0, 1 and 5.
+- Changing an unselected count alone does not fail sampled-count assertions.
+  Removing a selected species does fail, as does a missing chart/observation or
+  missing expectation. Verify zero-, one-, two- and three-species selection cases.
+- Round-trip membership, named count expectations and 0.1 tolerance through
+  YAML, JSON and review HTML; show empty missing/unexpected lists clearly.
+- Run the full source and reference suites separately for all 20 samples and
+  retain JSON/HTML review artifacts. Verify that the only baseline changes are
+  the scoped chart migration, and all unrelated preserved drift and the known
+  selected-hit taxonomy regression remain visible.
 
 ## Testing decision
+
+**2026-12-07 coverage revision:** the user explicitly requested the revised
+automated related/country assertions, designated the November reports as their
+baseline, and requested the existing 10% tolerance. Retain the established
+allocation for this same Selenium task: the implementer writes/modifies tests,
+runs focused checks plus source/reference suites, and performs only the scoped
+chart-fixture migration after implementation is authorised. The user reviews
+selected species, migrated expectations and output drift; manual acceptance
+remains pending. No core snapshot/flag/reference-HTML promotion is authorised.
+This testing decision does not authorise implementation during task planning.
 
 Decision dated **2026-12-04**, scoped to issue #380, retained for this revision. The user explicitly requests a fixed diverse hit selection and merging missing checks into existing sections while preserving existing values; this refines the same Selenium testing scope and does not change its ownership:
 
 - The implementer writes the additional automated Selenium assertions and runs Selenium plus relevant existing checks after implementation is authorized.
 - The user reviews output drift and new-field expectations. Manual review remains pending until the user supplies evidence of acceptance.
-- The implementer may add new-field values from the specified reports as part of authorized implementation. Neither drift nor a failing old assertion authorizes changing any existing baseline. Snapshot acceptance, flag-baseline replacement, core expectation promotion and Selenium reference-report replacement are outside scope.
+- The implementer may add new-field values from the specified reports as part of authorized implementation. Neither drift nor a failing old assertion authorizes changing any existing baseline; only the explicit contract change in section 6 permits its scoped replacements. Snapshot acceptance, flag-baseline replacement, core expectation promotion and Selenium reference-report replacement are outside scope.
 - Existing core nf-test rule checks remain intact; implementation status and manual-validation status are reported separately.
 
 ## Validation
 
-1. Capture existing fixture assertions before edits and compare them semantically afterward. Every original sample/component/group/row/assertion value, type and tolerance must remain unchanged; only missing assertions/provenance may be added. Remove the superseded duplicate `report_values` component after moving its unique coverage into the established sections; compare legacy preservation against the pre-task fixtures, not against the duplicate additions. Verify that snapshots, core expectations, flag files and reference HTMLs have no diff.
+1. Capture existing fixture assertions before edits and compare them semantically afterward. Every original sample/component/group/row/assertion value, type and tolerance outside section 6 must remain unchanged. Audit the explicit related/country chart replacements separately against the designated source reports. Remove the superseded duplicate `report_values` component after moving its unique coverage into the established sections; compare legacy preservation against the pre-task fixtures, not against the duplicate additions. Verify that snapshots, core expectations, flag files and reference HTMLs have no diff.
 2. Run all 20 reports after activating the repository environment and installing Selenium prerequisites:
 
    ```bash
@@ -132,20 +265,20 @@ Decision dated **2026-12-04**, scoped to issue #380, retained for this revision.
 6. Run the existing `pytest test_reports.py -v --dir expected/reports/` compatibility check, preserving its artifacts separately from the source-run artifacts. Older reference HTMLs may lack new fields or differ: report those failures; do not refresh reports to hide them.
 7. Core workflow validation, when a configured environment is available, uses `nf-test test test/core/taxodactyl.assertions.nf.test --ci --junitxml <run-dir>/nf-test.xml`, with `CORE_REPO_ROOT`, `CORE_ASSERTIONS_OUTPUT` and path settings prepared per `test/core/README.md`. Use the existing CI route for full workflow evidence rather than creating a new scenario. Record any unavailable run; do not claim core passed from reading its code.
 
-Record every check actually run, failures, skipped/unavailable checks and whether each failure is an implementation defect, old expectation drift or an environment/data problem. Do not weaken assertions, broaden tolerances, skip samples or mock away browser behavior to obtain green results.
+Record every check actually run, failures, skipped/unavailable checks and whether each failure is an implementation defect, old expectation drift or an environment/data problem. Apply only section 6's explicitly requested sampled-count contract and 10% tolerance. Do not weaken unrelated assertions, broaden other tolerances, skip samples or mock away browser behavior to obtain green results.
 
 ## Test impact and manual review
 
-Expected changes are additional fields in `test/selenium/expected/*.yaml`, corresponding schema/collector/comparison support and focused assertion tests. Existing `test/selenium/expected/reports/*.html` and `test/selenium/expected/test/` remain unchanged. `test/scenario_01/taxodactyl.workflow.nf.test.snap` is audit material only; other scenario snapshots, `test/core/expected/*.yaml` and `test/core/flags/*.flag` have no planned changes. Core keeps every rule check, sequence fingerprint and map filename check.
+Expected changes include the scoped related/country chart migration in section 6 within `test/selenium/expected/*.yaml`, corresponding schema/collector/comparison support and focused assertion tests. Existing `test/selenium/expected/reports/*.html` and `test/selenium/expected/test/` remain unchanged. `test/scenario_01/taxodactyl.workflow.nf.test.snap` is audit material only; other scenario snapshots, `test/core/expected/*.yaml` and `test/core/flags/*.flag` have no planned changes. Core keeps every rule check, sequence fingerprint and map filename check.
 
-The handoff to the user includes source report paths/digests, available historical reference-data versions (unknowns explicitly marked), an additions-only fixture diff, full sample/field coverage inventory, Selenium JSON/HTML review output and separate old/new assertion failure lists. Inspect complete lists and taxon associations, explicit empty/NA outcomes, source groups, map presence and tree labels. Distinguish intended added coverage from live-data drift and suspected regressions. All new expectations and unresolved old-baseline differences require **manual user review**; no automated pass substitutes for it.
+The handoff to the user includes source report paths/digests, available historical reference-data versions (unknowns explicitly marked), a fixture diff separating section 6's scoped replacements from preserved/additional assertions, full sample/field coverage inventory, Selenium JSON/HTML review output and separate old/new assertion failure lists. Inspect complete lists and taxon associations, explicit empty/NA outcomes, source groups, map presence and tree labels. Distinguish intended added coverage from live-data drift and suspected regressions. All new expectations and unresolved old-baseline differences require **manual user review**; no automated pass substitutes for it.
 
 ## Close-out
 
-- [ ] `spec/tests.md` TST-030/TST-031: document report-value assertions in existing components, the fixed diverse 20-hit-per-sample detail limit (all if fewer), exact collection semantics, explicit empty/missing handling and per-field provenance. TST-033: distinguish unchanged legacy count tolerances from new exact fields. TST-036: confirm the existing core/Selenium responsibility split. Remove TST-G-011 only when the coverage inventory and accepted validation evidence establish it is resolved; otherwise narrow it accurately.
-- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain how to run the added report checks, inspect differences and add new expected fields without replacing old values. `README.md`: None — no workflow invocation or user-facing output contract change.
+- [ ] `spec/tests.md` TST-030/TST-031: document report-value assertions in existing components, the fixed diverse 20-hit-per-sample detail limit (all if fewer), exact collection semantics, explicit empty/missing handling and per-field provenance. TST-033: document the same rounded ±10% tolerance for species-keyed sampled related/country counts. TST-030/TST-031: document fixed baseline first/middle/last selection, full unordered species membership, duplicate detection and grouped missing/unexpected diagnostics; preserve exact semantics elsewhere. TST-036: confirm the existing core/Selenium responsibility split. Remove TST-G-011 only when the coverage inventory and accepted validation evidence establish it is resolved; otherwise narrow it accurately.
+- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain how to run the report checks, inspect grouped missing/unexpected species and named tolerant counts, and review the scoped chart migration without replacing unrelated expected values. `README.md`: None — no workflow invocation or user-facing output contract change.
 - [ ] `spec/defects.md`: None — TST-G-011 is tracked in `spec/tests.md`, with no corresponding defect row found. Do not remove unrelated defects such as P3-D-008.
-- [ ] `tasks/changelog.md`: “Expand Selenium checks for complete report values across all core samples while preserving existing assertion baselines (#380).”
+- [ ] `tasks/changelog.md`: “Expand Selenium report checks across all core samples; compare coverage species without order-dependent noise and check fixed sampled species counts with a 10% margin (#380).”
 - [ ] Task status: after accepted code review and close-out, mark done and move to `tasks/completed/16_complete_selenium_report_assertions.md`; remove its entry from `tasks/active.md` if activated. Before close-out, completed code remains `awaiting-close-out` in the active index.
 
 Close-out never commits or pushes. The user reviews, commits and pushes those edits, then adds the `closed-out` PR label.
@@ -153,7 +286,8 @@ Close-out never commits or pushes. The user reviews, commits and pushes those ed
 ## Completion criteria
 
 - All 20 samples have explicit coverage of the report-visible fields in the inventory, including valid empty and unavailable outcomes; no missing extractor or absent expectation silently passes.
-- New values come only from the designated reports with traceable provenance and user review; existing assertion baselines and core checks remain unchanged.
+- New values come only from the designated reports with traceable provenance and user review; only section 6's superseded chart baselines are replaced, and core checks remain unchanged.
+- Every related/country chart has complete unordered species membership and up to three fixed species-keyed count checks using the existing rounded 10% tolerance. Reordering does not retarget counts; review output groups missing/unexpected names and identifies count failures by species.
 - Full-hit-table membership/order, selected-hit detail checks and negative validation demonstrate detection of changes beyond the first row/bar and of missing/extra data.
 - Validation outcomes and unresolved legacy drift are disclosed, and manual user acceptance is recorded separately.
 - Every close-out item is ticked or has a reason; close-out takes place after code review.
@@ -824,3 +958,18 @@ rejected `git push -u origin task-16-complete-selenium-report-assertions` to
 exporting the branch's project contents and did not accept the invoked
 skill's handoff text as destination/push authorization. No push or PR
 creation occurred. The user has been asked to approve this concrete branch.
+
+
+## Planning update — 2026-12-07
+
+Reopened the brief as active for the scoped coverage-chart revision in section
+6; its existing entry in `tasks/active.md` remains correct. Issue #380 and
+close-out after code review are unchanged. New implementation authorization is
+pending explicit user instruction. The previous implementation and validation
+results above are historical evidence, not completion of this revision.
+
+Planning inspected the current Selenium collectors/comparators, the core set
+comparison diagnostics, CI selection and existing spec directly. No configured
+feature directory or extension hooks apply. No todo spin-off was taken on.
+This update changed only the task brief: no test/code/fixture edits, Selenium
+execution, baseline promotion, commit or push were performed for this revision.
