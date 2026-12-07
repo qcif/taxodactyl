@@ -1,6 +1,6 @@
 # Task 16 — Complete Selenium report-value assertions
 
-**Status:** awaiting-close-out
+**Status:** active
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
 **Implementation authorization:** sections 7–10 authorised on 2026-12-08; sections 11 and 12 explicitly authorised on 2026-12-10 through speckit-implement.
@@ -621,6 +621,11 @@ The handoff to the user includes source report paths/digests, available historic
 ## Close-out
 
 Close-out remains **after-code-review**. These items are planned, not completed.
+- [ ] `spec/tests.md` TST-030/TST-031: document report-value assertions in existing components, the fixed diverse 20-hit-per-sample detail limit (all if fewer), exact collection semantics, explicit empty/missing handling and per-field provenance. TST-033: distinguish unchanged legacy count tolerances from new exact fields. TST-036: confirm the existing core/Selenium responsibility split. Remove TST-G-011 only when the coverage inventory and accepted validation evidence establish it is resolved; otherwise narrow it accurately.
+- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain how to run the added report checks, inspect differences and add new expected fields without replacing old values. `README.md`: None — no workflow invocation or user-facing output contract change.
+- [ ] `spec/defects.md`: None — TST-G-011 is tracked in `spec/tests.md`, with no corresponding defect row found. Do not remove unrelated defects such as P3-D-008.
+- [ ] `tasks/changelog.md`: “Expand Selenium checks for complete report values across all core samples while preserving existing assertion baselines (#380).”
+- [ ] Task status: after accepted code review and close-out, mark done and move to `tasks/completed/16_complete_selenium_report_assertions.md`; remove its entry from `tasks/active.md` if activated. Before close-out, completed code remains `awaiting-close-out` in the active index.
 
 - [ ] `spec/tests.md` TST-030/TST-031: document report-value coverage in existing
   components, fixed diverse 20-hit detail selections (all when fewer), strict
@@ -1617,84 +1622,72 @@ Implementation authorized and performed on 2026-12-04 in
 `.worktrees/task-16-complete-selenium-report-assertions`, branch
 `task-16-complete-selenium-report-assertions`.
 
-- Added 11 required exact fields for all 20 samples in the existing Selenium
-  fixture framework. `test/selenium/lib/complete.py` collects full scientific
-  tables, all hits and displayed hit details, source groups, coverage charts
-  and states, map outcomes and tree labels. It restores the Inputs tab before
-  the legacy collectors run. The legacy collectors remain unchanged.
-- Added strict structured comparison, missing-field enforcement, typed YAML
-  serialization and leaf-level drift diagnostics. The safe C YAML loader is
-  used when available because the complete per-hit expectations are large.
-- Appended source-derived fields and provenance to the existing 20 fixtures.
-  Verified that each original file is a byte-for-byte prefix of its extended
-  file; all existing values, types, tolerances and dates are preserved.
-  Core expectations, flag baselines, scenario snapshots and reference HTMLs
-  have no changes.
-- Recorded the sample/field inventory in `test/selenium/coverage.md` and usage
-  in `test/selenium/README.md`. The supplied run's parameter metadata confirms
-  taxdump `2026-05-08` and BLAST `2026-07-29/subset_core_nt`; its API-cache
-  version remains unknown. Parameter dumps and their potentially sensitive
-  contents are not stored as assertion baselines.
-- Added comparison and browser mutation tests to the existing CI pytest
-  command in `.github/workflows/nf-test.yml`. Its pytest exit-status handling
-  remains unchanged. This is a minimal test-selection change, not a workflow
-  rewrite.
-- User decision: keep the failing null-taxonomy regression. Source reports
-  leave a preceding hit's taxonomy visible for some hits with null taxonomy.
-  New expectations require No data for those unavailable ranks; the
-  production fix is a separate `tasks/todo.md` item. Historical multi-HSP
-  reports display only their last HSP; expectations cover that visible
-  segment, not hidden segments.
-- Prepared an ignored local virtual environment and temporary Chrome 158
-  binaries under `/tmp/task16-browser`. Added optional explicit browser/driver
-  paths and sandbox override to the existing driver factory; defaults remain
-  unchanged.
+- Removed the aggregate component from fixtures, collector orchestration,
+  observations, schema and provenance. New fields now belong to the original
+  input, overview, candidate, BLAST, publication, coverage, tree and TOI
+  components. The field mapping and excluded overlaps are in
+  `test/selenium/coverage.md`.
+- Preserved every pre-task assertion value, type, tolerance, date and row.
+  Additions were inserted into the original YAML text; original assertions
+  were not regenerated. `test/selenium/consolidation.json` records the
+  authoritative legacy assertions and discarded overlapping values,
+  including differences within legacy tolerances and blank values.
+- Recorded the brief's fixed selections in `test/selenium/hit_selection.json`.
+  All 20 samples have exactly 20 selected hits except the two-hit sample.
+  Every source missing-rank pattern is represented. Browser selection uses
+  accession identity; expected detail records also verify original rank.
+  Complete accession membership/order and later row values remain checked.
+  Legacy first-hit cell and taxonomy assertions remain authoritative.
+- Kept new source associations, flag 4, coverage membership and unavailable
+  states, flag 5.3, chart series, displayed percentages, map outcomes and tree
+  leaves in their established components. Added named publication rows for
+  five samples with empty legacy groups, covering their empty source lists.
+  New observations are associated with candidate or coverage target names.
+- Verified all 20 source SHA-256 digests and compared new source values with
+  the independent HTML audit. The audit treats equivalent decimal/scientific
+  E-value notation numerically; literal browser expectations are unchanged.
+  No core fixtures, flag files, snapshots, reference HTMLs or nested Selenium
+  test fixtures changed. No production report code changed.
+- Added grouped-field serialization/missing-field tests and selection guards.
+  Browser mutations cover selected non-first alignment and taxonomy, an
+  unselected hit accession, source accession, flags 4/5.3, a later country
+  chart bar, a tree leaf, a missing section and an extra target.
 
-Validation completed so far: 22 comparison tests and eight browser mutation
-checks passed (30 total); both existing CI-gate tests passed; Python syntax
-and `git diff --check` passed. Mutations test the injected value itself,
-not just any unrelated baseline difference, and save differences plus review
-HTML under `/tmp/task16-mutations-final`.
+Validation results are recorded below. Manual
+user review of the new expectations and preserved drift remains pending.
+Every close-out checklist item above is deferred under the brief's
+`after-code-review` decision; no spec, public documentation, defect or
+changelog close-out edits were made.
 
-Initial full-suite attempts exposed two implementation errors: a missing
-JSON-result initialization hook and failure to restore the Inputs tab before
-legacy collection. Both were fixed. The full-sample smoke check then completed
-without a collector error; its only failure was the preserved Fungi record
-count expectation (0 versus 193873 in the source report).
+Final focused validation: 26 assertion/selection tests and all 10 browser
+mutation tests passed. Both CI-gate regression tests passed. Python syntax,
+new helper docstrings and `git diff --check` passed. The source suite completed
+all 20 samples: 7 passed and 13 failed, with no collector errors. Its failures
+are 102 preserved legacy differences and 31 selected-hit taxonomy differences
+across four samples. No other new field differs from its audited source.
+The known null-taxonomy rendering defect remains a failing regression by the
+prior user decision; no sample, rank or check is skipped or marked xfail.
 
-Final source suite: all 20 reports completed, 7 passed and 13 failed, with
-zero collector errors. Failures comprise 102 unchanged legacy-assertion
-differences and 151 unavailable-taxonomy rank differences across four samples
-(the user-approved regression). Every other new field matched its
-independently audited source expectation. Reference compatibility: all 20 reports completed, 1 passed and 19 failed,
-with zero collector errors. All original assertions passed against their
-reference HTMLs; all 15129 reference differences belong to the new fields
-whose expectations come from the designated November source reports. Validation uses disjoint pytest selections in isolated working
-directories, with one merged result per sample. Evidence directories: `/tmp/task16-source-validation` and
-`/tmp/task16-reference-validation`, each containing the merged
-`test-report.json`, `review.html`, `summary.json` and per-selection logs.
-The canonical `test/selenium/test-report.json` and `test/selenium/review.html`
-also contain the final source-run results (ignored artifacts). Old interrupted-run evidence is explicitly
-named `initial-*-error.*` and is not final validation evidence.
+Full core nf-test remains unavailable locally: `nf-test.config` and
+`test/core/nextflow.config` still contain `CUSTOMISE` paths, and
+`test/core/refdata` is absent. Core validation needs the configured CI route.
+No Nextflow files were edited. No extension hooks are configured.
 
-Full core nf-test was not run: `nf-test.config` and
-`test/core/nextflow.config` retain CUSTOMISE paths and this checkout has no
-`test/core/refdata` directory. Existing core checks were not changed. No
-Nextflow files were edited, so Nextflow lint is not applicable. No extension
-hooks are configured.
+Source evidence is in `/tmp/task16-final-source-validation/`; reference
+evidence is retained separately in `/tmp/task16-final-reference-validation/`.
+Each contains per-part pytest logs and merged JSON/HTML review artifacts.
+`test/selenium/test-report.json` and `test/selenium/review.html` contain the
+final source results, rendered with `python testkit.py render`.
+Mutation evidence is in `/tmp/task16-final-mutations/`.
+Earlier `/tmp/task16-revision-*` results are intermediate validation, not the
+final evidence. New expectations and unresolved legacy drift still require
+manual acceptance.
 
-Manual user review of new expectations and output drift remains pending.
-Close-out is deferred until after code review, as requested; spec, public
-docs, defect index and changelog have not been closed out.
-
-Implementation and required local validation are complete. Implementation
-commit: `c683fab`. The task is awaiting close-out after code review; manual
-review of new values and existing differences remains pending. The
-intentionally failing taxonomy check is retained by explicit user decision,
-not skipped or marked xfail. The PR close-out check will fail until the user
-reviews, commits and pushes close-out changes and adds `closed-out`.
-
-Push is pending explicit destination approval. Automatic approval review
-rejected pushing this branch to `https://github.com/qcif/taxodactyl.git`
-because it would export implementation and fixture data to an origin the
-reviewer considered unverified. No push or PR creation has occurred.
+Final reference compatibility: all 20 samples completed, 1 passed and 19
+failed, with no collector errors. Every legacy assertion passed against its
+reference HTML. All 26,937 leaf differences belong to new fields derived from
+the designated November reports; reference files were not refreshed. Each
+validation directory also contains `summary.json` and
+`classified-differences.json`, separating legacy, selected-taxonomy and other
+new-field differences. Implementation and required available local validation
+are complete; manual acceptance and close-out remain pending.

@@ -194,12 +194,17 @@ Fields that reflect a live, non-static resource (e.g. GenBank record counts unde
 
 The [coverage inventory](coverage.md) maps fields to all 20 samples.
 
-The `report_values` component adds exact checks alongside the existing
-assertions. It checks complete input and result tables, every BLAST hit,
-publication groups, coverage sections and charts, map captions, and tree
-labels. Lists retain their order and duplicates. Empty lists and false values
-are checked; a missing expectation or missing observation fails. These new
-fields do not use the older count tolerances.
+New exact checks live in the existing report sections. They cover full BLAST
+hit membership and order, source groups, coverage states and charts, map
+captions, and tree labels. Hit details use the fixed selection in
+[hit_selection.json](hit_selection.json): 20 hits per sample, or all hits for
+the two-hit sample. The task brief records why each hit was selected.
+
+Lists retain their order and duplicates. Empty lists and false values are
+checked; a missing expectation or observation fails. New fields have no count
+tolerance. Existing cells, flags, blank expectations and tolerances keep their
+original meaning. Overlapping aggregate values are removed; only missing
+checks and complete membership/order checks are added.
 
 Failures identify the changed field inside a table or collection. The review
 page shows only changed values and includes the accession or taxon where it
@@ -208,7 +213,7 @@ is available. The original assertions keep their existing values and rules.
 The first values for these fields come from the reports in
 `2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports`.
 Each fixture records the source path, file digest and reference-data versions
-under `provenance.report_values`. This historical run used taxdump
+under `provenance.<component>`, with the new fields listed. This historical run used taxdump
 `2026-05-08` and the `2026-07-29/subset_core_nt` BLAST database. Its API-cache
 version is unknown. Its values may differ from older reference HTMLs and
 from a current workflow run.
@@ -228,7 +233,7 @@ pytest test_report_mutations.py -v --dir /path/to/reports
 ```
 
 The mutation checks need the Scenario_01 report. They change disposable copies
-in pytest's temporary directory and verify that changes beyond the first hit
+in pytest's temporary directory and verify that changes to selected hit details, an unselected hit
 or chart bar, wrong flags, missing sections and extra rows are detected. Each
 case saves `differences.txt` and `review.html` next to its temporary report.
 The source report stays unchanged.
