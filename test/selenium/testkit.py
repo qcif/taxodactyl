@@ -31,7 +31,7 @@ import webbrowser
 from lib.collect import collect_all
 from lib.driver import make_driver
 from lib.promote import promote_yaml
-from lib.render import render_html
+from lib.render import render_html, render_csv
 from lib.report import Report, extract_report_date, extract_sample_id
 
 
@@ -230,9 +230,26 @@ def cmd_render(args) -> int:
         return 1
 
     out = Path(args.out) if args.out else DEFAULT_HTML_REVIEW
-    data = json.loads(src.read_text())
-    out.write_text(render_html(data))
-    print(f"Wrote {out}")
+    csv_out = Path(args.csv_out) if args.csv_out else out.with_suffix('.csv')
+    if out.resolve() == csv_out.resolve() or src.resolve() in (out.resolve(), csv_out.resolve()):
+        print('error: input, HTML and CSV paths must be distinct', file=sys.stderr)
+        return 1
+    try:
+        data = json.loads(src.read_text())
+        html, csv_text = render_html(data), render_csv(data)
+    except (ValueError, TypeError, KeyError) as error:
+        print(f'error: invalid review input: {error}', file=sys.stderr)
+        return 1
+    failed = False
+    for destination, content in ((out, html), (csv_out, csv_text)):
+        try:
+            destination.write_text(content, encoding='utf-8')
+            print(f"Wrote {destination}")
+        except OSError as error:
+            print(f'error: {destination}: {error}', file=sys.stderr)
+            failed = True
+    if failed:
+        return 1
 
     if args.open:
         webbrowser.open(out.resolve().as_uri())
@@ -312,6 +329,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--out", default=None,
         help=f"HTML output path (default: {DEFAULT_HTML_REVIEW})",
     )
+    render.add_argument('--csv-out', default=None, help='CSV output path (default: HTML path with .csv suffix)')
     render.add_argument(
         "--open", action="store_true",
         help="Open the rendered HTML page in the default browser",

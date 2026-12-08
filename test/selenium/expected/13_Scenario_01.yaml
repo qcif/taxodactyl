@@ -80,7 +80,7 @@ components:
       - 74%
       - NCBI BLAST
   - id: target_rows
-    type: exact
+    type: target_rows
     value:
     - - taxon: Spodoptera frugiperda
         cells:

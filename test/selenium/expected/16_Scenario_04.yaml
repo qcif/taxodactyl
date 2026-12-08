@@ -75,7 +75,7 @@ components:
       - 12%
       - NCBI BLAST
   - id: target_rows
-    type: exact
+    type: target_rows
     value:
     - - taxon: Bruchophagus
         cells:

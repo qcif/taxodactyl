@@ -81,7 +81,7 @@ components:
       - 100%
       - NCBI BLAST
   - id: target_rows
-    type: exact
+    type: target_rows
     value:
     - - taxon: Grapevine virus
         cells:

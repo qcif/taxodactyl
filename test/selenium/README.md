@@ -291,3 +291,63 @@ checks. Unrelated assertions and reference HTMLs remain unchanged. See
 [coverage.md](coverage.md) and [consolidation.json](consolidation.json) for the
 migration evidence. The existing review renderer shows grouped membership
 differences and named count failures with their allowed intervals.
+
+### Review CSV and named table differences
+
+`python testkit.py render` now writes both `review.html` and `review.csv` from
+`test-report.json`. The CSV has one row per displayed difference, with columns
+`Sample, Field, Type, Expected, Observed`. Collection errors have their own
+`error` row. A clean run produces only the header. Lists and objects are JSON
+inside CSV cells; quoted values and line breaks are preserved.
+
+```bash
+python testkit.py render test-report.json --out /tmp/review.html
+python testkit.py render test-report.json --out /tmp/review.html --csv-out /tmp/differences.csv
+```
+
+The default CSV path follows the HTML path with a `.csv` suffix. CI uploads
+both files and keeps both beside the runner's other review artifacts. A render
+failure fails the CI step when tests pass; an existing pytest failure keeps
+its own exit status. Browser setup failures appear as error rows too. The
+CSV uses the same failure view as HTML; changes within tolerance are offered
+by strict promotion but are not counted as test failures.
+
+Overview differences include the table title, species or taxon, column heading
+and original cell path. A changed row identity shows both names. For example,
+`overview_tab.target_rows.[0][0].cells[0] (Preliminary ID / Drosophila / DB records)`
+identifies the database record count, without requiring the reader to decode
+the indexes. When a report has no usable header, the original path remains.
+
+The `target_rows` assertion type checks every cell and allows ±10% only for
+the **DB records** column in preliminary-ID and taxa-of-interest rows. Counts
+use the same rounded bounds as coverage charts: 100 accepts 90–110, 5 accepts
+4–6, and 0 accepts only 0. Names, percentages and other columns remain exact;
+blank/NA markers do not become zero. Existing expected numbers are retained.
+
+### Accepting a disappeared chart species
+
+Run promotion only after inspecting the report and deciding that its changes
+are legitimate:
+
+```bash
+python testkit.py promote 18 -d /path/to/reviewed/reports
+```
+
+For each changed coverage chart, promotion shows the old/new species membership
+and fixed counts. After accepting membership it asks separately whether to
+select the displayed first, middle and last species from the new chart. For
+an even-sized chart it takes the earlier middle row; with fewer than three
+species it takes every row. A valid empty chart gets an empty selection.
+
+If a selected species disappeared, declining or quitting reselection leaves
+both membership and counts for that chart unchanged. Missing charts, duplicate
+species and invalid counts cannot be promoted. Accept-all does not answer the
+reselection question. Count-only drift keeps the same species names. Later
+test runs keep tracking the accepted names, even if chart order changes.
+
+Accepted chart updates record their source HTML path, SHA-256 digest and
+selected positions in fixture provenance. As before, a successful promotion
+backs up the YAML and replaces its reference HTML. Reviewing one chart does
+not refresh other chart expectations; the replacement HTML can therefore
+still differ from expectations that you declined. These commands are manual
+review actions, never an automatic response to a failing test.

@@ -8,6 +8,8 @@ from typing import Any, Iterator, Optional
 
 import yaml
 
+from lib.table_assertions import table_differences
+
 from lib.chart_assertions import (CHART_TYPES, COUNT_FLEX, membership_differences,
                                   count_differences, selected_counts_for_yaml)
 from yaml import safe_dump
@@ -256,7 +258,15 @@ def exact_differences(expected, observed, path=""):
             identity = left if isinstance(left, dict) else right
             label = ""
             if isinstance(identity, dict):
-                label = identity.get("title") or identity.get("accession") or ""
+                label = identity.get("title") or identity.get("accession") or identity.get("taxon") or ""
+                other = right if isinstance(right, dict) else {}
+                new_label = other.get("title") or other.get("accession") or other.get("taxon") or ""
+                if label and new_label and label != new_label:
+                    label = f"{label} → {new_label}"
+            if isinstance(left, list) and left and isinstance(left[0], str):
+                label = left[0]
+                if isinstance(right, list) and right and right[0] != left[0]:
+                    label = f"{left[0]} → {right[0]}"
             child = f"{path}[{index}]" + (f" ({label})" if label else "")
             yield from exact_differences(left, right, child)
     elif expected != observed:
@@ -282,6 +292,7 @@ class Assertion:
         self.report_sample_id = sample_id
         self.component = component_id
         self.observed = None
+        self.table_metadata = []
         # Fractional tolerance for numeric comparison (e.g. 0.1 = +/-10%).
         # Set by collectors via Report.set_observed; the value read from the
         # fixture is kept as fixture_flex so promote can detect changes.
@@ -329,7 +340,7 @@ class Assertion:
         self.observed = value
 
     def _parse_value(self) -> Any:
-        if self.assertion_type in ("exact", *CHART_TYPES):
+        if self.assertion_type in ("exact", "target_rows", *CHART_TYPES):
             return deepcopy(self.raw_value)
         if self.raw_value is None:
             return None
@@ -520,6 +531,12 @@ class Assertion:
                            else count_differences(self.expected, actual, self._within_flex, strict))
             assert not differences, f"{self.report_sample_id} {self.display_id}: {differences}"
             return
+        if self.assertion_type == 'target_rows':
+            actual = self._resolve_actual(actual)
+            assert self.expected is not None and actual is not None, f'{self.display_id}: missing table'
+            differences = list(table_differences(self.expected, actual, self.assertion_id, self.table_metadata, strict))
+            assert not differences, f'{self.display_id}: {differences}'
+            return
         if self.assertion_type == "exact":
             actual = self._resolve_actual(actual)
             assert self.expected is not None, f"{self.display_id}: missing expectation"
@@ -557,7 +574,7 @@ class Assertion:
         reports a blank expected value that now has an observed value, so
         promote can fill in fields that were empty when the fixture was
         written."""
-        if self.assertion_type in ("exact", *CHART_TYPES):
+        if self.assertion_type in ("exact", "target_rows", *CHART_TYPES):
             try:
                 self.assert_value(strict=strict)
             except AssertionError:
@@ -579,6 +596,8 @@ class Assertion:
             return membership_differences(self.expected, self.observed)
         if self.assertion_type == 'species_counts':
             return count_differences(self.expected, self.observed, self._within_flex, strict)
+        if self.assertion_type == 'target_rows' or (self.component == 'overview_tab' and self.assertion_id == 'summary_rows'):
+            return list(table_differences(self.expected, self.observed, self.assertion_id, self.table_metadata, strict)) or [('', self.expected, self.observed)]
         if self.assertion_type == 'exact':
             return list(exact_differences(self.expected, self.observed)) or [('', self.expected, self.observed)]
         return [('', self.expected, self.observed)]
@@ -588,7 +607,7 @@ class Assertion:
         val = self.observed
         if self.assertion_type == 'species_counts':
             return selected_counts_for_yaml(self.expected, val)
-        if self.assertion_type in ('exact', 'species_membership'):
+        if self.assertion_type in ('exact', 'target_rows', 'species_membership'):
             return deepcopy(val)
         if val is None:
             return None
@@ -737,7 +756,7 @@ class Report:
             return
         lines = [f"Drifted assertions for {self.sample_id}:"]
         for a in drifted:
-            if a.assertion_type in ("exact", *CHART_TYPES):
+            if a.assertion_type in ("exact", "target_rows", *CHART_TYPES):
                 differences = a.differences()
                 if not differences:
                     differences = [("", a.expected, a.observed)]
@@ -1007,7 +1026,7 @@ def parse_yaml(path: Path):
             ns = SimpleNamespace()
             setattr(report, component_id, ns)
         for field in fields:
-            _require_exact(ns, component_id, field, sample_id, path)
+            _require_exact(ns, component_id, field, sample_id, path, SIMPLE_COMPONENTS[component_id][field])
     for component_id, spec in GROUPED_COMPONENTS.items():
         ns = getattr(report, component_id)
         for group in spec['groups']:

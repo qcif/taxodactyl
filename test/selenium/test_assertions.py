@@ -255,3 +255,243 @@ def test_coverage_fixture_selections_are_complete_and_fixed():
                     record = next(record for record in evidence['charts'] if record['chart'] == chart)
                     assert counts == {entry['species']: entry['count'] for entry in record['selected']}
                     assert [species[entry['position'] - 1] for entry in record['selected']] == list(counts)
+
+
+def target_assertion(expected, observed):
+    """Build the scoped overview table assertion with independent values."""
+    assertion = Assertion({'id': 'target_rows', 'type': 'target_rows', 'value': expected}, 'overview_tab', 'sample')
+    assertion.set_observed(observed)
+    assertion.table_metadata = [{'title': 'Preliminary ID', 'columns': ['Taxon', 'Confirmed?', 'DB records', 'Genus coverage']}]
+    return assertion
+
+
+@pytest.mark.parametrize('expected,observed,passes', [(100, 90, True), (100, 110, True), (100, 111, False), (0, 1, False), (1, 2, True), (5, 6, True), (5, 7, False)])
+def test_target_record_tolerance(expected, observed, passes):
+    """Only database count leaves use rounded ten-percent boundaries."""
+    assertion = target_assertion([[{'taxon': 'A', 'cells': [str(expected), '35%']}]], [[{'taxon': 'A', 'cells': [str(observed), '35%']}]])
+    assert assertion.is_drifted() is not passes
+    assert assertion.is_drifted(strict=True)
+    if not passes:
+        path, baseline, actual = assertion.differences()[0]
+        assert 'A' in path and 'DB records' in path and 'Preliminary ID' in path
+        assert baseline['allowed'] and actual == str(observed)
+
+
+@pytest.mark.parametrize('observed', ['-1', '1.5', 'bad', None, True])
+def test_target_record_invalid_counts(observed):
+    """Malformed and missing counts never receive a numeric tolerance."""
+    assertion = target_assertion([[{'taxon': 'A', 'cells': ['100', '35%']}]], [[{'taxon': 'A', 'cells': [observed, '35%']}]])
+    assert assertion.is_drifted()
+
+
+def test_target_neighbors_and_markers_remain_exact():
+    """Names, percentages, missing rows and NA remain meaningful assertions."""
+    baseline = [[{'taxon': 'A', 'cells': ['-', '35%']}]]
+    assert not target_assertion(baseline, baseline).is_drifted()
+    for actual in ([[{'taxon': 'A', 'cells': ['0', '35%']}]], [], [[{'taxon': 'B', 'cells': ['-', '35%']}]], [[{'taxon': 'A', 'cells': ['-', '36%']}]]):
+        assert target_assertion(baseline, actual).is_drifted()
+    assert not target_assertion([[{'taxon': 'A', 'cells': ['1,000']}]], [[{'taxon': 'A', 'cells': ['1,100']}]]).is_drifted()
+
+
+def test_summary_labels_keep_both_changed_species():
+    """A row replacement names both taxa and keeps the raw column path."""
+    assertion = Assertion({'id': 'summary_rows', 'type': 'exact', 'value': [['A', '100']]}, 'overview_tab', 'sample')
+    assertion.table_metadata = [{'title': 'Candidates', 'columns': ['Species', 'Hits']}]
+    assertion.set_observed([['B', '101']])
+    changes = assertion.differences()
+    assert any('A → B' in path and 'Hits' in path and '[0][1]' in path for path, _, _ in changes)
+
+
+def test_csv_matches_differences_and_errors():
+    """CSV preserves quoted values, field context and explicit collection errors."""
+    import csv
+    import io
+    from lib.render import render_csv
+    data = {'results': [{'sample_id': 'β', 'outcome': 'failed', 'drifted': [{'component': 'overview_tab', 'assertion_id': 'target_rows.A.DB records', 'subject': 'A', 'type': 'target_rows', 'flex': 0.1, 'expected': {'count': 100, 'allowed': [90, 110]}, 'observed': 'a,"b"\nc'}]}, {'sample_id': 'err', 'outcome': 'error', 'error_message': 'No chart', 'drifted': []}]}
+    rows = list(csv.reader(io.StringIO(render_csv(data))))
+    assert rows[0] == ['Sample', 'Field', 'Type', 'Expected', 'Observed']
+    assert len(rows) == 3
+    assert rows[1] == ['err', 'collection', 'error', 'Collected report', 'No chart']
+    assert rows[2][0] == 'β' and rows[2][2] == 'target_rows ±10%'
+    assert rows[2][4] == 'a,"b"\nc'
+    assert render_csv({'results': []}).strip() == 'Sample,Field,Type,Expected,Observed'
+
+
+def chart_report():
+    """Build a real grouped report for chart-level promotion decisions."""
+    report = Report.from_schema('sample')
+    row = report.extend_group('database_coverage', 'pmi', name='Target')
+    row.chart_species.raw_value = row.chart_species.expected = {'related/chart': ['A', 'B', 'C']}
+    row.chart_counts.raw_value = row.chart_counts.expected = {'related/chart': {'A': 10, 'B': 20, 'C': 30}}
+    row.chart_species.set_observed({'related/chart': ['B', 'D', 'E', 'F']})
+    row.chart_counts.set_observed({'related/chart': [['B', 20], ['D', 40], ['E', 50], ['F', 60]]})
+    return report, row
+
+
+def test_chart_promotion_reselects_atomically(tmp_path, monkeypatch):
+    """Reviewed membership and new first/middle/last counts move together."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    html = tmp_path / 'report.html'
+    html.write_text('evidence')
+    answers = iter(['y', 'y'])
+    monkeypatch.setattr('lib.promote._prompt', lambda _: next(answers))
+    assert promote_charts(report, {'accept_all': False, 'quit': False}, html) == 2
+    assert row.chart_species.raw_value == {'related/chart': ['B', 'D', 'E', 'F']}
+    assert row.chart_counts.raw_value == {'related/chart': {'B': 20, 'D': 40, 'F': 60}}
+    assert report.provenance['chart_promotions'][0]['selections'][1]['position'] == 1
+
+
+@pytest.mark.parametrize('answers', [('y', 'n'), ('y', 'q'), ('n',)])
+def test_chart_promotion_decline_preserves_pair(tmp_path, monkeypatch, answers):
+    """Rejecting required reselection or membership never writes half a chart."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    responses = iter(answers)
+    monkeypatch.setattr('lib.promote._prompt', lambda _: next(responses))
+    assert promote_charts(report, {'accept_all': False, 'quit': False}, tmp_path / 'unused') == 0
+    assert row.chart_species.raw_value['related/chart'] == ['A', 'B', 'C']
+    assert row.chart_counts.raw_value['related/chart'] == {'A': 10, 'B': 20, 'C': 30}
+
+
+@pytest.mark.parametrize('rows,selection', [([], {}), ([['X', 1]], {'X': 1}), ([['X', 1], ['Y', 2]], {'X': 1, 'Y': 2}), ([['X', 1], ['Y', 2], ['Z', 3]], {'X': 1, 'Y': 2, 'Z': 3}), ([['V', 1], ['W', 2], ['X', 3], ['Y', 4], ['Z', 5]], {'V': 1, 'X': 3, 'Z': 5})])
+def test_reselection_small_and_odd_charts(tmp_path, monkeypatch, rows, selection):
+    """Explicit acceptance handles empty, small and odd-sized charts."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    row.chart_species.set_observed({'related/chart': [name for name, _ in rows]})
+    row.chart_counts.set_observed({'related/chart': rows})
+    html = tmp_path / 'source.html'
+    html.write_text('source')
+    monkeypatch.setattr('lib.promote._prompt', lambda _: 'y')
+    assert promote_charts(report, {'accept_all': False, 'quit': False}, html) == 2
+    assert row.chart_counts.raw_value == {'related/chart': selection}
+
+
+@pytest.mark.parametrize('rows', [None, [['B', 1], ['B', 2]], [['B', -1]], [['B', None]]])
+def test_promotion_refuses_broken_evidence(tmp_path, monkeypatch, rows):
+    """Invalid rows cannot be promoted even with accept-all enabled."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    row.chart_counts.set_observed({'related/chart': rows})
+    monkeypatch.setattr('lib.promote._prompt', lambda _: pytest.fail('Invalid evidence must not prompt'))
+    assert promote_charts(report, {'accept_all': True, 'quit': False}, tmp_path / 'unused') == 0
+    assert row.chart_counts.raw_value['related/chart']['A'] == 10
+
+
+def test_accept_all_does_not_reselect(tmp_path, monkeypatch):
+    """The generic accept-all choice never silently changes species selection."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    prompts = []
+    def decline(prompt):
+        """Record the explicit reselection question and decline it."""
+        prompts.append(prompt)
+        return 'n'
+    monkeypatch.setattr('lib.promote._prompt', decline)
+    assert promote_charts(report, {'accept_all': True, 'quit': False}, tmp_path / 'unused') == 0
+    assert len(prompts) == 1 and 'reselect' in prompts[0]
+
+
+def test_count_only_promotion_keeps_selection(tmp_path, monkeypatch):
+    """Count changes do not resample first/middle/last species."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    row.chart_species.set_observed({'related/chart': ['C', 'A', 'B']})
+    row.chart_counts.set_observed({'related/chart': [['C', 33], ['A', 11], ['B', 22]]})
+    html = tmp_path / 'source.html'
+    html.write_text('source')
+    monkeypatch.setattr('lib.promote._prompt', lambda _: 'y')
+    assert promote_charts(report, {'accept_all': False, 'quit': False}, html) == 1
+    assert row.chart_counts.raw_value == {'related/chart': {'A': 11, 'B': 22, 'C': 33}}
+    assert row.chart_species.raw_value == {'related/chart': ['A', 'B', 'C']}
+
+
+def test_render_command_paths_and_invalid_input(tmp_path):
+    """Render writes both outputs and rejects bad evidence without replacing files."""
+    import json
+    from types import SimpleNamespace
+    from testkit import cmd_render
+    src = tmp_path / 'evidence.json'
+    src.write_text(json.dumps({'results': []}))
+    output = tmp_path / 'custom.html'
+    args = SimpleNamespace(json=str(src), out=str(output), csv_out=None, open=False)
+    assert cmd_render(args) == 0
+    assert output.exists() and output.with_suffix('.csv').read_text().strip() == 'Sample,Field,Type,Expected,Observed'
+    args.csv_out = str(tmp_path / 'different.csv')
+    assert cmd_render(args) == 0 and (tmp_path / 'different.csv').exists()
+    src.write_text('{}')
+    before = output.read_bytes()
+    assert cmd_render(args) == 1
+    assert output.read_bytes() == before
+
+
+def test_target_fixture_round_trip_preserves_numbers(tmp_path):
+    """Typed table policy survives serialization without baseline count refresh."""
+    from pathlib import Path
+    report = parse_yaml(Path(__file__).parent / 'expected/18_SME25-218.yaml')
+    original = report.overview_tab.target_rows.expected
+    destination = tmp_path / 'fixture.yaml'
+    report.to_yaml(destination, source='expected')
+    restored = parse_yaml(destination).overview_tab.target_rows
+    assert restored.assertion_type == 'target_rows'
+    assert restored.expected == original
+
+
+def test_chart_promotion_round_trip_keeps_other_chart(tmp_path, monkeypatch):
+    """Accepted selections persist with provenance while unrelated charts stay fixed."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    row.chart_species.raw_value['country/other'] = ['Keep']
+    row.chart_counts.raw_value['country/other'] = {'Keep': 7}
+    row.chart_species.observed['country/other'] = ['Keep']
+    row.chart_counts.observed['country/other'] = [['Keep', 7]]
+    html = tmp_path / 'source.html'
+    html.write_text('source')
+    monkeypatch.setattr('lib.promote._prompt', lambda _: 'y')
+    assert promote_charts(report, {'accept_all': False, 'quit': False}, html) == 2
+    destination = tmp_path / 'fixture.yaml'
+    report.to_yaml(destination, source='expected')
+    restored = parse_yaml(destination)
+    assert restored.database_coverage.pmi[0].chart_counts.expected == {'related/chart': {'B': 20, 'D': 40, 'F': 60}, 'country/other': {'Keep': 7}}
+    assert restored.provenance['chart_promotions'][0]['sha256'] == '41cf6794ba4200b839c53531555f0f3998df4cbb01a4d5cb0b94e3ca5e23947d'
+
+
+def test_table_roles_headers_and_missing_columns():
+    """Duplicate taxa across roles remain distinct and absent cells still fail."""
+    baseline = [[{'taxon': 'A', 'cells': ['100', '35%']}], [{'taxon': 'A', 'cells': ['100', '35%']}]]
+    observed = [[{'taxon': 'A', 'cells': ['89', '35%']}], [{'taxon': 'A', 'cells': ['100']}]]
+    assertion = target_assertion(baseline, observed)
+    assertion.table_metadata = []
+    differences = assertion.differences()
+    assert len(differences) == 2
+    assert 'Preliminary ID / A' in differences[0][0]
+    assert 'Taxa of Interest / A' in differences[1][0]
+    assert differences[1][2] == '<missing>'
+
+
+def test_csv_rejects_malformed_result():
+    """Malformed evidence cannot become an empty success CSV."""
+    from lib.render import render_csv
+    for data in ({}, {'results': [{}]}, {'results': [{'outcome': 'failed', 'drifted': ['bad']}]}):
+        with pytest.raises(ValueError):
+            render_csv(data)
+
+
+def test_browser_setup_error_remains_visible_in_review():
+    """A browser setup failure produces an error record even before report fixtures run."""
+    from types import SimpleNamespace
+    from conftest import pytest_runtest_makereport
+    from lib.render import render_csv
+    report = Report('sample', [])
+    config = SimpleNamespace(_selenium_json_results=[])
+    item = SimpleNamespace(funcargs={}, callspec=SimpleNamespace(params={'report': report}), config=config)
+    call = SimpleNamespace(excinfo=SimpleNamespace(value=RuntimeError('Browser unavailable')))
+    result = SimpleNamespace(when='setup', failed=True, outcome='failed', duration=0.1)
+    hook = pytest_runtest_makereport(item, call)
+    next(hook)
+    with pytest.raises(StopIteration):
+        hook.send(SimpleNamespace(get_result=lambda: result))
+    records = config._selenium_json_results
+    assert len(records) == 1 and records[0]['outcome'] == 'error'
+    assert 'Browser unavailable' in render_csv({'results': records})

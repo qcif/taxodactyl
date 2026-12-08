@@ -107,7 +107,7 @@ components:
       - NCBI BLAST
     - - + 1 more species...
   - id: target_rows
-    type: exact
+    type: target_rows
     value:
     - - taxon: Pseudococcus
         cells:

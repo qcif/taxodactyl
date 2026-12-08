@@ -80,7 +80,7 @@ def _build_env() -> Environment:
 
 
 def render_html(data: dict) -> str:
-    results = data.get("results", [])
+    results = review_results(data)
     reports_dir = data.get("reports_dir", "") or ""
 
     enriched = []
@@ -108,3 +108,47 @@ def render_html(data: dict) -> str:
         errored=sum(1 for r in results if r["outcome"] == "error"),
         results=enriched,
     )
+
+
+def review_results(data):
+    """Validate review input and sort the same differences for HTML and CSV."""
+    if not isinstance(data, dict) or not isinstance(data.get('results'), list):
+        raise ValueError('Review JSON must contain a results list')
+    results = []
+    for result in data['results']:
+        if not isinstance(result, dict) or result.get('outcome') not in ('passed', 'failed', 'error', 'skipped'):
+            raise ValueError('Malformed sample result')
+        differences = result.get('drifted', [])
+        if not isinstance(differences, list) or any(
+            not isinstance(row, dict) or not {'component', 'assertion_id', 'type', 'expected', 'observed'} <= row.keys()
+            for row in differences
+        ):
+            raise ValueError('Malformed review differences')
+        results.append({**result, 'drifted': sorted(differences, key=field_name)})
+    return sorted(results, key=lambda result: (str(result.get('sample_id') or ''), str(result.get('fixture') or '')))
+
+
+def field_name(row):
+    """Use the full diagnostic identity shared by review formats."""
+    field = f"{row['component']}.{row['assertion_id']}"
+    return field + (f" ({row['subject']})" if row.get('subject') else '')
+
+
+def render_csv(data):
+    """Render the review's difference rows as a deterministic UTF-8 CSV string."""
+    import csv
+    import io
+    import json
+    output = io.StringIO(newline='')
+    writer = csv.writer(output)
+    writer.writerow(['Sample', 'Field', 'Type', 'Expected', 'Observed'])
+    for result in review_results(data):
+        sample = result.get('sample_id') or '?'
+        if result['outcome'] == 'error':
+            writer.writerow([sample, 'collection', 'error', 'Collected report', result.get('error_message') or 'Unknown collection error'])
+        for row in result['drifted']:
+            kind = row['type'] + (f" ±{row['flex']:.0%}" if row.get('flex') is not None else '')
+            cells = [value if isinstance(value, str) else json.dumps(value, ensure_ascii=False, sort_keys=True)
+                     for value in (row['expected'], row['observed'])]
+            writer.writerow([sample, field_name(row), kind, *cells])
+    return output.getvalue()

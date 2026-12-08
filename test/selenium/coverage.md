@@ -124,3 +124,31 @@ uses rendered axis coordinates; browser mutation tests verify this order.
 Full species names, selected positions and counts are recorded per sample, role,
 target and chart in fixture provenance and `consolidation.json`. Empty chart
 collections are explicit expectations, separate from absent sections.
+
+## December 8 table and review audit
+
+| Assertion | Displayed source | Comparison |
+| --- | --- | --- |
+| `overview_tab.target_rows[0][row].cells[0]` | Preliminary ID, DB records; `components/conclusions/pmi-table.html`, `db_coverage.summary.pmi[taxon].target` | Explicit `target_rows` type, rounded ±10% numeric leaf |
+| `overview_tab.target_rows[1][row].cells[0]` | Taxa of Interest, DB Records; `components/conclusions/toi-table.html`, `db_coverage.summary.toi[taxon].target` | Same policy for every row |
+| `overview_tab.target_rows[table][row].cells[1]` | Genus coverage percentage | Exact; not a record count |
+| `overview_tab.summary_rows` | `components/conclusions/candidates-table.html`: species, hits, sources, identities, genus coverage, link | Exact; none is a live database record count |
+| `candidate_tab_table` / `blast_modal` | Hit counts, hit metrics and publication values | Existing comparison rules; not coverage record counts |
+| `database_coverage.record_count`, `species_count`, `species_total` | Existing modal coverage counts | Existing ±10% policy retained |
+| `database_coverage.chart_counts` | Named selected species in related/country charts | Existing ±10% policy; new reviewed reselection only during promotion |
+
+Paths above are relative to `scripts/src/report/templates/` for template names.
+No other collected table count leaf was found to represent the same live
+DB-record value. The candidate overview's Sources and Hits columns deliberately
+stay exact. The two target count paths change comparison type only; all 20
+fixtures retain every existing expected numeric value.
+
+Collectors read actual overview table titles and column headers, excluding
+colspan title rows from the column list. Diagnostic metadata does not add new
+expected-value assertions. Indexed paths remain visible, with expected and
+observed row identities when they differ. Generic structured dictionary rows
+also recognise `taxon` alongside `title` and `accession`.
+
+Review CSV and HTML are rendered from the same JSON difference records.
+CSV publication changes only `.github/workflows/nf-test.yml` artifact handling;
+core checks, expected files, flags and scenario snapshots are unchanged.

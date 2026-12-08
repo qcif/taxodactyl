@@ -67,7 +67,7 @@ components:
     value:
     - - No candidates identified
   - id: target_rows
-    type: exact
+    type: target_rows
     value:
     - - taxon: Tospovirus
         cells:
