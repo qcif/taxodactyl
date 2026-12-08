@@ -224,6 +224,7 @@ jobs:
             -e "s|cacheDir = CUSTOMISE|cacheDir = \"$RUNNER_TEMP/singularity\"|" \
             -e "s|env.NCBI_API_KEY = CUSTOMISE.*|env.NCBI_API_KEY = \"${{ secrets.NCBI_API_KEY }}\"|" \
             -e "s|env.USER_EMAIL = CUSTOMISE.*|env.USER_EMAIL = \"${{ secrets.NCBI_USER_EMAIL }}\"|" \
+            -e "s|env.HOME = CUSTOMISE|env.HOME = \"/tmp/taxodactyl/config\"|" \
             test/core/nextflow.config
           # Print the resolved config so the run log shows exactly what executed
           cat test/core/nextflow.config
@@ -252,8 +253,6 @@ jobs:
       # so this job doesn't silently pick up whatever nf-test.config last pointed to
       # print both standard output and errors to file and console 
       - name: Run core nf-test
-        env:
-          HOME: /tmp/taxodactyl/config
         id: nf-test
         run: |
           # Core assertions read test/core/{schema.yaml,expected/} from the
