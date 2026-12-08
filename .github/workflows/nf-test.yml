@@ -31,9 +31,9 @@ on:
           required: false
           default: true
     # Update here to enable trigger on push of selected branch
-    push:
-      branches:
-        - 335-mpl-home-config
+    # push:
+    #   branches:
+    #     - nf-test-sh-runner
 
 # Cancel a run if a newer one is started for the same branch/PR (see nf-test-rnaseq.yml)
 # Literal "nf-test-" prefix: when called from build-pr.yml, github.workflow is
