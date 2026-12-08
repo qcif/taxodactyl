@@ -23,7 +23,7 @@ Invocation examples:
   is needed, say so in the summary.
 - In CI (the prompt says so): don't commit, push or run `gh`. The workflow
   fails if you changed any other path. Otherwise it puts your edits on the
-  branch `spec-review/pr-<N>` and opens a PR from it into the PR's branch,
+  branch `spec-review-bot/pr-<N>` and opens a PR from it into the PR's branch,
   with your summary as its description. The author merges that PR to accept
   your suggestions or closes it to reject them. In weekly mode the workflow
   opens a PR into `main` instead. Write your summary to the file the prompt
