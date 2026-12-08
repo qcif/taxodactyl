@@ -1,7 +1,7 @@
 # Runs an agent on the spec-review skill (.agents/skills/spec-review/SKILL.md).
 # - PR mode: add the "spec-review" label to a PR. The agent suggests spec/,
 #   docs/, README.md and tasks/ updates for the PR's changes; the workflow
-#   puts them on the branch spec-review/pr-<N>, opens a PR from it into the
+#   puts them on the branch spec-review-bot/pr-<N>, opens a PR from it into the
 #   PR's branch, comments a link and removes the label. The author merges
 #   (accepts) or closes (rejects) that PR; a reviewer then adds "closed-out".
 # - Weekly mode: reviews commits that reached main in the past 7 days without
@@ -80,7 +80,7 @@ jobs:
             exit 0
           fi
 
-          bot_branch="spec-review/pr-$PR_NUMBER"
+          bot_branch="spec-review-bot/pr-$PR_NUMBER"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$bot_branch"
@@ -156,7 +156,7 @@ jobs:
             exit 0
           fi
           today=$(date -u +%F)
-          branch="spec-review/weekly-${GITHUB_RUN_ID}"
+          branch="spec-review-bot/weekly-${GITHUB_RUN_ID}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
