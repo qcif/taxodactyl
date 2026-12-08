@@ -14,6 +14,7 @@ Invocation examples:
 
 - `$spec-review pr 381` — PR mode for pull request #381, compared with `origin/main`.
 - `$spec-review weekly` — weekly mode on `origin/main`.
+- `$spec-review weekly 30` — weekly mode for the past 30 days instead of 7.
 - With no argument: PR mode for the current branch, compared with `origin/main`.
 
 ## What you may change
@@ -38,9 +39,9 @@ up to date", including the table of where changes need spec and docs
 updates) and `CONSTITUTION.md`.
 
 - **PR mode:** `git log origin/main..HEAD` and `git diff origin/main...HEAD`.
-- **Weekly mode:** list commits that reached `main` in the past 7 days without
-  a pull request:
-  - `git log --first-parent --since='7 days ago' origin/main`.
+- **Weekly mode:** list commits that reached `main` in the past 7 days, or
+  the number of days the prompt gives, without a pull request:
+  - `git log --first-parent --since='<days> days ago' origin/main`.
   - Skip pull-request merges (`Merge pull request #N`), squash merges (a
     subject ending in `(#N)`) and this workflow's own commits
     (`Spec review: …`).

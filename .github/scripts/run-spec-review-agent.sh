@@ -2,7 +2,7 @@
 # Runs an agent CLI on the spec-review skill, then fails if the agent changed
 # anything other than spec/, docs/, tasks/ and README.md.
 #
-# Usage: run-spec-review-agent.sh pr <number> | weekly
+# Usage: run-spec-review-agent.sh pr <number> | weekly [<days>, default 7]
 # Env:   SPEC_REVIEW_AGENT  copilot (default), claude or codex
 #        SUMMARY_FILE       where to put the agent's summary
 #        COPILOT_GITHUB_TOKEN (copilot: a personal fine-grained token with
@@ -14,8 +14,15 @@ set -euo pipefail
 mode=${1:-}
 case "$mode" in
   pr)     target="PR mode for pull request #${2:?pull request number required}, against origin/main" ;;
-  weekly) target="weekly mode, on origin/main" ;;
-  *)      echo "usage: $0 pr <number> | weekly" >&2; exit 2 ;;
+  weekly)
+    days=${2:-7}
+    if ! [[ "$days" =~ ^[1-9][0-9]*$ ]]; then
+      echo "days must be a positive whole number, got '$days'" >&2
+      exit 2
+    fi
+    target="weekly mode for the past ${days} days, on origin/main"
+    ;;
+  *)      echo "usage: $0 pr <number> | weekly [<days>]" >&2; exit 2 ;;
 esac
 
 agent_summary=spec-review-summary.md

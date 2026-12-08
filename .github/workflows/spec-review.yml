@@ -4,8 +4,9 @@
 #   puts them on the branch spec-review-bot/pr-<N>, opens a PR from it into the
 #   PR's branch, comments a link and removes the label. The author merges
 #   (accepts) or closes (rejects) that PR; a reviewer then adds "closed-out".
-# - Weekly mode: reviews commits that reached main in the past 7 days without
-#   a pull request and opens a PR with any fixes. It never pushes to main.
+# - Weekly mode: reviews commits that reached main in the past 7 days (or the
+#   "days" input of a manual run) without a pull request and opens a PR with
+#   any fixes. It never pushes to main.
 # The agent is chosen by the repository variable SPEC_REVIEW_AGENT: copilot
 # (default, billed to the organisation's Copilot plan, no API key), claude or
 # codex; see .github/scripts/run-spec-review-agent.sh.
@@ -21,6 +22,11 @@ on:
     # Mondays 02:00 UTC
     - cron: '0 2 * * 1'
   workflow_dispatch:
+    inputs:
+      days:
+        description: Review commits that reached main in this many past days
+        type: number
+        default: 7
 
 # Only a "spec-review" label run shares a group, so adding other labels
 # doesn't cancel a review in progress
@@ -122,6 +128,8 @@ jobs:
       copilot-requests: write
     env:
       REPO: ${{ github.repository }}
+      # Scheduled runs have no inputs
+      DAYS: ${{ inputs.days || 7 }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -140,7 +148,7 @@ jobs:
           CODEX_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           SUMMARY_FILE: ${{ runner.temp }}/spec-review-summary.md
         run: |
-          .github/scripts/run-spec-review-agent.sh weekly
+          .github/scripts/run-spec-review-agent.sh weekly "$DAYS"
           cat "$SUMMARY_FILE" >> "$GITHUB_STEP_SUMMARY"
 
       # A PR opened with the default GITHUB_TOKEN doesn't trigger other
@@ -156,13 +164,14 @@ jobs:
             exit 0
           fi
           today=$(date -u +%F)
+          if [ "$DAYS" = 7 ]; then period="week"; else period="$DAYS days"; fi
           branch="spec-review-bot/weekly-${GITHUB_RUN_ID}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
-          git commit -m "Spec review: week to $today"
+          git commit -m "Spec review: $period to $today"
           git push "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" "HEAD:refs/heads/$branch"
           gh pr create --repo "$REPO" --base main --head "$branch" \
-            --title "Spec review: week to $today" \
+            --title "Spec review: $period to $today" \
             --body-file "$SUMMARY_FILE" \
             --label closed-out
