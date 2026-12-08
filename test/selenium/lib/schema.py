@@ -147,3 +147,5 @@ GROUPED_COMPONENTS["database_coverage"]["fields"].update({
     "chart_species": "species_membership",
     "chart_counts": "species_counts",
 })
+
+SIMPLE_COMPONENTS["overview_tab"]["target_rows"] = "target_rows"

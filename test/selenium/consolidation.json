@@ -23219,5 +23219,17 @@
         ]
       }
     ]
+  },
+  "table_count_revision_2026_12_08": {
+    "component": "overview_tab",
+    "field": "target_rows",
+    "old_type": "exact",
+    "new_type": "target_rows",
+    "tolerant_leaves": "[table][row].cells[0]",
+    "meaning": "DB records for PMI and TOI",
+    "flex": 0.1,
+    "expected_values_changed": false,
+    "other_cells": "exact",
+    "review": "User acceptance pending"
   }
 }

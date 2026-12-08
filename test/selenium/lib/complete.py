@@ -58,6 +58,16 @@ def pane_values(driver, tab, pane_id):
         const pane = arguments[0];
         return {
             tables: tables(pane),
+            table_metadata: Array.from(pane.querySelectorAll('table'))
+                .filter(t => !t.closest('.modal')).map(t => {
+                    const headings = Array.from(t.querySelectorAll('tr'))
+                        .filter(r => r.closest('table') === t && r.querySelector('th'));
+                    const columns = headings.find(r => Array.from(r.children)
+                        .filter(c => c.tagName === 'TH' && c.colSpan === 1).length > 1);
+                    const title = headings.find(r => r.children.length === 1 && r.children[0].colSpan > 1);
+                    return {title: title ? text(title) : '',
+                        columns: columns ? Array.from(columns.children).map(text) : []};
+                }),
             flags: Array.from(pane.querySelectorAll('span.badge'))
                 .filter(e => !e.closest('.modal') && /^Flag /.test(text(e))).map(text),
             messages: alerts(pane),

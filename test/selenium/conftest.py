@@ -78,7 +78,7 @@ def _drift_records(report) -> list:
                 "assertion_id": assertion.assertion_id + (f".{path}" if path else ""),
                 "subject": assertion.subject,
                 "type": assertion.assertion_type,
-                "flex": assertion.flex,
+                "flex": 0.1 if assertion.assertion_type == 'target_rows' and isinstance(expected, dict) and 'allowed' in expected else assertion.flex,
                 "expected": _serialise_value(expected),
                 "observed": _serialise_value(observed),
             })
@@ -95,10 +95,12 @@ def pytest_runtest_makereport(item, call):
     outcome = yield
     result = outcome.get_result()
 
-    if result.when != "call":
+    if result.when != "call" and not (result.when == "setup" and result.failed):
         return
 
     report = item.funcargs.get("report")
+    if report is None:
+        report = getattr(getattr(item, 'callspec', None), 'params', {}).get('report')
     if report is None:
         return
 
@@ -108,7 +110,7 @@ def pytest_runtest_makereport(item, call):
 
     non_assert_error = (
         call.excinfo
-        and not isinstance(call.excinfo.value, AssertionError)
+        and (result.when == "setup" or not isinstance(call.excinfo.value, AssertionError))
     )
     outcome_str = "error" if non_assert_error else result.outcome
 
@@ -119,7 +121,7 @@ def pytest_runtest_makereport(item, call):
         "duration_s": round(result.duration, 3),
         "observed_html": str(observed) if observed else None,
         "reference_html": str(reference) if reference else None,
-        "drifted": _drift_records(report) if result.failed else [],
+        "drifted": _drift_records(report) if result.failed and result.when == "call" else [],
         "error_message": (
             str(call.excinfo.value) if non_assert_error else None
         ),

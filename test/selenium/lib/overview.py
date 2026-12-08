@@ -36,8 +36,11 @@ class OverviewCollector(TabCollector):
         from lib.complete import pane_values
         from lib.additions import overview_additions
         super().collect(driver, report)
-        report.set_observed(self.component_id, overview_additions(
-            pane_values(driver, self.tab_id, self.pane_id)))
+        values = pane_values(driver, self.tab_id, self.pane_id)
+        report.set_observed(self.component_id, overview_additions(values))
+        metadata = values.get('table_metadata', [])
+        report.overview_tab.summary_rows.table_metadata = metadata[:1]
+        report.overview_tab.target_rows.table_metadata = metadata[1:]
 
     def _extract_conclusion_text(self, pane):
         alerts = pane.find_elements(By.CSS_SELECTOR, "div.alert")

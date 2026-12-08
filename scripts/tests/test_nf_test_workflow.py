@@ -2,7 +2,8 @@
 
 Runs the real "Install and run pytest" step script under GitHub's default
 shell (`bash -e`) with stub python/pip/pytest/testkit, and checks that the
-step's exit status is pytest's, and that nothing lets the job ignore it.
+test failures take precedence, render failures remain visible, and neither
+can be ignored by the job.
 """
 import os
 from pathlib import Path
@@ -24,7 +25,7 @@ fi
 '''
 STUB_PYTEST = '#!/usr/bin/env bash\nexit "${FAKE_PYTEST_STATUS:-0}"\n'
 STUB_TESTKIT = '''#!/usr/bin/env bash
-[[ "${FAKE_RENDER_STATUS:-0}" == 0 ]] && echo '<html>' > review.html
+[[ "${FAKE_RENDER_STATUS:-0}" == 0 ]] && { echo '<html>' > review.html; echo 'Sample,Field,Type,Expected,Observed' > review.csv; }
 exit "${FAKE_RENDER_STATUS:-0}"
 '''
 
@@ -70,6 +71,7 @@ class SeleniumGateTests(unittest.TestCase):
                 self.assertEqual(self.run_step(path, pytest_status=1), 1)
                 # A failed review render must not hide a pytest failure
                 self.assertEqual(self.run_step(path, pytest_status=1, render_status=2), 1)
+                self.assertEqual(self.run_step(path, pytest_status=0, render_status=2), 2)
                 self.assertNotEqual(self.run_step(path, reports=False), 0)
 
     def test_failure_is_not_ignored_by_the_job(self):
@@ -78,6 +80,16 @@ class SeleniumGateTests(unittest.TestCase):
                 self.assertEqual(step(path)['if'], 'always()')
                 self.assertNotIn('continue-on-error', step(path))
                 self.assertNotIn('continue-on-error', job(path))
+
+
+    def test_review_csv_is_retained_and_uploaded(self):
+        """CSV follows HTML retention and is uploaded even after a failed test."""
+        for path in WORKFLOWS:
+            self.assertIn('cp review.html review.csv $RUNNER_TEMP/nf-test/', step(path)['run'])
+            upload = next(item for item in job(path)['steps'] if item.get('name') == 'Upload review.csv')
+            self.assertEqual(upload['if'], 'always()')
+            self.assertEqual(upload['with']['path'], '${{ github.workspace }}/test/selenium/review.csv')
+            self.assertFalse(upload['with']['archive'])
 
 
 if __name__ == '__main__':
