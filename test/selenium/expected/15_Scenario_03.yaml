@@ -105,7 +105,7 @@ components:
       - '-'
       - NCBI BLAST
   - id: target_rows
-    type: exact
+    type: target_rows
     value:
     - - taxon: Lepidoptera
         cells:

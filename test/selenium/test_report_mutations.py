@@ -188,3 +188,32 @@ def test_chart_membership_and_unselected_counts(driver, reports_dir, tmp_path, s
             assert row.chart_species.differences()[0][2] == {
                 'missing': [unselected], 'unexpected': ['Unexpected species'], 'duplicates': []}
         save_chart_review(tmp_path, report, [row.chart_species, row.chart_counts], copied, change)
+
+
+@pytest.mark.parametrize('count,percentage,passes', [('110', '35%', True), ('111', '35%', False), ('110', '36%', False)])
+def test_overview_count_policy_and_labels(driver, reports_dir, tmp_path, count, percentage, passes):
+    """Real table headers label changed cells while adjacent percentages stay exact."""
+    original = find_report_html('Scenario_01', reports_dir)
+    copied = tmp_path / original.name
+    copied.write_bytes(original.read_bytes())
+    driver.get(copied.as_uri())
+    values = pane_values(driver, 'results-summary-tab', 'results-summary')
+    baseline = overview_additions(values)['target_rows']
+    baseline[0][0]['cells'][0] = '100'
+    baseline[0][0]['cells'][1] = '35%'
+    driver.execute_script('''
+        const table = Array.from(document.querySelectorAll('#results-summary table'))
+            .filter(t => !t.closest('.modal'))[1];
+        const cells = table.querySelector('tbody tr').children;
+        cells[2].textContent = arguments[0]; cells[3].textContent = arguments[1];
+    ''', count, percentage)
+    from lib.report import Assertion
+    assertion = Assertion({'id': 'target_rows', 'type': 'target_rows', 'value': baseline}, 'overview_tab', 'Scenario_01')
+    observed = pane_values(driver, 'results-summary-tab', 'results-summary')
+    assertion.table_metadata = observed['table_metadata'][1:]
+    assertion.set_observed(overview_additions(observed)['target_rows'])
+    assert assertion.is_drifted() is not passes
+    if not passes:
+        paths = [path for path, _, _ in assertion.differences()]
+        assert all(baseline[0][0]['taxon'] in path for path in paths)
+        assert any(('DB records' if count == '111' else 'Genus coverage') in path for path in paths)

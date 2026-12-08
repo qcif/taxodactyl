@@ -457,8 +457,8 @@ jobs:
 
       # Install pytest and dependencies for running selenium
       # Selenium gates CI like the core test: set +e lets review.html render
-      # after a pytest failure, then the step exits with pytest's status, so a
-      # failure fails the job (TST-040; scripts/tests/test_nf_test_workflow.py)
+      # after a pytest failure. Test failures take precedence over rendering
+      # failures (TST-040; scripts/tests/test_nf_test_workflow.py).
       - name: Install and run pytest
         if: always()
         run: |
@@ -478,12 +478,15 @@ jobs:
             pytest_status=$?
             echo "Running ./testkit.py render"
             ./testkit.py render
+            render_status=$?
 
             # Copy the review.html to the test dir for sh runner inspection
-            cp review.html $RUNNER_TEMP/nf-test/
+            cp review.html review.csv $RUNNER_TEMP/nf-test/
 
-            # Always return pytest exit status as the step status
-            exit "$pytest_status"
+            if [ "$pytest_status" -ne 0 ]; then
+              exit "$pytest_status"
+            fi
+            exit "$render_status"
           else
               echo "Reports folder is empty."
               exit 1
@@ -496,6 +499,13 @@ jobs:
         if: always()
         with:
           path: ${{ github.workspace }}/test/selenium/review.html
+          archive: false
+
+      - name: Upload review.csv
+        uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          path: ${{ github.workspace }}/test/selenium/review.csv
           archive: false
 
       - name: Upload test-report.json

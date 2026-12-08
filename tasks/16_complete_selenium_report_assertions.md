@@ -3,10 +3,18 @@
 **Status:** awaiting-close-out
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
-**Implementation authorization:** authorised by the user on 2026-12-07 for the coverage-chart revision in section 6. The implementation authorised on 2026-12-06 remains complete for its earlier scope.
+**Implementation authorization:** explicitly authorised by the user on 2026-12-08 for the recent changes in sections 7–10.
 **Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve existing Selenium assertion values, including blanks, except the explicitly superseded related/country chart assertions in section 6. For those charts, check complete unordered species membership and up to three fixed species counts with the existing ±10% integer tolerance.
 
 ## Overview
+
+The 2026-12-08 revision adds reviewed replacement of vanished chart selections,
+species and column labels in differences, a 10% margin for verified live database
+record counts in tables, and a CSV alongside the Selenium review HTML. Sections
+7–10 define these additions and supersede earlier blanket preservation rules
+only for their explicitly named comparison changes. Existing expected numeric
+values remain unchanged. Testing ownership for the added scope is recorded below;
+issue #380 and close-out after code review remain unchanged.
 
 Core now checks workflow rules and file relationships, but leaves report values to Selenium. Selenium checks some of these only partially, and others not at all. Add complete checks of the report's tables, flags, source records, coverage results and tree labels. Keep the existing core checks and Selenium baselines. A failure against an old baseline remains evidence for review; it is not permission to update that baseline.
 
@@ -227,7 +235,142 @@ existing commands in Validation and disposable HTML copies:
   the scoped chart migration, and all unrelated preserved drift and the known
   selected-hit taxonomy regression remain visible.
 
+### 7. Promote accepted chart membership and reselect sampled species (2026-12-08)
+
+Extend `test/selenium/lib/promote.py`, `lib/chart_assertions.py` and
+`lib/report.py`. In the existing task worktree, `selected_counts_for_yaml`
+serializes a missing selected species as `None`; accepting that value currently
+leaves an invalid count baseline. Replace this promotion path with an explicit,
+chart-scoped reviewed operation, not runtime reselection.
+
+- Keep ordinary test runs fixed to the accepted species names. Missing selected
+  species must still fail membership and report an unavailable count.
+- When chart membership drift is accepted, offer reselection from the newly
+  accepted chart's displayed first, earlier-middle and last rows, using section
+  6's deduplicated positions. Show old/new membership, selections and counts
+  together, including changed selections whose counts would otherwise pass.
+  Use all rows for one/two species and an empty selection for a valid empty chart.
+- Accept membership and its requested reselection together per chart. Declining
+  reselection when the old selection is no longer valid leaves that chart's
+  membership/count baseline unchanged, with a clear unresolved-drift message.
+  Cancellation must not partially update that chart. Preserve unrelated charts
+  and assertions. Never write null counts or treat disappearance as zero.
+- Refuse reselection from missing/uncollected charts, duplicate species or
+  malformed counts. A genuinely empty collected chart is different from an
+  unavailable chart. Ordinary count-only promotion retains fixed selections.
+- Record accepted source report path/digest, displayed positions and species in
+  existing fixture provenance. Preserve backups and explain existing reference
+  HTML replacement in the CLI/docs. Implementing this capability does not
+  authorise promotion of checked-in fixtures or replacement of reference HTMLs.
+  A noninteractive accept-all flag must not silently authorise reselection;
+  require an explicit reselection choice for this operation.
+
+### 8. Show meaningful row and column names (2026-12-08)
+
+Extend `test/selenium/lib/complete.py`, `lib/additions.py`, `lib/report.py`,
+`lib/schema.py`, `conftest.py`, `lib/render.py` and
+`lib/templates/review.html.j2` as needed. Audit existing structured table
+differences, starting with `overview_tab.summary_rows` and
+`overview_tab.target_rows`. The former already stores species in the first
+cell; the latter stores `taxon`. The current difference formatter only uses
+`title`/`accession` dictionary keys as row labels.
+
+Collect table role/title and actual column headers alongside observations,
+handling heading rows with colspan separately from column names. Name each
+changed cell by component, table/role, species or other row identity, and column
+heading, retaining a stable raw path/index for disambiguation. Include both old
+and new identities where a row changes; do not attach an old species name to a
+different observed row. Use meaningful non-species labels where available and
+indices as a fallback. Do not assume every first cell is a species. Preserve
+membership, duplicate and order assertions; this diagnostic enhancement must
+not make reordered or missing rows pass. Keep legacy fixture values intact;
+metadata needed for labels must not introduce duplicate assertions. JSON,
+HTML, CLI diagnostics and CSV must use the same field labels.
+
+### 9. Apply 10% tolerance to verified table database counts (2026-12-08)
+
+`scripts/src/report/templates/components/conclusions/pmi-table.html` and
+`scripts/src/report/templates/components/conclusions/toi-table.html` confirm
+that the third original cell is **DB records**, sourced from
+`db_coverage.summary[role][taxon].target`. After `overview_additions` removes
+the taxon and match cells, this is
+`overview_tab.target_rows[table_index][row_index].cells[0]`. Cover every PMI
+and TOI row, not only row zero.
+
+Audit other collected table cells for the same live database record-count
+meaning and document exact component/path/header/source mappings in
+`test/selenium/coverage.md`. Apply the same tolerance to verified equivalents;
+do not infer it from a numeric value or the word “count” alone. Hit counts,
+identities, percentages, membership/cardinality, flags, names and unrelated
+values keep their existing contracts. In particular, do not apply tolerance
+to all `summary_rows` or to entire structured aggregates.
+
+Add an explicit schema/comparator policy for these numeric leaves in
+`test/selenium/lib/schema.py` and `lib/report.py`, with extraction/mapping in
+`lib/additions.py` and `lib/complete.py` as needed. Use section 6's integer
+floor/ceil bounds and 0.1 tolerance. Accept displayed non-negative integer
+counts with documented display formatting; reject malformed/negative values.
+Keep valid NA/blank markers exact and distinguish them from missing collection
+and zero. Missing rows/columns still fail. Preserve expected count values;
+only the comparison policy and necessary typed metadata may migrate in
+`test/selenium/expected/*.yaml`. Remove any overlapping exact comparison of
+the same count leaf that would defeat its tolerance, while retaining exact
+checks on the other cells. Record each scoped contract change and mapping in
+`test/selenium/consolidation.json`. Strict review/promotion continues to show
+differences within tolerance; normal pytest uses the tolerance. Display the
+allowed interval and tolerance in diagnostics.
+
+### 10. Render and publish a CSV of Selenium differences (2026-12-08)
+
+Extend `test/selenium/lib/render.py` and `test/selenium/testkit.py` so the
+existing `render` invocation writes `review.csv` alongside `review.html` from
+the same `test-report.json`, without rerunning Selenium or changing fixtures.
+For a custom HTML `--out`, default the CSV to the same path with suffix `.csv`;
+allow an explicit `--csv-out` override and report both output paths.
+
+Use exactly these columns, in this order:
+
+| Sample | Field | Type | Expected | Observed |
+| --- | --- | --- | --- | --- |
+
+Write one row per difference shown in the HTML review, in deterministic sample
+and field order. `Sample` is `sample_id`; `Field` includes section/role, row
+species and column labels from section 8; `Type` names the assertion type and
+applicable tolerance (for example, a count with ±10%). Preserve grouped chart
+membership diagnostics and named selected-count rows. Serialize structured
+values deterministically as JSON in the cells, retaining null, empty and
+missing distinctions. Use a standard CSV writer, UTF-8 and correct quoting
+for commas, quotes and newlines. Emit a header-only CSV for a clean review.
+For sample collection errors, include an explicit error row with `Type=error`
+and the observed error message rather than implying that no differences means
+success. Keep ordinary CSV contents aligned with the JSON/HTML failure view;
+within-tolerance changes remain visible through the strict review/promotion
+path, not newly classified as test failures.
+
+Extend `.github/workflows/nf-test.yml` to upload `test/selenium/review.csv`
+with `if: always()` alongside its existing HTML/JSON artifacts and copy it
+to `$RUNNER_TEMP/nf-test/` wherever HTML is copied. Preserve matrix runner
+selection, the existing core invocation and Selenium failure propagation.
+Rendering must attempt both artifacts after assertion failures when JSON is
+available; missing/malformed input must report failure rather than produce a
+misleading empty success report. No new workflow/scenario is needed.
+
+Dependency order for sections 7–10: audit semantic field/header mappings →
+define selection and leaf-tolerance contracts → implement promotion and named
+differences → reuse differences in CSV → publish artifacts → validate and hand
+off manual review. CSV plumbing and promotion can proceed independently after
+shared serialization decisions; no parallel agents are required.
+
 ## Testing decision
+
+**2026-12-08 expanded scope:** the user explicitly chose implementer-written
+and implementer-run automated checks, with user review of drift and approval
+of baseline promotion. This covers sections 7–10 and the Selenium comparison,
+promotion, rendering, browser mutation and CI artifact checks. No real drift
+promotion or reference HTML replacement is authorised by implementation.
+Section 9 permits only the named comparison-policy migration, preserving
+expected values. Manual drift acceptance remains pending.
+
 
 **2026-12-07 coverage revision:** the user explicitly requested the revised
 automated related/country assertions, designated the November reports as their
@@ -261,19 +404,80 @@ Decision dated **2026-12-04**, scoped to issue #380, retained for this revision.
    Retain `test/selenium/test-report.json`, `test/selenium/review.html`, test output and the sample-by-field inventory for review. Existing assertion differences against this historical run may remain; classify and report them without changing baselines. New assertions must validate against independently reviewed source values.
 3. Add focused regression tests in `test/selenium/test_assertions.py` for exact collection comparison, empty versus missing values, duplicate/extra/missing rows, wrong taxon associations and serialization. Run from `test/selenium/` with `pytest test_assertions.py -v --dir <source-reports-directory>` (the suite's conftest requires `--dir`). Use small controlled inputs; these tests verify failure behavior, not a second copy of extraction logic.
 4. Demonstrate negative browser checks using disposable report copies under `/tmp`: change a non-first hit accession, one source accession, flag 4/5.3, a later chart bar and a tree leaf; remove a required section and add an unexpected target row. Each mutation must fail the appropriate new assertion and appear in the review output. Do not mutate source or reference reports.
-5. Run the existing CI-gate regression test from the repository root after activation: `PYTHONPATH=scripts python -m unittest discover -s scripts/tests -p 'test_nf_test_workflow.py' -b`. `.github/workflows/nf-test.yml` already exits with pytest's status and runs core on the self-hosted runner; no CI rewrite is expected.
+5. Run the existing CI-gate regression test from the repository root after activation: `PYTHONPATH=scripts python -m unittest discover -s scripts/tests -p 'test_nf_test_workflow.py' -b`. `.github/workflows/nf-test.yml` already exits with pytest's status and runs core on the self-hosted runner; section 10 adds CSV retention/publication while preserving that behavior.
 6. Run the existing `pytest test_reports.py -v --dir expected/reports/` compatibility check, preserving its artifacts separately from the source-run artifacts. Older reference HTMLs may lack new fields or differ: report those failures; do not refresh reports to hide them.
 7. Core workflow validation, when a configured environment is available, uses `nf-test test test/core/taxodactyl.assertions.nf.test --ci --junitxml <run-dir>/nf-test.xml`, with `CORE_REPO_ROOT`, `CORE_ASSERTIONS_OUTPUT` and path settings prepared per `test/core/README.md`. Use the existing CI route for full workflow evidence rather than creating a new scenario. Record any unavailable run; do not claim core passed from reading its code.
 
-Record every check actually run, failures, skipped/unavailable checks and whether each failure is an implementation defect, old expectation drift or an environment/data problem. Apply only section 6's explicitly requested sampled-count contract and 10% tolerance. Do not weaken unrelated assertions, broaden other tolerances, skip samples or mock away browser behavior to obtain green results.
+Record every check actually run, failures, skipped/unavailable checks and whether each failure is an implementation defect, old expectation drift or an environment/data problem. Apply only sections 6 and 9's explicitly requested count contracts and 10% tolerance. Do not weaken unrelated assertions, broaden other tolerances, skip samples or mock away browser behavior to obtain green results.
+
+### Additional validation for sections 7–10
+
+Extend existing `test/selenium/test_assertions.py` and
+`test/selenium/test_report_mutations.py`, rather than introducing a new suite.
+Run them from `test/selenium/` after activation with
+`pytest test_assertions.py test_report_mutations.py -v --dir <source-reports-directory>`.
+Use the source directory specified above and retain source/reference run
+artifacts separately, including `review.csv`. Derive controlled test
+expectations independently; do not calculate expected values with the
+production comparison/selection helper under test.
+
+- Promotion: disappearing selected species, accepted/rejected/cancelled
+  reselection, unchanged selections for count-only promotion, odd/even chart
+  sizes, zero/one/two/three rows, duplicate species, missing charts and invalid
+  counts. Use temporary fixtures/reference copies and assert no real baseline
+  is touched. Verify chart-level consistency, provenance and round trips;
+  no acceptance writes null counts or silently replaces selections.
+- Labels: species in list rows and `taxon` dictionaries, PMI versus TOI,
+  duplicate names across roles, changed row identities, non-species rows,
+  colspan/missing headers, missing/extra/reordered rows and column values.
+  Preserve detection while checking readable labels across JSON/HTML/CSV.
+- Tolerance: every mapped DB-record cell, bounds and one integer outside,
+  expected 0/1/5/100, formatted counts, NA/blank versus zero, invalid/missing
+  values, and strict review of within-tolerance changes. A changed neighboring
+  percentage/name still fails exactly. Verify expected numbers are unchanged.
+- CSV: exact header/order, deterministic rendering, structured values,
+  Unicode species, commas/quotes/newlines, missing observations, collection
+  errors, header-only clean output, custom paths and malformed input. Compare
+  CSV rows to the same HTML/JSON review differences; rendering changes no
+  assertions or fixtures.
+- Extend `scripts/tests/test_nf_test_workflow.py` stubs to emit CSV and verify
+  retention/upload wiring while retaining its existing pytest failure and
+  missing-report assertions. Run the command in validation step 5; inspect
+  artifact conditions without launching an unrequested full workflow run.
+
+For this revision, baseline-preservation instructions above permit only
+section 9's explicit comparison-policy/metadata migration in addition to
+section 6's prior chart migration. Actual drift promotion remains a separate
+user-reviewed action. Report implementation status and manual acceptance
+separately; unresolved drift must remain visible.
 
 ## Test impact and manual review
+
+Sections 7–10 additionally affect `test/selenium/test_assertions.py`,
+`test/selenium/test_report_mutations.py`, `test/selenium/test_reports.py`,
+`scripts/tests/test_nf_test_workflow.py` and the Selenium artifact steps in
+`.github/workflows/nf-test.yml`. `test/selenium/expected/*.yaml` may need scoped
+typed comparison metadata for verified table count leaves, but no changed
+numeric expectations. Publication adds `test/selenium/review.csv`; existing
+JSON/HTML keep their roles. Update `test/selenium/README.md` during implementation
+with promotion/reselection examples, tolerance mappings and CSV invocation.
+Existing source/reference paths and provenance requirements still apply.
+No nf-test snapshots, core expected values or flag baselines are expected to
+change; any unexpected differences require manual user review and are not
+authorised updates. User handoff includes CSV/HTML/JSON, mapping inventory,
+separate comparison-policy and value diffs, and proposed old/new selections
+before any real promotion. Testing/review ownership follows
+the accepted 2026-12-08 decision above.
 
 Expected changes include the scoped related/country chart migration in section 6 within `test/selenium/expected/*.yaml`, corresponding schema/collector/comparison support and focused assertion tests. Existing `test/selenium/expected/reports/*.html` and `test/selenium/expected/test/` remain unchanged. `test/scenario_01/taxodactyl.workflow.nf.test.snap` is audit material only; other scenario snapshots, `test/core/expected/*.yaml` and `test/core/flags/*.flag` have no planned changes. Core keeps every rule check, sequence fingerprint and map filename check.
 
 The handoff to the user includes source report paths/digests, available historical reference-data versions (unknowns explicitly marked), a fixture diff separating section 6's scoped replacements from preserved/additional assertions, full sample/field coverage inventory, Selenium JSON/HTML review output and separate old/new assertion failure lists. Inspect complete lists and taxon associations, explicit empty/NA outcomes, source groups, map presence and tree labels. Distinguish intended added coverage from live-data drift and suspected regressions. All new expectations and unresolved old-baseline differences require **manual user review**; no automated pass substitutes for it.
 
 ## Close-out
+
+- [ ] `spec/tests.md` TST-031: document reviewed chart reselection, named row/column diagnostics and CSV schema/default paths; TST-033: add explicitly mapped table DB-record leaf tolerance and strict promotion behavior; TST-040: document CSV artifact retention without changing Selenium's CI gate.
+- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain accepting legitimate disappearance, reviewing new first/middle/last selections, reading named tolerant differences, and locating/downloading `review.csv` beside HTML. No README change is needed for these test-tool additions.
+- [ ] `tasks/changelog.md`: include “Add reviewed coverage species reselection, named table differences, tolerant database record counts and a Selenium review CSV (#380)” in this task's release note.
 
 - [ ] `spec/tests.md` TST-030/TST-031: document report-value assertions in existing components, the fixed diverse 20-hit-per-sample detail limit (all if fewer), exact collection semantics, explicit empty/missing handling and per-field provenance. TST-033: document the same rounded ±10% tolerance for species-keyed sampled related/country counts. TST-030/TST-031: document fixed baseline first/middle/last selection, full unordered species membership, duplicate detection and grouped missing/unexpected diagnostics; preserve exact semantics elsewhere. TST-036: confirm the existing core/Selenium responsibility split. Remove TST-G-011 only when the coverage inventory and accepted validation evidence establish it is resolved; otherwise narrow it accurately.
 - [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain how to run the report checks, inspect grouped missing/unexpected species and named tolerant counts, and review the scoped chart migration without replacing unrelated expected values. `README.md`: None — no workflow invocation or user-facing output contract change.
@@ -284,6 +488,9 @@ The handoff to the user includes source report paths/digests, available historic
 Close-out never commits or pushes. The user reviews, commits and pushes those edits, then adds the `closed-out` PR label.
 
 ## Completion criteria
+
+- Sections 7–10 are implemented and validated under the recorded testing allocation: reviewed chart reselection cannot produce invalid/partial baselines; row/column labels identify changes; only verified DB-count leaves gain tolerance; render produces and CI retains the specified CSV alongside HTML.
+- The 2026-12-08 testing allocation is recorded; manual drift acceptance remains separate from implementation and automated validation.
 
 - All 20 samples have explicit coverage of the report-visible fields in the inventory, including valid empty and unavailable outcomes; no missing extractor or absent expectation silently passes.
 - New values come only from the designated reports with traceable provenance and user review; only section 6's superseded chart baselines are replaced, and core checks remain unchanged.
@@ -1034,3 +1241,91 @@ created and the branch has not been merged into main.
 
 Coverage-chart implementation commit: `892a497`. Status: awaiting close-out
 after code review.
+
+## Outcomes — review and promotion revision, 2026-12-08
+
+The user authorised implementation of sections 7–10 and chose implementer-run
+and implementer-written automated checks, with user review of drift and
+approval of baseline promotion. The planning revision was committed on main
+as `e7976b4`; implementation reused the existing task branch/worktree.
+
+Implemented:
+
+- Chart-level membership review and explicit first/earlier-middle/last
+  reselection. Declining required reselection preserves both chart baselines;
+  accept-all cannot silently resample. Missing/duplicate/malformed observations
+  cannot produce null count baselines. Count-only promotion preserves species.
+  Provenance distinguishes retained expected counts from newly observed counts.
+- Overview row/column diagnostics use DOM table titles and headers and show
+  both old/new row identities. Generic structured diagnostics also recognise
+  taxon fields. Raw indexes remain for unambiguous identification.
+- A dedicated `target_rows` comparison policy gives only PMI/TOI DB-record
+  leaves the existing rounded ±10% interval. Neighboring cells stay exact.
+  All 20 top-level fixture edits were independently compared to branch HEAD:
+  only the `target_rows` type changed; every expected value and provenance
+  entry stayed unchanged. `coverage.md` records why other table counts do not
+  receive this tolerance.
+- `testkit.py render` writes named differences to both HTML and CSV, supports
+  custom CSV paths, rejects malformed input and includes explicit error rows.
+  Browser fixture setup failures are retained as errors too. CI uploads/copies
+  CSV with HTML, preserves pytest failures, and now fails on render errors if
+  pytest succeeded. Test-tool documentation and artifact ignore rules updated.
+
+Validation:
+
+- 95 focused comparison, promotion, serialization and rendering checks passed.
+  The initial TDD run failed on the newly required behavior; a boundary test
+  caught and corrected outward rounding caused by floating-point multiplication.
+- 21 browser mutation checks passed, including real overview count boundaries,
+  exact neighboring percentages, and species/header labels. One harmless pytest
+  cache warning occurred because `/mnt/data/.pytest_cache` was unwritable.
+- All 3 CI-gate/artifact regression tests passed. Python parsing, new-function
+  docstrings, fixture-value preservation and `git diff --check` passed.
+- All 20 source reports completed: 7 passed, 13 failed, no collector errors.
+  Failures are 81 preserved legacy coverage differences plus 31 known selected
+  taxonomy differences. No new source failure category appeared. Two previous
+  blank TOI observations for the X. citri sample did not recur; those assertions
+  and their collector were not changed. This is recorded as non-reproduced
+  prior observation drift, not a newly claimed fix.
+- The first browser attempt omitted the locally provisioned browser overrides,
+  producing 15 setup errors before interruption. The successful browser checks
+  use Chrome/driver 158.0.8127.107 from `/tmp/task16-browser/`, with
+  `SELENIUM_CHROME_BINARY`, `SELENIUM_CHROMEDRIVER` and
+  `SELENIUM_NO_SANDBOX=1`, as in prior task validation.
+
+Logs: `/tmp/task16-dec08-focused.log`, `/tmp/task16-dec08-mutations.log`,
+`/tmp/task16-dec08-ci.log`. Source/reference runs retain separate per-part
+pytest logs and merged reviews under `/tmp/task16-dec08-source-validation/`
+and `/tmp/task16-dec08-reference-validation/`.
+
+No real fixture promotion, reference HTML replacement, core expected-value,
+flag-baseline or snapshot update occurred. Full core nf-test was not rerun:
+its local reference-data/configuration limitations recorded above remain;
+no Nextflow or scientific production code changed. No feature checklist or
+extension hooks apply. Public spec/docs/changelog close-out remains deferred
+until code review; manual drift acceptance is still owned by the user.
+
+Final reference compatibility: all 20 reports completed, 2 passed and 18
+failed, with no collector errors. Five target DB-record leaves now pass within
+the agreed tolerance (independent audit:
+`/tmp/task16-dec08-reference-tolerance-audit.json`); this is the sole reduction
+from the preceding reference review. Remaining differences: 13 summary-table,
+25 target-table, 230 coverage-detail, 53 chart-membership, 29 chart-count and
+41 selected-hit-detail rows. These are retained historical baseline differences,
+not accepted expectations. All other reference failure categories are unchanged.
+
+The real render CLI generated the canonical source artifacts at
+`test/selenium/test-report.json`, `test/selenium/review.html` and
+`test/selenium/review.csv`. Source CSV contains 112 differences; reference CSV
+contains 391. Both CSV row counts were checked against their JSON review
+records. Reference artifacts remain separate under
+`/tmp/task16-dec08-reference-validation/`. HTML and CSV share sorted named
+field records; browser mutations demonstrate the new labels and tolerance.
+
+Implementation and available local validation are complete. Status is
+awaiting-close-out, with manual drift review still pending. No spec, public
+docs, defects or changelog close-out was performed. The earlier automatic
+approval rejection of pushing this branch still requires explicit permission
+to export it to `https://github.com/qcif/taxodactyl.git`; no push was retried
+and no PR was created for this revision. The close-out check will fail until
+close-out is done after code review.
