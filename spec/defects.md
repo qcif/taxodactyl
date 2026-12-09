@@ -38,7 +38,7 @@ linked issue keep the record.
 |---|---|
 | High | 17 |
 | Medium | 67 |
-| Low | 64 |
+| Low | 63 |
 
 ## High
 
@@ -145,7 +145,6 @@ linked issue keep the record.
 | NF-D-007 | Nextflow | Schema error messages state wrong defaults (`phylogeny_min_hit_identity` 0.95, `phylogeny_max_seqs` 10). | [nextflow/params.md §9](nextflow/params.md) | — | v1 |
 | NF-D-008 | Nextflow | `analyst_name`, `facility_name`, `blast_xml` are not declared in `params.config`. | [nextflow/params.md §9](nextflow/params.md) | — | v1 |
 | NF-D-016 | Nextflow | `ch_candidates_for_report`'s earlier, richer definition (flags/csv/fasta/json/boxplot tuple) is dead code — overwritten by a later, simpler reassignment before any consumer reads it. A future edit to the *first* definition (the more plausible one to touch) would silently have no effect. | [nextflow/workflow.md §4.7](nextflow/workflow.md) | — | v1 |
-| NF-D-018 | Nextflow config (*to confirm*) | `conf/env.config` exports `HOME = '/tmp/taxodactyl/config'` to every task on every profile, added for the GitHub-runner nf-test workflow (`a24581f`). It moves the two code paths that read `Path.home()`/`expanduser` under `/tmp`: the fallback local secrets directory (`~/.local/share/taxodactyl/<user>`, used when `/var/lib/taxodactyl` isn't writable, as in a read-only Singularity image) and the default `taxdb_dir` (`~/.taxonkit`). Per-user vault data could therefore land in a shared `/tmp` on HPC. *To confirm*: whether Singularity/Apptainer honour a `HOME` passed this way (they often override it), and whether the CI need could be met inside the CI config instead. | [nextflow/config-profiles.md §5](nextflow/config-profiles.md) | [`#335`](https://github.com/qcif/taxodactyl/issues/335) | `a24581f` |
 | NF-D-019 | Nextflow | `modules.json` is stale: it lists `blast/blastdbcmd`, `blast/blastn`, `fastme` and `mafft/align` as installed from `nf-core/modules` at pinned commits, but `modules/nf-core/` was deleted in `e393a9c` and the modules that run are local rewrites (`7b6d96a`). nf-core tooling and human readers are both misled about where these modules come from. | [nextflow/nf-core-conformance.md §2.4](nextflow/nf-core-conformance.md) | — | v1 |
 | NF-D-020 | Nextflow / containers | `PREPARE_INPUTS` and `PREPARE_LOG` declare no container and no label, and `conf/process.config` sets no process-wide default, so on local/HPC profiles they run in the host shell, not a container (CONSTITUTION rule 11). Their work is trivial (`cp`, `wc`, an empty script), so the risk is low: the run depends on the host having `bash` and coreutils, and those two steps are not reproducible from the pinned images. Under `-profile azure` they get the pinned default `docker.io/library/ubuntu:22.04`. Raised in PR review. | [nextflow/processes.md §1, §15](nextflow/processes.md), [containers.md §2a](containers.md) | — | v1 |
 | P0-D-005 | P0 | Regex `A-z` admits `[ \ ] ^ _` and backtick. Why: `A`–`z` is contiguous by ASCII code (65–122), not "letters" — those six punctuation characters sit between `Z` (90) and `a` (97). The author meant `[A-Za-z]`. Example: `` Apis mellifera` `` (trailing backtick) passes `preliminary_id` validation as if it were a normal name. | [python/p0-validation.md](python/p0-validation.md) | — | v1 |

@@ -108,23 +108,16 @@ isn't yet reflected in the code (`DEP-D-006`); [decisions.md
 ## 5. Environment (`conf/env.config`)
 
 The following environment variables MUST be exported into every task:
-`LOGGING_DEBUG`, `BOLD_SKIP_ORIENTATION`, `HOME` (fixed to
-`/tmp/taxodactyl/config`), `NCBI_API_KEY`, `USER_EMAIL`, `TAXONKIT_DATA`
-(= `params.taxdb` or `''`), `SECRET_KEY` (launcher env or `''`). Python
-behaviour keyed on these is specified in
+`LOGGING_DEBUG`, `BOLD_SKIP_ORIENTATION`, `NCBI_API_KEY`, `USER_EMAIL`,
+`TAXONKIT_DATA` (= `params.taxdb` or `''`), `SECRET_KEY` (launcher env or
+`''`). Python behaviour keyed on these is specified in
 [../python/modules/config.md](../python/modules/config.md).
 
-**Defect `NF-D-018` (Low, *to confirm*, [defects.md](../defects.md)).**
-`HOME` was added with the nf-test CI workflow (`a24581f`) but sits in
-`conf/env.config`, so it applies to every profile, not just CI. Two code
-paths read it through `Path.home()`/`expanduser`: the fallback local
-secrets directory, `~/.local/share/taxodactyl/<user>` (used when
-`/var/lib/taxodactyl` isn't writable — as in a read-only Singularity
-image), and the default `taxdb_dir`, `~/.taxonkit` (used only if no
-`--taxdb` is given). Both now resolve under `/tmp`, so per-user vault
-data could land in a shared `/tmp` on HPC. Whether Singularity/Apptainer
-actually honour a `HOME` passed this way is unconfirmed — they often
-override it.
+`conf/env.config` MUST NOT set `HOME`, so tasks keep the `HOME` of their
+container or host. Only the nf-test CI workflow sets
+`env.HOME = "/tmp/taxodactyl/config"`, through the `CUSTOMISE` placeholder
+in `test/core/nextflow.config`, so the matplotlib and database-coverage
+steps have a writable home on the runner.
 
 ## 6. Run reporting (`conf/misc.config`)
 
