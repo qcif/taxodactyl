@@ -7,7 +7,7 @@
 | NF-CF-001 | `nextflow.config` MUST include, in this order: `params`, `process`, `filenames`, `manifest`, `validation`, `profiles`, `misc`, `env`. |
 | NF-CF-002 | `manifest.nextflowVersion` is `!>=24.10.6`: the pipeline MUST refuse to run on older Nextflow. `manifest.version` is the single source of the pipeline version used by `--version` — a fact about the code's own self-reporting, which changes at every release and is distinct from this spec's own provenance ([README.md § Version](../README.md#version)). It is one of **five** places a release must update in step — see `DEP-020` and the drift risk `DEP-D-001` in [../deployment.md](../deployment.md). The Nextflow *engine* version actually tested is a separate, weaker claim: the README's "Tested versions: 24.10.3, 24.10.6" note is itself inconsistent with the `!>=24.10.6` hard minimum (`NF-D-012`), and the nf-test CI workflow pins a third version, **25.04.6**, with a comment that later releases' stricter syntax parsing breaks this config (GitHub issue `#304`). There is no upper bound in `nextflowVersion`. |
 | NF-CF-003 | `conf/filenames.config` MUST parse `scripts/config/default.yml` with `YamlSlurper` and expose filenames as `process.ext.*`. `blast_xml_filename`, `candidates_msa` and `versions_yml` are defined in Nextflow itself (`blast_result.xml`, `candidates_phylogeny.msa`, `versions.yml`); all others originate from the Python config. |
-| NF-CF-004 | Plugins: `nf-schema@2.1.1` and `nf-azure` (latest) MUST be declared in `misc.config`. |
+| NF-CF-004 | Plugins: `nf-schema@2.1.1` and `nf-azure@1.16.0` MUST be declared in `misc.config`. |
 
 `ext` keys exposed (the Nextflow↔Python filename contract):
 `accessions_filename`, `blast_xml_filename`, `hits_fasta`, `hits_json`,

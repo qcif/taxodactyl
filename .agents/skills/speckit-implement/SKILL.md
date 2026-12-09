@@ -309,21 +309,33 @@ Resolve all paths below relative to that worktree, not the main checkout.
 4. Read the brief's `**Close-out:**` field. If it is missing or pending, ask
    the user whether close-out should be done with the code or after code
    review, and record the answer in the brief.
-5. **with-code:** run the `close-out` skill now, in the task worktree. It
+5. Write a pull request description for reviewers from the brief's
+   Outcomes. Write it in plain language for someone who hasn't read the
+   brief, and keep it short. Use these headings:
+   - **What changed and why**: the problem and the fix, in a few sentences.
+   - **Main files**: the files a reviewer should read, with one line each.
+   - **How it was tested**: the tests and checks run and their results,
+     including any report rendered for this task.
+   - **Review focus**: anything risky, any deviation from the brief, and
+     anything left for a follow-up task.
+   - `Closes #<issue>` on its own line.
+
+   Use it as the description when you open the pull request. When the user
+   opens it, print it in your reply so they can paste it.
+6. **with-code:** run the `close-out` skill now, in the task worktree. It
    edits the spec, docs, fixed defects, changelog and task status, and leaves
    them uncommitted. Tell the user to review, commit and push them, open the
-   pull request (with `Closes #<issue>`) if there isn't one, and add the
-   `closed-out` label.
-6. **after-code-review:** set `**Status:** awaiting-close-out` in the brief
+   pull request with the description from step 5 if there isn't one, and add
+   the `closed-out` label.
+7. **after-code-review:** set `**Status:** awaiting-close-out` in the brief
    (the task stays in `tasks/active.md`) and commit it. Push and offer to
-   open the pull request in https://github.com/qcif/taxodactyl, with
-   `Closes #<issue>` in its description. Tell the user: "The close-out check
-   on this PR will fail until it's closed out. Once reviewers agree the code,
-   ask me to run close-out for task <NN>." Don't run close-out yourself in
-   this mode.
-7. Report the commits, branch, worktree, brief path, tests and close-out
+   open the pull request in https://github.com/qcif/taxodactyl, with the
+   description from step 5. Tell the user: "The close-out check on this PR
+   will fail until it's closed out. Once reviewers agree the code, ask me to
+   run close-out for task <NN>." Don't run close-out yourself in this mode.
+8. Report the commits, branch, worktree, brief path, tests and close-out
    state to the user. Do not merge into main.
-8. After the user merges the branch (locally or via PR), verify the main
+9. After the user merges the branch (locally or via PR), verify the main
    worktree reflects the completed lifecycle and remove any remaining
    tracking entry for this task from its `tasks/active.md`.
 
@@ -344,6 +356,8 @@ the task active and report the blocker rather than moving it to completed.
       `closed-out` label
 - [ ] after-code-review: the brief has `**Status:** awaiting-close-out`, and
       the user was told to run close-out once reviewers agree the code
+- [ ] The pull request has, or the user received, a reviewer description
+      written from the brief's Outcomes
 - [ ] The user received the brief path and a merge handoff
 - [ ] Implementation validated against specification, plan, and test coverage
 - [ ] Extension hooks dispatched or skipped according to the rules in Mandatory Post-Execution Hooks above
