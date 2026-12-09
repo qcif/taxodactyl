@@ -58,6 +58,10 @@ class GBIFRecordNotFound(Exception):
     pass
 
 
+class OccurrenceTaxonNotFound(Exception):
+    """GBIF occurrence records could not be matched to a taxon."""
+
+
 class GBIFRecord:
     """Wrap a GBIF API record dict with typed attribute access."""
 
@@ -412,22 +416,63 @@ class RelatedTaxaGBIF:
         return records
 
     @cached_property
-    def genus_taxon_id(self):
-        """Resolve self.genus_key (a v1 usage key) to its COL taxonID.
+    def occurrence_genus_id(self):
+        """Return the COL taxonID that occurrence records use for the genus.
 
-        The occurrence API only accepts COL taxonIDs for `genusKey`, not
-        v1 usage keys, so this extra lookup is needed before querying
-        `for_country()`.
+        The occurrence index can use a newer COL release than the v1
+        species index that `genus_key` comes from (see `api`), so the genus
+        is re-matched by name. Falls back to the v1 taxonID if that fails.
         """
-        return api.get_col_taxon_id(self.genus_key)
+        v1_id = api.get_col_taxon_id(self.genus_key)
+        matched = (
+            _match_occurrence_id(self.genus, 'GENUS', self.record)
+            if self.genus
+            else None
+        )
+        if not matched:
+            logger.warning(
+                f"Genus '{self.genus}': GBIF v2 match failed; searching"
+                f" occurrence records with the species index COL ID {v1_id}."
+            )
+            return v1_id
+        if matched != v1_id:
+            logger.info(
+                f"Genus '{self.genus}': occurrence records use COL ID"
+                f" {matched}; the GBIF species index has {v1_id}."
+            )
+        return matched
+
+    @cached_property
+    def occurrence_taxon_id(self):
+        """Return the COL taxonID that occurrence records use for the taxon.
+
+        Used for the occurrence map. Falls back to the record's v1 taxonID
+        if the v2 match fails.
+        """
+        matched = _match_occurrence_id(
+            self.canonical_name, self.record.rank, self.record)
+        if matched:
+            return matched
+        logger.warning(
+            f"Taxon '{self.canonical_name}': GBIF v2 match failed; using the"
+            f" species index COL ID {self.record.taxon_id} for occurrences."
+        )
+        return self.record.taxon_id
 
     def for_country(self, country_code):
+        """Return the relatives that have occurrence records in a country.
+
+        Raises OccurrenceTaxonNotFound when GBIF's occurrence records can't
+        be matched to this genus, so that a failed lookup is not reported as
+        "no species recorded in this country".
+        """
+        genus_id = self.occurrence_genus_id
         i = 0
         end_of_records = False
         records = []
         while not end_of_records:
             kwargs = {
-                'genusKey': self.genus_taxon_id,
+                'genusKey': genus_id,
                 'checklistKey': api.COL_CHECKLIST_KEY,
                 'country': country_code,
                 'facet': "speciesKey",
@@ -442,7 +487,7 @@ class RelatedTaxaGBIF:
                 with_cache=True,
                 task_description=(
                     f"GBIF occurrences.search:"
-                    f" genusKey={self.genus_taxon_id},"
+                    f" genusKey={genus_id},"
                     f" country={country_code},"
                     f" offset={kwargs['offset']}"
                 ),
@@ -462,18 +507,84 @@ class RelatedTaxaGBIF:
             if species_facets
             else []
         )
-
-        # Retrieve COL taxon IDs for unique species facets
-        species_ids = [
+        species_ids = {
             species["name"]
             for species in species_counts
             if species.get("name")
-        ]
+        }
 
-        return [
+        if not species_ids:
+            if self._count_occurrences_worldwide(genus_id) == 0:
+                raise OccurrenceTaxonNotFound(self._occurrence_error(
+                    genus_id,
+                    country_code,
+                    "GBIF's occurrence records could not be matched to"
+                    " this genus",
+                ))
+            return []
+
+        matched = [
             r for r in self.relatives
             if r.taxon_id in species_ids
         ]
+        if not matched:
+            raise OccurrenceTaxonNotFound(self._occurrence_error(
+                genus_id,
+                country_code,
+                f"none of the {len(species_ids)} species GBIF reports in"
+                f" {country_code} match the species list for this genus",
+            ))
+        unmatched_ids = species_ids - {r.taxon_id for r in matched}
+        if unmatched_ids:
+            logger.warning(
+                f"Genus '{self.genus}': {len(unmatched_ids)} of"
+                f" {len(species_ids)} species with occurrence records in"
+                f" {country_code} do not match a related species and are"
+                f" left out: {', '.join(sorted(unmatched_ids))}."
+            )
+        return matched
+
+    def _count_occurrences_worldwide(self, genus_id):
+        """Return the number of occurrence records for a genus ID (cached)."""
+        throttle = Throttle(ENDPOINTS.GBIF_FAST)
+        res = throttle.with_retry(
+            pygbif.occurrences.search,
+            kwargs={
+                'genusKey': genus_id,
+                'checklistKey': api.COL_CHECKLIST_KEY,
+                'limit': 0,
+            },
+            with_cache=True,
+            task_description=(
+                f"GBIF occurrences.search: genusKey={genus_id}, worldwide"
+                " count"
+            ),
+        )
+        return res.get('count', 0)
+
+    def _occurrence_error(self, genus_id, country_code, reason):
+        """Return the report message for an unmatched occurrence lookup."""
+        return (
+            f"Country coverage could not be assessed for genus"
+            f" '{self.genus}': {reason} (COL ID '{genus_id}'). This is a"
+            " problem with the GBIF lookup, not evidence that no species of"
+            f" this genus occur in {country_code}."
+        )
+
+
+def _match_occurrence_id(name, rank, record):
+    """Return the occurrence-index COL taxonID for a name, or None.
+
+    `record` is the target's GBIFRecord; its kingdom, phylum and family
+    are passed as hints to tell homonyms apart.
+    """
+    return api.match_occurrence_taxon_id(
+        name,
+        rank,
+        kingdom=record.get('kingdom'),
+        phylum=record.get('phylum'),
+        family=record.get('family'),
+    )
 
 
 def _get_scientific_name(record: dict) -> str:
