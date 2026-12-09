@@ -1,9 +1,9 @@
 # Task 17 — Match GBIF occurrence records to the current COL taxon ID
 
-**Status:** active
+**Status:** awaiting-close-out
 **Priority:** high (the report gives a misleading biosecurity conclusion)
 **Issue:** [#388 — Country coverage incorrectly says no Pseudococcus species are recorded in Australia](https://github.com/qcif/taxodactyl/issues/388)
-**Close-out:** pending (`speckit-implement` asks whether it happens with the code or after code review)
+**Close-out:** after-code-review (user, 2026-12-10)
 **Implementation authorization:** given by the user on 2026-12-10 (`/speckit-implement 17`).
 **Scope:** Python database-coverage code only: `scripts/src/gbif/api.py`,
 `scripts/src/gbif/relatives.py`, `scripts/src/coverage/threads.py`,
@@ -48,8 +48,8 @@ occurrence records" too.
    assessed", explaining that GBIF's records could not be matched to the
    genus.
 
-**Still open.** Close-out timing is
-decided when implementation starts. Task 16 (Selenium assertions) is
+**Still open.** Close-out runs after code review (user, 2026-12-10).
+Task 16 (Selenium assertions) is
 recording 5.3 expectations for core samples at the same time; see `## Risks`.
 
 ## Root cause (verified 2026-12-10, live GBIF API)
