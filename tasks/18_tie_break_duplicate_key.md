@@ -230,4 +230,58 @@ completion unless you run those suites.
 
 ## Outcomes
 
-_To be filled in during implementation._
+Implemented 2026-12-10 on branch `task-18-tie-break-duplicate-key`
+(worktree `.worktrees/task-18-tie-break-duplicate-key`).
+
+**Completed work**
+
+- `scripts/src/gbif/relatives.py`, `_get_accepted_candidates`: keeps a set
+  of seen keys, started with the first accepted record's key. A later
+  accepted suggestion whose key is already in the set is skipped, so it is
+  not a tie. Synonyms after the first accepted record are still skipped
+  without any lookup. Docstring updated. `_resolve_tie`, `_break_tie`,
+  `tie_break_message` and `scripts/src/coverage/targets.py` are unchanged.
+- `scripts/tests/test_gbif.py`: new *Bruchophagus abnormis* fixtures
+  (`BRUCHOPHAGUS_SUGGEST`, `BRUCHOPHAGUS_USAGE`) built from the live GBIF
+  suggest and `/v1/species/296496790` records, and three new tests in
+  `TestDuplicateNameTieBreak`:
+  - `test_synonym_then_its_accepted_record_is_not_a_tie`
+  - `test_accepted_then_its_synonym_is_not_a_tie`
+  - `test_repeated_key_with_a_real_tie_is_listed_once`
+
+  Existing tie-break tests are unchanged.
+
+Objectives 1–5 are covered: duplicates are skipped (1); with one distinct
+key there is no tie-break (2); `from_synonym` is still set when the synonym
+comes first (3); the existing *Drosophila* tie tests pass unchanged (4); the
+chosen key is not in `rejected` (5).
+
+**Validation**
+
+- Before the fix: `test_synonym_then_its_accepted_record_is_not_a_tie`
+  failed with `tie_break` `{'chosen': (296496790, ...), 'rejected':
+  [(296496790, ...)], ...}`, reproducing #389.
+  `test_repeated_key_with_a_real_tie_is_listed_once` also failed (298353264
+  was listed as both chosen and rejected). The accepted-first test passed,
+  as expected.
+- After the fix: full unit suite (`python -m unittest discover -s
+  scripts/tests -p 'test*.py' -b`, `GENBANK_CONCURRENCY_TEST=0`): 288 tests,
+  OK (1 skipped).
+- flake8 on both changed files: clean.
+- No nf-test snapshot, flag baseline or Selenium fixture was changed.
+- No workflow report was rendered: GBIF currently lists the accepted record
+  first, so a live run can't show the before/after difference. The mocked
+  suggest order in the unit tests is the regression guard.
+
+**Deviations**
+
+- `scripts/venv` does not exist in the main checkout or this worktree. The
+  tests were run with the task 17 worktree's venv
+  (`.worktrees/task-17-gbif-occurrence-taxon-ids/scripts/venv`), with
+  `PYTHONPATH` pointing at this worktree's `scripts/`.
+
+**Manual review:** pending (nf-test and Selenium are user-run; see "Test
+impact and manual review").
+
+**Follow-ups:** none.
+

@@ -363,6 +363,49 @@ DROSOPHILA_USAGE = {
     },
 }
 
+# A COL species listed twice by suggest: accepted, and a subgenus-form
+# synonym that resolves to the same key (issue #389).
+BRUCHOPHAGUS_KEY = 296496790
+BRUCHOPHAGUS_SYNONYM_KEY = 296496792
+BRUCHOPHAGUS_SUGGEST = {
+    BRUCHOPHAGUS_KEY: {
+        'key': BRUCHOPHAGUS_KEY,
+        'scientificName': 'Bruchophagus abnormis Zerova, 1984',
+        'canonicalName': 'Bruchophagus abnormis',
+        'rank': 'SPECIES',
+        'status': 'ACCEPTED',
+        'acceptedKey': None,
+        'speciesKey': BRUCHOPHAGUS_KEY,
+        'genusKey': 296495891,
+        'kingdomKey': 296374190,
+    },
+    BRUCHOPHAGUS_SYNONYM_KEY: {
+        'key': BRUCHOPHAGUS_SYNONYM_KEY,
+        'scientificName': (
+            'Bruchophagus (Bruchophagus) abnormis Zerova, 1984'),
+        'canonicalName': 'Bruchophagus abnormis',
+        'rank': 'SPECIES',
+        'status': 'SYNONYM',
+        'acceptedKey': None,
+        'speciesKey': BRUCHOPHAGUS_KEY,
+        'genusKey': 296495891,
+        'kingdomKey': 296374190,
+    },
+}
+BRUCHOPHAGUS_USAGE = {
+    'key': BRUCHOPHAGUS_KEY,
+    'scientificName': 'Bruchophagus abnormis Zerova, 1984',
+    'canonicalName': 'Bruchophagus abnormis',
+    'authorship': 'Zerova, 1984',
+    'rank': 'SPECIES',
+    'taxonomicStatus': 'ACCEPTED',
+    'taxonID': '5WSPP',
+    'speciesKey': BRUCHOPHAGUS_KEY,
+    'genusKey': 296495891,
+    'kingdomKey': 296374190,
+    'numDescendants': 0,
+}
+
 
 def _record(**data):
     data.setdefault('canonicalName', 'Taxon')
@@ -458,6 +501,62 @@ class TestDuplicateNameTieBreak(unittest.TestCase):
                 self.assertEqual(taxon.key, DROSOPHILA_EMPTY_KEY)
                 self.assertIsNone(taxon.tie_break)
                 mock_name_usage.assert_not_called()
+
+    def _setup_bruchophagus(
+        self, mock_suggest, mock_name_usage, suggest_keys,
+    ):
+        """Mock suggest in the given key order; usage returns the accepted."""
+        mock_suggest.__name__ = 'name_suggest'
+        mock_suggest.return_value = [
+            dict(BRUCHOPHAGUS_SUGGEST[key]) for key in suggest_keys
+        ]
+        mock_name_usage.__name__ = 'name_usage'
+        mock_name_usage.side_effect = (
+            lambda key, **kw: dict(BRUCHOPHAGUS_USAGE))
+
+    def test_synonym_then_its_accepted_record_is_not_a_tie(
+        self, mock_suggest, mock_name_usage, mock_cache_get,
+    ):
+        self._setup_bruchophagus(
+            mock_suggest, mock_name_usage,
+            [BRUCHOPHAGUS_SYNONYM_KEY, BRUCHOPHAGUS_KEY])
+        taxon = RelatedTaxaGBIF('Bruchophagus abnormis')
+        self.assertEqual(taxon.key, BRUCHOPHAGUS_KEY)
+        self.assertIsNone(taxon.tie_break)
+        self.assertEqual(taxon.from_synonym, 'Bruchophagus abnormis')
+        mock_name_usage.assert_called_once()
+
+    def test_accepted_then_its_synonym_is_not_a_tie(
+        self, mock_suggest, mock_name_usage, mock_cache_get,
+    ):
+        self._setup_bruchophagus(
+            mock_suggest, mock_name_usage,
+            [BRUCHOPHAGUS_KEY, BRUCHOPHAGUS_SYNONYM_KEY])
+        with patch(
+            'src.gbif.relatives.api.get_col_taxon_id',
+            return_value='5WSPP',
+        ):
+            taxon = RelatedTaxaGBIF('Bruchophagus abnormis')
+        self.assertEqual(taxon.key, BRUCHOPHAGUS_KEY)
+        self.assertIsNone(taxon.tie_break)
+        self.assertIsNone(taxon.from_synonym)
+        mock_name_usage.assert_not_called()
+
+    def test_repeated_key_with_a_real_tie_is_listed_once(
+        self, mock_suggest, mock_name_usage, mock_cache_get,
+    ):
+        self._setup(
+            mock_suggest, mock_name_usage,
+            [DROSOPHILA_EMPTY_KEY, DROSOPHILA_KEY, DROSOPHILA_KEY])
+        taxon = RelatedTaxaGBIF('Drosophila')
+        self.assertEqual(taxon.key, DROSOPHILA_KEY)
+        self.assertEqual(
+            taxon.tie_break['rejected'],
+            [(DROSOPHILA_EMPTY_KEY, 'Drosophila Fallen-Nominotypical')])
+        self.assertEqual(mock_name_usage.call_count, 2)
+        self.assertTrue(
+            tie_break_message(taxon.tie_break).startswith(
+                "GBIF returned 2 accepted records named 'Drosophila'"))
 
 
 class TestBreakTie(unittest.TestCase):
