@@ -5,4 +5,3 @@
 - 15_improve_title_locus_matching branch:task-15-improve-title-locus-matching worktree:.worktrees/task-15-improve-title-locus-matching
 - 16_complete_selenium_report_assertions branch:task-16-complete-selenium-report-assertions worktree:.worktrees/task-16-complete-selenium-report-assertions
 - 17_gbif_occurrence_taxon_ids branch:task-17-gbif-occurrence-taxon-ids worktree:.worktrees/task-17-gbif-occurrence-taxon-ids
-- 18_tie_break_duplicate_key

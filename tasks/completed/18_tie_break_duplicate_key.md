@@ -1,6 +1,6 @@
 # Task 18 — Don't treat a synonym's accepted record as a tie with itself
 
-**Status:** active
+**Status:** done
 **Priority:** low (the issue's label; the warning is misleading, but the chosen record is correct)
 **Issue:** [#389 — Report says it both used and ignored the same Bruchophagus abnormis record](https://github.com/qcif/taxodactyl/issues/389)
 **Close-out:** with-code
@@ -191,25 +191,25 @@ completion unless you run those suites.
 
 ## Close-out
 
-- [ ] `spec/python/p5-db-coverage.md` P5-011: in the "Same-name tie-break"
+- [x] `spec/python/p5-db-coverage.md` P5-011: in the "Same-name tie-break"
       sentence, say tied records must have a **different key** from the
       first accepted record and from each other. A later suggestion with the
       same key (for example the accepted record a leading synonym resolved
       to, *Bruchophagus abnormis* 296496790, #389) is not a tie.
-- [ ] `spec/python/p5-db-coverage.md` P5-013: add "The chosen key never
+- [x] `spec/python/p5-db-coverage.md` P5-013: add "The chosen key never
       appears among the ignored keys."
-- [ ] `spec/python/p5-db-coverage.md` test list (the `tests/test_gbif.py`
+- [x] `spec/python/p5-db-coverage.md` test list (the `tests/test_gbif.py`
       bullets near line 246 and line 252): add "a synonym and its own
       accepted record are not a tie, and a repeated key is counted once
       (P5-011)".
-- [ ] `docs/` / `README.md`: none. No user-facing docs describe the
+- [x] `docs/` / `README.md`: none. No user-facing docs describe the
       tie-break warning.
-- [ ] `spec/defects.md`: none. This defect was never recorded there.
-- [ ] `tasks/changelog.md`: "The database coverage section no longer warns
+- [x] `spec/defects.md`: none. This defect was never recorded there.
+- [x] `tasks/changelog.md`: "The database coverage section no longer warns
       that GBIF returned several records when the same record was listed
       twice, once under an alternative name (e.g. *Bruchophagus abnormis*)
       (task 18_tie_break_duplicate_key, #389)"
-- [ ] Task status: done, brief moved to `tasks/completed/`, removed from
+- [x] Task status: done, brief moved to `tasks/completed/`, removed from
       `tasks/active.md`.
 
 ## Completion criteria
