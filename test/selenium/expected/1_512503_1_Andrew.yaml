@@ -1,5 +1,143 @@
 sample_id: 512503_1_Andrew
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Bulimulus Sporadicus
+      charts:
+      - chart: related/dbcov-plot-related-pmi-218c410158
+        display_order: top to bottom
+        rows: 101
+        selected:
+        - position: 1
+          species: Bulimulus guadalupensis
+          count: 19
+        - position: 51
+          species: Bulimulus limnoides
+          count: 0
+        - position: 101
+          species: Adzharia renschi
+          count: 0
+    - role: toi
+      taxon: Bulimulus sporadicus
+      charts:
+      - chart: related/dbcov-plot-related-toi-cc4d940b6e
+        display_order: top to bottom
+        rows: 101
+        selected:
+        - position: 1
+          species: Bulimulus guadalupensis
+          count: 19
+        - position: 51
+          species: Bulimulus limnoides
+          count: 0
+        - position: 101
+          species: Adzharia renschi
+          count: 0
+    - role: candidate
+      taxon: Bulimulus aff. sporadicus ASHB-2015
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -71,7 +209,7 @@ components:
       - '1'
       - 98.6%
       - 98.6%
-      - '-'
+      - 10%
       - NCBI BLAST
   - id: target_rows
     type: target_rows
@@ -173,6 +311,19 @@ components:
     value:
     - Bulimulus aff. sporadicus ASHB-2015
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Bulimulus Sporadicus
+      state: ''
+    - role: toi
+      taxon: Bulimulus sporadicus
+      state: ''
+    - role: candidate
+      taxon: Bulimulus aff. sporadicus ASHB-2015
+      state: ''
   pmi:
   - assertions:
     - id: title
@@ -557,16 +708,31 @@ components:
     - id: details
       type: exact
       value:
-        maps: []
+        maps:
+        - caption: Global occurrence records for Bulimulus aff. sporadicus ASHB-2015. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
         messages:
-        - 'Issues encountered: No GBIF record found for target taxon ''Bulimulus aff. sporadicus ASHB-2015''. This target could not be evaluated. Exception: No GBIF record found for ''Bulimulus aff. sporadicus ASHB-2015''. Taxonomic records cannot be retrieved. Please check that this species name is correct. Show more'
-        - No database coverage information is available for this taxon. This is likely because the data are insufficient or inappropriate for this analysis, or because an error was encountered during the analysis.
+        - 'Issues encountered: ''Bulimulus aff. sporadicus ASHB-2015'' is not in the Catalogue of Life (COL) taxonomy used by GBIF. This is common for unclassified viruses and virus common names. Reference sequence records (flag 5.1) were counted using its NCBI taxid 1688793. No occurrence map is available. ''Bulimulus aff. sporadicus ASHB-2015'' is not in COL; related-species checks use its NCBI genus ''Bulimulus'' (COL key 298825849).'
         target:
-          present: false
+          present: true
+          heading: Database coverage of Bulimulus aff. sporadicus ASHB-2015
+          messages:
+          - 'The reference data are likely to be unreliable for this species Reasoning: The given locus for this taxon is not present in reference database (0 entries)'
         related:
-          present: false
+          present: true
+          heading: Database coverage of species in genus Bulimulus
+          coverage_percent:
+          - 10%
+          messages:
+          - "The reference data offers little support for species in this genus Reasoning: \u226410% of taxon have reference sequence(s) at the given locus"
         country:
-          present: false
+          present: true
+          heading: Database coverage of species in genus Bulimulus that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
     - id: chart_species
       type: species_membership
       value: {}
@@ -574,20 +740,12 @@ components:
       type: species_counts
       flex: 0.1
       value: {}
+- id: publication_modal
   assertions:
-  - id: targets
+  - id: subjects
     type: exact
     value:
-    - role: pmi
-      taxon: Bulimulus Sporadicus
-      state: ''
-    - role: toi
-      taxon: Bulimulus sporadicus
-      state: ''
-    - role: candidate
-      taxon: Bulimulus aff. sporadicus ASHB-2015
-      state: ''
-- id: publication_modal
+    - Publications supporting taxonomic association - Bulimulus aff. sporadicus ASHB-2015
   candidates:
   - name: Bulimulus aff. sporadicus ASHB-2015
     assertions:
@@ -621,11 +779,6 @@ components:
         - Flag 4B
         explanations:
         - 'Outcome: Reference sequence sources lack diversity and may therefore be unreliable. Reasoning: Matching sequence records for this species have only 1-5 independent sources.'
-  assertions:
-  - id: subjects
-    type: exact
-    value:
-    - Publications supporting taxonomic association - Bulimulus aff. sporadicus ASHB-2015
 - id: blast_modal
   assertions:
   - id: title
@@ -5187,9 +5340,9 @@ components:
     type: exact
     value:
     - accession: KP117235
-      alignment: 'HSP 1/1 Alignment length: 653 Identity: 98.6% E-value: 0 Bitscore: 1223.55 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA |||||||||| |||||||||| |||||||||| ||||||||| || ||||||| |||||||||| |||||||||| ||||| |||| Sbjct 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTC GTCACAGCCC ATGCGTTTGT TATGATTTTT TTTATAGTAA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT TTCAAGAATG
-        GTTGAAGGAG GGGCCGGCAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT TTCAAGAATG GTTGAAGGAG GGGCCGGCAC Query 321 GGGGTGGACA GTGTATCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 AGGGTGGACA GTGTACCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC Query 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACGTGCCGG AGGGATAACC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| Sbjct 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACGAGCCGG AGGGATAACC Query 481 ATGGAACGAG TGAGATTATT TGTATGATCT ATTTTAGTGA CTGTGTTTTT ACTGTTACTA TCTTTACCGG TATTGGCAGG |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| Sbjct 481 ATGGAACGAG TGAGCTTATT TGTATGATCT
-        ATTTTAGTGA CTGTGTTTTT ACTATTACTA TCTTTACCGG TATTGGCAGG Query 561 AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT ACCTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 561 AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT ACCTTTTTTG ACCCCGCCGG AGGAGGCGAT CCTATTTTAT Query 641 ATCAACATTT GTT |||||||||| ||| Sbjct 641 ATCAACATTT GTT'
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 98.6% E-value: 0 Bitscore: 1223.55 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA |||||||||| |||||||||| |||||||||| ||||||||| || ||||||| |||||||||| |||||||||| ||||| |||| Sbjct 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTC GTCACAGCCC ATGCGTTTGT TATGATTTTT TTTATAGTAA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT
+        TTCAAGAATG GTTGAAGGAG GGGCCGGCAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT TTCAAGAATG GTTGAAGGAG GGGCCGGCAC Query 321 GGGGTGGACA GTGTATCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 AGGGTGGACA GTGTACCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC Query 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACGTGCCGG AGGGATAACC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| Sbjct 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACGAGCCGG AGGGATAACC Query 481 ATGGAACGAG TGAGATTATT TGTATGATCT ATTTTAGTGA CTGTGTTTTT ACTGTTACTA TCTTTACCGG TATTGGCAGG |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| Sbjct 481 ATGGAACGAG TGAGCTTATT
+        TGTATGATCT ATTTTAGTGA CTGTGTTTTT ACTATTACTA TCTTTACCGG TATTGGCAGG Query 561 AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT ACCTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 561 AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT ACCTTTTTTG ACCCCGCCGG AGGAGGCGAT CCTATTTTAT Query 641 ATCAACATTT GTT |||||||||| ||| Sbjct 641 ATCAACATTT GTT'
       rank: 1
     - accession: OP459706
       alignment: 'HSP 1/1 Alignment length: 116 Identity: 92.2% E-value: 2.08264e-36 Bitscore: 159.073 Query 535 TTACTATCTT TACCGGTATT GGCAGGAGCT ATTACTATAT TATTAACAGA TCGCAATTTT AATACTACCT TTTTTGACCC ||| |||||| |||| ||||| ||||||||| |||||||||| |||||||||| ||| ||||| |||||| ||| |||||||||| Sbjct 197 TTATTATCTT TACCCGTATT AGCAGGAGCT ATTACTATAT TATTAACAGA TCGAAATTTG AATACTTCCT TTTTTGACCC Query 615 CGCCGGAGGA GGGGATCCTA TTTTATATCA ACATTT ||||||||| || || |||| |||||||||| |||||| Sbjct 277 AGCCGGAGGA GGAGACCCTA TTTTATATCA ACATTT'
@@ -5334,8 +5487,8 @@ components:
         - No data
       rank: 214
     - accession: LN515537
-      alignment: 'HSP 1/1 Alignment length: 290 Identity: 83.1% E-value: 9.21564e-45 Bitscore: 186.825 Query 361 CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT |||||||| |||| || || ||||||||| || ||||||| | |||||||| | ||| | |||||||| | | ||||| || Sbjct 333 CATAGGGGTT CATCTGTAGA TTTAGCTATC TTTTCATTAC ATTTAGCAGG TCTTTCTAGA ATTTTAGGAG CAATTAATTT Query 441 CATTACAACC ATCTATAATA TACGTGCCGG AGGGATAACC ATGGAACGAG TGAGATTATT TGTATGATCT ATTTTAGTGA ||||| || || | ||||| ||||| | ||| || || | |||||| | |||||||| ||| |||||| ||||||| | Sbjct 413 TATTACTACT ATTTTTAATA TACGTTCACC AGGAATCACT TTAGAACGAA TAAGATTATT TGTTTGATCT GTTTTAGTTA Query 521 CTGTGTTTTT ACTGTTACTA TCTTTACCGG TATTGGCAGG AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT | | ||||| || ||| || |||||||| | | |||||||| ||||||||| ||| |||||| ||||||| || |||||| ||| Sbjct 493 CAGCTTTTTT GCTTTTATTA TCTTTACCTG TTTTGGCAGG AGCTATTACC ATACTATTAA CAGATCGTAA TTTTAACACT Query 601 ACCTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT ATCAACATTT ||
-        ||||||| |||||||||| |||||||||| |||||||||| | || ||||| Sbjct 573 ACTTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT ACCAGCATTT'
+      alignment: 'HSP 1/1 Alignment length: 290 Identity: 83.1% E-value: 9.21564e-45 Bitscore: 186.825 Query 361 CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT |||||||| |||| || || ||||||||| || ||||||| | |||||||| | ||| | |||||||| | | ||||| || Sbjct 333 CATAGGGGTT CATCTGTAGA TTTAGCTATC TTTTCATTAC ATTTAGCAGG TCTTTCTAGA ATTTTAGGAG CAATTAATTT Query 441 CATTACAACC ATCTATAATA TACGTGCCGG AGGGATAACC ATGGAACGAG TGAGATTATT TGTATGATCT ATTTTAGTGA ||||| || || | ||||| ||||| | ||| || || | |||||| | |||||||| ||| |||||| ||||||| | Sbjct 413 TATTACTACT ATTTTTAATA TACGTTCACC AGGAATCACT TTAGAACGAA TAAGATTATT TGTTTGATCT GTTTTAGTTA Query 521 CTGTGTTTTT ACTGTTACTA TCTTTACCGG TATTGGCAGG AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT | | ||||| || ||| || |||||||| | | |||||||| ||||||||| ||| |||||| ||||||| || |||||| ||| Sbjct 493 CAGCTTTTTT GCTTTTATTA TCTTTACCTG TTTTGGCAGG AGCTATTACC ATACTATTAA CAGATCGTAA TTTTAACACT Query 601 ACCTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT ATCAACATTT
+        || ||||||| |||||||||| |||||||||| |||||||||| | || ||||| Sbjct 573 ACTTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT ACCAGCATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5419,8 +5572,8 @@ components:
         - Parmarion martensi
       rank: 273
     - accession: MW532815
-      alignment: 'HSP 1/1 Alignment length: 449 Identity: 82% E-value: 2.92541e-63 Bitscore: 248.275 Query 199 CCTTTATTAA TTGGTGCTCC AGATATATCT TTTCCACGAA TAAACAATAT AAGCTTTTGA TTACTCCCTC CTGCATTTAT |||||| ||| |||| ||||| |||||| |||||||||| |||||||||| ||| |||||| ||||| || | |||| ||| | Sbjct 001 CCTTTACTAA TTGGAGCTCC TGATATAAGA TTTCCACGAA TAAACAATAT AAGATTTTGA TTACTACCCC CTGCTTTTGT Query 279 TTTATTAATT GTTTCAAGAA TGGTTGAAGG AGGGGCCGGC ACGGGGTGGA CAGTGTATCC CCCCCTGAGA AGATTAGTAG |||||||||| ||||||| | |||||||||| || || || || || || | | || ||||| || || || || | ||| Sbjct 081 TTTATTAATT ATTTCAAGTA TGGTTGAAGG GGGAGCAGGT ACAGGTTGAA CTGTATATCC TCCACTTAGT AGTCTCATAG Query 359 GTCATAGGGG GGCATCAGTT GATTTAGCTA TTTTCTCATT ACACTTAGCA GGAATATCTT CAATTTTAGG GGCTATTAAC ||||||| || || || || |||||||||| |||| ||||| ||| |||||| || ||||| | | |||||||| ||||||| Sbjct 161 GTCATAGAGG AGCTTCTGTA GATTTAGCTA TTTTTTCATT ACATTTAGCA GGTATATCAT CTATTTTAGG ATCTATTAAT Query 439 TTCATTACAA CCATCTATAA TATACGTGCC GGAGGGATAA CCATGGAACG AGTGAGATTA
-        TTTGTATGAT CTATTTTAGT || ||||| | | || | ||| ||| || | ||| ||| || | || || |||||||| |||||||||| |||||||||| Sbjct 241 TTTATTACCA CTATTTTTAA TATGCGATCT CCAGGATTAA CCTTAGAGCG TATGAGATTA TTTGTATGAT CTATTTTAGT Query 519 GACTGTGTTT TTACTGTTAC TATCTTTACC GGTATTGGCA GGAGCTATTA CTATATTATT AACAGATCGC AATTTTAATA ||||||||| ||||| |||| |||| ||||| ||| | || || ||||||| | |||||||| ||| ||||| |||||||||| Sbjct 321 AACTGTGTTT TTACTTTTAC TATCATTACC TGTACTTGCT GGTGCTATTA CAATATTATT AACTGATCGT AATTTTAATA Query 599 CTACCTTTTT TGACCCCGCC GGAGGAGGGG ATCCTATTTT ATATCAACA || | ||||| ||| || | || ||||| | | |||||||| ||||||||| Sbjct 401 CTGCATTTTT TGATCCTTCT GGTGGAGGAG ACCCTATTTT ATATCAACA'
+      alignment: 'HSP 1/1 Alignment length: 449 Identity: 82% E-value: 2.92541e-63 Bitscore: 248.275 Query 199 CCTTTATTAA TTGGTGCTCC AGATATATCT TTTCCACGAA TAAACAATAT AAGCTTTTGA TTACTCCCTC CTGCATTTAT |||||| ||| |||| ||||| |||||| |||||||||| |||||||||| ||| |||||| ||||| || | |||| ||| | Sbjct 001 CCTTTACTAA TTGGAGCTCC TGATATAAGA TTTCCACGAA TAAACAATAT AAGATTTTGA TTACTACCCC CTGCTTTTGT Query 279 TTTATTAATT GTTTCAAGAA TGGTTGAAGG AGGGGCCGGC ACGGGGTGGA CAGTGTATCC CCCCCTGAGA AGATTAGTAG |||||||||| ||||||| | |||||||||| || || || || || || | | || ||||| || || || || | ||| Sbjct 081 TTTATTAATT ATTTCAAGTA TGGTTGAAGG GGGAGCAGGT ACAGGTTGAA CTGTATATCC TCCACTTAGT AGTCTCATAG Query 359 GTCATAGGGG GGCATCAGTT GATTTAGCTA TTTTCTCATT ACACTTAGCA GGAATATCTT CAATTTTAGG GGCTATTAAC ||||||| || || || || |||||||||| |||| ||||| ||| |||||| || ||||| | | |||||||| ||||||| Sbjct 161 GTCATAGAGG AGCTTCTGTA GATTTAGCTA TTTTTTCATT ACATTTAGCA GGTATATCAT CTATTTTAGG ATCTATTAAT Query 439 TTCATTACAA CCATCTATAA TATACGTGCC GGAGGGATAA CCATGGAACG
+        AGTGAGATTA TTTGTATGAT CTATTTTAGT || ||||| | | || | ||| ||| || | ||| ||| || | || || |||||||| |||||||||| |||||||||| Sbjct 241 TTTATTACCA CTATTTTTAA TATGCGATCT CCAGGATTAA CCTTAGAGCG TATGAGATTA TTTGTATGAT CTATTTTAGT Query 519 GACTGTGTTT TTACTGTTAC TATCTTTACC GGTATTGGCA GGAGCTATTA CTATATTATT AACAGATCGC AATTTTAATA ||||||||| ||||| |||| |||| ||||| ||| | || || ||||||| | |||||||| ||| ||||| |||||||||| Sbjct 321 AACTGTGTTT TTACTTTTAC TATCATTACC TGTACTTGCT GGTGCTATTA CAATATTATT AACTGATCGT AATTTTAATA Query 599 CTACCTTTTT TGACCCCGCC GGAGGAGGGG ATCCTATTTT ATATCAACA || | ||||| ||| || | || ||||| | | |||||||| ||||||||| Sbjct 401 CTGCATTTTT TGATCCTTCT GGTGGAGGAG ACCCTATTTT ATATCAACA'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5440,9 +5593,9 @@ components:
         - Anguispira nimapuna
       rank: 274
     - accession: MK858439
-      alignment: 'HSP 1/1 Alignment length: 602 Identity: 81.6% E-value: 3.66917e-81 Bitscore: 307.743 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| ||| || || ||||| ||| | || || | |||||||||| ||||| | | || | || || Sbjct 1 ACTTTATATA TAATTTTTGG GGTTTGGTGC GGTATAATTG GTACTGGGCT ATCATTACTT ATTCGTCTTG AGTTAGGAAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA | | || ||| | || |||| ||||||||| ||||||| || || || || | |||| ||||| |||||||||| ||||| || | Sbjct 81 TGCTGGAGTT TTATTAGATG ATCATTTTTT TAATGTTATT GTAACCGCGC ATGCATTTGT TATGATTTTT TTTATAGTTA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||| |||| ||||| || || || || | |||| || || |||||||||| ||||| || | ||||| || ||| |||||| Sbjct 161 TACCAATTAT AATTGGTGGT TTTGGTAATT GAATAGTTCC TTTATTAATT GGTGCACCTG ATATAAGGTT TCCTCGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTT-ATT TTATTAATTG TTTCAAGAAT
-        GGTTGAAGGA GGGGCCGGCA || ||||||| | |||||||| ||| || ||| ||||| || || ||| ||| ||| || || |||||||| ||||| || | Sbjct 241 AATAATATAA GGTTTTGATT ACTGCCGCCT TCATTTGTTT TTCTTATTTG -TTCTAGTAT AGTTGAAGGT GGGGCAGGGA Query 321 CGGGGTGGAC AGTGTAT-CC CCCCCTGAGA AGATT-AGTA GGTCATAGGG GGGCATCAGT TGATTTAGCT ATTTTCTCAT | ||||| | | ||||| || | || | | | || | || || ||| | | ||||| || |||||| ||| ||||| || | Sbjct 321 CTGGGTG-A- ACTGTATACC CGCCTTTAAG CGGTTCAATA GGGCATGCTG GAGCATCTGT TGATTTGGCT ATTTTTTCTT Query 401 TACACTTAGC AGGAATATCT TCAATTTTAG GGGCTATTAA CTTCATTACA ACCATCTATA ATATACGTGC CGGAGGGATA |||||||||| ||||||||| || ||||||| | |||||||| || |||||| || || | || ||||||| | ||| ||| Sbjct 401 TACACTTAGC AGGAATATCA TCTATTTTAG GTGCTATTAA TTTTATTACA ACAATTTTTA ATATACGATC ACCAGGTATA Query 481 ACCATGGAAC GAGTGAGATT ATTTGTATGA TCTATTTTAG TGACTGTGTT TTTACTGTTA CTATCTTTAC CGGTATTGGC ||||| |||| | || ||||| ||||||||| |||||||||| | ||||| || |||||| ||| || || |||| | |||||||| Sbjct 481 ACCATAGAAC GGGTAAGATT ATTTGTATGG TCTATTTTAG
-        TAACTGTATT TTTACTTTTA CTTTCGTTAC CCGTATTGGC Query 561 AGGAGCTATT ACTATATTAT TAACAGATCG CAATTTTAAT AC ||||||||| |||||||||| |||||||||| ||||||||| || Sbjct 561 GGGAGCTATT ACTATATTAT TAACAGATCG AAATTTTAAT AC'
+      alignment: 'HSP 1/1 Alignment length: 602 Identity: 81.6% E-value: 3.66917e-81 Bitscore: 307.743 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| ||| || || ||||| ||| | || || | |||||||||| ||||| | | || | || || Sbjct 1 ACTTTATATA TAATTTTTGG GGTTTGGTGC GGTATAATTG GTACTGGGCT ATCATTACTT ATTCGTCTTG AGTTAGGAAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA | | || ||| | || |||| ||||||||| ||||||| || || || || | |||| ||||| |||||||||| ||||| || | Sbjct 81 TGCTGGAGTT TTATTAGATG ATCATTTTTT TAATGTTATT GTAACCGCGC ATGCATTTGT TATGATTTTT TTTATAGTTA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||| |||| ||||| || || || || | |||| || || |||||||||| ||||| || | ||||| || ||| |||||| Sbjct 161 TACCAATTAT AATTGGTGGT TTTGGTAATT GAATAGTTCC TTTATTAATT GGTGCACCTG ATATAAGGTT TCCTCGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTT-ATT TTATTAATTG
+        TTTCAAGAAT GGTTGAAGGA GGGGCCGGCA || ||||||| | |||||||| ||| || ||| ||||| || || ||| ||| ||| || || |||||||| ||||| || | Sbjct 241 AATAATATAA GGTTTTGATT ACTGCCGCCT TCATTTGTTT TTCTTATTTG -TTCTAGTAT AGTTGAAGGT GGGGCAGGGA Query 321 CGGGGTGGAC AGTGTAT-CC CCCCCTGAGA AGATT-AGTA GGTCATAGGG GGGCATCAGT TGATTTAGCT ATTTTCTCAT | ||||| | | ||||| || | || | | | || | || || ||| | | ||||| || |||||| ||| ||||| || | Sbjct 321 CTGGGTG-A- ACTGTATACC CGCCTTTAAG CGGTTCAATA GGGCATGCTG GAGCATCTGT TGATTTGGCT ATTTTTTCTT Query 401 TACACTTAGC AGGAATATCT TCAATTTTAG GGGCTATTAA CTTCATTACA ACCATCTATA ATATACGTGC CGGAGGGATA |||||||||| ||||||||| || ||||||| | |||||||| || |||||| || || | || ||||||| | ||| ||| Sbjct 401 TACACTTAGC AGGAATATCA TCTATTTTAG GTGCTATTAA TTTTATTACA ACAATTTTTA ATATACGATC ACCAGGTATA Query 481 ACCATGGAAC GAGTGAGATT ATTTGTATGA TCTATTTTAG TGACTGTGTT TTTACTGTTA CTATCTTTAC CGGTATTGGC ||||| |||| | || ||||| ||||||||| |||||||||| | ||||| || |||||| ||| || || |||| | |||||||| Sbjct 481 ACCATAGAAC GGGTAAGATT ATTTGTATGG
+        TCTATTTTAG TAACTGTATT TTTACTTTTA CTTTCGTTAC CCGTATTGGC Query 561 AGGAGCTATT ACTATATTAT TAACAGATCG CAATTTTAAT AC ||||||||| |||||||||| |||||||||| ||||||||| || Sbjct 561 GGGAGCTATT ACTATATTAT TAACAGATCG AAATTTTAAT AC'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5484,8 +5637,8 @@ components:
       rank: 388
     - accession: KY904741
       alignment: 'HSP 1/1 Alignment length: 657 Identity: 80.5% E-value: 8.29194e-73 Bitscore: 279.991 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| || ||| | ||||| ||| | || || || ||| ||||| ||||| | | || | ||||| Sbjct 5 ACTTTATATA TAATTTTTGG TGTTTGAGCT GGTATAATTG GTACTGGTTT ATCCTTACTA ATTCGCTATG AGTTAGGGAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA |||||||| | || |||| ||||||| || ||||||| || || || || | |||| ||||| ||| |||||| ||||| || | Sbjct 85 ATCAGGTGTT TTATTAGATG ATCATTTATA TAATGTTATT GTAACTGCAC ATGCTTTTGT TATAATTTTT TTTATAGTTA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||| |||| ||||| ||| || ||||||| |||||||||| |||||||||| || || |||| ||||| || || |||||| Sbjct 165 TACCTATTAT AATTGGTGGG TTTGGAAACT GAATGGTGCC TTTATTAATT GGGGCACCAG ATATAAGATT CCCTCGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAAT-TG TTTCAAGAAT
-        GGTTGAAGGA GGGGCCGGCA || ||||||| | |||||| | ||| |||||| | ||||||| ||||| | || |||||| || |||||||| || || || | Sbjct 245 AATAATATAA GTTTTTGACT ACTTCCTCCT TCTTTTATTT TATTATTATG -TTCAAGTAT AGTTGAAGGG GGAGCAGGGA Query 321 CGGGGTGGAC AGTGTATCCC CCCCTGA-GA AGATTAGTAG GTCATAGGGG GGCATCAGTT GATTTAGCTA TTTT--CTCA | || || || || || ||| || | | || || || ||| |||| || || || || ||| |||||||||| |||| ||| Sbjct 325 CAGGTTGAAC TGTTTA-CCC TCCTTTAAGA AGTTTGATAG GTCACAGAGG AGCTTCTGTT GATTTAGCTA TTTTTTCTC- Query 401 TTACACTTAG CAGGAATATC TTCAATTTTA GGGGCTATTA ACTTCATTAC AACCATCTAT AATATACGTG CCGGAGGGAT || || |||| | || || || ||| |||||| || ||||||| | || ||||| || || | | ||||||||| ||| || Sbjct 405 TT-CATTTAG CTGGGATTTC TTCTATTTTA GGTGCTATTA ATTTTATTAC TACAATTTTT AATATACGTC AATTAGGAAT Query 481 AACCATGGAA CGAGTGAGAT TATTTGTATG ATCTATTTTA GTGACTGTGT TTTTACTGTT ACTATCTTTA CCGGTATTGG ||| || ||| || |||| | ||||||| || |||||||||| || || || | ||||||| | || || | || || || | Sbjct 485 AACAATAGAA CGGTTGAGGT TATTTGTTTG ATCTATTTTA GTAACAGTTT
-        TTTTACTTCT TCTTTCCCTT CCTGTTTTAG Query 561 CAGGAGCTAT TACTATATTA TTAACAGATC GCAATTTTAA TACTACCTTT TTTGACCCCG CCGGAGGAGG GGATCCTATT |||||||||| |||||||||| ||||| |||| | |||||||| ||| | ||| ||||| || | | |||||||| ||||||||| Sbjct 565 CAGGAGCTAT TACTATATTA TTAACTGATC GAAATTTTAA TACATCTTTT TTTGATCCAG CTGGAGGAGG TGATCCTATT Query 641 TTATATCAAC ATTTGTT | ||||||| ||||||| Sbjct 645 CTTTATCAAC ATTTGTT'
+        GGTTGAAGGA GGGGCCGGCA || ||||||| | |||||| | ||| |||||| | ||||||| ||||| | || |||||| || |||||||| || || || | Sbjct 245 AATAATATAA GTTTTTGACT ACTTCCTCCT TCTTTTATTT TATTATTATG -TTCAAGTAT AGTTGAAGGG GGAGCAGGGA Query 321 CGGGGTGGAC AGTGTATCCC CCCCTGA-GA AGATTAGTAG GTCATAGGGG GGCATCAGTT GATTTAGCTA TTTT--CTCA | || || || || || ||| || | | || || || ||| |||| || || || || ||| |||||||||| |||| ||| Sbjct 325 CAGGTTGAAC TGTTTA-CCC TCCTTTAAGA AGTTTGATAG GTCACAGAGG AGCTTCTGTT GATTTAGCTA TTTTTTCTC- Query 401 TTACACTTAG CAGGAATATC TTCAATTTTA GGGGCTATTA ACTTCATTAC AACCATCTAT AATATACGTG CCGGAGGGAT || || |||| | || || || ||| |||||| || ||||||| | || ||||| || || | | ||||||||| ||| || Sbjct 405 TT-CATTTAG CTGGGATTTC TTCTATTTTA GGTGCTATTA ATTTTATTAC TACAATTTTT AATATACGTC AATTAGGAAT Query 481 AACCATGGAA CGAGTGAGAT TATTTGTATG ATCTATTTTA GTGACTGTGT TTTTACTGTT ACTATCTTTA CCGGTATTGG ||| || ||| || |||| | ||||||| || |||||||||| || || || | ||||||| | || || | || || || | Sbjct 485 AACAATAGAA CGGTTGAGGT TATTTGTTTG ATCTATTTTA
+        GTAACAGTTT TTTTACTTCT TCTTTCCCTT CCTGTTTTAG Query 561 CAGGAGCTAT TACTATATTA TTAACAGATC GCAATTTTAA TACTACCTTT TTTGACCCCG CCGGAGGAGG GGATCCTATT |||||||||| |||||||||| ||||| |||| | |||||||| ||| | ||| ||||| || | | |||||||| ||||||||| Sbjct 565 CAGGAGCTAT TACTATATTA TTAACTGATC GAAATTTTAA TACATCTTTT TTTGATCCAG CTGGAGGAGG TGATCCTATT Query 641 TTATATCAAC ATTTGTT | ||||||| ||||||| Sbjct 645 CTTTATCAAC ATTTGTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5505,9 +5658,9 @@ components:
         - Succinea sp. voucher 2279
       rank: 394
     - accession: KT602776
-      alignment: 'HSP 1/1 Alignment length: 559 Identity: 80.10000000000001% E-value: 2.71264e-57 Bitscore: 228.452 Query 95 TGGATGATCA TTTTTATAAT GTTGTTGTGA CAGCCCATGC GTTTGTTATG ATTTTTTTTA TGGTAATACC CCTTATGATT ||||||| || |||||||||| || |||| | |||| ||||| |||||||| |||||||||| | || ||||| |||| ||| Sbjct 96 TGGATGAACA TTTTTATAAT GTAATTGTAA CAGCTCATGC TTTTGTTATA ATTTTTTTTA TAGTTATACC AATTATAATT Query 175 GGAGGGTTCG GAAACTGAAT GGTGCCTTTA TTAATTGGTG CTCCAGATAT ATCTTTTCCA CGAATAAACA ATATAAGCTT ||||| || | |||| || || | ||| | |||||||| | |||||||||| | ||||| |||||||| | ||||||| || Sbjct 176 GGAGGATTTG GAAATTGGAT ACTTCCTCTG TTAATTGGGG CTCCAGATAT AAGATTTCCT CGAATAAATA ATATAAGTTT Query 255 TTGATTACTC CCTCCTGCAT TTATTTTATT AATTGTTTCA AGAATGGTTG AAGGAGGGGC CGGCACGGGG TGGACAGTGT ||||| | || ||| | | ||| |||||| |||||| | ||||| |||| | ||||| || || || || || || || | Sbjct 256 CTGATTGTTG CCACCTTCTT TTACTTTATT AATTGTAAGA AGAATAGTTG AGGGAGGTGC TGGGACAGGA TGAACTGTAT Query 335 ATCCCCCCCT GAGAAGATTA GTAGGTCATA GGGGGGCATC AGTTGATTTA
-        GCTATTTTCT CATTACACTT AGCAGGAATA |||| || | |||| ||| | || |||| | || || || || ||| || || ||||| | | ||||| || ||| || ||| Sbjct 336 ATCCACCATT AAGAACTTTA ATTGGGCATA GAGGTGCGTC TGTGGATCTA GCAATTTTTT CTTTACATTT AGCTGGTATA Query 415 TCTTCAATTT TAGGGGCTAT TAACTTCATT ACAACCATCT ATAATATACG TGCCGGAGGG ATAACCATGG AACGAGTGAG |||||||||| |||| ||||| ||| || ||| || || | | ||||||||| | | || |||| | | ||||| | || Sbjct 416 TCTTCAATTT TAGGTGCTAT TAATTTTATT ACCACAGTAT TTAATATACG TTCTCCTGGA CTAACTTTTG AACGATTAAG Query 495 ATTATTTGTA TGATCTATTT TAGTGACTGT GTTTTTACTG TTACTATCTT TACCGGTATT GGCAGGAGCT ATTACTATAT ||||||||| |||||||||| | || ||||| ||||| || ||| |||||| | || ||||| ||||| || |||||||||| Sbjct 496 GTTATTTGTA TGATCTATTT TGGTTACTGT CTTTTTGCTT TTATTATCTT TGCCTGTATT AGCAGGTGCC ATTACTATAT Query 575 TATTAACAGA TCGCAATTTT AATACTACCT TTTTTGACCC CGCCGGAGGA GGGGATCCTA TTTTATATCA ACATTTGTT | |||||||| ||| |||||| |||||| | | ||||||| || || || || |||||||||| |||||||||| ||||||||| Sbjct 576 TGTTAACAGA TCGAAATTTT AATACTTCTT TTTTTGATCC
-        TGCTGGTGGT GGGGATCCTA TTTTATATCA ACATTTGTT'
+      alignment: 'HSP 1/1 Alignment length: 559 Identity: 80.10000000000001% E-value: 2.71264e-57 Bitscore: 228.452 Query 95 TGGATGATCA TTTTTATAAT GTTGTTGTGA CAGCCCATGC GTTTGTTATG ATTTTTTTTA TGGTAATACC CCTTATGATT ||||||| || |||||||||| || |||| | |||| ||||| |||||||| |||||||||| | || ||||| |||| ||| Sbjct 96 TGGATGAACA TTTTTATAAT GTAATTGTAA CAGCTCATGC TTTTGTTATA ATTTTTTTTA TAGTTATACC AATTATAATT Query 175 GGAGGGTTCG GAAACTGAAT GGTGCCTTTA TTAATTGGTG CTCCAGATAT ATCTTTTCCA CGAATAAACA ATATAAGCTT ||||| || | |||| || || | ||| | |||||||| | |||||||||| | ||||| |||||||| | ||||||| || Sbjct 176 GGAGGATTTG GAAATTGGAT ACTTCCTCTG TTAATTGGGG CTCCAGATAT AAGATTTCCT CGAATAAATA ATATAAGTTT Query 255 TTGATTACTC CCTCCTGCAT TTATTTTATT AATTGTTTCA AGAATGGTTG AAGGAGGGGC CGGCACGGGG TGGACAGTGT ||||| | || ||| | | ||| |||||| |||||| | ||||| |||| | ||||| || || || || || || || | Sbjct 256 CTGATTGTTG CCACCTTCTT TTACTTTATT AATTGTAAGA AGAATAGTTG AGGGAGGTGC TGGGACAGGA TGAACTGTAT Query 335 ATCCCCCCCT GAGAAGATTA GTAGGTCATA GGGGGGCATC
+        AGTTGATTTA GCTATTTTCT CATTACACTT AGCAGGAATA |||| || | |||| ||| | || |||| | || || || || ||| || || ||||| | | ||||| || ||| || ||| Sbjct 336 ATCCACCATT AAGAACTTTA ATTGGGCATA GAGGTGCGTC TGTGGATCTA GCAATTTTTT CTTTACATTT AGCTGGTATA Query 415 TCTTCAATTT TAGGGGCTAT TAACTTCATT ACAACCATCT ATAATATACG TGCCGGAGGG ATAACCATGG AACGAGTGAG |||||||||| |||| ||||| ||| || ||| || || | | ||||||||| | | || |||| | | ||||| | || Sbjct 416 TCTTCAATTT TAGGTGCTAT TAATTTTATT ACCACAGTAT TTAATATACG TTCTCCTGGA CTAACTTTTG AACGATTAAG Query 495 ATTATTTGTA TGATCTATTT TAGTGACTGT GTTTTTACTG TTACTATCTT TACCGGTATT GGCAGGAGCT ATTACTATAT ||||||||| |||||||||| | || ||||| ||||| || ||| |||||| | || ||||| ||||| || |||||||||| Sbjct 496 GTTATTTGTA TGATCTATTT TGGTTACTGT CTTTTTGCTT TTATTATCTT TGCCTGTATT AGCAGGTGCC ATTACTATAT Query 575 TATTAACAGA TCGCAATTTT AATACTACCT TTTTTGACCC CGCCGGAGGA GGGGATCCTA TTTTATATCA ACATTTGTT | |||||||| ||| |||||| |||||| | | ||||||| || || || || |||||||||| |||||||||| ||||||||| Sbjct 576 TGTTAACAGA TCGAAATTTT
+        AATACTTCTT TTTTTGATCC TGCTGGTGGT GGGGATCCTA TTTTATATCA ACATTTGTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5528,8 +5681,8 @@ components:
       rank: 429
     - accession: NC_026043
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 79.80000000000001% E-value: 7.12966e-61 Bitscore: 240.346 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| || |||||| || || |||| | || ||||| ||| ||| | ||||| | | | | || || Sbjct 41 ACTTTATATA TAATTTTTGG AGTTTGATGT GGAATAGTTG GGACCGGATT ATCTTTATTA ATTCGTCTTG AATTAGGAAC Query 81 TACAGGTGTT CTT-TTGGAT GATCATTTTT ATAATGTTGT TGTGACAGCC CATGCGTTTG TTATGATTTT TTTTATGGTA | | || | | ||| | ||| |||||||||| |||||| || || ||||| ||||| |||| |||| ||||| |||||| ||| Sbjct 121 TTCTGG-GGT CTTAATAGAT GATCATTTTT TTAATGTGGT AGTTACAGCT CATGCTTTTG TTATAATTTT TTTTATAGTA Query 161 ATACCCCTTA TGATTGGAGG GTTCGGAAAC TGAATGGTGC CTTTATTAAT TGGTGCTCCA GATATATCTT TTCCACGAAT ||||| ||| | |||||||| || |||||| |||||||| | | |||| || ||||||||| |||||| | |||| ||||| Sbjct 201 ATACCTATTA TAATTGGAGG ATTTGGAAAC TGAATGGTTC CACTATTGAT TGGTGCTCCC GATATAAGAT TTCCTCGAAT Query 241 AAACAATATA AGCTTTTGAT TACTCCCTCC TGCATTTATT
-        TTATTAATTG TTTCAAGAAT GGTTGAAGGA GGGGCCGGCA ||| |||||| || |||||| | | || || | | |||||| ||| | ||| || ||||| |||||||| ||||| || | Sbjct 281 AAATAATATA AGATTTTGAC TTTTGCCCCC TTCTTTTATT TTACTCATTA GATCGAGAAT AGTTGAAGGT GGGGCAGGAA Query 321 CGGGGTGGAC AGTGTAT-CC CCCC-CTGAG AAG-ATTAGT AGGTCATAGG GGGGCATCAG TTGATTTAGC TA--TTTTCT | || || | | ||||| || |||| | || | | |||| | || || || ||||| || | | ||| | || || |||||| Sbjct 361 CAGGATG-A- ACTGTATACC CCCCATTAAG AGGAATTACT -GGACACAGT GGGGCTTCGG TGGATCTTGC TATTTTTTCT Query 401 CATTACACTT AGCAGGAATA TCTTCAATTT TAGGGGCTAT TAACTTCATT ACAACCATCT ATAATATACG TGCCGGAGGG | || ||||| || |||||| ||||| |||| |||| || || ||| || ||| ||||| || | ||||||||| || ||| Sbjct 441 C-TT-CACTT GGCTGGAATA TCTTCTATTT TAGGAGCAAT TAATTTTATT ACAACTATTT TTAATATACG AGCTCCAGGA Query 481 ATAACCATGG AACGAGTGAG ATTATTTGTA TGATCTATTT TAGTGACTGT GTTTTTACTG TTACTATCTT TACCGGTATT |||||| | | ||||| |||| |||||||||| |||||||||| |||||||||| |||||| | | || |||| |||| || || Sbjct 521 ATAACCTTTG AACGATTGAG ATTATTTGTA
-        TGATCTATTT TAGTGACTGT TTTTTTATTA CTTCTTTCTT TACCTGTTTT Query 561 GGCAGGAGCT ATTACTATAT TATTAACAGA TCGCAATTTT AATACTACCT TTTTTGACCC CGCCGGAGGA GGGGATCCTA || || ||| ||||| || | |||||||| ||| |||||| ||||| | | ||||||| || || || || |||||||| | Sbjct 601 AGCTGGTGCT ATTACAATGC TTTTAACAGA TCGTAATTTT AATACAAGAT TTTTTGATCC TGCTGGTGGC GGGGATCCAA Query 641 TTTTATATCA ACATTTGTT |||||||||| ||||||||| Sbjct 681 TTTTATATCA ACATTTGTT'
+        TTATTAATTG TTTCAAGAAT GGTTGAAGGA GGGGCCGGCA ||| |||||| || |||||| | | || || | | |||||| ||| | ||| || ||||| |||||||| ||||| || | Sbjct 281 AAATAATATA AGATTTTGAC TTTTGCCCCC TTCTTTTATT TTACTCATTA GATCGAGAAT AGTTGAAGGT GGGGCAGGAA Query 321 CGGGGTGGAC AGTGTAT-CC CCCC-CTGAG AAG-ATTAGT AGGTCATAGG GGGGCATCAG TTGATTTAGC TA--TTTTCT | || || | | ||||| || |||| | || | | |||| | || || || ||||| || | | ||| | || || |||||| Sbjct 361 CAGGATG-A- ACTGTATACC CCCCATTAAG AGGAATTACT -GGACACAGT GGGGCTTCGG TGGATCTTGC TATTTTTTCT Query 401 CATTACACTT AGCAGGAATA TCTTCAATTT TAGGGGCTAT TAACTTCATT ACAACCATCT ATAATATACG TGCCGGAGGG | || ||||| || |||||| ||||| |||| |||| || || ||| || ||| ||||| || | ||||||||| || ||| Sbjct 441 C-TT-CACTT GGCTGGAATA TCTTCTATTT TAGGAGCAAT TAATTTTATT ACAACTATTT TTAATATACG AGCTCCAGGA Query 481 ATAACCATGG AACGAGTGAG ATTATTTGTA TGATCTATTT TAGTGACTGT GTTTTTACTG TTACTATCTT TACCGGTATT |||||| | | ||||| |||| |||||||||| |||||||||| |||||||||| |||||| | | || |||| |||| || || Sbjct 521 ATAACCTTTG AACGATTGAG
+        ATTATTTGTA TGATCTATTT TAGTGACTGT TTTTTTATTA CTTCTTTCTT TACCTGTTTT Query 561 GGCAGGAGCT ATTACTATAT TATTAACAGA TCGCAATTTT AATACTACCT TTTTTGACCC CGCCGGAGGA GGGGATCCTA || || ||| ||||| || | |||||||| ||| |||||| ||||| | | ||||||| || || || || |||||||| | Sbjct 601 AGCTGGTGCT ATTACAATGC TTTTAACAGA TCGTAATTTT AATACAAGAT TTTTTGATCC TGCTGGTGGC GGGGATCCAA Query 641 TTTTATATCA ACATTTGTT |||||||||| ||||||||| Sbjct 681 TTTTATATCA ACATTTGTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5549,8 +5702,8 @@ components:
         - Gastrocopta cristata
       rank: 449
     - accession: OR661217
-      alignment: 'HSP 1/1 Alignment length: 516 Identity: 79.5% E-value: 2.24599e-42 Bitscore: 178.896 Query 98 ATGATCATTT TTATAATGTT GTTGTGACAG CCCATGCGTT TGTTATGATT TTTTTTATGG TAATACCCCT TATGATTGGA |||| ||||| || ||| || ||||||| | | ||||| || |||||| ||| |||||||||| | ||||| | |||||||||| Sbjct 01 ATGAGCATTT TTTTAACGTA ATTGTGACCG CTCATGCTTT TGTTATAATT TTTTTTATGG TCATACCTAT TATGATTGGA Query 178 GGGTTCGGAA ACTGAATGGT GCCTTTATTA ATTGGTGCTC CAGATAT-AT CTTTTCCACG AATAAACAAT ATAAGCTTTT || || || | | ||||| || || | ||| ||||| |||| | ||||| | | ||||| || ||||| ||| ||||| |||| Sbjct 081 GGTTTTGGTA ATTGAATAGT TCCACTTTTA ATTGGGGCTC CTGATATGAG C-TTTCCCCG TATAAATAAT ATAAGGTTTT Query 258 GATTACTCCC TCCTGCATTT ATTTTATTAA TTGTTTCAAG AATGGTTGAA GGAGGGGCCG GCACGGGGTG GACAGTGTAT |||| | || |||| | ||| ||||| ||| || ||| | |||||| || ||||| | | || || || ||| || || Sbjct 161 GATTGTTACC TCCTTCTTTT GTTTTACTAA TTAGAAGAAG GTTAGTTGAA GGTGGGGCTG GAACTGGTTG GACCGTTTAC Query 338 CCCCCCCTGA GAAGATT-AG TAGGTCATAG GGGGGCATCA GTTGATTTAG CTATTTTCTC
-        ATTACACTTA GCAGGAATAT || || || | || ||| | | || ||||| || || || || ||||||| ||||||| || |||||||| || ||||||| Sbjct 241 CCGCCGCTAA GATCATTGAC T-GGCCATAG TGGCGCTTCG GTGGATTTAG CTATTTTTTC TCTACACTTA GCTGGAATAT Query 418 CTTCAATTTT AGGGGCTATT AACTTCATTA CAACCATCTA TAATATACGT GCCGGAGGGA TAACCATGGA ACGAGTGAGA |||| ||||| ||| || ||| ||||| || | | || || | ||||||||| ||| ||| | | || || || ||||||||| Sbjct 321 CTTCTATTTT AGGAGCCATT AACTTTATCA CTACTATTTT TAATATACGG GCCCCAGGAA TTACAATAGA ACGAGTGAGT Query 498 TTATTTGTAT GATCTATTTT AGTGACTGTG TTTTTACTGT TACTATCTTT ACCGGTATTG GCAGGAGCTA TTACTATATT ||||| |||| | || ||||| ||| || || |||||| | | | | ||| | ||| ||| | |||||||||| |||||||||| Sbjct 401 TTATTCGTAT GGTCGATTTT AGTTACAGTT TTTTTATTAT TGTTGTCTCT ACCTGTACTA GCAGGAGCTA TTACTATATT Query 578 ATTAACAGAT CGCAATTTTA ATACTACCTT TTTTGA |||||||||| || ||||| | ||||| |||| |||||| Sbjct 481 ATTAACAGAT CGTAATTTCA ATACTTCCTT TTTTGA'
+      alignment: 'HSP 1/1 Alignment length: 516 Identity: 79.5% E-value: 2.24599e-42 Bitscore: 178.896 Query 98 ATGATCATTT TTATAATGTT GTTGTGACAG CCCATGCGTT TGTTATGATT TTTTTTATGG TAATACCCCT TATGATTGGA |||| ||||| || ||| || ||||||| | | ||||| || |||||| ||| |||||||||| | ||||| | |||||||||| Sbjct 01 ATGAGCATTT TTTTAACGTA ATTGTGACCG CTCATGCTTT TGTTATAATT TTTTTTATGG TCATACCTAT TATGATTGGA Query 178 GGGTTCGGAA ACTGAATGGT GCCTTTATTA ATTGGTGCTC CAGATAT-AT CTTTTCCACG AATAAACAAT ATAAGCTTTT || || || | | ||||| || || | ||| ||||| |||| | ||||| | | ||||| || ||||| ||| ||||| |||| Sbjct 081 GGTTTTGGTA ATTGAATAGT TCCACTTTTA ATTGGGGCTC CTGATATGAG C-TTTCCCCG TATAAATAAT ATAAGGTTTT Query 258 GATTACTCCC TCCTGCATTT ATTTTATTAA TTGTTTCAAG AATGGTTGAA GGAGGGGCCG GCACGGGGTG GACAGTGTAT |||| | || |||| | ||| ||||| ||| || ||| | |||||| || ||||| | | || || || ||| || || Sbjct 161 GATTGTTACC TCCTTCTTTT GTTTTACTAA TTAGAAGAAG GTTAGTTGAA GGTGGGGCTG GAACTGGTTG GACCGTTTAC Query 338 CCCCCCCTGA GAAGATT-AG TAGGTCATAG GGGGGCATCA GTTGATTTAG
+        CTATTTTCTC ATTACACTTA GCAGGAATAT || || || | || ||| | | || ||||| || || || || ||||||| ||||||| || |||||||| || ||||||| Sbjct 241 CCGCCGCTAA GATCATTGAC T-GGCCATAG TGGCGCTTCG GTGGATTTAG CTATTTTTTC TCTACACTTA GCTGGAATAT Query 418 CTTCAATTTT AGGGGCTATT AACTTCATTA CAACCATCTA TAATATACGT GCCGGAGGGA TAACCATGGA ACGAGTGAGA |||| ||||| ||| || ||| ||||| || | | || || | ||||||||| ||| ||| | | || || || ||||||||| Sbjct 321 CTTCTATTTT AGGAGCCATT AACTTTATCA CTACTATTTT TAATATACGG GCCCCAGGAA TTACAATAGA ACGAGTGAGT Query 498 TTATTTGTAT GATCTATTTT AGTGACTGTG TTTTTACTGT TACTATCTTT ACCGGTATTG GCAGGAGCTA TTACTATATT ||||| |||| | || ||||| ||| || || |||||| | | | | ||| | ||| ||| | |||||||||| |||||||||| Sbjct 401 TTATTCGTAT GGTCGATTTT AGTTACAGTT TTTTTATTAT TGTTGTCTCT ACCTGTACTA GCAGGAGCTA TTACTATATT Query 578 ATTAACAGAT CGCAATTTTA ATACTACCTT TTTTGA |||||||||| || ||||| | ||||| |||| |||||| Sbjct 481 ATTAACAGAT CGTAATTTCA ATACTTCCTT TTTTGA'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5570,9 +5723,9 @@ components:
         - Acusta redfieldi
       rank: 458
     - accession: MN807147
-      alignment: 'HSP 1/1 Alignment length: 631 Identity: 78.4% E-value: 5.47382e-40 Bitscore: 170.967 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| || |||||| || || | | |||| || || ||| |||| ||||| || | || | ||||| Sbjct 1 ACTTTATATA TAATTTTTGG TGTTTGATGT GGGTTGATCG GAACTGGTTT GTCACTACTA ATTCGTTTTG AGTTAGGGAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA |||| ||| |||||||||| |||||||||| ||||||| || || ||||| | | || ||||| ||| |||||| ||||| |||| Sbjct 81 AGCAGGAGTT CTTTTGGATG ATCATTTTTA TAATGTTATT GTCACAGCTC ACGCATTTGT TATAATTTTT TTTATAGTAA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||| | || |||||| || || || || | ||||||| || ||| |||| |||||||||| ||||| || ||| |||||| Sbjct 161 TACCTTTAAT GATTGGTGGT TTTGGTAATT GAATGGTCCC ATTACTAATC GGTGCTCCAG ATATAAGGTT TCCTCGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT TTCAAGAATG
-        GTTGAAGGAG GGGCCGGCAC || ||||| | | ||||| | | |||||| | ||||||| || ||||||| || || | || ||||| | |||| || || Sbjct 241 AATAATATGA GTTTTTGGCT TTTACCTCCT TCTTTTATTT TACTAATTGT ATCTAGCTTA GTAGAAGGTG GGGCTGGAAC Query 321 GGGGTGGACA GTGTATCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC ||||| ||| ||||| || | | || ||| | | | | ||| || | | || || || ||||| |||| || || |||| Sbjct 321 AGGGTGAACA GTGTACCCTC CTCTTAGAGG GCCAACTGCT CATGCTGGAG CCTCTGTAGA TTTAGTTATT TTTTCTTTAC Query 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACG-TGCCG GAGGGATAAC | ||||| || ||||| || ||| | || | ||||||| || ||||| ||| || | ||||| |||| | | |||||||| Sbjct 401 ATTTAGCTGG GATATCATCT ATTCTTGGTG CTATTAATTT TATTACCACC ATTTTTAATA TACGATCACC T-GGGATAAC Query 481 CATGGAACGA GTGAGATTAT TTGTATGATC TATTTTAGTG ACTGTGTTTT TACTGTTACT ATCTTTACCG GTATTGGCAG || ||||| || | |||| |||| || || ||| |||| |||||||||| || | | || ||| |||| |||||||| | Sbjct 481 TATAGAACGT GTTAATTTAT TTGTTTGGTC TATCCTAGTT ACTGTGTTTT
-        TATTACTTCT ATCCCTACCT GTATTGGCCG Query 561 GAGCTATTAC TATATTATTA ACAGATCGCA ATTTTAATAC TACCTTTTTT GACCCCGCCG GAGGAGGGGA T | |||||||| ||| | ||| || ||||| | |||||||||| || ||||| ||||| || | | |||||||| | Sbjct 561 GTGCTATTAC TATGCTTTTA ACTGATCGTA ATTTTAATAC TAGATTTTTC GACCCAGCTG GTGGAGGGGA T'
+      alignment: 'HSP 1/1 Alignment length: 631 Identity: 78.4% E-value: 5.47382e-40 Bitscore: 170.967 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| || |||||| || || | | |||| || || ||| |||| ||||| || | || | ||||| Sbjct 1 ACTTTATATA TAATTTTTGG TGTTTGATGT GGGTTGATCG GAACTGGTTT GTCACTACTA ATTCGTTTTG AGTTAGGGAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA |||| ||| |||||||||| |||||||||| ||||||| || || ||||| | | || ||||| ||| |||||| ||||| |||| Sbjct 81 AGCAGGAGTT CTTTTGGATG ATCATTTTTA TAATGTTATT GTCACAGCTC ACGCATTTGT TATAATTTTT TTTATAGTAA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||| | || |||||| || || || || | ||||||| || ||| |||| |||||||||| ||||| || ||| |||||| Sbjct 161 TACCTTTAAT GATTGGTGGT TTTGGTAATT GAATGGTCCC ATTACTAATC GGTGCTCCAG ATATAAGGTT TCCTCGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT
+        TTCAAGAATG GTTGAAGGAG GGGCCGGCAC || ||||| | | ||||| | | |||||| | ||||||| || ||||||| || || | || ||||| | |||| || || Sbjct 241 AATAATATGA GTTTTTGGCT TTTACCTCCT TCTTTTATTT TACTAATTGT ATCTAGCTTA GTAGAAGGTG GGGCTGGAAC Query 321 GGGGTGGACA GTGTATCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC ||||| ||| ||||| || | | || ||| | | | | ||| || | | || || || ||||| |||| || || |||| Sbjct 321 AGGGTGAACA GTGTACCCTC CTCTTAGAGG GCCAACTGCT CATGCTGGAG CCTCTGTAGA TTTAGTTATT TTTTCTTTAC Query 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACG-TGCCG GAGGGATAAC | ||||| || ||||| || ||| | || | ||||||| || ||||| ||| || | ||||| |||| | | |||||||| Sbjct 401 ATTTAGCTGG GATATCATCT ATTCTTGGTG CTATTAATTT TATTACCACC ATTTTTAATA TACGATCACC T-GGGATAAC Query 481 CATGGAACGA GTGAGATTAT TTGTATGATC TATTTTAGTG ACTGTGTTTT TACTGTTACT ATCTTTACCG GTATTGGCAG || ||||| || | |||| |||| || || ||| |||| |||||||||| || | | || ||| |||| |||||||| | Sbjct 481 TATAGAACGT GTTAATTTAT TTGTTTGGTC TATCCTAGTT
+        ACTGTGTTTT TATTACTTCT ATCCCTACCT GTATTGGCCG Query 561 GAGCTATTAC TATATTATTA ACAGATCGCA ATTTTAATAC TACCTTTTTT GACCCCGCCG GAGGAGGGGA T | |||||||| ||| | ||| || ||||| | |||||||||| || ||||| ||||| || | | |||||||| | Sbjct 561 GTGCTATTAC TATGCTTTTA ACTGATCGTA ATTTTAATAC TAGATTTTTC GACCCAGCTG GTGGAGGGGA T'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5692,142 +5845,3 @@ components:
     type: exact
     value:
     - Bulimulus sporadicus
-
-provenance:
-  input_sequence_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
-    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - metadata
-  overview_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
-    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - summary_rows
-    - target_rows
-    - explanations
-  candidate_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
-    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - analysis_settings
-    - explanations
-    - plot
-  candidate_tab_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
-    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  blast_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
-    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - accessions
-    - later_rows
-    - selected_details
-  tree_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
-    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - tree
-  toi_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
-    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  database_coverage:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
-    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - targets
-    - details (per group/taxon)
-    - chart_species
-    - chart_counts
-    chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Bulimulus Sporadicus
-      charts:
-      - chart: related/dbcov-plot-related-pmi-218c410158
-        display_order: top to bottom
-        rows: 101
-        selected:
-        - position: 1
-          species: Bulimulus guadalupensis
-          count: 19
-        - position: 51
-          species: Bulimulus limnoides
-          count: 0
-        - position: 101
-          species: Adzharia renschi
-          count: 0
-    - role: toi
-      taxon: Bulimulus sporadicus
-      charts:
-      - chart: related/dbcov-plot-related-toi-cc4d940b6e
-        display_order: top to bottom
-        rows: 101
-        selected:
-        - position: 1
-          species: Bulimulus guadalupensis
-          count: 19
-        - position: 51
-          species: Bulimulus limnoides
-          count: 0
-        - position: 101
-          species: Adzharia renschi
-          count: 0
-    - role: candidate
-      taxon: Bulimulus aff. sporadicus ASHB-2015
-      charts: []
-  publication_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
-    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - subjects
-    - details (per group/taxon)
