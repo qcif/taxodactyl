@@ -276,7 +276,7 @@ Decided by the user on 2026-12-10 for this task's scope ("Mixed"):
 | Python integration tests (`scripts/tests/integration/`, live APIs) | no change | user (optional) | user only |
 
 The testing decision is separate from implementation authorization (given
-given 2026-12-10).
+2026-12-10).
 
 ## Validation
 
@@ -417,5 +417,98 @@ Manual (user), recorded as pending until the user provides evidence:
 
 ## Outcomes
 
-**Implementation status:** not started.
-**Manual validation status:** pending (checks 4–5).
+**Implementation status:** complete (phases 1–4), 2026-12-10, branch
+`task-17-gbif-occurrence-taxon-ids`.
+**Manual validation status:** pending (checks 4–5, user).
+
+### Completed work
+
+- `scripts/src/gbif/api.py`: `GBIF_MATCH_V2_URL`, `EXACT_MATCH_TYPE` and
+  `match_occurrence_taxon_id()` (cached `/v2/species/match` through
+  `GBIF_FAST`; accepts only `EXACT` with the same canonical name and rank;
+  logs rejected matches at INFO). Module docstring explains why (#388).
+- `scripts/src/gbif/relatives.py`: `OccurrenceTaxonNotFound`;
+  `_match_occurrence_id()`; `occurrence_genus_id` replaces
+  `genus_taxon_id` (no other users); `occurrence_taxon_id` for the map;
+  `for_country()` raises `OccurrenceTaxonNotFound` for zero records
+  worldwide (one extra cached `limit=0` count request, made only when the
+  country has no species facets) or when no facet matches a relative, and
+  logs a WARNING listing unmatched facet IDs on a partial match.
+- `scripts/src/coverage/threads.py`: catches `OccurrenceTaxonNotFound`
+  before the generic handler and writes its message verbatim to location
+  5.3 (`DB_COVERAGE_RELATED_COUNTRY`), without `exc=`; `country` stays
+  unset, so 5.3 is `ERR` through the existing flag code.
+- `scripts/src/coverage/assess.py`: the map uses
+  `gbif_target.occurrence_taxon_id`, and the log line prints it.
+- `scripts/src/coverage/targets.py`: confirmed `NcbiOnlyTarget.for_country`
+  delegates to `genus_record.for_country`, so the genus fallback gets the
+  fix with no change (and the new threads test goes through that path).
+
+### Tests added or changed
+
+- `scripts/tests/test_gbif.py`:
+  - `test_request_country`: mocks `api.match_occurrence_taxon_id` to
+    return `MT4JJ`; assertions unchanged.
+  - New `TestOccurrenceTaxonId` (Pseudococcus, v1 `6ZP5` vs v2 `SCPSQ`):
+    v2 ID used for the country search, with the right hints; fallback to
+    the v1 ID; zero-worldwide raises (exact message and count request
+    checked); empty country with records elsewhere returns `[]`; no facet
+    match raises; partial match returns only the matched relative; map ID
+    from v2 and fallback to `record.taxon_id`.
+  - New `TestMatchOccurrenceTaxonId`: request sends only the given hints;
+    `EXACT` returns `SCPSQ`; `HIGHERRANK`, `NONE`, a different rank and a
+    different name return `None`.
+- `scripts/tests/test_coverage_targets.py`:
+  - New `OccurrenceMapTestCase.test_map_uses_occurrence_taxon_id`
+    (`draw_occurrence_map` patched, argument asserted).
+  - New `ColMissingTargetTestCase.test_unmatched_occurrences_make_country_err`:
+    one location-5.3 error with the verbatim message, no `exception`,
+    `context.target`; `country` is `None`; 5.3 is `ERR`. Disabled in
+    `NearMissColMatchTestCase` like the other phase-B tests it inherits.
+- `test_for_country_matches_string_facets_to_taxon_id` is unchanged: its
+  suggest record has no `genus`, so no v2 match is made and the v1 ID is
+  used. Its assertion (1 match) still holds.
+
+### Validation
+
+- Environment: no `scripts/venv` existed, so one was created in the task
+  worktree with Python 3.12 (as in `scripts/Dockerfile`) via
+  `uv venv -p 3.12 scripts/venv` and `uv pip install -r
+  scripts/requirements.txt`. Python 3.14 could not build the pinned
+  `lxml`.
+- Unit tests: `source scripts/venv/bin/activate` then
+  `PYTHONPATH=scripts GENBANK_CONCURRENCY_TEST=0 python -m unittest discover -s scripts/tests -p 'test*.py' -b`
+  → `Ran 298 tests ... OK (skipped=1)` (baseline before changes: 285, OK,
+  skipped=1). Some existing tests make live GBIF suggest calls, as before.
+- flake8 (venv, 7.3.0) on the six changed Python files: clean. No trailing
+  whitespace in the diff. `grep -rn genus_taxon_id scripts/src
+  scripts/tests`: no matches.
+- Live spot check (agent, 2026-12-10, public GBIF API):
+  `api.match_occurrence_taxon_id` returned `SCPSQ` for Pseudococcus
+  (Animalia, Pseudococcidae), `None` for Planococcus with
+  `kingdom=Bacteria` (`HIGHERRANK`, `CRRY6`), and `MT4JJ` for Cheiloxena.
+  `RelatedTaxaGBIF('Pseudococcus')`: `occurrence_genus_id` and
+  `occurrence_taxon_id` both `SCPSQ`, the log line "occurrence records use
+  COL ID SCPSQ; the GBIF species index has 6ZP5", and
+  `for_country('AU')` returned 27 species with no unmatched facets. This is
+  not a substitute for handoff check 1 (full P5 run, flag files, map).
+- No workflow report rendered: the expected change (5.3 back to B with the
+  country chart) depends on live GBIF data and is covered by handoff
+  checks 1–2.
+
+### Deviations
+
+- In `assess.py` the map ID lookup sits inside the existing `try`, so a v2
+  request that fails after retries is reported as the usual map error
+  rather than stopping P5.
+- `for_country()` keeps its existing paging loop unchanged; species facets
+  are still read from the last page only. Not in scope; see follow-ups.
+
+### Follow-ups
+
+- Partial species-ID drift (unmatched facets dropped with a warning):
+  already in `tasks/todo.md` (origin task 17).
+- Possible existing issue, not changed here: `for_country()` pages with
+  `offset` (occurrence offset), not a facet offset, so with
+  `facetLimit`-many species facets every page returns the same facets and
+  the loop may not end. Worth a todo item at close-out if confirmed.
