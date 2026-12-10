@@ -427,6 +427,70 @@ provenance:
       species: Xanthomonas saccahri
       count: 0
       observed_count: 0
+  - group: candidate
+    row: 1
+    subject: Xanthomonas sp. WG16
+    chart: related/dbcov-plot-related-candidate-a387d04d65
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-27_01_07_08.html
+    sha256: b5ee3f081cef0c2098623899306908ac30b87474b71ecf09b13e98607d6e8d49
+    membership:
+    - Xanthomonas oryzae
+    - Xanthomonas euvesicatoria
+    - Xanthomonas campestris
+    - Xanthomonas citri
+    - Xanthomonas hortorum
+    - Xanthomonas phaseoli
+    - Xanthomonas fragariae
+    - Xanthomonas vasicola
+    - Xanthomonas arboricola
+    - Xanthomonas translucens
+    - Xanthomonas graminis
+    - Xanthomonas axonopodis
+    - Xanthomonas vesicatoria
+    - Xanthomonas sacchari
+    - Xanthomonas nasturtii
+    - Xanthomonas maliensis
+    - Xanthomonas hyacinthi
+    - Xanthomonas cannabis
+    - Xanthomonas albilineans
+    - Xanthomonas cissicola
+    - Xanthomonas melonis
+    - Xanthomonas theicola
+    - Xanthomonas codiaei
+    - Xanthomonas pisi
+    - Xanthomonas populi
+    - Xanthomonas dyei
+    - Xanthomonas bromi
+    - Xanthomonas cassavae
+    - Xanthomonas cucurbitae
+    - Xanthomonas cerealis
+    - Xanthomonas prunicola
+    - Xanthomonas bonasiae
+    - Xanthomonas boreopolis
+    - Xanthomonas floridensis
+    - Xanthomonas euroxanthea
+    - Xanthomonas hawaiiensis
+    - Xanthomonas hydrangeae
+    - Xanthomonas rydalmerensis
+    - Xanthomonas tesorieronis
+    - Xanthomonas medicagonis
+    - Xanthomonas bundabergensis
+    - Xanthomonas youngii
+    - Xanthomonas saccahri
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Xanthomonas oryzae
+      count: 412262
+      observed_count: 412262
+    - position: 21
+      species: Xanthomonas theicola
+      count: 920
+      observed_count: 920
+    - position: 42
+      species: Xanthomonas saccahri
+      count: 0
+      observed_count: 0
 components:
 - id: input_sequence_modal
   assertions:
@@ -1064,11 +1128,59 @@ components:
           messages: []
     - id: chart_species
       type: species_membership
-      value: {}
+      value:
+        related/dbcov-plot-related-candidate-a387d04d65:
+        - Xanthomonas oryzae
+        - Xanthomonas euvesicatoria
+        - Xanthomonas campestris
+        - Xanthomonas citri
+        - Xanthomonas hortorum
+        - Xanthomonas phaseoli
+        - Xanthomonas fragariae
+        - Xanthomonas vasicola
+        - Xanthomonas arboricola
+        - Xanthomonas translucens
+        - Xanthomonas graminis
+        - Xanthomonas axonopodis
+        - Xanthomonas vesicatoria
+        - Xanthomonas sacchari
+        - Xanthomonas nasturtii
+        - Xanthomonas maliensis
+        - Xanthomonas hyacinthi
+        - Xanthomonas cannabis
+        - Xanthomonas albilineans
+        - Xanthomonas cissicola
+        - Xanthomonas melonis
+        - Xanthomonas theicola
+        - Xanthomonas codiaei
+        - Xanthomonas pisi
+        - Xanthomonas populi
+        - Xanthomonas dyei
+        - Xanthomonas bromi
+        - Xanthomonas cassavae
+        - Xanthomonas cucurbitae
+        - Xanthomonas cerealis
+        - Xanthomonas prunicola
+        - Xanthomonas bonasiae
+        - Xanthomonas boreopolis
+        - Xanthomonas floridensis
+        - Xanthomonas euroxanthea
+        - Xanthomonas hawaiiensis
+        - Xanthomonas hydrangeae
+        - Xanthomonas rydalmerensis
+        - Xanthomonas tesorieronis
+        - Xanthomonas medicagonis
+        - Xanthomonas bundabergensis
+        - Xanthomonas youngii
+        - Xanthomonas saccahri
     - id: chart_counts
       type: species_counts
       flex: 0.1
-      value: {}
+      value:
+        related/dbcov-plot-related-candidate-a387d04d65:
+          Xanthomonas oryzae: 412262
+          Xanthomonas theicola: 920
+          Xanthomonas saccahri: 0
   - assertions:
     - id: title
       type: list

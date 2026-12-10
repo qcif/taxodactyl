@@ -187,6 +187,30 @@ provenance:
       species: Pelamoviroid malleusmali
       count: 230
       observed_count: 230
+  - group: candidate
+    row: 0
+    subject: Pelamoviroid malleusmali
+    chart: related/dbcov-plot-related-candidate-65651de9f7
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653_2026-11-27_01_07_08.html
+    sha256: 9e94c3bf75e22f3895104e618ce2bf43da62172707b766dcaf77c8816fe9195c
+    membership:
+    - Pelamoviroid latenspruni
+    - Pelamoviroid maculachrysanthemi
+    - Pelamoviroid malleusmali
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Pelamoviroid latenspruni
+      count: 7272
+      observed_count: 7272
+    - position: 1
+      species: Pelamoviroid maculachrysanthemi
+      count: 585
+      observed_count: 585
+    - position: 2
+      species: Pelamoviroid malleusmali
+      count: 230
+      observed_count: 230
 components:
 - id: input_sequence_modal
   assertions:
@@ -592,11 +616,19 @@ components:
           messages: []
     - id: chart_species
       type: species_membership
-      value: {}
+      value:
+        related/dbcov-plot-related-candidate-65651de9f7:
+        - Pelamoviroid latenspruni
+        - Pelamoviroid maculachrysanthemi
+        - Pelamoviroid malleusmali
     - id: chart_counts
       type: species_counts
       flex: 0.1
-      value: {}
+      value:
+        related/dbcov-plot-related-candidate-65651de9f7:
+          Pelamoviroid latenspruni: 7272
+          Pelamoviroid maculachrysanthemi: 585
+          Pelamoviroid malleusmali: 230
 - id: publication_modal
   assertions:
   - id: subjects

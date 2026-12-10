@@ -112,6 +112,50 @@ provenance:
     fields:
     - subjects
     - details (per group/taxon)
+  chart_promotions:
+  - group: candidate
+    row: 0
+    subject: Vitivirus etavitis
+    chart: related/dbcov-plot-related-candidate-df3b1a5788
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-27_01_07_08.html
+    sha256: 3d6e7897cee13be26e25b03e1786a985584a12b119215b2743463de1a63ba100
+    membership:
+    - Vitivirus alphavitis
+    - Vitivirus betavitis
+    - Vitivirus etavitis
+    - Vitivirus epsilonvitis
+    - Vitivirus phivitis
+    - Vitivirus alphactinidiae
+    - Vitivirus betactinidiae
+    - Vitivirus iotavitis
+    - Vitivirus gammavitis
+    - Vitivirus deltavitis
+    - Vitivirus alpharubi
+    - Vitivirus nuvitis
+    - Vitivirus latensheraclei
+    - Vitivirus ananasae
+    - Vitivirus viarracaciae
+    - Vitivirus jeivitis
+    - Vitivirus duomenthae
+    - Vitivirus vaccinii
+    - Vitivirus rhoviti
+    - Vitivirus muviti
+    - Vitivirus lambdavitis
+    - Vitivirus gammactinidiae
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Vitivirus alphavitis
+      count: 754
+      observed_count: 754
+    - position: 10
+      species: Vitivirus alpharubi
+      count: 14
+      observed_count: 14
+    - position: 21
+      species: Vitivirus gammactinidiae
+      count: 0
+      observed_count: 0
 components:
 - id: input_sequence_modal
   assertions:
@@ -471,11 +515,38 @@ components:
           messages: []
     - id: chart_species
       type: species_membership
-      value: {}
+      value:
+        related/dbcov-plot-related-candidate-df3b1a5788:
+        - Vitivirus alphavitis
+        - Vitivirus betavitis
+        - Vitivirus etavitis
+        - Vitivirus epsilonvitis
+        - Vitivirus phivitis
+        - Vitivirus alphactinidiae
+        - Vitivirus betactinidiae
+        - Vitivirus iotavitis
+        - Vitivirus gammavitis
+        - Vitivirus deltavitis
+        - Vitivirus alpharubi
+        - Vitivirus nuvitis
+        - Vitivirus latensheraclei
+        - Vitivirus ananasae
+        - Vitivirus viarracaciae
+        - Vitivirus jeivitis
+        - Vitivirus duomenthae
+        - Vitivirus vaccinii
+        - Vitivirus rhoviti
+        - Vitivirus muviti
+        - Vitivirus lambdavitis
+        - Vitivirus gammactinidiae
     - id: chart_counts
       type: species_counts
       flex: 0.1
-      value: {}
+      value:
+        related/dbcov-plot-related-candidate-df3b1a5788:
+          Vitivirus alphavitis: 754
+          Vitivirus alpharubi: 14
+          Vitivirus gammactinidiae: 0
 - id: publication_modal
   assertions:
   - id: subjects
