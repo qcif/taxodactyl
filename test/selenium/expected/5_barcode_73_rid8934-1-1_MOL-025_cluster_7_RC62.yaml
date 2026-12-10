@@ -1,5 +1,114 @@
 sample_id: barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62
-date: '2026-11-17T01:27:54'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Xanthomonas gyrase B
+      charts: []
+    - role: toi
+      taxon: Xanthomonas gyrase B
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -159,6 +268,16 @@ components:
     value:
     - No candidate species identified
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Xanthomonas gyrase B
+      state: ''
+    - role: toi
+      taxon: Xanthomonas gyrase B
+      state: ''
   pmi:
   - assertions:
     - id: title
@@ -197,9 +316,9 @@ components:
       value:
         maps: []
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "bacteria". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
-        - 'Issues encountered: No GBIF record found for target taxon ''Xanthomonas gyrase B''. This target could not be evaluated. Exception: No GBIF record found for ''Xanthomonas gyrase B''. Taxonomic records cannot be retrieved. Please check that this species name is correct. Show more'
+        - 'Issues encountered: ''Xanthomonas gyrase B'' is not in the Catalogue of Life (COL) taxonomy used by GBIF. This is common for unclassified viruses and virus common names. No NCBI taxid was found for it either, so its database coverage could not be evaluated. Taxonkit failed to produce a taxid for this taxon. If this seems unlikely, perhaps check that the taxon name and the classification provided in the sample metadata are correct for this sample?'
         - No database coverage information is available for this taxon. This is likely because the data are insufficient or inappropriate for this analysis, or because an error was encountered during the analysis.
         target:
           present: false
@@ -252,9 +371,9 @@ components:
       value:
         maps: []
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "bacteria". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
-        - 'Issues encountered: No GBIF record found for target taxon ''Xanthomonas gyrase B''. This target could not be evaluated. Exception: No GBIF record found for ''Xanthomonas gyrase B''. Taxonomic records cannot be retrieved. Please check that this species name is correct. Show more'
+        - 'Issues encountered: ''Xanthomonas gyrase B'' is not in the Catalogue of Life (COL) taxonomy used by GBIF. This is common for unclassified viruses and virus common names. No NCBI taxid was found for it either, so its database coverage could not be evaluated. Taxonkit failed to produce a taxid for this taxon. If this seems unlikely, perhaps check that the taxon name and the classification provided in the sample metadata are correct for this sample?'
         - No database coverage information is available for this taxon. This is likely because the data are insufficient or inappropriate for this analysis, or because an error was encountered during the analysis.
         target:
           present: false
@@ -270,22 +389,12 @@ components:
       flex: 0.1
       value: {}
   candidate: []
-  assertions:
-  - id: targets
-    type: exact
-    value:
-    - role: pmi
-      taxon: Xanthomonas gyrase B
-      state: ''
-    - role: toi
-      taxon: Xanthomonas gyrase B
-      state: ''
 - id: publication_modal
-  candidates: []
   assertions:
   - id: subjects
     type: exact
     value: []
+  candidates: []
 - id: blast_modal
   assertions:
   - id: title
@@ -4853,6 +4962,7 @@ components:
     - accession: CP072597
       alignment: 'HSP 1/1 Alignment length: 322 Identity: 90.7% E-value: 3.5417e-109 Bitscore: 400.909 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||||||||| |||||||||| |||||||| | |||| ||||| |||||||||| |||||||||| Sbjct 1066838 GTCGGCGGCG ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTTT CCGGATTCAC CGTGGTGTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||| |||| ||| |||||| |||||||||| Sbjct 1066918 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCTTCCT CCATCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC || |||||| || | || |||| ||||| |||||||||| ||||||||| ||| |||||| ||||| |||| ||||||| || Sbjct 1066998 TGACCGAAGC TGGACACCGC CTGGGTGCGG TTGCCGCGCA CGATCTGCGC GCCGTCGCGC ACCAGCCCGT GCAGCAGCGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG
         GCCGACAGCG GCAGCACCTG GGTCAGCTCC TCGCCCATGT ||| | ||| |||| |||| |||||||||| ||| |||||| | || ||||| |||||||||| |||||| ||| | |||||||| Sbjct 1067078 CGCGGCTTCG CGCAGCGCGC GCAGCTCGCC GCTGTCGAAG GACGCCAGCG GCAGCACCTG GGTCAGTTCC TGGCCCATGT Query 321 GG || Sbjct 1067158 GG'
+      rank: 2
       taxonomy:
       - - Domain
         - Bacteria
@@ -4870,10 +4980,10 @@ components:
         - Lysobacter
       - - Species
         - Lysobacter sp. K5869
-      rank: 2
     - accession: CP042218
-      alignment: 'HSP 1/1 Alignment length: 291 Identity: 89.7% E-value: 4.4083e-90 Bitscore: 337.477 Query 11 ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT CCGGGTTCAT ||||| |||| ||||| ||| |||||||||| |||||||| | | || ||||| |||||||||| |||||||||| | || ||||| Sbjct 1616620 ACCGCATCCT CGATCGTCAC CTGCAGCAGG CGGCGGGTCT CTGGATTCAC CGTGGTGTCC CACAGCTGCT CGGGATTCAT Query 91 TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC TGGGCGAAGC |||||||||| |||||||||| |||||| ||| |||||||||| || || |||| |||||||||| |||||||||| |||||||||| Sbjct 1616700 TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTCGCTTCCT CCAGCAGCCA GGCCTGGGCC TGGGCGAAGC Query 171 TGCGGATCGG CTG-GCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG CGGCGACCTC || || ||| ||| || ||| ||||||||| | |||||||| |||||||||| |||||||||| |||||||| | | || | || Sbjct 1616780 TGGTGACCGG CTGTGC-GCG GTTGCCGCGG ACGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGCG CCGCCGCGTC Query 251 GCGCACGGCG CGCAGCTCGC CGCTCTCGAA GGCCGACAGC
-        GGCAGCACCT G ||| | ||| ||||| |||| ||| |||||| |||||| | | |||||||||| | Sbjct 1616860 GCGGAGCGCG CGCAGTTCGC CGCCCTCGAA GGCCGAGAAC GGCAGCACCT G'
+      alignment: 'HSP 1/1 Alignment length: 291 Identity: 89.7% E-value: 4.4083e-90 Bitscore: 337.477 Query 11 ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT CCGGGTTCAT ||||| |||| ||||| ||| |||||||||| |||||||| | | || ||||| |||||||||| |||||||||| | || ||||| Sbjct 1616620 ACCGCATCCT CGATCGTCAC CTGCAGCAGG CGGCGGGTCT CTGGATTCAC CGTGGTGTCC CACAGCTGCT CGGGATTCAT Query 91 TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC TGGGCGAAGC |||||||||| |||||||||| |||||| ||| |||||||||| || || |||| |||||||||| |||||||||| |||||||||| Sbjct 1616700 TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTCGCTTCCT CCAGCAGCCA GGCCTGGGCC TGGGCGAAGC Query 171 TGCGGATCGG CTG-GCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG CGGCGACCTC || || ||| ||| || ||| ||||||||| | |||||||| |||||||||| |||||||||| |||||||| | | || | || Sbjct 1616780 TGGTGACCGG CTGTGC-GCG GTTGCCGCGG ACGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGCG CCGCCGCGTC Query 251 GCGCACGGCG CGCAGCTCGC CGCTCTCGAA
+        GGCCGACAGC GGCAGCACCT G ||| | ||| ||||| |||| ||| |||||| |||||| | | |||||||||| | Sbjct 1616860 GCGGAGCGCG CGCAGTTCGC CGCCCTCGAA GGCCGAGAAC GGCAGCACCT G'
+      rank: 8
       taxonomy:
       - - Domain
         - Bacteria
@@ -4891,10 +5001,10 @@ components:
         - Luteimonas
       - - Species
         - Luteimonas granuli
-      rank: 8
     - accession: CP117873
       alignment: 'HSP 1/1 Alignment length: 322 Identity: 88.8% E-value: 7.42175e-95 Bitscore: 353.335 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||||||||| |||||||||| |||||||| | |||| || || |||||||||| |||||||||| Sbjct 8454 GTCGGCGGCG ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTTT CCGGATTGAC CGTGGTGTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | || ||||| ||||||||| |||||||||| |||||| ||| |||||||||| |||||||| | ||| |||||| |||||||||| Sbjct 8534 CGGGATTCAT CTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCGT CCATCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC |||||||||| || || || ||| |||| |||||||||| ||||||||| ||| ||||| ||||| |||| ||||| | || Sbjct 8614 TGGGCGAAGC TGGAGACCGA TTGGGCGCGG TTGCCGCGCA CGATCTGCGC GCCGTCGCGG ACCAGCCCGT GCAGCTGCGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG GCCGACAGCG
         GCAGCACCTG GGTCAGCTCC TCGCCCATGT || ||||| |||| |||| |||||||||| ||| ||||| | | ||||| |||||||||| |||||| ||| | |||||||| Sbjct 8694 CGCCGCCTCG CGCAGCGCGC GCAGCTCGCC GCTTTCGAAC GAGGCCAGCG GCAGCACCTG GGTCAGTTCC TGGCCCATGT Query 321 GG || Sbjct 8774 GG'
+      rank: 16
       taxonomy:
       - - Domain
         - Bacteria
@@ -4912,9 +5022,10 @@ components:
         - Lysobacter
       - - Species
         - Lysobacter enzymogenes
-      rank: 16
     - accession: CP064002
-      alignment: 'HSP 2/2 Alignment length: 39 Identity: 97.39999999999999% E-value: 1.59058e-9 Bitscore: 69.8713 Query 73 CAGCTGCTCC GGGTTCATTT CGCCCAGGCC CTTGAAGCG |||||||| | |||||||||| |||||||||| ||||||||| Sbjct 2523424 CAGCTGCTGC GGGTTCATTT CGCCCAGGCC CTTGAAGCG'
+      alignment: 'HSP 1/2 Alignment length: 330 Identity: 87.6% E-value: 6.62698e-86 Bitscore: 323.601 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||| ||||| |||||||||| ||||| |||| |||||||||| |||||| ||| |||||||||| Sbjct 509551 GTCGGCGGCC ACCGCGTCCT CGATGCGCAC CTGCAGCAGG CGGCGCGTGT CCGGGTTCAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||||| ||| ||||||||| |||||||| | | | |||||| ||| || ||| Sbjct 509631 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG CCGGCCCTTC TTGGCCTCGT CGAACAGCCA GGCATGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCA--GCAGG |||||||||| ||| ||||| |||| | | |||||||||| ||||||||| |||| |||| |||| |||| || || | Sbjct 509711 TGGGCGAAGC TGCTGATCGA CTGGGTCTTG TTGCCGCGCA CGATCTGCGC GCCTGCGCGG ACCAACCCGT TCAACGCCAG Query 241 GCGGCGACCT CGCGCA-CGG CGCGCAGCTC GCCGCTCTCG
+        AAGGCCGACA GCGGCAGCAC CTGGGTCAGC TCCTCGCCCA | ||||| | |||||| ||| |||||| || |||||||||| || ||| || ||||||||| ||||||||| || ||||||| Sbjct 509791 -C-GCGACTT CGCGCAGCGG -GCGCAGTTC GCCGCTCTCG AACACCGCCA TCGGCAGCAC CTGGGTCAGT TCTTCGCCCA Query 321 TGTGGCGGCG |||||||||| Sbjct 509871 TGTGGCGGCG HSP 2/2 Alignment length: 39 Identity: 97.39999999999999% E-value: 1.59058e-9 Bitscore: 69.8713 Query 73 CAGCTGCTCC GGGTTCATTT CGCCCAGGCC CTTGAAGCG |||||||| | |||||||||| |||||||||| ||||||||| Sbjct 2523424 CAGCTGCTGC GGGTTCATTT CGCCCAGGCC CTTGAAGCG'
+      rank: 17
       taxonomy:
       - - Domain
         - Bacteria
@@ -4932,9 +5043,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas translucens
-      rank: 17
     - accession: CP061714
-      alignment: 'HSP 3/3 Alignment length: 81 Identity: 85.2% E-value: 2.48311e-8 Bitscore: 65.9068 Query 31 CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC ||||| |||| || ||||||| |||||| ||| |||| || | ||| || ||||||||| |||||||||| |||||||||| Sbjct 871751 CTGCACCAGG CGCCGGGTGT CCGGGTGCAC GGTGGATTCG CGCAGTTGTG ACGGGTTCAT TTCGCCCAGG CCCTTGAAGC Query 111 G | Sbjct 871831 G'
+      alignment: 'HSP 1/3 Alignment length: 301 Identity: 89% E-value: 6.88196e-89 Bitscore: 333.512 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||| ||||| ||||||||| |||||||| | ||||||| || |||||| ||| |||||||||| Sbjct 6532 GTCGGCGGCG ACCGCGTCCT CGATGCGCAC CTGCAGCAGC CGGCGGGTCT CCGGGTTGAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC |||||||||| ||||| ||| |||||||||| |||||| ||| |||||||||| |||||||| | | |||||||| |||||| ||| Sbjct 6612 CCGGGTTCAT CTCGCCGAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCGT CGAGCAGCCA GGCCTGCGCC Query 161 TGGGCGAAGC TGCG-GATCG GCTGGCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG ||||| |||| | || | || |||| |||| |||||| || | |||||||| |||||||||| |||||||||| | ||||| | Sbjct 6692 TGGGCAAAGC T-CGACACCG CCTGGGTGCG GTTGCCACGG ACGATCTGCG CGCCTTCGCG CACCAGGCCG TTGAGCAGCG Query 241 CGGCGACCTC GCGCACGGCG CGCAGCTCGC CGCTCTCGAA GGCCGACAGC
+        GGCAGCACCT G | ||| | || ||||| |||| |||||||||| ||| |||||| |||||| | | |||||||||| | Sbjct 6772 CCGCGGCGTC GCGCAGGGCG CGCAGCTCGC CGCCCTCGAA GGCCGAGAAC GGCAGCACCT G HSP 2/3 Alignment length: 97 Identity: 86.6% E-value: 6.77749e-15 Bitscore: 87.7116 Query 604 CGGC-GGCTC GCCGGCGGCC GGGACCAGGG AGGCACCTTC CACTGCGCTA TTGGCCAGGT AGGCGTTGAG CGCCGCATCG |||| ||||| ||||| ||| || ||||| | |||| ||||| ||| ||| | ||| |||| |||||| ||| |||||||||| Sbjct 5933 CGGCGGGCTC GCCGGTGGCG GGCACCAGCG AGGCGCCTTC CACGGCGTTG CCGGCGAGGT AGGCGTCGAG CGCCGCATCG Query 684 TCCTTCAGGT ACAGCTC |||||||||| ||||||| Sbjct 6013 TCCTTCAGGT ACAGCTC HSP 3/3 Alignment length: 81 Identity: 85.2% E-value: 2.48311e-8 Bitscore: 65.9068 Query 31 CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC ||||| |||| || ||||||| |||||| ||| |||| || | ||| || ||||||||| |||||||||| |||||||||| Sbjct 871751 CTGCACCAGG CGCCGGGTGT CCGGGTGCAC GGTGGATTCG CGCAGTTGTG ACGGGTTCAT TTCGCCCAGG CCCTTGAAGC Query 111 G | Sbjct 871831 G'
+      rank: 57
       taxonomy:
       - - Domain
         - Bacteria
@@ -4952,9 +5064,10 @@ components:
         - Luteimonas
       - - Species
         - Luteimonas sp. MC1825
-      rank: 57
     - accession: CP076250
-      alignment: 'HSP 2/2 Alignment length: 36 Identity: 97.2% E-value: 9.81107e-8 Bitscore: 63.9245 Query 76 CTGCTCCGGG TTCATTTCGC CCAGGCCCTT GAAGCG ||||| |||| |||||||||| |||||||||| |||||| Sbjct 2319836 CTGCTGCGGG TTCATTTCGC CCAGGCCCTT GAAGCG'
+      alignment: 'HSP 1/2 Alignment length: 330 Identity: 86.7% E-value: 9.59318e-79 Bitscore: 299.814 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||| ||||| |||||||||| ||||| |||| |||||||||| |||||| ||| || ||||||| Sbjct 6696 GTCGGCAGCC ACCGCGTCCT CGATGCGCAC CTGCAGCAGG CGGCGCGTGT CCGGGTTCAC CGTGGTTTCC CAGAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||||| ||| ||||||||| || ||||| | | | |||||| ||| || ||| Sbjct 6776 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG CCGGCCCTTC TTCGCCTCGT CGAACAGCCA GGCATGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCA--GCAGG |||||||||| || ||||| |||| | | |||||||||| ||||||||| |||| |||| ||||| |||| || || | Sbjct 6856 TGGGCGAAGC TGTTGATCGA CTGGGTCTTG TTGCCGCGCA CGATCTGCGC GCCTGCGCGG ACCAGCCCGT TCAACGCCAG Query 241 GCGGCGACCT CGCGCA-CGG CGCGCAGCTC GCCGCTCTCG AAGGCCGACA
+        GCGGCAGCAC CTGGGTCAGC TCCTCGCCCA | |||| | |||||| ||| |||||| || |||||||||| || ||| || ||||||||| ||||||||| || ||||||| Sbjct 6936 -C-GCGATTT CGCGCAGCGG -GCGCAGTTC GCCGCTCTCG AACACCGCCA TCGGCAGCAC CTGGGTCAGT TCTTCGCCCA Query 321 TGTGGCGGCG |||||||||| Sbjct 7016 TGTGGCGGCG HSP 2/2 Alignment length: 36 Identity: 97.2% E-value: 9.81107e-8 Bitscore: 63.9245 Query 76 CTGCTCCGGG TTCATTTCGC CCAGGCCCTT GAAGCG ||||| |||| |||||||||| |||||||||| |||||| Sbjct 2319836 CTGCTGCGGG TTCATTTCGC CCAGGCCCTT GAAGCG'
+      rank: 60
       taxonomy:
       - - Domain
         - Bacteria
@@ -4972,11 +5085,11 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas graminis
-      rank: 60
     - accession: CP170548
       alignment: 'HSP 1/1 Alignment length: 699 Identity: 87.6% E-value: 0 Bitscore: 692.302 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||||||||| |||||||| | ||||| |||| |||||||||| |||||| ||| |||||||||| Sbjct 93260 GTCGGCGGCC ACCGCGTCCT CGATCCGCAC CTGCAGCATG CGGCGCGTGT CCGGGTTCAC CGTGGTATCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||| |||| |||||||||| |||| ||||| Sbjct 93340 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCTTCCT CCAGCAGCCA GGCC-GGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC |||||||||| || || |||||||||| |||||||| |||||||||| |||||||||| |||||||||| |||| |||| Sbjct 93420 TGGGCGAAGC TGGAGACTTC CTGGCTGCGG GTGCCGCGCT GGATCTGCGC GCCTTCGCGC ACCAGGCCGT ACAGCTGGGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG GCCGACAGCG
         GCAGCACCTG GGTCAGCTCC TCGCCCATGT |||||| ||| ||||| |||| |||| || || | ||||||| | |||| || |||||||||| ||||||||| |||||||||| Sbjct 93500 GGCGACATCG CGCACCGCGC GCAGTTCACC GGTCTCGAAC GAGGACAACG GCAGCACCTG GGTCAGCTCT TCGCCCATGT Query 321 GGCGGCGATG GGAGAGCAGG GCGGCCGGGC GCTGCTCGGT GGCCGGCTGC AGCTCCAGCG CGTAGCGCGG ACTGCCGATG |||||||||| ||||||||| || ||||| | |||| ||| | |||||||||| |||||||| | ||| || || ||| |||||| Sbjct 93580 GGCGGCGATG CGAGAGCAGG GCCGCCGGAC GCTGGTCGTT GGCCGGCTGC AGCTCCAGAG TGTAACGAGG ACTACCGATG Query 401 CTGCCGCTGT TGAGCGTCGC TTCCAGCTTG GCCAGCTCGG CTGCTCGTCG GTCTTCGCCG GACAGGCCAA CCAAGGCATC |||| ||||| |||| | ||| |||||||||| |||| ||| |||| | | | | ||| || | |||||| | | | ||||| Sbjct 93660 CTGCTGCTGT TGAGGGCCGC TTCCAGCTTG CCCAGTTCG- CTGCGCAG-G G-CATCGTCG GCCAGGCCGA CTAGCGCATC Query 481 GACCGGGGCG GCATCGATCA GCGCCTCCAG CAGCGCCGGA TCGAAGCGGT GGGCATTGCG GCCGATCGAT TCGCGCGCAT |||||| ||| || ||||||| ||||||| || ||||| | |||||||| | |||| ||||| |||||||| |||||||| | Sbjct 93740 GACCGGCGCG GCGTCGATCA
         GCGCCTCAAG CAGCGTGGTG TCGAAGCGAT GGGCGTTGCG GCCGATCGCC TCGCGCGCGT Query 561 TGGCGTACAG GATCAGCAGC TTTTCCAGGA CCTCGCCGGC AATCGGCGGC TCGCCGGCGG CCGGGACCAG GGAGGCACCT |||| || || |||||||||| ||||||| | | ||||||| |||| |||| ||||||| || |||| | || ||||| ||| Sbjct 93820 TGGCATAGAG GATCAGCAGC CTTTCCAGCA CTTCGCCGGA GATCGACGGC TCGCCGGTGG CCGGAATCAA CGAGGCGCCT Query 641 TCCACTGCGC TATTGGCCAG GTAGGCGTTG AGCGCCGCAT CGTCCTTCAG GTACAGCTC || || |||| | |||||||| ||| |||||| |||||||| | |||||||||| ||||||||| Sbjct 93900 TCGACGGCGC TGTTGGCCAG GTACGCGTTG AGCGCCGCGT CGTCCTTCAG GTACAGCTC'
+      rank: 61
       taxonomy:
       - - Domain
         - Bacteria
@@ -4994,10 +5107,10 @@ components:
         - Pseudoxanthomonas
       - - Species
         - Pseudoxanthomonas sp. UC29_72
-      rank: 61
     - accession: LC919038
       alignment: 'HSP 1/1 Alignment length: 326 Identity: 87.4% E-value: 4.08768e-84 Bitscore: 317.654 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||| ||||| ||||| |||| ||||| |||| |||||||||| |||||| ||| |||||||||| Sbjct 862 GTCGGCGGCG ACCGCGTCCT CGATGCGCAC CTGCAACAGG CGGCGCGTGT CCGGGTTCAC CGTGGTCTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| | | |||||| ||| || ||| Sbjct 942 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCCT CGAACAGCCA GGCATGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGG-G |||||||||| ||| ||| | |||| | | |||||||||| ||||||||| ||| |||||| ||||| |||| ||||| | Sbjct 1022 TGGGCGAAGC TGCTGATGGC CTGGGTCTTG TTGCCGCGCA CGATCTGCGC GCCCTCGCGC ACCAGCCCGT GCAGCGCCAG Query 241 CGGCGACCTC GCGCACGGCG CGCAGCTCGC CGCTCTCGAA GGCCGACAGC
         GGCAGC-ACC TGGGTCAGCT CCTCGCCCAT | |||||||| ||||| ||| ||||| |||| |||||||||| || | || | |||| | | | | ||| |||| | |||||||| Sbjct 1102 C-GCGACCTC GCGCAAGGCC CGCAGTTCGC CGCTCTCGAA CGCGGCCATC GGCACCCAAC T-GGTGAGCT CTTCGCCCAT Query 321 GTGGCG |||||| Sbjct 1182 GTGGCG'
+      rank: 67
       taxonomy:
       - - Domain
         - Bacteria
@@ -5015,10 +5128,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas sp.
-      rank: 67
     - accession: CP060820
       alignment: 'HSP 1/1 Alignment length: 303 Identity: 87.1% E-value: 2.338e-76 Bitscore: 291.885 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||||||||| |||||||||| || || |||| ||||||| || |||||||||| |||||||||| Sbjct 1545177 GTCGGCGGCG ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGCCGCGTGT CCGGGTTGAC CGTGGTGTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| ||||||||| ||||| || | ||| |||||| |||||| || Sbjct 1545257 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG CCGGCCCTTC TTGGCTTCTT CCATCAGCCA GGCCTGTGCG Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC | |||||||| | | | ||| ||| |||| |||||||||| |||||| ||| ||| ||||| |||| ||||| |||||| || Sbjct 1545337 TCGGCGAAGC GGTGCACCGG CTGTTCGCGG TTGCCGCGCA GGATCTTCGC GCCGTCGCGG ACCAAGCCGT GCAGCAACGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG
         GCCGACAGCG GCAGCACCTG GGT || | ||| ||||| |||| |||| ||||| || ||||| || | || || |||||||||| ||| Sbjct 1545417 CGCCGCTTCG CGCACCGCGC GCAGTTCGCC GCCTTCGAAC GCGGCCATCG GCAGCACCTG GGT'
+      rank: 74
       taxonomy:
       - - Domain
         - Bacteria
@@ -5036,10 +5149,10 @@ components:
         - Agrilutibacter
       - - Species
         - Agrilutibacter terrestris
-      rank: 74
     - accession: CP022263
       alignment: 'HSP 1/1 Alignment length: 335 Identity: 86.6% E-value: 9.59318e-79 Bitscore: 299.814 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||| ||||| ||||| |||| || || |||| | ||||| || |||||| ||| |||||||||| Sbjct 7323 GTCGGCGGCC ACCGCGTCCT CGATGCGCAC CTGCAACAGG CGACGCGTGT CGGGGTTGAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||| ||||| ||||||||| ||||| || | |||||| ||| ||| || ||| Sbjct 7403 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGCACCTG ACGGCCCTTC TTGGCTTCGT CCAGCAACCA GGCGTGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC || ||||||| || |||||| ||||| | |||||||||| ||||||||| ||||||||| |||||| ||| |||| || | Sbjct 7483 TGCGCGAAGC TGGTGATCGG GTGGCTCTTG TTGCCGCGCA CGATCTGCGC ACCTTCGCGC ACCAGGTCGT GCAG--GGCC Query 241 GGCGAC-C-T CGCGCA-CGG CGCGCAGCTC GCCGCTCTCG AAGGCCGACA
         GCGGCAGCAC CTGGGTCAGC TCCTCGCCCA ||||| | | |||||| ||| |||||| || |||||| ||| ||||| || ||||||||| |||||| | | || ||||||| Sbjct 7563 AGCGACACCT CGCGCAGCGG -GCGCAGTTC GCCGCTTTCG AAGGCACCCA TCGGCAGCAC CTGGGTGAAC TCTTCGCCCA Query 321 TGTGGCGGCG -ATGG |||||||||| |||| Sbjct 7643 TGTGGCGGCG GATGG'
+      rank: 234
       taxonomy:
       - - Domain
         - Bacteria
@@ -5057,10 +5170,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas citri
-      rank: 234
     - accession: AY055110
       alignment: 'HSP 1/1 Alignment length: 306 Identity: 86.6% E-value: 1.38871e-71 Bitscore: 276.027 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| ||||| |||| |||||||||| ||||| |||| || ||||||| | ||||| || ||||| ||| |||||||||| Sbjct 94291 GTCGGCGGCC ACCGCATCCT CGATCCGCAC CTGCAACAGG CGACGGGTGT CGGGGTTGAC GGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| ||| || ||| Sbjct 94371 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCGT CCAGCAGCCA GGCGTGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC || ||||||| || |||||| ||||| | |||||||||| ||||||||| ||| || ||| ||||| | | |||| || | Sbjct 94451 TGCGCGAAGC TGGTGATCGG GTGGCTCTTG TTGCCGCGCA CGATCTGCGC GCCCTCACGC ACCAGATCAT GCAG--GGCC Query 241 GGCGA--CCT CGCGCA-CGG CGCGCAGCTC GCCGCTCTCG
         AAGGCCGACA GCGGCAGCAC CTGGGT |||| ||| | |||| ||| |||||||| |||||| ||| || ||| || ||||||||| |||||| Sbjct 94531 AGCGATACCT CACGCAGCGG A-CGCAGCTC GCCGCTTTCG AACGCCCCCA TCGGCAGCAC CTGGGT'
+      rank: 239
       taxonomy:
       - - Domain
         - Bacteria
@@ -5078,11 +5191,11 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas oryzae
-      rank: 239
     - accession: CP083376
       alignment: 'HSP 1/1 Alignment length: 699 Identity: 86.4% E-value: 8.43996e-178 Bitscore: 628.869 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||||||||| |||||||| | ||||| |||| |||||||||| |||||| ||| |||||||||| Sbjct 4391697 GTCGGCGGCC ACCGCGTCCT CGATCCGCAC CTGCAGCATG CGGCGCGTGT CCGGGTTCAC CGTGGTATCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| ||| |||||| |||||||||| |||||||||| ||||||||| Sbjct 4391777 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGACCCTTC TTGGCCTCCT CCAGCAGCCA AGCCTGGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC |||||||||| || || ||| ||||| |||||| |||||||||| |||||||||| ||||| |||| ||||| |||| Sbjct 4391857 TGGGCGAAGC TGGAGACTTC CTGACTGCGA GCCCCGCGCT GGATCTGCGC GCCTTCGCGC ACCAGACCGT GCAGCTGGGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG
-        GCCGACAGCG GCAGCACCTG GGTCAGCTCC TCGCCCATGT ||||| ||| |||||||||| |||| || || | ||||||| | |||||||| |||||||||| ||| || || |||||||||| Sbjct 4391937 TGCGACATCG CGCACGGCGC GCAGTTCACC GGTCTCGAAC GACGACAGCG GCAGCACCTG GGTTAGTTCT TCGCCCATGT Query 321 GGCGGCGATG GGAGAGCAGG GCGGCCGGGC GCTGCTCGGT GGCCGGCTGC AGCTCCAGCG CGTAGCGCGG ACTGCCGATG |||| ||||| ||||||||| ||||| || | |||| ||| | ||| |||||| || ||||| | ||| || || ||| |||| | Sbjct 4392017 GGCGACGATG CGAGAGCAGG GCGGCAGGAC GCTGGTCGTT GGCAGGCTGC AGTTCCAGAG TGTAACGAGG ACTACCGACG Query 401 CTGCCGCTGT TGAGCGTCGC TTCCAGCTTG GCCAGCTCGG CTGCTCGTCG GTCTTCGCCG GACAGGCCAA CCAAGGCATC |||||||||| |||| | ||| ||||||||| ||||| ||| | || | | | | ||| || || ||||| | ||||||| || Sbjct 4392097 CTGCCGCTGT TGAGGGACGC CTCCAGCTTG GCCAGTTCGC C-GCGCAG-G G-CATCGTCG GAGAGGCCGA CCAAGGCGTC Query 481 GACCGGGGCG GCATCGATCA GCGCCTCCAG CAGCGCCGGA TCGAAGCGGT GGGCATTGCG GCCGATCGAT TCGCGCGCAT |||||| ||| || ||||||| |||| ||||| ||||| | ||||| || | |||| ||||| ||||||| || ||||| | Sbjct 4392177 GACCGGCGCG
-        GCGTCGATCA GCGCTTCCAG CAGCGTGGTG TCGAAACGAT GGGCGTTGCG GCCGATCACC TCACGCGCGT Query 561 TGGCGTACAG GATCAGCAGC TTTTCCAGGA CCTCGCCGGC AATCGGCGGC TCGCCGGCGG CCGGGACCAG GGAGGCACCT |||| || || |||||||||| ||||||| | | ||||||| ||||||||| ||||||| | |||||| || ||||| ||| Sbjct 4392257 TGGCATAAAG GATCAGCAGC CTTTCCAGCA CTTCGCCGGA GATCGGCGGC TCGCCGGTTG CCGGGATGAG CGAGGCGCCT Query 641 TCCACTGCGC TATTGGCCAG GTAGGCGTTG AGCGCCGCAT CGTCCTTCAG GTACAGCTC || || |||| | |||||||| ||||||||| |||||||| | |||||||||| ||||||||| Sbjct 4392337 TCGACCGCGC TGTTGGCCAG ATAGGCGTTG AGCGCCGCGT CGTCCTTCAG GTACAGCTC'
+        GCCGACAGCG GCAGCACCTG GGTCAGCTCC TCGCCCATGT ||||| ||| |||||||||| |||| || || | ||||||| | |||||||| |||||||||| ||| || || |||||||||| Sbjct 4391937 TGCGACATCG CGCACGGCGC GCAGTTCACC GGTCTCGAAC GACGACAGCG GCAGCACCTG GGTTAGTTCT TCGCCCATGT Query 321 GGCGGCGATG GGAGAGCAGG GCGGCCGGGC GCTGCTCGGT GGCCGGCTGC AGCTCCAGCG CGTAGCGCGG ACTGCCGATG |||| ||||| ||||||||| ||||| || | |||| ||| | ||| |||||| || ||||| | ||| || || ||| |||| | Sbjct 4392017 GGCGACGATG CGAGAGCAGG GCGGCAGGAC GCTGGTCGTT GGCAGGCTGC AGTTCCAGAG TGTAACGAGG ACTACCGACG Query 401 CTGCCGCTGT TGAGCGTCGC TTCCAGCTTG GCCAGCTCGG CTGCTCGTCG GTCTTCGCCG GACAGGCCAA CCAAGGCATC |||||||||| |||| | ||| ||||||||| ||||| ||| | || | | | | ||| || || ||||| | ||||||| || Sbjct 4392097 CTGCCGCTGT TGAGGGACGC CTCCAGCTTG GCCAGTTCGC C-GCGCAG-G G-CATCGTCG GAGAGGCCGA CCAAGGCGTC Query 481 GACCGGGGCG GCATCGATCA GCGCCTCCAG CAGCGCCGGA TCGAAGCGGT GGGCATTGCG GCCGATCGAT TCGCGCGCAT |||||| ||| || ||||||| |||| ||||| ||||| | ||||| || | |||| ||||| ||||||| || ||||| | Sbjct 4392177
+        GACCGGCGCG GCGTCGATCA GCGCTTCCAG CAGCGTGGTG TCGAAACGAT GGGCGTTGCG GCCGATCACC TCACGCGCGT Query 561 TGGCGTACAG GATCAGCAGC TTTTCCAGGA CCTCGCCGGC AATCGGCGGC TCGCCGGCGG CCGGGACCAG GGAGGCACCT |||| || || |||||||||| ||||||| | | ||||||| ||||||||| ||||||| | |||||| || ||||| ||| Sbjct 4392257 TGGCATAAAG GATCAGCAGC CTTTCCAGCA CTTCGCCGGA GATCGGCGGC TCGCCGGTTG CCGGGATGAG CGAGGCGCCT Query 641 TCCACTGCGC TATTGGCCAG GTAGGCGTTG AGCGCCGCAT CGTCCTTCAG GTACAGCTC || || |||| | |||||||| ||||||||| |||||||| | |||||||||| ||||||||| Sbjct 4392337 TCGACCGCGC TGTTGGCCAG ATAGGCGTTG AGCGCCGCGT CGTCCTTCAG GTACAGCTC'
+      rank: 245
       taxonomy:
       - - Domain
         - Bacteria
@@ -5100,10 +5213,10 @@ components:
         - Pseudoxanthomonas
       - - Species
         - Pseudoxanthomonas sp. X-1
-      rank: 245
     - accession: KY432568
       alignment: 'HSP 1/1 Alignment length: 371 Identity: 85.7% E-value: 2.52138e-82 Bitscore: 311.707 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||| ||||| |||||||||| ||||| || | | || ||||| |||||| ||| |||||||||| Sbjct 2370 GTCGGCGGCA ACCGCGTCCT CGATGCGCAC CTGCAGCAGG CGGCGCGTAT CGGGATTCAC CGTGGTCTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| | | |||||| ||| | |||| Sbjct 2450 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCCT CGAACAGCCA GGCGTAGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGG-G |||||||||| || ||||| |||| | | |||||||||| ||||||||| ||| |||||| ||||| |||| |||| | Sbjct 2530 TGGGCGAAGC TGGTGATCGC CTGGGTCTTG TTGCCGCGCA CGATCTGCGC GCCCTCGCGC ACCAGCCCGT TCAGCGCCAG Query 241 CGGCGACCTC GCGCA-CGGC GCGCAGCTCG CCGCTCTCGA AGGCCGACAG
         CGGCAGCACC TGGGTCAGCT CCTCGCCCAT | |||||||| ||||| |||| ||||||||| |||||||||| | ||| || ||||| ||| | ||| | |||||||||| Sbjct 2610 C-GCGACCTC GCGCAGCGGC -CGCAGCTCG CCGCTCTCGA ACACCGCCAT CGGCAACACG TAGGTGGTTT CCTCGCCCAT Query 321 GTGGCGGCGA TGGGAGAGCA GGGCGGCCGG GCGCTGCTCG GTGGCCGGCT G ||| ||||| | | |||| ||| |||||| ||||||| || ||||||||| | Sbjct 2690 GTGCCGGCGC TCGACCAGCA GGGTGGCCGG GCGCTGCGCG TTGGCCGGCT G'
+      rank: 437
       taxonomy:
       - - Domain
         - Bacteria
@@ -5121,10 +5234,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas sacchari
-      rank: 437
     - accession: CP071517
       alignment: 'HSP 1/1 Alignment length: 322 Identity: 85.7% E-value: 2.16796e-70 Bitscore: 272.062 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||||||||| |||||||||| || ||||| | ||||||| || |||||| ||| |||||||||| Sbjct 3030959 GTCGGCCGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGACGGGTCT CCGGGTTGAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | || ||||| ||| |||||| |||||||||| |||||| ||| |||||||||| |||||||||| | |||| ||| ||||||| || Sbjct 3031039 CGGGATTCAT TTCACCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCCT CGAGCAACCA GGCCTGGACC Query 161 TGGGCGAAGC TGCGGATCGG CTG-GCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG || |||||| || |||||| || || ||| |||||||| | |||||||| |||||||||| | ||| || | |||| | | Sbjct 3031119 TGAGCGAAGG TGGTGATCGG TTGCGC-GCG ACTGCCGCGC ACGATCTGCG CGCCTTCGCG GATCAGACCA TACAGCTGCG Query 241 CGGCGACCTC GCGCACGGCG CGCAGCTCGC CGCTCTCGAA
         GGCCGACAGC GGCAGCACCT GGGTCAGCTC CTCGCCCATG || | || |||||||| || ||||||| ||| ||||| || | || | |||| ||||| |||||| || |||||||||| Sbjct 3031199 TTGCTGCTTC ACGCACGGCA CGAAGCTCGC CGCCTTCGAA TGCGGCCAAC GGCAACACCT GGGTCATTTC CTCGCCCATG Query 321 TG || Sbjct 3031279 TG'
+      rank: 449
       taxonomy:
       - - Domain
         - Bacteria
@@ -5142,10 +5255,10 @@ components:
         - Lysobacter
       - - Species
         - Lysobacter arenosi
-      rank: 449
     - accession: CP134270
       alignment: 'HSP 1/1 Alignment length: 392 Identity: 85.5% E-value: 2.6184e-85 Bitscore: 321.619 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| || ||||||| |||| ||||| ||||||||| ||||| || | | || || || |||||||||| |||||||||| Sbjct 7848 GTCGGCCGCC ACGGCGTCCT CGATGCGCAC CTGCAGCAGA CGGCGCGTTT CGGGATTGAC CGTGGTGTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| | |||||||||| ||||| |||| | |||| ||| |||||| ||| Sbjct 7928 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCGC GCGGCCCTTC TTGGCTTCCT CGAGCAACCA GGCCTGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTG-GCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG |||||||||| || |||||| ||| || ||| |||||||| | |||||||| |||||||||| |||||||||| ||||||| | Sbjct 8008 TGGGCGAAGC TGTTGATCGG CTGCGC-GCG ATTGCCGCGG ATGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCATCG Query 241 CGGCGACCTC GCGCACGGCG CGCAGCTCGC CGCTCTCGAA GGCCGACAGC
         GGCAGCACCT GGGTCAGCTC CTCGCCCATG |||| |||| ||||| | ||||| |||| ||| ||||| ||||||| | |||||||||| || |||| | || ||||||| Sbjct 8088 AGGCGGCCTC GCGCAGCGAA CGCAGTTCGC CGCCTTCGAA CGCCGACAAC GGCAGCACCT GGATCAGTTG CTGGCCCATG Query 321 TGGCGGCGAT GGGAG-AGCA GGGCGGCCGG GCGCTGCTCG GTGGCCGGCT GCAGCTCCAG CGCGTAGCGC GG ||| ||| | || |||| | || || | |||| |||| ||||||| | |||||| ||| |||||||||| || Sbjct 8168 TGGGTGCG-G GTGACCAGCA GCGCCGCTTG GCGCGTCTCG TTGGCCGGAT GCAGCTGCAG CGCGTAGCGC GG'
+      rank: 450
       taxonomy:
       - - Domain
         - Bacteria
@@ -5163,10 +5276,10 @@ components:
         - Lysobacter
       - - Species
         - Lysobacter capsici
-      rank: 450
     - accession: EU498974
-      alignment: 'HSP 1/1 Alignment length: 329 Identity: 85.39999999999999% E-value: 3.38449e-69 Bitscore: 268.098 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||||||| | ||||| |||| || ||||||| | ||||| || |||||| ||| |||||||| | Sbjct 862 GTCGGCGGCC ACCGCGTCCT CGATCCGCCC CTGCAACAGG CGACGGGTGT CGGGGTTGAC CGTGGTTTCC CACAGCTGTT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||| | |||||| ||| ||| || ||| Sbjct 942 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGCACCTG GCGGCCCTTC TTGGCCTCAT CCAGCAACCA GGCGTGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC || |||||| || |||||| ||||| | |||||||||| ||||||||| |||||| ||| |||||| ||| |||| || | Sbjct 1022 TGCGCGAAGT TGGTGATCGG GTGGCTCTTG TTGCCGCGCA CGATCTGCGC GCCTTCACGC ACCAGGTCGT GCAG--GGCC Query 241 GGCGAC-C-T CGCGCACGGC GCGCAGCTCG CCGCTCTCGA
-        AGGCCGACAG CGGCAGCACC TGGGTCAGCT CCTCGCCCAT ||||| | | | |||| | ||||| ||| ||||| |||| | || || |||||||||| ||||| | || | |||||||| Sbjct 1102 AGCGACACCT CACGCAGTGG ACGCAGTTCG CCGCTTTCGA ATGCACCCAT CGGCAGCACC TGGGTGAACT CTTCGCCCAT Query 321 GTGGCGGCG |||||||| Sbjct 1182 ATGGCGGCG'
+      alignment: 'HSP 1/1 Alignment length: 329 Identity: 85.39999999999999% E-value: 3.38449e-69 Bitscore: 268.098 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||||||| | ||||| |||| || ||||||| | ||||| || |||||| ||| |||||||| | Sbjct 862 GTCGGCGGCC ACCGCGTCCT CGATCCGCCC CTGCAACAGG CGACGGGTGT CGGGGTTGAC CGTGGTTTCC CACAGCTGTT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||| | |||||| ||| ||| || ||| Sbjct 942 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGCACCTG GCGGCCCTTC TTGGCCTCAT CCAGCAACCA GGCGTGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC || |||||| || |||||| ||||| | |||||||||| ||||||||| |||||| ||| |||||| ||| |||| || | Sbjct 1022 TGCGCGAAGT TGGTGATCGG GTGGCTCTTG TTGCCGCGCA CGATCTGCGC GCCTTCACGC ACCAGGTCGT GCAG--GGCC Query 241 GGCGAC-C-T CGCGCACGGC GCGCAGCTCG
+        CCGCTCTCGA AGGCCGACAG CGGCAGCACC TGGGTCAGCT CCTCGCCCAT ||||| | | | |||| | ||||| ||| ||||| |||| | || || |||||||||| ||||| | || | |||||||| Sbjct 1102 AGCGACACCT CACGCAGTGG ACGCAGTTCG CCGCTTTCGA ATGCACCCAT CGGCAGCACC TGGGTGAACT CTTCGCCCAT Query 321 GTGGCGGCG |||||||| Sbjct 1182 ATGGCGGCG'
+      rank: 492
       taxonomy:
       - - Domain
         - Bacteria
@@ -5184,10 +5297,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas vasicola
-      rank: 492
     - accession: CP019797
       alignment: 'HSP 1/1 Alignment length: 365 Identity: 85.2% E-value: 1.44214e-74 Bitscore: 285.938 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| ||||| |||| |||||||||| |||||||||| |||||||| | | |||||||| ||||||||| |||| ||| | Sbjct 6914 GTCGGCGGCC ACCGCATCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTAT CGGGGTTCAC GGTGGTGTCC CACAACTGTT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||| |||| ||| |||||| |||||||||| Sbjct 6994 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCTTCCT CCATCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCGGA--TC GGCTGGCTGC GGTTGCCGCG CAGGATCTGC GCGCCTTCGC GCACCAGGCC GTGCAGCAGG |||||||||| | || || || | | || ||||||| || ||| | |||||||||| | | |||||| |||||||| Sbjct 7074 TGGGCGAAGC CGGTGACCTC GG-TCGA-GC GGTTGCCACG GTTGATGGTC GCGCCTTCGC GGATCAGGCC ATGCAGCAGC Query 241 -GCGGCGACC TCGCGCA-CG GCGCGCAGCT CGCCGCTCTC GAAGGCCGAC
         AGCGGCAGCA CCTGGGTCAG CTCCTCGCCC ||| | || | | ||| || | |||||| | ||||| || |||||||| | |||||||||| ||||| | | |||||||||| Sbjct 7154 TGCGAGG-CC TGGTGCAGCG G-GCGCAGGT CGCCGGATTC GAAGGCCGCC AGCGGCAGCA CCTGGATGTG CTCCTCGCCC Query 321 ATGTGGCGGC GATGGGAG-A GCAGGGCGGC CGGGCGCTGC TCGGT |||||||||| | | || | ||| ||||| ||||||||| ||||| Sbjct 7234 ATGTGGCGGC G-GGTGACCA GCACCGCGGC CGGGCGCTGT TCGGT'
+      rank: 497
       taxonomy:
       - - Domain
         - Bacteria
@@ -5205,9 +5318,11 @@ components:
         - Stenotrophomonas
       - - Species
         - Stenotrophomonas acidaminiphila
-      rank: 497
     - accession: CP003093
-      alignment: 'HSP 2/2 Alignment length: 29 Identity: 100% E-value: 0.00000605171 Bitscore: 57.9777 Query 83 GGGTTCATTT CGCCCAGGCC CTTGAAGCG |||||||||| |||||||||| ||||||||| Sbjct 2119371 GGGTTCATTT CGCCCAGGCC CTTGAAGCG'
+      alignment: 'HSP 1/2 Alignment length: 704 Identity: 83.8% E-value: 1.89281e-132 Bitscore: 478.217 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| ||||||| || ||| |||| | || ||||| | | || || || |||||| ||| |||||||||| Sbjct 6397 GTCGGCGGCC ACCGCGTCCT CGATCCGGAC CTGGAGCATG CGCCGGGTAT CGGGATTGAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 6477 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCTT CCAGCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC |||||||||| || |||| |||||||||| ||| ||| ||||| | || ||| ||||| |||||||||| ||||| | || Sbjct 6557 TGGGCGAAGC TGGTGATCTC CTGGCTGCGG GCGCCACGCT GGATCCGGGC GCCGTCGCGG ACCAGGCCGT GCAGCTGCGC Query 241 GGCGACCTCG CGCA-CGGCG CGCAGCTCGC CGCTCTCGAA
+        GGCCGACAGC GGCAGCACCT GGGTCAGCTC CTCGCCCATG ||| | || |||| ||| | ||||| |||| || | ||||| |||||||||| | |||||||| ||||||| || |||||||||| Sbjct 6637 GGCCGCTTCA CGCAGCGG-G CGCAGTTCGC CGGTTTCGAA GGCCGACAGC GACAGCACCT GGGTCAGTTC CTCGCCCATG Query 321 TGGCGGCGAT GGGAGAGCAG GGCGGCCGGG CGC-TGCTCG GTGGCCGGCT GCAGCTCCAG CGCGTAGCGC GGACTGCCGA ||| |||| || ||||| ||||||||| || || ||| ||||| | || |||| ||||| | |||||| || ||||||| Sbjct 6717 TGGTGGCGGG TGGCCAGCAG CGCGGCCGGG CGTGTG-TCG GTGGCAGTCT GCAGTTCCAG GGTATAGCGC GGGCTGCCGA Query 401 TGCTGCCGCT GTTGAGCGTC G-CTTCCAGC TTGGCCAGCT CGGCTGCTCG TCGGTCTTCG CCGGA-C-AG GCCAACCAAG ||||| ||| |||||| | | | |||||||| | |||||| | ||| | || | || | || | || || || | Sbjct 6797 TGCTGGGGCT GTTGAGTG-C GCCTTCCAGC GTATCCAGCT C-CTTGCGCA G-GG-C--CG CAGGGTCCAG GCTGGGCAGG Query 481 GCATCGACCG GGGCGGCATC GATCAGCGCC TCCAGCAGCG CCGGATCGAA GCGGTGGGCA TTGCGGCCGA TCGATTCGCG ||||| || |||||||||| ||||| |||| || ||||| | |||||| | | ||| || | ||||| ||| ||| ||||| Sbjct 6877 ACATCGGTCG GGGCGGCATC GATCATCGCC
+        TCGAGCAGGG CCGGATTGTA GCGATGTGTG TTGCGCGCGA TCGTATCGCG Query 561 CGCATTGGCG TACAGGATCA GCAGCTTTTC CAGGACCTCG CCGGCAATCG GCGGCTCGCC GGCGGCCGGG ACCAGGGAGG |||| |||| ||||||||| |||| ||||| |||||||||| |||| ||||| |||||||||| |||||||||| | ||| | || Sbjct 6957 TGCATCGGCG AACAGGATCA GCAGTTTTTC CAGGACCTCG CCGGAAATCG GCGGCTCGCC GGCGGCCGGG ATCAGCGCGG Query 641 CACCTTCCAC TGCGCTATTG GCCAGGTAGG CGTTGAGCGC CGCATCGTCC TTCAGGTACA GCTC || ||||| ||||| ||| |||| |||| |||||||||| ||| |||||| |||||||||| |||| Sbjct 7037 CATTCTCCAC CGCGCTGTTG GCCAAGTAGA CGTTGAGCGC CGCGTCGTCC TTCAGGTACA GCTC HSP 2/2 Alignment length: 29 Identity: 100% E-value: 0.00000605171 Bitscore: 57.9777 Query 83 GGGTTCATTT CGCCCAGGCC CTTGAAGCG |||||||||| |||||||||| ||||||||| Sbjct 2119371 GGGTTCATTT CGCCCAGGCC CTTGAAGCG'
+      rank: 499
       taxonomy:
       - - Domain
         - Bacteria
@@ -5225,10 +5340,10 @@ components:
         - Pseudoxanthomonas
       - - Species
         - Pseudoxanthomonas spadix
-      rank: 499
     - accession: CP002446
       alignment: 'HSP 1/1 Alignment length: 433 Identity: 84.3% E-value: 3.93623e-81 Bitscore: 307.743 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || || ||||||| |||||||||| |||||||| |||||||| | ||||||| || |||||| ||| |||||||||| Sbjct 6543 GTCGGCGGCG ACGGCGTCCT CGATCCGCAC GCGCAGCAGG CGGCGGGTAT CCGGGTTGAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| ||| |||||| |||||||| | ||| |||||| |||||||||| Sbjct 6623 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGACCCTTC TTGGCCTCGT CCATCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCG-GATCG GCTGGCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG | |||||||| | || || || ||||||||| ||||||||| | || ||| | |||||||||| ||||||||| |||||||| Sbjct 6703 TCGGCGAAGC T-CGTGACCG CCTGGCTGCG GTTGCCGCGG ATGACCTGGG CGCCTTCGCG GACCAGGCCG TGCAGCAGCA Query 241 CGGCGACCTC GCGCA-CGGC GCGCAGCTCG CCGCTCTCGA AGGCCGACAG
         CGGCAGCACC TGGGTCAGCT CCTCGCCCAT | || | || | ||| ||| ||||||||| ||||| |||| || || || |||||||||| || | || ||||||||| Sbjct 6783 CCGCCGCGTC GTGCAGCGG- GCGCAGCTCT CCGCTTTCGA AGATCGTCAA CGGCAGCACC TGCTGGACCT GCTCGCCCAT Query 321 GTGGCGGCGA TGGGAGA-GC AGGGCGGCCG GGCGCTGCTC GGTGGCCGGC TGCAGCTCCA GCGC-GTAGC GCGGACTGCC ||||||||| | || || || ||||||| | || | ||| | | |||||| ||||||| | | || | ||| |||| ||||| Sbjct 6863 GTGGCGGCG- GGTCAGGCGC AGCGCGGCCG GACGGTCCTC GATCGCCGGC AGCAGCTCGA G-GCTGAAGC GCGGGCTGCC Query 401 GATGC-TGCC GCTGTTGAG- CGTCGCTTCC AGC || || |||| || |||||| || |||||| ||| Sbjct 6943 GA-GCTTGCC GCGGTTGAGG CGG-GCTTCC AGC'
+      rank: 500
       taxonomy:
       - - Domain
         - Bacteria
@@ -5246,7 +5361,6 @@ components:
         - Pseudoxanthomonas
       - - Species
         - Pseudoxanthomonas suwonensis
-      rank: 500
 - id: tree_modal
   assertions:
   - id: title
@@ -5302,113 +5416,3 @@ components:
     type: exact
     value:
     - Xanthomonas gyrase B
-
-provenance:
-  input_sequence_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
-    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - metadata
-  overview_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
-    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - summary_rows
-    - target_rows
-    - explanations
-  candidate_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
-    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - analysis_settings
-    - explanations
-    - plot
-  candidate_tab_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
-    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  blast_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
-    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - accessions
-    - later_rows
-    - selected_details
-  tree_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
-    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - tree
-  toi_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
-    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  database_coverage:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
-    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - targets
-    - details (per group/taxon)
-    - chart_species
-    - chart_counts
-    chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Xanthomonas gyrase B
-      charts: []
-    - role: toi
-      taxon: Xanthomonas gyrase B
-      charts: []
-  publication_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
-    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - subjects
-    - details (per group/taxon)

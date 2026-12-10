@@ -1,5 +1,117 @@
 sample_id: barcode_83_P59_Potyviridae_cluster_0_RC205
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
+    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
+    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
+    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
+    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
+    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
+    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
+    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
+    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Potyviridae
+      charts: []
+    - role: toi
+      taxon: Potyviridae
+      charts: []
+    - role: candidate
+      taxon: Potyvirus batataplumei
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
+    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -70,21 +182,21 @@ components:
       - '11'
       - 100.0%
       - 85.3%
-      - '-'
+      - 95%
       - NCBI BLAST
   - id: target_rows
     type: target_rows
     value:
     - - taxon: Potyviridae
         cells:
-        - '36944'
+        - '36951'
         - '-'
         - ''
         - NCBI BLAST
         match: '[yes]'
     - - taxon: Potyviridae
         cells:
-        - '36944'
+        - '36951'
         - '-'
         - ''
         - NCBI BLAST
@@ -172,6 +284,19 @@ components:
     value:
     - Potyvirus batataplumei
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Potyviridae
+      state: ''
+    - role: toi
+      taxon: Potyviridae
+      state: ''
+    - role: candidate
+      taxon: Potyvirus batataplumei
+      state: ''
   pmi:
   - assertions:
     - id: title
@@ -186,7 +311,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '36936'
+      - '36951'
     - id: flag_text2
       type: list
       value:
@@ -214,7 +339,7 @@ components:
           - alt: Map of database coverage
             loaded: true
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
         target:
           present: true
@@ -254,7 +379,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '36936'
+      - '36951'
     - id: flag_text2
       type: list
       value:
@@ -282,7 +407,7 @@ components:
           - alt: Map of database coverage
             loaded: true
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
         target:
           present: true
@@ -344,18 +469,32 @@ components:
     - id: details
       type: exact
       value:
-        maps: []
+        maps:
+        - caption: Global occurrence records for Potyvirus batataplumei. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
-        - 'Issues encountered: No GBIF record found for target taxon ''Potyvirus batataplumei''. This target could not be evaluated. Exception: No GBIF record found for ''Potyvirus batataplumei''. Taxonomic records cannot be retrieved. Please check that this species name is correct. Show more'
-        - No database coverage information is available for this taxon. This is likely because the data are insufficient or inappropriate for this analysis, or because an error was encountered during the analysis.
         target:
-          present: false
+          present: true
+          heading: Database coverage of Potyvirus batataplumei
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The taxon is well represented in reference database (>5 entries)'
         related:
-          present: false
+          present: true
+          heading: Database coverage of species in genus Potyvirus
+          coverage_percent:
+          - 95%
+          messages:
+          - 'The reference data supports species in this genus well Reasoning: >90% of related taxa have reference sequence(s)'
         country:
-          present: false
+          present: true
+          heading: Database coverage of species in genus Potyvirus that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
     - id: chart_species
       type: species_membership
       value: {}
@@ -363,20 +502,12 @@ components:
       type: species_counts
       flex: 0.1
       value: {}
+- id: publication_modal
   assertions:
-  - id: targets
+  - id: subjects
     type: exact
     value:
-    - role: pmi
-      taxon: Potyviridae
-      state: ''
-    - role: toi
-      taxon: Potyviridae
-      state: ''
-    - role: candidate
-      taxon: Potyvirus batataplumei
-      state: ''
-- id: publication_modal
+    - Publications supporting taxonomic association - Potyvirus batataplumei
   candidates:
   - name: Potyvirus batataplumei
     assertions:
@@ -620,11 +751,6 @@ components:
         - Flag 4A
         explanations:
         - 'Outcome: Reference sequences are from diverse sources and therefore likely to be reliable. Reasoning: Matching sequence records for this species are from >5 independent sources.'
-  assertions:
-  - id: subjects
-    type: exact
-    value:
-    - Publications supporting taxonomic association - Potyvirus batataplumei
 - id: blast_modal
   assertions:
   - id: title
@@ -5190,13 +5316,14 @@ components:
         ATACATGCCA AGGTATGGTC TACAACGTAA TTTGACTGAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0241 TTGCTGAAGC TTACATAGAG ATGCGAAACC GTACAAAGGC ATACATGCCA AGGTATGGTC TACAACGTAA TTTGACTGAT Query 1362 ATGAGTC ||||||| Sbjct 0321 ATGAGTC'
       rank: 1
     - accession: AJ781776
-      alignment: 'HSP 1/1 Alignment length: 1813 Identity: 98.8% E-value: 0 Bitscore: 3427.82 Query 1 GGAATAATAG CGGACAGCCA TCCACTGTGG TTGATAACAC ACTTATGGTT GTGTTAGCAG TACACTACAC ACTGCTGAAA |||| ||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2 GGAACAATAG TGGGCAGCCA TCCACTGTGG TTGATAACAC ACTTATGGTT GTGTTAGCAG TACACTACAC ACTGCTGAAA Query 81 CTAGGTGTTC AGGAGAGCGA GTTTGATGAA TGCTGCATCT TTTTCGCGAA TGGAGATGAT CTATTACTGG CAATGAGGCC |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 82 CTAGGTGTTC AGGAGAGCGA GTTTGATGAA TGCTGCGTCT TTTTCGCGAA TGGAGATGAT CTATTACTGG CAATGAGGCC Query 161 AGACACAGCT CATTTACTGG ATAAGTTTAG TGAGTGCTTT TCAGAGTTGG GACTCAATTA TGATTTTTCG TCGCGAACCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| ||||||||| |||||||||| Sbjct 162 AGACACAGCT CATTTACTGG ATAAGTTTAG TGAGTGCTTT TCAGAGTTAG GACTCAATTA TGATTTTTCA TCGCGAACCA Query 241 GTAAGAAAGA AGAGCTATGG TTTATGTCAC ACTGCGGAGT GAAACGTGAT GGAATATTCA
-        TACCGAAGCT GGAGCCTGAG |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 242 GTAATAAAGA AGAGCTATGG TTTATGTCAC ACTGCGGAGT GAAACGTGAT GGAATATTCA TACCGAAGCT GGAGCCTGAG Query 321 AGAATTGTCT CCATTCTTGA ATGGGATCGC TCACACGAAC CGATTCATCG ATTGGAAGCA ATATGTGCTG CGATGGTAGA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 322 AGAATTGTCT CCATTCTTGA ATGGGATCGC TCACACGAAC CGATCCATCG ATTGGAAGCA ATATGTGCTG CGATGGTAGA Query 401 ATCATGGGGT TATGATGAAC TTCTTCATCA TATCAGAAAA TTCTATGCAT GGGTATTGGG CCAAGCCCCA TACAATGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 402 ATCATGGGGT TATGATGAAC TTCTTCATCA TATCAGAAAA TTCTATGCAT GGGTATTGGA CCAAGCCCCA TACAATGAAT Query 481 TAGCACGAAG TGGGAAGGCA CCATACATAG CTGAAACTGC ACTTAAAGCA CTCTATACTG GAGTCCAACC TAGTGCTTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 482 TAGCACGAAG TGGGAAGGCA CCATACATAG
-        CTGAAACTGC ACTTAAAGCA CTCTATACTG GAGTCCAACC TAGTGCTTCT Query 561 GAATTAAGTG CGTATGCAAA AGTGCTTAAC GAAATGTATG ATGATAGTGT ACTTCAGGAG AATGAGTTAG AAGTATACCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 562 GAATTAAGTG CGTATGCAAA AGTGCTTAAC GAAATGTATG ATGATAGTGT ACTTCAGGAG AATGAGTTAG AAGTATACCA Query 641 TCAATCTAGT GAACGTACTG AATTCAAAGA TGCAGGGGCG AACCCTCCAG CCCCTAAGCC TAAGGATATC CCTCCACCAC |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 642 TCAATCTAGT GAACGTACTG AATTCAAAGA TGCAGGAGCG AACCCTCCAG CCCCTAAGCC TAAGGATATC CCTCCACCAC Query 721 CCACAATAAC TGAGGTTACT GATCCAGAAG ACCCAAAGCA GGCAGCTTTG AGAGCTGCAC GAGCTAAGCA ACCCGCAACC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 722 CCACAATAAC TGAGGTTACT GATCCAGAAG ACCCAAAGCA GGCAGCTTTG AGAGCTGCAC GAGCTAAGCA ACCCGCAACC Query 801 ATTCCAGAAT CATATGGACG AGACACTAGC AAGGATAAGG AATCAATAGT GGGGGCATCA TCAAAGGGCG TGAGGGACAA
-        |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||| || |||||||| | |||||||||| Sbjct 802 ATTCCAGAAT CATATGGACG AGACACTAGC AAGGAGAAGG AATCAATAGT GGGGGCACCA TCAAAGGGTG TGAGGGACAA Query 881 AGATGTAAAC GTTGGTACAG TTGGTACGTT TGTCGTGCCA CGTGTTAAGA TGAATGCAAA CAAGAAAAGG CAACCAATGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 882 AGATGTAAAC GTTGGTACAG TTGGTACGTT TGTCGTGCCA CGTGTTAAGA TGAATGCAAA CAAGAAAAGG CAACCAATGG Query 961 TAAATGGAAG GGCCATTATA AATTTCCAAC ACTTGTCAAC ATATGAGCCA GAACAGTTTG AGGTTGCAAA CACCCGGTCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 962 TAAATGGAAG GGCCATTATA AATTTCCAAC ACTTGTCAAC ATATGAGCCA GAACAGTTTG AGGTTGCAAG CACCCGGTCG Query 1041 ACTCAAGAAC AGTTTCAAGC ATGGTATGAA GGAGTGAAAG GGGACTATGG TGTTGACGAT ACAGGAATGG GGATCTTATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1042 ACTCAAGAAC AGTTTCAAGC ATGGTATGAA GGAGTGAAAG GGGACTATGG
-        TGTTGACGAT ACAGGAATGG GGATCTTATT Query 1121 GAATGGATTA ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG GACAATGATG GATGGTGATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1122 GAATGGATTA ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG GACAATGATG GATGGTGATG Query 1201 AGCAAGTGAC ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA TTATGACGCA CTTCAGTGAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1202 AGCAAGTGAC ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA TTATGACGCA CTTCAGTGAC Query 1281 GTTGCTGAAG CTTACATAGA GATGCGAAAC CGTACAAAGG CATACATGCC AAGGTATGGT CTACAACGTA ATTTGACTGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1282 GTTGCTGAAG CTTACATAGA GATGCGAAAC CGTACAAAGG CATACATGCC AAGGTATGGT CTACAACGTA ATTTGACTGA Query 1361 TATGAGTCTT GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG TGCAAAAGAA GCACATTTAC ||||||||||
-        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1362 TATGAGTCTT GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG TGCAAAAGAA GCACATTTAC Query 1441 AGATGAAGGC AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG TCTCCACGCA AGAAGAAGAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1442 AGATGAAGGC AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG TCTCCACGCA AGAAGAAGAT Query 1521 ACGGAGAGGC ACACGACAAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCAAT AGGACATCCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 1522 ACGGAGAGGC ACACGACAAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCAAT AGGACATCTT Query 1601 CTGCACTGTA GCTTATACTT ATGTTATTCT TAGTATGCCT TTATTTTAAA TTCGTGTCTT TCAGTCCCGA AGGAGATGGT |||||||||| | |||||||| ||||||| | |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 1602 CTGCACTGTA GTTTATACTT ATGTTATCTT TAGTATGCCT TTAATTTAAA
-        TTCGTGTCTT TCAGTCCCGA AGGAGATGGT Query 1681 TGAGTGCATA ACATGGTGGG ATTACATCTC GGTTATTGCA TTTGAGAAGT TGCCTTTCTA TTACGTATCA TAAGGGACTC |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 1682 TGAGTGCATA ACATGGTGGG ATTATATCTC GGTTATTGCA TTTGAGAAGT CGCCTTTCTA TTACGTATCA TAAGGGACTC Query 1761 TTAAAAGTGA GGAGTACCTC GTAAGAAAAG CCTTTTTGGT TCGTGATCGA GCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| Sbjct 1762 TTAAAAGTGA GGAGTACCTC GTAAGAAAAG CCTTTTTGGT TCGTGATCGA GCC'
+      alignment: 'HSP 1/1 Alignment length: 1813 Identity: 98.8% E-value: 0 Bitscore: 3427.82 Query 1 GGAATAATAG CGGACAGCCA TCCACTGTGG TTGATAACAC ACTTATGGTT GTGTTAGCAG TACACTACAC ACTGCTGAAA |||| ||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2 GGAACAATAG TGGGCAGCCA TCCACTGTGG TTGATAACAC ACTTATGGTT GTGTTAGCAG TACACTACAC ACTGCTGAAA Query 81 CTAGGTGTTC AGGAGAGCGA GTTTGATGAA TGCTGCATCT TTTTCGCGAA TGGAGATGAT CTATTACTGG CAATGAGGCC |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 82 CTAGGTGTTC AGGAGAGCGA GTTTGATGAA TGCTGCGTCT TTTTCGCGAA TGGAGATGAT CTATTACTGG CAATGAGGCC Query 161 AGACACAGCT CATTTACTGG ATAAGTTTAG TGAGTGCTTT TCAGAGTTGG GACTCAATTA TGATTTTTCG TCGCGAACCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| ||||||||| |||||||||| Sbjct 162 AGACACAGCT CATTTACTGG ATAAGTTTAG TGAGTGCTTT TCAGAGTTAG GACTCAATTA TGATTTTTCA TCGCGAACCA Query 241 GTAAGAAAGA AGAGCTATGG TTTATGTCAC ACTGCGGAGT GAAACGTGAT
+        GGAATATTCA TACCGAAGCT GGAGCCTGAG |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 242 GTAATAAAGA AGAGCTATGG TTTATGTCAC ACTGCGGAGT GAAACGTGAT GGAATATTCA TACCGAAGCT GGAGCCTGAG Query 321 AGAATTGTCT CCATTCTTGA ATGGGATCGC TCACACGAAC CGATTCATCG ATTGGAAGCA ATATGTGCTG CGATGGTAGA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 322 AGAATTGTCT CCATTCTTGA ATGGGATCGC TCACACGAAC CGATCCATCG ATTGGAAGCA ATATGTGCTG CGATGGTAGA Query 401 ATCATGGGGT TATGATGAAC TTCTTCATCA TATCAGAAAA TTCTATGCAT GGGTATTGGG CCAAGCCCCA TACAATGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 402 ATCATGGGGT TATGATGAAC TTCTTCATCA TATCAGAAAA TTCTATGCAT GGGTATTGGA CCAAGCCCCA TACAATGAAT Query 481 TAGCACGAAG TGGGAAGGCA CCATACATAG CTGAAACTGC ACTTAAAGCA CTCTATACTG GAGTCCAACC TAGTGCTTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 482 TAGCACGAAG TGGGAAGGCA
+        CCATACATAG CTGAAACTGC ACTTAAAGCA CTCTATACTG GAGTCCAACC TAGTGCTTCT Query 561 GAATTAAGTG CGTATGCAAA AGTGCTTAAC GAAATGTATG ATGATAGTGT ACTTCAGGAG AATGAGTTAG AAGTATACCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 562 GAATTAAGTG CGTATGCAAA AGTGCTTAAC GAAATGTATG ATGATAGTGT ACTTCAGGAG AATGAGTTAG AAGTATACCA Query 641 TCAATCTAGT GAACGTACTG AATTCAAAGA TGCAGGGGCG AACCCTCCAG CCCCTAAGCC TAAGGATATC CCTCCACCAC |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 642 TCAATCTAGT GAACGTACTG AATTCAAAGA TGCAGGAGCG AACCCTCCAG CCCCTAAGCC TAAGGATATC CCTCCACCAC Query 721 CCACAATAAC TGAGGTTACT GATCCAGAAG ACCCAAAGCA GGCAGCTTTG AGAGCTGCAC GAGCTAAGCA ACCCGCAACC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 722 CCACAATAAC TGAGGTTACT GATCCAGAAG ACCCAAAGCA GGCAGCTTTG AGAGCTGCAC GAGCTAAGCA ACCCGCAACC Query 801 ATTCCAGAAT CATATGGACG AGACACTAGC AAGGATAAGG AATCAATAGT GGGGGCATCA
+        TCAAAGGGCG TGAGGGACAA |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||| || |||||||| | |||||||||| Sbjct 802 ATTCCAGAAT CATATGGACG AGACACTAGC AAGGAGAAGG AATCAATAGT GGGGGCACCA TCAAAGGGTG TGAGGGACAA Query 881 AGATGTAAAC GTTGGTACAG TTGGTACGTT TGTCGTGCCA CGTGTTAAGA TGAATGCAAA CAAGAAAAGG CAACCAATGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 882 AGATGTAAAC GTTGGTACAG TTGGTACGTT TGTCGTGCCA CGTGTTAAGA TGAATGCAAA CAAGAAAAGG CAACCAATGG Query 961 TAAATGGAAG GGCCATTATA AATTTCCAAC ACTTGTCAAC ATATGAGCCA GAACAGTTTG AGGTTGCAAA CACCCGGTCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 962 TAAATGGAAG GGCCATTATA AATTTCCAAC ACTTGTCAAC ATATGAGCCA GAACAGTTTG AGGTTGCAAG CACCCGGTCG Query 1041 ACTCAAGAAC AGTTTCAAGC ATGGTATGAA GGAGTGAAAG GGGACTATGG TGTTGACGAT ACAGGAATGG GGATCTTATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1042 ACTCAAGAAC AGTTTCAAGC
+        ATGGTATGAA GGAGTGAAAG GGGACTATGG TGTTGACGAT ACAGGAATGG GGATCTTATT Query 1121 GAATGGATTA ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG GACAATGATG GATGGTGATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1122 GAATGGATTA ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG GACAATGATG GATGGTGATG Query 1201 AGCAAGTGAC ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA TTATGACGCA CTTCAGTGAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1202 AGCAAGTGAC ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA TTATGACGCA CTTCAGTGAC Query 1281 GTTGCTGAAG CTTACATAGA GATGCGAAAC CGTACAAAGG CATACATGCC AAGGTATGGT CTACAACGTA ATTTGACTGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1282 GTTGCTGAAG CTTACATAGA GATGCGAAAC CGTACAAAGG CATACATGCC AAGGTATGGT CTACAACGTA ATTTGACTGA Query 1361 TATGAGTCTT GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG
+        TGCAAAAGAA GCACATTTAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1362 TATGAGTCTT GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG TGCAAAAGAA GCACATTTAC Query 1441 AGATGAAGGC AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG TCTCCACGCA AGAAGAAGAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1442 AGATGAAGGC AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG TCTCCACGCA AGAAGAAGAT Query 1521 ACGGAGAGGC ACACGACAAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCAAT AGGACATCCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 1522 ACGGAGAGGC ACACGACAAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCAAT AGGACATCTT Query 1601 CTGCACTGTA GCTTATACTT ATGTTATTCT TAGTATGCCT TTATTTTAAA TTCGTGTCTT TCAGTCCCGA AGGAGATGGT |||||||||| | |||||||| ||||||| | |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 1602 CTGCACTGTA GTTTATACTT
+        ATGTTATCTT TAGTATGCCT TTAATTTAAA TTCGTGTCTT TCAGTCCCGA AGGAGATGGT Query 1681 TGAGTGCATA ACATGGTGGG ATTACATCTC GGTTATTGCA TTTGAGAAGT TGCCTTTCTA TTACGTATCA TAAGGGACTC |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 1682 TGAGTGCATA ACATGGTGGG ATTATATCTC GGTTATTGCA TTTGAGAAGT CGCCTTTCTA TTACGTATCA TAAGGGACTC Query 1761 TTAAAAGTGA GGAGTACCTC GTAAGAAAAG CCTTTTTGGT TCGTGATCGA GCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| Sbjct 1762 TTAAAAGTGA GGAGTACCTC GTAAGAAAAG CCTTTTTGGT TCGTGATCGA GCC'
+      rank: 7
       taxonomy:
       - - Domain
         - No data
@@ -5214,12 +5341,12 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-      rank: 7
     - accession: PP887958
       alignment: 'HSP 1/1 Alignment length: 984 Identity: 98.7% E-value: 0 Bitscore: 1847.96 Query 563 ATTAAGTGCG TATGCAAAAG TGCTTAACGA AATGTATGAT GATAGTGTAC TTCAGGAGAA TGAGTTAGAA GTATACCATC ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ATTGAGTGCG TATGCAAAAG TGCTTAACGA AATGTATGAT GATAGTGTAC TTCAGGAGAA TGAGTTAGAA GTATACCATC Query 643 AATCTAGTGA ACGTACTGAA TTCAAAGATG CAGGGGCGAA CCCTCCAGCC CCTAAGCCTA AGGATATCCC TCCACCACCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 AATCTAGTGA ACGTACTGAA TTCAAAGATG CAGGGGCGAA CCCTCCAGCC CCTAAGCCTA AGGATATCCC TCCACCACCC Query 723 ACAATAACTG AGGTTACTGA TCCAGAAGAC CCAAAGCAGG CAGCTTTGAG AGCTGCACGA GCTAAGCAAC CCGCAACCAT |||||||||| |||| ||||| ||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 ACAATAACTG AGGTCACTGA ACCAGAAGAC CCAAAGCAAG CAGCTTTGAG AGCTGCACGA GCTAAGCAAC CCGCAACCAT Query 803 TCCAGAATCA TATGGACGAG ACACTAGCAA GGATAAGGAA TCAATAGTGG
-        GGGCATCATC AAAGGGCGTG AGGGACAAAG |||||||||| |||||||||| |||||||||| || |||||| |||||||||| |||||||||| |||||| ||| | ||| |||| Sbjct 241 TCCAGAATCA TATGGACGAG ACACTAGCAA AGAGAAGGAA TCAATAGTGG GGGCATCATC AAAGGGTGTG AAGGATAAAG Query 883 ATGTAAACGT TGGTACAGTT GGTACGTTTG TCGTGCCACG TGTTAAGATG AATGCAAACA AGAAAAGGCA ACCAATGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 ATGTAAACGT TGGTACAGTT GGTACGTTTG TCGTGCCACG TGTTAAGATG AATGCAAACA AGAAAAGGCA ACCAATGGTA Query 963 AATGGAAGGG CCATTATAAA TTTCCAACAC TTGTCAACAT ATGAGCCAGA ACAGTTTGAG GTTGCAAACA CCCGGTCGAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 AATGGAAGGG CCATTATAAA TTTCCAACAC TTGTCAACAT ATGAGCCAGA ACAGTTTGAG GTTGCAAACA CCCGGTCGAC Query 1043 TCAAGAACAG TTTCAAGCAT GGTATGAAGG AGTGAAAGGG GACTATGGTG TTGACGATAC AGGAATGGGG ATCTTATTGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0481 TCAAGAACAG TTTCAAGCAT
-        GGTATGAAGG AGTGAAAGGG GACTATGGTG TTGACGATAC AGGAATGGGG ATCTTATTGA Query 1123 ATGGATTAAT GGTTTGGTGC ATTGAAAATG GCACATCCCC AAATATAAAT GGTGTGTGGA CAATGATGGA TGGTGATGAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0561 ATGGATTAAT GGTTTGGTGC ATTGAAAATG GCACATCCCC AAATATAAAT GGTGTGTGGA CAATGATGGA TGGTGATGAG Query 1203 CAAGTGACAT ATCCAATTAA ACCATTGTTG GACCATGCAG TGCCTACTTT TAGGCAGATT ATGACGCACT TCAGTGACGT |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0641 CAAGTGACAT ATCCGATTAA ACCATTGTTG GACCATGCAG TGCCTACTTT TAGGCAGATT ATGACGCACT TCAGTGACGT Query 1283 TGCTGAAGCT TACATAGAGA TGCGAAACCG TACAAAGGCA TACATGCCAA GGTATGGTCT ACAACGTAAT TTGACTGATA |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||| || || |||||||||| |||||||||| Sbjct 0721 TGCTGAAGCT TACATAGAGA TGCGAAACCG TACAAAGGCG TACATGCCAA GGTACGGGCT ACAACGTAAT TTGACTGATA Query 1363 TGAGTCTTGC GCGATATGCA TTTGATTTCT ACGAGCTGCA TTCAACCACC CCTGCACGTG
-        CAAAAGAAGC ACATTTACAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0801 TGAGTCTTGC GCGATATGCA TTTGATTTCT ACGAGCTGCA TTCAACCACC CCTGCACGTG CAAAAGAAGC ACATTTACAG Query 1443 ATGAAGGCAG CCGCACTTAA GAATGCGAAA AATCGGTTGT TTGGTTTGGA CGGAAACGTC TCCACGCAAG AAGAAGATAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0881 ATGAAGGCAG CCGCACTTAA GAATGCGAAA AATCGGTTGT TTGGTTTGGA CGGAAACGTC TCCACGCAAG AAGAAGATAC Query 1523 GGAGAGGCAC ACGACAACTG ATGT |||||||||| |||||||||| |||| Sbjct 0961 GGAGAGGCAC ACGACAACTG ATGT'
+        GGGCATCATC AAAGGGCGTG AGGGACAAAG |||||||||| |||||||||| |||||||||| || |||||| |||||||||| |||||||||| |||||| ||| | ||| |||| Sbjct 241 TCCAGAATCA TATGGACGAG ACACTAGCAA AGAGAAGGAA TCAATAGTGG GGGCATCATC AAAGGGTGTG AAGGATAAAG Query 883 ATGTAAACGT TGGTACAGTT GGTACGTTTG TCGTGCCACG TGTTAAGATG AATGCAAACA AGAAAAGGCA ACCAATGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 ATGTAAACGT TGGTACAGTT GGTACGTTTG TCGTGCCACG TGTTAAGATG AATGCAAACA AGAAAAGGCA ACCAATGGTA Query 963 AATGGAAGGG CCATTATAAA TTTCCAACAC TTGTCAACAT ATGAGCCAGA ACAGTTTGAG GTTGCAAACA CCCGGTCGAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 AATGGAAGGG CCATTATAAA TTTCCAACAC TTGTCAACAT ATGAGCCAGA ACAGTTTGAG GTTGCAAACA CCCGGTCGAC Query 1043 TCAAGAACAG TTTCAAGCAT GGTATGAAGG AGTGAAAGGG GACTATGGTG TTGACGATAC AGGAATGGGG ATCTTATTGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0481 TCAAGAACAG
+        TTTCAAGCAT GGTATGAAGG AGTGAAAGGG GACTATGGTG TTGACGATAC AGGAATGGGG ATCTTATTGA Query 1123 ATGGATTAAT GGTTTGGTGC ATTGAAAATG GCACATCCCC AAATATAAAT GGTGTGTGGA CAATGATGGA TGGTGATGAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0561 ATGGATTAAT GGTTTGGTGC ATTGAAAATG GCACATCCCC AAATATAAAT GGTGTGTGGA CAATGATGGA TGGTGATGAG Query 1203 CAAGTGACAT ATCCAATTAA ACCATTGTTG GACCATGCAG TGCCTACTTT TAGGCAGATT ATGACGCACT TCAGTGACGT |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0641 CAAGTGACAT ATCCGATTAA ACCATTGTTG GACCATGCAG TGCCTACTTT TAGGCAGATT ATGACGCACT TCAGTGACGT Query 1283 TGCTGAAGCT TACATAGAGA TGCGAAACCG TACAAAGGCA TACATGCCAA GGTATGGTCT ACAACGTAAT TTGACTGATA |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||| || || |||||||||| |||||||||| Sbjct 0721 TGCTGAAGCT TACATAGAGA TGCGAAACCG TACAAAGGCG TACATGCCAA GGTACGGGCT ACAACGTAAT TTGACTGATA Query 1363 TGAGTCTTGC GCGATATGCA TTTGATTTCT ACGAGCTGCA TTCAACCACC
+        CCTGCACGTG CAAAAGAAGC ACATTTACAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0801 TGAGTCTTGC GCGATATGCA TTTGATTTCT ACGAGCTGCA TTCAACCACC CCTGCACGTG CAAAAGAAGC ACATTTACAG Query 1443 ATGAAGGCAG CCGCACTTAA GAATGCGAAA AATCGGTTGT TTGGTTTGGA CGGAAACGTC TCCACGCAAG AAGAAGATAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0881 ATGAAGGCAG CCGCACTTAA GAATGCGAAA AATCGGTTGT TTGGTTTGGA CGGAAACGTC TCCACGCAAG AAGAAGATAC Query 1523 GGAGAGGCAC ACGACAACTG ATGT |||||||||| |||||||||| |||| Sbjct 0961 GGAGAGGCAC ACGACAACTG ATGT'
+      rank: 10
       taxonomy:
       - - Domain
         - No data
@@ -5237,58 +5364,39 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-      rank: 10
     - accession: AM050890
       alignment: 'HSP 1/1 Alignment length: 1353 Identity: 98.1% E-value: 0 Bitscore: 2480.3 Query 461 CCAAGCCCCA TACAATGAAT TAGCACGAAG TGGGAAGGCA CCATACATAG CTGAAACTGC ACTTAAAGCA CTCTATACTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 004 CCAAGCCCCA TACAATGAAT TAGCACGAAG TGGGAAGGCA CCATACATAG CTGAAACTGC ACTTAAAGCA CTCTATACTG Query 541 GAGTCCAACC TAGTGCTTCT GAATTAAGTG CGTATGCAAA AGTGCTTAAC GAAATGTATG ATGATAGTGT ACTTCAGGAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 084 GAGTCCAACC TAGTGCTTCT GAATTAAGTG CGTATGCAAA AGTGCTTAAC GAAATGTATG ATGATAGTGT ACTTCAGGAG Query 621 AATGAGTTAG AAGTATACCA TCAATCTAGT GAACGTACTG AATTCAAAGA TGCAGGGGCG AACCCTCCAG CCCCTAAGCC ||||||| || |||||||||| |||||||| | || ||||||| | |||||||| |||||| ||| |||||||||| | ||||| || Sbjct 164 AATGAGTCAG AAGTATACCA TCAATCTAAT GAGCGTACTG AGTTCAAAGA TGCAGGAGCG AACCCTCCAG CTCCTAAACC Query 701 TAAGGATATC CCTCCACCAC CCACAATAAC TGAGGTTACT GATCCAGAAG
-        ACCCAAAGCA GGCAGCTTTG AGAGCTGCAC |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 244 TAAGGATATC CCTCCACCAC CAACAATAAC TGAGGTTACT GATCCAGAAG ATCCAAAGCA GGCAGCTTTG AGAGCTGCAC Query 781 GAGCTAAGCA ACCCGCAACC ATTCCAGAAT CATATGGACG AGACACTAGC AAGGATAAGG AATCAATAGT GGGGGCATCA |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 324 GAGCTAAGCA ACCCGCAATC ATTCCAGAAT CATATGGACG AGACACTAGC AAGGAGAAGG AATCAATAGT GGGGGCATCA Query 861 TCAAAGGGCG TGAGGGACAA AGATGTAAAC GTTGGTACAG TTGGTACGTT TGTCGTGCCA CGTGTTAAGA TGAATGCAAA |||||||| | ||| |||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 404 TCAAAGGGTG TGAAGGACAA AGATGTAAAC GTTGGTACAG TTGGCACGTT TGTCGTGCCA CGTGTTAAGA TGAATGCAAA Query 941 CAAGAAAAGG CAACCAATGG TAAATGGAAG GGCCATTATA AATTTCCAAC ACTTGTCAAC ATATGAGCCA GAACAGTTTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| Sbjct 484 CAAGAAAAGG CAACCAATGG
-        TAAATGGAAG GGCCATTATA AATTTCCAAC ACTTGTCAAC ATATGAGCCA GAACAGGTTG Query 1021 AGGTTGCAAA CACCCGGTCG ACTCAAGAAC AGTTTCAAGC ATGGTATGAA GGAGTGAAAG GGGACTATGG TGTTGACGAT |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0564 AGGTTGCAMA CACCCGGTCG ACTCAAGAAC AGTTTCAAGC ATGGTATGAA GGAGTGAAAG GGGACTATGG TGTTGACGAT Query 1101 ACAGGAATGG GGATCTTATT GAATGGATTA ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| Sbjct 0644 ACAGGAATGG GGATCTTATT GAATGGATTA ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATGA ATGGTGTGTG Query 1181 GACAATGATG GATGGTGATG AGCAAGTGAC ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0724 GACAATGATG GATGGTGATG AGCAAGTGAC ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA Query 1261 TTATGACGCA CTTCAGTGAC GTTGCTGAAG CTTACATAGA GATGCGAAAC CGTACAAAGG
-        CATACATGCC AAGGTATGGT | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 0804 TAATGACGCA CTTCAGTGAC GTTGCTGAAG CTTACATAGA GATGCGAAAC CGTACAAAGG CGTACATGCC AAGGTATGGT Query 1341 CTACAACGTA ATTTGACTGA TATGAGTCTT GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0884 CTACAACGTA ATTTGACTGA TATGAGTCTT GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG Query 1421 TGCAAAAGAA GCACATTTAC AGATGAAGGC AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0964 TGCAAAAGAA GCACATTTAC AGATGAAGGC AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG Query 1501 TCTCCACGCA AGAAGAAGAT ACGGAGAGGC ACACGACAAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 1044 TCTCCACGCA AGAAGAAGAT
-        ACGGAGAGGC ACACGACAAC TGATGTGACT AGAAATATAC ATAACCTCTT AGGAATGAGG Query 1581 GGTGTGCAAT AGGACATCCT CTGCACTGTA GCTTATACTT ATGTTATTCT TAGTATGCCT TTATTTTAAA TTCGTGTCTT |||||||||| |||||||||| |||||||||| | |||||||| ||||||| | |||||||||| ||| |||||| |||||||||| Sbjct 1124 GGTGTGCAAT AGGACATCCT CTGCACTGTA GTTTATACTT ATGTTATCTT TAGTATGCCT TTAATTTAAA TTCGTGTCTT Query 1661 TCAGTCCCGA AGGAGATGGT TGAGTGCATA ACATGGTGGG ATTACATCTC GGTTATTGCA TTTGAGAAGT TGCCTTTCTA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| ||||||||| Sbjct 1204 TCAGTCCCGA AGGAGATGGT TGAGTGCATA ACATGGTGGG ATTATATCTC GGTTATTGCA TTTGAGAAGT CGCCTTTCTA Query 1741 TTACGTATCA TAAGGGACTC TTAAAAGTGA GGAGTACCTC GTAAGAAAAG CCTTTTTGGT TCGTGATCGA GCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| Sbjct 1284 TTACGTATCA TAAGGGACTC TTAAAAGTGA GGAGTACCTC GTAAGAAAAG CCTTTTTGGT TCGTGATCGA GCC'
-      taxonomy:
-      - - Domain
-        - No data
-      - - Kingdom
-        - Orthornavirae
-      - - Phylum
-        - Pisuviricota
-      - - Class
-        - Stelpaviricetes
-      - - Order
-        - Patatavirales
-      - - Family
-        - Potyviridae
-      - - Genus
-        - Potyvirus
-      - - Species
-        - Potyvirus batataplumei
+        ACCCAAAGCA GGCAGCTTTG AGAGCTGCAC |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 244 TAAGGATATC CCTCCACCAC CAACAATAAC TGAGGTTACT GATCCAGAAG ATCCAAAGCA GGCAGCTTTG AGAGCTGCAC Query 781 GAGCTAAGCA ACCCGCAACC ATTCCAGAAT CATATGGACG AGACACTAGC AAGGATAAGG AATCAATAGT GGGGGCATCA |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 324 GAGCTAAGCA ACCCGCAATC ATTCCAGAAT CATATGGACG AGACACTAGC AAGGAGAAGG AATCAATAGT GGGGGCATCA Query 861 TCAAAGGGCG TGAGGGACAA AGATGTAAAC GTTGGTACAG TTGGTACGTT TGTCGTGCCA CGTGTTAAGA TGAATGCAAA |||||||| | ||| |||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 404 TCAAAGGGTG TGAAGGACAA AGATGTAAAC GTTGGTACAG TTGGCACGTT TGTCGTGCCA CGTGTTAAGA TGAATGCAAA Query 941 CAAGAAAAGG CAACCAATGG TAAATGGAAG GGCCATTATA AATTTCCAAC ACTTGTCAAC ATATGAGCCA GAACAGTTTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| Sbjct 484 CAAGAAAAGG
+        CAACCAATGG TAAATGGAAG GGCCATTATA AATTTCCAAC ACTTGTCAAC ATATGAGCCA GAACAGGTTG Query 1021 AGGTTGCAAA CACCCGGTCG ACTCAAGAAC AGTTTCAAGC ATGGTATGAA GGAGTGAAAG GGGACTATGG TGTTGACGAT |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0564 AGGTTGCAMA CACCCGGTCG ACTCAAGAAC AGTTTCAAGC ATGGTATGAA GGAGTGAAAG GGGACTATGG TGTTGACGAT Query 1101 ACAGGAATGG GGATCTTATT GAATGGATTA ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| Sbjct 0644 ACAGGAATGG GGATCTTATT GAATGGATTA ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATGA ATGGTGTGTG Query 1181 GACAATGATG GATGGTGATG AGCAAGTGAC ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0724 GACAATGATG GATGGTGATG AGCAAGTGAC ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA Query 1261 TTATGACGCA CTTCAGTGAC GTTGCTGAAG CTTACATAGA GATGCGAAAC
+        CGTACAAAGG CATACATGCC AAGGTATGGT | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 0804 TAATGACGCA CTTCAGTGAC GTTGCTGAAG CTTACATAGA GATGCGAAAC CGTACAAAGG CGTACATGCC AAGGTATGGT Query 1341 CTACAACGTA ATTTGACTGA TATGAGTCTT GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0884 CTACAACGTA ATTTGACTGA TATGAGTCTT GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG Query 1421 TGCAAAAGAA GCACATTTAC AGATGAAGGC AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0964 TGCAAAAGAA GCACATTTAC AGATGAAGGC AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG Query 1501 TCTCCACGCA AGAAGAAGAT ACGGAGAGGC ACACGACAAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 1044 TCTCCACGCA
+        AGAAGAAGAT ACGGAGAGGC ACACGACAAC TGATGTGACT AGAAATATAC ATAACCTCTT AGGAATGAGG Query 1581 GGTGTGCAAT AGGACATCCT CTGCACTGTA GCTTATACTT ATGTTATTCT TAGTATGCCT TTATTTTAAA TTCGTGTCTT |||||||||| |||||||||| |||||||||| | |||||||| ||||||| | |||||||||| ||| |||||| |||||||||| Sbjct 1124 GGTGTGCAAT AGGACATCCT CTGCACTGTA GTTTATACTT ATGTTATCTT TAGTATGCCT TTAATTTAAA TTCGTGTCTT Query 1661 TCAGTCCCGA AGGAGATGGT TGAGTGCATA ACATGGTGGG ATTACATCTC GGTTATTGCA TTTGAGAAGT TGCCTTTCTA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| ||||||||| Sbjct 1204 TCAGTCCCGA AGGAGATGGT TGAGTGCATA ACATGGTGGG ATTATATCTC GGTTATTGCA TTTGAGAAGT CGCCTTTCTA Query 1741 TTACGTATCA TAAGGGACTC TTAAAAGTGA GGAGTACCTC GTAAGAAAAG CCTTTTTGGT TCGTGATCGA GCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| Sbjct 1284 TTACGTATCA TAAGGGACTC TTAAAAGTGA GGAGTACCTC GTAAGAAAAG CCTTTTTGGT TCGTGATCGA GCC'
       rank: 54
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Pisuviricota
+      - - Class
+        - Stelpaviricetes
+      - - Order
+        - Patatavirales
+      - - Family
+        - Potyviridae
+      - - Genus
+        - Potyvirus
+      - - Species
+        - Potyvirus batataplumei
     - accession: MG656422
-      alignment: 'HSP 2/2 Alignment length: 44 Identity: 100% E-value: 1.79033e-14 Bitscore: 87.7116 Query 1124 TGGATTAATG GTTTGGTGCA TTGAAAATGG CACATCCCCA AATA |||||||||| |||||||||| |||||||||| |||||||||| |||| Sbjct 0044 TGGATTAATG GTTTGGTGCA TTGAAAATGG CACATCCCCA AATA'
-      taxonomy:
-      - - Domain
-        - No data
-      - - Kingdom
-        - Orthornavirae
-      - - Phylum
-        - Pisuviricota
-      - - Class
-        - Stelpaviricetes
-      - - Order
-        - Patatavirales
-      - - Family
-        - Potyviridae
-      - - Genus
-        - Potyvirus
-      - - Species
-        - Potyvirus batataplumei
+      alignment: 'HSP 1/2 Alignment length: 1808 Identity: 98% E-value: 0 Bitscore: 3291.05 Query 6 AATAGCGGAC AGCCATCCAC TGTGGTTGAT AACACACTTA TGGTTGTGTT AGCAGTACAC TACACACTGC TGAAACTAGG ||||| |||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9075 AATAGTGGAC AACCATCCAC TGTGGTTGAT AACACACTTA TGGTTGTGTT AGCAGTACAC TACACACTGC TGAAACTAGG Query 86 TGTTCAGGAG AGCGAGTTTG ATGAATGCTG CATCTTTTTC GCGAATGGAG ATGATCTATT ACTGGCAATG AGGCCAGACA |||||||||| |||||||||| |||||||||| | |||| ||| |||||||||| |||||||| | ||| |||||| |||||||||| Sbjct 9155 TGTTCAGGAG AGCGAGTTTG ATGAATGCTG CGTCTTCTTC GCGAATGGAG ATGATCTACT ACTAGCAATG AGGCCAGACA Query 166 CAGCTCATTT ACTGGATAAG TTTAGTGAGT GCTTTTCAGA GTTGGGACTC AATTATGATT TTTCGTCGCG AACCAGTAAG |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||| ||||| ||||||||| Sbjct 9235 CAGCTCATTT ACTGGATAAG TTTAGTGAGT GCTTTTCAGA GTTAGGACTC AATTATGATT TTTCATCGCG AACCAGTAAT Query 246 AAAGAAGAGC TATGGTTTAT GTCACACTGC GGAGTGAAAC GTGATGGAAT
+        ATTCATACCG AAGCTGGAGC CTGAGAGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9315 AAAGAAGAGC TATGGTTTAT GTCACACTGC GGAGTGAAAC GTGATGGAAT ATTCATACCG AAGCTGGAGC CTGAGAGAAT Query 326 TGTCTCCATT CTTGAATGGG ATCGCTCACA CGAACCGATT CATCGATTGG AAGCAATATG TGCTGCGATG GTAGAATCAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9395 TGTCTCCATT CTTGAATGGG ATCGCTCACA CGAACCGATT CATCGATTGG AAGCAATATG TGCTGCGATG GTAGAATCAT Query 406 GGGGTTATGA TGAACTTCTT CATCATATCA GAAAATTCTA TGCATGGGTA TTGGGCCAAG CCCCATACAA TGAATTAGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| Sbjct 9475 GGGGTTATGA TGAACTTCTT CATCATATCA GAAAATTCTA TGCATGGGTA TTGGACCAAG CCCCATACAA TGAATTAGCA Query 486 CGAAGTGGGA AGGCACCATA CATAGCTGAA ACTGCACTTA AAGCACTCTA TACTGGAGTC CAACCTAGTG CTTCTGAATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9555 CGAAGTGGGA
+        AGGCACCATA CATAGCTGAA ACTGCACTTA AAGCACTCTA TACTGGAGTC CAACCTAGTG CTTCTGAATT Query 566 AAGTGCGTAT GCAAAAGTGC TTAACGAAAT GTATGATGAT AGTGTACTTC AGGAGAATGA GTTAGAAGTA TACCATCAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| Sbjct 9635 AAGTGCGTAT GCAAAAGTGC TTAACGAAAT GTATGATGAT AGTGTACTTC AGGAGAATGA GTCAGAAGTA TACCATCAAT Query 646 CTAGTGAACG TACTGAATTC AAAGATGCAG GGGCGAACCC TCCAGCCCCT AAGCCTAAGG ATATCCCTCC ACCACCCACA ||| ||| || |||||| ||| |||||||||| | ||||| || |||||| ||| |||||||||| ||| |||||| |||||| | | Sbjct 9715 CTAATGAGCG TACTGAGTTC AAAGATGCAG GAGCGAATCC TCCAGCTCCT AAGCCTAAGG ATACCCCTCC ACCACCAATA Query 726 ATAACTGAGG TTACTGATCC AGAAGACCCA AAGCAGGCAG CTTTGAGAGC TGCACGAGCT AAGCAACCCG CAACCATTCC ||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| Sbjct 9795 ATAACTGAGA TTACTGATCC AGAAGATCCA AAGCAGGCAG CTTTGAGAGC TGCACGAGCT AAGCAACCCG CAATCATTCC Query 806 AGAATCATAT GGACGAGACA CTAGCAAGGA TAAGGAATCA ATAGTGGGGG
+        CATCATCAAA GGGCGTGAGG GACAAAGATG |||||||||| |||||||| | |||||||||| ||||||||| |||||||||| ||||||||| ||| |||| | |||||||||| Sbjct 9875 AGAATCATAT GGACGAGATA CTAGCAAGGA GAAGGAATCA ATAGTGGGGG TATCATCAAA GGGTGTGAAG GACAAAGATG Query 886 TAAACGTTGG TACAGTTGGT ACGTTTGTCG TGCCACGTGT TAAGATGAAT GCAAACAAGA AAAGGCAACC AATGGTAAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9955 TAAACGTTGG TACAGTTGGT ACGTTTGTCG TGCCACGTGT TAAGATGAAT GCAAACAAGA AAAGGCAACC AATGGTAAAT Query 966 GGAAGGGCCA TTATAAATTT CCAACACTTG TCAACATATG AGCCAGAACA GTTTGAGGTT GCAAACACCC GGTCGACTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 10035 GGAAGGGCCA TTATAAATTT CCAACACTTG TCAACATATG AGCCAGAACA GTTTGAGGTT GCAAACACCC GGTCAACTCA Query 1046 AGAACAGTTT CAAGCATGGT ATGAAGGAGT GAAAGGGGAC TATGGTGTTG ACGATACAGG AATGGGGATC TTATTGAATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10115 AGAACAGTTT
+        CAAGCATGGT ATGAAGGAGT GAAAGGGGAC TATGGTGTTG ACGATACAGG AATGGGGATC TTATTGAATG Query 1126 GATTAATGGT TTGGTGCATT GAAAATGGCA CATCCCCAAA TATAAATGGT GTGTGGACAA TGATGGATGG TGATGAGCAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10195 GATTAATGGT TTGGTGCATT GAAAATGGCA CATCCCCAAA TATAAATGGT GTGTGGACAA TGATGGATGG TGATGAGCAA Query 1206 GTGACATATC CAATTAAACC ATTGTTGGAC CATGCAGTGC CTACTTTTAG GCAGATTATG ACGCACTTCA GTGACGTTGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10275 GTGACATATC CAATTAAACC ATTGTTGGAC CATGCAGTGC CTACTTTTAG GCAGATTATG ACGCACTTCA GTGACGTTGC Query 1286 TGAAGCTTAC ATAGAGATGC GAAACCGTAC AAAGGCATAC ATGCCAAGGT ATGGTCTACA ACGTAATTTG ACTGATATGA |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10355 TGAAGCTTAC ATAGAGATGC GAAACCGTAC AAAGGCGTAC ATGCCAAGGT ATGGTCTACA ACGTAATTTG ACTGATATGA Query 1366 GTCTTGCGCG ATATGCATTT GATTTCTACG AGCTGCATTC AACCACCCCT
+        GCACGTGCAA AAGAAGCACA TTTACAGATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10435 GTCTTGCGCG ATATGCATTT GATTTCTACG AGCTGCATTC AACCACCCCT GCACGTGCAA AAGAAGCACA TTTACAGATG Query 1446 AAGGCAGCCG CACTTAAGAA TGCGAAAAAT CGGTTGTTTG GTTTGGACGG AAACGTCTCC ACGCAAGAAG AAGATACGGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10515 AAGGCAGCCG CACTTAAGAA TGCGAAAAAT CGGTTGTTTG GTTTGGACGG AAACGTCTCC ACGCAAGAAG AAGATACGGA Query 1526 GAGGCACACG ACAACTGATG TTACTAGAAA TATACATAAC CTCTTAGGAA TGAGGGGTGT GCAATAGGAC ATCCTCTGCA |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10595 GAGGCACACG ACAACTGATG TGACTAGAAA TATACATAAC CTCTTAGGAA TGAGGGGTGT GCAATAGGAC ATCCTCTGCA Query 1606 CTGTAGCTTA TACTTATGTT ATTCTTAGTA TGCCTTTATT TTAAATTCGT GTCTTTCAGT CCCGAAGGAG ATGGTTGAGT |||||| ||| |||||||||| || |||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10675 CTGTAGTTTA
+        TACTTATGTT ATCTTTAGTA TGCCTTTAAT TTAAATTCGT GTCTTTCAGT CCCGAAGGAG ATGGTTGAGT Query 1686 GCATAACATG GTGGGATTAC ATCTCGGTTA TTGCATTTGA GAAGTTGCCT TTCTATTACG TATCATAAGG GACTCTTAAA |||||||||| ||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 10755 GCATAACATG GTGGGATTAT ATCTCGGTTA TTGCATTTGA GAAGTCGCCT TTCTATTACG TATCATAAGG GACTCTTAAA Query 1766 AGTGAGGAGT ACCTCGTAAG AAAAGCCTTT TTGGTTCGTG ATCGAGCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||| Sbjct 10835 AGTGAGGAGT ACCTCGTAAG AAAAGCCTTT TTGGTTCGTG ATCGAGCC HSP 2/2 Alignment length: 44 Identity: 100% E-value: 1.79033e-14 Bitscore: 87.7116 Query 1124 TGGATTAATG GTTTGGTGCA TTGAAAATGG CACATCCCCA AATA |||||||||| |||||||||| |||||||||| |||||||||| |||| Sbjct 0044 TGGATTAATG GTTTGGTGCA TTGAAAATGG CACATCCCCA AATA'
       rank: 61
-    - accession: OR829289
-      alignment: 'HSP 1/1 Alignment length: 1583 Identity: 96.3% E-value: 0 Bitscore: 2670.6 Query 6 AATAGCGGAC AGCCATCCAC TGTGGTTGAT AACACACTTA TGGTTGTGTT AGCAGTACAC TACACACTGC TGAAACTAGG ||||| || | |||||||||| |||||||||| || ||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 8987 AATAGTGGGC AGCCATCCAC TGTGGTTGAT AATACACTTA TGGTTGTGTT AGCAGTTCAC TACACACTGC TGAAACTAGG Query 86 TGTTCAGGAG AGCGAGTTTG ATGAATGCTG CATCTTTTTC GCGAATGGAG ATGATCTATT ACTGGCAATG AGGCCAGACA | || || || ||||||| || ||||||| ||||||||| || ||||| | ||||| |||| |||||||| |||||||| | Sbjct 9067 AATCCAAGAA AGTGAGTTTG ATAAATGCTG TATCTTTTTC GCAAATGGTG ATGATTTATT GTTGGCAATG AGGCCAGATA Query 166 CAGCTCATTT ACTGGATAAG TTTAGTGAGT GCTTTTCAGA GTTGGGACTC AATTATGATT TTTCGTCGCG AACCAGTAAG |||| ||||| | |||||||| ||| |||| | | ||||| || || |||||| |||||||| | |||| || || ||| | ||| Sbjct 9147 CAGCCCATTT ATTGGATAAG TTTGGTGAAT GTTTTTCTGA ATTAGGACTC AATTATGACT TTTCATCACG AACAAATAAT Query 246 AAAGAAGAGC TATGGTTTAT GTCACACTGC GGAGTGAAAC GTGATGGAAT ATTCATACCG
-        AAGCTGGAGC CTGAGAGAAT ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 9227 AAAGAAGAGT TATGGTTTAT GTCACACTGC GGAGTGAAAC GTGATGGAAT ATTCATACCT AAGCTGGAGC CTGAGAGAAT Query 326 TGTCTCCATT CTTGAATGGG ATCGCTCACA CGAACCGATT CATCGATTGG AAGCAATATG TGCTGCGATG GTAGAATCAT |||||||||| |||||||||| |||||||||| |||||| ||| |||||| ||| |||||||||| |||||||||| || ||||||| Sbjct 9307 TGTCTCCATT CTTGAATGGG ATCGCTCACA CGAACCAATT CATCGACTGG AAGCAATATG TGCTGCGATG GTGGAATCAT Query 406 GGGGTTATGA TGAACTTCTT CATCATATCA GAAAATTCTA TGCATGGGTA TTGGGCCAAG CCCCATACAA TGAATTAGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| Sbjct 9387 GGGGTTATGA TGAACTTCTT CATCATATCA GAAAATTCTA TGCATGGGTA TTGGACCAAG CCCCATACAA TGAATTAGCA Query 486 CGAAGTGGGA AGGCACCATA CATAGCTGAA ACTGCACTTA AAGCACTCTA TACTGGAGTC CAACCTAGTG CTTCTGAATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 9467 CGAAGTGGGA AGGCACCATA
-        CATAGCTGAA ACTGCACTTA AAGCACTCTA TACTGGTGTC CAACCTAGTG CTTCTGAATT Query 566 AAGTGCGTAT GCAAAAGTGC TTAACGAAAT GTATGATGAT AGTGTACTTC AGGAGAATGA GTTAGAAGTA TACCATCAAT ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9547 GAGTGCGTAT GCAAAAGTGC TTAACGAAAT GTATGATGAT AGTGTACTTC AGGAGAATGA GTTAGAAGTA TACCATCAAT Query 646 CTAGTGAACG TACTGAATTC AAAGATGCAG GGGCGAACCC TCCAGCCCCT AAGCCTAAGG ATATCCCTCC ACCACCCACA ||||||||| |||||||||| |||||||||| | | ||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 9627 CTAGTGAACA TACTGAATTC AAAGATGCAG GAGTAAACCC TCCAACCCCT AAGCCTAAGG ATATCCCTCC ACCACCCACA Query 726 ATAACTGAGG TTACTGATCC AGAAGACCCA AAGCAGGCAG CTTTGAGAGC TGCACGAGCT AAGCAACCCG CAACCATTCC |||||||| | |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9707 ATAACTGAAG TTACTGATCC AGAAGACCCA AAGCAGGCTG CTTTGAGAGC TGCACGAGCT AAGCAACCCG CAACCATTCC Query 806 AGAATCATAT GGACGAGACA CTAGCAAGGA TAAGGAATCA ATAGTGGGGG CATCATCAAA GGGCGTGAGG
-        GACAAAGATG |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||| |||||| || ||||||| Sbjct 9787 AGAATCATAT GGACGAGACA CTAGCAAGGA GAAGGAATCA ATAGTGGGGG CATCATCAAA GGGTGTGAGG GATAAAGATG Query 886 TAAACGTTGG TACAGTTGGT ACGTTTGTCG TGCCACGTGT TAAGATGAAT GCAAACAAGA AAAGGCAACC AATGGTAAAT |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9867 TAAACGCTGG TACAGTTGGT ACGTTTGTCG TGCCACGTGT TAAGATGAAT GCAAACAAGA AAAGGCAACC AATGGTAAAT Query 966 GGAAGGGCCA TTATAAATTT CCAACACTTG TCAACATATG AGCCAGAACA GTTTGAGGTT GCAAACACCC GGTCGACTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9947 GGAAGGGCCA TTATAAATTT CCAACACTTG TCAACATATG AGCCAGAACA GTTTGAGGTT GCAAACACCC GGTCGACTCA Query 1046 AGAACAGTTT CAAGCATGGT ATGAAGGAGT GAAAGGGGAC TATGGTGTTG ACGATACAGG AATGGGGATC TTATTGAATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10027 AGAACAGTTT CAAGCATGGT ATGAAGGAGT
-        GAAAGGGGAC TATGGTGTTG ACGATACAGG AATGGGGATC TTATTGAATG Query 1126 GATTAATGGT TTGGTGCATT GAAAATGGCA CATCCCCAAA TATAAATGGT GTGTGGACAA TGATGGATGG TGATGAGCAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10107 GATTAATGGT TTGGTGCATT GAAAATGGCA CATCCCCAAA TATAAATGGT GTGTGGACAA TGATGGATGG TGATGAGCAA Query 1206 GTGACATATC CAATTAAACC ATTGTTGGAC CATGCAGTGC CTACTTTTAG GCAGATTATG ACGCACTTCA GTGACGTTGC |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10187 GTGACATACC CAATTAAACC ATTGTTGGAC CATGCAGTGC CTACTTTTAG GCAGATTATG ACGCACTTCA GTGACGTTGC Query 1286 TGAAGCTTAC ATAGAGATGC GAAACCGTAC AAAGGCATAC ATGCCAAGGT ATGGTCTACA ACGTAATTTG ACTGATATGA |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10267 TGAAGCTTAC ATAGAGATGC GAAACCGTAC AAAGGCGTAC ATGCCAAGGT ATGGTCTACA ACGTAATTTG ACTGATATGA Query 1366 GTCTTGCGCG ATATGCATTT GATTTCTACG AGCTGCATTC AACCACCCCT GCACGTGCAA AAGAAGCACA
-        TTTACAGATG |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 10347 GTCTTGCGCG ATATGCATTT GATTTCTACG AGCTGCATTC AACCACTCCT GCACGTGCAA AAGAAGCACA TTTACAGATG Query 1446 AAGGCAGCCG CACTTAAGAA TGCGAAAAAT CGGTTGTTTG GTTTGGACGG AAACGTCTCC ACGCAAGAAG AAGATACGGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10427 AAGGCAGCCG CACTTAAGAA TGCGAAAAAT CGGTTGTTTG GTTTGGACGG AAACGTCTCC ACGCAAGAAG AAGATACGGA Query 1526 GAGGCACACG ACAACTGATG TTACTAGAAA TATACATAAC CTCTTAGGAA TGAGGGGTGT GCA |||||| || |||||||||| |||| || || |||||||||| |||||||| | |||||||||| ||| Sbjct 10507 GAGGCATACA ACAACTGATG TTACAAGGAA TATACATAAC CTCTTAGGTA TGAGGGGTGT GCA'
       taxonomy:
       - - Domain
         - No data
@@ -5306,9 +5414,36 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
+    - accession: OR829289
+      alignment: 'HSP 1/1 Alignment length: 1583 Identity: 96.3% E-value: 0 Bitscore: 2670.6 Query 6 AATAGCGGAC AGCCATCCAC TGTGGTTGAT AACACACTTA TGGTTGTGTT AGCAGTACAC TACACACTGC TGAAACTAGG ||||| || | |||||||||| |||||||||| || ||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 8987 AATAGTGGGC AGCCATCCAC TGTGGTTGAT AATACACTTA TGGTTGTGTT AGCAGTTCAC TACACACTGC TGAAACTAGG Query 86 TGTTCAGGAG AGCGAGTTTG ATGAATGCTG CATCTTTTTC GCGAATGGAG ATGATCTATT ACTGGCAATG AGGCCAGACA | || || || ||||||| || ||||||| ||||||||| || ||||| | ||||| |||| |||||||| |||||||| | Sbjct 9067 AATCCAAGAA AGTGAGTTTG ATAAATGCTG TATCTTTTTC GCAAATGGTG ATGATTTATT GTTGGCAATG AGGCCAGATA Query 166 CAGCTCATTT ACTGGATAAG TTTAGTGAGT GCTTTTCAGA GTTGGGACTC AATTATGATT TTTCGTCGCG AACCAGTAAG |||| ||||| | |||||||| ||| |||| | | ||||| || || |||||| |||||||| | |||| || || ||| | ||| Sbjct 9147 CAGCCCATTT ATTGGATAAG TTTGGTGAAT GTTTTTCTGA ATTAGGACTC AATTATGACT TTTCATCACG AACAAATAAT Query 246 AAAGAAGAGC TATGGTTTAT GTCACACTGC GGAGTGAAAC GTGATGGAAT
+        ATTCATACCG AAGCTGGAGC CTGAGAGAAT ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 9227 AAAGAAGAGT TATGGTTTAT GTCACACTGC GGAGTGAAAC GTGATGGAAT ATTCATACCT AAGCTGGAGC CTGAGAGAAT Query 326 TGTCTCCATT CTTGAATGGG ATCGCTCACA CGAACCGATT CATCGATTGG AAGCAATATG TGCTGCGATG GTAGAATCAT |||||||||| |||||||||| |||||||||| |||||| ||| |||||| ||| |||||||||| |||||||||| || ||||||| Sbjct 9307 TGTCTCCATT CTTGAATGGG ATCGCTCACA CGAACCAATT CATCGACTGG AAGCAATATG TGCTGCGATG GTGGAATCAT Query 406 GGGGTTATGA TGAACTTCTT CATCATATCA GAAAATTCTA TGCATGGGTA TTGGGCCAAG CCCCATACAA TGAATTAGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| Sbjct 9387 GGGGTTATGA TGAACTTCTT CATCATATCA GAAAATTCTA TGCATGGGTA TTGGACCAAG CCCCATACAA TGAATTAGCA Query 486 CGAAGTGGGA AGGCACCATA CATAGCTGAA ACTGCACTTA AAGCACTCTA TACTGGAGTC CAACCTAGTG CTTCTGAATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 9467 CGAAGTGGGA
+        AGGCACCATA CATAGCTGAA ACTGCACTTA AAGCACTCTA TACTGGTGTC CAACCTAGTG CTTCTGAATT Query 566 AAGTGCGTAT GCAAAAGTGC TTAACGAAAT GTATGATGAT AGTGTACTTC AGGAGAATGA GTTAGAAGTA TACCATCAAT ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9547 GAGTGCGTAT GCAAAAGTGC TTAACGAAAT GTATGATGAT AGTGTACTTC AGGAGAATGA GTTAGAAGTA TACCATCAAT Query 646 CTAGTGAACG TACTGAATTC AAAGATGCAG GGGCGAACCC TCCAGCCCCT AAGCCTAAGG ATATCCCTCC ACCACCCACA ||||||||| |||||||||| |||||||||| | | ||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 9627 CTAGTGAACA TACTGAATTC AAAGATGCAG GAGTAAACCC TCCAACCCCT AAGCCTAAGG ATATCCCTCC ACCACCCACA Query 726 ATAACTGAGG TTACTGATCC AGAAGACCCA AAGCAGGCAG CTTTGAGAGC TGCACGAGCT AAGCAACCCG CAACCATTCC |||||||| | |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9707 ATAACTGAAG TTACTGATCC AGAAGACCCA AAGCAGGCTG CTTTGAGAGC TGCACGAGCT AAGCAACCCG CAACCATTCC Query 806 AGAATCATAT GGACGAGACA CTAGCAAGGA TAAGGAATCA ATAGTGGGGG
+        CATCATCAAA GGGCGTGAGG GACAAAGATG |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||| |||||| || ||||||| Sbjct 9787 AGAATCATAT GGACGAGACA CTAGCAAGGA GAAGGAATCA ATAGTGGGGG CATCATCAAA GGGTGTGAGG GATAAAGATG Query 886 TAAACGTTGG TACAGTTGGT ACGTTTGTCG TGCCACGTGT TAAGATGAAT GCAAACAAGA AAAGGCAACC AATGGTAAAT |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9867 TAAACGCTGG TACAGTTGGT ACGTTTGTCG TGCCACGTGT TAAGATGAAT GCAAACAAGA AAAGGCAACC AATGGTAAAT Query 966 GGAAGGGCCA TTATAAATTT CCAACACTTG TCAACATATG AGCCAGAACA GTTTGAGGTT GCAAACACCC GGTCGACTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 9947 GGAAGGGCCA TTATAAATTT CCAACACTTG TCAACATATG AGCCAGAACA GTTTGAGGTT GCAAACACCC GGTCGACTCA Query 1046 AGAACAGTTT CAAGCATGGT ATGAAGGAGT GAAAGGGGAC TATGGTGTTG ACGATACAGG AATGGGGATC TTATTGAATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10027 AGAACAGTTT
+        CAAGCATGGT ATGAAGGAGT GAAAGGGGAC TATGGTGTTG ACGATACAGG AATGGGGATC TTATTGAATG Query 1126 GATTAATGGT TTGGTGCATT GAAAATGGCA CATCCCCAAA TATAAATGGT GTGTGGACAA TGATGGATGG TGATGAGCAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10107 GATTAATGGT TTGGTGCATT GAAAATGGCA CATCCCCAAA TATAAATGGT GTGTGGACAA TGATGGATGG TGATGAGCAA Query 1206 GTGACATATC CAATTAAACC ATTGTTGGAC CATGCAGTGC CTACTTTTAG GCAGATTATG ACGCACTTCA GTGACGTTGC |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10187 GTGACATACC CAATTAAACC ATTGTTGGAC CATGCAGTGC CTACTTTTAG GCAGATTATG ACGCACTTCA GTGACGTTGC Query 1286 TGAAGCTTAC ATAGAGATGC GAAACCGTAC AAAGGCATAC ATGCCAAGGT ATGGTCTACA ACGTAATTTG ACTGATATGA |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10267 TGAAGCTTAC ATAGAGATGC GAAACCGTAC AAAGGCGTAC ATGCCAAGGT ATGGTCTACA ACGTAATTTG ACTGATATGA Query 1366 GTCTTGCGCG ATATGCATTT GATTTCTACG AGCTGCATTC AACCACCCCT
+        GCACGTGCAA AAGAAGCACA TTTACAGATG |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 10347 GTCTTGCGCG ATATGCATTT GATTTCTACG AGCTGCATTC AACCACTCCT GCACGTGCAA AAGAAGCACA TTTACAGATG Query 1446 AAGGCAGCCG CACTTAAGAA TGCGAAAAAT CGGTTGTTTG GTTTGGACGG AAACGTCTCC ACGCAAGAAG AAGATACGGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10427 AAGGCAGCCG CACTTAAGAA TGCGAAAAAT CGGTTGTTTG GTTTGGACGG AAACGTCTCC ACGCAAGAAG AAGATACGGA Query 1526 GAGGCACACG ACAACTGATG TTACTAGAAA TATACATAAC CTCTTAGGAA TGAGGGGTGT GCA |||||| || |||||||||| |||| || || |||||||||| |||||||| | |||||||||| ||| Sbjct 10507 GAGGCATACA ACAACTGATG TTACAAGGAA TATACATAAC CTCTTAGGTA TGAGGGGTGT GCA'
       rank: 114
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Pisuviricota
+      - - Class
+        - Stelpaviricetes
+      - - Order
+        - Patatavirales
+      - - Family
+        - Potyviridae
+      - - Genus
+        - Potyvirus
+      - - Species
+        - Potyvirus batataplumei
     - accession: ON055393
-      alignment: 'HSP 2/2 Alignment length: 81 Identity: 92.60000000000001% E-value: 1.23676e-21 Bitscore: 111.499 Query 1734 CTTTCTATTA CGTATCATAA GGGACTCTTA AAAGTGAGGA GT-ACCTCGT AAGAAAAGCC TTTTTGGTTC GTGATCGAGC |||||||||| |||||||||| |||||||||| |||||||| | ||||| |||||||||| |||||||||| |||||||||| Sbjct 10651 CTTTCTATTA CGTATCATAA GGGACTCTTA AAAGTGAGTC TTTGACTCGT AAGAAAAGCC TTTTTGGTTC GTGATCGAGC Query 1814 C | Sbjct 10731 C'
+      alignment: 'HSP 1/2 Alignment length: 458 Identity: 96.3% E-value: 0 Bitscore: 773.575 Query 1131 ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG GACAATGATG GATGGTGATG AGCAAGTGAC |||||||||| | ||||| || ||| ||||| || ||||| | |||| |||| | ||||||| || ||||||| | ||||| || Sbjct 10057 ATGGTTTGGT GTATTGAGAA TGGTACATCA CCGAATATTA ATGGAATGTG GGTAATGATG GACGGTGATG AACAAGTAAC Query 1211 ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA TTATGACGCA CTTCAGTGAC GTTGCTGAAG ||||||||| ||||| || | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10137 ATATCCAATA AAACCTTTAT TGGACCATGC AGTGCCTACT TTTAGGCAGA TTATGACGCA CTTCAGTGAC GTTGCTGAAG Query 1291 CTTACATAGA GATGCGAAAC CGTACAAAGG CATACATGCC AAGGTATGGT CTACAACGTA ATTTGACTGA TATGAGTCTT |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10217 CTTACATAGA GATGCGAAAC CGTACAAAGG CGTACATGCC AAGGTATGGT CTACAACGTA ATTTGACTGA TATGAGTCTT Query 1371 GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA
+        CCCCTGCACG TGCAAAAGAA GCACATTTAC AGATGAAGGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10297 GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG TGCAAAAGAA GCACATTTAC AGATGAAGGC Query 1451 AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG TCTCCACGCA AGAAGAAGAT ACGGAGAGGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10377 AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG TCTCCACGCA AGAAGAAGAT ACGGAGAGGC Query 1531 ACACGACAAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| Sbjct 10457 ACACGACAAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCA HSP 2/2 Alignment length: 81 Identity: 92.60000000000001% E-value: 1.23676e-21 Bitscore: 111.499 Query 1734 CTTTCTATTA CGTATCATAA GGGACTCTTA AAAGTGAGGA GT-ACCTCGT AAGAAAAGCC TTTTTGGTTC GTGATCGAGC |||||||||| |||||||||| |||||||||| |||||||| | ||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 10651 CTTTCTATTA CGTATCATAA GGGACTCTTA AAAGTGAGTC TTTGACTCGT AAGAAAAGCC TTTTTGGTTC GTGATCGAGC Query 1814 C | Sbjct 10731 C'
+      rank: 124
       taxonomy:
       - - Domain
         - No data
@@ -5326,11 +5461,11 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus duobatatae
-      rank: 124
     - accession: KR605478
       alignment: 'HSP 1/1 Alignment length: 753 Identity: 95.5% E-value: 0 Bitscore: 1223.55 Query 837 AAGGAATCAA TAGTGGGGGC ATCATCAAAG GGCGTGAGGG ACAAAGATGT AAACGTTGGT ACAGTTGGTA CGTTTGTCGT |||||||||| ||||||| | |||||||||| || ||||| | | ||||| || || ||||| |||||||||| | ||||| || Sbjct 025 AAGGAATCAA TAGTGGGAAC ATCATCAAAG GGTGTGAGAG ATAAAGACGT TAATGTTGGC ACAGTTGGTA CATTTGTTGT Query 917 GCCACGTGTT AAGATGAATG CAAACAAGAA AAGGCAACCA ATGGTAAATG GAAGGGCCAT TATAAATTTC CAACACTTGT ||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| || ||||| | Sbjct 105 ACCACGTGTT AAGATGAATG CAAACAAGAA AAGGCAACCA ATGGTCAATG GAAGGGCCAT TATAAATTTC CAGCACTTAT Query 997 CAACATATGA GCCAGAACAG TTTGAGGTTG CAAACACCCG GTCGACTCAA GAACAGTTTC AAGCATGGTA TGAAGGAGTG |||||||||| ||||| ||| |||||||||| |||||||||| |||||||||| |||||||| | | |||||||| ||||||||| Sbjct 185 CAACATATGA ACCAGAGCAG TTTGAGGTTG CAAACACCCG GTCGACTCAA GAACAGTTCC AGGCATGGTA TGAAGGAGTT Query 1077 AAAGGGGACT ATGGTGTTGA CGATACAGGA ATGGGGATCT TATTGAATGG
         ATTAATGGTT TGGTGCATTG AAAATGGCAC |||||||| | |||||||||| ||| |||||| |||||||||| |||| ||||| | |||||||| |||||||||| | |||||||| Sbjct 0265 AAAGGGGATT ATGGTGTTGA CGACACAGGA ATGGGGATCT TATTAAATGG ACTAATGGTT TGGTGCATTG AGAATGGCAC Query 1157 ATCCCCAAAT ATAAATGGTG TGTGGACAAT GATGGATGGT GATGAGCAAG TGACATATCC AATTAAACCA TTGTTGGACC |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || |||||| Sbjct 0345 ATCCCCAAAT ATAAATGGCG TGTGGACAAT GATGGATGGT GATGAGCAAG TGACATATCC AATTAAACCA TTACTGGACC Query 1237 ATGCAGTGCC TACTTTTAGG CAGATTATGA CGCACTTCAG TGACGTTGCT GAAGCTTACA TAGAGATGCG AAACCGTACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0425 ATGCAGTGCC TACTTTTAGG CAGATTATGA CGCACTTCAG TGACGTTGCT GAAGCTTACA TAGAGATGCG AAACCGTACA Query 1317 AAGGCATACA TGCCAAGGTA TGGTCTACAA CGTAATTTGA CTGATATGAG TCTTGCGCGA TATGCATTTG ATTTCTACGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0505 AAGGCATACA
         TGCCAAGGTA TGGTCTACAA CGTAATTTGA CTGATATGAG TCTTGCGCGA TATGCATTTG ATTTCTACGA Query 1397 GCTGCATTCA ACCACCCCTG CACGTGCAAA AGAAGCACAT TTACAGATGA AGGCAGCCGC ACTTAAGAAT GCGAAAAATC |||||||||| || || |||| ||||||| || |||||||||| |||||||||| | |||||||| |||||||||| ||| ||||| Sbjct 0585 GCTGCATTCA ACTACACCTG CACGTGCTAA AGAAGCACAT TTACAGATGA AAGCAGCCGC ACTTAAGAAT GCGCGAAATC Query 1477 GGTTGTTTGG TTTGGACGGA AACGTCTCCA CGCAAGAAGA AGATACGGAG AGGCACACGA CAACTGATGT TACTAGAAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0665 GGTTGTTTGG TTTGGACGGA AACGTCTCCA CGCAAGAAGA AGATACGGAG AGGCACACGA CAACTGATGT TACTAGAAAT Query 1557 ATACATAACC TCTTAGGAAT GAGGGGTGTG CAA |||||||||| |||||||||| |||||||||| ||| Sbjct 0745 ATACATAACC TCTTAGGAAT GAGGGGTGTG CAA'
+      rank: 130
       taxonomy:
       - - Domain
         - No data
@@ -5348,14 +5483,14 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-      rank: 130
     - accession: AJ515378
       alignment: 'HSP 1/1 Alignment length: 1624 Identity: 95% E-value: 0 Bitscore: 2597.26 Query 18 CCATCCACTG TGGTTGATAA CACACTTATG GTTGTGTTAG CAGTACACTA CACACTGCTG AAACTAGGTG TTCAGGAGAG |||||||||| |||||||||| ||||||||| |||||||||| |||| ||||| |||||||||| |||||||| | || || || Sbjct 04 CCATCCACTG TGGTTGATAA TACACTTATG GTTGTGTTAG CAGTTCACTA CACACTGCTG AAACTAGGAA TCCAAGAAAG Query 98 CGAGTTTGAT GAATGCTGCA TCTTTTTCGC GAATGGAGAT GATCTATTAC TGGCAATGAG GCCAGACACA GCTCATTTAC |||||||||| ||||||| | |||||||||| ||||| ||| ||| |||| |||||||||| |||||| || || ||||||| Sbjct 84 CGAGTTTGAT AAATGCTGTA TCTTTTTCGC AAATGGTGAT GATTTATTGT TGGCAATGAG GCCAGATACG GCCCATTTAC Query 178 TGGATAAGTT TAGTGAGTGC TTTTCAGAGT TGGGACTCAA TTATGATTTT TCGTCGCGAA CCAGTAAGAA AGAAGAGCTA |||||||||| | |||| || ||||| || | |||||||||| |||||| ||| || || |||| | | |||||| |||||| ||| Sbjct 164 TGGATAAGTT TGGTGAATGT TTTTCTGAAT TGGGACTCAA TTATGACTTT TCATCACGAA CAAATAAGAA AGAAGATCTA Query 258 TGGTTTATGT CACACTGCGG AGTGAAACGT GATGGAATAT TCATACCGAA GCTGGAGCCT
         GAGAGAATTG TCTCCATTCT |||||||||| ||||||| || ||||||||| |||||||||| | || ||||| | |||||||| || || |||| | || ||||| Sbjct 244 TGGTTTATGT CACACTGTGG CGTGAAACGT GATGGAATAT TTATTCCGAA GTTGGAGCCT GAAAGGATTG TTTCAATTCT Query 338 TGAATGGGAT CGCTCACACG AACCGATTCA TCGATTGGAA GCAATATGTG CTGCGATGGT AGAATCATGG GGTTATGATG |||||||||| || ||||||| |||| ||||| |||| ||||| |||||||||| | |||||||| ||||||||| |||||||||| Sbjct 324 TGAATGGGAT CGTTCACACG AACCAATTCA TCGACTGGAA GCAATATGTG CCGCGATGGT GGAATCATGG GGTTATGATG Query 418 AACTTCTTCA TCATATCAGA AAATTCTATG CATGGGTATT GGGCCAAGCC CCATACAATG AATTAGCACG AAGTGGGAAG |||||||||| |||||| || |||||||||| ||||||| || || ||||||| |||||||| | || ||||||| || |||||| Sbjct 404 AACTTCTTCA TCATATTAGG AAATTCTATG CATGGGTTTT GGACCAAGCC CCATACAACG AACTAGCACG AAATGGGAAA Query 498 GCACCATACA TAGCTGAAAC TGCACTTAAA GCACTCTATA CTGGAGTCCA ACCTAGTGCT TCTGAATTAA GTGCGTATGC |||||||||| |||||||||| |||||| ||| |||||||||| |||| || || ||||| |||| |||| ||| | |||||||| | Sbjct 484 GCACCATACA TAGCTGAAAC TGCACTCAAA
         GCACTCTATA CTGGTGTTCA ACCTAATGCT TCTGRATTGA GTGCGTATAC Query 578 AAAAGTGCTT AACGAAATGT ATGATGATAG TGTACTTCAG GAGAATGAGT TAGAAGTATA CCATCAATCT AGTGAACGTA | |||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| || |||||| ||||| || | Sbjct 564 GAGAGTGCTC AAAGAAATGT ATGATGATAG TGTACTTCAG GAGAATGAGT TAGAAGTATA TCACCAATCT AGTGAGCGCA Query 658 CTGAATTCAA AGATGCAGGG GCGAACCCTC CAGCCCCTAA GCCTAAGGAT ATCCCTCCAC CACCCACAAT AACTGAGGTT |||||||||| ||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 644 CTGAATTCAA AGATGCAGGA GCGAACCCTC CAGCTCCTAA GCCTAAGGAT ATCCCTCCAC CACCCACAAT AACTGAGGTT Query 738 ACTGATCCAG AAGACCCAAA GCAGGCAGCT TTGAGAGCTG CACGAGCTAA GCAACCCGCA ACCATTCCAG AATCATATGG |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 724 ACTGATCCAG AAGACCCAAA GCAGGCAGCT TTGAGAGCCG CACGAGCTAA GCAACCCGCA ACCATTCCAG AATCATATGG Query 818 ACGAGACACT AGCAAGGATA AGGAATCAAT AGTGGGGGCA TCATCAAAGG GCGTGAGGGA CAAAGATGTA AACGTTGGTA
-        |||||||||| |||||||| | |||| ||||| |||||||||| ||||||||| | |||||||| ||||||||| |||||||||| Sbjct 804 ACGAGACACT AGCAAGGAGA AGGAGTCAAT AGTGGGGGCA TCATCAAAGA GTGTGAGGGA TAAAGATGTA AACGTTGGTA Query 898 CAGTTGGTAC GTTTGTCGTG CCACGTGTTA AGATGAATGC AAACAAGAAA AGGCAACCAA TGGTAAATGG AAGGGCCATT |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 884 CAGTTGGTAC GTTTGTCGTG CCACGTGYTA AGATGAATGC AAACAAGAAA AGGCAACCAA TGGTAAATGG AAGGGCCATT Query 978 ATAAATTTCC AACACTTGTC AACATATGAG CCAGAACAGT TTGAGGTTGC AAACACCCGG TCGACTCAAG AACAGTTTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 964 ATAAATTTCC AACACTTGTC AACATATGAG CCAGAACAGT TTGAGGTTGC AAACACCCGG TCGACTCAAG AACAGTTTCA Query 1058 AGCATGGTAT GAAGGAGTGA AAGGGGACTA TGGTGTTGAC GATACAGGAA TGGGGATCTT ATTGAATGGA TTAATGGTTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1044 AGCATGGTAT GAAGGAGTGA AAGGGGACTA TGGTGTTGAC GATACAGGAA
-        TGGGGATCTT ATTGAATGGA TTAATGGTTT Query 1138 GGTGCATTGA AAATGGCACA TCCCCAAATA TAAATGGTGT GTGGACAATG ATGGATGGTG ATGAGCAAGT GACATATCCA |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1124 GGTGCATTGA AAATGGCACA TCCCCAAATA TAAATGGTGY GTGGACAATG ATGGATGGTG ATGAGCAAGT GACATATCCA Query 1218 ATTAAACCAT TGTTGGACCA TGCAGTGCCT ACTTTTAGGC AGATTATGAC GCACTTCAGT GACGTTGCTG AAGCTTACAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1204 ATTAAACCAT TGTTGGACCA TGCAGTGCCT ACTTTTAGGC AGATTATGAC GCACTTCAGT GACGTTGCTG AAGCTTACAT Query 1298 AGAGATGCGA AACCGTACAA AGGCATACAT GCCAAGGTAT GGTCTACAAC GTAATTTGAC TGATATGAGT CTTGCGCGAT |||||||||| |||||||||| |||| ||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 1284 AGAGATGCGA AACCGTACAA AGGCGTACAT GCCAAGGTAT GGTCTACRAC GTAATTTGAC TGATATGAGT CTTGCGCGAT Query 1378 ATGCATTTGA TTTCTACGAG CTGCATTCAA CCACCCCTGC ACGTGCAAAA GAAGCACATT TACAGATGAA GGCAGCCGCA ||||||||||
-        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1364 ATGCATTTGA TTTCTACGAG CTGCATTCAA CCACCCCTGC ACGTGCAAAA GAAGCACATT TACAGATGAA GGCAGCCGCA Query 1458 CTTAAGAATG CGAAAAATCG GTTGTTTGGT TTGGACGGAA ACGTCTCCAC GCAAGAAGAA GATACGGAGA GGCACACGAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1444 CTTAAGAATG CGAAAAATCG GTTGTTTGGT TTGGACGGAA ACGTCTCCAC GCAAGAAGAA GATACGGAGA GGCACACGAC Query 1538 AACTGATGTT ACTAGAAATA TACATAACCT CTTAGGAATG AGGGGTGTGC AATAGGACAT CCTCTGCACT GTAGCTTATA |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 1524 AACTGATGTT ACTAGAAATA TRCATAACCT CTTAGGAATG AGGGGTGTGC AATAGGACAT CCTCTGCACT GTAGTTTATA Query 1618 CTTATGTTAT TCTTAGTATG CCTT |||||||||| |||||||| |||| Sbjct 1604 CTTATGTTAT CTTTAGTATG CCTT'
+        |||||||||| |||||||| | |||| ||||| |||||||||| ||||||||| | |||||||| ||||||||| |||||||||| Sbjct 804 ACGAGACACT AGCAAGGAGA AGGAGTCAAT AGTGGGGGCA TCATCAAAGA GTGTGAGGGA TAAAGATGTA AACGTTGGTA Query 898 CAGTTGGTAC GTTTGTCGTG CCACGTGTTA AGATGAATGC AAACAAGAAA AGGCAACCAA TGGTAAATGG AAGGGCCATT |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 884 CAGTTGGTAC GTTTGTCGTG CCACGTGYTA AGATGAATGC AAACAAGAAA AGGCAACCAA TGGTAAATGG AAGGGCCATT Query 978 ATAAATTTCC AACACTTGTC AACATATGAG CCAGAACAGT TTGAGGTTGC AAACACCCGG TCGACTCAAG AACAGTTTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 964 ATAAATTTCC AACACTTGTC AACATATGAG CCAGAACAGT TTGAGGTTGC AAACACCCGG TCGACTCAAG AACAGTTTCA Query 1058 AGCATGGTAT GAAGGAGTGA AAGGGGACTA TGGTGTTGAC GATACAGGAA TGGGGATCTT ATTGAATGGA TTAATGGTTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1044 AGCATGGTAT GAAGGAGTGA AAGGGGACTA TGGTGTTGAC
+        GATACAGGAA TGGGGATCTT ATTGAATGGA TTAATGGTTT Query 1138 GGTGCATTGA AAATGGCACA TCCCCAAATA TAAATGGTGT GTGGACAATG ATGGATGGTG ATGAGCAAGT GACATATCCA |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1124 GGTGCATTGA AAATGGCACA TCCCCAAATA TAAATGGTGY GTGGACAATG ATGGATGGTG ATGAGCAAGT GACATATCCA Query 1218 ATTAAACCAT TGTTGGACCA TGCAGTGCCT ACTTTTAGGC AGATTATGAC GCACTTCAGT GACGTTGCTG AAGCTTACAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1204 ATTAAACCAT TGTTGGACCA TGCAGTGCCT ACTTTTAGGC AGATTATGAC GCACTTCAGT GACGTTGCTG AAGCTTACAT Query 1298 AGAGATGCGA AACCGTACAA AGGCATACAT GCCAAGGTAT GGTCTACAAC GTAATTTGAC TGATATGAGT CTTGCGCGAT |||||||||| |||||||||| |||| ||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 1284 AGAGATGCGA AACCGTACAA AGGCGTACAT GCCAAGGTAT GGTCTACRAC GTAATTTGAC TGATATGAGT CTTGCGCGAT Query 1378 ATGCATTTGA TTTCTACGAG CTGCATTCAA CCACCCCTGC ACGTGCAAAA GAAGCACATT TACAGATGAA GGCAGCCGCA
+        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1364 ATGCATTTGA TTTCTACGAG CTGCATTCAA CCACCCCTGC ACGTGCAAAA GAAGCACATT TACAGATGAA GGCAGCCGCA Query 1458 CTTAAGAATG CGAAAAATCG GTTGTTTGGT TTGGACGGAA ACGTCTCCAC GCAAGAAGAA GATACGGAGA GGCACACGAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1444 CTTAAGAATG CGAAAAATCG GTTGTTTGGT TTGGACGGAA ACGTCTCCAC GCAAGAAGAA GATACGGAGA GGCACACGAC Query 1538 AACTGATGTT ACTAGAAATA TACATAACCT CTTAGGAATG AGGGGTGTGC AATAGGACAT CCTCTGCACT GTAGCTTATA |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 1524 AACTGATGTT ACTAGAAATA TRCATAACCT CTTAGGAATG AGGGGTGTGC AATAGGACAT CCTCTGCACT GTAGTTTATA Query 1618 CTTATGTTAT TCTTAGTATG CCTT |||||||||| |||||||| |||| Sbjct 1604 CTTATGTTAT CTTTAGTATG CCTT'
+      rank: 142
       taxonomy:
       - - Domain
         - No data
@@ -5373,9 +5508,12 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-      rank: 142
     - accession: MT270381
-      alignment: 'HSP 4/4 Alignment length: 28 Identity: 100% E-value: 0.0000631631 Bitscore: 55.9954 Query 1645 TTTAAATTCG TGTCTTTCAG TCCCGAAG |||||||||| |||||||||| |||||||| Sbjct 10570 TTTAAATTCG TGTCTTTCAG TCCCGAAG'
+      alignment: 'HSP 1/4 Alignment length: 486 Identity: 97.3% E-value: 0 Bitscore: 860.794 Query 1106 AATGGGGATC TTATTGAATG GATTAATGGT TTGGTGCATT GAAAATGGCA CATCCCCAAA TATAAATGGT GTGTGGACAA |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10035 AATGGGGATC TTATTGAATG GACTAATGGT TTGGTGCATT GAAAATGGCA CATCCCCAAA TATAAATGGT GTGTGGACAA Query 1186 TGATGGATGG TGATGAGCAA GTGACATATC CAATTAAACC ATTGTTGGAC CATGCAGTGC CTACTTTTAG GCAGATTATG |||||||||| |||||||||| |||||||| | |||||||||| ||| ||||| || ||||||| |||||||||| |||||||||| Sbjct 10115 TGATGGATGG TGATGAGCAA GTGACATACC CAATTAAACC ATTACTGGAC CACGCAGTGC CTACTTTTAG GCAGATTATG Query 1266 ACGCACTTCA GTGACGTTGC TGAAGCTTAC ATAGAGATGC GAAACCGTAC AAAGGCATAC ATGCCAAGGT ATGGTCTACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 10195 ACGCACTTCA GTGACGTTGC TGAAGCTTAC ATAGAGATGC GAAACCGTAC AAAGGCATAC ATGCCAAGGT ATGGTTTACA Query 1346 ACGTAATTTG ACTGATATGA GTCTTGCGCG ATATGCATTT
+        GATTTCTACG AGCTGCATTC AACCACCCCT GCACGTGCAA |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||| || ||| |||||||| | Sbjct 10275 ACGTAATTTG ACTGATATGA GTCTTGCGCG ATATGCATTT GATTTTTACG AGCTGCATTC AACTACACCT GCACGTGCTA Query 1426 AAGAAGCACA TTTACAGATG AAGGCAGCCG CACTTAAGAA TGCGAAAAAT CGGTTGTTTG GTTTGGACGG AAACGTCTCC |||||||||| |||||||||| || ||||||| |||||||||| |||| |||| |||||||||| |||||||||| |||||||||| Sbjct 10355 AAGAAGCACA TTTACAGATG AAAGCAGCCG CACTTAAGAA TGCGCGAAAT CGGTTGTTTG GTTTGGACGG AAACGTCTCC Query 1506 ACGCAAGAAG AAGATACGGA GAGGCACACG ACAACTGATG TTACTAGAAA TATACATAAC CTCTTAGGAA TGAGGGGTGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10435 ACGCAAGAAG AAGATACGGA GAGGCACACG ACAACTGATG TTACTAGAAA TATACATAAC CTCTTAGGAA TGAGGGGTGT Query 1586 GCAATA |||||| Sbjct 10515 GCAATA HSP 2/4 Alignment length: 227 Identity: 86.8% E-value: 4.56598e-52 Bitscore: 212.594 Query 288 GATGGAATAT TCATACCGAA GCTGGAGCCT GAGAGAATTG TCTCCATTCT
+        TGAATGGGAT CGCTCACACG AACCGATTCA ||||| | || ||||||| || || || ||| || || || | | || ||||| ||| ||||| || ||||||| | || || || Sbjct 9097 GATGGCACAT TCATACCTAA ACTTGAACCT GAAAGGATCG TTTCAATTCT TGAGTGGGAC CGTTCACACG AGCCAATCCA Query 368 TCGATTGGAA GCAATATGTG CTGCGATGGT AGAATCATGG GGTTATGATG AACTTCTTCA TCATATCAGA AAATTCTATG |||| ||||| |||||||||| | |||||||| ||||||||| |||||||||| |||||||||| |||||| || || ||||||| Sbjct 9177 TCGACTGGAA GCAATATGTG CCGCGATGGT GGAATCATGG GGTTATGATG AACTTCTTCA TCATATTAGG AAGTTCTATG Query 448 CATGGGTATT GGGCCAAGCC CCATACAATG AATTAGCACG AAGTGGGAAG GCACCATACA TAGCTGA ||||||| || || ||||||| |||||||| | || | ||||| || |||||| |||||||||| ||||||| Sbjct 9257 CATGGGTTTT GGACCAAGCC CCATACAACG AACTGGCACG AAATGGGAAA GCACCATACA TAGCTGA HSP 3/4 Alignment length: 98 Identity: 98% E-value: 6.3648e-42 Bitscore: 178.896 Query 1716 TTGCATTTGA GAAGTTGCCT TTCTATTACG TATCATAAGG GACTCTTAAA AGTGAGGAGT ACCTCGTAAG AAAAGCCTTT |||||||||| ||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||||
+        |||||||||| Sbjct 10641 TTGCATTTGA GAAGTCACCT TTCTATTACG TATCATAAGG GACTCTTAAA AGTGAGGAGT ACCTCGTAAG AAAAGCCTTT Query 1796 TTGGTTCGTG ATCGAGCC |||||||||| |||||||| Sbjct 10721 TTGGTTCGTG ATCGAGCC HSP 4/4 Alignment length: 28 Identity: 100% E-value: 0.0000631631 Bitscore: 55.9954 Query 1645 TTTAAATTCG TGTCTTTCAG TCCCGAAG |||||||||| |||||||||| |||||||| Sbjct 10570 TTTAAATTCG TGTCTTTCAG TCCCGAAG'
+      rank: 155
       taxonomy:
       - - Domain
         - No data
@@ -5393,10 +5531,10 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus gebatatae
-      rank: 155
     - accession: EF990654
       alignment: 'HSP 1/1 Alignment length: 483 Identity: 94.19999999999999% E-value: 0 Bitscore: 735.912 Query 1024 TTGCAAACAC CCGGTCGACT CAAGAACAGT TTCAAGCATG GTATGAAGGA GTGAAAGGGG ACTATGGTGT TGACGATACA |||| ||||| ||| ||||| ||||| || | | |||||||| |||||| ||| || ||||||| | || ||||| |||||| ||| Sbjct 0001 TTGCGAACAC CCGTTCGACC CAAGAGCAAT TCCAAGCATG GTATGAGGGA GTTAAAGGGG ATTACGGTGT TGACGACACA Query 1104 GGAATGGGGA TCTTATTGAA TGGATTAATG GTTTGGTGCA TTGAAAATGG CACATCCCCA AATATAAATG GTGTGTGGAC || ||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| Sbjct 0081 GGGATGGGGA TCTTATTGAA TGGACTAATG GTTTGGTGCA TTGAAAATGG CACATCCCCA AACATAAATG GTGTGTGGAC Query 1184 AATGATGGAT GGTGATGAGC AAGTGACATA TCCAATTAAA CCATTGTTGG ACCATGCAGT GCCTACTTTT AGGCAGATTA ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 0161 AATGATGGAC GGTGATGAGC AAGTGACATA TCCAATTAAA CCATTGTTGG ATCATGCAGT GCCTACTTTT AGGCAGATTA Query 1264 TGACGCACTT CAGTGACGTT GCTGAAGCTT
         ACATAGAGAT GCGAAACCGT ACAAAGGCAT ACATGCCAAG GTATGGTCTA |||||||||| |||||||||| |||||||| | | ||||| || |||||||||| |||||||| | |||||||||| ||||||||| Sbjct 0241 TGACGCACTT CAGTGACGTT GCTGAAGCCT ATATAGAAAT GCGAAACCGT ACAAAGGCGT ACATGCCAAG ATATGGTCTA Query 1344 CAACGTAATT TGACTGATAT GAGTCTTGCG CGATATGCAT TTGATTTCTA CGAGCTGCAT TCAACCACCC CTGCACGTGC |||||||||| |||||||||| |||||||||| |||||||||| |||| || || |||||||||| ||||| || | |||||||||| Sbjct 0321 CAACGTAATT TGACTGATAT GAGTCTTGCG CGATATGCAT TTGACTTTTA CGAGCTGCAT TCAACTACAC CTGCACGTGC Query 1424 AAAAGAAGCA CATTTACAGA TGAAGGCAGC CGCACTTAAG AATGCGAAAA ATCGGTTGTT TGGTTTGGAC GGAAACGTCT ||||||||| |||||||||| |||||||||| |||||||||| |||||| || |||||||||| |||||||||| |||||||||| Sbjct 0401 TAAAGAAGCA CATTTACAGA TGAAGGCAGC CGCACTTAAG AATGCGCGAA ATCGGTTGTT TGGTTTGGAC GGAAACGTCT Query 1504 CCA ||| Sbjct 0481 CCA'
+      rank: 174
       taxonomy:
       - - Domain
         - No data
@@ -5414,13 +5552,13 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-      rank: 174
     - accession: AB509460
       alignment: 'HSP 1/1 Alignment length: 1177 Identity: 91.8% E-value: 0 Bitscore: 1568.46 Query 582 GTGCTTAACG AAATGTATGA TGATAGTGTA CTTCAGGAGA ATGAGTTAGA AGTATACCAT CAATCTAGTG AACGTACTGA |||||||| | ||||||| || ||||||| | ||||| |||| ||||||| || |||||| ||| |||||| ||| | ||||| Sbjct 001 GTGCTTAATG AAATGTACGA TGATAGTATG CTTCAAGAGA ATGAGTTGGA AGTATATCAT CAATCTGGTG AGAAAACTGA Query 662 ATTCAAAGAT GCAGGGGCGA ACCCTCCAGC CCCTAAGCCT AAGGAT-ATC CCTCCACCAC CCACAATAAC TGAGGTTACT ||| |||||| || || || | ||||||||| ||||||| | || ||| | |||||||||| | |||||||| |||| | | Sbjct 081 ATTTAAAGAT GCTGGAGCAA ACCCTCCAGA CCCTAAGTCC AA-GATCAAT CCTCCACCAC CTACAATAAC TGAGATCGTT Query 742 GATCCAGAAG ACCCAAAGCA GGCAGCTTTG AGAGCTGCAC GAGCTAAGCA ACCCGCAACC ATTCCAGAAT CATATGGACG ||||| || | |||| ||||| |||||||| |||||||||| |||| || || |||||||||| |||||||||| ||||||| || Sbjct 161 GATCCGGAGG ACCCGAAGCA AGCAGCTTTA AGAGCTGCAC GAGCAAAACA ACCCGCAACC ATTCCAGAAT CATATGGGCG Query 822 AGACACTAGC AAGGATAAGG AATCAATAGT GGGGGCATCA TCAAAGGGCG TGAGGGACAA
         AGATGTAAAC GTTGGTACAG || || ||| || || |||| |||||||||| ||| ||||| |||||||| | |||| || || ||| || || ||||| |||| Sbjct 241 TGATACGAGC AAAGAAAAGG AATCAATAGT GGGAACATCA TCAAAGGGTG TGAGAGATAA AGACGTTAAT GTTGGCACAG Query 902 TTGGTACGTT TGTCGTGCCA CGTGTTAAGA TGAATGCAAA CAAGAAAAGG CAACCAATGG TAAATGGAAG GGCCATTATA ||||||| || ||| || ||| |||||||||| |||||||||| ||||| || |||||||||| | |||||||| ||||||||| Sbjct 321 TTGGTACATT TGTTGTACCA CGTGTTAAGA TGAATGCAAA TAAGAAGAGA CAACCAATGG TCAATGGAAG AGCCATTATA Query 982 AATTTCCAAC ACTTGTCAAC ATATGAGCCA GAACAGTTTG AGGTTGCAAA CACCCGGTCG ACTCAAGAAC AGTTTCAAGC |||||||||| |||||||||| |||||| ||| || |||| || | ||||| || |||||| || || ||||| | | || ||||| Sbjct 401 AATTTCCAAC ACTTGTCAAC ATATGAACCA GAGCAGTATG AAGTTGCGAA CACCCGTTCA ACCCAAGAGC AATTCCAAGC Query 1062 ATGGTATGAA GGAGTGAAAG GGGACTATGG TGTTGACGAT ACAGGAATGG GGATCTTATT GAATGGATTA ATGGTTTGGT ||||||||| ||||| |||| |||| || || ||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 0481 ATGGTATGAG GGAGTTAAAG GGGATTACGG
         TGTTGACGAC ACAGGAATGG GGATCTTATT GAATGGACTA ATGGTTTGGT Query 1142 GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG GACAATGATG GATGGTGATG AGCAAGTGAC ATATCCAATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| Sbjct 0561 GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG GACAATGATG GACGGTGATG AGCAAGTGAC ATATCCAATT Query 1222 AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA TTATGACGCA CTTCAGTGAC GTTGCTGAAG CTTACATAGA |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | || ||||| Sbjct 0641 AAACCATTGT TGGATCATGC AGTGCCTACT TTTAGGCAGA TTATGACGCA CTTCAGTGAC GTTGCTGAAG CCTATATAGA Query 1302 GATGCGAAAC CGTACAAAGG CATACATGCC AAGGTATGGT CTACAACGTA ATTTGACTGA TATGAGTCTT GCGCGATATG ||||||||| |||||||||| | |||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0721 AATGCGAAAC CGTACAAAGG CGTACATGCC AAGATATGGT CTACAACGTA ATTTGACTGA TATGAGTCTT GCGCGATATG Query 1382 CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG TGCAAAAGAA GCACATTTAC AGATGAAGGC
         AGCCGCACTT |||||||||| ||||||||| |||||||| | | |||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 0801 CATTTGATTT TTACGAGCTG CATTCAACTA CACCTGCACG TGCTAAAGAA GCACATTTAC AGATGAAGGC AGCCGCACTT Query 1462 AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG TCTCCACGCA AGAAGAAGAT ACGGAGAGGC ACACGACAAC ||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0881 AAGAATGCGC GAAATCGGTT GTTTGGTTTG GACGGAAACG TCTCCACGCA AGAAGAAGAT ACGGAGAGGC ACACGACAAC Query 1542 TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCAAT AGGACATCCT CTGCACTGTA GCTTATACTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0961 TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCAAT AGGACATCCT CTGCACTGTA GCTTATACTT Query 1622 ATGTTATTCT TAGTATGCCT TTATTTTAAA TTCGTGTCTT TCAGTCCCGA AGGAGATGGT TGAGTGCATA ACATGGTGGG ||||||| | |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| Sbjct 1041 ATGTTATCTT TAGTATGCCT TTAATTTAAA
         TTCGTGTCTT TCAGTCCCGA AGGAGATGGT TGAATGCATA ACATGGTGGG Query 1702 ATTACATCTC GGTTATTGCA TTTGAGAAGT TGCCTTTCTA TTA-CGTATC ATAAGGG |||| ||||| |||||||||| |||||||||| |||||||| ||| |||||| ||||||| Sbjct 1121 ATTATATCTC GGTTATTGCA TTTGAGAAGT CACCTTTCTA TTACCGTATC ATAAGGG'
+      rank: 290
       taxonomy:
       - - Domain
         - No data
@@ -5438,15 +5576,15 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-      rank: 290
     - accession: MN728808
       alignment: 'HSP 1/1 Alignment length: 1802 Identity: 91.5% E-value: 0 Bitscore: 2359.39 Query 12 GGACAGCCAT CCACTGTGGT TGATAACACA CTTATGGTTG TGTTAGCAGT ACACTACACA CTGCTGAAAC TAGGTGTTCA |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| ||||||||| |||||||||| |||| | || Sbjct 9195 GGACAGCCAT CCACTGTGGT TGATAATACA CTTATGGTTG TGTTAGCAGT TCACTACACA CTGCTGAAAC TAGGAATCCA Query 92 GGAGAGCGAG TTTGATGAAT GCTGCATCTT TTTCGCGAAT GGAGATGATC TATTACTGGC AATGAGGCCA GACACAGCTC || |||||| |||||| ||| |||| |||| |||||| ||| || |||||| |||| |||| |||||||||| || ||||| | Sbjct 9275 AGAAAGCGAG TTTGATAAAT GCTGTGTCTT TTTCGCAAAT GGTGATGATT TATTGTTGGC AATGAGGCCA GATACAGCCC Query 172 ATTTACTGGA TAAGTTTAGT GAGTGCTTTT CAGAGTTGGG ACTCAATTAT GATTTTTCGT CGCGAACCAG TAAGAAAGAA || ||||||| ||||||| || || || |||| | || || || |||||||||| || ||||| | | ||||| | ||| || ||| Sbjct 9355 ATCTACTGGA TAAGTTTGGT GAATGTTTTT CTGAATTAGG ACTCAATTAT GACTTTTCAT CACGAACAAA TAATAAGGAA Query 252 GAGCTATGGT TTATGTCACA CTGCGGAGTG AAACGTGATG GAATATTCAT
         ACCGAAGCTG GAGCCTGAGA GAATTGTCTC || ||||||| |||||||||| ||| || ||| |||||||||| | ||||| || |||||| || |||||||| | | ||||| || Sbjct 9435 GATCTATGGT TTATGTCACA CTGTGGCGTG AAACGTGATG GGATATTTAT TCCGAAGTTG GAGCCTGAAA GGATTGTTTC Query 332 CATTCTTGAA TGGGATCGCT CACACGAACC GATTCATCGA TTGGAAGCAA TATGTGCTGC GATGGTAGAA TCATGGGGTT ||||||||| |||||||| | ||||||| || ||||||||| ||||||||| ||||||| || |||||| ||| |||||||||| Sbjct 9515 GATTCTTGAA TGGGATCGTT CACACGAGCC AATTCATCGA CTGGAAGCAA TATGTGCCGC GATGGTGGAA TCATGGGGTT Query 412 ATGATGAACT TCTTCATCAT ATCAGAAAAT TCTATGCATG GGTATTGGGC CAAGCCCCAT ACAATGAATT AGCACGAAGT |||||||||| |||||||||| || || |||| | || ||||| ||| |||| | |||||||||| |||| ||||| |||||||| | Sbjct 9595 ATGATGAACT TCTTCATCAT ATTAGGAAAT TTTACGCATG GGTTTTGGAC CAAGCCCCAT ACAACGAATT AGCACGAAAT Query 492 GGGAAGGCAC CATACATAGC TGAAACTGCA CTTAAAGCAC TCTATACTGG AGTCCAACCT AGTGCTTCTG AATTAAGTGC ||||| |||| |||||||||| |||||||||| |||||||| | |||||||||| || |||||| | |||||||| |||| ||||| Sbjct 9675 GGGAAAGCAC CATACATAGC
         TGAAACTGCA CTTAAAGCGC TCTATACTGG TGTTCAACCT AATGCTTCTG AATTGAGTGC Query 572 GTATGCAAAA GTGCTTAACG AAATGTATGA TGATAGTGTA CTTCAGGAGA ATGAGTTAGA AGTATACCAT CAATCTAGTG |||| | | | ||||| || | |||||||||| ||| ||| || || || |||| |||| || || |||||| ||| ||||||| || Sbjct 9755 GTATACGAGA GTGCTCAAAG AAATGTATGA TGACAGTATA CTCCAAGAGA ATGATTTGGA AGTATATCAT CAATCTAATG Query 652 AACGTACTGA ATTCAAAGAT GCAGGGGCGA ACCCTCCAGC CCCTAAGCCT AAGGATATCC CTCCACCACC CACAATAACT | | ||||| |||||||||| ||||| |||| | |||||||| ||||||||| || || || | |||||||||| |||||||||| Sbjct 9835 AGAGCACTGA ATTCAAAGAT GCAGGAGCGA ATCCTCCAGC TCCTAAGCCT AAAGACATTC CTCCACCACC CACAATAACT Query 732 GAGGTTACTG ATCCAGAAGA CCCAAAGCAG GCAGCTTTGA GAGCTGCACG AGCTAAGCAA CCCGCAACCA TTCCAGAATC || | |||| ||||||| || |||||||||| |||||||||| ||||||||| ||| |||||| |||||| || ||||||| || Sbjct 9915 GAAATCACTG ATCCAGAGGA CCCAAAGCAG GCAGCTTTGA AAGCTGCACG AGCAAAGCAA CCCGCAGTCA TTCCAGACTC Query 812 ATATGGACGA GACACTAGCA AGGATAAGGA ATCAATAGTG GGGGCATCAT CAAAGGGCGT GAGGGACAAA
         GATGTAAACG ||||||||| ||||| || | | || | ||| ||||||||| ||| |||||| ||||||| || |||||| ||| ||||| || | Sbjct 9995 GTATGGACGA GACACGAGTA AAGAAAGGGA GTCAATAGTG GGGACATCAT CAAAGGGTGT GAGGGATAAA GATGTGAATG Query 892 TTGGTACAGT TGGTACGTTT GTCGTGCCAC GTGTTAAGAT GAATGCAAAC AAGAAAAGGC AACCAATGGT AAATGGAAGG |||| || || |||||| ||| || ||||||| |||| ||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 10075 TTGGCACCGT TGGTACATTT GTTGTGCCAC GTGTCAAGAT GAATGCAAAC AAGAAAAGGC AACCAATGGT CAATGGAAGG Query 972 GCCATTATAA ATTTCCAACA CTTGTCAACA TATGAGCCAG AACAGTTTGA GGTTGCAAAC ACCCGGTCGA CTCAAGAACA |||||||||| ||||||| || |||||||||| ||||| |||| | |||||||| |||||||| |||||||||| |||||||||| Sbjct 10155 GCCATTATAA ATTTCCAGCA CTTGTCAACA TATGAACCAG AGCAGTTTGA AGTTGCAAAT ACCCGGTCGA CTCAAGAACA Query 1052 GTTTCAAGCA TGGTATGAAG GAGTGAAAGG GGACTATGGT GTTGACGATA CAGGAATGGG GATCTTATTG AATGGATTAA ||| |||||| |||||||||| |||| ||||| ||| |||||| |||||||| | |||||||||| |||||||||| |||||| ||| Sbjct 10235 GTTCCAAGCA TGGTATGAAG GAGTCAAAGG
         GGATTATGGT GTTGACGACA CAGGAATGGG GATCTTATTG AATGGACTAA Query 1132 TGGTTTGGTG CATTGAAAAT GGCACATCCC CAAATATAAA TGGTGTGTGG ACAATGATGG ATGGTGATGA GCAAGTGACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10315 TGGTTTGGTG CATTGAAAAT GGCACATCCC CAAATATAAA TGGTGTGTGG ACAATGATGG ATGGTGATGA GCAAGTGACA Query 1212 TATCCAATTA AACCATTGTT GGACCATGCA GTGCCTACTT TTAGGCAGAT TATGACGCAC TTCAGTGACG TTGCTGAAGC |||||||||| ||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10395 TATCCAATTA AACCATTACT GGACCATGCA GTGCCTACTT TTAGGCAGAT TATGACGCAC TTCAGTGACG TTGCTGAAGC Query 1292 TTACATAGAG ATGCGAAACC GTACAAAGGC ATACATGCCA AGGTATGGTC TACAACGTAA TTTGACTGAT ATGAGTCTTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10475 TTACATAGAG ATGCGAAACC GTACAAAGGC ATACATGCCA AGGTATGGTC TACAACGTAA TTTGACTGAT ATGAGTCTTG Query 1372 CGCGATATGC ATTTGATTTC TACGAGCTGC ATTCAACCAC CCCTGCACGT GCAAAAGAAG CACATTTACA
-        GATGAAGGCA |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| || ||||||| |||| ||||| |||||||||| Sbjct 10555 CGCGATATGC ATTTGATTTC TACGAGCTGC ACTCAACCAC CCCTGCACGT GCTAAAGAAG CACAATTACA GATGAAGGCA Query 1452 GCCGCACTTA AGAATGCGAA AAATCGGTTG TTTGGTTTGG ACGGAAACGT CTCCACGCAA GAAGAAGATA CGGAGAGGCA |||||||||| |||||||| | |||||||||| |||||||||| | |||||||| |||||||||| ||||| |||| |||||||||| Sbjct 10635 GCCGCACTTA AGAATGCGCA AAATCGGTTG TTTGGTTTGG ATGGAAACGT CTCCACGCAA GAAGAGGATA CGGAGAGGCA Query 1532 CACGACAACT GATGTTACTA GAAATATACA TAACCTCTTA GGAATGAGGG GTGTGCAATA GGACATCCTC TGCACTGTAG ||| | ||| |||||||| | ||| | | | ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10715 CACTGCGACT GATGTTACAA GAATTGTGTA TAAGAGACAG GGAATGAGGG GTGTGCAATA GGACATCCTC TGCACTGTAG Query 1612 CTTATACTTA TGTTATTCTT AGTATGCCTT TATTTTAAAT TCGTGTCTTT CAGTCCCGAA GGAGATGGTT GAGTGCATAA ||||||||| |||||| || |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10795 TTTATACTTA TGTTATCTTT AGTATGCCTT TAATTTAAAT
-        TCGTGTCTTT CAGTCCCGAA GGAGATGGTT GAGTGCATAA Query 1692 CATGGTGGGA TTACATCTCG GTTATTGCAT TTGAGAAGTT GCCTTTCTAT TACGTATCAT AAGGGACTCT TAAAAGTGAG |||||||||| | | |||||| |||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 10875 CATGGTGGGA TGATATCTCG GTTATTGCAT TTGAGAAGTC GCCTTACTAT TACGTATCAT AAGGGACTCT TAAAAGTGAG Query 1772 GAGTACCTCG TAAGAAAAGC CTTTTTGGTT CGTGATCGAG CC || ||||||| |||||||||| |||||||||| |||||||||| || Sbjct 10955 GAATACCTCG TAAGAAAAGC CTTTTTGGTT CGTGATCGAG CC'
+        GATGAAGGCA |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| || ||||||| |||| ||||| |||||||||| Sbjct 10555 CGCGATATGC ATTTGATTTC TACGAGCTGC ACTCAACCAC CCCTGCACGT GCTAAAGAAG CACAATTACA GATGAAGGCA Query 1452 GCCGCACTTA AGAATGCGAA AAATCGGTTG TTTGGTTTGG ACGGAAACGT CTCCACGCAA GAAGAAGATA CGGAGAGGCA |||||||||| |||||||| | |||||||||| |||||||||| | |||||||| |||||||||| ||||| |||| |||||||||| Sbjct 10635 GCCGCACTTA AGAATGCGCA AAATCGGTTG TTTGGTTTGG ATGGAAACGT CTCCACGCAA GAAGAGGATA CGGAGAGGCA Query 1532 CACGACAACT GATGTTACTA GAAATATACA TAACCTCTTA GGAATGAGGG GTGTGCAATA GGACATCCTC TGCACTGTAG ||| | ||| |||||||| | ||| | | | ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10715 CACTGCGACT GATGTTACAA GAATTGTGTA TAAGAGACAG GGAATGAGGG GTGTGCAATA GGACATCCTC TGCACTGTAG Query 1612 CTTATACTTA TGTTATTCTT AGTATGCCTT TATTTTAAAT TCGTGTCTTT CAGTCCCGAA GGAGATGGTT GAGTGCATAA ||||||||| |||||| || |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10795 TTTATACTTA TGTTATCTTT AGTATGCCTT
+        TAATTTAAAT TCGTGTCTTT CAGTCCCGAA GGAGATGGTT GAGTGCATAA Query 1692 CATGGTGGGA TTACATCTCG GTTATTGCAT TTGAGAAGTT GCCTTTCTAT TACGTATCAT AAGGGACTCT TAAAAGTGAG |||||||||| | | |||||| |||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 10875 CATGGTGGGA TGATATCTCG GTTATTGCAT TTGAGAAGTC GCCTTACTAT TACGTATCAT AAGGGACTCT TAAAAGTGAG Query 1772 GAGTACCTCG TAAGAAAAGC CTTTTTGGTT CGTGATCGAG CC || ||||||| |||||||||| |||||||||| |||||||||| || Sbjct 10955 GAATACCTCG TAAGAAAAGC CTTTTTGGTT CGTGATCGAG CC'
+      rank: 346
       taxonomy:
       - - Domain
         - No data
@@ -5464,15 +5602,15 @@ components:
         - Potyvirus
       - - Species
         - Ipomoea batatas potyvirus
-      rank: 346
     - accession: AB438224
       alignment: 'HSP 1/1 Alignment length: 1779 Identity: 90.60000000000001% E-value: 0 Bitscore: 2200.8 Query 36 AACACACTTA TGGTTGTGTT AGCAGTACAC TACACACTGC TGAAACTAGG TGTTCAGGAG AGCGAGTTTG ATGAATGCTG |||||||||| ||||||| || |||||||||| |||||||||| | |||||||| | ||||| || ||||||| || ||||||| Sbjct 04 AACACACTTA TGGTTGTATT AGCAGTACAC TACACACTGC TAAAACTAGG CATCCAGGAA AGTGAGTTTG ATAAATGCTG Query 116 CATCTTTTTC GCGAATGGAG ATGATCTATT ACTGGCAATG AGGCCAGACA CAGCTCATTT ACTGGATAAG TTTAGTGAGT |||||||| |||||||| | | ||| |||| | |||||||| |||||||| | |||| ||||| ||||||| |||||||||| Sbjct 084 TGTCTTTTTC GCGAATGGTG ACGATTTATT ATTGGCAATG AGGCCAGATA CAGCCCATTT ACTGGATGCA TTTAGTGAGT Query 196 GCTTTTCAGA GTTGGGACTC AATTATGATT TTTCGTCGCG AACCAGTAAG AAAGAAGAGC TATGGTTTAT GTCACACTGC ||||||| || |||||||||| || ||||| | |||| ||||| ||| | |||| ||||| || ||||||| || ||| ||||| Sbjct 164 GCTTTTCCGA GTTGGGACTC AACTATGACT TTTCATCGCG AACAAATAAG AAAGAGGATT TATGGTTCAT GTCGCACTGT Query 276 GGAGTGAAAC GTGATGGAAT ATTCATACCG AAGCTGGAGC CTGAGAGAAT
         TGTCTCCATT CTTGAATGGG ATCGCTCACA |||||||||| | |||||||| |||||| ||| ||| |||||| |||||||||| ||||||||| ||||| |||| |||| ||||| Sbjct 244 GGAGTGAAAC GCGATGGAAT ATTCATTCCG AAGTTGGAGC CTGAGAGAAT AGTCTCCATT CTTGAGTGGG ATCGTTCACA Query 356 CGAACCGATT CATCGATTGG AAGCAATATG TGCTGCGATG GTAGAATCAT GGGGTTATGA TGAACTTCTT CATCATATCA ||| || ||| |||||| ||| |||||||||| ||| || ||| || || |||| |||||||||| |||||||||| |||||||||| Sbjct 324 CGAGCCTATT CATCGACTGG AAGCAATATG TGCCGCAATG GTGGAGTCAT GGGGTTATGA TGAACTTCTT CATCATATCA Query 436 GAAAATTCTA TGCATGGGTA TTGGGCCAAG CCCCATACAA TGAATTAGCA CGAAGTGGGA AGGCACCATA CATAGCTGAA |||| ||||| |||||||| |||| ||||| |||||||||| ||||||| || ||| |||||| |||| ||||| |||||||||| Sbjct 404 GAAAGTTCTA CGCATGGGTC TTGGACCAAG CCCCATACAA TGAATTATCA CGAGGTGGGA AGGCCCCATA CATAGCTGAA Query 516 ACTGCACTTA AAGCACTCTA TACTGGAGTC CAACCTAGTG CTTCTGAATT AAGTGCGTAT GCAAAAGTGC TTAACGAAAT || ||||| | |||||||||| ||||| ||||||||| ||||||| | |||| |||| ||| ||||| |||| ||||| Sbjct 484 ACCGCACTCA AAGCACTCTA CACTGGTTAT
         CAACCTAGTA TTTCTGAACT GAGTGTGTAT ACAAGAGTGC TTAATGAAAT Query 596 GTATGATGAT AGTGTACTTC AGGAGAATGA GTTAGAAGTA TACCATCAAT CTAGTGAACG TACTGAATTC AAAGATGCAG ||| |||||| ||| | |||| | |||||||| ||| ||||| || ||||||| || |||| |||||||| |||||||| | Sbjct 564 GTACGATGAT AGTATGCTTC AAGAGAATGA GTTGGAAGTG TATCATCAAT CTGGTGAGAA AACTGAATTT AAAGATGCTG Query 676 GGGCGAACCC TCCAGCCCCT AAGCCTAAGG AT-ATCCCTC CACCACCCAC AATAACTGAG GTTACTGATC CAGAAGACCC | || ||||| ||||| |||| ||| | || | || | |||| |||||| || |||||||||| | ||||| | || ||||| Sbjct 644 GAGCAAACCC TCCAGACCCT AAGTCCAA-G ATCAATCCTC CACCACATAC AATAACTGAG ATCGTTGATC CGGAGGACCC Query 756 AAAGCAGGCA GCTTTGAGAG CTGCACGAGC TAAGCAACCC GCAACCATTC CAGAATCATA TGGACGAGAC ACTAGCAAGG ||||| ||| ||||| | || |||||||||| || |||||| |||||||||| |||||||||| ||| || || || ||||| | Sbjct 724 GAAGCAAGCA GCTTTAAAAG CTGCACGAGC AAAACAACCC GCAACCATTC CAGAATCATA TGGGCGTGAT ACGAGCAAAG Query 836 ATAAGGAATC AATAGTGGGG GCATCATCAA AGGGCGTGAG GGACAAAGAT GTAAACGTTG GTACAGTTGG TACGTTTGTC | ||||||||
         ||||||||| ||||||||| |||| ||||| || ||||| || || |||| | |||||||| ||| ||||| Sbjct 804 AAAAGGAATC AATAGTGGGA ACATCATCAA AGGGTGTGAG AGATAAAGAC GTTAATGTTG GCACAGTTGG TACATTTGTT Query 916 GTGCCACGTG TTAAGATGAA TGCAAACAAG AAAAGGCAAC CAATGGTAAA TGGAAGGGCC ATTATAAATT TCCAACACTT || ||||||| |||||||||| |||||| ||| || || |||| ||||||| || |||||| ||| |||||||||| |||||||||| Sbjct 884 GTACCACGTG TTAAGATGAA TGCAAATAAG AAGAGACAAC CAATGGTCAA TGGAAGAGCC ATTATAAATT TCCAACACTT Query 996 GTCAACATAT GAGCCAGAAC AGTTTGAGGT TGCAAACACC CGGTCGACTC AAGAACAGTT TCAAGCATGG TATGAAGGAG |||||||||| || ||||| | ||| ||| || ||| |||||| || || || | |||| || || ||||||||| ||||| |||| Sbjct 964 GTCAACATAT GAACCAGAGC AGTATGAAGT TGCGAACACC CGTTCAACCC AAGAGCAATT CCAAGCATGG TATGAGGGAG Query 1076 TGAAAGGGGA CTATGGTGTT GACGATACAG GAATGGGGAT CTTATTGAAT GGATTAATGG TTTGGTGCAT TGAAAATGGC | |||||||| || |||||| ||||| |||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| Sbjct 1044 TTAAAGGGGA TTACGGTGTT GACGACACAG GAATGGGGAT CTTATTGAAT GGACTAATGG
-        TTTGGTGCAT TGAAAATGGC Query 1156 ACATCCCCAA ATATAAATGG TGTGTGGACA ATGATGGATG GTGATGAGCA AGTGACATAT CCAATTAAAC CATTGTTGGA |||||||||| |||||||||| |||||||||| |||||||| | |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 1124 ACATCCCCAA ATATAAATGG TGTGTGGACA ATGATGGACG GTGACGAGCA AGTGACATAT CCAATTAAAC CATTGTTGGA Query 1236 CCATGCAGTG CCTACTTTTA GGCAGATTAT GACGCACTTC AGTGACGTTG CTGAAGCTTA CATAGAGATG CGAAACCGTA ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || ||||| ||| |||||||||| Sbjct 1204 TCATGCAGTG CCTACTTTTA GGCAGATTAT GACGCACTTC AGTGACGTTG CTGAAGCCTA TATAGAAATG CGAAACCGTA Query 1316 CAAAGGCATA CATGCCAAGG TATGGTCTAC AACGTAATTT GACTGATATG AGTCTTGCGC GATATGCATT TGATTTCTAC ||||||| || ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| Sbjct 1284 CAAAGGCGTA CATGCCAAGA TATGGTCTAC AACGTAATTT GACTGATATG AGTCTTGCGC GATATGCATT TGATTTTTAC Query 1396 GAGCTGCATT CAACCACCCC TGCACGTGCA AAAGAAGCAC ATTTACAGAT GAAGGCAGCC GCACTTAAGA ATGCGAAAAA |||||||||| |||| || ||
-        ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| ||| Sbjct 1364 GAGCTGCATT CAACTACACC TGCACGTGCT AAAGAAGCAC ATTTACAGAT GAAGGCAGCC GCACTTAAGA ATGCGCGAAA Query 1476 TCGGTTGTTT GGTTTGGACG GAAACGTCTC CACGCAAGAA GAAGATACGG AGAGGCACAC GACAACTGAT GTTACTAGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1444 TCGGTTGTTT GGTTTGGACG GAAACGTCTC CACGCAAGAA GAAGATACGG AGAGGCACAC GACAACTGAT GTTACTAGAA Query 1556 ATATACATAA CCTCTTAGGA ATGAGGGGTG TGCAATAGGA CATCCTCTGC ACTGTAGCTT ATACTTATGT TATTCTTAGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| ||||| Sbjct 1524 ATATACATAA CCTCTTAGGA ATGAGGGGTG TGCAATAGGA CATCCTCTGC ACTGTAGCTT ATACTTATGT TATCTTTAGT Query 1636 ATGCCTTTAT TTTAAATTCG TGTCTTTCAG TCCCGAAGGA GATGGTTGAG TGCATAACAT GGTGGGATTA CATCTCGGTT ||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1604 ATGCCTTTAA TTTAAATTCG TGTCTTTCAG TCCCGAAGGA GATGGTTGAA TGCATAACAT GGTGGGATTA
-        TATCTCGGTT Query 1716 ATTGCATTTG AGAAGTTGCC TTTCTATTAC GTATCATAAG GGACTCTTAA AAGTGAGGAG TACCTCGTAA GAAAAGCCTT |||||||||| |||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||| ||||| |||| Sbjct 1684 ATTGCATTTG AGAAGTCACC TTTCTATTAC GTATCATAAG GGACTCTTAA AAGTGAGGAG TACCTCGTGG GAAAAACCTT Query 1796 TTTGGTTCGT GATCGAGCC |||||||||| ||||||||| Sbjct 1764 TTTGGTTCGT GATCGAGCC'
+        TTTGGTGCAT TGAAAATGGC Query 1156 ACATCCCCAA ATATAAATGG TGTGTGGACA ATGATGGATG GTGATGAGCA AGTGACATAT CCAATTAAAC CATTGTTGGA |||||||||| |||||||||| |||||||||| |||||||| | |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 1124 ACATCCCCAA ATATAAATGG TGTGTGGACA ATGATGGACG GTGACGAGCA AGTGACATAT CCAATTAAAC CATTGTTGGA Query 1236 CCATGCAGTG CCTACTTTTA GGCAGATTAT GACGCACTTC AGTGACGTTG CTGAAGCTTA CATAGAGATG CGAAACCGTA ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || ||||| ||| |||||||||| Sbjct 1204 TCATGCAGTG CCTACTTTTA GGCAGATTAT GACGCACTTC AGTGACGTTG CTGAAGCCTA TATAGAAATG CGAAACCGTA Query 1316 CAAAGGCATA CATGCCAAGG TATGGTCTAC AACGTAATTT GACTGATATG AGTCTTGCGC GATATGCATT TGATTTCTAC ||||||| || ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| Sbjct 1284 CAAAGGCGTA CATGCCAAGA TATGGTCTAC AACGTAATTT GACTGATATG AGTCTTGCGC GATATGCATT TGATTTTTAC Query 1396 GAGCTGCATT CAACCACCCC TGCACGTGCA AAAGAAGCAC ATTTACAGAT GAAGGCAGCC GCACTTAAGA ATGCGAAAAA |||||||||| |||| ||
+        || ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| ||| Sbjct 1364 GAGCTGCATT CAACTACACC TGCACGTGCT AAAGAAGCAC ATTTACAGAT GAAGGCAGCC GCACTTAAGA ATGCGCGAAA Query 1476 TCGGTTGTTT GGTTTGGACG GAAACGTCTC CACGCAAGAA GAAGATACGG AGAGGCACAC GACAACTGAT GTTACTAGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1444 TCGGTTGTTT GGTTTGGACG GAAACGTCTC CACGCAAGAA GAAGATACGG AGAGGCACAC GACAACTGAT GTTACTAGAA Query 1556 ATATACATAA CCTCTTAGGA ATGAGGGGTG TGCAATAGGA CATCCTCTGC ACTGTAGCTT ATACTTATGT TATTCTTAGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| ||||| Sbjct 1524 ATATACATAA CCTCTTAGGA ATGAGGGGTG TGCAATAGGA CATCCTCTGC ACTGTAGCTT ATACTTATGT TATCTTTAGT Query 1636 ATGCCTTTAT TTTAAATTCG TGTCTTTCAG TCCCGAAGGA GATGGTTGAG TGCATAACAT GGTGGGATTA CATCTCGGTT ||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1604 ATGCCTTTAA TTTAAATTCG TGTCTTTCAG TCCCGAAGGA GATGGTTGAA TGCATAACAT
+        GGTGGGATTA TATCTCGGTT Query 1716 ATTGCATTTG AGAAGTTGCC TTTCTATTAC GTATCATAAG GGACTCTTAA AAGTGAGGAG TACCTCGTAA GAAAAGCCTT |||||||||| |||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||| ||||| |||| Sbjct 1684 ATTGCATTTG AGAAGTCACC TTTCTATTAC GTATCATAAG GGACTCTTAA AAGTGAGGAG TACCTCGTGG GAAAAACCTT Query 1796 TTTGGTTCGT GATCGAGCC |||||||||| ||||||||| Sbjct 1764 TTTGGTTCGT GATCGAGCC'
+      rank: 434
       taxonomy:
       - - Domain
         - No data
@@ -5490,12 +5628,12 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-      rank: 434
     - accession: AJ010699
       alignment: 'HSP 1/1 Alignment length: 932 Identity: 90.5% E-value: 0 Bitscore: 1142.28 Query 659 TGAATTCAAA GATGCAGGGG CGAACCCTCC AGCCCCTAAG CCTAAGGAT- ATCCCTCCAC CACCCACAAT AACTGAGGTT |||||| ||| ||||| || | | | ||||| |||||| ||| | || ||| | ||||||| |||| || || ||||||| | Sbjct 015 TGAATTTAAA GATGCTGGAG CAGATCCTCC AGCCCCGAAG TCCAA-GATC AATCCTCCAC CACCTACGAT AACTGAGATC Query 739 ACTGATCCAG AAGACCCAAA GCAGGCAGCT TTGAGAGCTG CACGAGCTAA GCAACCCGCA ACCATTCCAG AATCATATGG |||||| | | ||||| || || ||| ||| || | ||| | ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 095 GTTGATCCGG AGGACCCGAA GCTGGCNGCT TTAAAAGCCG CACGAGCAAA GCAACCCGCA ACCATTCCAG AATCATATGG Query 819 ACGAGACACT AGCAAGGATA AGGAATCAAT AGTGGGGGCA TCATCAAAGG GCGTGAGGGA CAAAGATGTA AACGTTGGTA || || || || || || | | |||||||| |||||| || |||||||||| | ||||| || ||||| || || ||||||| Sbjct 175 GCGTGATACG AGTAAAGAAA AAGAATCAAT AGTGGGAACA TCATCAAAGG GTGTGAGAGA TAAAGACGTT AATGTTGGTA Query 899 CAGTTGGTAC GTTTGTCGTG CCACGTGTTA AGATGAATGC AAACAAGAAA AGGCAACCAA
         TGGTAAATGG AAGGGCCATT ||||||| || ||||| || |||||||| | | |||||||| ||| ||||| || ||||||| |||| ||||| |||||||||| Sbjct 255 CAGTTGGAAC ATTTGTTGTA CCACGTGTCA AAATGAATGC AAATAAGAAG AGACAACCAA TGGTCAATGG AAGGGCCATT Query 979 ATAAATTTCC AACACTTGTC AACATATGAG CCAGAACAGT TTGAGGTTGC AAACACCCGG TCGACTCAAG AACAGTTTCA |||||||||| |||||||||| ||||||||| ||||| |||| ||||||||| |||||||| ||||| |||| | || || || Sbjct 335 ATAAATTTCC AACACTTGTC AACATATGAA CCAGAGCAGT ATGAGGTTGC GAACACCCGT TCGACCCAAG AGCAATTCCA Query 1059 AGCATGGTAT GAAGGAGTGA AAGGGGACTA TGGTGTTGAC GATACAGGAA TGGGGATCTT ATTGAATGGA TTAATGGTTT |||||||||| || ||||| | ||||||| || ||||||||| || ||||||| |||||||||| |||||||||| ||||||||| Sbjct 0415 AGCATGGTAT GAGGGAGTTA AAGGGGATTA CGGTGTTGAC GACACAGGAA TGGGGATCTT ATTGAATGGA CTAATGGTTT Query 1139 GGTGCATTGA AAATGGCACA TCCCCAAATA TAAATGGTGT GTGGACAATG ATGGATGGTG ATGAGCAAGT GACATATCCA |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 0495 GGTGTATTGA AAATGGCACA TCCCCAAATA
         TAAATGGTGT GTGGACAATG ATGGATGGTA ATGAGCAAGT GACATATCCA Query 1219 ATTAAACCAT TGTTGGACCA TGCAGTGCCT ACTTTTAGGC AGATTATGAC GCACTTCAGT GACGTTGCTG AAGCTTACAT |||||||||| | ||||| || |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||| || || Sbjct 0575 ATTAAACCAT TATTGGATCA TGCAGTGCCT ACTTTTAGGC AAATTATGAC GCACTTCAGT GACGTTGCTG AAGCCTATAT Query 1299 AGAGATGCGA AACCGTACAA AGGCATACAT GCCAAGGTAT GGTCTACAAC GTAATTTGAC TGATATGAGT CTTGCGCGAT ||| | || | |||||||||| |||| ||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0655 AGAAACGCCA AACCGTACAA AGGCGTACAT GCCAAGATAT GGTCTACAAC GTAATTTGAC TGATATGAGT CTTGCGCGAT Query 1379 ATGCATTTGA TTTCTACGAG CTGCATTCAA CCACCCCTGC ACGTGCAAAA GAAGCACATT TACAGATGAA GGCAGCCGCA |||||||||| ||| |||||| |||||||||| | || ||||| |||||| || |||||||||| ||||| |||| |||||||||| Sbjct 0735 ATGCATTTGA TTTTTACGAG CTGCATTCAA CTACACCTGC ACGTGCTAAG GAAGCACATT TACAGGTGAA GGCAGCCGCA Query 1459 CTTAAGAATG CGAAAAATCG GTTGTTTGGT TTGGACGGAA ACGTCTCCAC GCAAGAAGAA GATACGGAGA
         GGCACACGAC |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0815 CTTAAGAATG CGAAAAATCG GTTGTTTGGT TTGGATGGAA ACGTCTCCAC GCAAGAAGAA GATACGGAGA GGCACACGAC Query 1539 AACTGATGTT ACTAGAAATA TACATAACCT CTTAGGAATG AGGGGTGTGC AA |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| || Sbjct 0895 AACTGATGTT ACTAGAAATA TACATAACCT CTTGGGAATG AGGGGTGTGC AA'
+      rank: 439
       taxonomy:
       - - Domain
         - No data
@@ -5513,11 +5651,14 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-      rank: 439
     - accession: MT270351
-      alignment: 'HSP 2/2 Alignment length: 693 Identity: 82% E-value: 8.67525e-103 Bitscore: 381.087 Query 12 GGACAGCCAT CCACTGTGGT TGATAACACA CTTATGGTTG TGTTAGCAGT ACACTACACA CTGCTGAAAC TAGGTGTT-C |||||||||| | |||||||| ||| || ||| |||||||||| | ||||| || ||||||||| ||| ||||| |||||||| | Sbjct 9028 GGACAGCCAT CTACTGTGGT TGACAATACA CTTATGGTTG TATTAGCGGT TCACTACACA CTGTTGAAAT TAGGTGTTTC Query 92 AGGAGAGCGA GTTTGATGAA TGCTGCATCT TTTTCGCGAA TGGAGATGAT CTATTACTGG CAATGAGGCC AGACACAGCT | ||| || | | |||| | || | | | || || || ||| |||||| || | | | | |||||||| ||| |||| | Sbjct 9108 A-GAGCTTGA GATCAGTGAA CGGTGTGTAT TCTTTGCAAA TGGGGATGAT TTACTGATAG CTATGAGGCC AGATACAGTT Query 172 CATTTACTGG ATAAGTTTAG TGAGTGCTTT TCAGAGTTGG GACTCAATTA TGATTTTTCG TCGCGAACCA GTAAGAAAGA ||| | ||| |||| || | || ||||||| | ||| | | |||| || || ||||| || || |||| | ||||||||| Sbjct 9188 CATCTTTTGG ATAACTTCGG TGGGTGCTTT GCTGAGCTTG GACTTAACTA CGATTTCTCA TCAAGAACAA CTAAGAAAGA Query 252 AGAGCTATGG TTTATGTCAC ACTGCGGAGT GAAACGTGAT GGAATATTCA TACCGAAGCT
-        GGAGCCTGAG AGAATTGTCT || ||||| || ||||| | |||| ||| | ||| | ||| ||||| | || | || || || |||||||| |||| || | Sbjct 9268 GGAATTATGG TTCATGTCTC ACTGTGGAAT CAAAAGAGAT GGAATGTACA TTCCTAAACT CGAGCCTGAA CGAATAGTAT Query 332 CCATTCTTGA ATGGGATCGC TCACACGAAC CGATTCATCG ATTGGAAGCA ATATGTGCTG CGATGGTAGA ATCATGGGGT | |||||||| ||||||| | |||||||| | | || ||||| | |||||||| |||||||| | ||||||| || |||||||||| Sbjct 9348 CTATTCTTGA ATGGGATAGA TCACACGAGC CAATCCATCG ACTGGAAGCA ATATGTGCCG CGATGGTGGA ATCATGGGGT Query 412 TATGATGAAC TTCTTCATCA TATCAGAAAA TTCTATGCAT GGGTATTGGG CCAAGCCCCA TACAATGAAT TAGCACGAAG |||||||||| |||||||||| ||| || || |||||||||| |||| |||| |||||||||| ||||| ||| | ||||||| Sbjct 9428 TATGATGAAC TTCTTCATCA TATTAGGAAG TTCTATGCAT GGGTTTTGGA CCAAGCCCCA TACAACGAAC TGGCACGAAA Query 492 TGGGAAGGCA CCATACATAG CTGAAACTGC ACTTAAAGCA CTCTATACTG GAGTCCAACC TAGTGCTTCT GAATTAAGTG |||||| ||| |||||||||| |||||||||| ||| |||||| |||||||||| | || ||||| ||||||| | || | || | Sbjct 9508 TGGGAAAGCA CCATACATAG CTGAAACTGC
-        ACTCAAAGCA CTCTATACTG GTGTTCAACC TAGTGCTGAT GATCTCAGCG Query 572 CGTATGCAAA AGTGCTTAAC GAAATGTATG ATGATAGTGT ACTTCAGGAG AATGAGTTAG AAGTATACCA TCAATCTAGT ||| || ||||| || |||||||||| |||| ||| | ||||| ||| ||||| || | |||| ||||| |||||||| | Sbjct 9588 AGTACACACG GGTGCTCAAA GAAATGTATG ATGACAGTAT GCTTCAAGAG AATGATTTGG AAGTGTACCA TCAATCTAAT Query 652 GAACGTACTG AATTCAAAGA TGCAGGGGCG AACCCTCCAG CCCCTAAGCC TAA || | ||| |||| ||||| |||||| ||| ||||| |||| |||||||||| ||| Sbjct 9668 GAGAGAGCTG AATTTAAAGA TGCAGGAGCG AACCCCCCAG CCCCTAAGCC TAA'
+      alignment: 'HSP 1/2 Alignment length: 785 Identity: 96.8% E-value: 0 Bitscore: 1358.34 Query 1029 AACACCCGGT CGACTCAAGA ACAGTTTCAA GCATGGTATG AAGGAGTGAA AGGGGACTAT GGTGTTGACG ATACAGGAAT |||||||||| |||||||||| |||||| ||| |||||||||| ||||||| || |||||| ||| |||||||||| | |||||||| Sbjct 10039 AACACCCGGT CGACTCAAGA ACAGTTCCAA GCATGGTATG AAGGAGTTAA AGGGGATTAT GGTGTTGACG ACACAGGAAT Query 1109 GGGGATCTTA TTGAATGGAT TAATGGTTTG GTGCATTGAA AATGGCACAT CCCCAAATAT AAATGGTGTG TGGACAATGA |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 10119 GGGGATCTTA TTGAATGGAC TAATGGTTTG GTGCATTGAA AATGGCACAT CCCCAAATAT AAATGGTGTG TGGACAATGA Query 1189 TGGATGGTGA TGAGCAAGTG ACATATCCAA TTAAACCATT GTTGGACCAT GCAGTGCCTA CTTTTAGGCA GATTATGACG |||||||||| |||||||||| ||||| |||| |||||||||| ||||||| |||||||||| |||||||||| |||||||||| Sbjct 10199 TGGATGGTGA TGAGCAAGTG ACATACCCAA TTAAACCATT ACTGGACCAC GCAGTGCCTA CTTTTAGGCA GATTATGACG Query 1269 CACTTCAGTG ACGTTGCTGA AGCTTACATA GAGATGCGAA
+        ACCGTACAAA GGCATACATG CCAAGGTATG GTCTACAACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| Sbjct 10279 CACTTCAGTG ACGTTGCTGA AGCTTACATA GAGATGCGAA ACCGTACAAA GGCATACATG CCAAGGTATG GTTTACAACG Query 1349 TAATTTGACT GATATGAGTC TTGCGCGATA TGCATTTGAT TTCTACGAGC TGCATTCAAC CACCCCTGCA CGTGCAAAAG |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| || |||||| ||||| |||| Sbjct 10359 TAATTTGACT GATATGAGTC TTGCGCGATA TGCATTTGAT TTTTACGAGC TGCATTCAAC TACACCTGCA CGTGCTAAAG Query 1429 AAGCACATTT ACAGATGAAG GCAGCCGCAC TTAAGAATGC GAAAAATCGG TTGTTTGGTT TGGACGGAAA CGTCTCCACG |||||||||| ||||||||| |||||||||| |||||||||| | ||||||| |||||||||| |||||||||| |||||||||| Sbjct 10439 AAGCACATTT ACAGATGAAA GCAGCCGCAC TTAAGAATGC GCGAAATCGG TTGTTTGGTT TGGACGGAAA CGTCTCCACG Query 1509 CAAGAAGAAG ATACGGAGAG GCACACGACA ACTGATGTTA CTAGAAATAT ACATAACCTC TTAGGAATGA GGGGTGTGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct
+        10519 CAAGAAGAAG ATACGGAGAG GCACACGACA ACTGATGTTA CTAGAAATAT ACATAACCTC TTAGGAATGA GGGGTGTGCA Query 1589 ATAGGACATC CTCTGCACTG TAGCTTATAC TTATGTTATT CTTAGTATGC CTTTATTTTA AATTCGTGTC TTTCAGTCCC |||||||||| |||||||||| |||||||||| ||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 10599 ATAGGACATC CTCTGCACTG TAGCTTATAC TTATGTTATC TTTAGTATGC CTTTAATTTA AATTCGTGTC TTTCAGTCCC Query 1669 GAAGGAGATG GTTGAGTGCA TAACATGGTG GGATTACATC TCGGTTATTG CATTTGAGAA GTTGCCTTTC TATTACGTAT |||||||||| ||||| |||| |||||||||| ||||| ||| |||||||||| |||||||||| || |||||| |||||||||| Sbjct 10679 GAAGGAGATG GTTGAATGCA TAACATGGTG GGATTGTATC TCGGTTATTG CATTTGAGAA GTCACCTTTC TATTACGTAT Query 1749 CATAAGGGAC TCTTAAAAGT GAGGAGTACC TCGTAAGAAA AGCCTTTTTG GTTCGTGATC GAGCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| Sbjct 10759 CATAAGGGAC TCTTAAAAGT GAGGAGTACC TCGTAAGAAA AGCCTTTTTG GTTCGTGATC GAGCC HSP 2/2 Alignment length: 693 Identity: 82% E-value: 8.67525e-103 Bitscore: 381.087 Query 12
+        GGACAGCCAT CCACTGTGGT TGATAACACA CTTATGGTTG TGTTAGCAGT ACACTACACA CTGCTGAAAC TAGGTGTT-C |||||||||| | |||||||| ||| || ||| |||||||||| | ||||| || ||||||||| ||| ||||| |||||||| | Sbjct 9028 GGACAGCCAT CTACTGTGGT TGACAATACA CTTATGGTTG TATTAGCGGT TCACTACACA CTGTTGAAAT TAGGTGTTTC Query 92 AGGAGAGCGA GTTTGATGAA TGCTGCATCT TTTTCGCGAA TGGAGATGAT CTATTACTGG CAATGAGGCC AGACACAGCT | ||| || | | |||| | || | | | || || || ||| |||||| || | | | | |||||||| ||| |||| | Sbjct 9108 A-GAGCTTGA GATCAGTGAA CGGTGTGTAT TCTTTGCAAA TGGGGATGAT TTACTGATAG CTATGAGGCC AGATACAGTT Query 172 CATTTACTGG ATAAGTTTAG TGAGTGCTTT TCAGAGTTGG GACTCAATTA TGATTTTTCG TCGCGAACCA GTAAGAAAGA ||| | ||| |||| || | || ||||||| | ||| | | |||| || || ||||| || || |||| | ||||||||| Sbjct 9188 CATCTTTTGG ATAACTTCGG TGGGTGCTTT GCTGAGCTTG GACTTAACTA CGATTTCTCA TCAAGAACAA CTAAGAAAGA Query 252 AGAGCTATGG TTTATGTCAC ACTGCGGAGT GAAACGTGAT GGAATATTCA TACCGAAGCT GGAGCCTGAG AGAATTGTCT || ||||| || ||||| | |||| ||| | ||| | ||| ||||| | || | || || || ||||||||
+        |||| || | Sbjct 9268 GGAATTATGG TTCATGTCTC ACTGTGGAAT CAAAAGAGAT GGAATGTACA TTCCTAAACT CGAGCCTGAA CGAATAGTAT Query 332 CCATTCTTGA ATGGGATCGC TCACACGAAC CGATTCATCG ATTGGAAGCA ATATGTGCTG CGATGGTAGA ATCATGGGGT | |||||||| ||||||| | |||||||| | | || ||||| | |||||||| |||||||| | ||||||| || |||||||||| Sbjct 9348 CTATTCTTGA ATGGGATAGA TCACACGAGC CAATCCATCG ACTGGAAGCA ATATGTGCCG CGATGGTGGA ATCATGGGGT Query 412 TATGATGAAC TTCTTCATCA TATCAGAAAA TTCTATGCAT GGGTATTGGG CCAAGCCCCA TACAATGAAT TAGCACGAAG |||||||||| |||||||||| ||| || || |||||||||| |||| |||| |||||||||| ||||| ||| | ||||||| Sbjct 9428 TATGATGAAC TTCTTCATCA TATTAGGAAG TTCTATGCAT GGGTTTTGGA CCAAGCCCCA TACAACGAAC TGGCACGAAA Query 492 TGGGAAGGCA CCATACATAG CTGAAACTGC ACTTAAAGCA CTCTATACTG GAGTCCAACC TAGTGCTTCT GAATTAAGTG |||||| ||| |||||||||| |||||||||| ||| |||||| |||||||||| | || ||||| ||||||| | || | || | Sbjct 9508 TGGGAAAGCA CCATACATAG CTGAAACTGC ACTCAAAGCA CTCTATACTG GTGTTCAACC TAGTGCTGAT GATCTCAGCG Query 572 CGTATGCAAA AGTGCTTAAC GAAATGTATG
+        ATGATAGTGT ACTTCAGGAG AATGAGTTAG AAGTATACCA TCAATCTAGT ||| || ||||| || |||||||||| |||| ||| | ||||| ||| ||||| || | |||| ||||| |||||||| | Sbjct 9588 AGTACACACG GGTGCTCAAA GAAATGTATG ATGACAGTAT GCTTCAAGAG AATGATTTGG AAGTGTACCA TCAATCTAAT Query 652 GAACGTACTG AATTCAAAGA TGCAGGGGCG AACCCTCCAG CCCCTAAGCC TAA || | ||| |||| ||||| |||||| ||| ||||| |||| |||||||||| ||| Sbjct 9668 GAGAGAGCTG AATTTAAAGA TGCAGGAGCG AACCCCCCAG CCCCTAAGCC TAA'
+      rank: 443
       taxonomy:
       - - Domain
         - No data
@@ -5535,11 +5676,11 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus cebatatae
-      rank: 443
     - accession: JQ073713
       alignment: 'HSP 1/1 Alignment length: 632 Identity: 87.8% E-value: 2.31527e-180 Bitscore: 638.781 Query 1041 ACTCAAGAAC AGTTTCAAGC ATGGTATGAA GGAGTGAAAG GGGACTATGG TGTTGACGAT ACAGGAATGG GGATCTTATT ||||| |||| |||||||||| |||||||||| || || |||| | || ||||| |||||| || | ||||||| ||||| || Sbjct 0391 ACTCAGGAAC AGTTTCAAGC ATGGTATGAA GGCGTCAAAG GTGATTATGG TGTTGATGAC GCTGGAATGG CAATCTTGTT Query 1121 GAATGGATTA ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG GACAATGATG GATGGTGATG |||||||||| ||||| |||| |||| || || ||| ||||| |||||||||| |||| || || ||| |||||| ||||| |||| Sbjct 0471 GAATGGATTA ATGGTATGGT GCATAGAGAA TGGAACATCT CCAAATATAA ATGGCGTTTG GACGATGATG GATGGGGATG Query 1201 AGCAAGTGAC ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA TTATGACGCA CTTCAGTGAC |||||||||| ||||| || || ||||| |||| ||||| |||||||||| |||||||| | | ||||| || |||||||||| Sbjct 0551 AGCAAGTGAC GTATCCCATA AAGCCATTAC TGGATCATGC AGTGCCTACT TTTAGGCAAA TCATGACACA CTTCAGTGAC Query 1281 GTTGCTGAAG CTTACATAGA GATGCGAAAC CGTACAAAGG
         CATACATGCC AAGGTATGGT CTACAACGTA ATTTGACTGA |||||||||| | || ||||| ||| | || || || |||| |||| ||||| |||||||| ||||||||| |||||||||| Sbjct 0631 GTTGCTGAAG CGTATATAGA AATGAGGAAT CGCACCAAGG CATATATGCC TAGGTATGGA TTACAACGTA ATTTGACTGA Query 1361 TATGAGTCTT GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG TGCAAAAGAA GCACATTTAC |||||||||| |||||||||| |||||||||| ||| |||||| || ||||| | | ||| |||| ||| |||||| ||||| | | Sbjct 0711 TATGAGTCTT GCGCGATATG CATTTGATTT CTATGAGCTG CACTCAACAA CACCTACACG TGCTAAAGAA GCACACATGC Query 1441 AGATGAAGGC AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG TCTCCACGCA AGAAGAAGAT ||||||| || ||| |||||| ||||||||| | |||||||| |||||||||| || ||||||| |||||||||| |||||| ||| Sbjct 0791 AGATGAAAGC AGCTGCACTT AAGAATGCGC ATAATCGGTT GTTTGGTTTG GATGGAAACG TCTCCACGCA AGAAGAGGAT Query 1521 ACGGAGAGGC ACACGACAAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCAAT AGGACATCCT |||||||||| |||| | || |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | ||| | || Sbjct 0871 ACGGAGAGGC
         ACACTGCGAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCACT AGGTGAAACT Query 1601 CTGCACTGTA GCTTA--TAC TTATGTTATT CTTAGTATGC CTTTATTTTA AATTCGTGTC TTTCAGTCCC GA ||||||||| ||| ||| |||||| || ||||||||| |||||||| | ||||||||| ||||||||| || Sbjct 0951 TTGCACTGTA T-TTATTTAC TTATGTGGTT TTTAGTATGC CTTTATTT-A AATTCGTGTT CTTCAGTCCC GA'
+      rank: 452
       taxonomy:
       - - Domain
         - No data
@@ -5557,11 +5698,11 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus cebatatae
-      rank: 452
     - accession: EF155977
       alignment: 'HSP 1/1 Alignment length: 777 Identity: 86.7% E-value: 0 Bitscore: 716.089 Query 1041 ACTCAAGAAC AGTTTCAAGC ATGGTATGAA GGAGTGAAAG GGGACTATGG TGTTGACGAT ACAGGAATGG GGATCTTATT ||||| |||| |||||| ||| |||||||||| || || || | | || ||||| |||||| ||| | ||||||| ||||| || Sbjct 3559 ACTCAGGAAC AGTTTCGAGC ATGGTATGAA GGTGTTAAGG GTGATTATGG TGTTGATGAT GCTGGAATGG CAATCTTGTT Query 1121 GAATGGATTA ATGGTTTGGT GCATTGAAAA TGGCACATCC CCAAATATAA ATGGTGTGTG GACAATGATG GATGGTGATG ||||||||| ||||| |||| |||| || || ||| ||||| |||||||||| |||| || || ||| |||||| ||||| |||| Sbjct 3639 GAATGGATTG ATGGTATGGT GCATAGAGAA TGGAACATCT CCAAATATAA ATGGCGTTTG GACGATGATG GATGGGGATG Query 1201 AGCAAGTGAC ATATCCAATT AAACCATTGT TGGACCATGC AGTGCCTACT TTTAGGCAGA TTATGACGCA CTTCAGTGAC | |||||||| || || || || ||||| |||| ||||| |||||||||| |||||||| | | ||||| || |||||||||| Sbjct 3719 AACAAGTGAC GTACCCCATA AAGCCATTAC TGGATCATGC AGTGCCTACT TTTAGGCAAA TCATGACACA CTTCAGTGAC Query 1281 GTTGCTGAAG CTTACATAGA GATGCGAAAC CGTACAAAGG CATACATGCC
         AAGGTATGGT CTACAACGTA ATTTGACTGA |||||||||| | || ||||| ||| |||| || || |||| |||| ||||| |||||||| ||||||||| | |||||||| Sbjct 3799 GTTGCTGAAG CGTATATAGA AATGAGAAAT CGCACCAAGG CATATATGCC TAGGTATGGA TTACAACGTA ACTTGACTGA Query 1361 TATGAGTCTT GCGCGATATG CATTTGATTT CTACGAGCTG CATTCAACCA CCCCTGCACG TGCAAAAGAA GCACATTTAC |||||||||| |||||||| | |||||||||| ||| |||||| || ||||| | | |||||||| ||| |||||| ||||| | | Sbjct 3879 TATGAGTCTT GCGCGATACG CATTTGATTT CTATGAGCTG CACTCAACAA CACCTGCACG TGCTAAAGAA GCACACATGC Query 1441 AGATGAAGGC AGCCGCACTT AAGAATGCGA AAAATCGGTT GTTTGGTTTG GACGGAAACG TCTCCACGCA AGAAGAAGAT ||||||| || ||| |||||| ||||||||| | |||||||| |||||||||| || ||||||| |||||||||| |||||| ||| Sbjct 3959 AGATGAAAGC AGCTGCACTT AAGAATGCGC ATAATCGGTT GTTTGGTTTG GATGGAAACG TCTCCACGCA AGAAGAGGAT Query 1521 ACGGAGAGGC ACACGACAAC TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCAAT AGGACATCCT |||||||||| |||| | || |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | ||| | || Sbjct 4039 ACGGAGAGGC ACACTGCGAC
         TGATGTTACT AGAAATATAC ATAACCTCTT AGGAATGAGG GGTGTGCAGT AGGTGAAACT Query 1601 CTGCACTGTA GCTTA--TAC TTATGTTATT CTTAGTATGC CTTTATTTTA AATTCGTGTC TTTCAGTCCC GAAGGAGATG ||||||||| ||| ||| |||||| || ||||||||| ||||| |||| |||||||||| ||||||||| || |||||| Sbjct 4119 TTGCACTGTA T-TTATTTAC TTATGTGGTT TTTAGTATGC CTTTA-TTTA AATTCGTGTC CTTCAGTCCC GACAGAGATG Query 1681 GTTGAGTGCA TAA-CATGGT GGGATTACAT CTCGGT-TAT TGCATTTGAG AAGTTGCCTT TCTATTACGT ATCATAAGGG |||| ||| | | || || ||| || | | ||| ||| || ||||| ||||| | |||||||||| |||||||||| Sbjct 4199 GTTGGGTGTA TCGGCAGAGT GGGTTTTTAG CCTGGTCTAT A-CACTTGAG AAGTTTCTGG TCTATTACGT ATCATAAGGG Query 1761 ACTCTTAAAA GTGAGGAGTA CCTCGTAAGA AAAGCCTTTT TGGTTCGTGA TCGAGCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| Sbjct 4279 ACTCTTAAAA GTGAGGAGTA CCTCGTAAGA AAAGCCTTTT TGGTTCGTGA TCGAGCC'
+      rank: 463
       taxonomy:
       - - Domain
         - No data
@@ -5579,11 +5720,11 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-      rank: 463
     - accession: MH023309
       alignment: 'HSP 1/1 Alignment length: 748 Identity: 86.1% E-value: 0 Bitscore: 654.639 Query 1047 GAACAGTTTC AAGCATGGTA TGAAGGAGTG AAAGGGGACT ATGGTGTTGA CGATACAGGA ATGGGGATCT TATTGAATGG |||||||||| |||||||||| |||||| || || || || | |||||||||| || | ||| |||| |||| | |||||||| Sbjct 9055 GAACAGTTTC AAGCATGGTA TGAAGGTGTC AAGGGTGATT ATGGTGTTGA TGACGCTGGA ATGGCAATCT TGTTGAATGG Query 1127 ATTAATGGTT TGGTGCATTG AAAATGGCAC ATCCCCAAAT ATAAATGGTG TGTGGACAAT GATGGATGGT GATGAGCAAG ||| ||||| |||||||| | | ||||| || ||| |||||| |||||||| | | ||||| || ||||||||| ||||| |||| Sbjct 9135 ATTGATGGTA TGGTGCATAG AGAATGGAAC ATCTCCAAAT ATAAATGGCG TTTGGACGAT GATGGATGGG GATGAACAAG Query 1207 TGACATATCC AATTAAACCA TTGTTGGACC ATGCAGTGCC TACTTTTAGG CAGATTATGA CGCACTTCAG TGACGTTGCT |||| ||||| || || ||| || |||| | |||||||||| |||||||||| || || |||| | |||||||| |||||||||| Sbjct 9215 TGACGTATCC CATAAAGCCA TTACTGGATC ATGCAGTGCC TACTTTTAGG CAAATCATGA CACACTTCAG TGACGTTGCT Query 1287 GAAGCTTACA TAGAGATGCG AAACCGTACA AAGGCATACA TGCCAAGGTA
         TGGTCTACAA CGTAATTTGA CTGATATGAG ||||| |||| |||| ||| | || || || |||||||| | |||| ||||| ||| ||||| |||||||||| |||||||||| Sbjct 9295 GAAGCGTACA TAGAAATGAG GAATCGCACC AAGGCATATA TGCCTAGGTA TGGATTACAA CGTAATTTGA CTGATATGAG Query 1367 TCTTGCGCGA TATGCATTTG ATTTCTACGA GCTGCATTCA ACCACCCCTG CACGTGCAAA AGAAGCACAT TTACAGATGA |||||||||| |||||||||| ||||||| || |||||| ||| || || ||| ||||||| || ||| ||||| | ||||||| Sbjct 9375 TCTTGCGCGA TATGCATTTG ATTTCTATGA GCTGCACTCA ACAACACCTA CACGTGCTAA AGAGGCACAC ATGCAGATGA Query 1447 AGGCAGCCGC ACTTAAGAAT GCGAAAAATC GGTTGTTTGG TTTGGACGGA AACGTCTCCA CGCAAGAAGA AGATACGGAG | ||||| || |||||||||| ||| | |||| |||||||||| |||||| ||| |||||||||| |||||||||| || |||||| Sbjct 9455 AAGCAGCTGC ACTTAAGAAT GCGCATAATC GGTTGTTTGG TTTGGATGGA AACGTCTCCA CGCAAGAAGA GGACACGGAG Query 1527 AGGCACACGA CAACTGATGT TACTAGAAAT ATACATAACC TCTTAGGAAT GAGGGGTGTG CAATAGGACA TCCTCTGCAC |||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| || |||| | || ||||| Sbjct 9535 AGGCACACTG CGACTGATGT
         TACTAGAAAT ATACATAACC TCTTAGGAAT GAGGGGTGTG CACTAGGTGA AACTTTGCAC Query 1607 TGTAGCT-TA TACTTATGTT ATTCTTAGTA TGCCTTTATT TTAAATTCGT GTCTTTCAGT CCCGAAGGAG ATGGTTGAGT |||| | | ||||||||| || |||||| |||||||||| | |||||||| || |||||| ||||| || ||||||| || Sbjct 9615 TGTATTTGTT TACTTATGTG GTTTTTAGTA TGCCTTTATT T-AAATTCGT GTTCTTCAGT CCCGACAGAA ATGGTTGGGT Query 1687 GCATA-ACAT GGTGGGATTA CATCTCGGTT ATTGCATTTG AGAAGTTGCC TTTCTATTAC GTATCATAAG GGACTCTTAA | || ||| ||||| || | | ||| | || ||| ||||||| | |||||||| |||||||||| |||||||||| Sbjct 9695 GTATCGACAG AGTGGGCTTT TAGCCTGGTC CATACACTTG AGAAGTTTCT GGTCTATTAC GTATCATAAG GGACTCTTAA Query 1767 AAGTGAGGAG TACCTCGTAA GAAAAGCC |||||||||| |||||||||| |||||||| Sbjct 9775 AAGTGAGGAG TACCTCGTAA GAAAAGCC'
+      rank: 493
       taxonomy:
       - - Domain
         - No data
@@ -5601,12 +5742,12 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus cebatatae
-      rank: 493
     - accession: AF439637
       alignment: 'HSP 1/1 Alignment length: 1031 Identity: 85.3% E-value: 0 Bitscore: 827.096 Query 129 AATGGAGATG ATCTATTACT GGCAATGAGG CCAGACACAG CTCATTTACT GGATAAGTTT AGTGAGTGCT TTTCAGAG-T ||||| |||| ||||| | | || ||||| |||||||||| ||||| | | |||||| ||| || ||||||| || | ||| | Sbjct 240 AATGGGGATG ATCTACTGAT AGCTATGAGA CCAGACACAG CTCATCTTTT GGATAACTTT AGCGAGTGCT TTGCTGAGCT Query 209 TGGGACTCAA TTATGATTTT TCGTCGCGAA CCAGTAAGAA AGAAGAGCTA TGGTTTATGT CACACTGCGG AGTGAAACGT |||| ||||| ||||| || || ||| ||| | | |||||| ||| || || ||||| |||| | ||||| || | | ||| | Sbjct 320 TGGG-CTCAA CTATGACTTC TCATCGAGAA CAACTAAGAA AGAGGAATTA TGGTTCATGT CCCACTGTGG AATTAAAAGA Query 289 GATGGAATAT TCATACCGAA GCTGGAGCCT GAGAGAATTG TCTCCATTCT TGAATGGGAT CGCTCACACG AACCGATTCA |||||||||| ||| || || || |||| | || |||| | | || ||||| |||||||||| | ||||| | | || || || Sbjct 400 GATGGAATAT ACATTCCCAA ACTCGAGCTT GAACGAATAG TATCTATTCT TGAATGGGAT AGATCACATG AGCCTATACA Query 369 TCGATTGGAA GCAATATGTG CTGCGATGGT AGAATCATGG GGTTATGATG AACTTCTTCA
-        TCATATCAGA AAATTCTATG | | | ||| ||||| || | |||| ||||| ||| | ||| || ||||| | ||||||| || || || ||| ||||| || | Sbjct 480 TAGGCTCGAA GCAATTTGCG CTGCAATGGT AGAGGCGTGG GGCTATGACG AACTTCTCCA CCAAATTAGA AAATTTTACG Query 449 CATGGGTATT GGGCCAAGCC CCATACAATG AATTAGCACG AAGTGGGAAG GCACCATACA TAGCTGAAAC TGCACTTAAA ||||||| || ||| ||||| ||||||| || || ||||||| || ||| || || ||||||| | ||||| || |||||||||| Sbjct 560 CATGGGTTTT GGGACAAGCA CCATACAGTG AACTAGCACG AACTGGAAAA GCTCCATACA TTGCTGAGAC TGCACTTAAA Query 529 GCACTCTATA CTGGAGTCCA ACCTAGTGCT TCTGAATTAA GTGCGTATGC AAAAGTG--C TTAACGAAAT GTATGATGAT |||| || | ||||||| || ||| || ||| || | | | | ||| | | | ||| | ||||||| || |||||||||| Sbjct 640 TCACTGTACA CTGGAGTGCA ACCCAGCGCT GACGATCTCA GCGAGTA--C ACACGTGTTC TTAACGAGAT GTATGATGAT Query 609 AGTGTACTTC AGGAGAATGA GTTAGAAGTA TACCATCAAT CTAGTGAACG TACTGAATTC AAAGATGCAG GGGCGAACCC ||| | ||| | || ||||| | || || || ||||||| || | || | |||||| |||||||||| | || ||||| Sbjct 720 AGTCTCTTTC AAGACAATGA GCTATCGGTG TATCATCAAT CTGGCGACCC
-        CCTTGAATTT AAAGATGCAG GTGCAAACCC Query 689 TCCAGCCCCT AAGCC-TAA- GGATATCCCT CCACCACCCA CAATAACTGA GGTTACTGAT CCAGAAGACC CAAAGCAGGC ||||| || || || || || || | || |||| ||| || || |||||||||| || ||||||| |||||||||| Sbjct 800 ACCAGCACCA AAACCAAAAG GGGCAT--TT ACAGCACCAG AAATCACAGA GGTTACTGAT CCGGAAGACC CAAAGCAGGC Query 769 AGCTTTGAGA GCTGCACGAG CTAAGCAACC CGCAACCATT CCAGAATCAT ATGGACGAGA CACTAGCAAG GATAAGGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| Sbjct 880 AGCTTTGAGA GCTGCACGAG CTAAGCAACC CGCAACCATT CCAGAATCAT ATGGACGAGA CACTAGCAAG GAGAAGGAAT Query 849 CAATAGTGGG GGCATCATCA AAGGGCGTGA GGGACAAAGA TGTAAACGTT GGTACAGTTG GTACGTTTGT CGTGCCACGT |||||||||| |||||||||| ||||| |||| ||| ||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 960 CAATAGTGGG GGCATCATCA AAGGGTGTGA AGGATAAAGA TGTGAACGTT GGTACAGTTG GTACGTTTGT CGTGCCACGT Query 929 GTTAAGATGA ATGCAAACAA GAAAAGGCAA CCAATGGTAA ATGGAAGGGC CATTATAAAT TTCCAACACT TGTCAACATA |||||||||| |||||||||| ||||||||||
-        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1040 GTTAAGATGA ATGCAAACAA GAAAAGGCAA CCAATGGTAA ATGGAAGGGC CATTATAAAT TTCCAACACT TGTCAACATA Query 1009 TGAGCCAGAA CAGTTTGAGG TTGCAAACAC CCGGTCGACT CAAGAACAGT TTCAAGCATG GTATGAAGGA GTGAAAGGGG ||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 1120 TGAGCCAGAG CAGTTTGAGG TTGCAAACAC CCGGTCGACT CAAGAGCAGT TTCAAGCATG GTATGAAGGA GTGAAAGGGG Query 1089 ACTATGGTGT TGACGA-TAC AGGAATGGGG ATCTTATTGA ATGGATTAAT GGTTTGGTGC ATTGAAAATG G |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| ||| |||||| || || |||| | Sbjct 1200 ACTATGGTGT TGACGATTAC AGGAATGGGG ATCTTATTGA ATGGATTAAT GGTCTGGTGC ATCGACAATG G'
+        TCATATCAGA AAATTCTATG | | | ||| ||||| || | |||| ||||| ||| | ||| || ||||| | ||||||| || || || ||| ||||| || | Sbjct 480 TAGGCTCGAA GCAATTTGCG CTGCAATGGT AGAGGCGTGG GGCTATGACG AACTTCTCCA CCAAATTAGA AAATTTTACG Query 449 CATGGGTATT GGGCCAAGCC CCATACAATG AATTAGCACG AAGTGGGAAG GCACCATACA TAGCTGAAAC TGCACTTAAA ||||||| || ||| ||||| ||||||| || || ||||||| || ||| || || ||||||| | ||||| || |||||||||| Sbjct 560 CATGGGTTTT GGGACAAGCA CCATACAGTG AACTAGCACG AACTGGAAAA GCTCCATACA TTGCTGAGAC TGCACTTAAA Query 529 GCACTCTATA CTGGAGTCCA ACCTAGTGCT TCTGAATTAA GTGCGTATGC AAAAGTG--C TTAACGAAAT GTATGATGAT |||| || | ||||||| || ||| || ||| || | | | | ||| | | | ||| | ||||||| || |||||||||| Sbjct 640 TCACTGTACA CTGGAGTGCA ACCCAGCGCT GACGATCTCA GCGAGTA--C ACACGTGTTC TTAACGAGAT GTATGATGAT Query 609 AGTGTACTTC AGGAGAATGA GTTAGAAGTA TACCATCAAT CTAGTGAACG TACTGAATTC AAAGATGCAG GGGCGAACCC ||| | ||| | || ||||| | || || || ||||||| || | || | |||||| |||||||||| | || ||||| Sbjct 720 AGTCTCTTTC AAGACAATGA GCTATCGGTG TATCATCAAT
+        CTGGCGACCC CCTTGAATTT AAAGATGCAG GTGCAAACCC Query 689 TCCAGCCCCT AAGCC-TAA- GGATATCCCT CCACCACCCA CAATAACTGA GGTTACTGAT CCAGAAGACC CAAAGCAGGC ||||| || || || || || || | || |||| ||| || || |||||||||| || ||||||| |||||||||| Sbjct 800 ACCAGCACCA AAACCAAAAG GGGCAT--TT ACAGCACCAG AAATCACAGA GGTTACTGAT CCGGAAGACC CAAAGCAGGC Query 769 AGCTTTGAGA GCTGCACGAG CTAAGCAACC CGCAACCATT CCAGAATCAT ATGGACGAGA CACTAGCAAG GATAAGGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| Sbjct 880 AGCTTTGAGA GCTGCACGAG CTAAGCAACC CGCAACCATT CCAGAATCAT ATGGACGAGA CACTAGCAAG GAGAAGGAAT Query 849 CAATAGTGGG GGCATCATCA AAGGGCGTGA GGGACAAAGA TGTAAACGTT GGTACAGTTG GTACGTTTGT CGTGCCACGT |||||||||| |||||||||| ||||| |||| ||| ||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 960 CAATAGTGGG GGCATCATCA AAGGGTGTGA AGGATAAAGA TGTGAACGTT GGTACAGTTG GTACGTTTGT CGTGCCACGT Query 929 GTTAAGATGA ATGCAAACAA GAAAAGGCAA CCAATGGTAA ATGGAAGGGC CATTATAAAT TTCCAACACT TGTCAACATA |||||||||| ||||||||||
+        |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1040 GTTAAGATGA ATGCAAACAA GAAAAGGCAA CCAATGGTAA ATGGAAGGGC CATTATAAAT TTCCAACACT TGTCAACATA Query 1009 TGAGCCAGAA CAGTTTGAGG TTGCAAACAC CCGGTCGACT CAAGAACAGT TTCAAGCATG GTATGAAGGA GTGAAAGGGG ||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 1120 TGAGCCAGAG CAGTTTGAGG TTGCAAACAC CCGGTCGACT CAAGAGCAGT TTCAAGCATG GTATGAAGGA GTGAAAGGGG Query 1089 ACTATGGTGT TGACGA-TAC AGGAATGGGG ATCTTATTGA ATGGATTAAT GGTTTGGTGC ATTGAAAATG G |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| ||| |||||| || || |||| | Sbjct 1200 ACTATGGTGT TGACGATTAC AGGAATGGGG ATCTTATTGA ATGGATTAAT GGTCTGGTGC ATCGACAATG G'
+      rank: 500
       taxonomy:
       - - Domain
         - No data
@@ -5624,7 +5765,6 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-      rank: 500
 - id: tree_modal
   assertions:
   - id: title
@@ -5711,116 +5851,3 @@ components:
     type: exact
     value:
     - Potyviridae
-
-provenance:
-  input_sequence_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
-    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - metadata
-  overview_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
-    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - summary_rows
-    - target_rows
-    - explanations
-  candidate_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
-    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - analysis_settings
-    - explanations
-    - plot
-  candidate_tab_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
-    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  blast_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
-    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - accessions
-    - later_rows
-    - selected_details
-  tree_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
-    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - tree
-  toi_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
-    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  database_coverage:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
-    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - targets
-    - details (per group/taxon)
-    - chart_species
-    - chart_counts
-    chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Potyviridae
-      charts: []
-    - role: toi
-      taxon: Potyviridae
-      charts: []
-    - role: candidate
-      taxon: Potyvirus batataplumei
-      charts: []
-  publication_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
-    sha256: ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - subjects
-    - details (per group/taxon)

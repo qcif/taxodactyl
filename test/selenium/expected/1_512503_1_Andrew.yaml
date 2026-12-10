@@ -138,6 +138,193 @@ provenance:
     fields:
     - subjects
     - details (per group/taxon)
+  chart_promotions:
+  - group: pmi
+    row: 0
+    subject: Bulimulus Sporadicus
+    chart: related/dbcov-plot-related-pmi-218c410158
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_512503_1_Andrew_2026-11-27_01_07_08.html
+    sha256: fb1e19ddb0f65045d4600237b372fc0385f495cae73ac0cb5cb16c05cac94b4e
+    membership:
+    - Bulimulus guadalupensis
+    - Bulimulus tenuissimus
+    - Bulimulus corumbaensis
+    - Bulimulus corneus
+    - Bulimulus hummelincki
+    - Bulimulus gracilis
+    - Bulimulus fraterculus
+    - Cuphea coxeiranus
+    - Bulimulus wiebesi
+    - Bulimulus vesicalis
+    - Bulimulus versicolor
+    - Bulimulus unicolor
+    - Bulimulus ucayalensis
+    - Bulimulus tyleri
+    - Bulimulus turritella
+    - Bulimulus transparens
+    - Bulimulus sula
+    - Bulimulus stilbe
+    - Bulimulus sepulcralis
+    - Bulimulus schadei
+    - Bulimulus sarcodes
+    - Bulimulus sanmarcosensis
+    - Bulimulus rushii
+    - Bulimulus riisei
+    - Bulimulus punctilineatus
+    - Bulimulus ptyalum
+    - Bulimulus prosopidis
+    - Bulimulus pliculatus
+    - Bulimulus pervius
+    - Bulimulus ouallensis
+    - Bulimulus orbignyi
+    - Bulimulus monachus
+    - Bulimulus mollicellus
+    - Bulimulus marcidus
+    - Bulimulus limnoides
+    - Bulimulus lherminieri
+    - Bulimulus lehmanni
+    - Bulimulus krebsianus
+    - Bulimulus juvenilis
+    - Bulimulus istapensis
+    - Bulimulus inutilis
+    - Bulimulus inermis
+    - Bulimulus haplochrous
+    - Bulimulus gorritiensis
+    - Bulimulus glandiniformis
+    - Bulimulus gittenbergeri
+    - Bulimulus fuscus
+    - Bulimulus fourniersi
+    - Bulimulus eyriesii
+    - Bulimulus erectus
+    - Bulimulus elatior
+    - Bulimulus eganus
+    - Bulimulus effeminatus
+    - Bulimulus dysoni
+    - Bulimulus deridderi
+    - Bulimulus coriaceus
+    - Bulimulus corderoi
+    - Bulimulus chemitzioides
+    - Bulimulus castelneaui
+    - Bulimulus carmen
+    - Bulimulus cacticolus
+    - Bulimulus buenavistensis
+    - Bulimulus brunoi
+    - Bulimulus bonariensis
+    - Bulimulus beckianum
+    - Bulimulus asperatus
+    - Bulimulus angustus
+    - Bulimulus ambarinus
+    - Bulimulus albus
+    - Bulimulus albermalensis
+    - Bulimulus adserseni
+    - Auris rhodospira
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Bulimulus guadalupensis
+      count: 19
+      observed_count: 19
+    - position: 35
+      species: Bulimulus lherminieri
+      count: 0
+      observed_count: 0
+    - position: 71
+      species: Auris rhodospira
+      count: 0
+      observed_count: 0
+  - group: toi
+    row: 0
+    subject: Bulimulus sporadicus
+    chart: related/dbcov-plot-related-toi-cc4d940b6e
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_512503_1_Andrew_2026-11-27_01_07_08.html
+    sha256: fb1e19ddb0f65045d4600237b372fc0385f495cae73ac0cb5cb16c05cac94b4e
+    membership:
+    - Bulimulus guadalupensis
+    - Bulimulus tenuissimus
+    - Bulimulus corumbaensis
+    - Bulimulus corneus
+    - Bulimulus hummelincki
+    - Bulimulus gracilis
+    - Bulimulus fraterculus
+    - Cuphea coxeiranus
+    - Bulimulus wiebesi
+    - Bulimulus vesicalis
+    - Bulimulus versicolor
+    - Bulimulus unicolor
+    - Bulimulus ucayalensis
+    - Bulimulus tyleri
+    - Bulimulus turritella
+    - Bulimulus transparens
+    - Bulimulus sula
+    - Bulimulus stilbe
+    - Bulimulus sepulcralis
+    - Bulimulus schadei
+    - Bulimulus sarcodes
+    - Bulimulus sanmarcosensis
+    - Bulimulus rushii
+    - Bulimulus riisei
+    - Bulimulus punctilineatus
+    - Bulimulus ptyalum
+    - Bulimulus prosopidis
+    - Bulimulus pliculatus
+    - Bulimulus pervius
+    - Bulimulus ouallensis
+    - Bulimulus orbignyi
+    - Bulimulus monachus
+    - Bulimulus mollicellus
+    - Bulimulus marcidus
+    - Bulimulus limnoides
+    - Bulimulus lherminieri
+    - Bulimulus lehmanni
+    - Bulimulus krebsianus
+    - Bulimulus juvenilis
+    - Bulimulus istapensis
+    - Bulimulus inutilis
+    - Bulimulus inermis
+    - Bulimulus haplochrous
+    - Bulimulus gorritiensis
+    - Bulimulus glandiniformis
+    - Bulimulus gittenbergeri
+    - Bulimulus fuscus
+    - Bulimulus fourniersi
+    - Bulimulus eyriesii
+    - Bulimulus erectus
+    - Bulimulus elatior
+    - Bulimulus eganus
+    - Bulimulus effeminatus
+    - Bulimulus dysoni
+    - Bulimulus deridderi
+    - Bulimulus coriaceus
+    - Bulimulus corderoi
+    - Bulimulus chemitzioides
+    - Bulimulus castelneaui
+    - Bulimulus carmen
+    - Bulimulus cacticolus
+    - Bulimulus buenavistensis
+    - Bulimulus brunoi
+    - Bulimulus bonariensis
+    - Bulimulus beckianum
+    - Bulimulus asperatus
+    - Bulimulus angustus
+    - Bulimulus ambarinus
+    - Bulimulus albus
+    - Bulimulus albermalensis
+    - Bulimulus adserseni
+    - Auris rhodospira
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Bulimulus guadalupensis
+      count: 19
+      observed_count: 19
+    - position: 35
+      species: Bulimulus lherminieri
+      count: 0
+      observed_count: 0
+    - position: 71
+      species: Auris rhodospira
+      count: 0
+      observed_count: 0
 components:
 - id: input_sequence_modal
   assertions:
@@ -217,14 +404,14 @@ components:
     - - taxon: Bulimulus Sporadicus
         cells:
         - '0'
-        - 9%
+        - 10%
         - ''
         - NCBI BLAST
         match: ''
     - - taxon: Bulimulus sporadicus
         cells:
         - '0'
-        - 9%
+        - 10%
         - ''
         - NCBI BLAST
   - id: explanations
@@ -376,7 +563,7 @@ components:
           present: true
           heading: Database coverage of species in genus Bulimulus
           coverage_percent:
-          - 9%
+          - 10%
           messages:
           - "The reference data offers little support for species in this genus Reasoning: \u226410% of taxon have reference sequence(s) at the given locus"
         country:
@@ -391,86 +578,59 @@ components:
         related/dbcov-plot-related-pmi-218c410158:
         - Bulimulus guadalupensis
         - Bulimulus tenuissimus
-        - Bulimulus indefatigabilis
-        - Bulimulus eschariferus
         - Bulimulus corumbaensis
         - Bulimulus corneus
         - Bulimulus hummelincki
         - Bulimulus gracilis
         - Bulimulus fraterculus
-        - Cochlogena fossilis
-        - Bulimulus ximenez
+        - Cuphea coxeiranus
         - Bulimulus wiebesi
         - Bulimulus vesicalis
         - Bulimulus versicolor
         - Bulimulus unicolor
         - Bulimulus ucayalensis
+        - Bulimulus tyleri
         - Bulimulus turritella
-        - Bulimulus trogonius
-        - Bulimulus trindadeae
         - Bulimulus transparens
         - Bulimulus sula
-        - Bulimulus subpellucidus
         - Bulimulus stilbe
         - Bulimulus sepulcralis
         - Bulimulus schadei
         - Bulimulus sarcodes
         - Bulimulus sanmarcosensis
-        - Bulimulus sanctacruzensis
-        - Bulimulus sacrochrous
         - Bulimulus rushii
-        - Bulimulus rugulosus
         - Bulimulus riisei
-        - Bulimulus rawsonis
-        - Bulimulus pygmaeus
+        - Bulimulus punctilineatus
         - Bulimulus ptyalum
-        - Bulimulus psidii
-        - Bulimulus proteiformis
         - Bulimulus prosopidis
-        - Bulimulus pouysseguri
-        - Bulimulus pliculosus
         - Bulimulus pliculatus
-        - Bulimulus phlegonis
         - Bulimulus pervius
         - Bulimulus ouallensis
         - Bulimulus orbignyi
-        - Bulimulus montivagus
         - Bulimulus monachus
         - Bulimulus mollicellus
         - Bulimulus marcidus
-        - Bulimulus lucidus
         - Bulimulus limnoides
         - Bulimulus lherminieri
-        - Bulimulus levini
         - Bulimulus lehmanni
         - Bulimulus krebsianus
-        - Bulimulus klappenbachi
         - Bulimulus juvenilis
-        - Bulimulus joergenseni
         - Bulimulus istapensis
         - Bulimulus inutilis
         - Bulimulus inermis
-        - Bulimulus inconspicuus
-        - Bulimulus hoodensis
-        - Bulimulus hendersoni
         - Bulimulus haplochrous
         - Bulimulus gorritiensis
         - Bulimulus glandiniformis
         - Bulimulus gittenbergeri
-        - Bulimulus gilderoyi
         - Bulimulus fuscus
-        - Bulimulus frenguellii
-        - Bulimulus fourmiersi
-        - Bulimulus fazendicus
+        - Bulimulus fourniersi
         - Bulimulus eyriesii
         - Bulimulus erectus
         - Bulimulus elatior
         - Bulimulus eganus
         - Bulimulus effeminatus
         - Bulimulus dysoni
-        - Bulimulus dukenfieldi
         - Bulimulus deridderi
-        - Bulimulus dentritis
         - Bulimulus coriaceus
         - Bulimulus corderoi
         - Bulimulus chemitzioides
@@ -478,26 +638,24 @@ components:
         - Bulimulus carmen
         - Bulimulus cacticolus
         - Bulimulus buenavistensis
-        - Bulimulus buckleyi
         - Bulimulus brunoi
         - Bulimulus bonariensis
-        - Bulimulus baroni
+        - Bulimulus beckianum
         - Bulimulus asperatus
-        - Bulimulus approximatus
         - Bulimulus angustus
         - Bulimulus ambarinus
         - Bulimulus albus
         - Bulimulus albermalensis
         - Bulimulus adserseni
-        - Adzharia renschi
+        - Auris rhodospira
     - id: chart_counts
       type: species_counts
       flex: 0.1
       value:
         related/dbcov-plot-related-pmi-218c410158:
           Bulimulus guadalupensis: 19
-          Bulimulus limnoides: 0
-          Adzharia renschi: 0
+          Bulimulus lherminieri: 0
+          Auris rhodospira: 0
   toi:
   - assertions:
     - id: title
@@ -550,7 +708,7 @@ components:
           present: true
           heading: Database coverage of species in genus Bulimulus
           coverage_percent:
-          - 9%
+          - 10%
           messages:
           - "The reference data offers little support for species in this genus Reasoning: \u226410% of taxon have reference sequence(s) at the given locus"
         country:
@@ -565,86 +723,59 @@ components:
         related/dbcov-plot-related-toi-cc4d940b6e:
         - Bulimulus guadalupensis
         - Bulimulus tenuissimus
-        - Bulimulus indefatigabilis
-        - Bulimulus eschariferus
         - Bulimulus corumbaensis
         - Bulimulus corneus
         - Bulimulus hummelincki
         - Bulimulus gracilis
         - Bulimulus fraterculus
-        - Cochlogena fossilis
-        - Bulimulus ximenez
+        - Cuphea coxeiranus
         - Bulimulus wiebesi
         - Bulimulus vesicalis
         - Bulimulus versicolor
         - Bulimulus unicolor
         - Bulimulus ucayalensis
+        - Bulimulus tyleri
         - Bulimulus turritella
-        - Bulimulus trogonius
-        - Bulimulus trindadeae
         - Bulimulus transparens
         - Bulimulus sula
-        - Bulimulus subpellucidus
         - Bulimulus stilbe
         - Bulimulus sepulcralis
         - Bulimulus schadei
         - Bulimulus sarcodes
         - Bulimulus sanmarcosensis
-        - Bulimulus sanctacruzensis
-        - Bulimulus sacrochrous
         - Bulimulus rushii
-        - Bulimulus rugulosus
         - Bulimulus riisei
-        - Bulimulus rawsonis
-        - Bulimulus pygmaeus
+        - Bulimulus punctilineatus
         - Bulimulus ptyalum
-        - Bulimulus psidii
-        - Bulimulus proteiformis
         - Bulimulus prosopidis
-        - Bulimulus pouysseguri
-        - Bulimulus pliculosus
         - Bulimulus pliculatus
-        - Bulimulus phlegonis
         - Bulimulus pervius
         - Bulimulus ouallensis
         - Bulimulus orbignyi
-        - Bulimulus montivagus
         - Bulimulus monachus
         - Bulimulus mollicellus
         - Bulimulus marcidus
-        - Bulimulus lucidus
         - Bulimulus limnoides
         - Bulimulus lherminieri
-        - Bulimulus levini
         - Bulimulus lehmanni
         - Bulimulus krebsianus
-        - Bulimulus klappenbachi
         - Bulimulus juvenilis
-        - Bulimulus joergenseni
         - Bulimulus istapensis
         - Bulimulus inutilis
         - Bulimulus inermis
-        - Bulimulus inconspicuus
-        - Bulimulus hoodensis
-        - Bulimulus hendersoni
         - Bulimulus haplochrous
         - Bulimulus gorritiensis
         - Bulimulus glandiniformis
         - Bulimulus gittenbergeri
-        - Bulimulus gilderoyi
         - Bulimulus fuscus
-        - Bulimulus frenguellii
-        - Bulimulus fourmiersi
-        - Bulimulus fazendicus
+        - Bulimulus fourniersi
         - Bulimulus eyriesii
         - Bulimulus erectus
         - Bulimulus elatior
         - Bulimulus eganus
         - Bulimulus effeminatus
         - Bulimulus dysoni
-        - Bulimulus dukenfieldi
         - Bulimulus deridderi
-        - Bulimulus dentritis
         - Bulimulus coriaceus
         - Bulimulus corderoi
         - Bulimulus chemitzioides
@@ -652,26 +783,24 @@ components:
         - Bulimulus carmen
         - Bulimulus cacticolus
         - Bulimulus buenavistensis
-        - Bulimulus buckleyi
         - Bulimulus brunoi
         - Bulimulus bonariensis
-        - Bulimulus baroni
+        - Bulimulus beckianum
         - Bulimulus asperatus
-        - Bulimulus approximatus
         - Bulimulus angustus
         - Bulimulus ambarinus
         - Bulimulus albus
         - Bulimulus albermalensis
         - Bulimulus adserseni
-        - Adzharia renschi
+        - Auris rhodospira
     - id: chart_counts
       type: species_counts
       flex: 0.1
       value:
         related/dbcov-plot-related-toi-cc4d940b6e:
           Bulimulus guadalupensis: 19
-          Bulimulus limnoides: 0
-          Adzharia renschi: 0
+          Bulimulus lherminieri: 0
+          Auris rhodospira: 0
   candidate:
   - assertions:
     - id: title
