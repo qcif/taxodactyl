@@ -22,10 +22,14 @@ implementation. This skill is customized to follow the repository task
 workflow used by `qcif/daff-mito-assembly`:
 
 - Read a numbered task brief from `tasks/<NN>_<short_name>.md`.
-- Create a dedicated Git worktree and branch before modifying code.
+- Create a dedicated Git worktree and branch before modifying code, or reuse
+  the task's existing branch and worktree when continuing it.
 - Record the task ID, branch, and worktree in `tasks/active.md` on the main
   worktree.
-- Write implementation outcomes into the task brief.
+- Once a task branch exists, keep its brief revisions, testing decisions,
+  implementation outcomes and lifecycle changes on that branch. Its brief is
+  the authoritative version until merge; do not maintain a second version on
+  `main`. Main retains only the branch/worktree tracking entry.
 - Write code to "Writing standards" in `AGENTS.md`.
 - Close out the task (spec, docs, fixed defects, changelog and task status)
   with the `close-out` skill, at the time the brief's `**Close-out:**` field
@@ -81,13 +85,38 @@ when the repository has a top-level `tasks/` directory.
    them and ask whether to proceed before creating a worktree.
 
 2. Resolve the requested task from `$ARGUMENTS`. Accept a task number or the
-   numbered task filename. Read exactly one matching brief from
-   `tasks/<NN>_*.md`. Check `tasks/todo.md` for spin-off items related to
-   this task; if the task will address one, say so in the brief. If the task
-   is planned, set its brief to `**Status:** active` and add it to
-   `tasks/active.md` before implementation. Commit active.md (your changes only) and the task file to `main` before proceeding.
+   numbered task filename. Check `tasks/active.md`, `git worktree list` and
+   existing branches before choosing which checkout's brief to read.
 
-3. Create an isolated worktree before modifying repository files. Use a branch
+   - **First implementation, no task branch yet:** read the matching
+     `tasks/<NN>_*.md` on main. Set a planned task to `**Status:** active`,
+     add its entry to `tasks/active.md`, and commit only the task brief and
+     your index changes on main before creating the task branch. This is a
+     one-time setup step, not a requirement for every implementation invocation.
+   - **Continuing an existing task:** read and update the brief in its task
+     worktree. Preserve its outcomes and previously agreed decisions. Do not
+     commit new scope, revised plans or status changes to the main copy, even
+     if the invocation starts from main or asks to implement recent changes.
+
+   Read `tasks/todo.md` in the chosen checkout. If the task takes on a spin-off,
+   record that in its brief and update the task branch's todo file.
+
+   If newer brief edits already exist on main, inspect both versions before
+   continuing. Integrate committed changes into the task branch with Git
+   history preserved (normally by merging main), resolving the brief so it
+   retains both new requirements and implementation evidence. Do not copy the
+   brief or replay a patch onto the task branch while leaving independent
+   edits to the same sections on main. For uncommitted edits on main, transfer
+   the intended revision to the task branch and remove only that duplicate
+   edit from main after verifying preservation; leave unrelated work intact.
+   Ask for clarification only when the intended content or ownership is unclear.
+
+3. Reuse the existing task worktree when continuing a task. If its branch exists
+   without a worktree, attach a worktree to that branch. Do not create a second
+   branch merely because the task's preferred name is already in use.
+
+   For a new task, create an isolated worktree before modifying implementation
+   files. Use a branch
    named `task-<NN>-<short_name>` and a worktree under
    `.worktrees/task-<NN>-<short_name>`, for example:
 
@@ -96,12 +125,13 @@ when the repository has a top-level `tasks/` directory.
      -b task-03-remove-obsolete-metadata-schema
    ```
 
-   Use an available sanitized branch/worktree name if the preferred name is
-   already taken. Do not work directly on the main worktree after the
-   worktree is created.
+   Use another sanitized name only if the preferred name belongs to unrelated
+   work. After setup, make task-content edits only in the task worktree; the
+   main tracking-entry update in step 4 is the exception.
 
-4. In the main worktree, replace the task’s plain `tasks/active.md` entry with
-   the branch/worktree record:
+4. In the main worktree, create or correct only this task's branch/worktree
+   tracking entry in `tasks/active.md`. Leave an already-correct entry alone.
+   Do not copy the updated task brief back to main:
 
    ```text
    - 03_remove_obsolete_metadata_schema branch:task-03-remove-obsolete-metadata-schema worktree:.worktrees/task-03-remove-obsolete-metadata-schema
