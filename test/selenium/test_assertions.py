@@ -236,25 +236,27 @@ def test_ingest_selection_cardinality(names):
 def test_coverage_fixture_selections_are_complete_and_fixed():
     """Every chart retains full membership and its provenance-backed selection."""
     from pathlib import Path
+    from lib.chart_assertions import current_chart_selection
     paths = sorted((Path(__file__).resolve().parent / 'expected').glob('*.yaml'))
     assert len(paths) == 20
     for path in paths:
         report = parse_yaml(path)
-        provenance = report.provenance['database_coverage']['chart_selection']
         for role in ('pmi', 'toi', 'candidate'):
-            for row in getattr(report.database_coverage, role):
+            for index, row in enumerate(getattr(report.database_coverage, role)):
                 from lib.report import coverage_subject
                 target = coverage_subject(row.title.expected)
-                evidence = next(record for record in provenance if record['role'] == role and record['taxon'] == target)
                 assert row.chart_counts.flex == 0.1
                 assert row.chart_counts.expected.keys() == row.chart_species.expected.keys()
                 for chart, species in row.chart_species.expected.items():
                     counts = row.chart_counts.expected[chart]
                     assert len(counts) == min(3, len(species))
                     assert set(counts) <= set(species)
-                    record = next(record for record in evidence['charts'] if record['chart'] == chart)
+                    record = current_chart_selection(report.provenance, role, index,
+                                                     row.chart_species.subject, target, chart)
                     assert counts == {entry['species']: entry['count'] for entry in record['selected']}
-                    assert [species[entry['position'] - 1] for entry in record['selected']] == list(counts)
+                    membership = record['membership'] if record['membership'] is not None else species
+                    assert set(membership) == set(species)
+                    assert [membership[entry['position']] for entry in record['selected']] == list(counts)
 
 
 def target_assertion(expected, observed):
@@ -554,3 +556,104 @@ def test_actions_summary_cli(tmp_path):
     assert testkit.main(['render', str(source), '--out', str(tmp_path / 'review.html'),
                          '--summary-out', str(summary), '--pytest-status', '0']) == 0
     assert 'Passed.' in summary.read_text()
+
+
+@pytest.mark.parametrize('rows,selected', [([], {}), ([['A', 1]], {'A': 1}),
+    ([['A', 1], ['B', 2]], {'A': 1, 'B': 2}),
+    ([['A', 1], ['B', 2], ['C', 3]], {'A': 1, 'B': 2, 'C': 3}),
+    ([['A', 1], ['B', 2], ['C', 3], ['D', 4]], {'A': 1, 'B': 2, 'D': 4}),
+    ([['A', 1], ['B', 2], ['C', 3], ['D', 4], ['E', 5]], {'A': 1, 'C': 3, 'E': 5})])
+def test_new_chart_pair_roundtrip(tmp_path, monkeypatch, rows, selected):
+    """New charts save both reviewed baselines and are not offered twice."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    row.chart_species.set_observed({'related/chart': ['A', 'B', 'C'], 'related/new': [v[0] for v in rows]})
+    row.chart_counts.set_observed({'related/chart': [['A', 10], ['B', 20], ['C', 30]], 'related/new': rows})
+    html = tmp_path / 'source.html'
+    html.write_text('evidence')
+    monkeypatch.setattr('lib.promote._prompt', lambda _: 'y')
+    assert promote_charts(report, {'accept_all': False, 'quit': False}, html) == 2
+    path = tmp_path / 'fixture.yaml'
+    report.to_yaml(path, source='expected')
+    restored = parse_yaml(path)
+    saved = restored.database_coverage.pmi[0]
+    assert saved.chart_counts.expected['related/new'] == selected
+    assert saved.chart_species.expected['related/new'] == [v[0] for v in rows]
+    assert saved.chart_counts.expected['related/chart'] == {'A': 10, 'B': 20, 'C': 30}
+    saved.chart_species.set_observed(row.chart_species.observed)
+    saved.chart_counts.set_observed(row.chart_counts.observed)
+    assert not saved.chart_species.is_drifted()
+    assert not saved.chart_counts.is_drifted()
+    monkeypatch.setattr('lib.promote._prompt', lambda _: pytest.fail('Already accepted chart prompted again'))
+    assert promote_charts(restored, {'accept_all': False, 'quit': False}, html) == 0
+
+
+@pytest.mark.parametrize('answers', [('n',), ('y', 'n'), ('y', 'q')])
+def test_new_chart_declined_pair(tmp_path, monkeypatch, answers):
+    """Rejecting membership or initial selection preserves both maps."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    row.chart_species.raw_value = row.chart_species.expected = {}
+    row.chart_counts.raw_value = row.chart_counts.expected = {}
+    replies = iter(answers)
+    monkeypatch.setattr('lib.promote._prompt', lambda _: next(replies))
+    assert promote_charts(report, {'accept_all': False, 'quit': False}, tmp_path/'unused') == 0
+    assert row.chart_species.raw_value == row.chart_counts.raw_value == {}
+
+
+def test_new_chart_accept_all_requires_selection(tmp_path, monkeypatch):
+    """Accept-all cannot silently choose initial count species."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    row.chart_species.raw_value = row.chart_species.expected = {}
+    row.chart_counts.raw_value = row.chart_counts.expected = {}
+    prompts = []
+    def decline(message):
+        """Capture the mandatory selection confirmation."""
+        prompts.append(message)
+        return 'n'
+    monkeypatch.setattr('lib.promote._prompt', decline)
+    assert promote_charts(report, {'accept_all': True, 'quit': False}, tmp_path/'unused') == 0
+    assert len(prompts) == 1
+
+
+@pytest.mark.parametrize('missing', ['chart_species', 'chart_counts'])
+def test_chart_half_baseline_refused(tmp_path, monkeypatch, missing):
+    """A corrupt half-baseline is not treated as a newly observed chart."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    assertion = getattr(row, missing)
+    assertion.raw_value = assertion.expected = {}
+    monkeypatch.setattr('lib.promote._prompt', lambda _: pytest.fail('Invalid pair prompted'))
+    assert promote_charts(report, {'accept_all': True, 'quit': False}, tmp_path/'unused') == 0
+
+
+def test_current_chart_provenance_latest_review():
+    """Reviewed selections supersede original provenance only for their chart."""
+    from lib.chart_assertions import current_chart_selection
+    original = {'role': 'pmi', 'taxon': 'Target', 'charts': [
+        {'chart': 'old', 'selected': [{'species': 'A', 'count': 1, 'position': 1}]}]}
+    first = {'group': 'pmi', 'row': 0, 'subject': 'Target', 'chart': 'new',
+             'membership': ['B'], 'selections': [{'species': 'B', 'count': 2, 'position': 0}]}
+    latest = {**first, 'selections': [{'species': 'B', 'count': 3, 'position': 0}]}
+    provenance = {'database_coverage': {'chart_selection': [original]}, 'chart_promotions': [first, latest]}
+    assert current_chart_selection(provenance, 'pmi', 0, None, 'Target', 'new')['selected'][0]['count'] == 3
+    assert current_chart_selection(provenance, 'pmi', 0, None, 'Target', 'old')['selected'][0]['position'] == 0
+    assert original['charts'][0]['selected'][0]['position'] == 1
+    with pytest.raises(ValueError):
+        current_chart_selection(provenance, 'toi', 0, None, 'Target', 'new')
+
+
+@pytest.mark.parametrize('rows', [None, [['A', -1]], [['A', True]], [['A', '2']],
+                                   [['A', 1], [' A ', 2]], [['A']], [['', 1]]])
+def test_new_chart_invalid_observations(tmp_path, monkeypatch, rows):
+    """New charts require valid complete observations before any review prompt."""
+    from lib.promote import promote_charts
+    report, row = chart_report()
+    row.chart_species.raw_value = row.chart_species.expected = {}
+    row.chart_counts.raw_value = row.chart_counts.expected = {}
+    row.chart_species.set_observed({'related/new': ['A']})
+    row.chart_counts.set_observed({'related/new': rows})
+    monkeypatch.setattr('lib.promote._prompt', lambda _: pytest.fail('Invalid chart offered'))
+    assert promote_charts(report, {'accept_all': True, 'quit': False}, tmp_path/'unused') == 0
+    assert row.chart_species.raw_value == row.chart_counts.raw_value == {}

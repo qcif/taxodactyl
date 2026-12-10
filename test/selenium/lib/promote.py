@@ -156,42 +156,47 @@ def promote_charts(report, state, html_path):
             for chart in sorted(set().union(*(value.keys() for value in maps))):
                 if state['quit']:
                     return accepted
-                context = f'{membership.display_id} {group}[{index}] {chart}'
+                context = f'{report.sample_id} {membership.display_id} {group}[{index}] {membership.subject} {chart}'
                 try:
                     rows = counts.observed.get(chart)
                     observed_counts = _chart_rows(rows)
                     observed_names = membership.observed.get(chart)
                     if not isinstance(observed_names, list) or names(observed_names) != list(observed_counts):
                         raise ValueError('membership does not match collected count rows')
-                    if chart not in membership.expected or chart not in counts.expected:
-                        raise ValueError('chart has no paired baseline; requires reviewed ingest')
-                    selected = counts.expected[chart]
+                    has_membership = chart in membership.expected
+                    has_counts = chart in counts.expected
+                    if has_membership != has_counts:
+                        raise ValueError('chart has an incomplete baseline pair; requires review')
+                    new_chart = not has_membership
+                    selected = counts.expected.get(chart, {})
                     if not isinstance(selected, dict):
                         raise ValueError('malformed count baseline')
                     retained = {name: observed_counts[' '.join(name.split())] for name in selected
                                 if ' '.join(name.split()) in observed_counts}
                     missing = len(retained) != len(selected)
-                    membership_changed = bool(membership_differences(
+                    membership_changed = new_chart or bool(membership_differences(
                         {chart: membership.expected[chart]}, {chart: observed_names}))
                     new_selection = None
                     if membership_changed:
-                        print(f'\n  [{context}]\n    membership: {membership.expected[chart]!r} → {observed_names!r}')
+                        print(f"\n  [{context}]\n    membership: {membership.expected.get(chart, 'absent')!r} → {observed_names!r}")
                         print(f'    fixed counts: {selected!r} → {retained!r}')
                         if not _decide(state):
+                            print('    unresolved chart drift: baseline unchanged')
                             continue
                         positions = sorted({0, (len(rows) - 1) // 2, len(rows) - 1}) if rows else []
                         proposal = {rows[position][0]: rows[position][1] for position in positions}
                         print(f'    proposed first/middle/last: {proposal!r}')
                         if _reselect(state):
                             new_selection = proposal
-                        elif missing or state['quit']:
-                            print('    unresolved drift: chart baseline unchanged; selected species unavailable')
+                        elif new_chart or missing or state['quit']:
+                            print('    unresolved chart drift: baseline unchanged; count selection not accepted')
                             continue
                     elif retained != selected or missing:
                         if missing:
                             raise ValueError('selected species missing without accepted membership change')
                         print(f'\n  [{context}]\n    counts: {selected!r} → {retained!r}')
                         if not _decide(state):
+                            print('    unresolved chart drift: baseline unchanged')
                             continue
                         new_selection = retained
                     else:

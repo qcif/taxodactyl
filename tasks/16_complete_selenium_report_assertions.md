@@ -3,10 +3,19 @@
 **Status:** active
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
-**Implementation authorization:** sections 7–10 authorised on 2026-12-08; section 11 explicitly authorised on 2026-12-10 through speckit-implement.
+**Implementation authorization:** sections 7–10 authorised on 2026-12-08; sections 11 and 12 explicitly authorised on 2026-12-10 through speckit-implement.
 **Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve existing Selenium assertion values, including blanks, except the explicitly superseded related/country chart assertions in section 6. For those charts, check complete unordered species membership and up to three fixed species counts with the existing ±10% integer tolerance.
 
 ## Overview
+
+The 2026-12-10 promotion follow-up adds section 12. Six reported differences
+are new chart keys, not individual added species. Read-only inspection of the
+task branch confirms each key is absent from both baseline maps. Promotion
+currently refuses these keys as requiring reviewed ingest, then excludes chart
+assertions from generic promotion. Add an explicit reviewed path to accept a
+new chart's membership and sampled counts together. No real fixture promotion
+is authorised by this planning request. Implementation authorization: explicitly granted on 2026-12-10. The agent
+writes/runs tests on temporary copies; the user approves real fixture changes.
 
 The 2026-12-10 addition requests a short Selenium result summary on the GitHub
 Actions run page, appended to `$GITHUB_STEP_SUMMARY` by
@@ -406,7 +415,75 @@ Follow `AGENTS.md` writing standards. Dependency order: agree summary fields
 → user review. Coordinate with section 10's renderer/artifact work; there is
 no need for parallel agents or a new workflow/browser scenario.
 
+### 12. Promote newly observed chart pairs (2026-12-10)
+
+Source: the user's six remaining `species_membership` absent/present rows
+following promotion against `/mnt/data/tests-wf-2/tests/2026-11-27/reports`.
+Read-only inspection used the existing task worktree. `membership_differences`
+in `test/selenium/lib/chart_assertions.py` emits absent/present for a whole
+chart key; species-set changes within an existing chart use missing/unexpected
+lists instead. `test/selenium/lib/promote.py:promote_charts` rejects keys absent
+from either expected map with “chart has no paired baseline; requires reviewed
+ingest”. `promote_yaml` then skips all chart assertions in the generic loop.
+This explains the reported unpromotable shape; the user's original interactive
+answers and full promotion logs have not been captured or reproduced.
+
+| Fixture under `test/selenium/expected/` | Role / target | Missing chart key |
+| --- | --- | --- |
+| `3_barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653.yaml` | candidate / Pelamoviroid malleusmali | `related/dbcov-plot-related-candidate-65651de9f7` |
+| `4_barcode_71_RID8937-1_MOL-016_cluster_14_RC424.yaml` | PMI / Tospovirus | `related/dbcov-plot-related-pmi-764f0d4b14` |
+| `4_barcode_71_RID8937-1_MOL-016_cluster_14_RC424.yaml` | TOI / Tospovirus | `related/dbcov-plot-related-toi-764f0d4b14` |
+| `6_barcode_83_P59_Potyviridae_cluster_0_RC205.yaml` | candidate / Potyvirus batataplumei | `related/dbcov-plot-related-candidate-265b810a14` |
+| `8_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199.yaml` | candidate / Xanthomonas sp. WG16 | `related/dbcov-plot-related-candidate-a387d04d65` |
+| `9_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263.yaml` | candidate / Vitivirus etavitis | `related/dbcov-plot-related-candidate-df3b1a5788` |
+
+Follow `AGENTS.md` writing standards. Extend the existing chart-promotion path
+in `test/selenium/lib/promote.py`; reuse comparison/serialization support in
+`test/selenium/lib/chart_assertions.py` and `test/selenium/lib/report.py` only
+as needed. Retain `test/selenium/lib/additions.py`'s full chart observations.
+
+1. Distinguish a new chart (key absent in both expected maps, valid paired
+   observations) from a corrupt half-baseline (key present in only one map),
+   missing observations and an old chart no longer observed. Do not silently
+   repair half-baselines, remove old charts or treat renamed keys as equivalent.
+2. For a new chart, show sample, role, target, chart key, complete membership
+   and proposed first/middle/last counts. Require explicit confirmation of the
+   initial count selection, even after accept-all/`--yes`, consistent with
+   section 7's selection review. Select unique positions 0, floor((n-1)/2),
+   n-1; fewer than three rows yield all rows. A valid empty chart may have
+   explicit empty membership/count maps; missing evidence must not become empty.
+3. On acceptance, add both maps together and record source path/SHA-256,
+   selected species/counts/positions and chart identity in promotion provenance.
+   On rejection, cancellation or invalid evidence, leave both maps unchanged.
+   Preserve unrelated charts, fields, roles, tolerances and numeric baselines.
+   Reject duplicate species and malformed/negative counts using existing rules.
+4. Save through the existing backup/write path, then reload the YAML. Validate
+   the new pair against the same collected evidence. A second promotion against
+   the same evidence must not offer that pair again. Keep unresolved charts
+   explicitly visible in the CLI even if other fields were successfully saved.
+   Do not claim a completely reconciled fixture just because some writes occurred.
+5. Reconcile the provenance consistency contract: current promotions append
+   `provenance.chart_promotions`, while the existing fixture-selection test reads
+   `provenance.database_coverage.chart_selection`. Define how the current
+   reviewed selection is resolved without erasing original provenance; extend
+   the existing check to verify current membership/count pairing and provenance,
+   rather than removing the assertion or accepting stale metadata. The earlier
+   Plantago mismatch is related evidence, not permission to rewrite real fixtures.
+6. Update `test/selenium/README.md` with new-chart acceptance, selection prompts,
+   unresolved chart messages and the re-run procedure during implementation.
+
+Dependency order: reproduce with controlled paired maps → specify the prompt
+and provenance contract → implement paired acceptance → save/reload regression
+checks → validate temporary copies of the reported samples → user review.
+No new suite, workflow or parallel agents are needed.
+
 ## Testing decision
+
+**2026-12-10 section 12: agreed.** The user explicitly chose agent-written/run
+regression tests and browser validation on temporary copies of the five samples.
+The user reviews drift and approves real fixture/reference changes. No actual
+fixture promotion, snapshot acceptance or flag-baseline replacement is
+included. Implementation is explicitly authorised through speckit-implement.
 
 **2026-12-10 section 11: agreed.** The user chose “Agent writes/runs focused
 tests; I review the summary and any unexpected drift.” After implementation
@@ -510,6 +587,37 @@ separately; unresolved drift must remain visible.
 
 ## Test impact and manual review
 
+Section 12 validation (agent tests temporary copies; user approves real changes): extend existing tests in
+`test/selenium/test_assertions.py` for new paired keys, both acceptances,
+decline/cancel, accept-all requiring selection confirmation, empty and 1/2/3/
+odd/even row charts, duplicate names, invalid counts, half-baselines and missing
+observations. Check original chart preservation, exact independently specified
+selections, current provenance, YAML save/reload and repeat-promotion idempotence.
+Use temporary fixtures/reference directories; exercise `promote_yaml`'s actual
+save path as well as `promote_charts`. Do not derive expected values with the
+helper under test or remove existing bug-detection assertions.
+
+After activating `scripts/venv/bin/activate`, run from `test/selenium/`:
+`pytest test_assertions.py -v --dir /mnt/data/tests-wf-2/tests/2026-11-27/reports`.
+Prepare disposable copies of the five exact YAML paths listed in section 12,
+with their corresponding `expected/reports/<fixture-stem>.html` references.
+Run the real promotion path on those copies against the November 27 source,
+record each answer, reload, and compare to the same source again. Use
+`pytest test_reports.py -v --dir /mnt/data/tests-wf-2/tests/2026-11-27/reports`
+with a verified temporary-fixture selection mechanism; never redirect validation
+writes into the checked-in fixture directory. Record source hashes and any
+available run/reference-data metadata; unknown versions stay unknown.
+
+Handoff includes before/after temporary YAML, promotion transcript, provenance,
+JSON/HTML/CSV review and second-run evidence. Confirm the six reported chart
+keys disappear from differences only after acceptance; unrelated differences
+remain visible. The user must review proposed memberships, selected counts,
+fixture/reference changes and any unexpected drift before real promotion.
+No nf-test snapshots, `test/core/expected/*.yaml` or `test/core/flags/*.flag`
+changes are planned. The agent runs these checks; the user owns acceptance of real expected-result
+changes under the section 12 testing decision. Baseline promotion is not part
+of this planning change.
+
 Section 11 additionally extends `test/selenium/test_assertions.py` with small,
 independently specified JSON examples: passing, mixed outcomes, errors/skips,
 empty/missing/malformed input and Markdown-sensitive sample IDs. Extend
@@ -556,6 +664,17 @@ The handoff to the user includes source report paths/digests, available historic
 
 ## Close-out
 
+- [ ] `spec/tests.md` TST-031/TST-033: document explicitly reviewed new chart
+  pairs, initial sampled-count confirmation, current provenance resolution and
+  unresolved-chart reporting; retain exact membership and 10% count tolerance.
+- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain how to accept a
+  newly observed chart and verify it on a repeat run. `README.md`: None — no
+  top-level invocation changes.
+- [ ] `spec/defects.md`: None for section 12 — no matching defect ID identified;
+  the promotion gap is tracked by this task and #380.
+- [ ] `tasks/changelog.md`: “Allow reviewed promotion of new Selenium coverage
+  charts with paired membership and sampled counts (#380).”
+
 - [ ] `spec/tests.md` TST-040: document Selenium's appended Actions summary,
   report-test outcome counts, pytest-status authority and unavailable-result
   fallback; TST-024: add retained `selenium-summary.md` to run evidence.
@@ -576,6 +695,12 @@ The handoff to the user includes source report paths/digests, available historic
 Close-out never commits or pushes. The user reviews, commits and pushes those edits, then adds the `closed-out` PR label.
 
 ## Completion criteria
+
+- Section 12 allows explicitly accepted new chart pairs to survive save/reload
+  and pass against unchanged observations; repeat promotion is a no-op for those
+  pairs. Rejected/invalid evidence remains unresolved without partial writes.
+  Current selection provenance is consistent and unrelated baselines remain
+  intact. Automated evidence and manual acceptance are recorded separately.
 
 - Section 11 appends a concise Selenium summary without overwriting core
   assertions; counts and sample IDs match current evidence, missing/incomplete
@@ -1462,3 +1587,63 @@ feature checklists apply. Close-out remains after code review. Task status
 stays active while the existing fixture consistency failure and manual review
 remain unresolved. The earlier recorded push rejection remains in force;
 no push was retried. Explicit permission to push is still needed.
+
+
+## Outcomes — new chart promotion, 2026-12-10
+
+Section 12 was authorised through speckit-implement. The user explicitly
+approved agent-written/run tests and browser validation on temporary copies,
+retaining approval of real fixture changes. Planning commit on main:
+`b8c5696`; implementation uses the existing task-16 worktree and branch.
+
+`promote_charts` now distinguishes new paired chart keys from corrupt
+half-baselines. New charts require membership acceptance and explicit initial
+count-selection confirmation even with accept-all. Both entries are saved
+only after acceptance. Declines, cancellation and malformed data remain
+unresolved without partial writes. Prompts identify sample, role, target and
+chart. Existing charts and tolerances are preserved.
+
+Current selection validation resolves the latest matching
+`provenance.chart_promotions` record, falling back to original
+`database_coverage.chart_selection` only for unpromoted charts. The original
+history remains intact. This fixes the stale-provenance test interpretation
+behind the earlier Plantago failure without modifying any fixture or weakening
+count/membership/position assertions.
+
+Validation:
+- Test-first regression run: 7 new-chart tests failed on the old code and
+  5 rejection/half-baseline checks passed, confirming the missing behavior.
+- Final `pytest test_assertions.py -q --dir expected/reports`: 127 passed.
+- `PYTHONPATH=scripts python -m unittest discover -s scripts/tests -p
+  test_nf_test_workflow.py -b`: 3 passed.
+- Real browser validation uses Chrome/driver 158.0.8127.107 under
+  `/tmp/task16-browser/`, with the documented binary overrides and
+  `SELENIUM_NO_SANDBOX=1`. Source reports are the user's November 27 directory;
+  external reference-data versions are not inferred from its date. Source
+  hashes and selected count provenance are retained in each temporary fixture.
+- No checked-in YAML, reference HTML, core expectation, flag baseline or
+  snapshot was changed. No production report rendering or Nextflow code
+  changed; a new p6 workflow report is not applicable.
+
+Temporary fixtures, copied references, backups and machine-readable audit:
+`/tmp/task16-newcharts-validation/`. Full affirmative-answer transcript:
+`/tmp/task16-newcharts-validation.log`. These approvals apply to disposable
+validation copies only. No automatic real-fixture promotion was performed.
+
+No feature checklist or extension hooks apply. Public spec/docs/changelog
+close-out remains deferred until code review. Task status remains active while
+manual acceptance is outstanding. The prior push rejection is unchanged;
+no push or PR creation was attempted without the required explicit permission.
+
+
+All five real-browser promotion/reload/repeat checks completed successfully.
+Samples 3/4/6/8/9 wrote respectively 2/4/2/2/2 assertion entries (the six
+reported chart pairs); each second run reported no drift and wrote zero
+updates. Independent audit verifies every pre-existing assertion value and
+flex tolerance is unchanged. The six new paired keys exactly match the user's
+reported failures. The temporary fixture changes are reviewable in
+`/tmp/task16-newcharts-validation/fixture-review.html`, `.csv` and `.json`;
+these show baseline additions, not a pytest result. Actual browser repeat-run
+outcomes are in `results.json` and the transcript. Real fixture acceptance and
+remote CI remain pending; implementation and available local validation are
+complete.
