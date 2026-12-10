@@ -351,3 +351,25 @@ backs up the YAML and replaces its reference HTML. Reviewing one chart does
 not refresh other chart expectations; the replacement HTML can therefore
 still differ from expectations that you declined. These commands are manual
 review actions, never an automatic response to a failing test.
+
+
+### GitHub Actions summary
+
+The `nf-test.yml` run page shows a short Selenium summary beside the core
+assertion summary. It lists recorded report-test outcomes and failed sample
+names. Counts describe report tests, not individual assertions. A failed
+pytest run stays failed even when its saved results are partial. Missing
+reports or unavailable results are reported explicitly.
+
+Download `review.html`, `review.csv` and `test-report.json` from the run's
+artifacts for details. The self-hosted runner also retains
+`selenium-summary.md` with the run files.
+
+To render a saved result locally, pass the exit status from its pytest run:
+
+```bash
+python testkit.py render test-report.json --summary-out selenium-summary.md --pytest-status 1
+```
+
+Omit `--pytest-status` when it is unknown; the summary will say that the run
+status is unavailable. Rendering does not change fixtures or test outcomes.

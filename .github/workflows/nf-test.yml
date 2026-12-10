@@ -470,28 +470,35 @@ jobs:
           source venv/bin/activate
           pip install -r requirements.txt
 
+          rm -f test-report.json selenium-summary.md review.html review.csv
           reports_dir=$TEST_DIR/output/reports
-
-          # Check if the folder contains at least one report
+          pytest_status=1
+          render_status=1
           if [ -n "$(find "$reports_dir" -mindepth 1 -print -quit)" ]; then
-            echo "Running pytest"
             pytest test_reports.py test_assertions.py test_report_mutations.py -v --dir "$reports_dir"
             pytest_status=$?
-            echo "Running ./testkit.py render"
-            ./testkit.py render
+            ./testkit.py render --summary-out selenium-summary.md --pytest-status "$pytest_status"
             render_status=$?
-
-            # Copy the review.html to the test dir for sh runner inspection
             cp review.html review.csv $RUNNER_TEMP/nf-test/
-
-            if [ "$pytest_status" -ne 0 ]; then
-              exit "$pytest_status"
-            fi
-            exit "$render_status"
           else
-              echo "Reports folder is empty."
-              exit 1
+            echo "Reports folder is empty."
           fi
+
+          if [ "$render_status" -ne 0 ] || [ ! -s selenium-summary.md ]; then
+            {
+              echo "## Selenium report tests"
+              echo
+              echo "Summary unavailable or incomplete: reports, JSON or review rendering unavailable."
+              echo "Pytest exit status: $pytest_status (1 also indicates missing reports)."
+              echo "Review render exit status: $render_status. See the step logs and available review artifacts."
+            } > selenium-summary.md
+          fi
+          cat selenium-summary.md >> "$GITHUB_STEP_SUMMARY"
+          cp selenium-summary.md "$RUNNER_TEMP/nf-test/"
+          if [ "$pytest_status" -ne 0 ]; then
+            exit "$pytest_status"
+          fi
+          exit "$render_status"
 
       # archive: false uploads the file as-is (no zip); the artifact takes
       # the file's own name and the `name` input is ignored

@@ -1,19 +1,27 @@
 # Task 16 — Complete Selenium report-value assertions
 
-**Status:** awaiting-close-out
+**Status:** active
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
-**Implementation authorization:** explicitly authorised by the user on 2026-12-08 for the recent changes in sections 7–10.
+**Implementation authorization:** sections 7–10 authorised on 2026-12-08; section 11 explicitly authorised on 2026-12-10 through speckit-implement.
 **Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve existing Selenium assertion values, including blanks, except the explicitly superseded related/country chart assertions in section 6. For those charts, check complete unordered species membership and up to three fixed species counts with the existing ±10% integer tolerance.
 
 ## Overview
 
-Task 16 adds complete Selenium checks for values displayed in the 20 core
-workflow reports. Core nf-test retains workflow rules and raw-file integrity
-checks. Selenium covers report tables, flags, source records, coverage charts
-and tree labels, with readable HTML/CSV differences and an Actions summary.
-Coverage charts compare complete species membership and up to three fixed
-species counts. Reviewed promotion supports changed selections and new charts.
+The 2026-12-10 addition requests a short Selenium result summary on the GitHub
+Actions run page, appended to `$GITHUB_STEP_SUMMARY` by
+`.github/workflows/nf-test.yml`, alongside the existing core assertion summary.
+Section 11 defines this scope. Implementation authorization: explicitly granted
+on 2026-12-10 through speckit-implement. The agent will write and run focused tests;
+the user will review the summary and any unexpected drift.
+
+The 2026-12-08 revision adds reviewed replacement of vanished chart selections,
+species and column labels in differences, a 10% margin for verified live database
+record counts in tables, and a CSV alongside the Selenium review HTML. Sections
+7–10 define these additions and supersede earlier blanket preservation rules
+only for their explicitly named comparison changes. Existing expected numeric
+values remain unchanged. Testing ownership for the added scope is recorded below;
+issue #380 and close-out after code review remain unchanged.
 
 The implementation in sections 1–12 is complete in the pre-rebase task branch.
 Latest local validation: 127 assertion tests and 3 workflow tests passed. The
@@ -620,6 +628,13 @@ The handoff to the user includes source report paths/digests, available historic
 
 ## Close-out
 
+- [ ] `spec/tests.md` TST-040: document Selenium's appended Actions summary,
+  report-test outcome counts, pytest-status authority and unavailable-result
+  fallback; TST-024: add retained `selenium-summary.md` to run evidence.
+- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain where to find
+  the Selenium summary on the Actions run page and the detailed review artifacts.
+- [ ] `tasks/changelog.md`: add “Show a short Selenium result summary on the
+  GitHub Actions run page alongside core assertions (#380).”
 - [ ] `spec/tests.md` TST-031: document reviewed chart reselection, named row/column diagnostics and CSV schema/default paths; TST-033: add explicitly mapped table DB-record leaf tolerance and strict promotion behavior; TST-040: document CSV artifact retention without changing Selenium's CI gate.
 - [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain accepting legitimate disappearance, reviewing new first/middle/last selections, reading named tolerant differences, and locating/downloading `review.csv` beside HTML. No README change is needed for these test-tool additions.
 - [ ] `tasks/changelog.md`: include “Add reviewed coverage species reselection, named table differences, tolerant database record counts and a Selenium review CSV (#380)” in this task's release note.
@@ -1519,7 +1534,7 @@ and no PR was created for this revision. The close-out check will fail until
 close-out is done after code review.
 
 
-### Actions summary, 2026-12-10
+## Outcomes — Actions summary, 2026-12-10
 
 Section 11 was explicitly authorised and implemented in the existing task
 worktree. Sections 7–10 were already implemented. The renderer accepts

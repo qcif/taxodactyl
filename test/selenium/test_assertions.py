@@ -495,3 +495,62 @@ def test_browser_setup_error_remains_visible_in_review():
     records = config._selenium_json_results
     assert len(records) == 1 and records[0]['outcome'] == 'error'
     assert 'Browser unavailable' in render_csv({'results': records})
+
+
+@pytest.mark.parametrize('status', [0, 1, 2, 5])
+def test_actions_summary_counts_and_status(status):
+    """Report counts describe recorded tests while pytest controls run health."""
+    from lib.render import render_summary
+    data = {'results': [
+        {'sample_id': 'good', 'outcome': 'passed'},
+        {'sample_id': 'bad_[x]<tag>', 'outcome': 'failed'},
+        {'sample_id': 'broken', 'outcome': 'error'},
+        {'sample_id': 'skip', 'outcome': 'skipped'},
+    ]}
+    summary = render_summary(data, status)
+    assert '| 4 | 1 | 1 | 1 | 1 |' in summary
+    assert f'Pytest exit status: {status}' in summary
+    assert 'bad&#95;&#91;x&#93;&lt;tag&gt;' in summary
+    assert 'broken' in summary
+    assert 'Passed.' not in summary
+    assert 'review.csv' in summary
+
+
+@pytest.mark.parametrize('data', [{}, {'results': []}, {'results': [None]}])
+def test_actions_summary_rejects_unavailable_results(data):
+    """Missing or malformed evidence cannot render a successful summary."""
+    from lib.render import render_summary
+    with pytest.raises(ValueError):
+        render_summary(data, 0)
+
+
+def test_actions_summary_partial_results():
+    """Passing call results cannot override a collection or setup failure."""
+    from lib.render import render_summary
+    data = {'results': [{'sample_id': 'good', 'outcome': 'passed'}]}
+    assert 'Passed.' in render_summary(data, 0)
+    assert 'Failed or incomplete' in render_summary(data, 2)
+    assert 'unavailable' in render_summary(data, None)
+
+
+@pytest.mark.parametrize('contents', ['{', '{}', '{"results": []}'])
+def test_actions_summary_cli_invalid_input(tmp_path, contents):
+    """Invalid JSON returns failure without publishing a success summary."""
+    import testkit
+    source = tmp_path / 'input.json'
+    source.write_text(contents)
+    summary = tmp_path / 'summary.md'
+    assert testkit.main(['render', str(source), '--out', str(tmp_path / 'review.html'),
+                         '--summary-out', str(summary), '--pytest-status', '0']) == 1
+    assert not summary.exists()
+
+
+def test_actions_summary_cli(tmp_path):
+    """The render CLI writes Markdown beside HTML and CSV without a browser."""
+    import testkit
+    source = tmp_path / 'input.json'
+    source.write_text('{"results": [{"sample_id": "good", "outcome": "passed"}]}')
+    summary = tmp_path / 'summary.md'
+    assert testkit.main(['render', str(source), '--out', str(tmp_path / 'review.html'),
+                         '--summary-out', str(summary), '--pytest-status', '0']) == 0
+    assert 'Passed.' in summary.read_text()

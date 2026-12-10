@@ -152,3 +152,36 @@ def render_csv(data):
                      for value in (row['expected'], row['observed'])]
             writer.writerow([sample, field_name(row), kind, *cells])
     return output.getvalue()
+
+
+def render_summary(data, pytest_status):
+    """Summarize recorded report tests without overriding pytest run health."""
+    results = review_results(data)
+    if not results or any(not isinstance(row.get('sample_id'), str) or not row['sample_id'] for row in results):
+        raise ValueError('No complete report-test results available')
+    counts = {outcome: sum(row['outcome'] == outcome for row in results)
+              for outcome in ('passed', 'failed', 'error', 'skipped')}
+    if pytest_status is None:
+        verdict = 'Run status unavailable; recorded results only.'
+    elif pytest_status != 0 or counts['failed'] or counts['error']:
+        verdict = 'Failed or incomplete; recorded results may omit setup or collection failures.'
+    else:
+        verdict = 'Passed.'
+    lines = ['## Selenium report tests', '', verdict,
+             f"Pytest exit status: {pytest_status if pytest_status is not None else 'unavailable'}", '',
+             'Recorded report-test counts (not individual assertions):', '',
+             '| Total | Passed | Failed | Errored | Skipped |',
+             '| --- | --- | --- | --- | --- |',
+             f"| {len(results)} | {counts['passed']} | {counts['failed']} | {counts['error']} | {counts['skipped']} |", '']
+    failures = [row for row in results if row['outcome'] in ('failed', 'error')]
+    if failures:
+        lines.extend(['Failed or errored samples:', ''])
+        for row in failures[:20]:
+            name = ''.join(f'&#{ord(char)};' if char in '\\`*_{}[]()#+-.!|' else escape(char)
+                           for char in row['sample_id']).replace('\n', ' ').replace('\r', ' ')
+            lines.append(f"- {name}: {row['outcome']}")
+        if len(failures) > 20:
+            lines.append(f'- {len(failures) - 20} more; see the detailed artifacts.')
+        lines.append('')
+    lines.append('See run artifacts `review.html`, `review.csv` and `test-report.json` for details.')
+    return '\n'.join(lines) + '\n'
