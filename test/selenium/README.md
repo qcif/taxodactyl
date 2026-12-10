@@ -373,3 +373,29 @@ python testkit.py render test-report.json --summary-out selenium-summary.md --py
 
 Omit `--pytest-status` when it is unknown; the summary will say that the run
 status is unavailable. Rendering does not change fixtures or test outcomes.
+
+
+### Accepting a newly observed coverage chart
+
+A chart marked `absent` → `present` has no saved chart baseline. `promote` now
+shows its species list and proposes up to three count checks: first, middle
+and last species. Accept the membership and then confirm the count selection.
+Both entries are saved together. Even `--yes` still asks you to confirm the
+selection. Declining either choice leaves the new chart unchanged.
+
+For example, review sample 3 against your chosen report directory:
+
+```bash
+./testkit.py promote 3 -d /path/to/reports
+```
+
+Repeat the same command after saving. An accepted chart should no longer be
+offered. Other differences may still need review. Missing observations,
+duplicate species, invalid counts and half-written baseline pairs remain
+explicitly unresolved; they are not accepted automatically. A valid empty
+chart is different from unavailable chart data.
+
+Promotion records the source report hash, membership and selected counts in
+`provenance.chart_promotions`. The newest matching record describes the current
+selection; the original `database_coverage.chart_selection` remains as history.
+The consistency check uses that history only for charts without a promotion.
