@@ -8,6 +8,13 @@
 
 ## Overview
 
+The 2026-12-10 addition requests a short Selenium result summary on the GitHub
+Actions run page, appended to `$GITHUB_STEP_SUMMARY` by
+`.github/workflows/nf-test.yml`, alongside the existing core assertion summary.
+Section 11 defines this scope. Implementation authorization: pending explicit
+user instruction for section 11. The agent will write and run focused tests;
+the user will review the summary and any unexpected drift.
+
 The 2026-12-08 revision adds reviewed replacement of vanished chart selections,
 species and column labels in differences, a 10% margin for verified live database
 record counts in tables, and a CSV alongside the Selenium review HTML. Sections
@@ -361,7 +368,57 @@ differences → reuse differences in CSV → publish artifacts → validate and 
 off manual review. CSV plumbing and promotion can proceed independently after
 shared serialization decisions; no parallel agents are required.
 
+### 11. Publish a short Selenium Actions summary (2026-12-10)
+
+Extend `test/selenium/lib/render.py` and `test/selenium/testkit.py` to render
+a compact Markdown summary from the current run's `test-report.json`, using
+the existing per-result `sample_id` and `outcome` fields. Add a `--summary-out`
+option to `render`; CI writes `test/selenium/selenium-summary.md`. Keep the
+HTML/CSV review as the detailed difference view; do not duplicate all its rows
+in the Actions summary or rerun Selenium to produce the summary.
+
+- Show a `Selenium report tests` heading, the pytest exit status, and totals
+  for recorded passed, failed, errored and skipped report tests. Label these
+  as report-test counts, not individual assertion counts. List failed/errored
+  sample IDs compactly and point readers to `review.html`, `review.csv` and
+  `test-report.json` in the run artifacts. Escape Markdown-sensitive text.
+- In `.github/workflows/nf-test.yml`, append this Markdown with
+  `cat ... >> "$GITHUB_STEP_SUMMARY"` after the Selenium attempt, retaining
+  the core summary. Publish on both success and failure under `if: always()`.
+  Preserve pytest's captured exit status and the existing missing-reports
+  failure. Summary or review rendering must never turn a test failure into
+  success or prevent the fallback summary from being attempted.
+- Missing reports, absent/malformed JSON, an empty results list or a rendering
+  failure must produce an explicit unavailable/incomplete summary, never a
+  zero-failure success claim. The JSON hook currently records call-phase
+  results only: a nonzero pytest exit with partial or apparently passing
+  results must remain visibly failed/incomplete (including setup/collection
+  failures). Use the captured pytest status as authority; do not infer suite
+  success from JSON totals. Remove stale generated summary/JSON before this
+  run so persistent runner files cannot masquerade as current evidence.
+- Copy `selenium-summary.md` into `$RUNNER_TEMP/nf-test/` for inspection on
+  the self-hosted runner. Retain the HTML/JSON artifacts and section 10's CSV
+  publication. No scientific expectations, fixtures or tolerance changes
+  are part of section 11.
+
+Follow `AGENTS.md` writing standards. Dependency order: agree summary fields
+→ extend existing renderer/CLI → wire workflow and fallback → focused tests
+→ user review. Coordinate with section 10's renderer/artifact work; there is
+no need for parallel agents or a new workflow/browser scenario.
+
 ## Testing decision
+
+**2026-12-10 section 11: agreed.** The user chose “Agent writes/runs focused
+tests; I review the summary and any unexpected drift.” After implementation
+is authorised, the agent extends summary-rendering checks in
+`test/selenium/test_assertions.py` and workflow regression checks in
+`scripts/tests/test_nf_test_workflow.py`, and runs those checks. The user owns
+manual review of the displayed Actions summary and unexpected output drift.
+No snapshot, flag baseline or Selenium fixture updates are authorised by this
+addition; unexpected expected-result changes require user review and approval.
+This decision covers section 11 only and does not settle the pending testing
+allocation for sections 7–10. Implementation authorization: pending explicit
+user instruction for section 11.
 
 **2026-12-08 expanded scope: pending user input.** The user was asked whether
 to retain implementer-written/run automated checks with user review of drift
@@ -454,6 +511,30 @@ separately; unresolved drift must remain visible.
 
 ## Test impact and manual review
 
+Section 11 additionally extends `test/selenium/test_assertions.py` with small,
+independently specified JSON examples: passing, mixed outcomes, errors/skips,
+empty/missing/malformed input and Markdown-sensitive sample IDs. Extend
+`scripts/tests/test_nf_test_workflow.py` to supply a temporary
+`GITHUB_STEP_SUMMARY` prefilled with a core-summary sentinel; assert append
+behavior, exact totals, failed IDs, fallback visibility, retained pytest exit
+status, missing reports and render failures. Check nonzero pytest status with
+partial/all-passing JSON and stale-file removal. Do not weaken the existing
+failure-gate checks. Run the focused commands in Validation steps 3 and 5
+after activating the environment; no full workflow run is required for these
+focused checks. Record actual outcomes and unavailable checks.
+
+For section 11's user handoff, retain `selenium-summary.md`, the input
+`test-report.json`, captured pytest status and rendered HTML/CSV. Provide the
+Actions run URL when CI evidence exists, otherwise the local Markdown preview
+and an explicit pending CI review. The user compares counts and failed IDs
+against JSON and pytest status, checks the core summary remains visible, and
+checks the fallback on unavailable results. Reference-data versions are not
+needed for synthetic summary tests; actual run evidence retains the existing
+provenance requirements. No changes are expected in
+`test/selenium/expected/*.yaml`, `test/selenium/expected/reports/*.html`,
+`test/core/expected/*.yaml`, `test/core/flags/*.flag` or scenario snapshots
+from this addition. Any unexpected drift stays pending manual user review.
+
 Sections 7–10 additionally affect `test/selenium/test_assertions.py`,
 `test/selenium/test_report_mutations.py`, `test/selenium/test_reports.py`,
 `scripts/tests/test_nf_test_workflow.py` and the Selenium artifact steps in
@@ -476,6 +557,13 @@ The handoff to the user includes source report paths/digests, available historic
 
 ## Close-out
 
+- [ ] `spec/tests.md` TST-040: document Selenium's appended Actions summary,
+  report-test outcome counts, pytest-status authority and unavailable-result
+  fallback; TST-024: add retained `selenium-summary.md` to run evidence.
+- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain where to find
+  the Selenium summary on the Actions run page and the detailed review artifacts.
+- [ ] `tasks/changelog.md`: add “Show a short Selenium result summary on the
+  GitHub Actions run page alongside core assertions (#380).”
 - [ ] `spec/tests.md` TST-031: document reviewed chart reselection, named row/column diagnostics and CSV schema/default paths; TST-033: add explicitly mapped table DB-record leaf tolerance and strict promotion behavior; TST-040: document CSV artifact retention without changing Selenium's CI gate.
 - [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain accepting legitimate disappearance, reviewing new first/middle/last selections, reading named tolerant differences, and locating/downloading `review.csv` beside HTML. No README change is needed for these test-tool additions.
 - [ ] `tasks/changelog.md`: include “Add reviewed coverage species reselection, named table differences, tolerant database record counts and a Selenium review CSV (#380)” in this task's release note.
@@ -490,6 +578,11 @@ Close-out never commits or pushes. The user reviews, commits and pushes those ed
 
 ## Completion criteria
 
+- Section 11 appends a concise Selenium summary without overwriting core
+  assertions; counts and sample IDs match current evidence, missing/incomplete
+  results are explicit, and existing CI failure propagation is preserved.
+  Focused test evidence and the user's summary/drift review are recorded
+  separately; manual acceptance remains pending until supplied.
 - Sections 7–10 are implemented and validated under the recorded testing allocation: reviewed chart reselection cannot produce invalid/partial baselines; row/column labels identify changes; only verified DB-count leaves gain tolerance; render produces and CI retains the specified CSV alongside HTML.
 - The 2026-12-08 testing allocation is answered before dependent test work is finalised. This planning update is not implementation permission or evidence of manual drift acceptance.
 
