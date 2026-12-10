@@ -154,6 +154,64 @@ def render_csv(data):
     return output.getvalue()
 
 
+def _summary_escape(text):
+    """Collapse whitespace and escape text for Markdown and HTML summaries."""
+    return ''.join(f'&#{ord(char)};' if char in '\\`*_{}[]()#+-.!|' else escape(char)
+                   for char in ' '.join(text.split()))
+
+
+def _bounded_reason(identity, cause):
+    """Keep the cause visible within the 180-character reason limit."""
+    identity = ' '.join(identity.split())
+    room = 180 - len(cause) - 2
+    if len(identity) > room:
+        identity = identity[:room - 1] + '…'
+    return f'{identity}: {cause}' if identity else cause[:180]
+
+
+def _difference_reason(row):
+    """Describe the saved mismatch without repeating its expected/actual payload."""
+    observed, expected = row['observed'], row['expected']
+    if observed is None or (isinstance(observed, str) and observed in (
+            '<missing>', 'missing chart', 'missing selected species')):
+        cause = 'missing observation'
+    elif row['type'] == 'species_membership' and isinstance(observed, dict):
+        cause = 'species membership changed'
+    elif (isinstance(expected, dict) and 'allowed' in expected
+          and isinstance(observed, (int, float, str))
+          and str(observed).replace(',', '').replace('.', '', 1).isdigit()):
+        cause = 'count outside tolerance'
+    elif row['type'] in ('int', 'float') and row.get('flex') is not None:
+        cause = 'value outside tolerance'
+    else:
+        cause = 'value changed'
+    return _bounded_reason(field_name(row), cause)
+
+
+def _sample_reasons(result):
+    """Return up to three distinct causes, or the first useful collection error."""
+    unavailable = 'reason unavailable; see detailed artifacts'
+    if result['outcome'] == 'error':
+        message = result.get('error_message') or ''
+        in_traceback = False
+        for line in message.splitlines():
+            text = line.strip()
+            if text.startswith(('Traceback (', 'Stacktrace:')):
+                in_traceback = True
+                continue
+            if not text or (in_traceback and (line[:1].isspace() or text.startswith(('File ', '^')))):
+                continue
+            return _summary_escape(_bounded_reason('', text))
+        return unavailable
+    reasons = sorted({_difference_reason(row) for row in result['drifted']})
+    if not reasons:
+        return unavailable
+    summary = '; '.join(_summary_escape(reason) for reason in reasons[:3])
+    if len(reasons) > 3:
+        summary += f'; +{len(reasons) - 3} more'
+    return summary
+
+
 def render_summary(data, pytest_status):
     """Summarize recorded report tests without overriding pytest run health."""
     results = review_results(data)
@@ -177,9 +235,8 @@ def render_summary(data, pytest_status):
     if failures:
         lines.extend(['Failed or errored samples:', ''])
         for row in failures[:20]:
-            name = ''.join(f'&#{ord(char)};' if char in '\\`*_{}[]()#+-.!|' else escape(char)
-                           for char in row['sample_id']).replace('\n', ' ').replace('\r', ' ')
-            lines.append(f"- {name}: {row['outcome']}")
+            name = _summary_escape(row['sample_id'])
+            lines.append(f"- {name}: {row['outcome']} — {_sample_reasons(row)}")
         if len(failures) > 20:
             lines.append(f'- {len(failures) - 20} more; see the detailed artifacts.')
         lines.append('')

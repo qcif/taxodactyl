@@ -657,3 +657,64 @@ def test_new_chart_invalid_observations(tmp_path, monkeypatch, rows):
     monkeypatch.setattr('lib.promote._prompt', lambda _: pytest.fail('Invalid chart offered'))
     assert promote_charts(report, {'accept_all': True, 'quit': False}, tmp_path/'unused') == 0
     assert row.chart_species.raw_value == row.chart_counts.raw_value == {}
+
+
+def test_actions_summary_named_reasons_and_limits():
+    """Summaries retain named causes, deduplicate them and bound sample output."""
+    from lib.render import render_summary
+    rows = [
+        {'component': 'coverage', 'assertion_id': 'a', 'subject': 'taxon X / related',
+         'type': 'species_membership', 'expected': {}, 'observed': {'missing': ['SECRET_PAYLOAD']}},
+        {'component': 'coverage', 'assertion_id': 'b', 'subject': 'taxon X / count',
+         'type': 'species_counts', 'expected': {'count': 10, 'allowed': [9, 11]}, 'observed': 20},
+        {'component': 'overview', 'assertion_id': 'c', 'subject': 'row X / DB records',
+         'type': 'exact', 'expected': 'SECRET_PAYLOAD', 'observed': None},
+        {'component': 'tree', 'assertion_id': 'd', 'type': 'exact', 'expected': [], 'observed': ['SECRET_PAYLOAD']},
+    ]
+    results = [{'sample_id': f'sample{i:02}', 'outcome': 'failed', 'drifted': rows + [rows[0]]}
+               for i in range(22)]
+    summary = render_summary({'results': results}, 1)
+    assert 'taxon X / related' in summary and 'species membership changed' in summary
+    assert 'count outside tolerance' in summary
+    assert 'row X / DB records' in summary and 'missing observation' in summary
+    assert '+1 more' in summary
+    assert 'SECRET_PAYLOAD' not in summary
+    assert '2 more; see the detailed artifacts.' in summary
+    assert 'sample20' not in summary
+    assert '| 22 | 0 | 22 | 0 | 0 |' in summary
+    for result in results:
+        result['drifted'].reverse()
+    assert summary == render_summary({'results': results[::-1]}, 1)
+
+
+@pytest.mark.parametrize('message,reason', [
+    ('\n  Browser <failed> [x]\nTraceback (most recent call last):\nSECRET_FRAME', 'Browser &lt;failed&gt; &#91;x&#93;'),
+    ('Traceback (most recent call last):\n  File "SECRET_FRAME", line 1\n    secret_code()\nValueError: broken', 'ValueError: broken'),
+    ('', 'reason unavailable; see detailed artifacts'),
+])
+def test_actions_summary_error_reasons(message, reason):
+    """Errors show one meaningful escaped line without traceback frames."""
+    from lib.render import render_summary
+    summary = render_summary({'results': [{'sample_id': 'bad\nname', 'outcome': 'error',
+                                          'error_message': message}]}, 1)
+    assert reason in summary and '- bad name: error' in summary
+    assert 'SECRET_FRAME' not in summary and 'secret_code' not in summary
+    assert 'Traceback' not in summary
+
+
+def test_actions_summary_bounded_changed_value_and_missing_details():
+    """Long identities leave room for the cause and missing evidence stays visible."""
+    from html import unescape
+    from lib.render import render_summary
+    data = {'results': [
+        {'sample_id': 'long', 'outcome': 'failed', 'drifted': [
+            {'component': 'hits', 'assertion_id': '[x]\n' + 'a' * 400,
+             'type': 'exact', 'expected': 'SECRET_OLD', 'observed': 'SECRET_NEW'}]},
+        {'sample_id': 'unknown', 'outcome': 'failed'},
+    ]}
+    summary = render_summary(data, 1)
+    reason = next(line for line in summary.splitlines() if line.startswith('- long')).split(' — ')[1]
+    assert len(unescape(reason)) <= 180
+    assert 'value changed' in reason and '&#91;x&#93;' in reason
+    assert 'SECRET' not in summary
+    assert 'unknown: failed — reason unavailable; see detailed artifacts' in summary
