@@ -109,6 +109,61 @@ provenance:
     fields:
     - subjects
     - details (per group/taxon)
+  chart_promotions:
+  - group: pmi
+    row: 0
+    subject: Tospovirus
+    chart: related/dbcov-plot-related-pmi-764f0d4b14
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-27_01_07_08.html
+    sha256: bb16d7c3ef567db0eda90213458e6ad073f91abccb23574a7d6af8cdc24f8972
+    membership:
+    - Orthotospovirus tomatomaculae
+    - Orthotospovirus capsiciflavi
+    - Orthotospovirus meloflavi
+    - Orthotospovirus citrullomaculosi
+    - Orthotospovirus callaflavi
+    - Orthotospovirus arachiflavi
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Orthotospovirus tomatomaculae
+      count: 6051
+      observed_count: 6051
+    - position: 2
+      species: Orthotospovirus meloflavi
+      count: 111
+      observed_count: 111
+    - position: 5
+      species: Orthotospovirus arachiflavi
+      count: 15
+      observed_count: 15
+  - group: toi
+    row: 0
+    subject: Tospovirus
+    chart: related/dbcov-plot-related-toi-764f0d4b14
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-27_01_07_08.html
+    sha256: bb16d7c3ef567db0eda90213458e6ad073f91abccb23574a7d6af8cdc24f8972
+    membership:
+    - Orthotospovirus tomatomaculae
+    - Orthotospovirus capsiciflavi
+    - Orthotospovirus meloflavi
+    - Orthotospovirus citrullomaculosi
+    - Orthotospovirus callaflavi
+    - Orthotospovirus arachiflavi
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Orthotospovirus tomatomaculae
+      count: 6051
+      observed_count: 6051
+    - position: 2
+      species: Orthotospovirus meloflavi
+      count: 111
+      observed_count: 111
+    - position: 5
+      species: Orthotospovirus arachiflavi
+      count: 15
+      observed_count: 15
 components:
 - id: input_sequence_modal
   assertions:
@@ -343,11 +398,22 @@ components:
           messages: []
     - id: chart_species
       type: species_membership
-      value: {}
+      value:
+        related/dbcov-plot-related-pmi-764f0d4b14:
+        - Orthotospovirus tomatomaculae
+        - Orthotospovirus capsiciflavi
+        - Orthotospovirus meloflavi
+        - Orthotospovirus citrullomaculosi
+        - Orthotospovirus callaflavi
+        - Orthotospovirus arachiflavi
     - id: chart_counts
       type: species_counts
       flex: 0.1
-      value: {}
+      value:
+        related/dbcov-plot-related-pmi-764f0d4b14:
+          Orthotospovirus tomatomaculae: 6051
+          Orthotospovirus meloflavi: 111
+          Orthotospovirus arachiflavi: 15
   toi:
   - assertions:
     - id: title
@@ -413,11 +479,22 @@ components:
           messages: []
     - id: chart_species
       type: species_membership
-      value: {}
+      value:
+        related/dbcov-plot-related-toi-764f0d4b14:
+        - Orthotospovirus tomatomaculae
+        - Orthotospovirus capsiciflavi
+        - Orthotospovirus meloflavi
+        - Orthotospovirus citrullomaculosi
+        - Orthotospovirus callaflavi
+        - Orthotospovirus arachiflavi
     - id: chart_counts
       type: species_counts
       flex: 0.1
-      value: {}
+      value:
+        related/dbcov-plot-related-toi-764f0d4b14:
+          Orthotospovirus tomatomaculae: 6051
+          Orthotospovirus meloflavi: 111
+          Orthotospovirus arachiflavi: 15
   candidate: []
 - id: publication_modal
   assertions:
