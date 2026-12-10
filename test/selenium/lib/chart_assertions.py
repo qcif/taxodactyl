@@ -111,3 +111,20 @@ def selected_counts_for_yaml(expected, observed):
         for chart in expected.keys() - observed.keys():
             result[chart] = {species: None for species in expected[chart]}
     return result
+
+
+def current_chart_selection(provenance, group, row_index, subject, target, chart):
+    """Resolve the latest reviewed selection, retaining original provenance."""
+    for record in reversed(provenance.get('chart_promotions', [])):
+        if (record.get('group') == group and record.get('row') == row_index
+                and record.get('subject') == (subject or target) and record.get('chart') == chart):
+            return {'membership': record['membership'], 'selected': record['selections']}
+    records = provenance.get('database_coverage', {}).get('chart_selection', [])
+    for record in records:
+        if record['role'] == group and record['taxon'] == target:
+            for entry in record['charts']:
+                if entry['chart'] == chart:
+                    return {'membership': None, 'selected': [
+                        {**selection, 'position': selection['position'] - 1}
+                        for selection in entry['selected']]}
+    raise ValueError(f'No reviewed selection for {group}/{target}/{chart}')

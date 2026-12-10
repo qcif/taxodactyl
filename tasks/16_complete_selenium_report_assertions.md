@@ -3,10 +3,19 @@
 **Status:** active
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Close-out:** after-code-review
-**Implementation authorization:** sections 7–10 authorised on 2026-12-08; section 11 explicitly authorised on 2026-12-10 through speckit-implement.
+**Implementation authorization:** sections 7–10 authorised on 2026-12-08; sections 11 and 12 explicitly authorised on 2026-12-10 through speckit-implement.
 **Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve existing Selenium assertion values, including blanks, except the explicitly superseded related/country chart assertions in section 6. For those charts, check complete unordered species membership and up to three fixed species counts with the existing ±10% integer tolerance.
 
 ## Overview
+
+The 2026-12-10 promotion follow-up adds section 12. Six reported differences
+are new chart keys, not individual added species. Read-only inspection of the
+task branch confirms each key is absent from both baseline maps. Promotion
+currently refuses these keys as requiring reviewed ingest, then excludes chart
+assertions from generic promotion. Add an explicit reviewed path to accept a
+new chart's membership and sampled counts together. No real fixture promotion
+is authorised by this planning request. Implementation authorization: explicitly granted on 2026-12-10. The agent
+writes/runs tests on temporary copies; the user approves real fixture changes.
 
 The 2026-12-10 addition requests a short Selenium result summary on the GitHub
 Actions run page, appended to `$GITHUB_STEP_SUMMARY` by
@@ -470,8 +479,23 @@ No new suite, workflow or parallel agents are needed.
 
 ## Testing decision
 
-The agreed allocation is retained; this cleanup adds no scope or testing
-requirement. Implementation authorization is separate from fixture acceptance.
+**2026-12-10 section 12: agreed.** The user explicitly chose agent-written/run
+regression tests and browser validation on temporary copies of the five samples.
+The user reviews drift and approves real fixture/reference changes. No actual
+fixture promotion, snapshot acceptance or flag-baseline replacement is
+included. Implementation is explicitly authorised through speckit-implement.
+
+**2026-12-10 section 11: agreed.** The user chose “Agent writes/runs focused
+tests; I review the summary and any unexpected drift.” After implementation
+is authorised, the agent extends summary-rendering checks in
+`test/selenium/test_assertions.py` and workflow regression checks in
+`scripts/tests/test_nf_test_workflow.py`, and runs those checks. The user owns
+manual review of the displayed Actions summary and unexpected output drift.
+No snapshot, flag baseline or Selenium fixture updates are authorised by this
+addition; unexpected expected-result changes require user review and approval.
+This decision covers section 11; sections 7–10 retain their separately recorded
+agreed testing allocation. Implementation authorization: explicitly granted
+on 2026-12-10 through speckit-implement.
 
 | Scope / decision date | Agent responsibility | User responsibility / baseline limits |
 | --- | --- | --- |
@@ -627,6 +651,17 @@ Expected changes include the scoped related/country chart migration in section 6
 The handoff to the user includes source report paths/digests, available historical reference-data versions (unknowns explicitly marked), a fixture diff separating section 6's scoped replacements from preserved/additional assertions, full sample/field coverage inventory, Selenium JSON/HTML review output and separate old/new assertion failure lists. Inspect complete lists and taxon associations, explicit empty/NA outcomes, source groups, map presence and tree labels. Distinguish intended added coverage from live-data drift and suspected regressions. All new expectations and unresolved old-baseline differences require **manual user review**; no automated pass substitutes for it.
 
 ## Close-out
+
+- [ ] `spec/tests.md` TST-031/TST-033: document explicitly reviewed new chart
+  pairs, initial sampled-count confirmation, current provenance resolution and
+  unresolved-chart reporting; retain exact membership and 10% count tolerance.
+- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain how to accept a
+  newly observed chart and verify it on a repeat run. `README.md`: None — no
+  top-level invocation changes.
+- [ ] `spec/defects.md`: None for section 12 — no matching defect ID identified;
+  the promotion gap is tracked by this task and #380.
+- [ ] `tasks/changelog.md`: “Allow reviewed promotion of new Selenium coverage
+  charts with paired membership and sampled counts (#380).”
 
 - [ ] `spec/tests.md` TST-040: document Selenium's appended Actions summary,
   report-test outcome counts, pytest-status authority and unavailable-result
@@ -1574,7 +1609,7 @@ remain unresolved. The earlier recorded push rejection remains in force;
 no push was retried. Explicit permission to push is still needed.
 
 
-### new chart promotion, 2026-12-10
+## Outcomes — new chart promotion, 2026-12-10
 
 Section 12 was authorised through speckit-implement. The user explicitly
 approved agent-written/run tests and browser validation on temporary copies,
