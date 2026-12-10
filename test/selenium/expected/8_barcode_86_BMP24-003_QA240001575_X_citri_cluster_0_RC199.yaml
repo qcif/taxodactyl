@@ -1,5 +1,432 @@
 sample_id: barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
+    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
+    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
+    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
+    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
+    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
+    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
+    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
+    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Xanthomonas citri
+      charts:
+      - chart: related/dbcov-plot-related-pmi-8585e3294d
+        display_order: top to bottom
+        rows: 38
+        selected:
+        - position: 1
+          species: Xanthomonas oryzae
+          count: 412262
+        - position: 19
+          species: Xanthomonas hyacinthi
+          count: 1682
+        - position: 38
+          species: Xanthomonas juglandis
+          count: 0
+    - role: toi
+      taxon: Xanthomonas citri
+      charts:
+      - chart: related/dbcov-plot-related-toi-8585e3294d
+        display_order: top to bottom
+        rows: 38
+        selected:
+        - position: 1
+          species: Xanthomonas oryzae
+          count: 412262
+        - position: 19
+          species: Xanthomonas hyacinthi
+          count: 1682
+        - position: 38
+          species: Xanthomonas juglandis
+          count: 0
+    - role: candidate
+      taxon: Xanthomonas citri
+      charts:
+      - chart: related/dbcov-plot-related-candidate-8585e3294d
+        display_order: top to bottom
+        rows: 38
+        selected:
+        - position: 1
+          species: Xanthomonas oryzae
+          count: 412262
+        - position: 19
+          species: Xanthomonas hyacinthi
+          count: 1682
+        - position: 38
+          species: Xanthomonas juglandis
+          count: 0
+    - role: candidate
+      taxon: Xanthomonas sp. WG16
+      charts: []
+    - role: candidate
+      taxon: Xanthomonas axonopodis
+      charts:
+      - chart: related/dbcov-plot-related-candidate-2e31416f16
+        display_order: top to bottom
+        rows: 38
+        selected:
+        - position: 1
+          species: Xanthomonas oryzae
+          count: 412262
+        - position: 19
+          species: Xanthomonas hyacinthi
+          count: 1682
+        - position: 38
+          species: Xanthomonas juglandis
+          count: 0
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
+    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
+  chart_promotions:
+  - group: pmi
+    row: 0
+    subject: Xanthomonas citri
+    chart: related/dbcov-plot-related-pmi-8585e3294d
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-27_01_07_08.html
+    sha256: b5ee3f081cef0c2098623899306908ac30b87474b71ecf09b13e98607d6e8d49
+    membership:
+    - Xanthomonas oryzae
+    - Xanthomonas euvesicatoria
+    - Xanthomonas campestris
+    - Xanthomonas citri
+    - Xanthomonas hortorum
+    - Xanthomonas phaseoli
+    - Xanthomonas fragariae
+    - Xanthomonas vasicola
+    - Xanthomonas arboricola
+    - Xanthomonas translucens
+    - Xanthomonas graminis
+    - Xanthomonas axonopodis
+    - Xanthomonas vesicatoria
+    - Xanthomonas sacchari
+    - Xanthomonas nasturtii
+    - Xanthomonas maliensis
+    - Xanthomonas hyacinthi
+    - Xanthomonas cannabis
+    - Xanthomonas albilineans
+    - Xanthomonas cissicola
+    - Xanthomonas melonis
+    - Xanthomonas theicola
+    - Xanthomonas codiaei
+    - Xanthomonas pisi
+    - Xanthomonas populi
+    - Xanthomonas dyei
+    - Xanthomonas bromi
+    - Xanthomonas cassavae
+    - Xanthomonas cucurbitae
+    - Xanthomonas cerealis
+    - Xanthomonas prunicola
+    - Xanthomonas bonasiae
+    - Xanthomonas boreopolis
+    - Xanthomonas floridensis
+    - Xanthomonas euroxanthea
+    - Xanthomonas hawaiiensis
+    - Xanthomonas hydrangeae
+    - Xanthomonas rydalmerensis
+    - Xanthomonas tesorieronis
+    - Xanthomonas medicagonis
+    - Xanthomonas bundabergensis
+    - Xanthomonas youngii
+    - Xanthomonas saccahri
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Xanthomonas oryzae
+      count: 412262
+      observed_count: 412262
+    - position: 21
+      species: Xanthomonas theicola
+      count: 920
+      observed_count: 920
+    - position: 42
+      species: Xanthomonas saccahri
+      count: 0
+      observed_count: 0
+  - group: toi
+    row: 0
+    subject: Xanthomonas citri
+    chart: related/dbcov-plot-related-toi-8585e3294d
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-27_01_07_08.html
+    sha256: b5ee3f081cef0c2098623899306908ac30b87474b71ecf09b13e98607d6e8d49
+    membership:
+    - Xanthomonas oryzae
+    - Xanthomonas euvesicatoria
+    - Xanthomonas campestris
+    - Xanthomonas citri
+    - Xanthomonas hortorum
+    - Xanthomonas phaseoli
+    - Xanthomonas fragariae
+    - Xanthomonas vasicola
+    - Xanthomonas arboricola
+    - Xanthomonas translucens
+    - Xanthomonas graminis
+    - Xanthomonas axonopodis
+    - Xanthomonas vesicatoria
+    - Xanthomonas sacchari
+    - Xanthomonas nasturtii
+    - Xanthomonas maliensis
+    - Xanthomonas hyacinthi
+    - Xanthomonas cannabis
+    - Xanthomonas albilineans
+    - Xanthomonas cissicola
+    - Xanthomonas melonis
+    - Xanthomonas theicola
+    - Xanthomonas codiaei
+    - Xanthomonas pisi
+    - Xanthomonas populi
+    - Xanthomonas dyei
+    - Xanthomonas bromi
+    - Xanthomonas cassavae
+    - Xanthomonas cucurbitae
+    - Xanthomonas cerealis
+    - Xanthomonas prunicola
+    - Xanthomonas bonasiae
+    - Xanthomonas boreopolis
+    - Xanthomonas floridensis
+    - Xanthomonas euroxanthea
+    - Xanthomonas hawaiiensis
+    - Xanthomonas hydrangeae
+    - Xanthomonas rydalmerensis
+    - Xanthomonas tesorieronis
+    - Xanthomonas medicagonis
+    - Xanthomonas bundabergensis
+    - Xanthomonas youngii
+    - Xanthomonas saccahri
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Xanthomonas oryzae
+      count: 412262
+      observed_count: 412262
+    - position: 21
+      species: Xanthomonas theicola
+      count: 920
+      observed_count: 920
+    - position: 42
+      species: Xanthomonas saccahri
+      count: 0
+      observed_count: 0
+  - group: candidate
+    row: 0
+    subject: Xanthomonas citri
+    chart: related/dbcov-plot-related-candidate-8585e3294d
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-27_01_07_08.html
+    sha256: b5ee3f081cef0c2098623899306908ac30b87474b71ecf09b13e98607d6e8d49
+    membership:
+    - Xanthomonas oryzae
+    - Xanthomonas euvesicatoria
+    - Xanthomonas campestris
+    - Xanthomonas citri
+    - Xanthomonas hortorum
+    - Xanthomonas phaseoli
+    - Xanthomonas fragariae
+    - Xanthomonas vasicola
+    - Xanthomonas arboricola
+    - Xanthomonas translucens
+    - Xanthomonas graminis
+    - Xanthomonas axonopodis
+    - Xanthomonas vesicatoria
+    - Xanthomonas sacchari
+    - Xanthomonas nasturtii
+    - Xanthomonas maliensis
+    - Xanthomonas hyacinthi
+    - Xanthomonas cannabis
+    - Xanthomonas albilineans
+    - Xanthomonas cissicola
+    - Xanthomonas melonis
+    - Xanthomonas theicola
+    - Xanthomonas codiaei
+    - Xanthomonas pisi
+    - Xanthomonas populi
+    - Xanthomonas dyei
+    - Xanthomonas bromi
+    - Xanthomonas cassavae
+    - Xanthomonas cucurbitae
+    - Xanthomonas cerealis
+    - Xanthomonas prunicola
+    - Xanthomonas bonasiae
+    - Xanthomonas boreopolis
+    - Xanthomonas floridensis
+    - Xanthomonas euroxanthea
+    - Xanthomonas hawaiiensis
+    - Xanthomonas hydrangeae
+    - Xanthomonas rydalmerensis
+    - Xanthomonas tesorieronis
+    - Xanthomonas medicagonis
+    - Xanthomonas bundabergensis
+    - Xanthomonas youngii
+    - Xanthomonas saccahri
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Xanthomonas oryzae
+      count: 412262
+      observed_count: 412262
+    - position: 21
+      species: Xanthomonas theicola
+      count: 920
+      observed_count: 920
+    - position: 42
+      species: Xanthomonas saccahri
+      count: 0
+      observed_count: 0
+  - group: candidate
+    row: 2
+    subject: Xanthomonas axonopodis
+    chart: related/dbcov-plot-related-candidate-2e31416f16
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-27_01_07_08.html
+    sha256: b5ee3f081cef0c2098623899306908ac30b87474b71ecf09b13e98607d6e8d49
+    membership:
+    - Xanthomonas oryzae
+    - Xanthomonas euvesicatoria
+    - Xanthomonas campestris
+    - Xanthomonas citri
+    - Xanthomonas hortorum
+    - Xanthomonas phaseoli
+    - Xanthomonas fragariae
+    - Xanthomonas vasicola
+    - Xanthomonas arboricola
+    - Xanthomonas translucens
+    - Xanthomonas graminis
+    - Xanthomonas axonopodis
+    - Xanthomonas vesicatoria
+    - Xanthomonas sacchari
+    - Xanthomonas nasturtii
+    - Xanthomonas maliensis
+    - Xanthomonas hyacinthi
+    - Xanthomonas cannabis
+    - Xanthomonas albilineans
+    - Xanthomonas cissicola
+    - Xanthomonas melonis
+    - Xanthomonas theicola
+    - Xanthomonas codiaei
+    - Xanthomonas pisi
+    - Xanthomonas populi
+    - Xanthomonas dyei
+    - Xanthomonas bromi
+    - Xanthomonas cassavae
+    - Xanthomonas cucurbitae
+    - Xanthomonas cerealis
+    - Xanthomonas prunicola
+    - Xanthomonas bonasiae
+    - Xanthomonas boreopolis
+    - Xanthomonas floridensis
+    - Xanthomonas euroxanthea
+    - Xanthomonas hawaiiensis
+    - Xanthomonas hydrangeae
+    - Xanthomonas rydalmerensis
+    - Xanthomonas tesorieronis
+    - Xanthomonas medicagonis
+    - Xanthomonas bundabergensis
+    - Xanthomonas youngii
+    - Xanthomonas saccahri
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Xanthomonas oryzae
+      count: 412262
+      observed_count: 412262
+    - position: 21
+      species: Xanthomonas theicola
+      count: 920
+      observed_count: 920
+    - position: 42
+      species: Xanthomonas saccahri
+      count: 0
+      observed_count: 0
 components:
 - id: input_sequence_modal
   assertions:
@@ -78,7 +505,7 @@ components:
       - '1'
       - 100.0%
       - 100.0%
-      - '-'
+      - 95%
       - NCBI BLAST
     - - Xanthomonas axonopodis
       - '4'
@@ -92,14 +519,14 @@ components:
     value:
     - - taxon: Xanthomonas citri
         cells:
-        - '1261'
+        - '77237'
         - 95%
         - ''
         - NCBI BLAST
         match: NA
     - - taxon: Xanthomonas citri
         cells:
-        - '1261'
+        - '77237'
         - 95%
         - ''
         - NCBI BLAST
@@ -203,6 +630,25 @@ components:
     - Xanthomonas sp. WG16
     - Xanthomonas axonopodis
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Xanthomonas citri
+      state: ''
+    - role: toi
+      taxon: Xanthomonas citri
+      state: ''
+    - role: candidate
+      taxon: Xanthomonas citri
+      state: ''
+    - role: candidate
+      taxon: Xanthomonas sp. WG16
+      state: ''
+    - role: candidate
+      taxon: Xanthomonas axonopodis
+      state: ''
   pmi:
   - assertions:
     - id: title
@@ -245,9 +691,8 @@ components:
           - alt: Map of database coverage
             loaded: true
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "bacteria". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
-        - 'Issues encountered: Target taxon ''Xanthomonas citri'' is listed as a synonym in GBIF. This taxon has been processed using the accepted name ''Xanthomonas cissicola''.'
         target:
           present: true
           heading: Database coverage of Xanthomonas citri
@@ -271,21 +716,19 @@ components:
       value:
         related/dbcov-plot-related-pmi-8585e3294d:
         - Xanthomonas oryzae
-        - Xanthomonas perforans
         - Xanthomonas euvesicatoria
         - Xanthomonas campestris
+        - Xanthomonas citri
         - Xanthomonas hortorum
         - Xanthomonas phaseoli
         - Xanthomonas fragariae
         - Xanthomonas vasicola
-        - Xanthomonas gardneri
         - Xanthomonas arboricola
         - Xanthomonas translucens
-        - Xanthomonas fuscans
+        - Xanthomonas graminis
         - Xanthomonas axonopodis
         - Xanthomonas vesicatoria
         - Xanthomonas sacchari
-        - Xanthomonas pruni
         - Xanthomonas nasturtii
         - Xanthomonas maliensis
         - Xanthomonas hyacinthi
@@ -299,23 +742,30 @@ components:
         - Xanthomonas populi
         - Xanthomonas dyei
         - Xanthomonas bromi
-        - Xanthomonas cynarae
         - Xanthomonas cassavae
         - Xanthomonas cucurbitae
-        - Xanthomonas alfalfae
+        - Xanthomonas cerealis
         - Xanthomonas prunicola
+        - Xanthomonas bonasiae
+        - Xanthomonas boreopolis
         - Xanthomonas floridensis
         - Xanthomonas euroxanthea
-        - Xanthomonas spec.
-        - Xanthomonas juglandis
+        - Xanthomonas hawaiiensis
+        - Xanthomonas hydrangeae
+        - Xanthomonas rydalmerensis
+        - Xanthomonas tesorieronis
+        - Xanthomonas medicagonis
+        - Xanthomonas bundabergensis
+        - Xanthomonas youngii
+        - Xanthomonas saccahri
     - id: chart_counts
       type: species_counts
       flex: 0.1
       value:
         related/dbcov-plot-related-pmi-8585e3294d:
           Xanthomonas oryzae: 412262
-          Xanthomonas hyacinthi: 1682
-          Xanthomonas juglandis: 0
+          Xanthomonas theicola: 920
+          Xanthomonas saccahri: 0
   toi:
   - assertions:
     - id: title
@@ -358,9 +808,8 @@ components:
           - alt: Map of database coverage
             loaded: true
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "bacteria". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
-        - 'Issues encountered: Target taxon ''Xanthomonas citri'' is listed as a synonym in GBIF. This taxon has been processed using the accepted name ''Xanthomonas cissicola''.'
         target:
           present: true
           heading: Database coverage of Xanthomonas citri
@@ -384,21 +833,19 @@ components:
       value:
         related/dbcov-plot-related-toi-8585e3294d:
         - Xanthomonas oryzae
-        - Xanthomonas perforans
         - Xanthomonas euvesicatoria
         - Xanthomonas campestris
+        - Xanthomonas citri
         - Xanthomonas hortorum
         - Xanthomonas phaseoli
         - Xanthomonas fragariae
         - Xanthomonas vasicola
-        - Xanthomonas gardneri
         - Xanthomonas arboricola
         - Xanthomonas translucens
-        - Xanthomonas fuscans
+        - Xanthomonas graminis
         - Xanthomonas axonopodis
         - Xanthomonas vesicatoria
         - Xanthomonas sacchari
-        - Xanthomonas pruni
         - Xanthomonas nasturtii
         - Xanthomonas maliensis
         - Xanthomonas hyacinthi
@@ -412,23 +859,30 @@ components:
         - Xanthomonas populi
         - Xanthomonas dyei
         - Xanthomonas bromi
-        - Xanthomonas cynarae
         - Xanthomonas cassavae
         - Xanthomonas cucurbitae
-        - Xanthomonas alfalfae
+        - Xanthomonas cerealis
         - Xanthomonas prunicola
+        - Xanthomonas bonasiae
+        - Xanthomonas boreopolis
         - Xanthomonas floridensis
         - Xanthomonas euroxanthea
-        - Xanthomonas spec.
-        - Xanthomonas juglandis
+        - Xanthomonas hawaiiensis
+        - Xanthomonas hydrangeae
+        - Xanthomonas rydalmerensis
+        - Xanthomonas tesorieronis
+        - Xanthomonas medicagonis
+        - Xanthomonas bundabergensis
+        - Xanthomonas youngii
+        - Xanthomonas saccahri
     - id: chart_counts
       type: species_counts
       flex: 0.1
       value:
         related/dbcov-plot-related-toi-8585e3294d:
           Xanthomonas oryzae: 412262
-          Xanthomonas hyacinthi: 1682
-          Xanthomonas juglandis: 0
+          Xanthomonas theicola: 920
+          Xanthomonas saccahri: 0
   candidate:
   - assertions:
     - id: title
@@ -471,9 +925,8 @@ components:
           - alt: Map of database coverage
             loaded: true
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "bacteria". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
-        - 'Issues encountered: Target taxon ''Xanthomonas citri'' is listed as a synonym in GBIF. This taxon has been processed using the accepted name ''Xanthomonas cissicola''.'
         target:
           present: true
           heading: Database coverage of Xanthomonas citri
@@ -497,21 +950,19 @@ components:
       value:
         related/dbcov-plot-related-candidate-8585e3294d:
         - Xanthomonas oryzae
-        - Xanthomonas perforans
         - Xanthomonas euvesicatoria
         - Xanthomonas campestris
+        - Xanthomonas citri
         - Xanthomonas hortorum
         - Xanthomonas phaseoli
         - Xanthomonas fragariae
         - Xanthomonas vasicola
-        - Xanthomonas gardneri
         - Xanthomonas arboricola
         - Xanthomonas translucens
-        - Xanthomonas fuscans
+        - Xanthomonas graminis
         - Xanthomonas axonopodis
         - Xanthomonas vesicatoria
         - Xanthomonas sacchari
-        - Xanthomonas pruni
         - Xanthomonas nasturtii
         - Xanthomonas maliensis
         - Xanthomonas hyacinthi
@@ -525,23 +976,30 @@ components:
         - Xanthomonas populi
         - Xanthomonas dyei
         - Xanthomonas bromi
-        - Xanthomonas cynarae
         - Xanthomonas cassavae
         - Xanthomonas cucurbitae
-        - Xanthomonas alfalfae
+        - Xanthomonas cerealis
         - Xanthomonas prunicola
+        - Xanthomonas bonasiae
+        - Xanthomonas boreopolis
         - Xanthomonas floridensis
         - Xanthomonas euroxanthea
-        - Xanthomonas spec.
-        - Xanthomonas juglandis
+        - Xanthomonas hawaiiensis
+        - Xanthomonas hydrangeae
+        - Xanthomonas rydalmerensis
+        - Xanthomonas tesorieronis
+        - Xanthomonas medicagonis
+        - Xanthomonas bundabergensis
+        - Xanthomonas youngii
+        - Xanthomonas saccahri
     - id: chart_counts
       type: species_counts
       flex: 0.1
       value:
         related/dbcov-plot-related-candidate-8585e3294d:
           Xanthomonas oryzae: 412262
-          Xanthomonas hyacinthi: 1682
-          Xanthomonas juglandis: 0
+          Xanthomonas theicola: 920
+          Xanthomonas saccahri: 0
   - assertions:
     - id: title
       type: list
@@ -577,18 +1035,33 @@ components:
     - id: details
       type: exact
       value:
-        maps: []
+        maps:
+        - caption: Global occurrence records for Xanthomonas sp. WG16. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "bacteria". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
-        - 'Issues encountered: No GBIF record found for target taxon ''Xanthomonas sp. WG16''. This target could not be evaluated. Exception: No GBIF record found for ''Xanthomonas sp. WG16''. Taxonomic records cannot be retrieved. Please check that this species name is correct. Show more'
-        - No database coverage information is available for this taxon. This is likely because the data are insufficient or inappropriate for this analysis, or because an error was encountered during the analysis.
+        - 'Issues encountered: ''Xanthomonas sp. WG16'' is not in the Catalogue of Life (COL) taxonomy used by GBIF. This is common for unclassified viruses and virus common names. Reference sequence records (flag 5.1) were counted using its NCBI taxid 2776703. No occurrence map is available. ''Xanthomonas sp. WG16'' is not in COL; related-species checks use its NCBI genus ''Xanthomonas'' (COL key 293995192).'
         target:
-          present: false
+          present: true
+          heading: Database coverage of Xanthomonas sp. WG16
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The taxon is well represented in reference database (>5 entries)'
         related:
-          present: false
+          present: true
+          heading: Database coverage of species in genus Xanthomonas
+          coverage_percent:
+          - 95%
+          messages:
+          - 'The reference data supports species in this genus well Reasoning: >90% of related taxa have reference sequence(s)'
         country:
-          present: false
+          present: true
+          heading: Database coverage of species in genus Xanthomonas that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
     - id: chart_species
       type: species_membership
       value: {}
@@ -637,7 +1110,7 @@ components:
           - alt: Map of database coverage
             loaded: true
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "bacteria". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
         target:
           present: true
@@ -662,21 +1135,19 @@ components:
       value:
         related/dbcov-plot-related-candidate-2e31416f16:
         - Xanthomonas oryzae
-        - Xanthomonas perforans
         - Xanthomonas euvesicatoria
         - Xanthomonas campestris
+        - Xanthomonas citri
         - Xanthomonas hortorum
         - Xanthomonas phaseoli
         - Xanthomonas fragariae
         - Xanthomonas vasicola
-        - Xanthomonas gardneri
         - Xanthomonas arboricola
         - Xanthomonas translucens
-        - Xanthomonas fuscans
+        - Xanthomonas graminis
         - Xanthomonas axonopodis
         - Xanthomonas vesicatoria
         - Xanthomonas sacchari
-        - Xanthomonas pruni
         - Xanthomonas nasturtii
         - Xanthomonas maliensis
         - Xanthomonas hyacinthi
@@ -690,43 +1161,38 @@ components:
         - Xanthomonas populi
         - Xanthomonas dyei
         - Xanthomonas bromi
-        - Xanthomonas cynarae
         - Xanthomonas cassavae
         - Xanthomonas cucurbitae
-        - Xanthomonas alfalfae
+        - Xanthomonas cerealis
         - Xanthomonas prunicola
+        - Xanthomonas bonasiae
+        - Xanthomonas boreopolis
         - Xanthomonas floridensis
         - Xanthomonas euroxanthea
-        - Xanthomonas spec.
-        - Xanthomonas juglandis
+        - Xanthomonas hawaiiensis
+        - Xanthomonas hydrangeae
+        - Xanthomonas rydalmerensis
+        - Xanthomonas tesorieronis
+        - Xanthomonas medicagonis
+        - Xanthomonas bundabergensis
+        - Xanthomonas youngii
+        - Xanthomonas saccahri
     - id: chart_counts
       type: species_counts
       flex: 0.1
       value:
         related/dbcov-plot-related-candidate-2e31416f16:
           Xanthomonas oryzae: 412262
-          Xanthomonas hyacinthi: 1682
-          Xanthomonas juglandis: 0
+          Xanthomonas theicola: 920
+          Xanthomonas saccahri: 0
+- id: publication_modal
   assertions:
-  - id: targets
+  - id: subjects
     type: exact
     value:
-    - role: pmi
-      taxon: Xanthomonas citri
-      state: ''
-    - role: toi
-      taxon: Xanthomonas citri
-      state: ''
-    - role: candidate
-      taxon: Xanthomonas citri
-      state: ''
-    - role: candidate
-      taxon: Xanthomonas sp. WG16
-      state: ''
-    - role: candidate
-      taxon: Xanthomonas axonopodis
-      state: ''
-- id: publication_modal
+    - Publications supporting taxonomic association - Xanthomonas citri
+    - Publications supporting taxonomic association - Xanthomonas sp. WG16
+    - Publications supporting taxonomic association - Xanthomonas axonopodis
   candidates:
   - name: Xanthomonas citri
     assertions:
@@ -2279,13 +2745,6 @@ components:
         - Flag 4B
         explanations:
         - 'Outcome: Reference sequence sources lack diversity and may therefore be unreliable. Reasoning: Matching sequence records for this species have only 1-5 independent sources.'
-  assertions:
-  - id: subjects
-    type: exact
-    value:
-    - Publications supporting taxonomic association - Xanthomonas citri
-    - Publications supporting taxonomic association - Xanthomonas sp. WG16
-    - Publications supporting taxonomic association - Xanthomonas axonopodis
 - id: blast_modal
   assertions:
   - id: title
@@ -4549,6 +5008,7 @@ components:
     - accession: CP062255
       alignment: 'HSP 1/1 Alignment length: 491 Identity: 100% E-value: 0 Bitscore: 973.783 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763131 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763211 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763291 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763371 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763451 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763531 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 4763611 ATCGAAGGCT T'
+      rank: 4
       taxonomy:
       - - Domain
         - Bacteria
@@ -4566,10 +5026,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas sp. WG16
-      rank: 4
     - accession: CP186118
       alignment: 'HSP 1/1 Alignment length: 491 Identity: 100% E-value: 0 Bitscore: 973.783 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 308146 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 308226 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 308306 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 308386 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 308466 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 308546 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 308626 ATCGAAGGCT T'
+      rank: 33
       taxonomy:
       - - Domain
         - Bacteria
@@ -4587,10 +5047,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas citri
-      rank: 33
     - accession: CP072265
       alignment: 'HSP 1/1 Alignment length: 491 Identity: 99.4% E-value: 0 Bitscore: 948.014 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 5093957 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 5094037 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 5094117 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 5094197 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 5094277 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC C-GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 5094357 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 5094437 ATCGAAGGCT T'
+      rank: 120
       taxonomy:
       - - Domain
         - Bacteria
@@ -4608,31 +5068,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas citri
-      rank: 120
     - accession: CP195182
       alignment: 'HSP 1/1 Alignment length: 491 Identity: 99.2% E-value: 0 Bitscore: 940.085 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4394873 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4394953 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4395033 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4395113 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 4395193 CCTGGTCCTT GTCGTGCGGG CTGAGTCATT GGCCAGGCCG CACCTTCCCC C-GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| ||||| |||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 4395273 TGCGCGACAC CTTATTCCTG GCCGAGACCG CATTCGCGGT CGACGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 4395353 ATCGAAGGCT T'
-      taxonomy:
-      - - Domain
-        - Bacteria
-      - - Kingdom
-        - Pseudomonadati
-      - - Phylum
-        - Pseudomonadota
-      - - Class
-        - Gammaproteobacteria
-      - - Order
-        - Lysobacterales
-      - - Family
-        - Lysobacteraceae
-      - - Genus
-        - Xanthomonas
-      - - Species
-        - Xanthomonas citri
       rank: 150
-    - accession: CP090568
-      alignment: 'HSP 1/1 Alignment length: 491 Identity: 99% E-value: 0 Bitscore: 932.156 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 423831 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 423911 CCGGGTTCGA CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 423991 GACGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC
-        ACCCATCGCC TGCTGCTGCG CAACATGGCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 424071 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 424151 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTT-CCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 424231 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 424311 ATCGAAGGCT T'
       taxonomy:
       - - Domain
         - Bacteria
@@ -4650,31 +5089,31 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas citri
+    - accession: CP090568
+      alignment: 'HSP 1/1 Alignment length: 491 Identity: 99% E-value: 0 Bitscore: 932.156 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 423831 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 423911 CCGGGTTCGA CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 423991 GACGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
+        CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 424071 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 424151 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTT-CCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 424231 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 424311 ATCGAAGGCT T'
       rank: 169
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Xanthomonas
+      - - Species
+        - Xanthomonas citri
     - accession: CP079709
       alignment: 'HSP 1/1 Alignment length: 491 Identity: 98.6% E-value: 0 Bitscore: 916.298 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 360259 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGCGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 360339 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| ||||| |||| |||||||||| Sbjct 360419 GATACCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGCGGCAA GCCATCGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 360499 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 360579 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC C-GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 360659 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 360739 ATCGAAGGCT T'
-      taxonomy:
-      - - Domain
-        - Bacteria
-      - - Kingdom
-        - Pseudomonadati
-      - - Phylum
-        - Pseudomonadota
-      - - Class
-        - Gammaproteobacteria
-      - - Order
-        - Lysobacterales
-      - - Family
-        - Lysobacteraceae
-      - - Genus
-        - Xanthomonas
-      - - Species
-        - Xanthomonas citri
       rank: 172
-    - accession: CP023294
-      alignment: 'HSP 2/2 Alignment length: 489 Identity: 97.5% E-value: 0 Bitscore: 872.688 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4797040 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4797120 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 4797200 GATGCCGAAT TCGAACAAGC CCAGTTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGAG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
-        CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 4797280 GTGTGGAAGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATTGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG | |||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| Sbjct 4797360 CTTGGTCCTT GTCATGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC --GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| ||||| |||| |||||||| | ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 4797440 TGCGCGACAC CTTATTCCTG GCCGAGACCG CATTCGCGTT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGC ||||||||| Sbjct 4797520 ATCGAAGGC'
       taxonomy:
       - - Domain
         - Bacteria
@@ -4692,10 +5131,33 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas citri
+    - accession: CP023294
+      alignment: 'HSP 1/2 Alignment length: 489 Identity: 97.5% E-value: 0 Bitscore: 872.688 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4676478 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4676558 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 4676638 GATGCCGAAT TCGAACAAGC CCAGTTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGAG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
+        CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 4676718 GTGTGGAAGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATTGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG | |||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| Sbjct 4676798 CTTGGTCCTT GTCATGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC --GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| ||||| |||| |||||||| | ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 4676878 TGCGCGACAC CTTATTCCTG GCCGAGACCG CATTCGCGTT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGC ||||||||| Sbjct 4676958 ATCGAAGGC HSP 2/2 Alignment length: 489 Identity: 97.5% E-value: 0 Bitscore: 872.688 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC
+        AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4797040 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4797120 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 4797200 GATGCCGAAT TCGAACAAGC CCAGTTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGAG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 4797280
+        GTGTGGAAGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATTGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG | |||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| Sbjct 4797360 CTTGGTCCTT GTCATGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC --GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| ||||| |||| |||||||| | ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 4797440 TGCGCGACAC CTTATTCCTG GCCGAGACCG CATTCGCGTT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGC ||||||||| Sbjct 4797520 ATCGAAGGC'
       rank: 187
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Xanthomonas
+      - - Species
+        - Xanthomonas citri
     - accession: CP020992
       alignment: 'HSP 1/1 Alignment length: 489 Identity: 97.5% E-value: 0 Bitscore: 872.688 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4539174 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4539254 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 4539334 GATGCCGAAT TCGAACAAGC CCAGTTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGAG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 4539414 GTGTGGAAGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATTGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG | |||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| Sbjct 4539494 CTTGGTCCTT GTCATGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC --GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| ||||| |||| |||||||| | ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 4539574 TGCGCGACAC CTTATTCCTG GCCGAGACCG CATTCGCGTT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGC ||||||||| Sbjct 4539654 ATCGAAGGC'
+      rank: 203
       taxonomy:
       - - Domain
         - Bacteria
@@ -4713,10 +5175,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas citri
-      rank: 203
     - accession: CP167230
       alignment: 'HSP 1/1 Alignment length: 489 Identity: 97.3% E-value: 0 Bitscore: 864.759 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| ||||||| || |||||||||| Sbjct 4913870 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ACCCACTTCC AGGCGAAGCC CGCCAAGCGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4913950 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||| |||| |||||||||| Sbjct 4914030 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTATGCCACC ACCACGACCA GGGGTGGCAA GCCAGCGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| Sbjct 4914110 GTGGGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCCCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| Sbjct 4914190 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC --GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC | |||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 4914270 TACGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGC ||||||||| Sbjct 4914350 ATCGAAGGC'
+      rank: 217
       taxonomy:
       - - Domain
         - Bacteria
@@ -4734,10 +5196,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas axonopodis
-      rank: 217
     - accession: CP167834
       alignment: 'HSP 1/1 Alignment length: 491 Identity: 96.89999999999999% E-value: 0 Bitscore: 852.865 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 330071 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGCGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 330151 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||| |||| |||||||||| Sbjct 330231 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTATGCCACC ACCACGACCA GGGGTGGCAA GCCAGCGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG
         ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| Sbjct 330311 GTGGGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCCCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| ||||||| || |||||||||| |||||| || |||||||||| |||| ||||| |||||||||| Sbjct 330391 CCTGGTCCTT GTCGTGCGGG CTGAGCCGTT GGCCAGGCCG CACCTT--CC CCGGAGAGCG ATCGATGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC ||||||| || |||||||||| |||||||||| ||| |||||| ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 330471 TGCGCGATAC CTTATTCCTG GCCGACACCG CATCCGCGGT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 330551 ATCGAAGGCT T'
+      rank: 219
       taxonomy:
       - - Domain
         - Bacteria
@@ -4755,10 +5217,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas axonopodis
-      rank: 219
     - accession: CP167863
-      alignment: 'HSP 1/1 Alignment length: 488 Identity: 90.60000000000001% E-value: 1.32502e-169 Bitscore: 601.118 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||||| || ||||||||| Sbjct 4513099 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACCTCC AGGCGAAGCC CGCCAAGCGC ACGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| | || || || || ||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 4513179 CCGGGTTCGG CTGCGGCGAT GGCGAACCGG TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTCGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| ||||||| || |||||||||| ||| |||||| |||||||||| | || ||||| ||| ||| || |||||| Sbjct 4513259 GATGCCGAAT TCGAACAGGC CCAGCTGGTC GTAGGCCACC ACCACCACCA GTGGCGGCAA CTCATCGCGA CGTGCGCGGT Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG
-        ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG || |||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 4513339 GTCTGGAAGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGACG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| ||| |||| | |||||||||| |||| | | |||||| || |||||||| |||||||||| || ||| | Sbjct 4513419 CCTGGTCCTT GTCATGCGAG CTGAGCCATT GGCCGGTTTG CACCTTTTCC T-GGAGAGCG ATCGGTGAGC AATCCGTTGG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC | |||||||| ||| |||||| |||||||||| ||| ||||| ||| |||| | ||||| |||| ||||||| || |||||| ||| Sbjct 4513499 TCCGCGACAC CTTGTTCCTG GCCGACACCG AATTTGCGGT CGATGGCGAT GGCCCTTTCT ACTGCGGTGA CTGCATTGCC Query 481 ATCGAAGG |||||||| Sbjct 4513579 ATCGAAGG'
+      alignment: 'HSP 1/1 Alignment length: 488 Identity: 90.60000000000001% E-value: 1.32502e-169 Bitscore: 601.118 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||||| || ||||||||| Sbjct 4513099 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACCTCC AGGCGAAGCC CGCCAAGCGC ACGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| | || || || || ||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 4513179 CCGGGTTCGG CTGCGGCGAT GGCGAACCGG TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTCGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| ||||||| || |||||||||| ||| |||||| |||||||||| | || ||||| ||| ||| || |||||| Sbjct 4513259 GATGCCGAAT TCGAACAGGC CCAGCTGGTC GTAGGCCACC ACCACCACCA GTGGCGGCAA CTCATCGCGA CGTGCGCGGT Query 241 GTGTGGAGGT TGGCATGAAA
+        TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG || |||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 4513339 GTCTGGAAGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGACG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| ||| |||| | |||||||||| |||| | | |||||| || |||||||| |||||||||| || ||| | Sbjct 4513419 CCTGGTCCTT GTCATGCGAG CTGAGCCATT GGCCGGTTTG CACCTTTTCC T-GGAGAGCG ATCGGTGAGC AATCCGTTGG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC | |||||||| ||| |||||| |||||||||| ||| ||||| ||| |||| | ||||| |||| ||||||| || |||||| ||| Sbjct 4513499 TCCGCGACAC CTTGTTCCTG GCCGACACCG AATTTGCGGT CGATGGCGAT GGCCCTTTCT ACTGCGGTGA CTGCATTGCC Query 481 ATCGAAGG |||||||| Sbjct 4513579 ATCGAAGG'
+      rank: 220
       taxonomy:
       - - Domain
         - Bacteria
@@ -4776,10 +5238,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas sp. NCPPB 1068
-      rank: 220
     - accession: CP051651
       alignment: 'HSP 1/1 Alignment length: 493 Identity: 89.7% E-value: 4.67467e-160 Bitscore: 569.402 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| ||| ||||| |||||||||| |||| ||||| ||||| ||| |||||||||| | || || || |||||||||| Sbjct 4070984 CGATGATGGT GTGTGCAGCG TCGAGAAGAT CCAGTCCGCC GTCCACCTCC AGGCGAAGCC CACCCAGCGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT ||||| |||| |||||||||| || ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4071064 CCGGGCTCGG CCGCTGCAAT GGCGAACCGG TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | || || || |||| ||| || |||||| Sbjct 4071144 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GTGGCGGTAA CCCATCGCGA CGTGCGCGGC Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG || |||| || |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 4071224 GTCTGGAAGT TGGCATGAAA TGACCGATAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGG-G Query 321 C-C-TGGTCC TTGTCGTGCG GGCTGAGCCA TTGGCCAGGC CGCACCTTCC CCCCGGAGAG CGATCGGTGA GCAACCCGCC | | ||||| ||||| |||| |||||||| |||||| | ||||||||| || |||||| |||||||||| | |||||| Sbjct 4071304 CACATGGTCT TTGTCATGCG AACTGAGCCA TTGGCCGGTT TGCACCTTCC CCT-GGAGAG CGATCGGTGA GTAACCCGTT Query 401 AGTGCGCGAC ACCTTATTCC TGGCCGACAC CGCATTCGCG GTCGAGGGCG CTGGCCCGTT CTACTGCGGC GACTGCATCG || ||||| |||||||||| ||||||| | |||||| || ||||| |||| |||||| || ||||||||| |||||||| | Sbjct 4071384 GATGTGCGAC ACCTTATTCC TGGCCGAGGC CGCATTTACG GTCGATGGCG ATGGCCCCTT CTACTGCGGT GACTGCATTG Query 481 CCATCGAAGG CTT |||||||||| ||| Sbjct 4071464 CCATCGAAGG CTT'
+      rank: 221
       taxonomy:
       - - Domain
         - Bacteria
@@ -4797,10 +5259,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas campestris
-      rank: 221
     - accession: CP018728
-      alignment: 'HSP 1/1 Alignment length: 346 Identity: 87% E-value: 7.46356e-88 Bitscore: 329.548 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || | || |||| ||||| ||||||||| ||||| || | ||| || || ||| || || |||||||||| Sbjct 969741 GATGATGGTG TGGGCGGTAT CGAGCAGATC GAGCCCGCCA TCCACCTCGA TGCGTAGTCC GCCCAGCGCA CGCAGCGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG |||||||||| ||| ||||| || ||||||| |||||||||| |||||||||| |||||||||| |||| ||||| || |||||| Sbjct 969821 CGGGTTCGGC CGCGGCAATA GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCAAAGAT CTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TACGCCACCA CCACCACCAG GGGTGGCAAG CCATGGCGGC GCGCGCGGGG || ||||||| |||||| ||| || |||||| || || |||| ||||||||| ||| ||||| ||| ||| | || ||||| Sbjct 969901 ATCCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CCACCACCAA GGGCGGCAAC GCATCGCGAC GCACGCGGTT Query 242 TGTGGAGGTT GGCATGAAAT GACCGCTAGA TGGCGTTTAC GCCACTTTCA
-        CCCATCGCCT GCTGCTGCGC AACATGGCGC | | || ||| |||||||||| || || |||| |||||||||| |||||| || |||||||||| |||||||||| |||||||||| Sbjct 969981 TTTCGAAGTT GGCATGAAAT GAACGATAGA TGGCGTTTAC GCCACTGTCC CCCATCGCCT GCTGCTGCGC AACATGGCGC Query 322 CTGGTCCTTG TCGTGCGGGC TGAGCC ||||||| || || |||| || | |||| Sbjct 970061 CTGGTCCCTG TCATGCGAGC TCAGCC'
+      alignment: 'HSP 1/1 Alignment length: 346 Identity: 87% E-value: 7.46356e-88 Bitscore: 329.548 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || | || |||| ||||| ||||||||| ||||| || | ||| || || ||| || || |||||||||| Sbjct 969741 GATGATGGTG TGGGCGGTAT CGAGCAGATC GAGCCCGCCA TCCACCTCGA TGCGTAGTCC GCCCAGCGCA CGCAGCGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG |||||||||| ||| ||||| || ||||||| |||||||||| |||||||||| |||||||||| |||| ||||| || |||||| Sbjct 969821 CGGGTTCGGC CGCGGCAATA GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCAAAGAT CTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TACGCCACCA CCACCACCAG GGGTGGCAAG CCATGGCGGC GCGCGCGGGG || ||||||| |||||| ||| || |||||| || || |||| ||||||||| ||| ||||| ||| ||| | || ||||| Sbjct 969901 ATCCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CCACCACCAA GGGCGGCAAC GCATCGCGAC GCACGCGGTT Query 242 TGTGGAGGTT GGCATGAAAT GACCGCTAGA TGGCGTTTAC
+        GCCACTTTCA CCCATCGCCT GCTGCTGCGC AACATGGCGC | | || ||| |||||||||| || || |||| |||||||||| |||||| || |||||||||| |||||||||| |||||||||| Sbjct 969981 TTTCGAAGTT GGCATGAAAT GAACGATAGA TGGCGTTTAC GCCACTGTCC CCCATCGCCT GCTGCTGCGC AACATGGCGC Query 322 CTGGTCCTTG TCGTGCGGGC TGAGCC ||||||| || || |||| || | |||| Sbjct 970061 CTGGTCCCTG TCATGCGAGC TCAGCC'
+      rank: 222
       taxonomy:
       - - Domain
         - Bacteria
@@ -4818,10 +5280,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas hortorum
-      rank: 222
     - accession: CP107241
       alignment: 'HSP 1/1 Alignment length: 350 Identity: 86.3% E-value: 4.43314e-83 Bitscore: 313.69 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || |||| |||||||||| |||||||| ||||| || | ||| || || ||| || ||| |||||||||| Sbjct 5233456 GATGATGGTG TGGGCGGCAT CGAGAAGATC GAGCCCGCCG TCCACCTCAA TGCGCAGTCC GCCCAGCGCG CGCAGCGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG | |||||||| ||| ||||| || ||||||| |||||||||| |||||||||| || ||||||| ||| ||||| ||| |||||| Sbjct 5233536 CAGGTTCGGC CGCGGCAATG GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGCCGCGGCA GTCCAAAGAT TTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TACGCCACCA CCACCACCAG GGGTGGCAAG CCATGGCGGC GCGCGCGGGG || ||||||| |||||| ||| || |||||| || || |||| ||||||||| ||| ||||| || ||| | || |||| Sbjct 5233616 ATCCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CCACCACCAA GGGCGGCAAC GTATCGCGAC GCACGCGTTT Query 242 TGTGGAGGTT GGCATGAAAT GACCGCTAGA TGGCGTTTAC
         GCCACTTTCA CCCATCGCCT GCTGCTGCGC AACATGGCGC | | || ||| |||||||||| || || |||| |||||||||| |||||| || |||||||||| |||||||||| |||||||||| Sbjct 5233696 TTTCGAAGTT GGCATGAAAT GAACGATAGA TGGCGTTTAC GCCACTGTCC CCCATCGCCT GCTGCTGCGC AACATGGCGC Query 322 CTGGTCCTTG TCGTGCGGGC TGAGCCATTG ||||||| || || |||| || | |||| ||| Sbjct 5233776 CTGGTCCCTG TCATGCGAGC TCAGCCGTTG'
+      rank: 225
       taxonomy:
       - - Domain
         - Bacteria
@@ -4839,10 +5301,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas hortorum
-      rank: 225
     - accession: CP168190
       alignment: 'HSP 1/1 Alignment length: 350 Identity: 85.39999999999999% E-value: 2.53559e-75 Bitscore: 287.92 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || | || |||| ||||| ||||||||| ||||| || | ||| || || ||| || || ||||| |||| Sbjct 5005802 GATGATGGTG TGGGCGGTAT CGAGCAGATC GAGCCCGCCA TCCACCTCGA TGCGTAGTCC GCCCAGCGCA CGCAGGGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG |||||||||| ||| ||||| || ||||||| |||||||||| |||||||||| ||||| |||| |||| ||||| || |||||| Sbjct 5005882 CGGGTTCGGC CGCGGCAATG GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGTGGCA ATCCAAAGAT CTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TACGCCACCA CCACCACCAG GGGTGGCAAG CCATGGCGGC GCGCGCGGGG || ||||||| |||||| ||| || |||||| || || |||| ||||||||| || ||||| ||| ||| | || |||| Sbjct 5005962 ATCCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CCACCACCAA AGGCGGCAAC GCATCGCGAC GCACGCGTTT Query 242 TGTGGAGGTT GGCATGAAAT GACCGCTAGA
         TGGCGTTTAC GCCACTTTCA CCCATCGCCT GCTGCTGCGC AACATGGCGC | | || ||| |||||||||| || || |||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||| ||| Sbjct 5006042 TTTCGAAGTT GGCATGAAAT GAACGATAGA TGGCGTTTAC GCCACTGTCA CCCATCGCCT GCTGCTGCGC AACATGACGC Query 322 CTGGTCCTTG TCGTGCGGGC TGAGCCATTG ||| ||| || || |||| || | |||| ||| Sbjct 5006122 CTG-TCCCTG TCATGCGAGC TCAGCCGTTG'
+      rank: 226
       taxonomy:
       - - Domain
         - Bacteria
@@ -4860,10 +5322,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas hortorum
-      rank: 226
     - accession: LR990730
       alignment: 'HSP 1/1 Alignment length: 350 Identity: 85.39999999999999% E-value: 2.53559e-75 Bitscore: 287.92 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || | || |||| ||||| ||||||||| ||||| || | ||| || || ||| || || |||||||||| Sbjct 4966094 GATGATGGTG TGGGCGGTAT CGAGCAGATC GAGCCCGCCA TCCACCTCGA TGCGTAGTCC GCCCAGCGCA CGCAGCGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG |||||||||| || ||||| || ||||||| |||||||||| |||||||||| |||||||||| |||| ||||| || |||||| Sbjct 4966174 CGGGTTCGGC TGCGGCAATG GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCAAAGAT CTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TACGCCACCA CCACCACCAG GGGTGGCAAG CCATGGCGGC GCGCGCGGGG || ||||||| |||||| ||| || |||||| || || |||| | ||||||| ||| ||||| || ||| | || |||| Sbjct 4966254 ATTCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CTACCACCAA GGGCGGCAAC GTATCGCGAC GCACGCGTTT Query 242 TGTGGAGGTT GGCATGAAAT GACCGCTAGA
         TGGCGTTTAC GCCACTTTCA CCCATCGCCT GCTGCTGCGC AACATGGCGC | | || ||| |||||||||| || || ||| |||||||||| |||||| || |||||||||| |||||||||| |||||||||| Sbjct 4966334 TTTCGAAGTT GGCATGAAAT GAACGATAGG TGGCGTTTAC GCCACTGTC- CCCATCGCCT GCTGCTGCGC AACATGGCGC Query 322 CTGGTCCTTG TCGTGCGGGC TGAGCCATTG ||||||| || || |||| || | |||| ||| Sbjct 4966414 CTGGTCCCTG TCATGCGAGC TCAGCCGTTG'
+      rank: 230
       taxonomy:
       - - Domain
         - Bacteria
@@ -4881,10 +5343,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas hydrangeae
-      rank: 230
     - accession: CP168173
       alignment: 'HSP 1/1 Alignment length: 349 Identity: 85.39999999999999% E-value: 3.95841e-74 Bitscore: 283.956 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || | || |||| ||||| ||||||||| ||||| || | ||| || || ||| || || ||||| |||| Sbjct 616653 GATGATGGTG TGGGCGGTAT CGAGCAGATC GAGCCCGCCA TCCACCTCGA TGCGTAGTCC GCCCAGCGCA CGCAGGGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG |||||||||| ||| ||||| || ||||||| |||||||||| |||||||||| ||||| |||| |||| ||||| || |||||| Sbjct 616733 CGGGTTCGGC CGCGGCAATG GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGTGGCA ATCCAAAGAT CTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TA--CG-CCA CCACCACCAC CAGGGGTGGC AAGCCATGGC GGCGCGCGCG || ||||||| |||||| ||| || |||||| || || ||| |||||||||| || || ||| || ||| || | ||| |||| Sbjct 616813 ATCCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CCACCACCAC CAAAGGCGGC AACGCATCGC GACGCACGCG Query 242 GGGTGTGGAG GTTGGCATGA AATGACCGCT
         AGATGGCGTT TACGCCACTT TCACCCATCG CCTGCTGCTG CGCAACATGG | | || |||||||||| ||||| || | |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| Sbjct 616893 TTTTTTCGAA GTTGGCATGA AATGAACGAT AGATGGCGTT TACGCCACTG TCACCCATCG CCTGCTGCTG CGCAACATGA Query 322 CGCCTGGTCC TTGTCGTGCG GGCTGAGCC ||||| |||| |||| |||| ||| |||| Sbjct 616973 CGCCT-GTCC CTGTCATGCG AGCTCAGCC'
+      rank: 232
       taxonomy:
       - - Domain
         - Bacteria
@@ -4902,10 +5364,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas hortorum
-      rank: 232
     - accession: LR877303
-      alignment: 'HSP 1/1 Alignment length: 488 Identity: 84.8% E-value: 2.19691e-100 Bitscore: 371.175 Query 5 GATGGTGTGC GCAGCATCGA GAAGATCCAG CCCGCCATCC ACTTCCAGGC GAAGCCCGCC AAGTGCGCGC AGCGGGCCGG ||||||||| || ||||||| | ||||| || ||||||||| ||||| | || | || ||||| | || ||| |||||||||| Sbjct 4633255 GATGGTGTGG GCGGCATCGA GCAGATCGAG GCCGCCATCC ACTTCGATGC GTAGTCCGCC CAACGCACGC AGCGGGCCGG Query 85 GTTCGGCCGC TGCAATCGCA AACCGATACC AGCCCGGGCC CACTTCCGGG CGCGGCAATC CGAAGATTTC GGTGGTGATG |||||||||| ||||| ||| |||||||||| |||||||||| ||||||||| |||||||| | |||||||||| |||| ||| Sbjct 4633335 GTTCGGCCGC GGCAATGGCA AACCGATACC AGCCCGGGCC CACTTCCGGC CGCGGCAAGC CGAAGATTTC AGTGGCGATC Query 165 CCGAATTCGA ACAAGCCCAG CTGGTCGTAC GCCACCACCA CCACCAGGGG TGGCAAGCCA TGGCGGCGCG CGCGGGGTGT |||||||||| ||| ||| || |||||||||| || ||||||| |||||| || ||||| || | || ||| ||| | | Sbjct 4633415 CCGAATTCGA ACAGGCCGAG CTGGTCGTAC GCGACCACCA CCACCAACGG CGGCAACGCA TCACGACGCA GGCGTTTTTT Query 245 GGAGGTTGGC ATGAAATGAC CGCTAGATGG CGTTTACGCC ACTTTCACCC
-        ATCGCCTGCT GCTGCGCAAC ATGGCGCCTG || |||||| |||||||| || ||||||| |||||||||| |||||||||| ||||||||| |||||||||| ||||| |||| Sbjct 4633495 CGAAGTTGGC ATGAAATGCA CGATAGATGG CGTTTACGCC ACTTTCACCC ATCGCCTGCG GCTGCGCAAC ATGGC-CCTG Query 325 GTCCTTGTCG TGCGGGCTGA GCCATTGGCC AGGC-CGCAC CTTCCCCC-- CGGAGAGCGA TCGGTGAGCA A-CCCGCCAG |||| |||| |||| ||| | || | | || ||| || | | ||| | ||||||| || |||||||||| | || || | Sbjct 4633575 GTCC-TGTCA TGCGAGCTCA GCGGT-GACC TGGCTCGT-C C-CCCCACGT CGGAGAGTGA TCGGTGAGCA AGTCCCCC-G Query 405 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| ||| |||||| ||||| || | |||||| || |||||||| | |||||||||| |||| ||||| |||||| ||| Sbjct 4633655 TGCGCGACAC CTTGTTCCTG GCCGAGACGG CATTCGTCGT CGAGGGCGAT GGCCCGTTCT ACTGTGGCGA CTGCATTGCC Query 485 ATCGAAGG |||||||| Sbjct 4633735 ATCGAAGG'
+      alignment: 'HSP 1/1 Alignment length: 488 Identity: 84.8% E-value: 2.19691e-100 Bitscore: 371.175 Query 5 GATGGTGTGC GCAGCATCGA GAAGATCCAG CCCGCCATCC ACTTCCAGGC GAAGCCCGCC AAGTGCGCGC AGCGGGCCGG ||||||||| || ||||||| | ||||| || ||||||||| ||||| | || | || ||||| | || ||| |||||||||| Sbjct 4633255 GATGGTGTGG GCGGCATCGA GCAGATCGAG GCCGCCATCC ACTTCGATGC GTAGTCCGCC CAACGCACGC AGCGGGCCGG Query 85 GTTCGGCCGC TGCAATCGCA AACCGATACC AGCCCGGGCC CACTTCCGGG CGCGGCAATC CGAAGATTTC GGTGGTGATG |||||||||| ||||| ||| |||||||||| |||||||||| ||||||||| |||||||| | |||||||||| |||| ||| Sbjct 4633335 GTTCGGCCGC GGCAATGGCA AACCGATACC AGCCCGGGCC CACTTCCGGC CGCGGCAAGC CGAAGATTTC AGTGGCGATC Query 165 CCGAATTCGA ACAAGCCCAG CTGGTCGTAC GCCACCACCA CCACCAGGGG TGGCAAGCCA TGGCGGCGCG CGCGGGGTGT |||||||||| ||| ||| || |||||||||| || ||||||| |||||| || ||||| || | || ||| ||| | | Sbjct 4633415 CCGAATTCGA ACAGGCCGAG CTGGTCGTAC GCGACCACCA CCACCAACGG CGGCAACGCA TCACGACGCA GGCGTTTTTT Query 245 GGAGGTTGGC ATGAAATGAC CGCTAGATGG CGTTTACGCC
+        ACTTTCACCC ATCGCCTGCT GCTGCGCAAC ATGGCGCCTG || |||||| |||||||| || ||||||| |||||||||| |||||||||| ||||||||| |||||||||| ||||| |||| Sbjct 4633495 CGAAGTTGGC ATGAAATGCA CGATAGATGG CGTTTACGCC ACTTTCACCC ATCGCCTGCG GCTGCGCAAC ATGGC-CCTG Query 325 GTCCTTGTCG TGCGGGCTGA GCCATTGGCC AGGC-CGCAC CTTCCCCC-- CGGAGAGCGA TCGGTGAGCA A-CCCGCCAG |||| |||| |||| ||| | || | | || ||| || | | ||| | ||||||| || |||||||||| | || || | Sbjct 4633575 GTCC-TGTCA TGCGAGCTCA GCGGT-GACC TGGCTCGT-C C-CCCCACGT CGGAGAGTGA TCGGTGAGCA AGTCCCCC-G Query 405 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| ||| |||||| ||||| || | |||||| || |||||||| | |||||||||| |||| ||||| |||||| ||| Sbjct 4633655 TGCGCGACAC CTTGTTCCTG GCCGAGACGG CATTCGTCGT CGAGGGCGAT GGCCCGTTCT ACTGTGGCGA CTGCATTGCC Query 485 ATCGAAGG |||||||| Sbjct 4633735 ATCGAAGG'
+      rank: 234
       taxonomy:
       - - Domain
         - Bacteria
@@ -4923,10 +5385,10 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas arboricola
-      rank: 234
     - accession: CP155964
       alignment: 'HSP 1/1 Alignment length: 487 Identity: 84% E-value: 3.06241e-90 Bitscore: 337.477 Query 5 GATGGTGTGC GCAGCATCGA GAAGATCCAG CCCGCCATCC ACTTCCAGGC GAAGCCCGCC AAGTGCGCGC AGCGGGCCGG ||||||||| || ||||||| | ||||| || |||||||||| || || | || |||| ||||| | || ||| |||||||| | Sbjct 4582927 GATGGTGTGG GCGGCATCGA GGAGATCGAG CCCGCCATCC ACCTCGATGC GAAGTCCGCC CATCGCACGC AGCGGGCCAG Query 85 GTTCGGCCGC TGCAATCGCA AACCGATACC AGCCCGGGCC CACTTCCGGG CGCGGCAATC CGAAGATTTC GGTGGTGATG |||||||||| ||||| ||| |||||||||| ||||||||| ||||||||| |||||||| | |||||||||| |||| ||| Sbjct 4583007 GTTCGGCCGC GGCAATGGCA AACCGATACC TGCCCGGGCC CACTTCCGGC CGCGGCAAAC CGAAGATTTC AGTGGCGATA Query 165 CCGAATTCGA ACAAGCCCAG CTGGTCGTAC GCCACCACCA CCACCAGGGG TGGCAA-GCC ATGGCGGCGC GCGCGGGGTG |||||||||| ||| ||| || ||||| ||| || ||||||| |||||| || ||||| | | ||| ||| ||| Sbjct 4583087 CCGAATTCGA ACAGGCCGAG TTGGTCATAC GCGACCACCA CCACCAACGG CGGCAACGTC C-CGCGACGC AGGCGTTTCT Query 245 TGGAGGTTGG CATGAAATGA CCGCTAGATG GCGTTTACGC CACTTTCACC
         CATCGCCTGC TGCTGCGCAA CATGGCGCCT | || ||||| ||||||||| || |||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||| ||| Sbjct 4583167 TTGAAGTTGG CATGAAATGG ACGATAGATG GCGTTTACGC CACTGTCACC CATCGCCTGC TGCTGCGCAA CATGGCACCT Query 325 GGTCCTTGTC GTGCGGGCTG AGCCATTGGC CAGGC-CGCA CCTTCCCCCC GGAGAGCGAT CGGTGAGCAA -CCCGCCAGT |||||| || |||| ||| ||||||| | ||||| |||| | | |||| |||||| ||| ||||||||| || || || Sbjct 4583247 GGTCCT-GTG ATGCGAGCTC AGCCATTT-C CAGGCTCGCA CGT-CCCCT- GGAGAGTGAT TGGTGAGCAA TTCCCCC-GT Query 405 GCGCGACACC TTATTCCTGG CCGACACCGC ATTCGCGGTC GAGGGCGCTG GCCCGTTCTA CTGCGGCGAC TGCATCGCCA |||||||||| | ||||||| |||| || || ||||| ||| || |||| || |||| ||||| ||| |||||| |||||||||| Sbjct 4583327 GCGCGACACC CTGTTCCTGG CCGAGACGGC GTTCGCCGTC GATGGCGATG GCCCTTTCTA CTGTGGCGAC TGCATCGCCA Query 485 TCGAAGG | ||||| Sbjct 4583407 TTGAAGG'
+      rank: 239
       taxonomy:
       - - Domain
         - Bacteria
@@ -4944,7 +5406,6 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas campestris
-      rank: 239
 - id: tree_modal
   assertions:
   - id: title
@@ -5047,174 +5508,3 @@ components:
     type: exact
     value:
     - Xanthomonas citri
-
-provenance:
-  input_sequence_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
-    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - metadata
-  overview_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
-    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - summary_rows
-    - target_rows
-    - explanations
-  candidate_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
-    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - analysis_settings
-    - explanations
-    - plot
-  candidate_tab_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
-    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  blast_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
-    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - accessions
-    - later_rows
-    - selected_details
-  tree_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
-    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - tree
-  toi_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
-    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  database_coverage:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
-    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - targets
-    - details (per group/taxon)
-    - chart_species
-    - chart_counts
-    chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Xanthomonas citri
-      charts:
-      - chart: related/dbcov-plot-related-pmi-8585e3294d
-        display_order: top to bottom
-        rows: 38
-        selected:
-        - position: 1
-          species: Xanthomonas oryzae
-          count: 412262
-        - position: 19
-          species: Xanthomonas hyacinthi
-          count: 1682
-        - position: 38
-          species: Xanthomonas juglandis
-          count: 0
-    - role: toi
-      taxon: Xanthomonas citri
-      charts:
-      - chart: related/dbcov-plot-related-toi-8585e3294d
-        display_order: top to bottom
-        rows: 38
-        selected:
-        - position: 1
-          species: Xanthomonas oryzae
-          count: 412262
-        - position: 19
-          species: Xanthomonas hyacinthi
-          count: 1682
-        - position: 38
-          species: Xanthomonas juglandis
-          count: 0
-    - role: candidate
-      taxon: Xanthomonas citri
-      charts:
-      - chart: related/dbcov-plot-related-candidate-8585e3294d
-        display_order: top to bottom
-        rows: 38
-        selected:
-        - position: 1
-          species: Xanthomonas oryzae
-          count: 412262
-        - position: 19
-          species: Xanthomonas hyacinthi
-          count: 1682
-        - position: 38
-          species: Xanthomonas juglandis
-          count: 0
-    - role: candidate
-      taxon: Xanthomonas sp. WG16
-      charts: []
-    - role: candidate
-      taxon: Xanthomonas axonopodis
-      charts:
-      - chart: related/dbcov-plot-related-candidate-2e31416f16
-        display_order: top to bottom
-        rows: 38
-        selected:
-        - position: 1
-          species: Xanthomonas oryzae
-          count: 412262
-        - position: 19
-          species: Xanthomonas hyacinthi
-          count: 1682
-        - position: 38
-          species: Xanthomonas juglandis
-          count: 0
-  publication_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
-    sha256: 5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - subjects
-    - details (per group/taxon)

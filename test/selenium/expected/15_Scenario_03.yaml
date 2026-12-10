@@ -1,5 +1,114 @@
 sample_id: Scenario_03
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Lepidoptera
+      charts: []
+    - role: toi
+      taxon: Lepidoptera
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -109,14 +218,14 @@ components:
     value:
     - - taxon: Lepidoptera
         cells:
-        - '641613'
+        - '641736'
         - '-'
         - ''
         - NCBI BLAST
         match: NA
     - - taxon: Lepidoptera
         cells:
-        - '641613'
+        - '641736'
         - '-'
         - ''
         - NCBI BLAST
@@ -238,6 +347,31 @@ components:
     - Leptidea reali
     - Lepidoptera sp. BOLD:AAA6298
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Lepidoptera
+      state: ''
+    - role: toi
+      taxon: Lepidoptera
+      state: ''
+    - role: candidate
+      taxon: Leptidea sinapis
+      state: NA
+    - role: candidate
+      taxon: Ophiuroglypha carinifera
+      state: NA
+    - role: candidate
+      taxon: Erebia pandrose
+      state: NA
+    - role: candidate
+      taxon: Leptidea reali
+      state: NA
+    - role: candidate
+      taxon: Lepidoptera sp. BOLD:AAA6298
+      state: NA
   pmi:
   - assertions:
     - id: title
@@ -252,7 +386,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '641603'
+      - '641736'
     - id: flag_text2
       type: list
       value:
@@ -321,7 +455,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '641603'
+      - '641736'
     - id: flag_text2
       type: list
       value:
@@ -377,73 +511,7 @@ components:
       flex: 0.1
       value: {}
   candidate: []
-  assertions:
-  - id: targets
-    type: exact
-    value:
-    - role: pmi
-      taxon: Lepidoptera
-      state: ''
-    - role: toi
-      taxon: Lepidoptera
-      state: ''
-    - role: candidate
-      taxon: Leptidea sinapis
-      state: NA
-    - role: candidate
-      taxon: Ophiuroglypha carinifera
-      state: NA
-    - role: candidate
-      taxon: Erebia pandrose
-      state: NA
-    - role: candidate
-      taxon: Leptidea reali
-      state: NA
-    - role: candidate
-      taxon: Lepidoptera sp. BOLD:AAA6298
-      state: NA
 - id: publication_modal
-  candidates:
-  - name: Leptidea sinapis
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Ophiuroglypha carinifera
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Erebia pandrose
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Leptidea reali
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Lepidoptera sp. BOLD:AAA6298
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
   assertions:
   - id: subjects
     type: exact
@@ -453,6 +521,92 @@ components:
     - Publications supporting taxonomic association - Erebia pandrose
     - Publications supporting taxonomic association - Leptidea reali
     - Publications supporting taxonomic association - Lepidoptera sp. BOLD:AAA6298
+  candidates:
+  - name: Leptidea sinapis
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Ophiuroglypha carinifera
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Erebia pandrose
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Leptidea reali
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Lepidoptera sp. BOLD:AAA6298
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
 - id: blast_modal
   assertions:
   - id: title
@@ -5014,14 +5168,14 @@ components:
     type: exact
     value:
     - accession: MW499644
-      alignment: 'HSP 1/1 Alignment length: 652 Identity: 100% E-value: 0 Bitscore: 1292.93 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT
-        AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 ATTTGATCAA ATACCTTTAT TTGTATGAGC
-        CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 100% E-value: 0 Bitscore: 1292.93 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA
+        CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 ATTTGATCAA
+        ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
       rank: 1
     - accession: GU669777
       alignment: 'HSP 1/1 Alignment length: 649 Identity: 99.8% E-value: 0 Bitscore: 1279.05 Query 4 ATATTTTATC TTTGGAATTT GAGCTGGTAT AGTAGGAACT TCATTAAGTT TATTAATTCG AACAGAGTTA GGAAATCCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 1 ATATTTTATC TTTGGAATTT GAGCTGGTAT AGTAGGAACT TCATTAAGTT TATTAATTCG AACAGAATTA GGAAATCCTG Query 84 GATCTTTAAT TGGAGATGAT CAAGTTTATA ATACTATTGT TACTGCTCAT GCTTTTATCA TAATTTTTTT TATAGTAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 GATCTTTAAT TGGAGATGAT CAAGTTTATA ATACTATTGT TACTGCTCAT GCTTTTATCA TAATTTTTTT TATAGTAATA Query 164 CCAATCATAA TTGGAGGATT CGGAAATTGA TTAATTCCTT TAATACTTGG AGCTCCAGAT ATAGCTTTCC CCCGTATAAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 CCAATCATAA TTGGAGGATT CGGAAATTGA TTAATTCCTT TAATACTTGG AGCTCCAGAT ATAGCTTTCC CCCGTATAAA Query 244 TAATATAAGT TTCTGAATAC TCCCCCCCTC TCTTTTAATT TTAATTACAA
-        GAAGTGTAGT AGAAAATGGA GCAGGTACTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TAATATAAGT TTCTGAATAC TCCCCCCCTC TCTTTTAATT TTAATTACAA GAAGTGTAGT AGAAAATGGA GCAGGTACTG Query 324 GATGAACAGT TTATCCCCCG CTTTCATCTA ATATTGCTCA TAGAGGATCA TCAGTTGATT TAGCTATTTT TTCCCTTCAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GATGAACAGT TTATCCCCCG CTTTCATCTA ATATTGCTCA TAGAGGATCA TCAGTTGATT TAGCTATTTT TTCCCTTCAT Query 404 TTAGCTGGAA TTTCCTCTAT TCTTGGGGCA ATTAATTTTA TTACAACCAT TATTAATATA CGAATTAATA ATTTATCATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TTAGCTGGAA TTTCCTCTAT TCTTGGGGCA ATTAATTTTA TTACAACCAT TATTAATATA CGAATTAATA ATTTATCATT Query 484 TGATCAAATA CCTTTATTTG TATGAGCCGT AGGAATTACA GCTTTATTAC TTTTATTATC TCTTCCTGTT TTAGCTGGAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TGATCAAATA CCTTTATTTG
-        TATGAGCCGT AGGAATTACA GCTTTATTAC TTTTATTATC TCTTCCTGTT TTAGCTGGAG Query 564 CTATTACTAT ATTACTCACT GATCGAAATT TAAATACATC ATTTTTTGAT CCAGCAGGAG GAGGGGATCC AATTCTTTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 561 CTATTACTAT ATTACTCACT GATCGAAATT TAAATACATC ATTTTTTGAT CCAGCAGGAG GAGGGGATCC AATTCTTTAT Query 644 CAACATTTA ||||||||| Sbjct 641 CAACATTTA'
+        GAAGTGTAGT AGAAAATGGA GCAGGTACTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TAATATAAGT TTCTGAATAC TCCCCCCCTC TCTTTTAATT TTAATTACAA GAAGTGTAGT AGAAAATGGA GCAGGTACTG Query 324 GATGAACAGT TTATCCCCCG CTTTCATCTA ATATTGCTCA TAGAGGATCA TCAGTTGATT TAGCTATTTT TTCCCTTCAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GATGAACAGT TTATCCCCCG CTTTCATCTA ATATTGCTCA TAGAGGATCA TCAGTTGATT TAGCTATTTT TTCCCTTCAT Query 404 TTAGCTGGAA TTTCCTCTAT TCTTGGGGCA ATTAATTTTA TTACAACCAT TATTAATATA CGAATTAATA ATTTATCATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TTAGCTGGAA TTTCCTCTAT TCTTGGGGCA ATTAATTTTA TTACAACCAT TATTAATATA CGAATTAATA ATTTATCATT Query 484 TGATCAAATA CCTTTATTTG TATGAGCCGT AGGAATTACA GCTTTATTAC TTTTATTATC TCTTCCTGTT TTAGCTGGAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TGATCAAATA
+        CCTTTATTTG TATGAGCCGT AGGAATTACA GCTTTATTAC TTTTATTATC TCTTCCTGTT TTAGCTGGAG Query 564 CTATTACTAT ATTACTCACT GATCGAAATT TAAATACATC ATTTTTTGAT CCAGCAGGAG GAGGGGATCC AATTCTTTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 561 CTATTACTAT ATTACTCACT GATCGAAATT TAAATACATC ATTTTTTGAT CCAGCAGGAG GAGGGGATCC AATTCTTTAT Query 644 CAACATTTA ||||||||| Sbjct 641 CAACATTTA'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5041,9 +5195,9 @@ components:
         - Erebia pandrose
       rank: 106
     - accession: GU676968
-      alignment: 'HSP 1/1 Alignment length: 652 Identity: 98.5% E-value: 0 Bitscore: 1215.62 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 CTGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTCTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT
-        AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTATCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 CATTTAGCTG GAATTTCCTC TATTCTTGGA GCAATTAATT TCATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 ATTTGATCAA ATACCTTTAT TTGTATGAGC
-        TGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| || || ||||||||| Sbjct 564 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGGGGAGA NCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 98.5% E-value: 0 Bitscore: 1215.62 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 CTGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTCTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA
+        CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTATCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 CATTTAGCTG GAATTTCCTC TATTCTTGGA GCAATTAATT TCATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 ATTTGATCAA ATACCTTTAT
+        TTGTATGAGC TGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| || || ||||||||| Sbjct 564 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGGGGAGA NCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5064,8 +5218,8 @@ components:
       rank: 250
     - accession: EF599642
       alignment: 'HSP 1/1 Alignment length: 615 Identity: 97.39999999999999% E-value: 0 Bitscore: 1092.72 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 615 TTTATATTTT ATTTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA | |||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| | |||||||| |||||| ||| Sbjct 695 CCGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TTATAATTTT TTTTATGGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 775 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTCTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA
-        ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 855 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||| ||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 935 CTGGATGAAC AGTTTACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCTCTC Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||| | |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 1015 CATTTAGCCG GAATTTCCTC TATTCTTGGA GCAATTAATT TCATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1095 ATTTGATCAA
-        ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCC |||||||||| |||||||||| ||||| |||| |||||||||| ||| |||||| ||||| Sbjct 1175 GAGCTATTAC TATATTACTC ACTGACCGAA ATTTAAATAC ATCTTTTTTT GATCC'
+        ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 855 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||| ||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 935 CTGGATGAAC AGTTTACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCTCTC Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||| | |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 1015 CATTTAGCCG GAATTTCCTC TATTCTTGGA GCAATTAATT TCATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1095
+        ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCC |||||||||| |||||||||| ||||| |||| |||||||||| ||| |||||| ||||| Sbjct 1175 GAGCTATTAC TATATTACTC ACTGACCGAA ATTTAAATAC ATCTTTTTTT GATCC'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5129,9 +5283,9 @@ components:
         - Leptidea juvernica
       rank: 346
     - accession: JF512719
-      alignment: 'HSP 1/1 Alignment length: 652 Identity: 95.89999999999999% E-value: 0 Bitscore: 1090.74 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| |||||||| | Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG AATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAAYC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||| ||| |||||| ||| |||||||||| |||||||||| |||||||||| | |||||||| |||||| ||| Sbjct 84 CTGGATCTTT AATTGGGGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TTATAATTTT TTTTATGGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| ||||||| || |||||||||| |||||||||| || ||||||| ||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGGGG ATTCGGAAAT TGATTAATTC CTCTAATACT AGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA
-        CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA ||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATG AGTTTCTGAA TACTCCCCCC CTCTCTTATA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||| ||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 324 CTGGATGAAC AGTTTACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCTCTC Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||| ||||| ||||||||| |||||||||| |||||||||| |||||||| ||||| |||| |||||||||| Sbjct 404 CATTTAGCTG GAATCTCCTC TATTCTTGGA GCAATTAATT TTATTACAAC TATTATTAAC ATACGRATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 484 ATTTGATCAA ATACCCTTAT
-        TTGTATGAGC TGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTYCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 564 GAGCTATTAC TATATTACTT ACTGACCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGAGA TCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 95.89999999999999% E-value: 0 Bitscore: 1090.74 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| |||||||| | Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG AATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAAYC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||| ||| |||||| ||| |||||||||| |||||||||| |||||||||| | |||||||| |||||| ||| Sbjct 84 CTGGATCTTT AATTGGGGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TTATAATTTT TTTTATGGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| ||||||| || |||||||||| |||||||||| || ||||||| ||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGGGG ATTCGGAAAT TGATTAATTC CTCTAATACT AGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA
+        ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA ||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATG AGTTTCTGAA TACTCCCCCC CTCTCTTATA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||| ||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 324 CTGGATGAAC AGTTTACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCTCTC Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||| ||||| ||||||||| |||||||||| |||||||||| |||||||| ||||| |||| |||||||||| Sbjct 404 CATTTAGCTG GAATCTCCTC TATTCTTGGA GCAATTAATT TTATTACAAC TATTATTAAC ATACGRATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 484 ATTTGATCAA
+        ATACCCTTAT TTGTATGAGC TGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTYCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 564 GAGCTATTAC TATATTACTT ACTGACCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGAGA TCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5218,8 +5372,8 @@ components:
       rank: 445
     - accession: OQ518947
       alignment: 'HSP 1/1 Alignment length: 654 Identity: 89% E-value: 0 Bitscore: 722.036 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||| |||| || || |||| | | ||||| |||| ||| |||||| || Sbjct 3 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATATTAGGT ACATCTTTAA GAATTTTAAT TCGATTAGAA CTAGGAACTC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||| ||| |||||||||| | |||||||| ||||||||| Sbjct 83 CTGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTTATAGTT Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||| | |||||||||| ||| |||||| |||||| ||| |||||||| | ||||| || |||||||||| |||| || || Sbjct 163 ATACCAATTA TAATTGGAGG ATTTGGAAAT TGATTAGTTC CTTTAATATT AGGAGCCCCT GATATAGCTT TCCCTCGAAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTT-T AATTTTAATT ACAAGAAGTG
-        TAGTAGAAAA TGGAGCAGGT |||||||||| ||||| ||| |||| ||||| || ||| | | |||||||| ||||||| | || ||||| ||||||||| Sbjct 243 AAATAATATA AGTTTTTGAT TACTACCCCC ATC-CTTAAT ACTTTTAATT TCAAGAAGAA TTGTTGAAAA TGGAGCAGGA Query 321 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT |||||||||| |||||||||| || | ||| |||||||||| |||||||||| |||||| ||| ||| |||||| |||||||||| Sbjct 323 ACTGGATGAA CAGTTTATCC TCCTTTATCA TCTAATATTG CTCATAGAGG ATCATCTGTT GATCTAGCTA TTTTTTCCCT Query 401 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| |||||||||| | ||| | || ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 403 TCATTTAGCC GGAATTTCCT CAATTTTAGG AGCAATTAAT TTTATTACAA CTATTATTAA TATACGAATT AATAATTTAT Query 481 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTT-C CTGTTTTAGC | |||||||| |||| | ||| ||| | |||| | |||||||| |||||| ||| ||| | |||| |||| ||| | | |||||||| Sbjct 483 CCTTTGATCA AATATCCTTA TTTATTTGAG CTGTAGGAAT
-        TACAGCATTA TTATTATTAT TATC-CTTAC CAGTTTTAGC Query 561 TGGAGCTATT ACTATATTAC TCACTGATCG AAATTTAAAT ACATCATTTT TTGATCCAGC AGGAGGAGGG GATCCAATTC |||||||||| ||||||||| | |||||||| |||||||||| ||||| |||| ||||||| || |||||||| |||||||||| Sbjct 563 TGGAGCTATT ACTATATTAT TAACTGATCG AAATTTAAAT ACATCTTTTT TTGATCCTGC TGGAGGAGGA GATCCAATTC Query 641 TTTATCAACA TTTA |||||||||| |||| Sbjct 643 TTTATCAACA TTTA'
+        TAGTAGAAAA TGGAGCAGGT |||||||||| ||||| ||| |||| ||||| || ||| | | |||||||| ||||||| | || ||||| ||||||||| Sbjct 243 AAATAATATA AGTTTTTGAT TACTACCCCC ATC-CTTAAT ACTTTTAATT TCAAGAAGAA TTGTTGAAAA TGGAGCAGGA Query 321 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT |||||||||| |||||||||| || | ||| |||||||||| |||||||||| |||||| ||| ||| |||||| |||||||||| Sbjct 323 ACTGGATGAA CAGTTTATCC TCCTTTATCA TCTAATATTG CTCATAGAGG ATCATCTGTT GATCTAGCTA TTTTTTCCCT Query 401 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| |||||||||| | ||| | || ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 403 TCATTTAGCC GGAATTTCCT CAATTTTAGG AGCAATTAAT TTTATTACAA CTATTATTAA TATACGAATT AATAATTTAT Query 481 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTT-C CTGTTTTAGC | |||||||| |||| | ||| ||| | |||| | |||||||| |||||| ||| ||| | |||| |||| ||| | | |||||||| Sbjct 483 CCTTTGATCA AATATCCTTA TTTATTTGAG
+        CTGTAGGAAT TACAGCATTA TTATTATTAT TATC-CTTAC CAGTTTTAGC Query 561 TGGAGCTATT ACTATATTAC TCACTGATCG AAATTTAAAT ACATCATTTT TTGATCCAGC AGGAGGAGGG GATCCAATTC |||||||||| ||||||||| | |||||||| |||||||||| ||||| |||| ||||||| || |||||||| |||||||||| Sbjct 563 TGGAGCTATT ACTATATTAT TAACTGATCG AAATTTAAAT ACATCTTTTT TTGATCCTGC TGGAGGAGGA GATCCAATTC Query 641 TTTATCAACA TTTA |||||||||| |||| Sbjct 643 TTTATCAACA TTTA'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5556,113 +5710,3 @@ components:
     type: exact
     value:
     - Lepidoptera
-
-provenance:
-  input_sequence_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
-    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - metadata
-  overview_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
-    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - summary_rows
-    - target_rows
-    - explanations
-  candidate_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
-    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - analysis_settings
-    - explanations
-    - plot
-  candidate_tab_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
-    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  blast_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
-    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - accessions
-    - later_rows
-    - selected_details
-  tree_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
-    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - tree
-  toi_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
-    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  database_coverage:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
-    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - targets
-    - details (per group/taxon)
-    - chart_species
-    - chart_counts
-    chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Lepidoptera
-      charts: []
-    - role: toi
-      taxon: Lepidoptera
-      charts: []
-  publication_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
-    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - subjects
-    - details (per group/taxon)
