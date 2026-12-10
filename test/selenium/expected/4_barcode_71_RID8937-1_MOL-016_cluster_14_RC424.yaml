@@ -1,5 +1,114 @@
 sample_id: barcode_71_RID8937-1_MOL-016_cluster_14_RC424
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Tospovirus
+      charts: []
+    - role: toi
+      taxon: Tospovirus
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
+    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -71,15 +180,15 @@ components:
     value:
     - - taxon: Tospovirus
         cells:
-        - '10071'
-        - '-'
+        - '10075'
+        - 100%
         - ''
         - NCBI BLAST
         match: NA
     - - taxon: Tospovirus
         cells:
-        - '10071'
-        - '-'
+        - '10075'
+        - 100%
         - ''
         - NCBI BLAST
   - id: explanations
@@ -159,6 +268,16 @@ components:
     value:
     - No candidate species identified
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Tospovirus
+      state: ''
+    - role: toi
+      taxon: Tospovirus
+      state: ''
   pmi:
   - assertions:
     - id: title
@@ -173,7 +292,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '10071'
+      - '10075'
     - id: flag_text2
       type: list
       value:
@@ -201,8 +320,9 @@ components:
           - alt: Map of database coverage
             loaded: true
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        - 'Issues encountered: Target taxon ''Tospovirus'' is listed as a synonym in GBIF. This taxon has been processed using the accepted name ''Orthotospovirus''.'
         target:
           present: true
           heading: Database coverage of Tospovirus
@@ -210,14 +330,14 @@ components:
           - 'The reference data supports this taxon well Reasoning: The taxon is well represented in reference database (>5 entries)'
         related:
           present: true
-          heading: Database coverage of species in genus Tospovirus
-          coverage_percent: []
+          heading: Database coverage of species in genus Orthotospovirus
+          coverage_percent:
+          - 100%
           messages:
-          - 'The analysis could not be completed because an error occurred Reasoning: Please see error messages displayed in the Database Coverage report'
-          - 'Issues encountered: No related species found in genus ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target species to be present. No related species found in genus ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target species to be present.'
+          - 'The reference data supports species in this genus well Reasoning: >90% of related taxa have reference sequence(s)'
         country:
           present: true
-          heading: Database coverage of species in genus Tospovirus that occur in country of origin
+          heading: Database coverage of species in genus Orthotospovirus that occur in country of origin
           flag3: []
           numbers: []
           messages: []
@@ -242,7 +362,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '10071'
+      - '10075'
     - id: flag_text2
       type: list
       value:
@@ -270,8 +390,9 @@ components:
           - alt: Map of database coverage
             loaded: true
         messages:
-        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown correspnds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
         - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        - 'Issues encountered: Target taxon ''Tospovirus'' is listed as a synonym in GBIF. This taxon has been processed using the accepted name ''Orthotospovirus''.'
         target:
           present: true
           heading: Database coverage of Tospovirus
@@ -279,14 +400,14 @@ components:
           - 'The reference data supports this taxon well Reasoning: The taxon is well represented in reference database (>5 entries)'
         related:
           present: true
-          heading: Database coverage of species in genus Tospovirus
-          coverage_percent: []
+          heading: Database coverage of species in genus Orthotospovirus
+          coverage_percent:
+          - 100%
           messages:
-          - 'The analysis could not be completed because an error occurred Reasoning: Please see error messages displayed in the Database Coverage report'
-          - 'Issues encountered: No related species found in genus ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target species to be present. No related species found in genus ''Tospovirus''. This indicates an error in the GBIF API, since we would expect at least the target species to be present.'
+          - 'The reference data supports species in this genus well Reasoning: >90% of related taxa have reference sequence(s)'
         country:
           present: true
-          heading: Database coverage of species in genus Tospovirus that occur in country of origin
+          heading: Database coverage of species in genus Orthotospovirus that occur in country of origin
           flag3: []
           numbers: []
           messages: []
@@ -298,22 +419,12 @@ components:
       flex: 0.1
       value: {}
   candidate: []
-  assertions:
-  - id: targets
-    type: exact
-    value:
-    - role: pmi
-      taxon: Tospovirus
-      state: ''
-    - role: toi
-      taxon: Tospovirus
-      state: ''
 - id: publication_modal
-  candidates: []
   assertions:
   - id: subjects
     type: exact
     value: []
+  candidates: []
 - id: blast_modal
   assertions:
   - id: title
@@ -470,113 +581,3 @@ components:
     type: exact
     value:
     - Tospovirus
-
-provenance:
-  input_sequence_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
-    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - metadata
-  overview_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
-    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - summary_rows
-    - target_rows
-    - explanations
-  candidate_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
-    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - analysis_settings
-    - explanations
-    - plot
-  candidate_tab_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
-    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  blast_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
-    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - accessions
-    - later_rows
-    - selected_details
-  tree_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
-    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - tree
-  toi_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
-    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  database_coverage:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
-    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - targets
-    - details (per group/taxon)
-    - chart_species
-    - chart_counts
-    chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Tospovirus
-      charts: []
-    - role: toi
-      taxon: Tospovirus
-      charts: []
-  publication_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
-    sha256: db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - subjects
-    - details (per group/taxon)

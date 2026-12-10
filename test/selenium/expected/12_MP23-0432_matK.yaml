@@ -1,5 +1,567 @@
 sample_id: MP23-0432_matK
-date: '2026-11-17T01:27:54'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
+    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
+    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
+    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
+    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
+    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
+    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
+    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
+    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Planta
+      charts:
+      - chart: related/dbcov-plot-related-pmi-4d667de7b3
+        display_order: top to bottom
+        rows: 300
+        selected:
+        - position: 1
+          species: Plantago major
+          count: 38
+        - position: 150
+          species: Plantago oreades
+          count: 0
+        - position: 300
+          species: Lagopus arvensis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-pmi-4d667de7b3
+        display_order: top to bottom
+        rows: 13
+        selected:
+        - position: 1
+          species: Plantago major
+          count: 38
+        - position: 7
+          species: Plantago stenophylla
+          count: 0
+        - position: 13
+          species: Plantago aundensis
+          count: 0
+    - role: toi
+      taxon: Nicotiana tabacum
+      charts:
+      - chart: related/dbcov-plot-related-toi-f6ef1de930
+        display_order: top to bottom
+        rows: 146
+        selected:
+        - position: 1
+          species: Nicotiana benthamiana
+          count: 34
+        - position: 73
+          species: Nicotiana stenocarpa
+          count: 0
+        - position: 146
+          species: Amphipleis fetida
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-toi-f6ef1de930
+        display_order: top to bottom
+        rows: 3
+        selected:
+        - position: 1
+          species: Nicotiana tabacum
+          count: 27
+        - position: 2
+          species: Nicotiana attenuata
+          count: 8
+        - position: 3
+          species: Nicotiana plumbaginifolia
+          count: 2
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
+    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
+  chart_promotions:
+  - group: pmi
+    row: 0
+    subject: Planta
+    chart: related/dbcov-plot-related-pmi-4d667de7b3
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_MP23-0432_matK_2026-11-27_01_07_08.html
+    sha256: fd12db9e1208a7cb8af11395aea4e70ab0f937e73f3566f90e11fae0115b41de
+    membership:
+    - Plantago major
+    - Plantago lanceolata
+    - Plantago asiatica
+    - Plantago minuta
+    - Plantago rugelii
+    - Plantago media
+    - Plantago ovata
+    - Plantago maritima
+    - Plantago depressa
+    - Plantago australis
+    - Plantago virginica
+    - Plantago lagopus
+    - Plantago coronopus
+    - Plantago canescens
+    - Plantago boissieri
+    - Plantago aristata
+    - Plantago maxima
+    - Plantago cavaleriei
+    - Plantago rigida
+    - Plantago fengdouensis
+    - Plantago cornuti
+    - Plantago camtschatica
+    - Plantago atrata
+    - Plantago arborescens
+    - Plantago amplexicaulis
+    - Plantago webbii
+    - Plantago urvillei
+    - Plantago rupicola
+    - Plantago rapensis
+    - Plantago patagonica
+    - Plantago pachyphylla
+    - Plantago myosuros
+    - Plantago muelleri
+    - Plantago lanigera
+    - Plantago lagocephala
+    - Plantago komarovii
+    - Plantago himalaica
+    - Plantago erecta
+    - Plantago argentea
+    - Plantago arenaria
+    - Plantago arachnoidea
+    - Plantago tenuiflora
+    - Plantago subulata
+    - Plantago stauntonii
+    - Plantago squarrosa
+    - Plantago spathulata
+    - Plantago sinaica
+    - Plantago sericea
+    - Plantago raoulii
+    - Plantago nubicola
+    - Plantago nivea
+    - Plantago macrorhiza
+    - Plantago limensis
+    - Plantago eriopoda
+    - Plantago elongata
+    - Plantago debilis
+    - Plantago cylindrica
+    - Plantago crassifolia
+    - Plantago ciliata
+    - Plantago carnosa
+    - Plantago brasiliensis
+    - Plantago bellardii
+    - Plantago asphodeloides
+    - Plantago alpina
+    - Plantago afra
+    - Plantago zoellneriana
+    - Plantago wrightiana
+    - Plantago weldenii
+    - Plantago weddelliana
+    - Plantago venturii
+    - Plantago ventanensis
+    - Plantago veadeirensis
+    - Plantago varia
+    - Plantago uniglumis
+    - Plantago unibracteata
+    - Plantago uliginosa
+    - Plantago udicola
+    - Plantago tweedyi
+    - Plantago turrifera
+    - Plantago turficola
+    - Plantago tunetana
+    - Plantago tubulosa
+    - Plantago truncata
+    - Plantago trinitatis
+    - Plantago trichophora
+    - Plantago triandra
+    - Plantago tomentosa
+    - Plantago tolucensis
+    - Plantago tenuipala
+    - Plantago tehuelcha
+    - Plantago tatarica
+    - Plantago tasmanica
+    - Plantago tandilensis
+    - Plantago tanalensis
+    - Plantago subspathulata
+    - Plantago subnuda
+    - Plantago stocksii
+    - Plantago stenophylla
+    - Plantago spec.
+    - Plantago sparsiflora
+    - Plantago sharifii
+    - Plantago serraria
+    - Plantago serpentina
+    - Plantago sempervivoides
+    - Plantago sempervirens
+    - Plantago schwarzenbergiana
+    - Plantago salsa
+    - Plantago robusta
+    - Plantago rhodosperma
+    - Plantago rhizoxylon
+    - Plantago reniformis
+    - Plantago remota
+    - Plantago rancaguae
+    - Plantago rahniana
+    - Plantago pyrophila
+    - Plantago pusilla
+    - Plantago pulvinata
+    - Plantago psammophila
+    - Plantago princeps
+    - Plantago pretoana
+    - Plantago polysperma
+    - Plantago polita
+    - Plantago pilgeriana
+    - Plantago picta
+    - Plantago phaeostoma
+    - Plantago perssonii
+    - Plantago pentasperma
+    - Plantago penantha
+    - Plantago paradoxa
+    - Plantago papuana
+    - Plantago palustris
+    - Plantago palmata
+    - Plantago pachyneura
+    - Plantago orzuiensis
+    - Plantago oreades
+    - Plantago orbignyana
+    - Plantago oelandica
+    - Plantago obconica
+    - Plantago nupera
+    - Plantago novae-zelandiae
+    - Plantago notata
+    - Plantago nivalis
+    - Plantago nebularis
+    - Plantago napiformis
+    - Plantago multiscapa
+    - Plantago moorei
+    - Plantago montisdicksonii
+    - Plantago monosperma
+    - Plantago mohnikei
+    - Plantago mixta
+    - Plantago mauritanica
+    - Plantago maris-mortui
+    - Plantago malato-belizii
+    - Plantago major subsp. major x media
+    - Plantago maireana
+    - Plantago macrocarpa
+    - Plantago lundborgii
+    - Plantago longissima
+    - Plantago loeflingii
+    - Plantago litorea
+    - Plantago linearis
+    - Plantago laxiflora
+    - Plantago lanceolata x media
+    - Plantago lamprophylla
+    - Plantago lachnantha
+    - Plantago krascheninnikovii
+    - Plantago jurtzevii
+    - Plantago jujuyensis
+    - Plantago johnstonii
+    - Plantago japonica
+    - Plantago incisa
+    - Plantago humboldtiana
+    - Plantago hookeriana
+    - Plantago hispidula
+    - Plantago hispida
+    - Plantago heterophylla
+    - Plantago helleri
+    - Plantago hedleyi
+    - Plantago hawaiensis
+    - Plantago hatschbachiana
+    - Plantago hasskarlii
+    - Plantago gunnii
+    - Plantago guilleminiana
+    - Plantago griffithii
+    - Plantago grandiflora
+    - Plantago glacialis
+    - Plantago glabrata
+    - Plantago gentianoides
+    - Plantago gaudichaudii
+    - Plantago galapagensis
+    - Plantago floccosa
+    - Plantago fischeri
+    - Plantago firma
+    - Plantago fernandezia
+    - Plantago famarae
+    - Plantago exilis
+    - Plantago exigua
+    - Plantago euryphylla
+    - Plantago euphratica
+    - Plantago euana
+    - Plantago drummondii
+    - Plantago dielsiana
+    - Plantago depauperata
+    - Plantago densa
+    - Plantago cyrenaica
+    - Plantago cunninghamii
+    - Plantago cumingiana
+    - Plantago crypsoides
+    - Plantago cretica
+    - Plantago corvensis
+    - Plantago correae
+    - Plantago cordata
+    - Plantago commersoniana
+    - Plantago cladarophylla
+    - Plantago chihuahuensis
+    - Plantago charalampidis
+    - Plantago centralis
+    - Plantago catharinea
+    - Plantago campestris
+    - Plantago cafra
+    - Plantago buchtienii
+    - Plantago brownii
+    - Plantago bradei
+    - Plantago bismarckii
+    - Plantago berroi
+    - Plantago benisnassenii
+    - Plantago bellidioides
+    - Plantago barbata
+    - Plantago baltistanica
+    - Plantago aundensis
+    - Plantago aucklandica
+    - Plantago asperrima
+    - Plantago argyrostachys
+    - Plantago argyrea
+    - Plantago argentina
+    - Plantago antarctica
+    - Plantago annua
+    - Plantago anatolica
+    - Plantago altissima
+    - Plantago alpestris
+    - Plantago alismatifolia
+    - Plantago algarbiensis
+    - Plantago albicans
+    - Plantago akkensis
+    - Plantago africana
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Plantago major
+      count: 38
+      observed_count: 38
+    - position: 122
+      species: Plantago pilgeriana
+      count: 0
+      observed_count: 0
+    - position: 244
+      species: Plantago africana
+      count: 0
+      observed_count: 0
+  - group: toi
+    row: 0
+    subject: Nicotiana tabacum
+    chart: related/dbcov-plot-related-toi-f6ef1de930
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_MP23-0432_matK_2026-11-27_01_07_08.html
+    sha256: fd12db9e1208a7cb8af11395aea4e70ab0f937e73f3566f90e11fae0115b41de
+    membership:
+    - Nicotiana benthamiana
+    - Nicotiana tabacum
+    - Nicotiana glauca
+    - Nicotiana paniculata
+    - Nicotiana attenuata
+    - Nicotiana sylvestris
+    - Nicotiana tomentosiformis
+    - Nicotiana suaveolens
+    - Nicotiana otophora
+    - Nicotiana noctiflora
+    - Nicotiana knightiana
+    - Nicotiana undulata
+    - Nicotiana stocktonii
+    - Nicotiana rustica
+    - Nicotiana repanda
+    - Nicotiana petunioides
+    - Nicotiana amplexicaulis
+    - Nicotiana solanifolia
+    - Nicotiana plumbaginifolia
+    - Nicotiana miersii
+    - Nicotiana megalosiphon
+    - Nicotiana longiflora
+    - Nicotiana langsdorffii
+    - Nicotiana exigua
+    - Nicotiana alata
+    - Nicotiana wigandioides
+    - Nicotiana velutina
+    - Nicotiana umbratica
+    - Nicotiana tomentosa
+    - Nicotiana thyrsiflora
+    - Nicotiana simulans
+    - Nicotiana sanderae
+    - Nicotiana rupicola
+    - Nicotiana rotundifolia
+    - Nicotiana rosulata
+    - Nicotiana raimondii
+    - Nicotiana quadrivalvis
+    - Nicotiana paulineana
+    - Nicotiana pauciflora
+    - Nicotiana occidentalis
+    - Nicotiana obtusifolia
+    - Nicotiana nudicaulis
+    - Nicotiana maritima
+    - Nicotiana linearis
+    - Nicotiana kawakamii
+    - Nicotiana gossei
+    - Nicotiana goodspeedii
+    - Nicotiana glutinosa
+    - Nicotiana fragrans
+    - Nicotiana forgetiana
+    - Nicotiana excelsior
+    - Nicotiana corymbosa
+    - Nicotiana cordifolia
+    - Nicotiana clevelandii
+    - Nicotiana cavicola
+    - Nicotiana burbidgeae
+    - Nicotiana bonariensis
+    - Nicotiana benavidesii
+    - Nicotiana arentsii
+    - Nicotiana africana
+    - Nicotiana acuminata
+    - Nicotiana acaulis
+    - Nicotiana yandinga
+    - Nicotiana wuttkei
+    - Nicotiana walpa
+    - Nicotiana truncata
+    - Nicotiana stenocarpa
+    - Nicotiana spegazzinii
+    - Nicotiana spec.
+    - Nicotiana setchellii
+    - Nicotiana sessilifolia
+    - Nicotiana scopulorum
+    - Nicotiana salina
+    - Nicotiana rupestris
+    - Nicotiana praecipitis
+    - Nicotiana pila
+    - Nicotiana petum
+    - Nicotiana palssoniae
+    - Nicotiana paa
+    - Nicotiana olens
+    - Nicotiana notha
+    - Nicotiana mutabilis
+    - Nicotiana murchisonica
+    - Nicotiana monoschizocarpa
+    - Nicotiana litoranea
+    - Nicotiana latzii
+    - Nicotiana latifolia
+    - "Nicotiana langsdorffii \xD7 sanderae"
+    - Nicotiana karijini
+    - Nicotiana karara
+    - Nicotiana insecticida
+    - Nicotiana ingulba
+    - Nicotiana hoskingii
+    - Nicotiana heterantha
+    - Nicotiana hesperis
+    - Nicotiana gibbosa
+    - Nicotiana gascoynica
+    - Nicotiana gandarela
+    - Nicotiana frigida
+    - Nicotiana forsteri
+    - Nicotiana flindersiensis
+    - Nicotiana faucicola
+    - Nicotiana fatuhivensis
+    - Nicotiana erytheia
+    - Nicotiana edwardsonii
+    - Nicotiana cutleri
+    - Nicotiana crux-australis
+    - Nicotiana clarksonii
+    - Nicotiana candelabra
+    - Nicotiana bungonia
+    - Nicotiana bilybara
+    - Nicotiana azambujae
+    - Nicotiana ameghinoi
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Nicotiana benthamiana
+      count: 34
+      observed_count: 34
+    - position: 56
+      species: Nicotiana bonariensis
+      count: 1
+      observed_count: 1
+    - position: 112
+      species: Nicotiana ameghinoi
+      count: 0
+      observed_count: 0
 components:
 - id: input_sequence_modal
   assertions:
@@ -113,14 +675,14 @@ components:
     - - taxon: Planta
         cells:
         - '290'
-        - 22%
+        - 27%
         - ''
         - NCBI BLAST
         match: NA
     - - taxon: Nicotiana tabacum
         cells:
         - '27'
-        - 42%
+        - 55%
         - ''
         - NCBI BLAST
   - id: explanations
@@ -313,6 +875,58 @@ components:
     - Chlorospatha atropurpurea
     - Syngonium podophyllum
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Planta
+      state: ''
+    - role: toi
+      taxon: Nicotiana tabacum
+      state: ''
+    - role: candidate
+      taxon: Xanthosoma sagittifolium
+      state: NA
+    - role: candidate
+      taxon: Xanthosoma mafaffa
+      state: NA
+    - role: candidate
+      taxon: Caladium praetermissum
+      state: NA
+    - role: candidate
+      taxon: Xanthosoma brasiliense
+      state: NA
+    - role: candidate
+      taxon: Colocasia esculenta
+      state: NA
+    - role: candidate
+      taxon: Xanthosoma robustum
+      state: NA
+    - role: candidate
+      taxon: Alocasia cucullata
+      state: NA
+    - role: candidate
+      taxon: Xanthosoma mexicanum
+      state: NA
+    - role: candidate
+      taxon: Chlorospatha sp. Chase 11912
+      state: NA
+    - role: candidate
+      taxon: Xanthosoma helleborifolium
+      state: NA
+    - role: candidate
+      taxon: Zomicarpa steigeriana
+      state: NA
+    - role: candidate
+      taxon: Xanthosoma wendlandii
+      state: NA
+    - role: candidate
+      taxon: Chlorospatha atropurpurea
+      state: NA
+    - role: candidate
+      taxon: Syngonium podophyllum
+      state: NA
   pmi:
   - assertions:
     - id: title
@@ -366,7 +980,7 @@ components:
           present: true
           heading: Database coverage of species in genus Plantago
           coverage_percent:
-          - 22%
+          - 27%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -411,7 +1025,6 @@ components:
         - Plantago urvillei
         - Plantago rupicola
         - Plantago rapensis
-        - Plantago psyllium
         - Plantago patagonica
         - Plantago pachyphylla
         - Plantago myosuros
@@ -449,16 +1062,13 @@ components:
         - Plantago alpina
         - Plantago afra
         - Plantago zoellneriana
-        - Plantago yakushimensis
         - Plantago wrightiana
         - Plantago weldenii
         - Plantago weddelliana
-        - Plantago viridis
         - Plantago venturii
         - Plantago ventanensis
         - Plantago veadeirensis
         - Plantago varia
-        - Plantago valbusae
         - Plantago uniglumis
         - Plantago unibracteata
         - Plantago uliginosa
@@ -474,34 +1084,25 @@ components:
         - Plantago triandra
         - Plantago tomentosa
         - Plantago tolucensis
-        - Plantago timbali
         - Plantago tenuipala
-        - Plantago tehuydllcha
         - Plantago tehuelcha
-        - Plantago tehuelca
         - Plantago tatarica
         - Plantago tasmanica
         - Plantago tandilensis
         - Plantago tanalensis
         - Plantago subspathulata
         - Plantago subnuda
-        - Plantago strutia
-        - Plantago strigosa
-        - Plantago strictissima
         - Plantago stocksii
         - Plantago stenophylla
-        - Plantago squamosa
+        - Plantago spec.
         - Plantago sparsiflora
-        - Plantago sibirica
         - Plantago sharifii
         - Plantago serraria
-        - Plantago septanervis
+        - Plantago serpentina
         - Plantago sempervivoides
         - Plantago sempervirens
         - Plantago schwarzenbergiana
-        - Plantago schrenkii
         - Plantago salsa
-        - Plantago salicifolia
         - Plantago robusta
         - Plantago rhodosperma
         - Plantago rhizoxylon
@@ -512,7 +1113,6 @@ components:
         - Plantago pyrophila
         - Plantago pusilla
         - Plantago pulvinata
-        - Plantago pulla
         - Plantago psammophila
         - Plantago princeps
         - Plantago pretoana
@@ -530,64 +1130,43 @@ components:
         - Plantago palmata
         - Plantago pachyneura
         - Plantago orzuiensis
-        - Plantago orispa
         - Plantago oreades
         - Plantago orbignyana
-        - Plantago olizanka
         - Plantago oelandica
         - Plantago obconica
-        - Plantago nuda
+        - Plantago nupera
         - Plantago novae-zelandiae
         - Plantago notata
         - Plantago nivalis
         - Plantago nebularis
         - Plantago napiformis
-        - Plantago myosurus
         - Plantago multiscapa
-        - Plantago moravica
         - Plantago moorei
         - Plantago montisdicksonii
         - Plantago monosperma
-        - Plantago mollis
         - Plantago mohnikei
         - Plantago mixta
-        - Plantago micrantha
         - Plantago mauritanica
-        - Plantago maritime
         - Plantago maris-mortui
         - Plantago malato-belizii
         - Plantago major subsp. major x media
         - Plantago maireana
-        - Plantago macrophylla
         - Plantago macrocarpa
         - Plantago lundborgii
-        - Plantago lunarensis
-        - Plantago ludoviciana
-        - Plantago longistyla
         - Plantago longissima
         - Plantago loeflingii
-        - Plantago littoralis
         - Plantago litorea
         - Plantago linearis
-        - Plantago linearifolia
-        - Plantago leptostachys
         - Plantago laxiflora
-        - Plantago lanuginosa
         - Plantago lanceolata x media
         - Plantago lamprophylla
         - Plantago lachnantha
-        - Plantago kuntzei
         - Plantago krascheninnikovii
-        - Plantago krajinai
-        - Plantago kamtschatica
         - Plantago jurtzevii
-        - Plantago juncoides
         - Plantago jujuyensis
         - Plantago johnstonii
         - Plantago japonica
-        - Plantago intermedia
         - Plantago incisa
-        - Plantago incana
         - Plantago humboldtiana
         - Plantago hookeriana
         - Plantago hispidula
@@ -602,17 +1181,14 @@ components:
         - Plantago guilleminiana
         - Plantago griffithii
         - Plantago grandiflora
-        - Plantago glomerata
         - Plantago glacialis
         - Plantago glabrata
         - Plantago gentianoides
         - Plantago gaudichaudii
-        - Plantago garganica
         - Plantago galapagensis
         - Plantago floccosa
         - Plantago fischeri
         - Plantago firma
-        - Plantago filifolia
         - Plantago fernandezia
         - Plantago famarae
         - Plantago exilis
@@ -621,9 +1197,7 @@ components:
         - Plantago euphratica
         - Plantago euana
         - Plantago drummondii
-        - Plantago diffusa
         - Plantago dielsiana
-        - Plantago desertorum
         - Plantago depauperata
         - Plantago densa
         - Plantago cyrenaica
@@ -634,54 +1208,39 @@ components:
         - Plantago corvensis
         - Plantago correae
         - Plantago cordata
-        - Plantago compressa
         - Plantago commersoniana
-        - Plantago collipubens
         - Plantago cladarophylla
-        - Plantago ceretana
+        - Plantago chihuahuensis
+        - Plantago charalampidis
         - Plantago centralis
         - Plantago catharinea
-        - Plantago capitellata
-        - Plantago capitata
-        - Plantago capillifolia
-        - Plantago cantagullensis
-        - Plantago canaliculata
         - Plantago campestris
         - Plantago cafra
-        - Plantago cadevallii
         - Plantago buchtienii
         - Plantago brownii
-        - Plantago brongniartii
         - Plantago bradei
         - Plantago bismarckii
-        - Plantago bigelowii
         - Plantago berroi
         - Plantago benisnassenii
         - Plantago bellidioides
-        - Plantago bellardi
         - Plantago barbata
         - Plantago baltistanica
         - Plantago aundensis
         - Plantago aucklandica
         - Plantago asperrima
-        - Plantago arvensis
         - Plantago argyrostachys
         - Plantago argyrea
         - Plantago argentina
         - Plantago antarctica
         - Plantago annua
         - Plantago anatolica
-        - Plantago amblodes
         - Plantago altissima
-        - Plantago alpina x Plantago holosteum
         - Plantago alpestris
-        - Plantago alopecuroides
         - Plantago alismatifolia
         - Plantago algarbiensis
         - Plantago albicans
         - Plantago akkensis
         - Plantago africana
-        - Lagopus arvensis
         country/dbcov-plot-relatedCountry-pmi-4d667de7b3:
         - Plantago major
         - Plantago lanceolata
@@ -702,8 +1261,8 @@ components:
       value:
         related/dbcov-plot-related-pmi-4d667de7b3:
           Plantago major: 38
-          Plantago oreades: 0
-          Lagopus arvensis: 0
+          Plantago pilgeriana: 0
+          Plantago africana: 0
         country/dbcov-plot-relatedCountry-pmi-4d667de7b3:
           Plantago major: 38
           Plantago stenophylla: 0
@@ -760,7 +1319,7 @@ components:
           present: true
           heading: Database coverage of species in genus Nicotiana
           coverage_percent:
-          - 42%
+          - 55%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -838,90 +1397,57 @@ components:
         - Nicotiana africana
         - Nicotiana acuminata
         - Nicotiana acaulis
-        - Waddingtonia coquimbana
-        - Tabacus viscidue
         - Nicotiana yandinga
         - Nicotiana wuttkei
         - Nicotiana walpa
-        - Nicotiana vincaeflora
-        - Nicotiana uspallabensis
-        - Nicotiana ulophylla
-        - Nicotiana tuberculata
         - Nicotiana truncata
         - Nicotiana stenocarpa
         - Nicotiana spegazzinii
+        - Nicotiana spec.
         - Nicotiana setchellii
         - Nicotiana sessilifolia
-        - Nicotiana sellowii
         - Nicotiana scopulorum
-        - Nicotiana sanguinea
-        - Nicotiana sanderi
         - Nicotiana salina
-        - Nicotiana rusbyi
         - Nicotiana rupestris
-        - Nicotiana rubra
-        - Nicotiana repens
-        - Nicotiana propinqua
-        - Nicotiana plumbaginiflora
+        - Nicotiana praecipitis
         - Nicotiana pila
-        - Nicotiana picilla
-        - Nicotiana parvula
+        - Nicotiana petum
+        - Nicotiana palssoniae
         - Nicotiana paa
-        - Nicotiana obtusiata
+        - Nicotiana olens
         - Nicotiana notha
-        - Nicotiana nepalensis
         - Nicotiana mutabilis
         - Nicotiana murchisonica
         - Nicotiana monoschizocarpa
-        - Nicotiana modesta
-        - Nicotiana mierata
-        - Nicotiana mendozensis
-        - Nicotiana maxima
-        - Nicotiana marylandica
-        - Nicotiana longicauda
-        - Nicotiana longibrateata
+        - Nicotiana litoranea
+        - Nicotiana latzii
+        - Nicotiana latifolia
         - "Nicotiana langsdorffii \xD7 sanderae"
         - Nicotiana karijini
-        - Nicotiana irregularis
-        - Nicotiana ipomopsiflora
+        - Nicotiana karara
         - Nicotiana insecticida
         - Nicotiana ingulba
-        - Nicotiana hybr
         - Nicotiana hoskingii
         - Nicotiana heterantha
         - Nicotiana hesperis
-        - Nicotiana graciliflora
+        - Nicotiana gibbosa
         - Nicotiana gascoynica
         - Nicotiana gandarela
-        - Nicotiana fruticosa
         - Nicotiana frigida
-        - Nicotiana friesii
         - Nicotiana forsteri
         - Nicotiana flindersiensis
         - Nicotiana faucicola
         - Nicotiana fatuhivensis
+        - Nicotiana erytheia
         - Nicotiana edwardsonii
-        - Nicotiana eastii
-        - Nicotiana diversifolia
         - Nicotiana cutleri
-        - Nicotiana crispa
-        - Nicotiana commutata
-        - Nicotiana chinensis
-        - Nicotiana capensis
+        - Nicotiana crux-australis
+        - Nicotiana clarksonii
         - Nicotiana candelabra
-        - Nicotiana calyciflora
-        - Nicotiana californica
-        - Nicotiana caesia
-        - Nicotiana buccinans
+        - Nicotiana bungonia
         - Nicotiana bilybara
-        - Nicotiana berteroana
         - Nicotiana azambujae
-        - Nicotiana auriculata
-        - Nicotiana anisoloba
         - Nicotiana ameghinoi
-        - Nicotiana alata x forgetiana
-        - Nicotiana acutifolia
-        - Amphipleis fetida
         country/dbcov-plot-relatedCountry-toi-f6ef1de930:
         - Nicotiana tabacum
         - Nicotiana attenuata
@@ -932,179 +1458,14 @@ components:
       value:
         related/dbcov-plot-related-toi-f6ef1de930:
           Nicotiana benthamiana: 34
-          Nicotiana stenocarpa: 0
-          Amphipleis fetida: 0
+          Nicotiana bonariensis: 1
+          Nicotiana ameghinoi: 0
         country/dbcov-plot-relatedCountry-toi-f6ef1de930:
           Nicotiana tabacum: 27
           Nicotiana attenuata: 8
           Nicotiana plumbaginifolia: 2
   candidate: []
-  assertions:
-  - id: targets
-    type: exact
-    value:
-    - role: pmi
-      taxon: Planta
-      state: ''
-    - role: toi
-      taxon: Nicotiana tabacum
-      state: ''
-    - role: candidate
-      taxon: Xanthosoma sagittifolium
-      state: NA
-    - role: candidate
-      taxon: Xanthosoma mafaffa
-      state: NA
-    - role: candidate
-      taxon: Caladium praetermissum
-      state: NA
-    - role: candidate
-      taxon: Xanthosoma brasiliense
-      state: NA
-    - role: candidate
-      taxon: Colocasia esculenta
-      state: NA
-    - role: candidate
-      taxon: Xanthosoma robustum
-      state: NA
-    - role: candidate
-      taxon: Alocasia cucullata
-      state: NA
-    - role: candidate
-      taxon: Xanthosoma mexicanum
-      state: NA
-    - role: candidate
-      taxon: Chlorospatha sp. Chase 11912
-      state: NA
-    - role: candidate
-      taxon: Xanthosoma helleborifolium
-      state: NA
-    - role: candidate
-      taxon: Zomicarpa steigeriana
-      state: NA
-    - role: candidate
-      taxon: Xanthosoma wendlandii
-      state: NA
-    - role: candidate
-      taxon: Chlorospatha atropurpurea
-      state: NA
-    - role: candidate
-      taxon: Syngonium podophyllum
-      state: NA
 - id: publication_modal
-  candidates:
-  - name: Xanthosoma sagittifolium
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Xanthosoma mafaffa
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Caladium praetermissum
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Xanthosoma brasiliense
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Colocasia esculenta
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Xanthosoma robustum
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Alocasia cucullata
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Xanthosoma mexicanum
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Chlorospatha sp. Chase 11912
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Xanthosoma helleborifolium
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Zomicarpa steigeriana
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Xanthosoma wendlandii
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Chlorospatha atropurpurea
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
-  - name: Syngonium podophyllum
-    assertions:
-    - id: details
-      type: exact
-      value:
-        sources: []
-        flag4: []
-        explanations: []
   assertions:
   - id: subjects
     type: exact
@@ -1123,6 +1484,245 @@ components:
     - Publications supporting taxonomic association - Xanthosoma wendlandii
     - Publications supporting taxonomic association - Chlorospatha atropurpurea
     - Publications supporting taxonomic association - Syngonium podophyllum
+  candidates:
+  - name: Xanthosoma sagittifolium
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Xanthosoma mafaffa
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Caladium praetermissum
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Xanthosoma brasiliense
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Colocasia esculenta
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Xanthosoma robustum
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Alocasia cucullata
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Xanthosoma mexicanum
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Chlorospatha sp. Chase 11912
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Xanthosoma helleborifolium
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Zomicarpa steigeriana
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Xanthosoma wendlandii
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Chlorospatha atropurpurea
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Syngonium podophyllum
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
 - id: blast_modal
   assertions:
   - id: title
@@ -5800,8 +6400,8 @@ components:
       rank: 23
     - accession: NC_068801
       alignment: 'HSP 1/1 Alignment length: 738 Identity: 98.2% E-value: 0 Bitscore: 1360.32 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2546 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2626 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2706 TATTAAAAAA AAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
-        CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| || ||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 2786 GGAAAGAAAA ATGTGAGAAT TGGTTTATGT GGATCCTAGA GGGTTGAGAC CAAAAGTGAA AATGACATTG GCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 2866 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2946 ATGCATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 3026 TTTCATGGAA ATGTGTTCGC
-        TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 3106 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAATAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 3186 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 3266 CATCTTGTAT CCAGCATT'
+        CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| || ||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 2786 GGAAAGAAAA ATGTGAGAAT TGGTTTATGT GGATCCTAGA GGGTTGAGAC CAAAAGTGAA AATGACATTG GCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 2866 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2946 ATGCATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 3026 TTTCATGGAA
+        ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 3106 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAATAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 3186 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 3266 CATCTTGTAT CCAGCATT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5844,8 +6444,8 @@ components:
       rank: 38
     - accession: KX783790
       alignment: 'HSP 1/1 Alignment length: 714 Identity: 98.2% E-value: 0 Bitscore: 1312.75 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 714 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 794 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATAGAAA TAATTGGAAC TCTAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| ||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 874 TATTAAAAAA AAATGCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
-        CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 954 GGAAAGAAAA ATGTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 1034 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1114 ATGCATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1194 TTTCATGGAA ATGTGTTCGC
-        TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 1274 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAATAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| Sbjct 1354 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAG'
+        CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 954 GGAAAGAAAA ATGTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 1034 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1114 ATGCATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1194 TTTCATGGAA
+        ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 1274 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAATAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| Sbjct 1354 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAG'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5866,8 +6466,8 @@ components:
       rank: 39
     - accession: KU523413
       alignment: 'HSP 1/1 Alignment length: 682 Identity: 97.5% E-value: 0 Bitscore: 1217.6 Query 57 TTACTAATAG GATTCCCCGA TACGTTACAA AATTTCGCTT TTGACAATGA TCCAACCATA GAAATAATTG GAACTATAGT |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| ||||| |||| | |||||||| |||||||||| Sbjct 689 TTACTAATAG GATTCCCCGA TACGTTACAA AATTTCGCTT TTGACAATGC TCCAATCATA GGAATAATTG GAACTATAGT Query 137 TTCGAATTTT TTAGTAACAG TATCTATTAA AAAAGAATTC TCTAGCATTT GACTCTTTAC CGCTGAAGGA TTTATTGGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 769 TTCGAATTTT TTAGTAACAG TATCTACTAA AAAAGAATTC TCTAGCATTT GACTCTTTAC CGCTGAAGGA TTTATTGGTA Query 217 CACTTGAAAG ATAACCCAGA AAATGGAAAG AAAAATTTGA GAATTGGTTT ATGTGGATCC TACAGGGTTG AGACCAAAAG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 849 CACTTGAAAG ATAACCCAGA AAATAGAAAG AAAAATTTGA GAATTGGTTT ATGTGGATCC TACAGGGTTG AGACCAAAAG Query 297 TGAAAATGAC ATTGCCAAAA ATTGACAAAG TAAGATTTCC ATTTCTTCAT
-        CAGAAGACGA GTCCCTTTTG AAACCAGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| || ||||||| Sbjct 929 TGAAAATGAC ATTGCCAAAA ATTGACAAAG TAAGATTTCC ATTTCTTCAT CAGAAGATGA GTCCCTTTTG AAGCCAGAAT Query 377 TGATTTTCCT TGATATCTAA CATAATGCAT GAAAGGATCC TTGAGCAACC ATAGGGTTTT CTGAAAATCA TTACAACAAA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| ||||| |||| |||||||||| |||||||||| Sbjct 1009 TGATTTTCCT TGATATCTAA CATAATGCAT GAAAGGATCC TTGAACAACC ATAGGATTTT CTGAAAATCA TTACAACAAA Query 457 GTACTACGAG ATGTTGTTCT ATTTTTTCAT GGAAATGTGT TCGCTCAAGA AAGGTTCCAG AAGATGTTGA TCGTAAATAA |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1089 GTACTACGAG ATGTTGTTCT ATTTTTTCAT AGAAATGTGC TCGCTCAAGA AAGGTTCCAG AAGATGTTGA TCGTAAATAA Query 537 GAGGATTGTT TACGGAGAAA AACAAATATG GATTCGCATT CAACCACATA AGAATTATAT AGGAACAAAA AGAGTCTTGG |||||||||| |||||||||| ||| |||||| ||||| |||| |||| ||||| |||||||||| |||||||||| | |||||||| Sbjct 1169 GAGGATTGTT TACGGAGAAA
-        AACGAATATG GATTCACATT CAACTACATA AGAATTATAT AGGAACAAAA ATAGTCTTGG Query 617 ATTCTCTTTT GAAAAACCAT AATAGTTAGA TTTCTTTGGA GTAATAAGAT TATTCCAATT ATGATATTCG TGAAAAAAGA |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| Sbjct 1249 ATTCTCTTTT GAAAAACCAT AATAGTTAGA TTTCTTTGGA GTAATGAGAT TATTCCAATT ATGATATTCA TGAAAAAAGA Query 697 ATCGTAATAA ATGTAAAGAG GGAACATCTT GTATCCAGCA TT |||||||||| |||||||||| |||||||||| |||||||||| || Sbjct 1329 ATCGTAATAA ATGTAAAGAG GGAACATCTT GTATCCAGCA TT'
+        CAGAAGACGA GTCCCTTTTG AAACCAGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| || ||||||| Sbjct 929 TGAAAATGAC ATTGCCAAAA ATTGACAAAG TAAGATTTCC ATTTCTTCAT CAGAAGATGA GTCCCTTTTG AAGCCAGAAT Query 377 TGATTTTCCT TGATATCTAA CATAATGCAT GAAAGGATCC TTGAGCAACC ATAGGGTTTT CTGAAAATCA TTACAACAAA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| ||||| |||| |||||||||| |||||||||| Sbjct 1009 TGATTTTCCT TGATATCTAA CATAATGCAT GAAAGGATCC TTGAACAACC ATAGGATTTT CTGAAAATCA TTACAACAAA Query 457 GTACTACGAG ATGTTGTTCT ATTTTTTCAT GGAAATGTGT TCGCTCAAGA AAGGTTCCAG AAGATGTTGA TCGTAAATAA |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1089 GTACTACGAG ATGTTGTTCT ATTTTTTCAT AGAAATGTGC TCGCTCAAGA AAGGTTCCAG AAGATGTTGA TCGTAAATAA Query 537 GAGGATTGTT TACGGAGAAA AACAAATATG GATTCGCATT CAACCACATA AGAATTATAT AGGAACAAAA AGAGTCTTGG |||||||||| |||||||||| ||| |||||| ||||| |||| |||| ||||| |||||||||| |||||||||| | |||||||| Sbjct 1169 GAGGATTGTT
+        TACGGAGAAA AACGAATATG GATTCACATT CAACTACATA AGAATTATAT AGGAACAAAA ATAGTCTTGG Query 617 ATTCTCTTTT GAAAAACCAT AATAGTTAGA TTTCTTTGGA GTAATAAGAT TATTCCAATT ATGATATTCG TGAAAAAAGA |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| Sbjct 1249 ATTCTCTTTT GAAAAACCAT AATAGTTAGA TTTCTTTGGA GTAATGAGAT TATTCCAATT ATGATATTCA TGAAAAAAGA Query 697 ATCGTAATAA ATGTAAAGAG GGAACATCTT GTATCCAGCA TT |||||||||| |||||||||| |||||||||| |||||||||| || Sbjct 1329 ATCGTAATAA ATGTAAAGAG GGAACATCTT GTATCCAGCA TT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5932,8 +6532,8 @@ components:
       rank: 82
     - accession: KU523427
       alignment: 'HSP 1/1 Alignment length: 703 Identity: 97.2% E-value: 0 Bitscore: 1239.41 Query 36 GACAAATCGG CCCAAACTGG TTTACTAATA GGATTCCCCG ATACGTTACA AAATTTCGCT TTTGACAATG ATCCAACCAT |||||||| | |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| ||| Sbjct 738 GACAAATCTG CCCAAACTGG CTTACTAATA GGATTCCCCG ATACGTTACA AAATTTCGCT TTTGACAATG CTCCAATCAT Query 116 AGAAATAATT GGAACTATAG TTTCGAATTT TTTAGTAACA GTATCTATTA AAAAAGAATT CTCTAGCATT TGACTCTTTA || ||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 818 AGGAATAATT GGAACTATAG TTTCGAATTT TTTAGTAACA GTATCTACTA AAAAAGAATT CTCTAGCATT TGACTCTTTA Query 196 CCGCTGAAGG ATTTATTGGT ACACTTGAAA GATAACCCAG AAAATGGAAA GAAAAATTTG AGAATTGGTT TATGTGGATC |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| ||||| |||| Sbjct 898 CCGCTGAAGG ATTTATTGGT ACACTTGAAA GATAACCCAG AAAATAGAAA GAAAAATTTG AGAATTGGTT TATGTAGATC Query 276 CTACAGGGTT GAGACCAAAA GTGAAAATGA CATTGCCAAA AATTGACAAA
-        GTAAGATTTC CATTTCTTCA TCAGAAGACG |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 978 CTACAGGGTT GAGACCAAAA GTRAAAATGA CATTGCCAAA AATTGACAAA GTAAGATTTC CATTTCTTCA TCAGAAGATG Query 356 AGTCCCTTTT GAAACCAGAA TTGATTTTCC TTGATATCTA ACATAATGCA TGAAAGGATC CTTGAGCAAC CATAGGGTTT |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 1058 AGTCCCTTTT GAAGCCAGAA TTGATTTTCC TTGATATCTA ACATAATGCA TGAAAGGATC CTTGAACAAC CATAGGGTTT Query 436 TCTGAAAATC ATTACAACAA AGTACTACGA GATGTTGTTC TATTTTTTCA TGGAAATGTG TTCGCTCAAG AAAGGTTCCA |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| ||||||||| |||||||||| Sbjct 1138 TCTGAAAATC ATTACAACAA AGTACTACGA GATGTTGTTC CATTTTTTCA TGGAAATGTG CTCGCTCAAG AAAGGTTCCA Query 516 GAAGATGTTG ATCGTAAATA AGAGGATTGT TTACGGAGAA AAACAAATAT GGATTCGCAT TCAACCACAT AAGAATTATA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| ||||| |||| |||||||||| Sbjct 1218 GAAGATGTTG ATCGTAAATA
-        AGAGGATTGT TTACGGAGAA AAACTAATAT GGATTCGCAT TCAACTACAT AAGAATTATA Query 596 TAGGAACAAA AAGAGTCTTG GATTCTCTTT TGAAAAACCA TAATAGTTAG ATTTCTTTGG AGTAATAAGA TTATTCCAAT |||||||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 1298 TAGGAACAAA AATAGTCTTT GATTCTCTTT TGAAAAACCA TAATAGTTAG ATTTCTTTGG AGTAATGAGA TTATTCCAAT Query 676 TATGATATTC GTGAAAAAAG AATCGTAATA AATGTAAAGA GGGAACATCT TGTATCCAGC ATT |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| Sbjct 1378 TATGATATTC ATGAAAAAAG AATCGTAATA AATGTAAAGA GGGAACATCT TGTATCCAGC ATT'
+        GTAAGATTTC CATTTCTTCA TCAGAAGACG |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 978 CTACAGGGTT GAGACCAAAA GTRAAAATGA CATTGCCAAA AATTGACAAA GTAAGATTTC CATTTCTTCA TCAGAAGATG Query 356 AGTCCCTTTT GAAACCAGAA TTGATTTTCC TTGATATCTA ACATAATGCA TGAAAGGATC CTTGAGCAAC CATAGGGTTT |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 1058 AGTCCCTTTT GAAGCCAGAA TTGATTTTCC TTGATATCTA ACATAATGCA TGAAAGGATC CTTGAACAAC CATAGGGTTT Query 436 TCTGAAAATC ATTACAACAA AGTACTACGA GATGTTGTTC TATTTTTTCA TGGAAATGTG TTCGCTCAAG AAAGGTTCCA |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| ||||||||| |||||||||| Sbjct 1138 TCTGAAAATC ATTACAACAA AGTACTACGA GATGTTGTTC CATTTTTTCA TGGAAATGTG CTCGCTCAAG AAAGGTTCCA Query 516 GAAGATGTTG ATCGTAAATA AGAGGATTGT TTACGGAGAA AAACAAATAT GGATTCGCAT TCAACCACAT AAGAATTATA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| ||||| |||| |||||||||| Sbjct 1218 GAAGATGTTG
+        ATCGTAAATA AGAGGATTGT TTACGGAGAA AAACTAATAT GGATTCGCAT TCAACTACAT AAGAATTATA Query 596 TAGGAACAAA AAGAGTCTTG GATTCTCTTT TGAAAAACCA TAATAGTTAG ATTTCTTTGG AGTAATAAGA TTATTCCAAT |||||||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 1298 TAGGAACAAA AATAGTCTTT GATTCTCTTT TGAAAAACCA TAATAGTTAG ATTTCTTTGG AGTAATGAGA TTATTCCAAT Query 676 TATGATATTC GTGAAAAAAG AATCGTAATA AATGTAAAGA GGGAACATCT TGTATCCAGC ATT |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| Sbjct 1378 TATGATATTC ATGAAAAAAG AATCGTAATA AATGTAAAGA GGGAACATCT TGTATCCAGC ATT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5953,9 +6553,9 @@ components:
         - Amorphophallus cicatricifer
       rank: 109
     - accession: MH551903
-      alignment: 'HSP 1/1 Alignment length: 727 Identity: 97% E-value: 0 Bitscore: 1267.16 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 727 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGCTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | ||||| || |||||||||| |||||||||| ||||||||| ||||||||| Sbjct 807 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATAGGAA TAATTGGAAC TATAGTTTCG AATTTTTTAT CAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 887 TATTAAAAAA GAATTCTCTA GCATTTTACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAG CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA
-        AATGACATTG CCAAAAATTG ||||||||| ||| |||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 967 AGAAAGAAAA ATTGGAGAAT TGGTTTATGT GGATCCTACT GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| || |||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 1047 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGGTGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 1127 ATGCATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAAATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1207 TTTCATAGAA ATGTGTTCGC TCAAGAAAGG
-        TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1287 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1367 GTTAGATTTC TTTGGAGTAA TGAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTG ||||||| Sbjct 1447 CATCTTG'
+      alignment: 'HSP 1/1 Alignment length: 727 Identity: 97% E-value: 0 Bitscore: 1267.16 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 727 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGCTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | ||||| || |||||||||| |||||||||| ||||||||| ||||||||| Sbjct 807 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATAGGAA TAATTGGAAC TATAGTTTCG AATTTTTTAT CAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 887 TATTAAAAAA GAATTCTCTA GCATTTTACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAG CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
+        CAAAAGTGAA AATGACATTG CCAAAAATTG ||||||||| ||| |||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 967 AGAAAGAAAA ATTGGAGAAT TGGTTTATGT GGATCCTACT GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| || |||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 1047 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGGTGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 1127 ATGCATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAAATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1207 TTTCATAGAA ATGTGTTCGC
+        TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1287 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1367 GTTAGATTTC TTTGGAGTAA TGAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTG ||||||| Sbjct 1447 CATCTTG'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -5976,8 +6576,8 @@ components:
       rank: 159
     - accession: EU886588
       alignment: 'HSP 1/1 Alignment length: 738 Identity: 96.6% E-value: 0 Bitscore: 1263.19 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 1990 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGCTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | ||| | || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2070 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATTGGAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| ||||| |||| Sbjct 2150 TATTAAAAAA GAACTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATA- CCCAG-AAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
-        CAAAAGTGAA AATGACATTG CCAAAAATTG ||||||||| ||| |||||| ||| |||||| ||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 2230 AGAAAGAAAA ATTGGAGAAT TGGCTTATGT GGATCCTACT GGGTTGAGAC CAAAAGCGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| ||| |||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 2310 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGATGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT ||| |||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2390 ATGTATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2470 TTTCATAGAA ATGTGTTCGC
-        TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| ||||| |||| |||||||||| Sbjct 2550 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAAAAG TCTTGGATTC TCTTTCGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| | |||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 2630 GTTAGATTTC TTTGGAGTAA TGAGATTATT CCAATTATGA TATTCATGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 2710 CATCTTGTAT CCAGCATT'
+        CAAAAGTGAA AATGACATTG CCAAAAATTG ||||||||| ||| |||||| ||| |||||| ||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 2230 AGAAAGAAAA ATTGGAGAAT TGGCTTATGT GGATCCTACT GGGTTGAGAC CAAAAGCGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| ||| |||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 2310 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGATGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT ||| |||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2390 ATGTATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2470 TTTCATAGAA
+        ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| ||||| |||| |||||||||| Sbjct 2550 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAAAAG TCTTGGATTC TCTTTCGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| | |||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 2630 GTTAGATTTC TTTGGAGTAA TGAGATTATT CCAATTATGA TATTCATGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 2710 CATCTTGTAT CCAGCATT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -6019,9 +6619,9 @@ components:
         - Amorphophallus ochroleucus
       rank: 270
     - accession: MH332517
-      alignment: 'HSP 1/1 Alignment length: 712 Identity: 96.6% E-value: 0 Bitscore: 1221.57 Query 4 TCCGACCAAA CCTATCAATA ATATCAGAAT CTGACAAATC GGCCCAAACT GGTTTACTAA TAGGATTCCC CGATACGTTA |||||||||| | ||||||| |||||||||| | |||||||| |||||||||| || ||||||| |||||||||| ||||||||| Sbjct 712 TCCGACCAAA TCGATCAATA ATATCAGAAT CGGACAAATC GGCCCAAACT GGCTTACTAA TAGGATTCCC TGATACGTTA Query 84 CAAAATTTCG CTTTTGACAA TGATCCAACC ATAGAAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAA CAGTATCTAT |||||||||| |||||||||| || ||||| | |||| ||||| |||||||||| |||||||||| ||||||||| ||||||||| Sbjct 792 CAAAATTTCG CTTTTGACAA TGCTCCAATC ATAGGAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAG CAGTATCTAC Query 164 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATGGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 872 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATAGA Query 244 AAGAAAAATT TGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA AAGTGAAAAT
-        GACATTGCCA AAAATTGACA |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 952 AAGAAAAATT GGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA AAGTGAAAAT GACATTGCCA AAAATTGACA Query 324 AAGTAAGATT TCCATTTCTT CATCAGAAGA CGAGTCCCTT TTGAAACCAG AATTGATTTT CCTTGATATC TAACATAATG |||||||||| |||||||||| |||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 1032 AAGTAAGATT TCCATTTCTT CATCAGAAGA TGAGTCCCTT TTGAAGCCAG AATTGATTTT CCTTGATATC TAACATAATG Query 404 CATGAAAGGA TCCTTGAGCA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1112 CATGAAAGGA TCCTTGAACA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT Query 484 CATGGAAATG TGTTCGCTCA AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACAAAT ||| |||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| Sbjct 1192 CATAGAAATG TGCTCGCTCG AGAAAGGTTC
-        CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACTAAT Query 564 ATGGATTCGC ATTCAACCAC ATAAGAATTA TATAGGAACA AAAAGAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT |||||||| | ||||||| || |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 1272 ATGGATTCAC ATTCAACTAC ATAAGAATTA TATAGGAACA AAAATAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT Query 644 AGATTTCTTT GGAGTAATAA GATTATTCCA ATTATGATAT TCGTGAAAAA AGAATCGTAA TAAATGTAAA GA |||||||||| |||||||| | |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| || Sbjct 1352 AGATTTCTTT GGAGTAATGA GATTATTCCA ATTATGATAT TCATGAAAAA AGAATCGTAA TAAATGTAAA GA'
+      alignment: 'HSP 1/1 Alignment length: 712 Identity: 96.6% E-value: 0 Bitscore: 1221.57 Query 4 TCCGACCAAA CCTATCAATA ATATCAGAAT CTGACAAATC GGCCCAAACT GGTTTACTAA TAGGATTCCC CGATACGTTA |||||||||| | ||||||| |||||||||| | |||||||| |||||||||| || ||||||| |||||||||| ||||||||| Sbjct 712 TCCGACCAAA TCGATCAATA ATATCAGAAT CGGACAAATC GGCCCAAACT GGCTTACTAA TAGGATTCCC TGATACGTTA Query 84 CAAAATTTCG CTTTTGACAA TGATCCAACC ATAGAAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAA CAGTATCTAT |||||||||| |||||||||| || ||||| | |||| ||||| |||||||||| |||||||||| ||||||||| ||||||||| Sbjct 792 CAAAATTTCG CTTTTGACAA TGCTCCAATC ATAGGAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAG CAGTATCTAC Query 164 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATGGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 872 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATAGA Query 244 AAGAAAAATT TGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA
+        AAGTGAAAAT GACATTGCCA AAAATTGACA |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 952 AAGAAAAATT GGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA AAGTGAAAAT GACATTGCCA AAAATTGACA Query 324 AAGTAAGATT TCCATTTCTT CATCAGAAGA CGAGTCCCTT TTGAAACCAG AATTGATTTT CCTTGATATC TAACATAATG |||||||||| |||||||||| |||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 1032 AAGTAAGATT TCCATTTCTT CATCAGAAGA TGAGTCCCTT TTGAAGCCAG AATTGATTTT CCTTGATATC TAACATAATG Query 404 CATGAAAGGA TCCTTGAGCA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1112 CATGAAAGGA TCCTTGAACA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT Query 484 CATGGAAATG TGTTCGCTCA AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACAAAT ||| |||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| Sbjct 1192 CATAGAAATG
+        TGCTCGCTCG AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACTAAT Query 564 ATGGATTCGC ATTCAACCAC ATAAGAATTA TATAGGAACA AAAAGAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT |||||||| | ||||||| || |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 1272 ATGGATTCAC ATTCAACTAC ATAAGAATTA TATAGGAACA AAAATAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT Query 644 AGATTTCTTT GGAGTAATAA GATTATTCCA ATTATGATAT TCGTGAAAAA AGAATCGTAA TAAATGTAAA GA |||||||||| |||||||| | |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| || Sbjct 1352 AGATTTCTTT GGAGTAATGA GATTATTCCA ATTATGATAT TCATGAAAAA AGAATCGTAA TAAATGTAAA GA'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -6041,9 +6641,9 @@ components:
         - Amorphophallus paeoniifolius
       rank: 281
     - accession: MW035336
-      alignment: 'HSP 1/1 Alignment length: 722 Identity: 96.3% E-value: 0 Bitscore: 1215.62 Query 4 TCCGACCAAA CCTATCAATA ATATCAGAAT CTGACAAAT- CGGCCCAAAC TGGTTTACTA ATAGGATTCC CCGATACGTT |||||||||| | ||||||| ||||||| || | || || | | |||||||| ||| |||||| |||||||||| |||||||||| Sbjct 721 TCCGACCAAA TCGATCAATA ATATCAGTAT CGGA-AATTC CCGCCCAAAC TGGCTTACTA ATAGGATTCC CCGATACGTT Query 84 ACAAAATTTC GCTTTTGACA ATGATCCAAC CATAGAAATA ATTGGAACTA TAGTTTCGAA TTTTTTAGTA ACAGTATCTA |||||||||| |||||||||| ||| ||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 801 ACAAAATTTC GCTTTTGACA ATGCTCCAAT CATAGGAATA ATTGGAACTA TAGTTTCGAA TTTTTTAGTA ACAGTATCTA Query 164 TTAAAAAAGA ATTCTCTAGC ATTTGACTCT TTACCGCTGA AGGATTTATT GGTACACTTG AAAGATAACC CAGAAAATGG ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 881 CTAAAAAAGA ATTCTCTAGC ATTTGACTCT TTACCGCTGA AGGATTTATT GGTACACTTG AAAGATAACC CAGAAAATAG Query 244 AAAGAAAAAT TTGAGAATTG GTTTATGTGG ATCCTACAGG GTTGAGACCA AAAGTGAAAA
-        TGACATTGCC AAAAATTGAC |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 961 AAAGAAAAAT TTGAGAATTG GTTTATGTAG ATCCTACAGG GTTGAGACCA AAAGTAAAAA TGACATTGCC AAAAATTGAC Query 324 AAAGTAAGAT TTCCATTTCT TCATCAGAAG ACGAGTCCCT TTTGAAACCA GAATTGATTT TCCTTGATAT CTAACATAAT |||||||||| |||||||||| |||||||||| | |||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 1041 AAAGTAAGAT TTCCATTTCT TCATCAGAAG ATGAGTCCCT TTTGAAGCCA GAATTGATTT TCCTTGATAT CTAACATAAT Query 404 GCATGAAAGG ATCCTTGAGC AACCATAGGG TTTTCTGAAA ATCATTACAA CAAAGTACTA CGAGATGTTG TTCTATTTTT |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1121 GCATGAAAGG ATCCTTGAAC AACCATAGGG TTTTCTGAAA ATCATTACAA CAAAGTACTA CGAGATGTTG TTCTATTTTT Query 484 TCATGGAAAT GTGTTCGCTC AAGAAAGGTT CCAGAAGATG TTGATCGTAA ATAAGAGGAT TGTTTACGGA GAAAAACAAA |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 1201 TCATGGAAAT GTGCTCGCTC
-        AAGAAAGGTT CCAGAAGATG TTGATCGTAA ATAAGAGGAT TGTTTACGGA GAAAAAATAA Query 564 TATGGATTCG CATTCAACCA CATAAGAATT ATATAGGAAC AAAAAGAGTC TTGGATTCTC TTTTGAAAAA CCATAATAGT |||||||||| |||||||| | |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 1281 TATGGATTCG CATTCAACTA CATAAGAATT ATATAGGAAC AAAAATAGTC TTGGATTCTC TTTTGAAAAA CCATAATAGT Query 644 TAGATTTCTT TGGAGTAATA AGATTATTCC AATTATGATA TTCGTGAAAA AAGAATCGTA ATAAATGTAA AGAGGGAACA |||||||||| ||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| || ||||||| Sbjct 1361 TAGATTTCTT TGGAGTAATG AGATTATTCC AATTATGATA TTCATGAAAA AAGAATCGTA ATAAATGTAA AGGGGGAACA Query 724 TC || Sbjct 1441 TC'
+      alignment: 'HSP 1/1 Alignment length: 722 Identity: 96.3% E-value: 0 Bitscore: 1215.62 Query 4 TCCGACCAAA CCTATCAATA ATATCAGAAT CTGACAAAT- CGGCCCAAAC TGGTTTACTA ATAGGATTCC CCGATACGTT |||||||||| | ||||||| ||||||| || | || || | | |||||||| ||| |||||| |||||||||| |||||||||| Sbjct 721 TCCGACCAAA TCGATCAATA ATATCAGTAT CGGA-AATTC CCGCCCAAAC TGGCTTACTA ATAGGATTCC CCGATACGTT Query 84 ACAAAATTTC GCTTTTGACA ATGATCCAAC CATAGAAATA ATTGGAACTA TAGTTTCGAA TTTTTTAGTA ACAGTATCTA |||||||||| |||||||||| ||| ||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 801 ACAAAATTTC GCTTTTGACA ATGCTCCAAT CATAGGAATA ATTGGAACTA TAGTTTCGAA TTTTTTAGTA ACAGTATCTA Query 164 TTAAAAAAGA ATTCTCTAGC ATTTGACTCT TTACCGCTGA AGGATTTATT GGTACACTTG AAAGATAACC CAGAAAATGG ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 881 CTAAAAAAGA ATTCTCTAGC ATTTGACTCT TTACCGCTGA AGGATTTATT GGTACACTTG AAAGATAACC CAGAAAATAG Query 244 AAAGAAAAAT TTGAGAATTG GTTTATGTGG ATCCTACAGG GTTGAGACCA
+        AAAGTGAAAA TGACATTGCC AAAAATTGAC |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 961 AAAGAAAAAT TTGAGAATTG GTTTATGTAG ATCCTACAGG GTTGAGACCA AAAGTAAAAA TGACATTGCC AAAAATTGAC Query 324 AAAGTAAGAT TTCCATTTCT TCATCAGAAG ACGAGTCCCT TTTGAAACCA GAATTGATTT TCCTTGATAT CTAACATAAT |||||||||| |||||||||| |||||||||| | |||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 1041 AAAGTAAGAT TTCCATTTCT TCATCAGAAG ATGAGTCCCT TTTGAAGCCA GAATTGATTT TCCTTGATAT CTAACATAAT Query 404 GCATGAAAGG ATCCTTGAGC AACCATAGGG TTTTCTGAAA ATCATTACAA CAAAGTACTA CGAGATGTTG TTCTATTTTT |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1121 GCATGAAAGG ATCCTTGAAC AACCATAGGG TTTTCTGAAA ATCATTACAA CAAAGTACTA CGAGATGTTG TTCTATTTTT Query 484 TCATGGAAAT GTGTTCGCTC AAGAAAGGTT CCAGAAGATG TTGATCGTAA ATAAGAGGAT TGTTTACGGA GAAAAACAAA |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 1201 TCATGGAAAT
+        GTGCTCGCTC AAGAAAGGTT CCAGAAGATG TTGATCGTAA ATAAGAGGAT TGTTTACGGA GAAAAAATAA Query 564 TATGGATTCG CATTCAACCA CATAAGAATT ATATAGGAAC AAAAAGAGTC TTGGATTCTC TTTTGAAAAA CCATAATAGT |||||||||| |||||||| | |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 1281 TATGGATTCG CATTCAACTA CATAAGAATT ATATAGGAAC AAAAATAGTC TTGGATTCTC TTTTGAAAAA CCATAATAGT Query 644 TAGATTTCTT TGGAGTAATA AGATTATTCC AATTATGATA TTCGTGAAAA AAGAATCGTA ATAAATGTAA AGAGGGAACA |||||||||| ||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| || ||||||| Sbjct 1361 TAGATTTCTT TGGAGTAATG AGATTATTCC AATTATGATA TTCATGAAAA AAGAATCGTA ATAAATGTAA AGGGGGAACA Query 724 TC || Sbjct 1441 TC'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -6263,165 +6863,3 @@ components:
     type: exact
     value:
     - Nicotiana tabacum
-
-provenance:
-  input_sequence_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
-    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - metadata
-  overview_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
-    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - summary_rows
-    - target_rows
-    - explanations
-  candidate_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
-    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - analysis_settings
-    - explanations
-    - plot
-  candidate_tab_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
-    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  blast_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
-    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - accessions
-    - later_rows
-    - selected_details
-  tree_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
-    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - tree
-  toi_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
-    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  database_coverage:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
-    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - targets
-    - details (per group/taxon)
-    - chart_species
-    - chart_counts
-    chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Planta
-      charts:
-      - chart: related/dbcov-plot-related-pmi-4d667de7b3
-        display_order: top to bottom
-        rows: 300
-        selected:
-        - position: 1
-          species: Plantago major
-          count: 38
-        - position: 150
-          species: Plantago oreades
-          count: 0
-        - position: 300
-          species: Lagopus arvensis
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-pmi-4d667de7b3
-        display_order: top to bottom
-        rows: 13
-        selected:
-        - position: 1
-          species: Plantago major
-          count: 38
-        - position: 7
-          species: Plantago stenophylla
-          count: 0
-        - position: 13
-          species: Plantago aundensis
-          count: 0
-    - role: toi
-      taxon: Nicotiana tabacum
-      charts:
-      - chart: related/dbcov-plot-related-toi-f6ef1de930
-        display_order: top to bottom
-        rows: 146
-        selected:
-        - position: 1
-          species: Nicotiana benthamiana
-          count: 34
-        - position: 73
-          species: Nicotiana stenocarpa
-          count: 0
-        - position: 146
-          species: Amphipleis fetida
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-toi-f6ef1de930
-        display_order: top to bottom
-        rows: 3
-        selected:
-        - position: 1
-          species: Nicotiana tabacum
-          count: 27
-        - position: 2
-          species: Nicotiana attenuata
-          count: 8
-        - position: 3
-          species: Nicotiana plumbaginifolia
-          count: 2
-  publication_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
-    sha256: f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - subjects
-    - details (per group/taxon)

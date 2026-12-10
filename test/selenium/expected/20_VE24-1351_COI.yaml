@@ -1,5 +1,1312 @@
 sample_id: VE24-1351_COI
-date: '2026-11-17T01:27:54'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Sciaridae
+      charts: []
+    - role: toi
+      taxon: Lycoriella ingenua
+      charts:
+      - chart: related/dbcov-plot-related-toi-2b0d526396
+        display_order: top to bottom
+        rows: 132
+        selected:
+        - position: 1
+          species: Lycoriella sativae
+          count: 750
+        - position: 66
+          species: Lycoriella longispina
+          count: 0
+        - position: 132
+          species: Lycoriella abbreviata
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-toi-2b0d526396
+        display_order: top to bottom
+        rows: 5
+        selected:
+        - position: 1
+          species: Lycoriella castanescens
+          count: 63
+        - position: 3
+          species: Lycoriella modesta
+          count: 3
+        - position: 5
+          species: Lycoriella auripila
+          count: 0
+    - role: candidate
+      taxon: Lycoriella ingenua
+      charts:
+      - chart: related/dbcov-plot-related-candidate-2b0d526396
+        display_order: top to bottom
+        rows: 132
+        selected:
+        - position: 1
+          species: Lycoriella sativae
+          count: 750
+        - position: 66
+          species: Lycoriella longispina
+          count: 0
+        - position: 132
+          species: Lycoriella abbreviata
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-candidate-2b0d526396
+        display_order: top to bottom
+        rows: 5
+        selected:
+        - position: 1
+          species: Lycoriella castanescens
+          count: 63
+        - position: 3
+          species: Lycoriella modesta
+          count: 3
+        - position: 5
+          species: Lycoriella auripila
+          count: 0
+    - role: candidate
+      taxon: Bradysia impatiens
+      charts:
+      - chart: related/dbcov-plot-related-candidate-ea08427ade
+        display_order: top to bottom
+        rows: 606
+        selected:
+        - position: 1
+          species: Bradysia placida
+          count: 938
+        - position: 303
+          species: Bradysia monacantha
+          count: 0
+        - position: 606
+          species: Bradysia abnormalis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-candidate-ea08427ade
+        display_order: top to bottom
+        rows: 22
+        selected:
+        - position: 1
+          species: Bradysia placida
+          count: 938
+        - position: 11
+          species: Bradysia pallipes
+          count: 54
+        - position: 22
+          species: Bradysia bicolor
+          count: 0
+    - role: candidate
+      taxon: Lycoriella mali
+      charts:
+      - chart: related/dbcov-plot-related-candidate-7404711adf
+        display_order: top to bottom
+        rows: 132
+        selected:
+        - position: 1
+          species: Lycoriella sativae
+          count: 750
+        - position: 66
+          species: Lycoriella longispina
+          count: 0
+        - position: 132
+          species: Lycoriella abbreviata
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-candidate-7404711adf
+        display_order: top to bottom
+        rows: 5
+        selected:
+        - position: 1
+          species: Lycoriella castanescens
+          count: 63
+        - position: 3
+          species: Lycoriella modesta
+          count: 3
+        - position: 5
+          species: Lycoriella auripila
+          count: 0
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
+  chart_promotions:
+  - group: toi
+    row: 0
+    subject: Lycoriella ingenua
+    chart: related/dbcov-plot-related-toi-2b0d526396
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_VE24-1351_COI_2026-11-27_01_07_08.html
+    sha256: 4b484616cf1c972eff6f069a56ef6a5a2e7d7cbff20a0c6e4c8b3d05252286cc
+    membership:
+    - Lycoriella sativae
+    - Lycoriella flavipeda
+    - Lycoriella secundaria
+    - Lycoriella castanescens
+    - Lycoriella abbrevinervis
+    - Lycoriella vitticollis
+    - Lycoriella ingenua
+    - Lycoriella agraria
+    - Lycoriella stylata
+    - Lycoriella riparia
+    - Lycoriella cochleata
+    - Lycoriella brevipila
+    - Lycoriella conspicua
+    - Lycoriella janetscheki
+    - Lycoriella ventrosa
+    - Lycoriella lundstromi
+    - Lycoriella acutostylia
+    - Lycoriella thuringiensis
+    - Lycoriella modesta
+    - Lycoriella micria
+    - Lycoriella inflata
+    - Lycoriella hiemalis
+    - Lycoriella flavicornis
+    - Lycoriella yunpleuroti
+    - Lycoriella wuhongi
+    - Lycoriella weberi
+    - Lycoriella venosa
+    - Lycoriella unispina
+    - Lycoriella tuomikoskii
+    - Lycoriella tundrae
+    - Lycoriella truncata
+    - Lycoriella trifolii
+    - Lycoriella tibetana
+    - Lycoriella tetramera
+    - Lycoriella tenera
+    - Lycoriella taimyrensis
+    - Lycoriella subterranea
+    - Lycoriella subpermutata
+    - Lycoriella suboptica
+    - Lycoriella strangulata
+    - Lycoriella speciosissima
+    - Lycoriella similis
+    - Lycoriella rubustispina
+    - Lycoriella quadriseta
+    - Lycoriella pseudolongihamata
+    - Lycoriella proconspicua
+    - Lycoriella polaris
+    - Lycoriella pleuroti
+    - Lycoriella piristylata
+    - Lycoriella pentamera
+    - Lycoriella pearyi
+    - Lycoriella parva
+    - Lycoriella orthacantha
+    - Lycoriella olschwangi
+    - Lycoriella nudata
+    - Lycoriella nivicola
+    - Lycoriella minutula
+    - Lycoriella maxima
+    - Lycoriella lycorielloides
+    - Lycoriella longwangshana
+    - Lycoriella longispina
+    - Lycoriella longisetae
+    - Lycoriella longirostris
+    - Lycoriella longihamata
+    - Lycoriella longa
+    - Lycoriella latistyla
+    - Lycoriella latilobata
+    - Lycoriella lagenaria
+    - Lycoriella laevigata
+    - Lycoriella kumasiensis
+    - Lycoriella kinbasketi
+    - Lycoriella johannseni
+    - Lycoriella jipleuroti
+    - Lycoriella jingpleuroti
+    - Lycoriella jakovlevi
+    - Lycoriella isoacantha
+    - Lycoriella inconspicua
+    - Lycoriella hypacantha
+    - Lycoriella huanggangshana
+    - Lycoriella honesta
+    - Lycoriella heydeni
+    - Lycoriella haipleuroti
+    - Lycoriella grandis
+    - Lycoriella globiceps
+    - Lycoriella glacialis
+    - Lycoriella gigastyla
+    - Lycoriella fuscorubroides
+    - Lycoriella felix
+    - Lycoriella farri
+    - Lycoriella fanjingana
+    - Lycoriella excavata
+    - Lycoriella eurystylata
+    - Lycoriella epleuroti
+    - Lycoriella dipetala
+    - Lycoriella dearmata
+    - Lycoriella curvispinosa
+    - Lycoriella crassisetosa
+    - Lycoriella chentejensis
+    - Lycoriella cellaris
+    - Lycoriella caudulla
+    - Lycoriella canningsi
+    - Lycoriella brevicubitalis
+    - Lycoriella brevicaudata
+    - Lycoriella bispinalis
+    - Lycoriella bifasciculata
+    - Lycoriella basalihamata
+    - Lycoriella barkalovi
+    - Lycoriella baishanzuna
+    - Lycoriella auripila
+    - Lycoriella attenuata
+    - Lycoriella approximatonervis
+    - Lycoriella antrocola
+    - Lycoriella anjiana
+    - Lycoriella ampla
+    - Lycoriella altaica
+    - Lycoriella aliena
+    - Lycoriella acerstyla
+    - Lycoriella aberrans
+    - Lycoriella abbreviata
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Lycoriella sativae
+      count: 750
+      observed_count: 750
+    - position: 59
+      species: Lycoriella longwangshana
+      count: 0
+      observed_count: 0
+    - position: 118
+      species: Lycoriella abbreviata
+      count: 0
+      observed_count: 0
+  - group: candidate
+    row: 0
+    subject: Lycoriella ingenua
+    chart: related/dbcov-plot-related-candidate-2b0d526396
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_VE24-1351_COI_2026-11-27_01_07_08.html
+    sha256: 4b484616cf1c972eff6f069a56ef6a5a2e7d7cbff20a0c6e4c8b3d05252286cc
+    membership:
+    - Lycoriella sativae
+    - Lycoriella flavipeda
+    - Lycoriella secundaria
+    - Lycoriella castanescens
+    - Lycoriella abbrevinervis
+    - Lycoriella vitticollis
+    - Lycoriella ingenua
+    - Lycoriella agraria
+    - Lycoriella stylata
+    - Lycoriella riparia
+    - Lycoriella cochleata
+    - Lycoriella brevipila
+    - Lycoriella conspicua
+    - Lycoriella janetscheki
+    - Lycoriella ventrosa
+    - Lycoriella lundstromi
+    - Lycoriella acutostylia
+    - Lycoriella thuringiensis
+    - Lycoriella modesta
+    - Lycoriella micria
+    - Lycoriella inflata
+    - Lycoriella hiemalis
+    - Lycoriella flavicornis
+    - Lycoriella yunpleuroti
+    - Lycoriella wuhongi
+    - Lycoriella weberi
+    - Lycoriella venosa
+    - Lycoriella unispina
+    - Lycoriella tuomikoskii
+    - Lycoriella tundrae
+    - Lycoriella truncata
+    - Lycoriella trifolii
+    - Lycoriella tibetana
+    - Lycoriella tetramera
+    - Lycoriella tenera
+    - Lycoriella taimyrensis
+    - Lycoriella subterranea
+    - Lycoriella subpermutata
+    - Lycoriella suboptica
+    - Lycoriella strangulata
+    - Lycoriella speciosissima
+    - Lycoriella similis
+    - Lycoriella rubustispina
+    - Lycoriella quadriseta
+    - Lycoriella pseudolongihamata
+    - Lycoriella proconspicua
+    - Lycoriella polaris
+    - Lycoriella pleuroti
+    - Lycoriella piristylata
+    - Lycoriella pentamera
+    - Lycoriella pearyi
+    - Lycoriella parva
+    - Lycoriella orthacantha
+    - Lycoriella olschwangi
+    - Lycoriella nudata
+    - Lycoriella nivicola
+    - Lycoriella minutula
+    - Lycoriella maxima
+    - Lycoriella lycorielloides
+    - Lycoriella longwangshana
+    - Lycoriella longispina
+    - Lycoriella longisetae
+    - Lycoriella longirostris
+    - Lycoriella longihamata
+    - Lycoriella longa
+    - Lycoriella latistyla
+    - Lycoriella latilobata
+    - Lycoriella lagenaria
+    - Lycoriella laevigata
+    - Lycoriella kumasiensis
+    - Lycoriella kinbasketi
+    - Lycoriella johannseni
+    - Lycoriella jipleuroti
+    - Lycoriella jingpleuroti
+    - Lycoriella jakovlevi
+    - Lycoriella isoacantha
+    - Lycoriella inconspicua
+    - Lycoriella hypacantha
+    - Lycoriella huanggangshana
+    - Lycoriella honesta
+    - Lycoriella heydeni
+    - Lycoriella haipleuroti
+    - Lycoriella grandis
+    - Lycoriella globiceps
+    - Lycoriella glacialis
+    - Lycoriella gigastyla
+    - Lycoriella fuscorubroides
+    - Lycoriella felix
+    - Lycoriella farri
+    - Lycoriella fanjingana
+    - Lycoriella excavata
+    - Lycoriella eurystylata
+    - Lycoriella epleuroti
+    - Lycoriella dipetala
+    - Lycoriella dearmata
+    - Lycoriella curvispinosa
+    - Lycoriella crassisetosa
+    - Lycoriella chentejensis
+    - Lycoriella cellaris
+    - Lycoriella caudulla
+    - Lycoriella canningsi
+    - Lycoriella brevicubitalis
+    - Lycoriella brevicaudata
+    - Lycoriella bispinalis
+    - Lycoriella bifasciculata
+    - Lycoriella basalihamata
+    - Lycoriella barkalovi
+    - Lycoriella baishanzuna
+    - Lycoriella auripila
+    - Lycoriella attenuata
+    - Lycoriella approximatonervis
+    - Lycoriella antrocola
+    - Lycoriella anjiana
+    - Lycoriella ampla
+    - Lycoriella altaica
+    - Lycoriella aliena
+    - Lycoriella acerstyla
+    - Lycoriella aberrans
+    - Lycoriella abbreviata
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Lycoriella sativae
+      count: 750
+      observed_count: 750
+    - position: 59
+      species: Lycoriella longwangshana
+      count: 0
+      observed_count: 0
+    - position: 118
+      species: Lycoriella abbreviata
+      count: 0
+      observed_count: 0
+  - group: candidate
+    row: 1
+    subject: Bradysia impatiens
+    chart: country/dbcov-plot-relatedCountry-candidate-ea08427ade
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_VE24-1351_COI_2026-11-27_01_07_08.html
+    sha256: 4b484616cf1c972eff6f069a56ef6a5a2e7d7cbff20a0c6e4c8b3d05252286cc
+    membership:
+    - Bradysia placida
+    - Bradysia trivittata
+    - Bradysia polonica
+    - Bradysia urticae
+    - Bradysia nitidicollis
+    - Bradysia flavipila
+    - Bradysia hilaris
+    - Bradysia scabricornis
+    - Bradysia fenestralis
+    - Bradysia pallipes
+    - Bradysia inusitata
+    - Bradysia strenua
+    - Bradysia lapponica
+    - Bradysia giraudii
+    - Bradysia praecox
+    - Bradysia pauperata
+    - Bradysia nervosa
+    - Bradysia pectoralis
+    - Bradysia holsatica
+    - Bradysia forficulata
+    - Bradysia sexdentata
+    - Bradysia rata
+    - Bradysia chilensis
+    - Bradysia bicolor
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Bradysia placida
+      count: 938
+      observed_count: 938
+    - position: 11
+      species: Bradysia strenua
+      count: 35
+      observed_count: 35
+    - position: 23
+      species: Bradysia bicolor
+      count: 0
+      observed_count: 0
+  - group: candidate
+    row: 1
+    subject: Bradysia impatiens
+    chart: related/dbcov-plot-related-candidate-ea08427ade
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_VE24-1351_COI_2026-11-27_01_07_08.html
+    sha256: 4b484616cf1c972eff6f069a56ef6a5a2e7d7cbff20a0c6e4c8b3d05252286cc
+    membership:
+    - Bradysia placida
+    - Bradysia trivittata
+    - Bradysia impatiens
+    - Bradysia angustipennis
+    - Bradysia polonica
+    - Bradysia vagans
+    - Bradysia excelsa
+    - Bradysia browni
+    - Bradysia urticae
+    - Bradysia nitidicollis
+    - Bradysia flavipila
+    - Bradysia hilaris
+    - Bradysia tilicola
+    - Bradysia scabricornis
+    - Bradysia peraffinis
+    - Bradysia lembkei
+    - Bradysia odoriphaga
+    - Bradysia splendida
+    - Bradysia fenestralis
+    - Bradysia pallipes
+    - Bradysia inusitata
+    - Bradysia strenua
+    - Bradysia nomica
+    - Bradysia protohilaris
+    - Bradysia fungicola
+    - Bradysia strigata
+    - Bradysia ocellaris
+    - Bradysia vernalis
+    - Bradysia lapponica
+    - Bradysia iridipennis
+    - Bradysia procera
+    - Bradysia moesta
+    - Bradysia atracornea
+    - Bradysia subalpina
+    - Bradysia normalis
+    - Bradysia giraudii
+    - Bradysia longimentula
+    - Bradysia pilistriata
+    - Bradysia alpicola
+    - Bradysia angustoocularis
+    - Bradysia tianmuensis
+    - Bradysia subaprica
+    - Bradysia sachalinensis
+    - Bradysia praecox
+    - Bradysia hilariformis
+    - Bradysia aprica
+    - Bradysia quadrispinistylata
+    - Bradysia longicubitalis
+    - Bradysia bigeminata
+    - Bradysia affinis
+    - Bradysia zetterstedti
+    - Bradysia subrufescens
+    - Bradysia smithae
+    - Bradysia pauperata
+    - Bradysia nervosa
+    - Bradysia loriculata
+    - Bradysia lilienthalae
+    - Bradysia leucopeza
+    - Bradysia heydemanni
+    - Bradysia fugaca
+    - Bradysia curvula
+    - Bradysia confinis
+    - Bradysia subvernalis
+    - Bradysia reflexa
+    - Bradysia perfecta
+    - Bradysia pectoralis
+    - Bradysia cuneiforma
+    - Bradysia bispinifera
+    - Bradysia radicum
+    - Bradysia plusiospina
+    - Bradysia hygida
+    - Bradysia holsatica
+    - Bradysia globulifera
+    - Bradysia forficulata
+    - Bradysia distincta
+    - Bradysia cinerascens
+    - Bradysia chlorocornea
+    - Bradysia arcula
+    - Bradysia zonata
+    - Bradysia zizhongi
+    - Bradysia zingiberis
+    - Bradysia zhenzhongi
+    - Bradysia zheana
+    - Bradysia yungata
+    - Bradysia yuhuacavernaria
+    - Bradysia yucollectia
+    - Bradysia yangi
+    - Bradysia xizangana
+    - Bradysia xiaochengi
+    - Bradysia xianyingi
+    - Bradysia xenoreflexa
+    - Bradysia wui
+    - Bradysia willinki
+    - Bradysia weiningana
+    - Bradysia wanzhii
+    - Bradysia wangi
+    - Bradysia virgulata
+    - Bradysia violenta
+    - Bradysia verruca
+    - Bradysia vergens
+    - Bradysia venusta
+    - Bradysia ventricosa
+    - Bradysia venezuelensis
+    - Bradysia variopalpa
+    - Bradysia varianta
+    - Bradysia varians
+    - Bradysia vaneyi
+    - Bradysia validospina
+    - Bradysia validolobata
+    - Bradysia unica
+    - Bradysia unguispinata
+    - Bradysia uncipleuroti
+    - Bradysia una
+    - Bradysia umesaoi
+    - Bradysia turgida
+    - Bradysia tupinamba
+    - Bradysia tungmuguana
+    - Bradysia tumulta
+    - Bradysia tumidicauda
+    - Bradysia tuberosa
+    - Bradysia tuberculata
+    - Bradysia truncorum
+    - Bradysia tristans
+    - Bradysia trispinosa
+    - Bradysia trispinea
+    - Bradysia trisetosa
+    - Bradysia triseta
+    - Bradysia trinidadensis
+    - Bradysia trigonospina
+    - Bradysia tridonta
+    - Bradysia triaristata
+    - Bradysia triacanthifera
+    - Bradysia transitata
+    - Bradysia torosa
+    - Bradysia tongmaiana
+    - Bradysia tomentosa
+    - Bradysia tobiasi
+    - Bradysia tibiaspinosa
+    - Bradysia tianzei
+    - Bradysia thailandina
+    - Bradysia tenuitegmata
+    - Bradysia tenuicauda
+    - Bradysia tenuicalcar
+    - Bradysia tenebricosa
+    - Bradysia suspecta
+    - Bradysia surinamensis
+    - Bradysia subspinea
+    - Bradysia subscabricornis
+    - Bradysia subsantorina
+    - Bradysia subpallidipes
+    - Bradysia submorio
+    - Bradysia submonticola
+    - Bradysia submoesta
+    - Bradysia submarginata
+    - Bradysia subiridipennis
+    - Bradysia subhilaris
+    - Bradysia subgiraudi
+    - Bradysia subfungicola
+    - Bradysia subcuneostylata
+    - Bradysia subcristata
+    - Bradysia subconiferoterga
+    - Bradysia subconfinis
+    - Bradysia subbullata
+    - Bradysia subbispinifera
+    - Bradysia subbetuleti
+    - Bradysia subangustata
+    - Bradysia subamoena
+    - Bradysia subaffinis
+    - Bradysia stupenda
+    - Bradysia stricta
+    - Bradysia stonei
+    - Bradysia spissa
+    - Bradysia spinostyla
+    - Bradysia spinellosa
+    - Bradysia spinea
+    - Bradysia spicotegmata
+    - Bradysia spherostyla
+    - Bradysia sordida
+    - Bradysia songxiana
+    - Bradysia snyderi
+    - Bradysia simulatrix
+    - Bradysia simulans
+    - Bradysia similigibbosa
+    - Bradysia silvosa
+    - Bradysia silvestrii
+    - Bradysia siliquaris
+    - Bradysia signata
+    - Bradysia siegeli
+    - Bradysia siciliensis
+    - Bradysia sicelidis
+    - Bradysia siberica
+    - Bradysia sexdentata
+    - Bradysia serrata
+    - Bradysia senilis
+    - Bradysia semirufescens
+    - Bradysia semihilaris
+    - Bradysia semicristata
+    - Bradysia sauteri
+    - Bradysia sarcinispina
+    - Bradysia santorina
+    - Bradysia sandalimorpha
+    - Bradysia salina
+    - Bradysia saetibullata
+    - Bradysia ruginosa
+    - Bradysia rufescens
+    - Bradysia rubrascuta
+    - Bradysia rubra
+    - Bradysia rostrata
+    - Bradysia reticulata
+    - Bradysia regularis
+    - Bradysia regulariformis
+    - Bradysia regens
+    - Bradysia rectinervis
+    - Bradysia rata
+    - Bradysia radicicola
+    - Bradysia rabelloi
+    - Bradysia quinquespina
+    - Bradysia quercina
+    - Bradysia quasiradicum
+    - Bradysia quadrisetosa
+    - Bradysia quadridentata
+    - Bradysia quadrata
+    - Bradysia qinlingana
+    - Bradysia pustulispina
+    - Bradysia pugiata
+    - Bradysia pteropleurostigma
+    - Bradysia pseudopolonica
+    - Bradysia pseudohilaris
+    - Bradysia pseudocampestris
+    - Bradysia pruinosula
+    - Bradysia propinquans
+    - Bradysia promissa
+    - Bradysia profunda
+    - Bradysia pratincola
+    - Bradysia praepaupera
+    - Bradysia praemorio
+    - Bradysia praemonticola
+    - Bradysia praehilaris
+    - Bradysia praebullata
+    - Bradysia postrufescens
+    - Bradysia postlobata
+    - Bradysia posthilaris
+    - Bradysia portoricensis
+    - Bradysia ponticula
+    - Bradysia polydentata
+    - Bradysia polychaeta
+    - Bradysia plantistylata
+    - Bradysia pilularia
+    - Bradysia pictipes
+    - Bradysia phalerata
+    - Bradysia petaini
+    - Bradysia pernitida
+    - Bradysia perfrigida
+    - Bradysia pentadactyla
+    - Bradysia pellistyla
+    - Bradysia pectinata
+    - Bradysia pectibia
+    - Bradysia paulistana
+    - Bradysia paucidens
+    - Bradysia parvispina
+    - Bradysia parasita
+    - Bradysia pararufescens
+    - Bradysia parareflexa
+    - Bradysia paranocturna
+    - Bradysia paralobata
+    - Bradysia paradichaeta
+    - Bradysia paracantha
+    - Bradysia palpiclavata
+    - Bradysia pallidiventris
+    - Bradysia pallidipes
+    - Bradysia pallesipina
+    - Bradysia ornatula
+    - Bradysia optata
+    - Bradysia opaca
+    - Bradysia oelandica
+    - Bradysia oculosa
+    - Bradysia obtusa
+    - Bradysia obsolescens
+    - Bradysia obscuricostalis
+    - Bradysia obnoxia
+    - Bradysia obesa
+    - Bradysia nudilobata
+    - Bradysia nubilans
+    - Bradysia novalobata
+    - Bradysia novaeseelandiae
+    - Bradysia noduspina
+    - Bradysia nitida
+    - Bradysia ningshanana
+    - Bradysia ningshana
+    - Bradysia nigrochaeta
+    - Bradysia nigroantennata
+    - Bradysia nigrisensilla
+    - Bradysia nigripes
+    - Bradysia nigricans
+    - Bradysia nicolae
+    - Bradysia neotropica
+    - Bradysia neoreflexa
+    - Bradysia neocampestris
+    - Bradysia nemorum
+    - Bradysia nedongana
+    - Bradysia mutuata
+    - Bradysia monospina
+    - Bradysia monacantha
+    - Bradysia molokaiensis
+    - Bradysia moganica
+    - Bradysia moerens
+    - Bradysia minutissima
+    - Bradysia minuscula
+    - Bradysia minuens
+    - Bradysia minpleuroti
+    - Bradysia minorlobus
+    - Bradysia minitriacantha
+    - Bradysia minima
+    - Bradysia microspina
+    - Bradysia microdentata
+    - Bradysia mexicana
+    - Bradysia mellea
+    - Bradysia melina
+    - Bradysia melanura
+    - Bradysia melanota
+    - Bradysia melaina
+    - Bradysia meinacusi
+    - Bradysia meigeni
+    - Bradysia megamelanata
+    - Bradysia megahypopygialis
+    - Bradysia mediterranea
+    - Bradysia media
+    - Bradysia mecocteniuni
+    - Bradysia matogrossensis
+    - Bradysia mastersi
+    - Bradysia malitiosa
+    - Bradysia magnifica
+    - Bradysia maggiaensis
+    - Bradysia maesta
+    - Bradysia macrura
+    - Bradysia macrotrichata
+    - Bradysia macroptera
+    - Bradysia macfarlanei
+    - Bradysia mabiusi
+    - Bradysia luteolineata
+    - Bradysia luteicauda
+    - Bradysia lutaria
+    - Bradysia lurida
+    - Bradysia luodiana
+    - Bradysia luhi
+    - Bradysia luctifica
+    - Bradysia lucida
+    - Bradysia lucichaeta
+    - Bradysia loudoni
+    - Bradysia loricata
+    - Bradysia longyuwana
+    - Bradysia longqishana
+    - Bradysia longitoma
+    - Bradysia longitibalis
+    - Bradysia longistylia
+    - Bradysia longispina
+    - Bradysia longiseta
+    - Bradysia longiradiomedialis
+    - Bradysia longioculosa
+    - Bradysia longinquans
+    - Bradysia longimedia
+    - Bradysia longicolla
+    - Bradysia longicauda
+    - Bradysia longiaciculata
+    - Bradysia lobulifera
+    - Bradysia lobatula
+    - Bradysia lobata
+    - Bradysia liubana
+    - Bradysia lii
+    - Bradysia leptoptera
+    - Bradysia leptocera
+    - Bradysia latiterga
+    - Bradysia latispinosa
+    - Bradysia latiponsa
+    - Bradysia latipennis
+    - Bradysia latimedialis
+    - Bradysia latigera
+    - Bradysia latiflagellomera
+    - Bradysia latiala
+    - Bradysia lasiphlepia
+    - Bradysia laboriosa
+    - Bradysia kraussi
+    - Bradysia kopetdagica
+    - Bradysia kassebeeri
+    - Bradysia kairensis
+    - Bradysia kaingangi
+    - Bradysia kaihuana
+    - Bradysia jianglensis
+    - Bradysia janduisi
+    - Bradysia ismayi
+    - Bradysia irwini
+    - Bradysia inversa
+    - Bradysia inundata
+    - Bradysia introflexa
+    - Bradysia insularis
+    - Bradysia insolita
+    - Bradysia infuscatipennis
+    - Bradysia individua
+    - Bradysia incohata
+    - Bradysia incidera
+    - Bradysia inaequispina
+    - Bradysia iberica
+    - Bradysia iberiana
+    - Bradysia hyalichaeta
+    - Bradysia hyalescens
+    - Bradysia hupleuroti
+    - Bradysia huoditangana
+    - Bradysia humiliflagella
+    - Bradysia hortulana
+    - Bradysia hortensis
+    - Bradysia hirsutiseta
+    - Bradysia hildae
+    - Bradysia hexamera
+    - Bradysia hexamelanata
+    - Bradysia hexacantha
+    - Bradysia henana
+    - Bradysia helveolus
+    - Bradysia helleri
+    - Bradysia gutianshana
+    - Bradysia guizhouana
+    - Bradysia guayanensis
+    - Bradysia guadunana
+    - Bradysia gratiosa
+    - Bradysia grandicellaris
+    - Bradysia gonata
+    - Bradysia gibbosa
+    - Bradysia geninispina
+    - Bradysia gemellata
+    - Bradysia gabyae
+    - Bradysia fuscovirgata
+    - Bradysia fuscothorax
+    - Bradysia fuscipes
+    - Bradysia fuscescens
+    - Bradysia fusca
+    - Bradysia furcatina
+    - Bradysia furcata
+    - Bradysia funga
+    - Bradysia fumigans
+    - Bradysia fulvescens
+    - Bradysia fuliginosa
+    - Bradysia froggatti
+    - Bradysia frequens
+    - Bradysia fornicata
+    - Bradysia forcipulata
+    - Bradysia forattinii
+    - Bradysia fontinalis
+    - Bradysia fluminensis
+    - Bradysia florida
+    - Bradysia floribunda
+    - Bradysia flavocristata
+    - Bradysia flavida
+    - Bradysia flaveola
+    - Bradysia fimbriata
+    - Bradysia filigera
+    - Bradysia fantula
+    - Bradysia familiaris
+    - Bradysia fallaciosa
+    - Bradysia falciceps
+    - Bradysia falcata
+    - Bradysia exsequialis
+    - Bradysia exigua
+    - Bradysia evanescens
+    - Bradysia entraqueensis
+    - Bradysia elobata
+    - Bradysia elegans
+    - Bradysia dureti
+    - Bradysia dubia
+    - Bradysia drakenbergensis
+    - Bradysia dolosa
+    - Bradysia dolichoflagella
+    - Bradysia diversispina
+    - Bradysia dissinilis
+    - Bradysia diplostida
+    - Bradysia diplosticha
+    - Bradysia dimelanata
+    - Bradysia diluta
+    - Bradysia dilucida
+    - Bradysia dictyophorae
+    - Bradysia dichaeta
+    - Bradysia diabolica
+    - Bradysia desolata
+    - Bradysia delectabilis
+    - Bradysia defossa
+    - Bradysia dazhulana
+    - Bradysia dalmatina
+    - Bradysia dactylina
+    - Bradysia cuspidalis
+    - Bradysia curvipedicula
+    - Bradysia cubiticaudata
+    - Bradysia ctenoura
+    - Bradysia cryptocteniuni
+    - Bradysia cryptacantha
+    - Bradysia cristata
+    - Bradysia crinita
+    - Bradysia credula
+    - Bradysia crassicornis
+    - Bradysia crassicera
+    - Bradysia cornispina
+    - Bradysia consumpta
+    - Bradysia conspersa
+    - Bradysia conjuncta
+    - Bradysia conicopalpi
+    - Bradysia congata
+    - Bradysia conflexa
+    - Bradysia condensa
+    - Bradysia compacta
+    - Bradysia commixta
+    - Bradysia columbia
+    - Bradysia cohilaris
+    - Bradysia clavulata
+    - Bradysia clavistylis
+    - Bradysia clavigera
+    - Bradysia clara
+    - Bradysia circumfilata
+    - Bradysia ciliocera
+    - Bradysia chunmeiae
+    - Bradysia chunguii
+    - Bradysia choui
+    - Bradysia chloroantennata
+    - Bradysia chilensis
+    - Bradysia chikuni
+    - Bradysia chikunae
+    - Bradysia chenjinae
+    - Bradysia chamei
+    - Bradysia centidens
+    - Bradysia cauta
+    - Bradysia cardiocrivora
+    - Bradysia campylura
+    - Bradysia campbellensis
+    - Bradysia calicula
+    - Bradysia caldaria
+    - Bradysia bullata
+    - Bradysia bulbigera
+    - Bradysia bulbiformis
+    - Bradysia britannica
+    - Bradysia brevipalpis
+    - Bradysia brevifurcata
+    - Bradysia breviallata
+    - Bradysia brachytoma
+    - Bradysia brachystyla
+    - Bradysia brachyflagellata
+    - Bradysia bororoi
+    - Bradysia boninensis
+    - Bradysia boliviensis
+    - Bradysia bituberculata
+    - Bradysia bispina
+    - Bradysia bishopi
+    - Bradysia bilobata
+    - Bradysia bijca
+    - Bradysia bidentata
+    - Bradysia bicuspidata
+    - Bradysia bicolor
+    - Bradysia bellstedti
+    - Bradysia bellingeri
+    - Bradysia beata
+    - Bradysia basilatissima
+    - Bradysia basiangustata
+    - Bradysia basalimedia
+    - Bradysia barbarossae
+    - Bradysia baishanzuna
+    - Bradysia austera
+    - Bradysia auriculata
+    - Bradysia auriculariae
+    - Bradysia atrospina
+    - Bradysia atrorubens
+    - Bradysia aspercera
+    - Bradysia aspera
+    - Bradysia ascenda
+    - Bradysia arcuans
+    - Bradysia arcana
+    - Bradysia apicalba
+    - Bradysia antica
+    - Bradysia antemorio
+    - Bradysia antehilaris
+    - Bradysia angustostylus
+    - Bradysia angustostylata
+    - Bradysia angustopalpa
+    - Bradysia angustata
+    - Bradysia amurensis
+    - Bradysia amabilis
+    - Bradysia alutacea
+    - Bradysia altaica
+    - Bradysia aleica
+    - Bradysia albochaeta
+    - Bradysia albanensis
+    - Bradysia aktru
+    - Bradysia aitkeni
+    - Bradysia afghanica
+    - Bradysia aequispina
+    - Bradysia aequans
+    - Bradysia aequalis
+    - Bradysia acutiungula
+    - Bradysia acutimedialis
+    - Bradysia acinacauda
+    - Bradysia acerpontia
+    - Bradysia acerba
+    - Bradysia abrupta
+    - Bradysia abnormalis
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Bradysia placida
+      count: 938
+      observed_count: 938
+    - position: 298
+      species: Bradysia nemorum
+      count: 0
+      observed_count: 0
+    - position: 597
+      species: Bradysia abnormalis
+      count: 0
+      observed_count: 0
+  - group: candidate
+    row: 2
+    subject: Lycoriella mali
+    chart: related/dbcov-plot-related-candidate-7404711adf
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_VE24-1351_COI_2026-11-27_01_07_08.html
+    sha256: 4b484616cf1c972eff6f069a56ef6a5a2e7d7cbff20a0c6e4c8b3d05252286cc
+    membership:
+    - Lycoriella sativae
+    - Lycoriella flavipeda
+    - Lycoriella secundaria
+    - Lycoriella castanescens
+    - Lycoriella abbrevinervis
+    - Lycoriella vitticollis
+    - Lycoriella ingenua
+    - Lycoriella agraria
+    - Lycoriella stylata
+    - Lycoriella riparia
+    - Lycoriella cochleata
+    - Lycoriella brevipila
+    - Lycoriella conspicua
+    - Lycoriella janetscheki
+    - Lycoriella ventrosa
+    - Lycoriella lundstromi
+    - Lycoriella acutostylia
+    - Lycoriella thuringiensis
+    - Lycoriella modesta
+    - Lycoriella micria
+    - Lycoriella inflata
+    - Lycoriella hiemalis
+    - Lycoriella flavicornis
+    - Lycoriella yunpleuroti
+    - Lycoriella wuhongi
+    - Lycoriella weberi
+    - Lycoriella venosa
+    - Lycoriella unispina
+    - Lycoriella tuomikoskii
+    - Lycoriella tundrae
+    - Lycoriella truncata
+    - Lycoriella trifolii
+    - Lycoriella tibetana
+    - Lycoriella tetramera
+    - Lycoriella tenera
+    - Lycoriella taimyrensis
+    - Lycoriella subterranea
+    - Lycoriella subpermutata
+    - Lycoriella suboptica
+    - Lycoriella strangulata
+    - Lycoriella speciosissima
+    - Lycoriella similis
+    - Lycoriella rubustispina
+    - Lycoriella quadriseta
+    - Lycoriella pseudolongihamata
+    - Lycoriella proconspicua
+    - Lycoriella polaris
+    - Lycoriella pleuroti
+    - Lycoriella piristylata
+    - Lycoriella pentamera
+    - Lycoriella pearyi
+    - Lycoriella parva
+    - Lycoriella orthacantha
+    - Lycoriella olschwangi
+    - Lycoriella nudata
+    - Lycoriella nivicola
+    - Lycoriella minutula
+    - Lycoriella maxima
+    - Lycoriella lycorielloides
+    - Lycoriella longwangshana
+    - Lycoriella longispina
+    - Lycoriella longisetae
+    - Lycoriella longirostris
+    - Lycoriella longihamata
+    - Lycoriella longa
+    - Lycoriella latistyla
+    - Lycoriella latilobata
+    - Lycoriella lagenaria
+    - Lycoriella laevigata
+    - Lycoriella kumasiensis
+    - Lycoriella kinbasketi
+    - Lycoriella johannseni
+    - Lycoriella jipleuroti
+    - Lycoriella jingpleuroti
+    - Lycoriella jakovlevi
+    - Lycoriella isoacantha
+    - Lycoriella inconspicua
+    - Lycoriella hypacantha
+    - Lycoriella huanggangshana
+    - Lycoriella honesta
+    - Lycoriella heydeni
+    - Lycoriella haipleuroti
+    - Lycoriella grandis
+    - Lycoriella globiceps
+    - Lycoriella glacialis
+    - Lycoriella gigastyla
+    - Lycoriella fuscorubroides
+    - Lycoriella felix
+    - Lycoriella farri
+    - Lycoriella fanjingana
+    - Lycoriella excavata
+    - Lycoriella eurystylata
+    - Lycoriella epleuroti
+    - Lycoriella dipetala
+    - Lycoriella dearmata
+    - Lycoriella curvispinosa
+    - Lycoriella crassisetosa
+    - Lycoriella chentejensis
+    - Lycoriella cellaris
+    - Lycoriella caudulla
+    - Lycoriella canningsi
+    - Lycoriella brevicubitalis
+    - Lycoriella brevicaudata
+    - Lycoriella bispinalis
+    - Lycoriella bifasciculata
+    - Lycoriella basalihamata
+    - Lycoriella barkalovi
+    - Lycoriella baishanzuna
+    - Lycoriella auripila
+    - Lycoriella attenuata
+    - Lycoriella approximatonervis
+    - Lycoriella antrocola
+    - Lycoriella anjiana
+    - Lycoriella ampla
+    - Lycoriella altaica
+    - Lycoriella aliena
+    - Lycoriella acerstyla
+    - Lycoriella aberrans
+    - Lycoriella abbreviata
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Lycoriella sativae
+      count: 750
+      observed_count: 750
+    - position: 59
+      species: Lycoriella longwangshana
+      count: 0
+      observed_count: 0
+    - position: 118
+      species: Lycoriella abbreviata
+      count: 0
+      observed_count: 0
 components:
 - id: input_sequence_modal
   assertions:
@@ -72,7 +1379,7 @@ components:
       - '13'
       - 100.0%
       - 99.5%
-      - 17%
+      - 19%
       - NCBI BLAST
     - - Bradysia impatiens
       - '3'
@@ -86,7 +1393,7 @@ components:
       - '1'
       - 100.0%
       - 99.8%
-      - 17%
+      - 19%
       - NCBI BLAST
   - id: target_rows
     type: target_rows
@@ -101,7 +1408,7 @@ components:
     - - taxon: Lycoriella ingenua
         cells:
         - '59'
-        - 17%
+        - 19%
         - ''
         - NCBI BLAST
   - id: explanations
@@ -204,6 +1511,25 @@ components:
     - Bradysia impatiens
     - Lycoriella mali
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Sciaridae
+      state: ''
+    - role: toi
+      taxon: Lycoriella ingenua
+      state: ''
+    - role: candidate
+      taxon: Lycoriella ingenua
+      state: ''
+    - role: candidate
+      taxon: Bradysia impatiens
+      state: ''
+    - role: candidate
+      taxon: Lycoriella mali
+      state: ''
   pmi:
   - assertions:
     - id: title
@@ -250,22 +1576,21 @@ components:
           present: true
           heading: Database coverage of Sciaridae
           messages:
-          - 'The reference data supports this taxon well Reasoning: The given locus for this taxon is well represented in reference database (>5 entries)'
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
         related:
           present: true
-          heading: Database coverage of species in genus Sciaridae
+          heading: Database coverage of species in genus
           coverage_percent: []
           messages:
-          - 'The analysis could not be completed because an error occurred Reasoning: Please see error messages displayed in the Database Coverage report'
-          - 'Issues encountered: No related species found in genus ''Sciaridae''. This indicates an error in the GBIF API, since we would expect at least the target species to be present.'
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
         country:
           present: true
-          heading: Database coverage of species in genus Sciaridae that occur in country of origin Netherlands
+          heading: Database coverage of species in genus that occur in country of origin Netherlands
           flag3:
-          - Flag 5.3C
+          - Flag 5.3NA
           numbers: []
           messages:
-          - 'It''s unlikely that the true taxonomic identity is another species in this genus, because no others have been recorded in the sample''s country of origin Reasoning: No species in genus have been observed in the country of origin'
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
     - id: chart_species
       type: species_membership
       value: {}
@@ -324,7 +1649,7 @@ components:
           present: true
           heading: Database coverage of species in genus Lycoriella
           coverage_percent:
-          - 17%
+          - 19%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -351,6 +1676,7 @@ components:
         - Lycoriella stylata
         - Lycoriella riparia
         - Lycoriella cochleata
+        - Lycoriella brevipila
         - Lycoriella conspicua
         - Lycoriella janetscheki
         - Lycoriella ventrosa
@@ -364,6 +1690,7 @@ components:
         - Lycoriella flavicornis
         - Lycoriella yunpleuroti
         - Lycoriella wuhongi
+        - Lycoriella weberi
         - Lycoriella venosa
         - Lycoriella unispina
         - Lycoriella tuomikoskii
@@ -379,17 +1706,11 @@ components:
         - Lycoriella suboptica
         - Lycoriella strangulata
         - Lycoriella speciosissima
-        - Lycoriella spatitergum
-        - Lycoriella solispina
         - Lycoriella similis
         - Lycoriella rubustispina
-        - Lycoriella reducta
-        - Lycoriella radicum
         - Lycoriella quadriseta
         - Lycoriella pseudolongihamata
-        - Lycoriella prominens
         - Lycoriella proconspicua
-        - Lycoriella polychaeta
         - Lycoriella polaris
         - Lycoriella pleuroti
         - Lycoriella piristylata
@@ -400,17 +1721,15 @@ components:
         - Lycoriella olschwangi
         - Lycoriella nudata
         - Lycoriella nivicola
-        - Lycoriella neogenica
-        - Lycoriella molokaiensis
         - Lycoriella minutula
         - Lycoriella maxima
+        - Lycoriella lycorielloides
         - Lycoriella longwangshana
         - Lycoriella longispina
         - Lycoriella longisetae
         - Lycoriella longirostris
         - Lycoriella longihamata
         - Lycoriella longa
-        - Lycoriella latistylata
         - Lycoriella latistyla
         - Lycoriella latilobata
         - Lycoriella lagenaria
@@ -420,22 +1739,18 @@ components:
         - Lycoriella johannseni
         - Lycoriella jipleuroti
         - Lycoriella jingpleuroti
-        - Lycoriella jauva
         - Lycoriella jakovlevi
         - Lycoriella isoacantha
         - Lycoriella inconspicua
         - Lycoriella hypacantha
         - Lycoriella huanggangshana
-        - Lycoriella hoyti
         - Lycoriella honesta
         - Lycoriella heydeni
-        - Lycoriella hardyi
         - Lycoriella haipleuroti
         - Lycoriella grandis
         - Lycoriella globiceps
         - Lycoriella glacialis
         - Lycoriella gigastyla
-        - Lycoriella gigaspina
         - Lycoriella fuscorubroides
         - Lycoriella felix
         - Lycoriella farri
@@ -451,7 +1766,6 @@ components:
         - Lycoriella cellaris
         - Lycoriella caudulla
         - Lycoriella canningsi
-        - Lycoriella caesar
         - Lycoriella brevicubitalis
         - Lycoriella brevicaudata
         - Lycoriella bispinalis
@@ -460,7 +1774,6 @@ components:
         - Lycoriella barkalovi
         - Lycoriella baishanzuna
         - Lycoriella auripila
-        - Lycoriella auberti
         - Lycoriella attenuata
         - Lycoriella approximatonervis
         - Lycoriella antrocola
@@ -469,7 +1782,6 @@ components:
         - Lycoriella altaica
         - Lycoriella aliena
         - Lycoriella acerstyla
-        - Lycoriella abrevicaudata
         - Lycoriella aberrans
         - Lycoriella abbreviata
         country/dbcov-plot-relatedCountry-toi-2b0d526396:
@@ -484,7 +1796,7 @@ components:
       value:
         related/dbcov-plot-related-toi-2b0d526396:
           Lycoriella sativae: 750
-          Lycoriella longispina: 0
+          Lycoriella longwangshana: 0
           Lycoriella abbreviata: 0
         country/dbcov-plot-relatedCountry-toi-2b0d526396:
           Lycoriella castanescens: 63
@@ -541,7 +1853,7 @@ components:
           present: true
           heading: Database coverage of species in genus Lycoriella
           coverage_percent:
-          - 17%
+          - 19%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -568,6 +1880,7 @@ components:
         - Lycoriella stylata
         - Lycoriella riparia
         - Lycoriella cochleata
+        - Lycoriella brevipila
         - Lycoriella conspicua
         - Lycoriella janetscheki
         - Lycoriella ventrosa
@@ -581,6 +1894,7 @@ components:
         - Lycoriella flavicornis
         - Lycoriella yunpleuroti
         - Lycoriella wuhongi
+        - Lycoriella weberi
         - Lycoriella venosa
         - Lycoriella unispina
         - Lycoriella tuomikoskii
@@ -596,17 +1910,11 @@ components:
         - Lycoriella suboptica
         - Lycoriella strangulata
         - Lycoriella speciosissima
-        - Lycoriella spatitergum
-        - Lycoriella solispina
         - Lycoriella similis
         - Lycoriella rubustispina
-        - Lycoriella reducta
-        - Lycoriella radicum
         - Lycoriella quadriseta
         - Lycoriella pseudolongihamata
-        - Lycoriella prominens
         - Lycoriella proconspicua
-        - Lycoriella polychaeta
         - Lycoriella polaris
         - Lycoriella pleuroti
         - Lycoriella piristylata
@@ -617,17 +1925,15 @@ components:
         - Lycoriella olschwangi
         - Lycoriella nudata
         - Lycoriella nivicola
-        - Lycoriella neogenica
-        - Lycoriella molokaiensis
         - Lycoriella minutula
         - Lycoriella maxima
+        - Lycoriella lycorielloides
         - Lycoriella longwangshana
         - Lycoriella longispina
         - Lycoriella longisetae
         - Lycoriella longirostris
         - Lycoriella longihamata
         - Lycoriella longa
-        - Lycoriella latistylata
         - Lycoriella latistyla
         - Lycoriella latilobata
         - Lycoriella lagenaria
@@ -637,22 +1943,18 @@ components:
         - Lycoriella johannseni
         - Lycoriella jipleuroti
         - Lycoriella jingpleuroti
-        - Lycoriella jauva
         - Lycoriella jakovlevi
         - Lycoriella isoacantha
         - Lycoriella inconspicua
         - Lycoriella hypacantha
         - Lycoriella huanggangshana
-        - Lycoriella hoyti
         - Lycoriella honesta
         - Lycoriella heydeni
-        - Lycoriella hardyi
         - Lycoriella haipleuroti
         - Lycoriella grandis
         - Lycoriella globiceps
         - Lycoriella glacialis
         - Lycoriella gigastyla
-        - Lycoriella gigaspina
         - Lycoriella fuscorubroides
         - Lycoriella felix
         - Lycoriella farri
@@ -668,7 +1970,6 @@ components:
         - Lycoriella cellaris
         - Lycoriella caudulla
         - Lycoriella canningsi
-        - Lycoriella caesar
         - Lycoriella brevicubitalis
         - Lycoriella brevicaudata
         - Lycoriella bispinalis
@@ -677,7 +1978,6 @@ components:
         - Lycoriella barkalovi
         - Lycoriella baishanzuna
         - Lycoriella auripila
-        - Lycoriella auberti
         - Lycoriella attenuata
         - Lycoriella approximatonervis
         - Lycoriella antrocola
@@ -686,7 +1986,6 @@ components:
         - Lycoriella altaica
         - Lycoriella aliena
         - Lycoriella acerstyla
-        - Lycoriella abrevicaudata
         - Lycoriella aberrans
         - Lycoriella abbreviata
         country/dbcov-plot-relatedCountry-candidate-2b0d526396:
@@ -701,7 +2000,7 @@ components:
       value:
         related/dbcov-plot-related-candidate-2b0d526396:
           Lycoriella sativae: 750
-          Lycoriella longispina: 0
+          Lycoriella longwangshana: 0
           Lycoriella abbreviata: 0
         country/dbcov-plot-relatedCountry-candidate-2b0d526396:
           Lycoriella castanescens: 63
@@ -766,7 +2065,7 @@ components:
           flag3:
           - Flag 5.3B
           numbers:
-          - 20/22 (91%)
+          - 20/24 (83%)
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
     - id: chart_species
@@ -779,7 +2078,6 @@ components:
         - Bradysia angustipennis
         - Bradysia polonica
         - Bradysia vagans
-        - Bradysia cellarum
         - Bradysia excelsa
         - Bradysia browni
         - Bradysia urticae
@@ -809,10 +2107,12 @@ components:
         - Bradysia atracornea
         - Bradysia subalpina
         - Bradysia normalis
+        - Bradysia giraudii
         - Bradysia longimentula
         - Bradysia pilistriata
         - Bradysia alpicola
         - Bradysia angustoocularis
+        - Bradysia tianmuensis
         - Bradysia subaprica
         - Bradysia sachalinensis
         - Bradysia praecox
@@ -832,6 +2132,7 @@ components:
         - Bradysia leucopeza
         - Bradysia heydemanni
         - Bradysia fugaca
+        - Bradysia curvula
         - Bradysia confinis
         - Bradysia subvernalis
         - Bradysia reflexa
@@ -849,7 +2150,6 @@ components:
         - Bradysia cinerascens
         - Bradysia chlorocornea
         - Bradysia arcula
-        - Neosciara trifolii
         - Bradysia zonata
         - Bradysia zizhongi
         - Bradysia zingiberis
@@ -912,7 +2212,6 @@ components:
         - Bradysia tibiaspinosa
         - Bradysia tianzei
         - Bradysia thailandina
-        - Bradysia tertiaria
         - Bradysia tenuitegmata
         - Bradysia tenuicauda
         - Bradysia tenuicalcar
@@ -943,16 +2242,16 @@ components:
         - Bradysia subaffinis
         - Bradysia stupenda
         - Bradysia stricta
+        - Bradysia stonei
         - Bradysia spissa
         - Bradysia spinostyla
         - Bradysia spinellosa
         - Bradysia spinea
         - Bradysia spicotegmata
         - Bradysia spherostyla
-        - Bradysia spec
-        - Bradysia spatitergum
         - Bradysia sordida
         - Bradysia songxiana
+        - Bradysia snyderi
         - Bradysia simulatrix
         - Bradysia simulans
         - Bradysia similigibbosa
@@ -964,12 +2263,12 @@ components:
         - Bradysia siciliensis
         - Bradysia sicelidis
         - Bradysia siberica
+        - Bradysia sexdentata
         - Bradysia serrata
         - Bradysia senilis
         - Bradysia semirufescens
         - Bradysia semihilaris
         - Bradysia semicristata
-        - Bradysia scrabricornis
         - Bradysia sauteri
         - Bradysia sarcinispina
         - Bradysia santorina
@@ -981,12 +2280,12 @@ components:
         - Bradysia rubrascuta
         - Bradysia rubra
         - Bradysia rostrata
-        - Bradysia robusta
         - Bradysia reticulata
         - Bradysia regularis
         - Bradysia regulariformis
         - Bradysia regens
         - Bradysia rectinervis
+        - Bradysia rata
         - Bradysia radicicola
         - Bradysia rabelloi
         - Bradysia quinquespina
@@ -997,7 +2296,6 @@ components:
         - Bradysia quadrata
         - Bradysia qinlingana
         - Bradysia pustulispina
-        - Bradysia pumila
         - Bradysia pugiata
         - Bradysia pteropleurostigma
         - Bradysia pseudopolonica
@@ -1018,16 +2316,17 @@ components:
         - Bradysia posthilaris
         - Bradysia portoricensis
         - Bradysia ponticula
+        - Bradysia polydentata
         - Bradysia polychaeta
+        - Bradysia plantistylata
         - Bradysia pilularia
         - Bradysia pictipes
-        - Bradysia picea
         - Bradysia phalerata
         - Bradysia petaini
         - Bradysia pernitida
         - Bradysia perfrigida
         - Bradysia pentadactyla
-        - Bradysia pellistylata
+        - Bradysia pellistyla
         - Bradysia pectinata
         - Bradysia pectibia
         - Bradysia paulistana
@@ -1038,16 +2337,15 @@ components:
         - Bradysia parareflexa
         - Bradysia paranocturna
         - Bradysia paralobata
-        - Bradysia paraflexa
         - Bradysia paradichaeta
         - Bradysia paracantha
         - Bradysia palpiclavata
         - Bradysia pallidiventris
         - Bradysia pallidipes
+        - Bradysia pallesipina
         - Bradysia ornatula
         - Bradysia optata
         - Bradysia opaca
-        - Bradysia oligocenica
         - Bradysia oelandica
         - Bradysia oculosa
         - Bradysia obtusa
@@ -1061,6 +2359,7 @@ components:
         - Bradysia novaeseelandiae
         - Bradysia noduspina
         - Bradysia nitida
+        - Bradysia ningshanana
         - Bradysia ningshana
         - Bradysia nigrochaeta
         - Bradysia nigroantennata
@@ -1071,8 +2370,8 @@ components:
         - Bradysia neotropica
         - Bradysia neoreflexa
         - Bradysia neocampestris
+        - Bradysia nemorum
         - Bradysia nedongana
-        - Bradysia mystica
         - Bradysia mutuata
         - Bradysia monospina
         - Bradysia monacantha
@@ -1106,7 +2405,6 @@ components:
         - Bradysia malitiosa
         - Bradysia magnifica
         - Bradysia maggiaensis
-        - Bradysia maestula
         - Bradysia maesta
         - Bradysia macrura
         - Bradysia macrotrichata
@@ -1158,7 +2456,6 @@ components:
         - Bradysia kraussi
         - Bradysia kopetdagica
         - Bradysia kassebeeri
-        - Bradysia kaiseri
         - Bradysia kairensis
         - Bradysia kaingangi
         - Bradysia kaihuana
@@ -1166,7 +2463,6 @@ components:
         - Bradysia janduisi
         - Bradysia ismayi
         - Bradysia irwini
-        - Bradysia irmleri
         - Bradysia inversa
         - Bradysia inundata
         - Bradysia introflexa
@@ -1207,12 +2503,13 @@ components:
         - Bradysia gabyae
         - Bradysia fuscovirgata
         - Bradysia fuscothorax
+        - Bradysia fuscipes
         - Bradysia fuscescens
         - Bradysia fusca
         - Bradysia furcatina
+        - Bradysia furcata
         - Bradysia funga
         - Bradysia fumigans
-        - Bradysia fulvicauda
         - Bradysia fulvescens
         - Bradysia fuliginosa
         - Bradysia froggatti
@@ -1229,16 +2526,13 @@ components:
         - Bradysia flaveola
         - Bradysia fimbriata
         - Bradysia filigera
-        - Bradysia felti
         - Bradysia fantula
         - Bradysia familiaris
         - Bradysia fallaciosa
         - Bradysia falciceps
         - Bradysia falcata
         - Bradysia exsequialis
-        - Bradysia exoleta
         - Bradysia exigua
-        - Bradysia excelsior
         - Bradysia evanescens
         - Bradysia entraqueensis
         - Bradysia elobata
@@ -1251,7 +2545,7 @@ components:
         - Bradysia diversispina
         - Bradysia dissinilis
         - Bradysia diplostida
-        - Bradysia dimidiata
+        - Bradysia diplosticha
         - Bradysia dimelanata
         - Bradysia diluta
         - Bradysia dilucida
@@ -1289,6 +2583,7 @@ components:
         - Bradysia cohilaris
         - Bradysia clavulata
         - Bradysia clavistylis
+        - Bradysia clavigera
         - Bradysia clara
         - Bradysia circumfilata
         - Bradysia ciliocera
@@ -1298,10 +2593,10 @@ components:
         - Bradysia chloroantennata
         - Bradysia chilensis
         - Bradysia chikuni
+        - Bradysia chikunae
         - Bradysia chenjinae
         - Bradysia chamei
         - Bradysia centidens
-        - Bradysia cavernicola
         - Bradysia cauta
         - Bradysia cardiocrivora
         - Bradysia campylura
@@ -1311,7 +2606,7 @@ components:
         - Bradysia bullata
         - Bradysia bulbigera
         - Bradysia bulbiformis
-        - Bradysia brevispinula
+        - Bradysia britannica
         - Bradysia brevipalpis
         - Bradysia brevifurcata
         - Bradysia breviallata
@@ -1321,7 +2616,6 @@ components:
         - Bradysia bororoi
         - Bradysia boninensis
         - Bradysia boliviensis
-        - Bradysia blandaformis
         - Bradysia bituberculata
         - Bradysia bispina
         - Bradysia bishopi
@@ -1341,7 +2635,6 @@ components:
         - Bradysia austera
         - Bradysia auriculata
         - Bradysia auriculariae
-        - Bradysia aubertii
         - Bradysia atrospina
         - Bradysia atrorubens
         - Bradysia aspercera
@@ -1350,7 +2643,6 @@ components:
         - Bradysia arcuans
         - Bradysia arcana
         - Bradysia apicalba
-        - Bradysia antiqua
         - Bradysia antica
         - Bradysia antemorio
         - Bradysia antehilaris
@@ -1362,7 +2654,6 @@ components:
         - Bradysia amabilis
         - Bradysia alutacea
         - Bradysia altaica
-        - Bradysia aliciae
         - Bradysia aleica
         - Bradysia albochaeta
         - Bradysia albanensis
@@ -1387,19 +2678,21 @@ components:
         - Bradysia nitidicollis
         - Bradysia flavipila
         - Bradysia hilaris
-        - Bradysia tilicola
         - Bradysia scabricornis
         - Bradysia fenestralis
         - Bradysia pallipes
         - Bradysia inusitata
         - Bradysia strenua
         - Bradysia lapponica
+        - Bradysia giraudii
         - Bradysia praecox
         - Bradysia pauperata
         - Bradysia nervosa
         - Bradysia pectoralis
         - Bradysia holsatica
         - Bradysia forficulata
+        - Bradysia sexdentata
+        - Bradysia rata
         - Bradysia chilensis
         - Bradysia bicolor
     - id: chart_counts
@@ -1408,11 +2701,11 @@ components:
       value:
         related/dbcov-plot-related-candidate-ea08427ade:
           Bradysia placida: 938
-          Bradysia monacantha: 0
+          Bradysia nemorum: 0
           Bradysia abnormalis: 0
         country/dbcov-plot-relatedCountry-candidate-ea08427ade:
           Bradysia placida: 938
-          Bradysia pallipes: 54
+          Bradysia strenua: 35
           Bradysia bicolor: 0
   - assertions:
     - id: title
@@ -1465,7 +2758,7 @@ components:
           present: true
           heading: Database coverage of species in genus Lycoriella
           coverage_percent:
-          - 17%
+          - 19%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -1492,6 +2785,7 @@ components:
         - Lycoriella stylata
         - Lycoriella riparia
         - Lycoriella cochleata
+        - Lycoriella brevipila
         - Lycoriella conspicua
         - Lycoriella janetscheki
         - Lycoriella ventrosa
@@ -1505,6 +2799,7 @@ components:
         - Lycoriella flavicornis
         - Lycoriella yunpleuroti
         - Lycoriella wuhongi
+        - Lycoriella weberi
         - Lycoriella venosa
         - Lycoriella unispina
         - Lycoriella tuomikoskii
@@ -1520,17 +2815,11 @@ components:
         - Lycoriella suboptica
         - Lycoriella strangulata
         - Lycoriella speciosissima
-        - Lycoriella spatitergum
-        - Lycoriella solispina
         - Lycoriella similis
         - Lycoriella rubustispina
-        - Lycoriella reducta
-        - Lycoriella radicum
         - Lycoriella quadriseta
         - Lycoriella pseudolongihamata
-        - Lycoriella prominens
         - Lycoriella proconspicua
-        - Lycoriella polychaeta
         - Lycoriella polaris
         - Lycoriella pleuroti
         - Lycoriella piristylata
@@ -1541,17 +2830,15 @@ components:
         - Lycoriella olschwangi
         - Lycoriella nudata
         - Lycoriella nivicola
-        - Lycoriella neogenica
-        - Lycoriella molokaiensis
         - Lycoriella minutula
         - Lycoriella maxima
+        - Lycoriella lycorielloides
         - Lycoriella longwangshana
         - Lycoriella longispina
         - Lycoriella longisetae
         - Lycoriella longirostris
         - Lycoriella longihamata
         - Lycoriella longa
-        - Lycoriella latistylata
         - Lycoriella latistyla
         - Lycoriella latilobata
         - Lycoriella lagenaria
@@ -1561,22 +2848,18 @@ components:
         - Lycoriella johannseni
         - Lycoriella jipleuroti
         - Lycoriella jingpleuroti
-        - Lycoriella jauva
         - Lycoriella jakovlevi
         - Lycoriella isoacantha
         - Lycoriella inconspicua
         - Lycoriella hypacantha
         - Lycoriella huanggangshana
-        - Lycoriella hoyti
         - Lycoriella honesta
         - Lycoriella heydeni
-        - Lycoriella hardyi
         - Lycoriella haipleuroti
         - Lycoriella grandis
         - Lycoriella globiceps
         - Lycoriella glacialis
         - Lycoriella gigastyla
-        - Lycoriella gigaspina
         - Lycoriella fuscorubroides
         - Lycoriella felix
         - Lycoriella farri
@@ -1592,7 +2875,6 @@ components:
         - Lycoriella cellaris
         - Lycoriella caudulla
         - Lycoriella canningsi
-        - Lycoriella caesar
         - Lycoriella brevicubitalis
         - Lycoriella brevicaudata
         - Lycoriella bispinalis
@@ -1601,7 +2883,6 @@ components:
         - Lycoriella barkalovi
         - Lycoriella baishanzuna
         - Lycoriella auripila
-        - Lycoriella auberti
         - Lycoriella attenuata
         - Lycoriella approximatonervis
         - Lycoriella antrocola
@@ -1610,7 +2891,6 @@ components:
         - Lycoriella altaica
         - Lycoriella aliena
         - Lycoriella acerstyla
-        - Lycoriella abrevicaudata
         - Lycoriella aberrans
         - Lycoriella abbreviata
         country/dbcov-plot-relatedCountry-candidate-7404711adf:
@@ -1625,32 +2905,20 @@ components:
       value:
         related/dbcov-plot-related-candidate-7404711adf:
           Lycoriella sativae: 750
-          Lycoriella longispina: 0
+          Lycoriella longwangshana: 0
           Lycoriella abbreviata: 0
         country/dbcov-plot-relatedCountry-candidate-7404711adf:
           Lycoriella castanescens: 63
           Lycoriella modesta: 3
           Lycoriella auripila: 0
+- id: publication_modal
   assertions:
-  - id: targets
+  - id: subjects
     type: exact
     value:
-    - role: pmi
-      taxon: Sciaridae
-      state: ''
-    - role: toi
-      taxon: Lycoriella ingenua
-      state: ''
-    - role: candidate
-      taxon: Lycoriella ingenua
-      state: ''
-    - role: candidate
-      taxon: Bradysia impatiens
-      state: ''
-    - role: candidate
-      taxon: Lycoriella mali
-      state: ''
-- id: publication_modal
+    - Publications supporting taxonomic association - Lycoriella ingenua
+    - Publications supporting taxonomic association - Bradysia impatiens
+    - Publications supporting taxonomic association - Lycoriella mali
   candidates:
   - name: Lycoriella ingenua
     assertions:
@@ -2013,13 +3281,6 @@ components:
         - Flag 4B
         explanations:
         - 'Outcome: Reference sequence sources lack diversity and may therefore be unreliable. Reasoning: Matching sequence records for this species have only 1-5 independent sources.'
-  assertions:
-  - id: subjects
-    type: exact
-    value:
-    - Publications supporting taxonomic association - Lycoriella ingenua
-    - Publications supporting taxonomic association - Bradysia impatiens
-    - Publications supporting taxonomic association - Lycoriella mali
 - id: blast_modal
   assertions:
   - id: title
@@ -6581,9 +7842,9 @@ components:
     type: exact
     value:
     - accession: PQ008449
-      alignment: 'HSP 1/1 Alignment length: 660 Identity: 100% E-value: 0 Bitscore: 1308.79 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT TAACCAGAAG
-        ATTAGTAGAA AGAGGTGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT TAACCAGAAG ATTAGTAGAA AGAGGTGCAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 AACCTTTGAT AAAATACCCT TATTTATTTG
-        ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT Query 641 CTGTACCAAC ACTTATTTTG |||||||||| |||||||||| Sbjct 644 CTGTACCAAC ACTTATTTTG'
+      alignment: 'HSP 1/1 Alignment length: 660 Identity: 100% E-value: 0 Bitscore: 1308.79 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT TAACCAGAAG ATTAGTAGAA AGAGGTGCAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 AACCTTTGAT
+        AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT Query 641 CTGTACCAAC ACTTATTTTG |||||||||| |||||||||| Sbjct 644 CTGTACCAAC ACTTATTTTG'
       rank: 1
     - accession: AF319784
       alignment: 'HSP 1/1 Alignment length: 406 Identity: 100% E-value: 0 Bitscore: 805.291 Query 238 ACGACTTAAT AATATAAGAT TTTGATTATT ACCTCCCTCC ATAACCCTTC TATTAACCAG AAGATTAGTA GAAAGAGGTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ACGACTTAAT AATATAAGAT TTTGATTATT ACCTCCCTCC ATAACCCTTC TATTAACCAG AAGATTAGTA GAAAGAGGTG Query 318 CAGGAACTGG ATGAACAGTT TATCCCCCTT TATCTTCTAC TGTATCCCAC TCAGGGGCTT CTGTAGACTT ATCTATTTTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 CAGGAACTGG ATGAACAGTT TATCCCCCTT TATCTTCTAC TGTATCCCAC TCAGGGGCTT CTGTAGACTT ATCTATTTTT Query 398 TCTTTACATT TAGCCGGAAT TTCATCAATT TTAGGTGCTG TAAATTTCAT TTCTACTATT ATTAATATAC GAGCCCCTGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 TCTTTACATT TAGCCGGAAT TTCATCAATT TTAGGTGCTG TAAATTTCAT TTCTACTATT ATTAATATAC GAGCCCCTGG Query 478 AATAACCTTT GATAAAATAC CCTTATTTAT TTGATCTGTA GGAATTACTG
@@ -6650,9 +7911,9 @@ components:
         - Lycoriella sp. BIOUG21999-A03
       rank: 35
     - accession: MG296988
-      alignment: 'HSP 1/1 Alignment length: 570 Identity: 92.30000000000001% E-value: 0 Bitscore: 781.504 Query 20 GGAGCTTGAT CTAGAATAGT CGGAACCTCT CTTAGAATCC TAATCCGAGC AGAATTAGGA TGCCCTGGTA CATTCATTGA |||||||||| |||||||||| ||| |||||| |||||||| |||| ||||| |||||||||| |||||| | |||| |||| Sbjct 07 GGAGCTTGAT CTAGAATAGT CGGGACCTCT CTTAGAATAT TAATTCGAGC AGAATTAGGA TGCCCTAATG CATTAATTGG Query 100 GGATGAACAA GTTTATAATG TAATTGTTAC AGCTCACGCT TTTGTTATAA TTTTTTTTAT AGTTATACCA ATTATAATTG ||| || ||| ||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 087 GGACGATCAA ATTTATAATG TAATTGTTAC AGCTCACGCT TTTATTATAA TTTTTTTTAT AGTTATACCA ATTATAATTG Query 180 GGGGATTTGG AAATTGATTA GTCCCATTAA TATTAAGAGC GCCTGATATA GCCTTCCCAC GACTTAATAA TATAAGATTT | || ||||| |||||||||| || ||||||| ||||||| || ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 167 GAGGTTTTGG AAATTGATTA GTTCCATTAA TATTAAGGGC ACCTGATATA GCCTTCCCAC GACTTAATAA TATAAGATTT Query 260 TGATTATTAC CTCCCTCCAT AACCCTTCTA TTAACCAGAA GATTAGTAGA
-        AAGAGGTGCA GGAACTGGAT GAACAGTTTA |||||||||| | |||||| | |||||||||| |||||||||| ||||||| || |||||| || |||||||||| |||||||||| Sbjct 247 TGATTATTAC CGCCCTCCCT AACCCTTCTA TTAACCAGAA GATTAGTTGA AAGAGGAACA GGAACTGGAT GAACAGTTTA Query 340 TCCCCCTTTA TCTTCTACTG TATCCCACTC AGGGGCTTCT GTAGACTTAT CTATTTTTTC TTTACATTTA GCCGGAATTT ||| ||| || |||||||| || ||||||| |||||||||| ||||| |||| | |||||||| |||||| ||| |||||||||| Sbjct 327 TCCTCCTCTA TCTTCTACCT TAGCCCACTC AGGGGCTTCT GTAGATTTAT CCATTTTTTC TTTACACTTA GCCGGAATTT Query 420 CATCAATTTT AGGTGCTGTA AATTTCATTT CTACTATTAT TAATATACGA GCCCCTGGAA TAACCTTTGA TAAAATACCC |||||||||| ||| || ||| |||||||||| | |||||||| |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 407 CATCAATTTT AGGGGCCGTA AATTTCATTT CAACTATTAT TAATATACGA GCCCCTGGTA TAACCTTTGA TAAAATACCC Query 500 TTATTTATTT GATCTGTAGG AATTACTGCT ACTTTACTTC TATTATCTCT ACCTGTTCTA GCAGGTGCTC TTACTATATT |||||||||| |||||||| | |||||||||| ||||||| ||||||| || ||||||| || ||||| || |||||||||| Sbjct 487 TTATTTATTT GATCTGTATG
-        AATTACTGCT GTTTTACTTT TATTATCCCT ACCTGTTTTA GCAGGAGCCA TTACTATATT Query 580 ATTAACAGAC |||||||||| Sbjct 567 ATTAACAGAC'
+      alignment: 'HSP 1/1 Alignment length: 570 Identity: 92.30000000000001% E-value: 0 Bitscore: 781.504 Query 20 GGAGCTTGAT CTAGAATAGT CGGAACCTCT CTTAGAATCC TAATCCGAGC AGAATTAGGA TGCCCTGGTA CATTCATTGA |||||||||| |||||||||| ||| |||||| |||||||| |||| ||||| |||||||||| |||||| | |||| |||| Sbjct 07 GGAGCTTGAT CTAGAATAGT CGGGACCTCT CTTAGAATAT TAATTCGAGC AGAATTAGGA TGCCCTAATG CATTAATTGG Query 100 GGATGAACAA GTTTATAATG TAATTGTTAC AGCTCACGCT TTTGTTATAA TTTTTTTTAT AGTTATACCA ATTATAATTG ||| || ||| ||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 087 GGACGATCAA ATTTATAATG TAATTGTTAC AGCTCACGCT TTTATTATAA TTTTTTTTAT AGTTATACCA ATTATAATTG Query 180 GGGGATTTGG AAATTGATTA GTCCCATTAA TATTAAGAGC GCCTGATATA GCCTTCCCAC GACTTAATAA TATAAGATTT | || ||||| |||||||||| || ||||||| ||||||| || ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 167 GAGGTTTTGG AAATTGATTA GTTCCATTAA TATTAAGGGC ACCTGATATA GCCTTCCCAC GACTTAATAA TATAAGATTT Query 260 TGATTATTAC CTCCCTCCAT AACCCTTCTA TTAACCAGAA
+        GATTAGTAGA AAGAGGTGCA GGAACTGGAT GAACAGTTTA |||||||||| | |||||| | |||||||||| |||||||||| ||||||| || |||||| || |||||||||| |||||||||| Sbjct 247 TGATTATTAC CGCCCTCCCT AACCCTTCTA TTAACCAGAA GATTAGTTGA AAGAGGAACA GGAACTGGAT GAACAGTTTA Query 340 TCCCCCTTTA TCTTCTACTG TATCCCACTC AGGGGCTTCT GTAGACTTAT CTATTTTTTC TTTACATTTA GCCGGAATTT ||| ||| || |||||||| || ||||||| |||||||||| ||||| |||| | |||||||| |||||| ||| |||||||||| Sbjct 327 TCCTCCTCTA TCTTCTACCT TAGCCCACTC AGGGGCTTCT GTAGATTTAT CCATTTTTTC TTTACACTTA GCCGGAATTT Query 420 CATCAATTTT AGGTGCTGTA AATTTCATTT CTACTATTAT TAATATACGA GCCCCTGGAA TAACCTTTGA TAAAATACCC |||||||||| ||| || ||| |||||||||| | |||||||| |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 407 CATCAATTTT AGGGGCCGTA AATTTCATTT CAACTATTAT TAATATACGA GCCCCTGGTA TAACCTTTGA TAAAATACCC Query 500 TTATTTATTT GATCTGTAGG AATTACTGCT ACTTTACTTC TATTATCTCT ACCTGTTCTA GCAGGTGCTC TTACTATATT |||||||||| |||||||| | |||||||||| ||||||| ||||||| || ||||||| || ||||| || |||||||||| Sbjct 487 TTATTTATTT
+        GATCTGTATG AATTACTGCT GTTTTACTTT TATTATCCCT ACCTGTTTTA GCAGGAGCCA TTACTATATT Query 580 ATTAACAGAC |||||||||| Sbjct 567 ATTAACAGAC'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -6695,8 +7956,8 @@ components:
       rank: 42
     - accession: KM972210
       alignment: 'HSP 1/1 Alignment length: 627 Identity: 90.10000000000001% E-value: 0 Bitscore: 751.77 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT ||| |||||| ||||| |||| |||||||||| |||||||||| || ||||||| ||||||| | ||| |||||| |||||||||| Sbjct 1 AACCTTATAT TTTATTTTTG GAGCTTGATC TAGAATAGTC GGGACCTCTC TTAGAATATT AATTCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA |||| | | ||| |||| | ||||| ||| |||||||||| |||||||||| ||||| |||| || ||||||| |||||||||| Sbjct 81 ACCCTAATGC ATTAATTGGG GATGATCAAA TTTATAATGT AATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||||| |||||||||| ||||| ||| ||||||||| | || ||||| |||||| || |||||||||| |||| ||||| Sbjct 161 GTTATACCAA TTATAATTGG TGGATTCGGA AATTGATTAA TTCCTTTAAT ATTAAGGGCT CCTGATATAG CCTTTCCACG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
-        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG |||||||||| |||||||||| |||||||||| ||||| | |||||||||| |||| || || |||| ||||| ||||| || Sbjct 241 ACTTAATAAT ATAAGATTTT GATTATTACC CCCCTCTCTC ACCCTTCTAT TAACTAGGAG ATTATTAGAA AGAGGGATAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT | |||||||| |||||| || |||||| ||| |||||||| | | | || ||| || ||||||| |||| ||||| ||||||||| Sbjct 321 GGACTGGATG AACAGTATAC CCCCCTCTAT CTTCTACTTT AGCTCATTCA GGAGCTTCTG TAGATTTATC AATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| |||||||||| || || |||| | |||||||| ||||||||| |||||||||| | ||||| || Sbjct 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGGGCGGTAA ACTTCATTTC CACTATTATT AATATACGAG CTCCTGGTAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG | | |||||| |||||||||| |||||||||| ||| || || |||||||| | ||| ||| | |||||||||| |||||||||| Sbjct 481 ATCTTTTGAT AAAATACCCT TATTTATTTG
-        ATCCGTTTGA ATTACTGCCA TTTTGCTTTT ATTATCTCTA CCTGTTCTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGG |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| ||||||| Sbjct 561 CAGGTGCTAT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGACCCAG CAGGAGG'
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG |||||||||| |||||||||| |||||||||| ||||| | |||||||||| |||| || || |||| ||||| ||||| || Sbjct 241 ACTTAATAAT ATAAGATTTT GATTATTACC CCCCTCTCTC ACCCTTCTAT TAACTAGGAG ATTATTAGAA AGAGGGATAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT | |||||||| |||||| || |||||| ||| |||||||| | | | || ||| || ||||||| |||| ||||| ||||||||| Sbjct 321 GGACTGGATG AACAGTATAC CCCCCTCTAT CTTCTACTTT AGCTCATTCA GGAGCTTCTG TAGATTTATC AATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| |||||||||| || || |||| | |||||||| ||||||||| |||||||||| | ||||| || Sbjct 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGGGCGGTAA ACTTCATTTC CACTATTATT AATATACGAG CTCCTGGTAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG | | |||||| |||||||||| |||||||||| ||| || || |||||||| | ||| ||| | |||||||||| |||||||||| Sbjct 481 ATCTTTTGAT AAAATACCCT
+        TATTTATTTG ATCCGTTTGA ATTACTGCCA TTTTGCTTTT ATTATCTCTA CCTGTTCTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGG |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| ||||||| Sbjct 561 CAGGTGCTAT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGACCCAG CAGGAGG'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -6717,8 +7978,8 @@ components:
       rank: 43
     - accession: KT623716
       alignment: 'HSP 1/1 Alignment length: 585 Identity: 89.7% E-value: 0 Bitscore: 688.337 Query 5 TTATATTTTA TCTTTGGAGC TTGATCTAGA ATAGTCGGAA CCTCTCTTAG AATCCTAATC CGAGCAGAAT TAGGATGCCC |||||||||| | |||||||| |||||||||| |||||||| | |||||||||| ||| |||| |||||||||| |||||||||| Sbjct 4 TTATATTTTA TTTTTGGAGC TTGATCTAGA ATAGTCGGGA CCTCTCTTAG AATNNTAATT CGAGCAGAAT TAGGATGCCC Query 85 TGGTACATTC ATTGAGGATG AACAAGTTTA TAATGTAATT GTTACAGCTC ACGCTTTTGT TATAATTTTT TTTATAGTTA |||||| |||| |||| | ||| |||| ||| |||||| |||||||||| | |||||| | |||||||||| |||||||||| Sbjct 84 AAATACATTA ATTGGAGATG ATCAAATTTA TAACGTAATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTTA Query 165 TACCAATTAT AATTGGGGGA TTTGGAAATT GATTAGTCCC ATTAATATTA AGAGCGCCTG ATATAGCCTT CCCACGACTT |||||||||| ||||||||| ||||| |||| ||||| |||| ||||||||| ||||| |||| ||||||| || ||||||||| Sbjct 164 TACCAATTAT AATTGGGGGT TTTGGGAATT GATTAATCCC TTTAATATTA AGAGCTCCTG ATATAGCATT TCCACGACTT Query 245 AATAATATAA GATTTTGATT ATTACCTCCC TCCATAACCC TTCTATTAAC CAGAAGATTA
-        GTAGAAAGAG GTGCAGGAAC |||||||||| |||||||||| ||||| ||| || | |||| | |||||||| ||||||||| |||||||||| | ||||||| Sbjct 244 AATAATATAA GATTTTGATT GTTACCCCCC TCTCTTACCC TACTATTAAC TAGAAGATTA GTAGAAAGAG GAACAGGAAC Query 325 TGGATGAACA GTTTATCCCC CTTTATCTTC TACTGTATCC CACTCAGGGG CTTCTGTAGA CTTATCTATT TTTTCTTTAC |||||||||| |||||||||| | ||||||| |||| || | || |||||| |||||||||| ||||| ||| ||||| |||| Sbjct 324 TGGATGAACA GTTTATCCCC CCCTATCTTC TACTTTAGCT CATTCAGGGT CTTCTGTAGA TTTATCAATT TTTTCCTTAC Query 405 ATTTAGCCGG AATTTCATCA ATTTTAGGTG CTGTAAATTT CATTTCTACT ATTATTAATA TACGAGCCCC TGGAATAACC ||||||| || |||||||||| |||||||| | | ||||| || ||||| ||| |||||||||| ||||||| || ||| ||| || Sbjct 404 ATTTAGCTGG AATTTCATCA ATTTTAGGAG CAGTAAACTT TATTTCAACT ATTATTAATA TACGAGCTCC TGGTATATCC Query 485 TTTGATAAAA TACCCTTATT TATTTGATCT GTAGGAATTA CTGCTACTTT ACTTCTATTA TCTCTACCTG TTCTAGCAGG |||||||||| ||||| |||| |||||||||| || |||||| |||| | ||| |||| ||||| |||||||||| ||||||| || Sbjct 484 TTTGATAAAA TACCCCTATT TATTTGATCT GTCTGAATTA
-        CTGCAATTTT ACTTTTATTA TCTCTACCTG TTCTAGCTGG Query 565 TGCTCTTACT ATATTATTAA CAGAC |||| ||||| |||||||||| |||| Sbjct 564 TGCTATTACT ATATTATTAA TAGAC'
+        GTAGAAAGAG GTGCAGGAAC |||||||||| |||||||||| ||||| ||| || | |||| | |||||||| ||||||||| |||||||||| | ||||||| Sbjct 244 AATAATATAA GATTTTGATT GTTACCCCCC TCTCTTACCC TACTATTAAC TAGAAGATTA GTAGAAAGAG GAACAGGAAC Query 325 TGGATGAACA GTTTATCCCC CTTTATCTTC TACTGTATCC CACTCAGGGG CTTCTGTAGA CTTATCTATT TTTTCTTTAC |||||||||| |||||||||| | ||||||| |||| || | || |||||| |||||||||| ||||| ||| ||||| |||| Sbjct 324 TGGATGAACA GTTTATCCCC CCCTATCTTC TACTTTAGCT CATTCAGGGT CTTCTGTAGA TTTATCAATT TTTTCCTTAC Query 405 ATTTAGCCGG AATTTCATCA ATTTTAGGTG CTGTAAATTT CATTTCTACT ATTATTAATA TACGAGCCCC TGGAATAACC ||||||| || |||||||||| |||||||| | | ||||| || ||||| ||| |||||||||| ||||||| || ||| ||| || Sbjct 404 ATTTAGCTGG AATTTCATCA ATTTTAGGAG CAGTAAACTT TATTTCAACT ATTATTAATA TACGAGCTCC TGGTATATCC Query 485 TTTGATAAAA TACCCTTATT TATTTGATCT GTAGGAATTA CTGCTACTTT ACTTCTATTA TCTCTACCTG TTCTAGCAGG |||||||||| ||||| |||| |||||||||| || |||||| |||| | ||| |||| ||||| |||||||||| ||||||| || Sbjct 484 TTTGATAAAA TACCCCTATT TATTTGATCT
+        GTCTGAATTA CTGCAATTTT ACTTTTATTA TCTCTACCTG TTCTAGCTGG Query 565 TGCTCTTACT ATATTATTAA CAGAC |||| ||||| |||||||||| |||| Sbjct 564 TGCTATTACT ATATTATTAA TAGAC'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -6738,9 +7999,9 @@ components:
         - Lycoriella sp. BOLD:ACG9235
       rank: 51
     - accession: MF847087
-      alignment: 'HSP 1/1 Alignment length: 546 Identity: 89.4% E-value: 4.90652e-176 Bitscore: 622.923 Query 32 AGAATAGTCG GAACCTCTCT TAGAATCCTA ATCCGAGCAG AATTAGGATG CCCTGGTACA TTCATTGAGG ATGAACAAGT |||||||||| | |||||||| |||||| || || ||||||| |||||||||| ||| |||| || |||| | |||| ||| | Sbjct 01 AGAATAGTCG GGACCTCTCT TAGAATATTA ATTCGAGCAG AATTAGGATG CCCAAATACA TTAATTGGAG ATGATCAAAT Query 112 TTATAATGTA ATTGTTACAG CTCACGCTTT TGTTATAATT TTTTTTATAG TTATACCAAT TATAATTGGG GGATTTGGAA |||||| ||| |||||||||| |||| ||||| | |||||||| |||||||||| |||||||||| |||||||||| || ||||| | Sbjct 081 TTATAACGTA ATTGTTACAG CTCATGCTTT TATTATAATT TTTTTTATAG TTATACCAAT TATAATTGGG GGTTTTGGGA Query 192 ATTGATTAGT CCCATTAATA TTAAGAGCGC CTGATATAGC CTTCCCACGA CTTAATAATA TAAGATTTTG ATTATTACCT |||||||| | ||| |||||| |||||||| | |||||||||| || |||||| |||||||||| |||||||||| ||| ||||| Sbjct 161 ATTGATTAAT CCCTTTAATA TTAAGAGCTC CTGATATAGC ATTTCCACGA CTTAATAATA TAAGATTTTG ATTGTTACCC Query 272 CCCTCCATAA CCCTTCTATT AACCAGAAGA TTAGTAGAAA GAGGTGCAGG
-        AACTGGATGA ACAGTTTATC CCCCTTTATC ||||| | | |||| ||||| ||| |||||| |||||||||| |||| |||| |||||||||| |||||||||| |||| |||| Sbjct 241 CCCTCTCTTA CCCTACTATT AACTAGAAGA TTAGTAGAAA GAGGGACAGG AACTGGATGA ACAGTTTATC CCCCCCTATC Query 352 TTCTACTGTA TCCCACTCAG GGGCTTCTGT AGACTTATCT ATTTTTTCTT TACATTTAGC CGGAATTTCA TCAATTTTAG ||||||| || | || |||| || ||||||| ||| ||||| |||||||| | |||||||||| ||||||||| |||||||||| Sbjct 321 TTCTACTTTA GCTCATTCAG GGTCTTCTGT AGATTTATCA ATTTTTTCCT TACATTTAGC TGGAATTTCA TCAATTTTAG Query 432 GTGCTGTAAA TTTCATTTCT ACTATTATTA ATATACGAGC CCCTGGAATA ACCTTTGATA AAATACCCTT ATTTATTTGA | || ||||| || ||||| |||||||||| |||||||||| ||||| ||| ||||||||| |||||||| | |||||||||| Sbjct 401 GAGCAGTAAA CTTTATTTCA ACTATTATTA ATATACGAGC TCCTGGTATA TCCTTTGATA AAATACCCCT ATTTATTTGA Query 512 TCTGTAGGAA TTACTGCTAC TTTACTTCTA TTATCTCTAC CTGTTCTAGC AGGTGCTCTT ACTATA ||||| ||| ||||||| | ||||||| || |||||||||| |||||||||| |||||| || |||||| Sbjct 481 TCTGTCTGAA TTACTGCAAT TTTACTTTTA TTATCTCTAC CTGTTCTAGC TGGTGCTATT
-        ACTATA'
+      alignment: 'HSP 1/1 Alignment length: 546 Identity: 89.4% E-value: 4.90652e-176 Bitscore: 622.923 Query 32 AGAATAGTCG GAACCTCTCT TAGAATCCTA ATCCGAGCAG AATTAGGATG CCCTGGTACA TTCATTGAGG ATGAACAAGT |||||||||| | |||||||| |||||| || || ||||||| |||||||||| ||| |||| || |||| | |||| ||| | Sbjct 01 AGAATAGTCG GGACCTCTCT TAGAATATTA ATTCGAGCAG AATTAGGATG CCCAAATACA TTAATTGGAG ATGATCAAAT Query 112 TTATAATGTA ATTGTTACAG CTCACGCTTT TGTTATAATT TTTTTTATAG TTATACCAAT TATAATTGGG GGATTTGGAA |||||| ||| |||||||||| |||| ||||| | |||||||| |||||||||| |||||||||| |||||||||| || ||||| | Sbjct 081 TTATAACGTA ATTGTTACAG CTCATGCTTT TATTATAATT TTTTTTATAG TTATACCAAT TATAATTGGG GGTTTTGGGA Query 192 ATTGATTAGT CCCATTAATA TTAAGAGCGC CTGATATAGC CTTCCCACGA CTTAATAATA TAAGATTTTG ATTATTACCT |||||||| | ||| |||||| |||||||| | |||||||||| || |||||| |||||||||| |||||||||| ||| ||||| Sbjct 161 ATTGATTAAT CCCTTTAATA TTAAGAGCTC CTGATATAGC ATTTCCACGA CTTAATAATA TAAGATTTTG ATTGTTACCC Query 272 CCCTCCATAA CCCTTCTATT AACCAGAAGA TTAGTAGAAA
+        GAGGTGCAGG AACTGGATGA ACAGTTTATC CCCCTTTATC ||||| | | |||| ||||| ||| |||||| |||||||||| |||| |||| |||||||||| |||||||||| |||| |||| Sbjct 241 CCCTCTCTTA CCCTACTATT AACTAGAAGA TTAGTAGAAA GAGGGACAGG AACTGGATGA ACAGTTTATC CCCCCCTATC Query 352 TTCTACTGTA TCCCACTCAG GGGCTTCTGT AGACTTATCT ATTTTTTCTT TACATTTAGC CGGAATTTCA TCAATTTTAG ||||||| || | || |||| || ||||||| ||| ||||| |||||||| | |||||||||| ||||||||| |||||||||| Sbjct 321 TTCTACTTTA GCTCATTCAG GGTCTTCTGT AGATTTATCA ATTTTTTCCT TACATTTAGC TGGAATTTCA TCAATTTTAG Query 432 GTGCTGTAAA TTTCATTTCT ACTATTATTA ATATACGAGC CCCTGGAATA ACCTTTGATA AAATACCCTT ATTTATTTGA | || ||||| || ||||| |||||||||| |||||||||| ||||| ||| ||||||||| |||||||| | |||||||||| Sbjct 401 GAGCAGTAAA CTTTATTTCA ACTATTATTA ATATACGAGC TCCTGGTATA TCCTTTGATA AAATACCCCT ATTTATTTGA Query 512 TCTGTAGGAA TTACTGCTAC TTTACTTCTA TTATCTCTAC CTGTTCTAGC AGGTGCTCTT ACTATA ||||| ||| ||||||| | ||||||| || |||||||||| |||||||||| |||||| || |||||| Sbjct 481 TCTGTCTGAA TTACTGCAAT TTTACTTTTA TTATCTCTAC
+        CTGTTCTAGC TGGTGCTATT ACTATA'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -6804,8 +8065,8 @@ components:
       rank: 72
     - accession: KR770852
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 86.9% E-value: 4.90652e-176 Bitscore: 622.923 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT ||| |||||| ||||| |||| |||||||||| |||||||||| ||||| || | |||| || | ||| |||||| |||||||| | Sbjct 1 AACATTATAT TTTATTTTTG GAGCTTGATC TAGAATAGTC GGAACATCAC TTAGTATATT AATTCGAGCA GAATTAGGGT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA | ||| | | || |||| | ||||| ||| |||||||||| |||||||||| ||||| || | || ||||||| |||||||||| Sbjct 81 GTCCTAATGC TTTAATTGGG GATGACCAAA TTTATAATGT AATTGTTACA GCTCATGCCT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG || ||||||| |||||||||| ||||||||| |||||| ||| | |||||||| | ||||||| |||||||| | | |||||||| Sbjct 161 GTAATACCAA TTATAATTGG AGGATTTGGA AATTGACTAG TACCATTAAT ACTAAGAGCC CCTGATATGG CTTTCCCACG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
-        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG | || ||| |||||||| | |||||||||| ||| || || |||||||| | |||| || || |||||||||| ||||| ||| Sbjct 241 GTTAAACAAT ATAAGATTCT GATTATTACC TCCTTCTTTA ACCCTTCTTT TAACTAGTAG ATTAGTAGAA AGAGGAACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| |||||| ||| || ||||| | |||||||| | ||| || ||| || || |||| | || ||||| |||||||||| Sbjct 321 GAACAGGATG AACAGTATAT CCTCCTTTGT CTTCTACTCT ATCTCATTCA GGAGCCTCTG TCGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT | ||||||| | |||||||| |||||||||| || ||||||| |||| ||||| |||||||||| |||||||||| |||| ||||| Sbjct 401 CTTCATTTAG CAGGAATTTC ATCAATTTTA GGGGCTGTAA ATTTTATTTC TACTATTATT AATATACGAG CCCCCGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG || |||||| |||||||| | |||||||||| ||||||| | || ||||||| |||| | | ||||||||| || || | | Sbjct 481 AAGTTTTGAT AAAATACCAT TATTTATTTG
-        ATCTGTATTA ATCACTGCTA TTTTATTATT ATTATCTCTT CCAGTATTGG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAA-CTTAA ATACCTCATT TTTTGATCCA GCAGGAGGGG GAGACCCAAT |||| ||| | |||||||||| |||||||| | |||| ||| | |||| ||||| |||||| || || ||||||| |||| || || Sbjct 561 CAGGAGCTAT TACTATATTA TTAACAGATC GAAATCTT-A ATACTTCATT TTTTGACCCG GCTGGAGGGG GAGATCCTAT Query 641 TCTGTACCAA CACTTATTT ||| |||||| ||||||||| Sbjct 641 TCTATACCAA CACTTATTT'
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG | || ||| |||||||| | |||||||||| ||| || || |||||||| | |||| || || |||||||||| ||||| ||| Sbjct 241 GTTAAACAAT ATAAGATTCT GATTATTACC TCCTTCTTTA ACCCTTCTTT TAACTAGTAG ATTAGTAGAA AGAGGAACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| |||||| ||| || ||||| | |||||||| | ||| || ||| || || |||| | || ||||| |||||||||| Sbjct 321 GAACAGGATG AACAGTATAT CCTCCTTTGT CTTCTACTCT ATCTCATTCA GGAGCCTCTG TCGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT | ||||||| | |||||||| |||||||||| || ||||||| |||| ||||| |||||||||| |||||||||| |||| ||||| Sbjct 401 CTTCATTTAG CAGGAATTTC ATCAATTTTA GGGGCTGTAA ATTTTATTTC TACTATTATT AATATACGAG CCCCCGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG || |||||| |||||||| | |||||||||| ||||||| | || ||||||| |||| | | ||||||||| || || | | Sbjct 481 AAGTTTTGAT AAAATACCAT
+        TATTTATTTG ATCTGTATTA ATCACTGCTA TTTTATTATT ATTATCTCTT CCAGTATTGG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAA-CTTAA ATACCTCATT TTTTGATCCA GCAGGAGGGG GAGACCCAAT |||| ||| | |||||||||| |||||||| | |||| ||| | |||| ||||| |||||| || || ||||||| |||| || || Sbjct 561 CAGGAGCTAT TACTATATTA TTAACAGATC GAAATCTT-A ATACTTCATT TTTTGACCCG GCTGGAGGGG GAGATCCTAT Query 641 TCTGTACCAA CACTTATTT ||| |||||| ||||||||| Sbjct 641 TCTATACCAA CACTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -6825,9 +8086,9 @@ components:
         - Lycoriella sp. BOLD-2016
       rank: 89
     - accession: KM910312
-      alignment: 'HSP 1/1 Alignment length: 618 Identity: 86.6% E-value: 2.50582e-159 Bitscore: 567.419 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||||||||| ||||| |||| | || ||| | || ||||| ||||| || | ||||| | ||| |||||| |||||||||| Sbjct 1 AACTTTATAT TTTATTTTTG GGGCATGAGC AAGTATAGTA GGAACATCAT TAAGAATATT AATTCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA ||||| | | ||| |||| ||||| ||| |||||||||| |||||| || || || |||| | ||||||| |||||||||| Sbjct 81 GCCCTAATGC ATTAATTGGA GATGATCAAA TTTATAATGT AATTGTAACC GCACATGCTT TCATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG || ||||||| |||||||||| ||||||||| |||||||||| | |||||||| ||||||||| || ||||||| | ||||| || Sbjct 161 GTAATACCAA TTATAATTGG AGGATTTGGA AATTGATTAG TTCCATTAAT ATTAAGAGCC CCAGATATAG CTTTCCCTCG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT TAACCAGAAG
-        ATTAGTAGAA AGAGGTGCAG | | |||||| ||||| |||| |||||||||| |||||| || || | |||| |||| ||||| |||||||||| |||||| ||| Sbjct 241 ATTAAATAAT ATAAGTTTTT GATTATTACC TCCCTCTTTA ACTTTACTAT TAACTAGAAG ATTAGTAGAA AGAGGTACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| ||| |||||| ||||| |||| || ||||| | ||| || ||| ||||| || | |||| ||||| |||||||||| Sbjct 321 GAACAGGATG AACTGTTTAT CCCCCATTAT CTGCTACTTT ATCTCATTCA GGGGCATCAG TAGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| ||||||||| || || |||| |||| ||||| ||||||||| |||||||||| | || ||||| Sbjct 401 TTACATTTAG CCGGAATTTC TTCAATTTTA GGAGCAGTAA ATTTTATTTC AACTATTATT AATATACGAG CTCCAGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG || ||||||| |||||||| | |||| ||||| |||||| | ||||| |||| |||| | || ||||||||| |||||| ||| Sbjct 481 AAGCTTTGAT AAAATACCTT TATTCATTTG
-        ATCTGTTTTA ATTACAGCTA TTTTATTACT TTTATCTCTA CCTGTTTTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCC |||| ||| | |||||||||| |||| || | | |||||||| ||| || || |||||||| Sbjct 561 CAGGAGCTAT TACTATATTA CTAACTGATC GTAACTTAAA TACTTCTTTC TTTGATCC'
+      alignment: 'HSP 1/1 Alignment length: 618 Identity: 86.6% E-value: 2.50582e-159 Bitscore: 567.419 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||||||||| ||||| |||| | || ||| | || ||||| ||||| || | ||||| | ||| |||||| |||||||||| Sbjct 1 AACTTTATAT TTTATTTTTG GGGCATGAGC AAGTATAGTA GGAACATCAT TAAGAATATT AATTCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA ||||| | | ||| |||| ||||| ||| |||||||||| |||||| || || || |||| | ||||||| |||||||||| Sbjct 81 GCCCTAATGC ATTAATTGGA GATGATCAAA TTTATAATGT AATTGTAACC GCACATGCTT TCATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG || ||||||| |||||||||| ||||||||| |||||||||| | |||||||| ||||||||| || ||||||| | ||||| || Sbjct 161 GTAATACCAA TTATAATTGG AGGATTTGGA AATTGATTAG TTCCATTAAT ATTAAGAGCC CCAGATATAG CTTTCCCTCG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG | | |||||| ||||| |||| |||||||||| |||||| || || | |||| |||| ||||| |||||||||| |||||| ||| Sbjct 241 ATTAAATAAT ATAAGTTTTT GATTATTACC TCCCTCTTTA ACTTTACTAT TAACTAGAAG ATTAGTAGAA AGAGGTACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| ||| |||||| ||||| |||| || ||||| | ||| || ||| ||||| || | |||| ||||| |||||||||| Sbjct 321 GAACAGGATG AACTGTTTAT CCCCCATTAT CTGCTACTTT ATCTCATTCA GGGGCATCAG TAGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| ||||||||| || || |||| |||| ||||| ||||||||| |||||||||| | || ||||| Sbjct 401 TTACATTTAG CCGGAATTTC TTCAATTTTA GGAGCAGTAA ATTTTATTTC AACTATTATT AATATACGAG CTCCAGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG || ||||||| |||||||| | |||| ||||| |||||| | ||||| |||| |||| | || ||||||||| |||||| ||| Sbjct 481 AAGCTTTGAT AAAATACCTT
+        TATTCATTTG ATCTGTTTTA ATTACAGCTA TTTTATTACT TTTATCTCTA CCTGTTTTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCC |||| ||| | |||||||||| |||| || | | |||||||| ||| || || |||||||| Sbjct 561 CAGGAGCTAT TACTATATTA CTAACTGATC GTAACTTAAA TACTTCTTTC TTTGATCC'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -6913,9 +8174,9 @@ components:
         - Sciaridae sp. BOLD:ACL3431
       rank: 230
     - accession: OM596857
-      alignment: 'HSP 1/1 Alignment length: 658 Identity: 85.6% E-value: 3.76699e-155 Bitscore: 553.543 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||||| ||| ||||| |||| |||||||||| ||||||||| ||||||||| | ||||| | ||| ||||| |||||||| | Sbjct 1 AACTTTNTAT TTTATTTTTG GAGCTTGATC TAGAATAGTT GGAACCTCTT TAAGAATATT AATTCGAGCT GAATTAGGTT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA |||| | | | | |||| ||||| ||| |||||||||| |||||| ||| ||||| || | || ||||||| |||||||||| Sbjct 81 GCCCAAATGC ACTAATTGGA GATGATCAAA TTTATAATGT AATTGTAACA GCTCATGCAT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||| | |||||||||| ||||||||| |||||||||| | || |||| ||||||||| || ||||||| | ||||| || Sbjct 161 GTTATACCTA TTATAATTGG AGGATTTGGA AATTGATTAG TACCTCTAAT ATTAAGAGCC CCAGATATAG CTTTCCCCCG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT TAACCAGAAG
-        ATTAGTAGAA AGAGGTGCAG | || ||| |||||||||| |||||||||| |||||| || || || ||| |||| ||||| ||||||||| ||||| ||| Sbjct 241 TTTAAACAAT ATAAGATTTT GATTATTACC TCCCTCTTTA ACTCTCTTAT TAACAAGAAG TTTAGTAGAA AGAGGAACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| |||||| || || || |||| |||| ||| | | |||||| || ||||||| | || ||||| |||||||||| Sbjct 321 GAACAGGATG AACAGTATAC CCTCCATTAT CTTCAACTCT AAGCCACTCT GGAGCTTCTG TTGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| | |||||||| ||||||||| || || || | |||| ||||| ||||||||| |||||||||| |||||||||| Sbjct 401 TTACATTTAG CAGGAATTTC TTCAATTTTA GGAGCAGTTA ATTTTATTTC AACTATTATT AATATACGAG CCCCTGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG | | |||||| |||||||||| |||||||||| || ||| | |||||||| | | ||||||| | ||| || || || ||| Sbjct 481 ATCATTTGAT AAAATACCCT TATTTATTTG GTCAGTATTA
-        ATTACTGCAA TTCTACTTCT TCTGTCTTTA CCCGTATTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT | || ||| | ||| |||||| |||||||| | |||||||||| ||| |||||| ||||| || | |||||||||| ||| |||||| Sbjct 561 CTGGAGCTAT TACAATATTA TTAACAGATC GAAACTTAAA TACATCATTT TTTGACCCGG CAGGAGGGGG AGATCCAATT Query 641 CTGTACCAAC ACTTATTT | || |||| | |||||| Sbjct 641 TTATATCAAC ATTTATTT'
+      alignment: 'HSP 1/1 Alignment length: 658 Identity: 85.6% E-value: 3.76699e-155 Bitscore: 553.543 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||||| ||| ||||| |||| |||||||||| ||||||||| ||||||||| | ||||| | ||| ||||| |||||||| | Sbjct 1 AACTTTNTAT TTTATTTTTG GAGCTTGATC TAGAATAGTT GGAACCTCTT TAAGAATATT AATTCGAGCT GAATTAGGTT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA |||| | | | | |||| ||||| ||| |||||||||| |||||| ||| ||||| || | || ||||||| |||||||||| Sbjct 81 GCCCAAATGC ACTAATTGGA GATGATCAAA TTTATAATGT AATTGTAACA GCTCATGCAT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||| | |||||||||| ||||||||| |||||||||| | || |||| ||||||||| || ||||||| | ||||| || Sbjct 161 GTTATACCTA TTATAATTGG AGGATTTGGA AATTGATTAG TACCTCTAAT ATTAAGAGCC CCAGATATAG CTTTCCCCCG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG | || ||| |||||||||| |||||||||| |||||| || || || ||| |||| ||||| ||||||||| ||||| ||| Sbjct 241 TTTAAACAAT ATAAGATTTT GATTATTACC TCCCTCTTTA ACTCTCTTAT TAACAAGAAG TTTAGTAGAA AGAGGAACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| |||||| || || || |||| |||| ||| | | |||||| || ||||||| | || ||||| |||||||||| Sbjct 321 GAACAGGATG AACAGTATAC CCTCCATTAT CTTCAACTCT AAGCCACTCT GGAGCTTCTG TTGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| | |||||||| ||||||||| || || || | |||| ||||| ||||||||| |||||||||| |||||||||| Sbjct 401 TTACATTTAG CAGGAATTTC TTCAATTTTA GGAGCAGTTA ATTTTATTTC AACTATTATT AATATACGAG CCCCTGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG | | |||||| |||||||||| |||||||||| || ||| | |||||||| | | ||||||| | ||| || || || ||| Sbjct 481 ATCATTTGAT AAAATACCCT TATTTATTTG
+        GTCAGTATTA ATTACTGCAA TTCTACTTCT TCTGTCTTTA CCCGTATTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT | || ||| | ||| |||||| |||||||| | |||||||||| ||| |||||| ||||| || | |||||||||| ||| |||||| Sbjct 561 CTGGAGCTAT TACAATATTA TTAACAGATC GAAACTTAAA TACATCATTT TTTGACCCGG CAGGAGGGGG AGATCCAATT Query 641 CTGTACCAAC ACTTATTT | || |||| | |||||| Sbjct 641 TTATATCAAC ATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -6957,9 +8218,9 @@ components:
         - Sciaridae sp. BIOUG25595-F09
       rank: 427
     - accession: KJ092370
-      alignment: 'HSP 1/1 Alignment length: 627 Identity: 85.2% E-value: 7.89386e-141 Bitscore: 505.969 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||| ||||| ||||| |||| |||| ||| | |||||||| ||||| || | ||||| | ||| |||||| |||||||||| Sbjct 1 AACTCTATAT TTTATATTTG GAGCATGAGC AAGAATAGTG GGAACATCAT TAAGAATATT AATTCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA ||||| | | ||| |||| ||||| ||| |||||||||| |||||| || || || |||| | |||||||| |||||||||| Sbjct 81 GCCCTAATGC ATTAATTGGA GATGATCAAA TTTATAATGT AATTGTAACT GCACATGCTT TCGTTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| || ||||||| | || || || Sbjct 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCC CCAGATATAG CTTTTCCTCG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT TAACCAGAAG
-        ATTAGTAGAA AGAGGTGCAG | | |||||| ||||| |||| |||||||||| ||||| || || | || | |||| || || |||||||||| ||||| ||| Sbjct 241 ATTAAATAAT ATAAGTTTTT GATTATTACC ACCCTCATTA ACTTTACTCT TAACTAGTAG ATTAGTAGAA AGAGGAACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| ||| ||||| ||||| |||| | || ||| | ||| || ||| || || |||| |||| ||||| |||||||||| Sbjct 321 GAACAGGATG AACTGTTTAC CCCCCATTAT CATCAACTTT ATCTCATTCA GGAGCATCTG TAGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| | |||||||| ||||||||| || || |||| |||| || || || |||||| ||||||||| |||| ||||| Sbjct 401 TTACATTTAG CAGGAATTTC TTCAATTTTA GGGGCAGTAA ATTTTATCTC AACAATTATT AATATACGAA CCCCAGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG || |||||| |||||||| | |||| |||| |||||| | ||||| |||| |||| | || |||||| || |||||| ||| Sbjct 481 AAGATTTGAT AAAATACCTT TATTCGTTTG ATCTGTTTTA
-        ATTACAGCTA TTTTATTACT TTTATCTTTA CCTGTTTTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGG |||| ||| | |||||||||| ||||| || | | || ||||| ||| || ||| ||||| || | ||||||| Sbjct 561 CAGGAGCTAT TACTATATTA TTAACTGATC GTAATTTAAA TACTTCTTTT TTTGACCCTG CAGGAGG'
+      alignment: 'HSP 1/1 Alignment length: 627 Identity: 85.2% E-value: 7.89386e-141 Bitscore: 505.969 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||| ||||| ||||| |||| |||| ||| | |||||||| ||||| || | ||||| | ||| |||||| |||||||||| Sbjct 1 AACTCTATAT TTTATATTTG GAGCATGAGC AAGAATAGTG GGAACATCAT TAAGAATATT AATTCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA ||||| | | ||| |||| ||||| ||| |||||||||| |||||| || || || |||| | |||||||| |||||||||| Sbjct 81 GCCCTAATGC ATTAATTGGA GATGATCAAA TTTATAATGT AATTGTAACT GCACATGCTT TCGTTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| || ||||||| | || || || Sbjct 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCC CCAGATATAG CTTTTCCTCG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG | | |||||| ||||| |||| |||||||||| ||||| || || | || | |||| || || |||||||||| ||||| ||| Sbjct 241 ATTAAATAAT ATAAGTTTTT GATTATTACC ACCCTCATTA ACTTTACTCT TAACTAGTAG ATTAGTAGAA AGAGGAACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| ||| ||||| ||||| |||| | || ||| | ||| || ||| || || |||| |||| ||||| |||||||||| Sbjct 321 GAACAGGATG AACTGTTTAC CCCCCATTAT CATCAACTTT ATCTCATTCA GGAGCATCTG TAGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| | |||||||| ||||||||| || || |||| |||| || || || |||||| ||||||||| |||| ||||| Sbjct 401 TTACATTTAG CAGGAATTTC TTCAATTTTA GGGGCAGTAA ATTTTATCTC AACAATTATT AATATACGAA CCCCAGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG || |||||| |||||||| | |||| |||| |||||| | ||||| |||| |||| | || |||||| || |||||| ||| Sbjct 481 AAGATTTGAT AAAATACCTT TATTCGTTTG
+        ATCTGTTTTA ATTACAGCTA TTTTATTACT TTTATCTTTA CCTGTTTTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGG |||| ||| | |||||||||| ||||| || | | || ||||| ||| || ||| ||||| || | ||||||| Sbjct 561 CAGGAGCTAT TACTATATTA TTAACTGATC GTAATTTAAA TACTTCTTTT TTTGACCCTG CAGGAGG'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -7106,226 +8367,3 @@ components:
     type: exact
     value:
     - Lycoriella ingenua
-
-provenance:
-  input_sequence_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
-    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - metadata
-  overview_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
-    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - summary_rows
-    - target_rows
-    - explanations
-  candidate_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
-    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - analysis_settings
-    - explanations
-    - plot
-  candidate_tab_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
-    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  blast_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
-    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - accessions
-    - later_rows
-    - selected_details
-  tree_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
-    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - tree
-  toi_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
-    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  database_coverage:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
-    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - targets
-    - details (per group/taxon)
-    - chart_species
-    - chart_counts
-    chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Sciaridae
-      charts: []
-    - role: toi
-      taxon: Lycoriella ingenua
-      charts:
-      - chart: related/dbcov-plot-related-toi-2b0d526396
-        display_order: top to bottom
-        rows: 132
-        selected:
-        - position: 1
-          species: Lycoriella sativae
-          count: 750
-        - position: 66
-          species: Lycoriella longispina
-          count: 0
-        - position: 132
-          species: Lycoriella abbreviata
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-toi-2b0d526396
-        display_order: top to bottom
-        rows: 5
-        selected:
-        - position: 1
-          species: Lycoriella castanescens
-          count: 63
-        - position: 3
-          species: Lycoriella modesta
-          count: 3
-        - position: 5
-          species: Lycoriella auripila
-          count: 0
-    - role: candidate
-      taxon: Lycoriella ingenua
-      charts:
-      - chart: related/dbcov-plot-related-candidate-2b0d526396
-        display_order: top to bottom
-        rows: 132
-        selected:
-        - position: 1
-          species: Lycoriella sativae
-          count: 750
-        - position: 66
-          species: Lycoriella longispina
-          count: 0
-        - position: 132
-          species: Lycoriella abbreviata
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-candidate-2b0d526396
-        display_order: top to bottom
-        rows: 5
-        selected:
-        - position: 1
-          species: Lycoriella castanescens
-          count: 63
-        - position: 3
-          species: Lycoriella modesta
-          count: 3
-        - position: 5
-          species: Lycoriella auripila
-          count: 0
-    - role: candidate
-      taxon: Bradysia impatiens
-      charts:
-      - chart: related/dbcov-plot-related-candidate-ea08427ade
-        display_order: top to bottom
-        rows: 606
-        selected:
-        - position: 1
-          species: Bradysia placida
-          count: 938
-        - position: 303
-          species: Bradysia monacantha
-          count: 0
-        - position: 606
-          species: Bradysia abnormalis
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-candidate-ea08427ade
-        display_order: top to bottom
-        rows: 22
-        selected:
-        - position: 1
-          species: Bradysia placida
-          count: 938
-        - position: 11
-          species: Bradysia pallipes
-          count: 54
-        - position: 22
-          species: Bradysia bicolor
-          count: 0
-    - role: candidate
-      taxon: Lycoriella mali
-      charts:
-      - chart: related/dbcov-plot-related-candidate-7404711adf
-        display_order: top to bottom
-        rows: 132
-        selected:
-        - position: 1
-          species: Lycoriella sativae
-          count: 750
-        - position: 66
-          species: Lycoriella longispina
-          count: 0
-        - position: 132
-          species: Lycoriella abbreviata
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-candidate-7404711adf
-        display_order: top to bottom
-        rows: 5
-        selected:
-        - position: 1
-          species: Lycoriella castanescens
-          count: 63
-        - position: 3
-          species: Lycoriella modesta
-          count: 3
-        - position: 5
-          species: Lycoriella auripila
-          count: 0
-  publication_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
-    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - subjects
-    - details (per group/taxon)

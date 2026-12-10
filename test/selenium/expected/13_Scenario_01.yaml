@@ -1,5 +1,449 @@
 sample_id: Scenario_01
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
+    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
+    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
+    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
+    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
+    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
+    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
+    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
+    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Spodoptera frugiperda
+      charts:
+      - chart: related/dbcov-plot-related-pmi-a9164223ee
+        display_order: top to bottom
+        rows: 39
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 20
+          species: Spodoptera descoinsi
+          count: 10
+        - position: 39
+          species: Prodenia laysanensis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-pmi-a9164223ee
+        display_order: top to bottom
+        rows: 9
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 5
+          species: Spodoptera mauritia
+          count: 26
+        - position: 9
+          species: Spodoptera apertura
+          count: 3
+    - role: toi
+      taxon: Spodoptera frugiperda
+      charts:
+      - chart: related/dbcov-plot-related-toi-a9164223ee
+        display_order: top to bottom
+        rows: 39
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 20
+          species: Spodoptera descoinsi
+          count: 10
+        - position: 39
+          species: Prodenia laysanensis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-toi-a9164223ee
+        display_order: top to bottom
+        rows: 9
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 5
+          species: Spodoptera mauritia
+          count: 26
+        - position: 9
+          species: Spodoptera apertura
+          count: 3
+    - role: candidate
+      taxon: Spodoptera frugiperda
+      charts:
+      - chart: related/dbcov-plot-related-candidate-a9164223ee
+        display_order: top to bottom
+        rows: 39
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 20
+          species: Spodoptera descoinsi
+          count: 10
+        - position: 39
+          species: Prodenia laysanensis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-candidate-a9164223ee
+        display_order: top to bottom
+        rows: 9
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 5
+          species: Spodoptera mauritia
+          count: 26
+        - position: 9
+          species: Spodoptera apertura
+          count: 3
+    - role: candidate
+      taxon: Spodoptera exigua
+      charts:
+      - chart: related/dbcov-plot-related-candidate-500699e713
+        display_order: top to bottom
+        rows: 39
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 20
+          species: Spodoptera descoinsi
+          count: 10
+        - position: 39
+          species: Prodenia laysanensis
+          count: 0
+      - chart: country/dbcov-plot-relatedCountry-candidate-500699e713
+        display_order: top to bottom
+        rows: 9
+        selected:
+        - position: 1
+          species: Spodoptera frugiperda
+          count: 4471
+        - position: 5
+          species: Spodoptera mauritia
+          count: 26
+        - position: 9
+          species: Spodoptera apertura
+          count: 3
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
+    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
+  chart_promotions:
+  - group: pmi
+    row: 0
+    subject: Spodoptera frugiperda
+    chart: related/dbcov-plot-related-pmi-a9164223ee
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_Scenario_01_2026-11-27_01_07_08.html
+    sha256: 3e0061f7dc2ae8ca43aa8b72bd18f3f836ad85c352ca68d38b0821af4a806e06
+    membership:
+    - Spodoptera frugiperda
+    - Spodoptera litura
+    - Spodoptera exigua
+    - Spodoptera eridania
+    - Spodoptera exempta
+    - Spodoptera latifascia
+    - Spodoptera dolichos
+    - Spodoptera androgea
+    - Spodoptera ornithogalli
+    - Spodoptera depravata
+    - Spodoptera cosmioides
+    - Spodoptera littoralis
+    - Spodoptera albula
+    - Spodoptera mauritia
+    - Spodoptera cilium
+    - Spodoptera pecten
+    - Spodoptera picta
+    - Spodoptera praefica
+    - Spodoptera evanida
+    - Spodoptera descoinsi
+    - Spodoptera ochrea
+    - Spodoptera umbraculata
+    - Spodoptera triturata
+    - Spodoptera pectinicornis
+    - Spodoptera teferii
+    - Spodoptera pulchella
+    - Spodoptera apertura
+    - Spodoptera hipparis
+    - Spodoptera trajiciens
+    - Spodoptera roseae
+    - Spodoptera obstans
+    - Spodoptera malagasy
+    - Spodoptera connexa
+    - Spodoptera compta
+    - Spodoptera abyssinia
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Spodoptera frugiperda
+      count: 4471
+      observed_count: 4471
+    - position: 17
+      species: Spodoptera praefica
+      count: 10
+      observed_count: 10
+    - position: 34
+      species: Spodoptera abyssinia
+      count: 0
+      observed_count: 0
+  - group: toi
+    row: 0
+    subject: Spodoptera frugiperda
+    chart: related/dbcov-plot-related-toi-a9164223ee
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_Scenario_01_2026-11-27_01_07_08.html
+    sha256: 3e0061f7dc2ae8ca43aa8b72bd18f3f836ad85c352ca68d38b0821af4a806e06
+    membership:
+    - Spodoptera frugiperda
+    - Spodoptera litura
+    - Spodoptera exigua
+    - Spodoptera eridania
+    - Spodoptera exempta
+    - Spodoptera latifascia
+    - Spodoptera dolichos
+    - Spodoptera androgea
+    - Spodoptera ornithogalli
+    - Spodoptera depravata
+    - Spodoptera cosmioides
+    - Spodoptera littoralis
+    - Spodoptera albula
+    - Spodoptera mauritia
+    - Spodoptera cilium
+    - Spodoptera pecten
+    - Spodoptera picta
+    - Spodoptera praefica
+    - Spodoptera evanida
+    - Spodoptera descoinsi
+    - Spodoptera ochrea
+    - Spodoptera umbraculata
+    - Spodoptera triturata
+    - Spodoptera pectinicornis
+    - Spodoptera teferii
+    - Spodoptera pulchella
+    - Spodoptera apertura
+    - Spodoptera hipparis
+    - Spodoptera trajiciens
+    - Spodoptera roseae
+    - Spodoptera obstans
+    - Spodoptera malagasy
+    - Spodoptera connexa
+    - Spodoptera compta
+    - Spodoptera abyssinia
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Spodoptera frugiperda
+      count: 4471
+      observed_count: 4471
+    - position: 17
+      species: Spodoptera praefica
+      count: 10
+      observed_count: 10
+    - position: 34
+      species: Spodoptera abyssinia
+      count: 0
+      observed_count: 0
+  - group: candidate
+    row: 0
+    subject: Spodoptera frugiperda
+    chart: related/dbcov-plot-related-candidate-a9164223ee
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_Scenario_01_2026-11-27_01_07_08.html
+    sha256: 3e0061f7dc2ae8ca43aa8b72bd18f3f836ad85c352ca68d38b0821af4a806e06
+    membership:
+    - Spodoptera frugiperda
+    - Spodoptera litura
+    - Spodoptera exigua
+    - Spodoptera eridania
+    - Spodoptera exempta
+    - Spodoptera latifascia
+    - Spodoptera dolichos
+    - Spodoptera androgea
+    - Spodoptera ornithogalli
+    - Spodoptera depravata
+    - Spodoptera cosmioides
+    - Spodoptera littoralis
+    - Spodoptera albula
+    - Spodoptera mauritia
+    - Spodoptera cilium
+    - Spodoptera pecten
+    - Spodoptera picta
+    - Spodoptera praefica
+    - Spodoptera evanida
+    - Spodoptera descoinsi
+    - Spodoptera ochrea
+    - Spodoptera umbraculata
+    - Spodoptera triturata
+    - Spodoptera pectinicornis
+    - Spodoptera teferii
+    - Spodoptera pulchella
+    - Spodoptera apertura
+    - Spodoptera hipparis
+    - Spodoptera trajiciens
+    - Spodoptera roseae
+    - Spodoptera obstans
+    - Spodoptera malagasy
+    - Spodoptera connexa
+    - Spodoptera compta
+    - Spodoptera abyssinia
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Spodoptera frugiperda
+      count: 4471
+      observed_count: 4471
+    - position: 17
+      species: Spodoptera praefica
+      count: 10
+      observed_count: 10
+    - position: 34
+      species: Spodoptera abyssinia
+      count: 0
+      observed_count: 0
+  - group: candidate
+    row: 1
+    subject: Spodoptera exigua
+    chart: related/dbcov-plot-related-candidate-500699e713
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_Scenario_01_2026-11-27_01_07_08.html
+    sha256: 3e0061f7dc2ae8ca43aa8b72bd18f3f836ad85c352ca68d38b0821af4a806e06
+    membership:
+    - Spodoptera frugiperda
+    - Spodoptera litura
+    - Spodoptera exigua
+    - Spodoptera eridania
+    - Spodoptera exempta
+    - Spodoptera latifascia
+    - Spodoptera dolichos
+    - Spodoptera androgea
+    - Spodoptera ornithogalli
+    - Spodoptera depravata
+    - Spodoptera cosmioides
+    - Spodoptera littoralis
+    - Spodoptera albula
+    - Spodoptera mauritia
+    - Spodoptera cilium
+    - Spodoptera pecten
+    - Spodoptera picta
+    - Spodoptera praefica
+    - Spodoptera evanida
+    - Spodoptera descoinsi
+    - Spodoptera ochrea
+    - Spodoptera umbraculata
+    - Spodoptera triturata
+    - Spodoptera pectinicornis
+    - Spodoptera teferii
+    - Spodoptera pulchella
+    - Spodoptera apertura
+    - Spodoptera hipparis
+    - Spodoptera trajiciens
+    - Spodoptera roseae
+    - Spodoptera obstans
+    - Spodoptera malagasy
+    - Spodoptera connexa
+    - Spodoptera compta
+    - Spodoptera abyssinia
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Spodoptera frugiperda
+      count: 4471
+      observed_count: 4471
+    - position: 17
+      species: Spodoptera praefica
+      count: 10
+      observed_count: 10
+    - position: 34
+      species: Spodoptera abyssinia
+      count: 0
+      observed_count: 0
 components:
 - id: input_sequence_modal
   assertions:
@@ -70,14 +514,14 @@ components:
       - '47'
       - 99.8%
       - 99.8%
-      - 74%
+      - 80%
       - NCBI BLAST
     - - Spodoptera exigua
       - '1'
       - '1'
       - 99.8%
       - 99.8%
-      - 74%
+      - 80%
       - NCBI BLAST
   - id: target_rows
     type: target_rows
@@ -85,14 +529,14 @@ components:
     - - taxon: Spodoptera frugiperda
         cells:
         - '4471'
-        - 74%
+        - 80%
         - ''
         - NCBI BLAST
         match: NA
     - - taxon: Spodoptera frugiperda
         cells:
         - '4471'
-        - 74%
+        - 80%
         - ''
         - NCBI BLAST
   - id: explanations
@@ -187,6 +631,22 @@ components:
     - Spodoptera frugiperda
     - Spodoptera exigua
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Spodoptera frugiperda
+      state: ''
+    - role: toi
+      taxon: Spodoptera frugiperda
+      state: ''
+    - role: candidate
+      taxon: Spodoptera frugiperda
+      state: ''
+    - role: candidate
+      taxon: Spodoptera exigua
+      state: ''
   pmi:
   - assertions:
     - id: title
@@ -239,7 +699,7 @@ components:
           present: true
           heading: Database coverage of species in genus Spodoptera
           coverage_percent:
-          - 74%
+          - 80%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -280,7 +740,6 @@ components:
         - Spodoptera triturata
         - Spodoptera pectinicornis
         - Spodoptera teferii
-        - Spodoptera marima
         - Spodoptera pulchella
         - Spodoptera apertura
         - Spodoptera hipparis
@@ -288,12 +747,9 @@ components:
         - Spodoptera roseae
         - Spodoptera obstans
         - Spodoptera malagasy
-        - Spodoptera excelsa
-        - Spodoptera deprivata
         - Spodoptera connexa
         - Spodoptera compta
         - Spodoptera abyssinia
-        - Prodenia laysanensis
         country/dbcov-plot-relatedCountry-pmi-a9164223ee:
         - Spodoptera frugiperda
         - Spodoptera litura
@@ -310,8 +766,8 @@ components:
       value:
         related/dbcov-plot-related-pmi-a9164223ee:
           Spodoptera frugiperda: 4471
-          Spodoptera descoinsi: 10
-          Prodenia laysanensis: 0
+          Spodoptera praefica: 10
+          Spodoptera abyssinia: 0
         country/dbcov-plot-relatedCountry-pmi-a9164223ee:
           Spodoptera frugiperda: 4471
           Spodoptera mauritia: 26
@@ -368,7 +824,7 @@ components:
           present: true
           heading: Database coverage of species in genus Spodoptera
           coverage_percent:
-          - 74%
+          - 80%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -409,7 +865,6 @@ components:
         - Spodoptera triturata
         - Spodoptera pectinicornis
         - Spodoptera teferii
-        - Spodoptera marima
         - Spodoptera pulchella
         - Spodoptera apertura
         - Spodoptera hipparis
@@ -417,12 +872,9 @@ components:
         - Spodoptera roseae
         - Spodoptera obstans
         - Spodoptera malagasy
-        - Spodoptera excelsa
-        - Spodoptera deprivata
         - Spodoptera connexa
         - Spodoptera compta
         - Spodoptera abyssinia
-        - Prodenia laysanensis
         country/dbcov-plot-relatedCountry-toi-a9164223ee:
         - Spodoptera frugiperda
         - Spodoptera litura
@@ -439,8 +891,8 @@ components:
       value:
         related/dbcov-plot-related-toi-a9164223ee:
           Spodoptera frugiperda: 4471
-          Spodoptera descoinsi: 10
-          Prodenia laysanensis: 0
+          Spodoptera praefica: 10
+          Spodoptera abyssinia: 0
         country/dbcov-plot-relatedCountry-toi-a9164223ee:
           Spodoptera frugiperda: 4471
           Spodoptera mauritia: 26
@@ -497,7 +949,7 @@ components:
           present: true
           heading: Database coverage of species in genus Spodoptera
           coverage_percent:
-          - 74%
+          - 80%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -538,7 +990,6 @@ components:
         - Spodoptera triturata
         - Spodoptera pectinicornis
         - Spodoptera teferii
-        - Spodoptera marima
         - Spodoptera pulchella
         - Spodoptera apertura
         - Spodoptera hipparis
@@ -546,12 +997,9 @@ components:
         - Spodoptera roseae
         - Spodoptera obstans
         - Spodoptera malagasy
-        - Spodoptera excelsa
-        - Spodoptera deprivata
         - Spodoptera connexa
         - Spodoptera compta
         - Spodoptera abyssinia
-        - Prodenia laysanensis
         country/dbcov-plot-relatedCountry-candidate-a9164223ee:
         - Spodoptera frugiperda
         - Spodoptera litura
@@ -568,8 +1016,8 @@ components:
       value:
         related/dbcov-plot-related-candidate-a9164223ee:
           Spodoptera frugiperda: 4471
-          Spodoptera descoinsi: 10
-          Prodenia laysanensis: 0
+          Spodoptera praefica: 10
+          Spodoptera abyssinia: 0
         country/dbcov-plot-relatedCountry-candidate-a9164223ee:
           Spodoptera frugiperda: 4471
           Spodoptera mauritia: 26
@@ -587,7 +1035,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '619'
+      - '620'
     - id: flag_text2
       type: list
       value:
@@ -625,7 +1073,7 @@ components:
           present: true
           heading: Database coverage of species in genus Spodoptera
           coverage_percent:
-          - 74%
+          - 80%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -666,7 +1114,6 @@ components:
         - Spodoptera triturata
         - Spodoptera pectinicornis
         - Spodoptera teferii
-        - Spodoptera marima
         - Spodoptera pulchella
         - Spodoptera apertura
         - Spodoptera hipparis
@@ -674,12 +1121,9 @@ components:
         - Spodoptera roseae
         - Spodoptera obstans
         - Spodoptera malagasy
-        - Spodoptera excelsa
-        - Spodoptera deprivata
         - Spodoptera connexa
         - Spodoptera compta
         - Spodoptera abyssinia
-        - Prodenia laysanensis
         country/dbcov-plot-relatedCountry-candidate-500699e713:
         - Spodoptera frugiperda
         - Spodoptera litura
@@ -696,29 +1140,19 @@ components:
       value:
         related/dbcov-plot-related-candidate-500699e713:
           Spodoptera frugiperda: 4471
-          Spodoptera descoinsi: 10
-          Prodenia laysanensis: 0
+          Spodoptera praefica: 10
+          Spodoptera abyssinia: 0
         country/dbcov-plot-relatedCountry-candidate-500699e713:
           Spodoptera frugiperda: 4471
           Spodoptera mauritia: 26
           Spodoptera apertura: 3
+- id: publication_modal
   assertions:
-  - id: targets
+  - id: subjects
     type: exact
     value:
-    - role: pmi
-      taxon: Spodoptera frugiperda
-      state: ''
-    - role: toi
-      taxon: Spodoptera frugiperda
-      state: ''
-    - role: candidate
-      taxon: Spodoptera frugiperda
-      state: ''
-    - role: candidate
-      taxon: Spodoptera exigua
-      state: ''
-- id: publication_modal
+    - Publications supporting taxonomic association - Spodoptera frugiperda
+    - Publications supporting taxonomic association - Spodoptera exigua
   candidates:
   - name: Spodoptera frugiperda
     assertions:
@@ -5542,12 +5976,6 @@ components:
         - Flag 4B
         explanations:
         - 'Outcome: Reference sequence sources lack diversity and may therefore be unreliable. Reasoning: Matching sequence records for this species have only 1-5 independent sources.'
-  assertions:
-  - id: subjects
-    type: exact
-    value:
-    - Publications supporting taxonomic association - Spodoptera frugiperda
-    - Publications supporting taxonomic association - Spodoptera exigua
 - id: blast_modal
   assertions:
   - id: title
@@ -10115,8 +10543,8 @@ components:
       rank: 1
     - accession: OL539304
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 641 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 641 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10159,8 +10587,8 @@ components:
       rank: 7
     - accession: MK492950
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 641 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 641 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10181,8 +10609,8 @@ components:
       rank: 17
     - accession: MT881730
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 17 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 97 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 177 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 257 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 337 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 417 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 497 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 577 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 657 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 257 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 337 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 417 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 497 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 577 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 657 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10203,8 +10631,8 @@ components:
       rank: 34
     - accession: MK492966
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 82 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 162 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 242 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 322 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 402 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 482 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 562 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 642 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 242 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 322 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 402 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 482 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 562 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 642 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10225,8 +10653,8 @@ components:
       rank: 68
     - accession: MK493020
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 15 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 95 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 175 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 255 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 335 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 415 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 495 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 575 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 655 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 255 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 335 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 415 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 495 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 575 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 655 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10247,8 +10675,8 @@ components:
       rank: 72
     - accession: MK493019
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 14 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 94 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 174 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 254 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 334 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 414 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 494 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 574 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 654 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 254 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 334 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 414 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 494 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 574 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 654 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10269,8 +10697,8 @@ components:
       rank: 76
     - accession: MT881754
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 21 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 101 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 181 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 261 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 341 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 421 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 501 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 581 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 661 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 261 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 341 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 421 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 501 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 581 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 661 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10291,8 +10719,8 @@ components:
       rank: 82
     - accession: OR145095
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 3 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 83 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 163 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 243 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 323 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 403 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 483 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 563 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 643 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 243 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 323 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 403 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 483 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 563 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 643 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10313,8 +10741,8 @@ components:
       rank: 98
     - accession: MK493021
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 11 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 91 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 171 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 251 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 331 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 411 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 491 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 571 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 651 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 251 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 331 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 411 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 491 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 571 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 651 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10335,8 +10763,8 @@ components:
       rank: 105
     - accession: MN068212
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 257 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 337 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 417 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 497 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 577 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 657 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 737 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 817 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 897 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 497 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 577 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 657 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 737 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 817 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 897 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10357,8 +10785,8 @@ components:
       rank: 112
     - accession: MW666000
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 39 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 119 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 199 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 279 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 359 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 439 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 519 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 599 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 679 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 279 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 359 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 439 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 519 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 599 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 679 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10467,8 +10895,8 @@ components:
       rank: 333
     - accession: MT180097
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 39 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 119 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 199 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 279 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 359 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 439 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 519 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 599 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 679 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 279 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 359 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 439 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 519 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 599 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 679 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10489,8 +10917,8 @@ components:
       rank: 407
     - accession: OQ068443
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 27 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 107 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 187 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
-        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 267 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 347 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 427 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 507 TATCATTTGA TCAAATACCT
-        TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 587 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 667 TCTTTATCAA CATTTATTT'
+        TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 267 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 347 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 427 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 507 TATCATTTGA
+        TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 587 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 667 TCTTTATCAA CATTTATTT'
       taxonomy:
       - - Domain
         - Eukaryota
@@ -10605,223 +11033,3 @@ components:
     type: exact
     value:
     - Spodoptera frugiperda
-
-provenance:
-  input_sequence_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
-    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - metadata
-  overview_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
-    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - summary_rows
-    - target_rows
-    - explanations
-  candidate_tab:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
-    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - analysis_settings
-    - explanations
-    - plot
-  candidate_tab_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
-    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  blast_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
-    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - accessions
-    - later_rows
-    - selected_details
-  tree_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
-    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - tree
-  toi_table:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
-    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - row_order
-  database_coverage:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
-    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - targets
-    - details (per group/taxon)
-    - chart_species
-    - chart_counts
-    chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Spodoptera frugiperda
-      charts:
-      - chart: related/dbcov-plot-related-pmi-a9164223ee
-        display_order: top to bottom
-        rows: 39
-        selected:
-        - position: 1
-          species: Spodoptera frugiperda
-          count: 4471
-        - position: 20
-          species: Spodoptera descoinsi
-          count: 10
-        - position: 39
-          species: Prodenia laysanensis
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-pmi-a9164223ee
-        display_order: top to bottom
-        rows: 9
-        selected:
-        - position: 1
-          species: Spodoptera frugiperda
-          count: 4471
-        - position: 5
-          species: Spodoptera mauritia
-          count: 26
-        - position: 9
-          species: Spodoptera apertura
-          count: 3
-    - role: toi
-      taxon: Spodoptera frugiperda
-      charts:
-      - chart: related/dbcov-plot-related-toi-a9164223ee
-        display_order: top to bottom
-        rows: 39
-        selected:
-        - position: 1
-          species: Spodoptera frugiperda
-          count: 4471
-        - position: 20
-          species: Spodoptera descoinsi
-          count: 10
-        - position: 39
-          species: Prodenia laysanensis
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-toi-a9164223ee
-        display_order: top to bottom
-        rows: 9
-        selected:
-        - position: 1
-          species: Spodoptera frugiperda
-          count: 4471
-        - position: 5
-          species: Spodoptera mauritia
-          count: 26
-        - position: 9
-          species: Spodoptera apertura
-          count: 3
-    - role: candidate
-      taxon: Spodoptera frugiperda
-      charts:
-      - chart: related/dbcov-plot-related-candidate-a9164223ee
-        display_order: top to bottom
-        rows: 39
-        selected:
-        - position: 1
-          species: Spodoptera frugiperda
-          count: 4471
-        - position: 20
-          species: Spodoptera descoinsi
-          count: 10
-        - position: 39
-          species: Prodenia laysanensis
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-candidate-a9164223ee
-        display_order: top to bottom
-        rows: 9
-        selected:
-        - position: 1
-          species: Spodoptera frugiperda
-          count: 4471
-        - position: 5
-          species: Spodoptera mauritia
-          count: 26
-        - position: 9
-          species: Spodoptera apertura
-          count: 3
-    - role: candidate
-      taxon: Spodoptera exigua
-      charts:
-      - chart: related/dbcov-plot-related-candidate-500699e713
-        display_order: top to bottom
-        rows: 39
-        selected:
-        - position: 1
-          species: Spodoptera frugiperda
-          count: 4471
-        - position: 20
-          species: Spodoptera descoinsi
-          count: 10
-        - position: 39
-          species: Prodenia laysanensis
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-candidate-500699e713
-        display_order: top to bottom
-        rows: 9
-        selected:
-        - position: 1
-          species: Spodoptera frugiperda
-          count: 4471
-        - position: 5
-          species: Spodoptera mauritia
-          count: 26
-        - position: 9
-          species: Spodoptera apertura
-          count: 3
-  publication_modal:
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
-    sha256: ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca
-    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
-    taxdump: '2026-05-08'
-    blastdb: 2026-07-29/subset_core_nt
-    api_cache: unknown; historical run predates current pin
-    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
-    fields:
-    - subjects
-    - details (per group/taxon)
