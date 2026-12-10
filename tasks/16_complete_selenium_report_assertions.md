@@ -4,7 +4,7 @@
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Pull request:** [#396](https://github.com/qcif/taxodactyl/pull/396) (draft)
 **Close-out:** after-code-review
-**New scope (2026-12-10):** section 13 is planned; Implementation authorization: pending explicit user instruction. Its testing decision is pending user input. The status above describes sections 1–12.
+**New scope (2026-12-10):** section 13 implemented following the user’s renewed instruction to implement the failure summary; focused automated validation completed. Manual summary review remains pending.
 **Implementation authorization:** sections 1–4 authorised on 2026-12-04; section 5 on 2026-12-06; section 6 on 2026-12-07; sections 7–10 on 2026-12-08; sections 11 and 12 on 2026-12-10 through speckit-implement.
 **Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve existing Selenium assertion values, including blanks, except the explicitly superseded related/country chart assertions in section 6. For those charts, check complete unordered species membership and up to three fixed species counts with the existing ±10% integer tolerance.
 
@@ -35,7 +35,7 @@ This brief is the authoritative copy on the task branch.
 **Requested addition (2026-12-10).** Include brief reasons beside failed or
 errored sample IDs in the Selenium Actions summary, so the reader can quickly
 recognise a familiar difference or identify something needing investigation.
-Section 13 plans this addition; it is not implemented yet.
+Section 13 implements this addition; validation evidence is recorded in Outcomes.
 
 ## Source material
 
@@ -510,9 +510,9 @@ verification → user review. No parallel work or new browser scenario is needed
 
 ## Testing decision
 
-The agreed allocation for sections 1–12 below is unchanged. Section 13's
-allocation is pending user input. Implementation authorization is separate
-from fixture acceptance and from the testing decision.
+The agreed allocation for sections 1–12 below is unchanged. The renewed
+implementation instruction covers section 13 and its focused validation.
+Manual review and fixture acceptance remain with the user.
 
 | Scope / decision date | Agent responsibility | User responsibility / baseline limits |
 | --- | --- | --- |
@@ -521,7 +521,7 @@ from fixture acceptance and from the testing decision.
 | Sections 7–10, 2026-12-08 | Write/run promotion, named-difference, tolerance, CSV, browser-mutation and CI-artifact checks. | Review drift and approve real promotions. Section 9 changes comparison policy only, preserving expected numbers. |
 | Actions summary, section 11, 2026-12-10 | Write/run renderer and workflow regression tests. | Review the summary and unexpected drift; no fixture changes are part of this scope. |
 | New chart pairs, section 12, 2026-12-10 | Write/run regression tests and real-browser validation on temporary copies of the five reported samples. | Approve real fixture/reference changes and review drift. Temporary test acceptance is not real-baseline approval. |
-| Brief failure reasons, section 13, 2026-12-10 | Pending user input: proposed agent-written/run focused renderer and existing workflow checks. | Pending user input: proposed user review of summaries and drift. No fixture or expected-result updates are required or authorised. |
+| Brief failure reasons, section 13, 2026-12-10 | Write/run focused renderer and existing workflow checks with implementation. | Review summaries and drift. No fixture or expected-result updates are required or authorised. |
 
 The user's reviewed promotions on 2026-12-09/10 (`02e22bd`, `d1c9b84`,
 `02f8679`) are the manual acceptance of drift from the November 27 reports.
@@ -620,7 +620,7 @@ generate a summary from saved evidence. No change is expected in
 `test/selenium/expected/*.yaml`, `test/selenium/expected/reports/*.html`,
 `test/core/expected/*.yaml`, flag baselines or scenario snapshots. Any newly
 observed scientific drift remains for manual user review, without automatic
-promotion. Testing/review ownership for this addition remains pending.
+promotion. Automated checks are recorded below; manual summary review remains pending.
 
 Expected changes include the scoped related/country chart migration in section 6 within `test/selenium/expected/*.yaml`, corresponding schema/collector/comparison support and focused assertion tests. `test/selenium/expected/test/` remains unchanged; `test/selenium/expected/reports/*.html` change only through user-reviewed promotion. `test/scenario_01/taxodactyl.workflow.nf.test.snap` is audit material only; other scenario snapshots, `test/core/expected/*.yaml` and `test/core/flags/*.flag` have no planned changes. Core keeps every rule check, sequence fingerprint and map filename check.
 
@@ -746,8 +746,7 @@ edits, then adds the `closed-out` PR label.
 - Section 13 shows concise, meaningful reasons for failed/errored samples
   without dumping full comparisons; limits, escaping, missing-detail behavior
   and unchanged run status are verified under the agreed testing allocation.
-  Implementation and manual review status are recorded separately. This new
-  scope remains planned pending explicit implementation instruction.
+  Implementation and manual review status are recorded separately. Implementation is complete; manual summary review remains pending.
 
 - All 20 samples have explicit coverage of the report-visible fields in the inventory, including valid empty and unavailable outcomes; no missing extractor or absent expectation silently passes.
 - New values come only from the designated reports with traceable provenance and user review; only section 6's superseded chart baselines are replaced, and core checks remain unchanged.
@@ -1195,3 +1194,28 @@ can rely on a clean or fully classified run.
 
 The per-sample hit-selection tables moved from this brief to
 `test/selenium/hit_selection.md` unchanged.
+
+
+### Brief failure reasons, 2026-12-10
+
+Implemented section 13 following the user’s renewed instruction to implement
+the Selenium failure summary in nf-test. The existing render CLI and workflow
+append/retention paths already publish the summary; no workflow YAML change
+was necessary. Failed samples now show named mismatch reasons, with at most
+three distinct reasons of 180 characters each and an omitted-reason count.
+Collection errors show a bounded meaningful line. Missing details stay visible;
+Markdown/HTML escaping and the existing 20-sample limit are preserved.
+
+Validation:
+- Test-first run: 5 new cases failed and the existing 12 summary cases passed.
+- Focused summary tests: 17 passed. Full assertion-tool suite: 132 passed.
+- Existing nf-test workflow regression checks: 3 passed, covering append,
+  artifact retention and failure propagation.
+- Synthetic saved JSON rendered through the real CLI into Markdown, HTML and
+  CSV under `/tmp/task16-failure-summary-review/`. This is synthetic evidence,
+  not a browser or remote CI run.
+
+No fixture/reference promotion or production report change was needed.
+Manual summary review and the previously recorded browser/CI validation remain
+pending. No extension hooks apply. Close-out remains after code review; the
+task stays awaiting-close-out and the close-out check will fail until then.
