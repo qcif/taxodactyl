@@ -4,6 +4,7 @@
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Pull request:** [#396](https://github.com/qcif/taxodactyl/pull/396) (draft)
 **Close-out:** after-code-review
+**New scope (2026-12-10):** section 13 is planned; Implementation authorization: pending explicit user instruction. Its testing decision is pending user input. The status above describes sections 1–12.
 **Implementation authorization:** sections 1–4 authorised on 2026-12-04; section 5 on 2026-12-06; section 6 on 2026-12-07; sections 7–10 on 2026-12-08; sections 11 and 12 on 2026-12-10 through speckit-implement.
 **Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve existing Selenium assertion values, including blanks, except the explicitly superseded related/country chart assertions in section 6. For those charts, check complete unordered species membership and up to three fixed species counts with the existing ±10% integer tolerance.
 
@@ -30,6 +31,11 @@ into the expected values. Remaining: code review, a CI run of the Selenium
 suite, and close-out (spec, docs and changelog) after code review.
 
 This brief is the authoritative copy on the task branch.
+
+**Requested addition (2026-12-10).** Include brief reasons beside failed or
+errored sample IDs in the Selenium Actions summary, so the reader can quickly
+recognise a familiar difference or identify something needing investigation.
+Section 13 plans this addition; it is not implemented yet.
 
 ## Source material
 
@@ -466,10 +472,47 @@ and provenance contract → implement paired acceptance → save/reload regressi
 checks → validate temporary copies of the reported samples → user review.
 No new suite, workflow or parallel agents are needed.
 
+### 13. Explain failed samples briefly in the Actions summary (2026-12-10)
+
+Extend `render_summary` in `test/selenium/lib/render.py`, using the saved
+`drifted` records and `error_message` already present in
+`test/selenium/test-report.json`. Build on section 11's summary and section
+8's named diagnostics. Follow the writing standards in `AGENTS.md`.
+
+- For each listed failed sample, show the affected component/assertion and
+  available subject (table row/column, taxon, chart or selected hit), plus a
+  short description of the mismatch. Distinguish membership changes, count
+  differences outside tolerance, changed values and missing observations
+  when the saved evidence supports that description.
+- Reuse the existing diagnostic identities (`field_name`) rather than raw
+  array positions alone. A suitable illustrative line is
+  `sample_A: failed — coverage chart, taxon X: species membership changed`.
+  Do not label a difference as a known issue or accepted drift automatically;
+  the description helps the user make that judgement.
+- Keep each sample to one compact bullet: at most three distinct reasons,
+  each at most 180 characters before Markdown escaping. Show `+N more`
+  when reasons are omitted. Preserve the current 20-sample limit and its
+  omitted-sample count. Keep ordering deterministic, collapse line breaks,
+  and escape sample names and reason text for Markdown/HTML.
+- For errored samples, show a bounded first meaningful error line, without
+  a traceback. For missing diagnostic details say `reason unavailable; see
+  detailed artifacts`; do not invent a cause or omit the failed sample.
+- Do not print full expected/observed structures, lists or long strings.
+  Keep the complete evidence in `review.html`, `review.csv` and
+  `test-report.json`, with the existing artifact pointer in the summary.
+- Preserve counts, pytest status, incomplete-run warnings, artifact retention
+  and append behavior in `.github/workflows/nf-test.yml`. The existing
+  `test/selenium/testkit.py render --summary-out` interface is sufficient;
+  no new browser collection or CLI option is required.
+
+Dependency: existing saved diagnostics → concise renderer reasons → focused
+verification → user review. No parallel work or new browser scenario is needed.
+
 ## Testing decision
 
-The agreed allocation below is unchanged. This cleanup adds no scope or test
-requirements. Implementation authorization is separate from fixture acceptance.
+The agreed allocation for sections 1–12 below is unchanged. Section 13's
+allocation is pending user input. Implementation authorization is separate
+from fixture acceptance and from the testing decision.
 
 | Scope / decision date | Agent responsibility | User responsibility / baseline limits |
 | --- | --- | --- |
@@ -478,6 +521,7 @@ requirements. Implementation authorization is separate from fixture acceptance.
 | Sections 7–10, 2026-12-08 | Write/run promotion, named-difference, tolerance, CSV, browser-mutation and CI-artifact checks. | Review drift and approve real promotions. Section 9 changes comparison policy only, preserving expected numbers. |
 | Actions summary, section 11, 2026-12-10 | Write/run renderer and workflow regression tests. | Review the summary and unexpected drift; no fixture changes are part of this scope. |
 | New chart pairs, section 12, 2026-12-10 | Write/run regression tests and real-browser validation on temporary copies of the five reported samples. | Approve real fixture/reference changes and review drift. Temporary test acceptance is not real-baseline approval. |
+| Brief failure reasons, section 13, 2026-12-10 | Pending user input: proposed agent-written/run focused renderer and existing workflow checks. | Pending user input: proposed user review of summaries and drift. No fixture or expected-result updates are required or authorised. |
 
 The user's reviewed promotions on 2026-12-09/10 (`02e22bd`, `d1c9b84`,
 `02f8679`) are the manual acceptance of drift from the November 27 reports.
@@ -486,6 +530,24 @@ replacement or Selenium fixture/reference promotion. Those commits are not
 blanket approval of differences found in later runs.
 
 ## Validation
+
+For section 13, once testing ownership and implementation are authorised:
+extend existing `actions_summary` cases in `test/selenium/test_assertions.py`
+to cover named mismatch reasons, multiple reasons and truncation, collection
+errors, absent details, multiline/escaped text, deterministic output and
+unchanged totals/status. Use independently constructed saved-result examples;
+assert that large expected/observed payloads and tracebacks are absent.
+Do not weaken existing failure or content assertions to obtain a passing run.
+
+Activate `source scripts/venv/bin/activate` from the repository root, then run
+`pytest test_assertions.py -q --dir expected/reports -k actions_summary` from
+`test/selenium/`. From the root run
+`PYTHONPATH=scripts python -m unittest discover -s scripts/tests -p 'test_nf_test_workflow.py' -b`.
+Render controlled saved JSON examples with the existing CLI and retain input
+JSON plus Markdown/HTML/CSV under `/tmp/task16-failure-summary-review/` for
+manual inspection. Label these as synthetic evidence, not a browser or CI run.
+The user should check that reasons identify recognisable fields, remain brief,
+and lead to the full artifact evidence. Record manual review separately.
 
 1. Capture existing fixture assertions before edits and compare them semantically afterward. Every original sample/component/group/row/assertion value, type and tolerance outside section 6 must remain unchanged. Audit the explicit related/country chart replacements separately against the designated source reports. Remove the superseded duplicate `report_values` component after moving its unique coverage into the established sections; compare legacy preservation against the pre-task fixtures, not against the duplicate additions. Verify that snapshots, core expectations and flag files have no diff, and that reference HTML changes come only from user-reviewed promotion commits.
 2. Run all 20 reports after activating the repository environment and installing Selenium prerequisites. Use the current baseline (November 27); earlier dated Outcomes record runs against the November 23 source.
@@ -548,6 +610,17 @@ user-reviewed action. Report implementation status and manual acceptance
 separately; unresolved drift must remain visible.
 
 ## Test impact and manual review
+
+Section 13 affects summary output from `test/selenium/lib/render.py` and
+focused tests in `test/selenium/test_assertions.py`; existing publication and
+failure-propagation checks are in `scripts/tests/test_nf_test_workflow.py`.
+The self-hosted `.github/workflows/nf-test.yml` already renders and appends
+`test/selenium/selenium-summary.md`. No new workflow execution is needed to
+generate a summary from saved evidence. No change is expected in
+`test/selenium/expected/*.yaml`, `test/selenium/expected/reports/*.html`,
+`test/core/expected/*.yaml`, flag baselines or scenario snapshots. Any newly
+observed scientific drift remains for manual user review, without automatic
+promotion. Testing/review ownership for this addition remains pending.
 
 Expected changes include the scoped related/country chart migration in section 6 within `test/selenium/expected/*.yaml`, corresponding schema/collector/comparison support and focused assertion tests. `test/selenium/expected/test/` remains unchanged; `test/selenium/expected/reports/*.html` change only through user-reviewed promotion. `test/scenario_01/taxodactyl.workflow.nf.test.snap` is audit material only; other scenario snapshots, `test/core/expected/*.yaml` and `test/core/flags/*.flag` have no planned changes. Core keeps every rule check, sequence fingerprint and map filename check.
 
@@ -628,6 +701,12 @@ of this planning change.
 
 Close-out remains **after-code-review**. These items are planned, not completed.
 
+- [ ] Section 13: extend `spec/tests.md` TST-024/TST-040 with bounded,
+  named per-sample failure/error reasons and full-artifact pointers; explain
+  how to read them in `docs/automated_testing.md`. Add concise failure reasons
+  to the task's `tasks/changelog.md` release note (#380). `spec/defects.md`:
+  None — this addition does not establish a separately tracked defect fix.
+
 - [ ] `spec/tests.md` TST-030/TST-031: document report-value coverage in existing
   components, fixed diverse 20-hit detail selections (all when fewer), strict
   collection/empty/missing semantics, full unordered chart membership, named
@@ -663,6 +742,12 @@ Close-out never commits or pushes. The user reviews, commits and pushes those
 edits, then adds the `closed-out` PR label.
 
 ## Completion criteria
+
+- Section 13 shows concise, meaningful reasons for failed/errored samples
+  without dumping full comparisons; limits, escaping, missing-detail behavior
+  and unchanged run status are verified under the agreed testing allocation.
+  Implementation and manual review status are recorded separately. This new
+  scope remains planned pending explicit implementation instruction.
 
 - All 20 samples have explicit coverage of the report-visible fields in the inventory, including valid empty and unavailable outcomes; no missing extractor or absent expectation silently passes.
 - New values come only from the designated reports with traceable provenance and user review; only section 6's superseded chart baselines are replaced, and core checks remain unchanged.
