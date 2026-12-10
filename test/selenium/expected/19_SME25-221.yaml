@@ -9,6 +9,25 @@ components:
   - id: dna_sequence
     type: contains
     value: CATAAAGATATTGGTACATT
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - COI
+    - - Preliminary ID
+      - Eupodidae
+    - - Taxa of interest
+      - Eupodidae
+    - - Country
+      - ''
+    - - Host
+      - Kiwi Fruit
+    - - Classification
+      - ''
+    - - Sequencing platform
+      - ''
+    - - Sequencing read coverage
+      - ''
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -43,6 +62,32 @@ components:
   - id: matching_species_weak
     type: int
     value: '232'
+  - id: summary_rows
+    type: exact
+    value:
+    - - No candidates identified
+  - id: target_rows
+    type: target_rows
+    value:
+    - - taxon: Eupodidae
+        cells:
+        - '4734'
+        - '-'
+        - ''
+        - NCBI BLAST
+        match: NA
+    - - taxon: Eupodidae
+        cells:
+        - '4734'
+        - '-'
+        - ''
+        - NCBI BLAST
+  - id: explanations
+    type: exact
+    value:
+    - 'Outcome: Identification not possible (potential unknown species). Reasoning: No candidate species matched.'
+    - 'Outcome: Cannot confirm or reject the preliminary ID. Reasoning: Insufficient evidence due to inconclusive taxonomy of the sample.'
+    - 'Outcome: None of the taxa of interest matched the candidates species. Reasoning: Taxon of interest NOT detected in candidate species.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -72,6 +117,20 @@ components:
   - id: lowest_hit
     type: float
     value: '82.4'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - 'Outcome: Identification not possible (potential unknown species). Reasoning: No candidate species matched.'
+  - id: plot
+    type: exact
+    value: []
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -95,6 +154,10 @@ components:
   - id: publication
     type: list
     value: []
+  - id: row_order
+    type: exact
+    value:
+    - No candidate species identified
 - id: database_coverage
   pmi:
   - assertions:
@@ -125,22 +188,43 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Eupodidae. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages: []
+        target:
+          present: true
+          heading: Database coverage of Eupodidae
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        related:
+          present: true
+          heading: Database coverage of species in genus
+          coverage_percent: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        country:
+          present: true
+          heading: Database coverage of species in genus that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   toi:
   - assertions:
     - id: title
@@ -170,25 +254,60 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Eupodidae. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages: []
+        target:
+          present: true
+          heading: Database coverage of Eupodidae
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        related:
+          present: true
+          heading: Database coverage of species in genus
+          coverage_percent: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        country:
+          present: true
+          heading: Database coverage of species in genus that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   candidate: []
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Eupodidae
+      state: ''
+    - role: toi
+      taxon: Eupodidae
+      state: ''
 - id: publication_modal
   candidates: []
+  assertions:
+  - id: subjects
+    type: exact
+    value: []
 - id: blast_modal
   assertions:
   - id: title
@@ -248,6 +367,4925 @@ components:
   - id: species
     type: contains
     value: Eupodidae sp. BIOUG24235-D06
+  - id: accessions
+    type: exact
+    value:
+    - MG314115
+    - MF748648
+    - MN358218
+    - MG316614
+    - JX836859
+    - MG314036
+    - JX834440
+    - KM834912
+    - MN359021
+    - KR096155
+    - KR097560
+    - KR103484
+    - KR096186
+    - MG312766
+    - MG319666
+    - KT619244
+    - KT621660
+    - MG310862
+    - MF752303
+    - MN352489
+    - KR104517
+    - KR102801
+    - KT619521
+    - KT621818
+    - MF751264
+    - KR100149
+    - KR096537
+    - KR099781
+    - KT622269
+    - MG318938
+    - MG321080
+    - KR103674
+    - KR099400
+    - KR098851
+    - KR099370
+    - KR100879
+    - MG315514
+    - KR095774
+    - KR100989
+    - KR098196
+    - MN680519
+    - MG316379
+    - MF750056
+    - KR097001
+    - KR104573
+    - MF748442
+    - MF751239
+    - MG318603
+    - KM839652
+    - KR099648
+    - KR096911
+    - MN355035
+    - KR104334
+    - KR097527
+    - MF749082
+    - KR097242
+    - KR101582
+    - KR096893
+    - MF752372
+    - KM831618
+    - MN354138
+    - MN351407
+    - KR070027
+    - KR070177
+    - MN349710
+    - MN352959
+    - MN352573
+    - KR100505
+    - KR099879
+    - MF748903
+    - MG513057
+    - JX834846
+    - MN356759
+    - MN362163
+    - MN359310
+    - KJ841746
+    - KR096359
+    - KR097749
+    - KR100461
+    - MG314049
+    - KM826043
+    - KP979207
+    - KR104274
+    - KM824370
+    - KR102236
+    - KR096989
+    - KT708373
+    - KT705557
+    - MG316065
+    - KM825924
+    - MG318237
+    - MG319576
+    - MG316008
+    - MG509621
+    - JX837361
+    - JX836220
+    - MN360608
+    - KM824743
+    - KM831474
+    - KR069979
+    - KR102047
+    - MG315262
+    - MG313677
+    - MN362767
+    - MN359427
+    - KR095771
+    - KR099892
+    - MN350996
+    - KT707078
+    - MG317526
+    - KR097899
+    - MG312801
+    - MG311831
+    - MG318739
+    - MG316463
+    - MG314217
+    - MG316907
+    - MG310962
+    - MG315189
+    - MG508180
+    - KP979339
+    - KR105022
+    - KR097931
+    - KM826870
+    - KM834163
+    - KR097539
+    - KR097528
+    - KR097502
+    - KR104956
+    - MG317726
+    - MG311803
+    - KJ841747
+    - JF273077
+    - KJ841744
+    - OP524387
+    - KR101103
+    - MG311666
+    - MN363822
+    - MG318907
+    - MN363751
+    - MN354289
+    - KR097198
+    - KR096283
+    - KR098742
+    - KR104413
+    - KM839317
+    - KR100475
+    - KM839498
+    - KR099815
+    - KR097716
+    - KM835981
+    - MG315633
+    - KR101892
+    - KR098076
+    - MG310416
+    - KT624174
+    - KT620121
+    - KR099035
+    - MG313217
+    - MG313332
+    - MG314072
+    - MG314622
+    - MN364217
+    - MG312087
+    - MG310817
+    - MG312101
+    - MN354349
+    - MN352510
+    - KR097199
+    - KR096760
+    - MG311154
+    - MG314777
+    - MG319390
+    - KR103744
+    - MG318597
+    - KM831458
+    - MG318852
+    - MG315568
+    - MG311792
+    - MG314844
+    - MG313803
+    - MG312788
+    - MG310673
+    - MG311084
+    - KT620075
+    - KT619864
+    - MG318132
+    - KR098751
+    - KT621594
+    - KR097886
+    - MG510318
+    - MN362294
+    - KM831239
+    - KM825224
+    - MN352556
+    - MN353238
+    - KR100078
+    - KR096858
+    - KR070602
+    - KR097759
+    - KR103369
+    - KM824467
+    - KR102154
+    - KR102721
+    - KR070725
+    - KM829956
+    - KM840027
+    - KR100153
+    - KT620263
+    - KR104964
+    - MG314955
+    - KT619974
+    - MG314182
+    - MG314383
+    - KT624059
+    - KT621553
+    - KT619272
+    - MG320999
+    - KT620104
+    - KT624113
+    - MG312449
+    - KT619379
+    - KT623791
+    - MG312037
+    - MG312392
+    - MG311960
+    - MG310689
+    - KT623168
+    - KT620102
+    - KT621638
+    - MG312320
+    - MG319238
+    - KT623257
+    - KT624083
+    - MG314749
+    - MG311681
+    - MG312953
+    - MG314322
+    - MG320702
+    - KT623979
+    - KR097946
+    - MG316250
+    - MG320226
+    - MG314045
+    - JX834807
+    - MN349663
+    - KM837000
+    - KR096844
+    - KM834675
+    - KR069251
+    - KM832639
+    - MG320734
+    - KR103628
+    - KR096955
+    - KR098790
+    - KM828945
+    - KR101586
+    - MG320004
+    - MG312673
+    - KR103836
+    - MG318449
+    - MG310794
+    - MG314943
+    - KT619472
+    - KT619903
+    - KT620151
+    - KJ841743
+    - MG320767
+    - MG317861
+    - MG311042
+    - KM832169
+    - MG318689
+    - KT623967
+    - KT619557
+    - KT622939
+    - MG312476
+    - KM832436
+    - MF747281
+    - MG514876
+    - MN358517
+    - KR104827
+    - KR096973
+    - KM825457
+    - KR098973
+    - KT622158
+    - KR102800
+    - KT621412
+    - KT707146
+    - MG319541
+    - KT620844
+    - KT620431
+    - KR070103
+    - KT624107
+    - MN352690
+    - KM831296
+    - MG321096
+    - KT623805
+    - KR097246
+    - KR104233
+    - KR070202
+    - KR100613
+    - MN351448
+    - MG320305
+    - KR100480
+    - KR104732
+    - KJ841750
+    - JF784676
+    - JF784671
+    - MG318198
+    - KR101356
+    - MG316419
+    - MG310816
+    - MG310630
+    - MG311431
+    - MG316320
+    - MG319865
+    - MG310543
+    - MG317179
+    - MG310412
+    - MG312980
+    - KM832352
+    - MN350003
+    - KT620060
+    - KR070163
+    - KT707269
+    - KT707588
+    - MN350821
+    - KT619387
+    - KM840577
+    - MN360535
+    - KT622514
+    - KT619671
+    - MN349766
+    - KT621653
+    - KR099349
+    - KR101115
+    - KR097075
+    - KR099547
+    - KR097023
+    - KM838969
+    - KM832212
+    - KR095998
+    - KR069754
+    - MG314006
+    - MG317083
+    - MG318483
+    - KR102259
+    - KR105044
+    - MG317954
+    - MG321023
+    - OZ286025
+    - MG317511
+    - KR101373
+    - MF751910
+    - MF748194
+    - MF745037
+    - MF750090
+    - MN360795
+    - MN364287
+    - MN362206
+    - KM834679
+    - KR098953
+    - KT707836
+    - KR097790
+    - KR069540
+    - KR102803
+    - KM838468
+    - KM828295
+    - KM839519
+    - KR069219
+    - KM825697
+    - KM831828
+    - KM830071
+    - KJ841749
+    - MG315279
+    - MG312385
+    - MG312520
+    - MG318262
+    - MG320937
+    - KT620843
+    - KR099463
+    - MG316718
+    - MG509214
+    - MN352422
+    - MN354794
+    - KM828439
+    - KR099485
+    - KR105051
+    - KR101531
+    - KR100338
+    - KR099248
+    - KR097907
+    - KR100700
+    - HE659612
+    - KR069216
+    - KR096821
+    - OP431036
+    - KR099062
+    - KR096038
+    - KM838217
+    - MF744644
+    - KM840496
+    - MN360423
+    - KM836667
+    - MN361440
+    - MN361669
+    - MN358589
+    - MN358851
+    - MN361494
+    - KM828781
+    - KM834153
+    - KM832825
+    - KM826096
+    - KM834355
+    - KM828248
+    - KR070032
+    - KR069311
+    - KR097825
+    - KM836411
+    - KR070228
+    - KR098119
+    - MG507559
+    - MG514306
+    - MN361366
+    - MN356581
+    - MN359992
+    - HM907404
+    - KR095980
+    - KM837754
+    - KR097846
+    - KM825302
+    - KM839264
+    - KR105100
+    - KR096950
+    - MN351634
+    - KR099666
+    - MH921577
+    - OP524376
+    - KR103096
+    - KR096683
+    - KR099829
+    - KY491669
+    - KR101660
+    - KR095684
+    - MG509612
+    - KR103666
+    - MN350478
+    - MN353931
+    - KR097794
+    - KR096164
+    - KM838601
+    - KR100855
+    - KM824850
+    - KR098202
+    - KR103347
+    - KR098059
+    - MG316425
+    - KR102607
+    - OR200939
+    - KR100287
+    - KR097945
+    - MG093654
+    - MN350038
+    - KM834557
+    - KM839361
+    - KM838948
+    - KR105106
+    - JF262050
+    - PV033868
+    - KR097795
+    - MG508641
+    - MN358767
+    - MN359068
+    - KF549505
+    - KM834051
+    - KR096144
+    - KR095828
+    - KR098075
+    - KM830078
+    - KM837649
+    - MG312662
+    - KR097802
+    - KM838573
+    - MG312713
+    - MG319968
+    - KR095854
+    - KR102420
+    - KR104780
+    - MG316554
+    - KM836168
+    - MG312139
+    - KM825529
+    - KM826693
+    - MG742171
+    - KR103725
+    - MG315963
+    - MN352165
+    - MN348042
+    - KR099814
+    - MG314556
+  - id: later_rows
+    type: exact
+    value:
+    - - '2'
+      - MF748648
+      - Eupodidae sp. BIOUG21163-D10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '620'
+      - 86.2%
+      - '547.597'
+      - '2.41e-153'
+      - 90.8%
+    - - '3'
+      - MN358218
+      - Eupodidae sp. BOLD:ACV5502 voucher BIOUG23551-C09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '621'
+      - 86.1%
+      - '541.65'
+      - '1.48e-151'
+      - 90.9%
+    - - '4'
+      - MG316614
+      - Eupodidae sp. BIOUG25723-B03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '614'
+      - 86.1%
+      - '535.703'
+      - '9.16e-150'
+      - 89.9%
+    - - '5'
+      - JX836859
+      - Eupodidae sp. BOLD:AAM8013 voucher BIOUG01193-28 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 86.0%
+      - '567.419'
+      - '2.60e-159'
+      - 95.2%
+    - - '6'
+      - MG314036
+      - Eupodidae sp. BIOUG16633-A06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '620'
+      - 86.0%
+      - '539.668'
+      - '5.87e-151'
+      - 90.8%
+    - - '7'
+      - JX834440
+      - Eupodidae sp. BOLD:ABV1856 voucher BIOUG01180-03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '555'
+      - 85.9%
+      - '474.253'
+      - '2.89e-131'
+      - 81.3%
+    - - '8'
+      - KM834912
+      - Eupodidae sp. BOLD:ACJ7499 voucher BIOUG08426-E10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '464'
+      - 85.7%
+      - '389.016'
+      - '1.32e-105'
+      - 67.9%
+    - - '9'
+      - MN359021
+      - Eupodidae sp. BOLD:ACY2511 voucher BIOUG23551-G05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '615'
+      - 85.6%
+      - '513.898'
+      - '3.36e-143'
+      - 90.0%
+    - - '10'
+      - KR096155
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG12089-F10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 85.6%
+      - '476.235'
+      - '7.30e-132'
+      - 83.7%
+    - - '11'
+      - KR097560
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11734-E08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 85.6%
+      - '476.235'
+      - '7.30e-132'
+      - 83.7%
+    - - '12'
+      - KR103484
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG12094-F02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 85.6%
+      - '468.306'
+      - '1.78e-129'
+      - 82.6%
+    - - '13'
+      - KR096186
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11670-H11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '559'
+      - 85.6%
+      - '466.324'
+      - '7.03e-129'
+      - 81.8%
+    - - '14'
+      - MG312766
+      - Eupodidae sp. BIOUG25925-C03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '577'
+      - 85.5%
+      - '478.217'
+      - '1.85e-132'
+      - 84.5%
+    - - '15'
+      - MG319666
+      - Eupodidae sp. BIOUG25723-C04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '460'
+      - 85.5%
+      - '381.087'
+      - '3.21e-103'
+      - 67.3%
+    - - '16'
+      - KT619244
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG20565-H01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '460'
+      - 85.5%
+      - '381.087'
+      - '3.21e-103'
+      - 67.3%
+    - - '17'
+      - KT621660
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-G08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '460'
+      - 85.5%
+      - '381.087'
+      - '3.21e-103'
+      - 67.3%
+    - - '18'
+      - MG310862
+      - Eupodidae sp. BIOUG24224-E02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '460'
+      - 85.5%
+      - '381.087'
+      - '3.21e-103'
+      - 67.3%
+    - - '19'
+      - MF752303
+      - Eupodidae sp. BIOUG18712-E11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 85.4%
+      - '535.703'
+      - '9.16e-150'
+      - 96.3%
+    - - '20'
+      - MN352489
+      - Eupodidae sp. BOLD:ADD2126 voucher BIOUG30424-F07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '637'
+      - 85.4%
+      - '517.863'
+      - '2.15e-144'
+      - 93.3%
+    - - '21'
+      - KR104517
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG13379-C04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 85.4%
+      - '460.377'
+      - '4.34e-127'
+      - 82.6%
+    - - '22'
+      - KR102801
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11943-H08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 85.4%
+      - '460.377'
+      - '4.34e-127'
+      - 82.6%
+    - - '23'
+      - KT619521
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-H08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '451'
+      - 85.4%
+      - '371.175'
+      - '3.09e-100'
+      - 66.0%
+    - - '24'
+      - KT621818
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-B02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '451'
+      - 85.4%
+      - '371.175'
+      - '3.09e-100'
+      - 66.0%
+    - - '25'
+      - MF751264
+      - Eupodidae sp. BIOUG19501-B08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '653'
+      - 85.3%
+      - '533.721'
+      - '3.62e-149'
+      - 95.6%
+    - - '26'
+      - KR100149
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11976-D10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '594'
+      - 85.3%
+      - '480.2'
+      - '4.68e-133'
+      - 87.0%
+    - - '27'
+      - KR096537
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11112-B04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 85.3%
+      - '456.413'
+      - '6.77e-126'
+      - 82.9%
+    - - '28'
+      - KR099781
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11943-B07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '559'
+      - 85.3%
+      - '450.466'
+      - '4.18e-124'
+      - 81.8%
+    - - '29'
+      - KT622269
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-C11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '455'
+      - 85.3%
+      - '371.175'
+      - '3.09e-100'
+      - 66.6%
+    - - '30'
+      - MG318938
+      - Eupodidae sp. BIOUG23546-G07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 85.2%
+      - '527.774'
+      - '2.23e-147'
+      - 95.8%
+    - - '31'
+      - MG321080
+      - Eupodidae sp. BIOUG25167-C10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 85.2%
+      - '527.774'
+      - '2.23e-147'
+      - 95.8%
+    - - '32'
+      - KR103674
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG12738-C09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 85.2%
+      - '460.377'
+      - '4.34e-127'
+      - 83.7%
+    - - '33'
+      - KR099400
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11718-D08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 85.1%
+      - '452.448'
+      - '1.06e-124'
+      - 83.7%
+    - - '34'
+      - KR098851
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11670-H01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 85.1%
+      - '452.448'
+      - '1.06e-124'
+      - 83.7%
+    - - '35'
+      - KR099370
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG10983-C12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 85.1%
+      - '452.448'
+      - '1.06e-124'
+      - 83.7%
+    - - '36'
+      - KR100879
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG13379-H10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 85.1%
+      - '448.484'
+      - '1.65e-123'
+      - 82.9%
+    - - '37'
+      - MG315514
+      - Eupodidae sp. BIOUG31066-B06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 85.1%
+      - '448.484'
+      - '1.65e-123'
+      - 82.9%
+    - - '38'
+      - KR095774
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG13379-F09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '561'
+      - 85.1%
+      - '446.501'
+      - '6.52e-123'
+      - 82.1%
+    - - '39'
+      - KR100989
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG13397-D06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '559'
+      - 85.1%
+      - '442.537'
+      - '1.02e-121'
+      - 81.8%
+    - - '40'
+      - KR098196
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11879-B03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '558'
+      - 85.1%
+      - '440.554'
+      - '4.02e-121'
+      - 81.7%
+    - - '41'
+      - MN680519
+      - Eupodes sp. BOLD:AAF9196 voucher CHARS00253-C04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '653'
+      - 85.0%
+      - '509.934'
+      - '5.24e-142'
+      - 95.6%
+    - - '42'
+      - MG316379
+      - Eupodidae sp. BIOUG26316-A09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '596'
+      - 85.0%
+      - '468.306'
+      - '1.78e-129'
+      - 87.3%
+    - - '43'
+      - MF750056
+      - Eupodidae sp. BIOUG19504-C10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '585'
+      - 85.0%
+      - '462.359'
+      - '1.10e-127'
+      - 85.7%
+    - - '44'
+      - KR097001
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG13379-G08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 85.0%
+      - '444.519'
+      - '2.58e-122'
+      - 82.6%
+    - - '45'
+      - KR104573
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11976-C08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 85.0%
+      - '444.519'
+      - '2.58e-122'
+      - 82.6%
+    - - '46'
+      - MF748442
+      - Eupodidae sp. BIOUG12945-A10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '563'
+      - 85.0%
+      - '442.537'
+      - '1.02e-121'
+      - 82.4%
+    - - '47'
+      - MF751239
+      - Eupodidae sp. BIOUG12114-A04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '467'
+      - 85.0%
+      - '371.175'
+      - '3.09e-100'
+      - 68.4%
+    - - '48'
+      - MG318603
+      - Eupodidae sp. BIOUG26737-G04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '464'
+      - 85.0%
+      - '367.211'
+      - '4.82e-99'
+      - 67.9%
+    - - '49'
+      - KM839652
+      - Eupodidae sp. BOLD:ACE1359 voucher BIOUG04392-F06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 84.9%
+      - '511.916'
+      - '1.33e-142'
+      - 95.8%
+    - - '50'
+      - KR099648
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG13379-D09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '620'
+      - 84.9%
+      - '484.164'
+      - '3.00e-134'
+      - 90.8%
+    - - '51'
+      - KR096911
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG10841-G08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '612'
+      - 84.9%
+      - '474.253'
+      - '2.89e-131'
+      - 89.6%
+    - - '52'
+      - MN355035
+      - Eupodidae sp. BOLD:ADD2736 voucher BIOUG27036-F12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '596'
+      - 84.9%
+      - '468.306'
+      - '1.78e-129'
+      - 87.3%
+    - - '53'
+      - KR104334
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG13397-D03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 84.9%
+      - '444.519'
+      - '2.58e-122'
+      - 83.7%
+    - - '54'
+      - KR097527
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG10983-B04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 84.9%
+      - '444.519'
+      - '2.58e-122'
+      - 83.7%
+    - - '55'
+      - MF749082
+      - Eupodidae sp. BIOUG17144-A03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 84.9%
+      - '444.519'
+      - '2.58e-122'
+      - 83.7%
+    - - '56'
+      - KR097242
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11825-F09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 84.9%
+      - '440.554'
+      - '4.02e-121'
+      - 82.9%
+    - - '57'
+      - KR101582
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG10704-A04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 84.9%
+      - '440.554'
+      - '4.02e-121'
+      - 82.9%
+    - - '58'
+      - KR096893
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11942-E11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '558'
+      - 84.9%
+      - '432.625'
+      - '9.80e-119'
+      - 81.7%
+    - - '59'
+      - MF752372
+      - Eupodidae sp. BIOUG20090-G02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '422'
+      - 84.9%
+      - '329.548'
+      - '1.05e-87'
+      - 61.8%
+    - - '60'
+      - KM831618
+      - Eupodidae sp. BOLD:ACF7759 voucher BIOUG07378-F01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.8%
+      - '509.934'
+      - '5.24e-142'
+      - 96.2%
+    - - '61'
+      - MN354138
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG31598-H09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '640'
+      - 84.8%
+      - '494.076'
+      - '3.11e-137'
+      - 93.7%
+    - - '62'
+      - MN351407
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG31164-E09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '640'
+      - 84.8%
+      - '492.093'
+      - '1.23e-136'
+      - 93.7%
+    - - '63'
+      - KR070027
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG08101-B11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '617'
+      - 84.8%
+      - '478.217'
+      - '1.85e-132'
+      - 90.3%
+    - - '64'
+      - KR070177
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG08057-D12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '617'
+      - 84.8%
+      - '478.217'
+      - '1.85e-132'
+      - 90.3%
+    - - '65'
+      - MN349710
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG31597-G01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '614'
+      - 84.8%
+      - '474.253'
+      - '2.89e-131'
+      - 89.9%
+    - - '66'
+      - MN352959
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG31598-H05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '614'
+      - 84.8%
+      - '472.271'
+      - '1.14e-130'
+      - 89.9%
+    - - '67'
+      - MN352573
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG23555-H11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '583'
+      - 84.8%
+      - '450.466'
+      - '4.18e-124'
+      - 85.4%
+    - - '68'
+      - KR100505
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11942-H04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '548'
+      - 84.8%
+      - '420.732'
+      - '3.73e-115'
+      - 80.2%
+    - - '69'
+      - KR099879
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11600-E06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '543'
+      - 84.8%
+      - '418.75'
+      - '1.47e-114'
+      - 79.5%
+    - - '70'
+      - MF748903
+      - Eupodidae sp. BIOUG12158-D12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '467'
+      - 84.8%
+      - '365.228'
+      - '1.90e-98'
+      - 68.4%
+    - - '71'
+      - MG513057
+      - Eupodidae sp. BIOUG12113-A06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '467'
+      - 84.8%
+      - '363.246'
+      - '7.53e-98'
+      - 68.4%
+    - - '72'
+      - JX834846
+      - Eupodidae sp. BOLD:AAZ5861 voucher BIOUG01182-06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 84.7%
+      - '503.987'
+      - '3.23e-140'
+      - 96.3%
+    - - '73'
+      - MN356759
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG34102-F05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.7%
+      - '502.005'
+      - '1.28e-139'
+      - 96.2%
+    - - '74'
+      - MN362163
+      - Eupodidae sp. BIOUG34587-B04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.7%
+      - '502.005'
+      - '1.28e-139'
+      - 96.2%
+    - - '75'
+      - MN359310
+      - Eupodidae sp. BOLD:ACF9074 voucher BIOUG33204-A12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.7%
+      - '502.005'
+      - '1.28e-139'
+      - 96.2%
+    - - '76'
+      - KJ841746
+      - Pararhinoleucophenga meichiensis voucher DIP124330 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '570'
+      - 84.7%
+      - '432.625'
+      - '9.80e-119'
+      - 83.5%
+    - - '77'
+      - KR096359
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11943-F07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '560'
+      - 84.7%
+      - '428.661'
+      - '1.53e-117'
+      - 82.0%
+    - - '78'
+      - KR097749
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11012-E07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '559'
+      - 84.7%
+      - '428.661'
+      - '1.53e-117'
+      - 81.8%
+    - - '79'
+      - KR100461
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11879-B07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '558'
+      - 84.7%
+      - '424.696'
+      - '2.39e-116'
+      - 81.7%
+    - - '80'
+      - MG314049
+      - Eupodidae sp. BIOUG23947-B02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '431'
+      - 84.7%
+      - '331.53'
+      - '2.65e-88'
+      - 63.1%
+    - - '81'
+      - KM826043
+      - Linopodes sp. BOLD:ACG3808 voucher BIOUG05372-D07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 84.6%
+      - '496.058'
+      - '7.87e-138'
+      - 96.3%
+    - - '82'
+      - KP979207
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG08101-C12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '617'
+      - 84.6%
+      - '470.288'
+      - '4.50e-130'
+      - 90.3%
+    - - '83'
+      - KR104274
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG10982-E10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '620'
+      - 84.6%
+      - '468.306'
+      - '1.78e-129'
+      - 90.8%
+    - - '84'
+      - KM824370
+      - Eupodidae sp. BOLD:ACE1359 voucher BIOUG04596-D07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '609'
+      - 84.6%
+      - '460.377'
+      - '4.34e-127'
+      - 89.2%
+    - - '85'
+      - KR102236
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11976-C07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '594'
+      - 84.6%
+      - '450.466'
+      - '4.18e-124'
+      - 87.0%
+    - - '86'
+      - KR096989
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11976-C09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '594'
+      - 84.6%
+      - '448.484'
+      - '1.65e-123'
+      - 87.0%
+    - - '87'
+      - KT708373
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG24030-D03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '583'
+      - 84.6%
+      - '442.537'
+      - '1.02e-121'
+      - 85.4%
+    - - '88'
+      - KT705557
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG24005-A08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '576'
+      - 84.6%
+      - '436.59'
+      - '6.28e-120'
+      - 84.3%
+    - - '89'
+      - MG316065
+      - Eupodidae sp. BIOUG24677-H06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '570'
+      - 84.6%
+      - '432.625'
+      - '9.80e-119'
+      - 83.5%
+    - - '90'
+      - KM825924
+      - Eupodidae sp. BOLD:ACJ7499 voucher BIOUG08426-F04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '552'
+      - 84.6%
+      - '412.803'
+      - '9.09e-113'
+      - 80.8%
+    - - '91'
+      - MG318237
+      - Eupodidae sp. BIOUG24685-D03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.6%
+      - '387.033'
+      - '5.20e-105'
+      - 74.8%
+    - - '92'
+      - MG319576
+      - Eupodidae sp. BIOUG24685-E01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.6%
+      - '387.033'
+      - '5.20e-105'
+      - 74.8%
+    - - '93'
+      - MG316008
+      - Eupodidae sp. BIOUG24685-D09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.6%
+      - '387.033'
+      - '5.20e-105'
+      - 74.8%
+    - - '94'
+      - MG509621
+      - Eupodidae sp. BIOUG11779-D05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '467'
+      - 84.6%
+      - '355.317'
+      - '1.83e-95'
+      - 68.4%
+    - - '95'
+      - JX837361
+      - Eupodidae sp. BOLD:AAZ5861 voucher BIOUG01194-21 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 84.5%
+      - '498.04'
+      - '1.99e-138'
+      - 96.3%
+    - - '96'
+      - JX836220
+      - Eupodidae sp. BOLD:AAZ5861 voucher BIOUG01068-15 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 84.5%
+      - '496.058'
+      - '7.87e-138'
+      - 96.3%
+    - - '97'
+      - MN360608
+      - Eupodidae sp. BIOUG35139-H09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.5%
+      - '494.076'
+      - '3.11e-137'
+      - 96.2%
+    - - '98'
+      - KM824743
+      - Eupodidae sp. BOLD:ACE1892 voucher BIOUG04950-A12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.5%
+      - '494.076'
+      - '3.11e-137'
+      - 96.2%
+    - - '99'
+      - KM831474
+      - Eupodidae sp. BOLD:ACH3812 voucher BIOUG06824-B07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.5%
+      - '494.076'
+      - '3.11e-137'
+      - 96.2%
+    - - '100'
+      - KR069979
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG08057-D03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '617'
+      - 84.5%
+      - '462.359'
+      - '1.10e-127'
+      - 90.3%
+    - - '101'
+      - KR102047
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG14155-G12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '593'
+      - 84.5%
+      - '446.501'
+      - '6.52e-123'
+      - 86.8%
+    - - '102'
+      - MG315262
+      - Eupodidae sp. BIOUG25924-C05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '579'
+      - 84.5%
+      - '434.608'
+      - '2.48e-119'
+      - 84.8%
+    - - '103'
+      - MG313677
+      - Eupodidae sp. BIOUG24685-C12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '490'
+      - 84.5%
+      - '369.193'
+      - '1.22e-99'
+      - 71.7%
+    - - '104'
+      - MN362767
+      - Eupodidae sp. BIOUG35268-H06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 84.4%
+      - '482.182'
+      - '1.18e-133'
+      - 95.3%
+    - - '105'
+      - MN359427
+      - Eupodidae sp. BOLD:AAL8123 voucher BIOUG35267-H06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 84.4%
+      - '482.182'
+      - '1.18e-133'
+      - 95.3%
+    - - '106'
+      - KR095771
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG13727-F02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '614'
+      - 84.4%
+      - '456.413'
+      - '6.77e-126'
+      - 89.9%
+    - - '107'
+      - KR099892
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG12113-E04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 84.4%
+      - '436.59'
+      - '6.28e-120'
+      - 86.1%
+    - - '108'
+      - MN350996
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG23555-F11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '583'
+      - 84.4%
+      - '434.608'
+      - '2.48e-119'
+      - 85.4%
+    - - '109'
+      - KT707078
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG24005-E02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '576'
+      - 84.4%
+      - '428.661'
+      - '1.53e-117'
+      - 84.3%
+    - - '110'
+      - MG317526
+      - Eupodidae sp. BIOUG24230-H04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 84.4%
+      - '426.679'
+      - '6.05e-117'
+      - 84.2%
+    - - '111'
+      - KR097899
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG14106-D11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '552'
+      - 84.4%
+      - '412.803'
+      - '9.09e-113'
+      - 80.8%
+    - - '112'
+      - MG312801
+      - Eupodidae sp. BIOUG25167-D11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.4%
+      - '379.104'
+      - '1.27e-102'
+      - 74.8%
+    - - '113'
+      - MG311831
+      - Eupodidae sp. BIOUG27130-A07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.4%
+      - '379.104'
+      - '1.27e-102'
+      - 74.8%
+    - - '114'
+      - MG318739
+      - Eupodidae sp. BIOUG27283-H07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.4%
+      - '379.104'
+      - '1.27e-102'
+      - 74.8%
+    - - '115'
+      - MG316463
+      - Eupodidae sp. BIOUG26105-A10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.4%
+      - '379.104'
+      - '1.27e-102'
+      - 74.8%
+    - - '116'
+      - MG314217
+      - Eupodidae sp. BIOUG26316-E07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.4%
+      - '379.104'
+      - '1.27e-102'
+      - 74.8%
+    - - '117'
+      - MG316907
+      - Eupodidae sp. BIOUG26105-E01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.4%
+      - '379.104'
+      - '1.27e-102'
+      - 74.8%
+    - - '118'
+      - MG310962
+      - Eupodidae sp. BIOUG27284-A09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.4%
+      - '379.104'
+      - '1.27e-102'
+      - 74.8%
+    - - '119'
+      - MG315189
+      - Eupodidae sp. BIOUG26105-A07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.4%
+      - '379.104'
+      - '1.27e-102'
+      - 74.8%
+    - - '120'
+      - MG508180
+      - Eupodidae sp. BIOUG12112-H05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '467'
+      - 84.4%
+      - '347.388'
+      - '4.47e-93'
+      - 68.4%
+    - - '121'
+      - KP979339
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG01654-A02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.3%
+      - '486.147'
+      - '7.58e-135'
+      - 96.2%
+    - - '122'
+      - KR105022
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11780-H02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '617'
+      - 84.3%
+      - '454.43'
+      - '2.68e-125'
+      - 90.3%
+    - - '123'
+      - KR097931
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG10299-G05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 84.3%
+      - '454.43'
+      - '2.68e-125'
+      - 89.8%
+    - - '124'
+      - KM826870
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG06389-D04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '617'
+      - 84.3%
+      - '454.43'
+      - '2.68e-125'
+      - 90.3%
+    - - '125'
+      - KM834163
+      - Eupodidae sp. BOLD:ACF7759 voucher BIOUG04799-A08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '605'
+      - 84.3%
+      - '446.501'
+      - '6.52e-123'
+      - 88.6%
+    - - '126'
+      - KR097539
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG12159-D05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '584'
+      - 84.3%
+      - '432.625'
+      - '9.80e-119'
+      - 85.5%
+    - - '127'
+      - KR097528
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG14440-H11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 84.3%
+      - '432.625'
+      - '9.80e-119'
+      - 86.4%
+    - - '128'
+      - KR097502
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11745-B06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 84.3%
+      - '432.625'
+      - '9.80e-119'
+      - 86.4%
+    - - '129'
+      - KR104956
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG12114-B10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 84.3%
+      - '420.732'
+      - '3.73e-115'
+      - 83.7%
+    - - '130'
+      - MG317726
+      - Eupodidae sp. BIOUG27039-H02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 84.3%
+      - '416.767'
+      - '5.82e-114'
+      - 82.9%
+    - - '131'
+      - MG311803
+      - Eupodidae sp. BIOUG24234-A12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 84.3%
+      - '416.767'
+      - '5.82e-114'
+      - 82.9%
+    - - '132'
+      - KJ841747
+      - Pararhinoleucophenga setifrons voucher DIP120099 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '569'
+      - 84.3%
+      - '414.785'
+      - '2.30e-113'
+      - 83.3%
+    - - '133'
+      - JF273077
+      - Pararhinoleucophenga alafumosa voucher SX653 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '569'
+      - 84.3%
+      - '414.785'
+      - '2.30e-113'
+      - 83.3%
+    - - '134'
+      - KJ841744
+      - Pararhinoleucophenga alafumosa voucher DIP120096 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '569'
+      - 84.3%
+      - '414.785'
+      - '2.30e-113'
+      - 83.3%
+    - - '135'
+      - OP524387
+      - Lispe longicollis cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '547'
+      - 84.3%
+      - '394.962'
+      - '2.13e-107'
+      - 80.1%
+    - - '136'
+      - KR101103
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11886-E07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '537'
+      - 84.3%
+      - '390.998'
+      - '3.33e-106'
+      - 78.6%
+    - - '137'
+      - MG311666
+      - Eupodidae sp. BIOUG23958-A10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '490'
+      - 84.3%
+      - '361.264'
+      - '2.97e-97'
+      - 71.7%
+    - - '138'
+      - MN363822
+      - Eupodidae sp. BIOUG35268-A04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.2%
+      - '480.2'
+      - '4.68e-133'
+      - 96.2%
+    - - '139'
+      - MG318907
+      - Eupodidae sp. BIOUG23996-D08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.2%
+      - '478.217'
+      - '1.85e-132'
+      - 96.2%
+    - - '140'
+      - MN363751
+      - Eupodidae sp. BIOUG35268-H02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 84.2%
+      - '474.253'
+      - '2.89e-131'
+      - 95.3%
+    - - '141'
+      - MN354289
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG30429-F01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '639'
+      - 84.2%
+      - '466.324'
+      - '7.03e-129'
+      - 93.6%
+    - - '142'
+      - KR097198
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG10299-G07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 84.2%
+      - '446.501'
+      - '6.52e-123'
+      - 89.8%
+    - - '143'
+      - KR096283
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG12700-A03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '594'
+      - 84.2%
+      - '432.625'
+      - '9.80e-119'
+      - 87.0%
+    - - '144'
+      - KR098742
+      - Eupodidae sp. BOLD:ACJ4157 voucher BIOUG14155-F03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '594'
+      - 84.2%
+      - '432.625'
+      - '9.80e-119'
+      - 87.0%
+    - - '145'
+      - KR104413
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG11576-F03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 84.2%
+      - '428.661'
+      - '1.53e-117'
+      - 86.1%
+    - - '146'
+      - KM839317
+      - Eupodidae sp. SSEID062-13 voucher BIOUG07436-G02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 84.2%
+      - '428.661'
+      - '1.53e-117'
+      - 86.1%
+    - - '147'
+      - KR100475
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG13732-G04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 84.2%
+      - '428.661'
+      - '1.53e-117'
+      - 86.1%
+    - - '148'
+      - KM839498
+      - Eupodidae sp. BOLD:ACF7759 voucher BIOUG07381-E06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '583'
+      - 84.2%
+      - '426.679'
+      - '6.05e-117'
+      - 85.4%
+    - - '149'
+      - KR099815
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG11576-D11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '583'
+      - 84.2%
+      - '426.679'
+      - '6.05e-117'
+      - 85.4%
+    - - '150'
+      - KR097716
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG12113-A02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 84.2%
+      - '424.696'
+      - '2.39e-116'
+      - 85.2%
+    - - '151'
+      - KM835981
+      - Eupodidae sp. BOLD:ACK6129 voucher BIOUG08509-F06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 84.2%
+      - '424.696'
+      - '2.39e-116'
+      - 85.2%
+    - - '152'
+      - MG315633
+      - Eupodidae sp. BIOUG26740-C07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '569'
+      - 84.2%
+      - '414.785'
+      - '2.30e-113'
+      - 83.3%
+    - - '153'
+      - KR101892
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG12112-B11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 84.2%
+      - '412.803'
+      - '9.09e-113'
+      - 82.6%
+    - - '154'
+      - KR098076
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG12158-A10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '555'
+      - 84.2%
+      - '402.891'
+      - '8.75e-110'
+      - 81.3%
+    - - '155'
+      - MG310416
+      - Eupodidae sp. BIOUG25796-D08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '542'
+      - 84.2%
+      - '392.98'
+      - '8.43e-107'
+      - 79.4%
+    - - '156'
+      - KT624174
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-F01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '542'
+      - 84.2%
+      - '392.98'
+      - '8.43e-107'
+      - 79.4%
+    - - '157'
+      - KT620121
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-B08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '542'
+      - 84.2%
+      - '392.98'
+      - '8.43e-107'
+      - 79.4%
+    - - '158'
+      - KR099035
+      - Eupodidae sp. BOLD:ACL5277 voucher BIOUG11600-G08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '528'
+      - 84.2%
+      - '381.087'
+      - '3.21e-103'
+      - 77.3%
+    - - '159'
+      - MG313217
+      - Eupodidae sp. BIOUG26106-A05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.2%
+      - '371.175'
+      - '3.09e-100'
+      - 74.8%
+    - - '160'
+      - MG313332
+      - Eupodidae sp. BIOUG23957-G05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.2%
+      - '371.175'
+      - '3.09e-100'
+      - 74.8%
+    - - '161'
+      - MG314072
+      - Eupodidae sp. BIOUG23950-F09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.2%
+      - '371.175'
+      - '3.09e-100'
+      - 74.8%
+    - - '162'
+      - MG314622
+      - Eupodidae sp. BIOUG25168-F05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.2%
+      - '371.175'
+      - '3.09e-100'
+      - 74.8%
+    - - '163'
+      - MN364217
+      - Eupodidae sp. BIOUG23554-C12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.2%
+      - '371.175'
+      - '3.09e-100'
+      - 74.8%
+    - - '164'
+      - MG312087
+      - Eupodidae sp. BIOUG26738-E08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.2%
+      - '371.175'
+      - '3.09e-100'
+      - 74.8%
+    - - '165'
+      - MG310817
+      - Eupodidae sp. BIOUG24680-E06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.2%
+      - '371.175'
+      - '3.09e-100'
+      - 74.8%
+    - - '166'
+      - MG312101
+      - Eupodidae sp. BIOUG26320-D02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.2%
+      - '371.175'
+      - '3.09e-100'
+      - 74.8%
+    - - '167'
+      - MN354349
+      - Eupodidae sp. BOLD:ADE4253 voucher BIOUG30852-H08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '633'
+      - 84.1%
+      - '454.43'
+      - '2.68e-125'
+      - 92.7%
+    - - '168'
+      - MN352510
+      - Eupodidae sp. BOLD:ADE4253 voucher BIOUG30849-A04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '633'
+      - 84.1%
+      - '454.43'
+      - '2.68e-125'
+      - 92.7%
+    - - '169'
+      - KR097199
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11780-D05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '604'
+      - 84.1%
+      - '436.59'
+      - '6.28e-120'
+      - 88.4%
+    - - '170'
+      - KR096760
+      - Eupodidae sp. BOLD:ACM5248 voucher BIOUG11778-C04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 84.1%
+      - '426.679'
+      - '6.05e-117'
+      - 86.5%
+    - - '171'
+      - MG311154
+      - Eupodidae sp. BIOUG25924-G12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '579'
+      - 84.1%
+      - '418.75'
+      - '1.47e-114'
+      - 84.8%
+    - - '172'
+      - MG314777
+      - Eupodidae sp. BIOUG25926-G05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 84.1%
+      - '408.838'
+      - '1.42e-111'
+      - 82.9%
+    - - '173'
+      - MG319390
+      - Eupodidae sp. BIOUG26106-C04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 84.1%
+      - '408.838'
+      - '1.42e-111'
+      - 82.9%
+    - - '174'
+      - KR103744
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG12113-C01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 84.1%
+      - '408.838'
+      - '1.42e-111'
+      - 82.6%
+    - - '175'
+      - MG318597
+      - Eupodidae sp. BIOUG26105-D12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '560'
+      - 84.1%
+      - '404.874'
+      - '2.22e-110'
+      - 82.0%
+    - - '176'
+      - KM831458
+      - Eupodidae sp. BOLD:ACF7759 voucher BIOUG07329-C07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 84.1%
+      - '404.874'
+      - '2.22e-110'
+      - 82.6%
+    - - '177'
+      - MG318852
+      - Eupodidae sp. BIOUG27039-F11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '560'
+      - 84.1%
+      - '404.874'
+      - '2.22e-110'
+      - 82.0%
+    - - '178'
+      - MG315568
+      - Eupodidae sp. BIOUG24685-D02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.1%
+      - '400.909'
+      - '3.46e-109'
+      - 81.1%
+    - - '179'
+      - MG311792
+      - Eupodidae sp. BIOUG27444-H08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.1%
+      - '400.909'
+      - '3.46e-109'
+      - 81.1%
+    - - '180'
+      - MG314844
+      - Eupodidae sp. BIOUG24685-C04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.1%
+      - '400.909'
+      - '3.46e-109'
+      - 81.1%
+    - - '181'
+      - MG313803
+      - Eupodidae sp. BIOUG26106-C01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 84.1%
+      - '398.927'
+      - '1.37e-108'
+      - 81.6%
+    - - '182'
+      - MG312788
+      - Eupodidae sp. BIOUG26738-E06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 84.1%
+      - '398.927'
+      - '1.37e-108'
+      - 81.6%
+    - - '183'
+      - MG310673
+      - Eupodidae sp. BIOUG26106-F04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '556'
+      - 84.1%
+      - '396.945'
+      - '5.40e-108'
+      - 81.4%
+    - - '184'
+      - MG311084
+      - Eupodidae sp. BIOUG24234-A01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '556'
+      - 84.1%
+      - '396.945'
+      - '5.40e-108'
+      - 81.4%
+    - - '185'
+      - KT620075
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG21886-C07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '556'
+      - 84.1%
+      - '396.945'
+      - '5.40e-108'
+      - 81.4%
+    - - '186'
+      - KT619864
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-H10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '556'
+      - 84.1%
+      - '396.945'
+      - '5.40e-108'
+      - 81.4%
+    - - '187'
+      - MG318132
+      - Eupodidae sp. BIOUG24230-F11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '551'
+      - 84.1%
+      - '394.962'
+      - '2.13e-107'
+      - 80.7%
+    - - '188'
+      - KR098751
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG11776-D06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '546'
+      - 84.1%
+      - '392.98'
+      - '8.43e-107'
+      - 79.9%
+    - - '189'
+      - KT621594
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-F02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '540'
+      - 84.1%
+      - '389.016'
+      - '1.32e-105'
+      - 79.1%
+    - - '190'
+      - KR097886
+      - Eupodidae sp. BOLD:ACM5248 voucher BIOUG11779-B07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '510'
+      - 84.1%
+      - '369.193'
+      - '1.22e-99'
+      - 74.7%
+    - - '191'
+      - MG510318
+      - Eupodidae sp. BIOUG11779-D03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '492'
+      - 84.1%
+      - '357.299'
+      - '4.64e-96'
+      - 72.0%
+    - - '192'
+      - MN362294
+      - Eupodidae sp. BIOUG35076-H03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '657'
+      - 84.0%
+      - '470.288'
+      - '4.50e-130'
+      - 96.2%
+    - - '193'
+      - KM831239
+      - Eupodidae sp. SSJAB2206-13 voucher BIOUG05372-H06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 84.0%
+      - '464.342'
+      - '2.78e-128'
+      - 95.8%
+    - - '194'
+      - KM825224
+      - Eupodidae sp. BOLD:ACE1726 voucher BIOUG05372-C12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 84.0%
+      - '464.342'
+      - '2.78e-128'
+      - 95.8%
+    - - '195'
+      - MN352556
+      - Eupodidae sp. BOLD:ADE3344 voucher BIOUG30839-F09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '637'
+      - 84.0%
+      - '454.43'
+      - '2.68e-125'
+      - 93.3%
+    - - '196'
+      - MN353238
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG30429-F03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '617'
+      - 84.0%
+      - '438.572'
+      - '1.59e-120'
+      - 90.3%
+    - - '197'
+      - KR100078
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG12158-D11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '612'
+      - 84.0%
+      - '438.572'
+      - '1.59e-120'
+      - 89.6%
+    - - '198'
+      - KR096858
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG11576-H07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '601'
+      - 84.0%
+      - '430.643'
+      - '3.87e-118'
+      - 88.0%
+    - - '199'
+      - KR070602
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG13397-A12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '604'
+      - 84.0%
+      - '428.661'
+      - '1.53e-117'
+      - 88.4%
+    - - '200'
+      - KR097759
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11776-H09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '594'
+      - 84.0%
+      - '424.696'
+      - '2.39e-116'
+      - 87.0%
+    - - '201'
+      - KR103369
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG14155-H10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 84.0%
+      - '420.732'
+      - '3.73e-115'
+      - 86.1%
+    - - '202'
+      - KM824467
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG07436-F01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 84.0%
+      - '420.732'
+      - '3.73e-115'
+      - 86.1%
+    - - '203'
+      - KR102154
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG10746-F12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 84.0%
+      - '418.75'
+      - '1.47e-114'
+      - 86.5%
+    - - '204'
+      - KR102721
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG12158-A05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 84.0%
+      - '418.75'
+      - '1.47e-114'
+      - 85.2%
+    - - '205'
+      - KR070725
+      - Arachnida sp. BOLD:AAZ6679 voucher BIOUG13167-C10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '581'
+      - 84.0%
+      - '414.785'
+      - '2.30e-113'
+      - 85.1%
+    - - '206'
+      - KM829956
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG07423-B07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '580'
+      - 84.0%
+      - '412.803'
+      - '9.09e-113'
+      - 84.9%
+    - - '207'
+      - KM840027
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG07436-F02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '580'
+      - 84.0%
+      - '412.803'
+      - '9.09e-113'
+      - 84.9%
+    - - '208'
+      - KR100153
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG14342-G05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '579'
+      - 84.0%
+      - '410.821'
+      - '3.59e-112'
+      - 84.8%
+    - - '209'
+      - KT620263
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG21886-B09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '406.856'
+      - '5.61e-111'
+      - 83.2%
+    - - '210'
+      - KR104964
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG13378-G06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '573'
+      - 84.0%
+      - '406.856'
+      - '5.61e-111'
+      - 83.9%
+    - - '211'
+      - MG314955
+      - Eupodidae sp. BIOUG26106-F06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '404.874'
+      - '2.22e-110'
+      - 83.2%
+    - - '212'
+      - KT619974
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-E08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '404.874'
+      - '2.22e-110'
+      - 83.2%
+    - - '213'
+      - MG314182
+      - Eupodidae sp. BIOUG23954-H06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '404.874'
+      - '2.22e-110'
+      - 83.2%
+    - - '214'
+      - MG314383
+      - Eupodidae sp. BIOUG26736-H09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '404.874'
+      - '2.22e-110'
+      - 83.2%
+    - - '215'
+      - KT624059
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-G05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '404.874'
+      - '2.22e-110'
+      - 83.2%
+    - - '216'
+      - KT621553
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-H04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '404.874'
+      - '2.22e-110'
+      - 83.2%
+    - - '217'
+      - KT619272
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-B09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '404.874'
+      - '2.22e-110'
+      - 83.2%
+    - - '218'
+      - MG320999
+      - Eupodidae sp. BIOUG23954-E07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '404.874'
+      - '2.22e-110'
+      - 83.2%
+    - - '219'
+      - KT620104
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG21886-F03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '404.874'
+      - '2.22e-110'
+      - 83.2%
+    - - '220'
+      - KT624113
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-A04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 84.0%
+      - '404.874'
+      - '2.22e-110'
+      - 83.2%
+    - - '221'
+      - MG312449
+      - Eupodidae sp. BIOUG26740-C03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '563'
+      - 84.0%
+      - '402.891'
+      - '8.75e-110'
+      - 82.4%
+    - - '222'
+      - KT619379
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-F08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 84.0%
+      - '400.909'
+      - '3.46e-109'
+      - 82.9%
+    - - '223'
+      - KT623791
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-G08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 84.0%
+      - '400.909'
+      - '3.46e-109'
+      - 82.9%
+    - - '224'
+      - MG312037
+      - Eupodidae sp. BIOUG23957-E09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '560'
+      - 84.0%
+      - '396.945'
+      - '5.40e-108'
+      - 82.0%
+    - - '225'
+      - MG312392
+      - Eupodidae sp. BIOUG26740-C08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '560'
+      - 84.0%
+      - '396.945'
+      - '5.40e-108'
+      - 82.0%
+    - - '226'
+      - MG311960
+      - Eupodidae sp. BIOUG26738-F07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '560'
+      - 84.0%
+      - '396.945'
+      - '5.40e-108'
+      - 82.0%
+    - - '227'
+      - MG310689
+      - Eupodidae sp. BIOUG24565-G05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '560'
+      - 84.0%
+      - '396.945'
+      - '5.40e-108'
+      - 82.0%
+    - - '228'
+      - KT623168
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-H05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '559'
+      - 84.0%
+      - '394.962'
+      - '2.13e-107'
+      - 81.8%
+    - - '229'
+      - KT620102
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-G10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '230'
+      - KT621638
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG21897-G08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '231'
+      - MG312320
+      - Eupodidae sp. BIOUG27284-E03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '232'
+      - MG319238
+      - Eupodidae sp. BIOUG26738-D10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '233'
+      - KT623257
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-D10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '234'
+      - KT624083
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG21897-F10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '235'
+      - MG314749
+      - Eupodidae sp. BIOUG26105-E10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '236'
+      - MG311681
+      - Eupodidae sp. BIOUG27744-B04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '237'
+      - MG312953
+      - Eupodidae sp. BIOUG25165-G02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '238'
+      - MG314322
+      - Eupodidae sp. BIOUG27744-A11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '239'
+      - MG320702
+      - Eupodidae sp. BIOUG26317-D10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 84.0%
+      - '392.98'
+      - '8.43e-107'
+      - 81.1%
+    - - '240'
+      - KT623979
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-F12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '537'
+      - 84.0%
+      - '383.069'
+      - '8.12e-104'
+      - 78.6%
+    - - '241'
+      - KR097946
+      - Eupodidae sp. BOLD:ACM5248 voucher BIOUG11776-F10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '525'
+      - 84.0%
+      - '375.14'
+      - '1.98e-101'
+      - 76.9%
+    - - '242'
+      - MG316250
+      - Eupodidae sp. BIOUG26105-E11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.0%
+      - '363.246'
+      - '7.53e-98'
+      - 74.8%
+    - - '243'
+      - MG320226
+      - Eupodidae sp. BIOUG26738-E02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.0%
+      - '363.246'
+      - '7.53e-98'
+      - 74.8%
+    - - '244'
+      - MG314045
+      - Eupodidae sp. BIOUG25723-A07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 84.0%
+      - '363.246'
+      - '7.53e-98'
+      - 74.8%
+    - - '245'
+      - JX834807
+      - Eupodidae sp. BOLD:AAZ6646 voucher BIOUG01100-13 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 83.9%
+      - '456.413'
+      - '6.77e-126'
+      - 95.8%
+    - - '246'
+      - MN349663
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG30429-F05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '626'
+      - 83.9%
+      - '440.554'
+      - '4.02e-121'
+      - 91.7%
+    - - '247'
+      - KM837000
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG08504-E04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 83.9%
+      - '418.75'
+      - '1.47e-114'
+      - 86.4%
+    - - '248'
+      - KR096844
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11577-B03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 83.9%
+      - '416.767'
+      - '5.82e-114'
+      - 86.4%
+    - - '249'
+      - KM834675
+      - Eupodidae sp. BOLD:ACI9595 voucher BIOUG06080-A02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 83.9%
+      - '416.767'
+      - '5.82e-114'
+      - 86.4%
+    - - '250'
+      - KR069251
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG14106-B04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 83.9%
+      - '416.767'
+      - '5.82e-114'
+      - 86.4%
+    - - '251'
+      - KM832639
+      - Eupodidae sp. BOLD:ACI9595 voucher BIOUG06080-G09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.9%
+      - '412.803'
+      - '9.09e-113'
+      - 86.1%
+    - - '252'
+      - MG320734
+      - Eupodidae sp. BIOUG24265-E08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.9%
+      - '412.803'
+      - '9.09e-113'
+      - 86.1%
+    - - '253'
+      - KR103628
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG14106-C03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.9%
+      - '412.803'
+      - '9.09e-113'
+      - 86.1%
+    - - '254'
+      - KR096955
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11577-A07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.9%
+      - '412.803'
+      - '9.09e-113'
+      - 86.1%
+    - - '255'
+      - KR098790
+      - Eupodidae sp. BOLD:ACJ4157 voucher BIOUG12114-F07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 83.9%
+      - '408.838'
+      - '1.42e-111'
+      - 85.2%
+    - - '256'
+      - KM828945
+      - Eupodidae sp. BOLD:ACI5625 voucher BIOUG06514-D02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 83.9%
+      - '404.874'
+      - '2.22e-110'
+      - 83.7%
+    - - '257'
+      - KR101586
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG13732-E10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 83.9%
+      - '404.874'
+      - '2.22e-110'
+      - 83.7%
+    - - '258'
+      - MG320004
+      - Eupodidae sp. BIOUG24574-E01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 83.9%
+      - '398.927'
+      - '1.37e-108'
+      - 83.2%
+    - - '259'
+      - MG312673
+      - Eupodidae sp. BIOUG26736-C12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 83.9%
+      - '398.927'
+      - '1.37e-108'
+      - 83.2%
+    - - '260'
+      - KR103836
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG12114-E06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 83.9%
+      - '396.945'
+      - '5.40e-108'
+      - 82.6%
+    - - '261'
+      - MG318449
+      - Eupodidae sp. BIOUG23958-C03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '563'
+      - 83.9%
+      - '396.945'
+      - '5.40e-108'
+      - 82.4%
+    - - '262'
+      - MG310794
+      - Eupodidae sp. BIOUG23546-B08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 83.9%
+      - '396.945'
+      - '5.40e-108'
+      - 83.2%
+    - - '263'
+      - MG314943
+      - Eupodidae sp. BIOUG23253-E04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 83.9%
+      - '396.945'
+      - '5.40e-108'
+      - 83.2%
+    - - '264'
+      - KT619472
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-H10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '563'
+      - 83.9%
+      - '394.962'
+      - '2.13e-107'
+      - 82.4%
+    - - '265'
+      - KT619903
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG21886-B06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '563'
+      - 83.9%
+      - '394.962'
+      - '2.13e-107'
+      - 82.4%
+    - - '266'
+      - KT620151
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-B06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '563'
+      - 83.9%
+      - '394.962'
+      - '2.13e-107'
+      - 82.4%
+    - - '267'
+      - KJ841743
+      - Pararhinoleucophenga alafumosa voucher DIP124331 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '570'
+      - 83.9%
+      - '392.98'
+      - '8.43e-107'
+      - 83.5%
+    - - '268'
+      - MG320767
+      - Eupodidae sp. BIOUG26106-F12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 83.9%
+      - '390.998'
+      - '3.33e-106'
+      - 81.6%
+    - - '269'
+      - MG317861
+      - Eupodidae sp. BIOUG26740-C06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 83.9%
+      - '390.998'
+      - '3.33e-106'
+      - 81.6%
+    - - '270'
+      - MG311042
+      - Eupodidae sp. BIOUG26358-C09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '556'
+      - 83.9%
+      - '390.998'
+      - '3.33e-106'
+      - 81.4%
+    - - '271'
+      - KM832169
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG08509-A10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '552'
+      - 83.9%
+      - '389.016'
+      - '1.32e-105'
+      - 80.8%
+    - - '272'
+      - MG318689
+      - Eupodidae sp. BIOUG25723-D07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '551'
+      - 83.9%
+      - '387.033'
+      - '5.20e-105'
+      - 80.7%
+    - - '273'
+      - KT623967
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-G01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '551'
+      - 83.9%
+      - '387.033'
+      - '5.20e-105'
+      - 80.7%
+    - - '274'
+      - KT619557
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22864-C10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '551'
+      - 83.9%
+      - '387.033'
+      - '5.20e-105'
+      - 80.7%
+    - - '275'
+      - KT622939
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG21897-E03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '551'
+      - 83.9%
+      - '387.033'
+      - '5.20e-105'
+      - 80.7%
+    - - '276'
+      - MG312476
+      - Eupodidae sp. BIOUG23954-H05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '545'
+      - 83.9%
+      - '385.051'
+      - '2.05e-104'
+      - 79.8%
+    - - '277'
+      - KM832436
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG07436-G12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '535'
+      - 83.9%
+      - '379.104'
+      - '1.27e-102'
+      - 78.3%
+    - - '278'
+      - MF747281
+      - Eupodidae sp. BIOUG12158-F08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '528'
+      - 83.9%
+      - '373.158'
+      - '7.81e-101'
+      - 77.3%
+    - - '279'
+      - MG514876
+      - Eupodidae sp. BIOUG12113-G07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '467'
+      - 83.9%
+      - '331.53'
+      - '2.65e-88'
+      - 68.4%
+    - - '280'
+      - MN358517
+      - Eupodidae sp. BOLD:ACF9074 voucher BIOUG33204-A07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 83.8%
+      - '456.413'
+      - '6.77e-126'
+      - 96.3%
+    - - '281'
+      - KR104827
+      - Eupodidae sp. BOLD:ACO2247 voucher BIOUG14403-D01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '612'
+      - 83.8%
+      - '426.679'
+      - '6.05e-117'
+      - 89.6%
+    - - '282'
+      - KR096973
+      - Eupodidae sp. BOLD:ACM5615 voucher BIOUG12159-C09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '610'
+      - 83.8%
+      - '422.714'
+      - '9.44e-116'
+      - 89.3%
+    - - '283'
+      - KM825457
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG08465-G07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '594'
+      - 83.8%
+      - '416.767'
+      - '5.82e-114'
+      - 87.0%
+    - - '284'
+      - KR098973
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11576-H11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '593'
+      - 83.8%
+      - '414.785'
+      - '2.30e-113'
+      - 86.8%
+    - - '285'
+      - KT622158
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG21884-H11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '586'
+      - 83.8%
+      - '410.821'
+      - '3.59e-112'
+      - 85.8%
+    - - '286'
+      - KR102800
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG11776-D05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 83.8%
+      - '410.821'
+      - '3.59e-112'
+      - 86.5%
+    - - '287'
+      - KT621412
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-F03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 83.8%
+      - '410.821'
+      - '3.59e-112'
+      - 86.5%
+    - - '288'
+      - KT707146
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG24005-D04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 83.8%
+      - '410.821'
+      - '3.59e-112'
+      - 86.5%
+    - - '289'
+      - MG319541
+      - Eupodidae sp. BIOUG26358-A06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '586'
+      - 83.8%
+      - '410.821'
+      - '3.59e-112'
+      - 85.8%
+    - - '290'
+      - KT620844
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG21886-B07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 83.8%
+      - '410.821'
+      - '3.59e-112'
+      - 86.5%
+    - - '291'
+      - KT620431
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-F10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 83.8%
+      - '410.821'
+      - '3.59e-112'
+      - 86.5%
+    - - '292'
+      - KR070103
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG11779-C08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 83.8%
+      - '408.838'
+      - '1.42e-111'
+      - 86.4%
+    - - '293'
+      - KT624107
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG21897-E02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '586'
+      - 83.8%
+      - '408.838'
+      - '1.42e-111'
+      - 85.8%
+    - - '294'
+      - MN352690
+      - Eupodidae sp. BOLD:AAZ5860 voucher BIOUG31163-F01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '586'
+      - 83.8%
+      - '408.838'
+      - '1.42e-111'
+      - 85.8%
+    - - '295'
+      - KM831296
+      - Eupodidae sp. CNPAN243-13 voucher BIOUG07382-D08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 83.8%
+      - '408.838'
+      - '1.42e-111'
+      - 85.2%
+    - - '296'
+      - MG321096
+      - Eupodidae sp. BIOUG26359-D12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '586'
+      - 83.8%
+      - '408.838'
+      - '1.42e-111'
+      - 85.8%
+    - - '297'
+      - KT623805
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-H03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '586'
+      - 83.8%
+      - '408.838'
+      - '1.42e-111'
+      - 85.8%
+    - - '298'
+      - KR097246
+      - Eupodidae sp. BOLD:ACO2247 voucher BIOUG14442-A10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 83.8%
+      - '408.838'
+      - '1.42e-111'
+      - 86.4%
+    - - '299'
+      - KR104233
+      - Eupodidae sp. BOLD:ACO2247 voucher BIOUG13732-G08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 83.8%
+      - '408.838'
+      - '1.42e-111'
+      - 86.4%
+    - - '300'
+      - KR070202
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG07900-C01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '585'
+      - 83.8%
+      - '406.856'
+      - '5.61e-111'
+      - 85.7%
+    - - '301'
+      - KR100613
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG12159-A09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '585'
+      - 83.8%
+      - '406.856'
+      - '5.61e-111'
+      - 85.7%
+    - - '302'
+      - MN351448
+      - Eupodidae sp. BOLD:AAZ5860 voucher BIOUG31163-F02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '584'
+      - 83.8%
+      - '404.874'
+      - '2.22e-110'
+      - 85.5%
+    - - '303'
+      - MG320305
+      - Eupodidae sp. BIOUG27039-D08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '584'
+      - 83.8%
+      - '404.874'
+      - '2.22e-110'
+      - 85.5%
+    - - '304'
+      - KR100480
+      - Eupodidae sp. BOLD:ACF7817 voucher BIOUG11825-E05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '573'
+      - 83.8%
+      - '398.927'
+      - '1.37e-108'
+      - 83.9%
+    - - '305'
+      - KR104732
+      - Eupodidae sp. BOLD:ACM5615 voucher BIOUG14106-D01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 83.8%
+      - '396.945'
+      - '5.40e-108'
+      - 83.7%
+    - - '306'
+      - KJ841750
+      - Pararhinoleucophenga setipes voucher DIP120019 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '569'
+      - 83.8%
+      - '390.998'
+      - '3.33e-106'
+      - 83.3%
+    - - '307'
+      - JF784676
+      - Pantherodes conglomerata voucher gb-ID-15007 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 83.8%
+      - '389.016'
+      - '1.32e-105'
+      - 83.2%
+    - - '308'
+      - JF784671
+      - Pantherodes conglomerata voucher gb-17235 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 83.8%
+      - '389.016'
+      - '1.32e-105'
+      - 83.2%
+    - - '309'
+      - MG318198
+      - Eupodidae sp. BIOUG23548-E07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '559'
+      - 83.8%
+      - '387.033'
+      - '5.20e-105'
+      - 81.8%
+    - - '310'
+      - KR101356
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG14155-E03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '555'
+      - 83.8%
+      - '387.033'
+      - '5.20e-105'
+      - 81.3%
+    - - '311'
+      - MG316419
+      - Eupodidae sp. BIOUG26740-C04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.8%
+      - '385.051'
+      - '2.05e-104'
+      - 81.1%
+    - - '312'
+      - MG310816
+      - Eupodidae sp. BIOUG25165-H02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.8%
+      - '385.051'
+      - '2.05e-104'
+      - 81.1%
+    - - '313'
+      - MG310630
+      - Eupodidae sp. BIOUG24685-C05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.8%
+      - '385.051'
+      - '2.05e-104'
+      - 81.1%
+    - - '314'
+      - MG311431
+      - Eupodidae sp. BIOUG27039-H07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.8%
+      - '385.051'
+      - '2.05e-104'
+      - 81.1%
+    - - '315'
+      - MG316320
+      - Eupodidae sp. BIOUG26738-E03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.8%
+      - '385.051'
+      - '2.05e-104'
+      - 81.1%
+    - - '316'
+      - MG319865
+      - Eupodidae sp. BIOUG26106-A04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.8%
+      - '385.051'
+      - '2.05e-104'
+      - 81.1%
+    - - '317'
+      - MG310543
+      - Eupodidae sp. BIOUG27292-B07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.8%
+      - '385.051'
+      - '2.05e-104'
+      - 81.1%
+    - - '318'
+      - MG317179
+      - Eupodidae sp. BIOUG27284-B10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '548'
+      - 83.8%
+      - '381.087'
+      - '3.21e-103'
+      - 80.2%
+    - - '319'
+      - MG310412
+      - Eupodidae sp. BIOUG26106-E03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 83.8%
+      - '355.317'
+      - '1.83e-95'
+      - 74.8%
+    - - '320'
+      - MG312980
+      - Eupodidae sp. BIOUG26106-E04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '511'
+      - 83.8%
+      - '355.317'
+      - '1.83e-95'
+      - 74.8%
+    - - '321'
+      - KM832352
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG04735-F02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '653'
+      - 83.7%
+      - '446.501'
+      - '6.52e-123'
+      - 95.6%
+    - - '322'
+      - MN350003
+      - Eupodidae sp. BIOUG30678-D07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '637'
+      - 83.7%
+      - '438.572'
+      - '1.59e-120'
+      - 93.3%
+    - - '323'
+      - KT620060
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG23322-E06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '324'
+      - KR070163
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG11780-F09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '325'
+      - KT707269
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG24000-E06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '326'
+      - KT707588
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG24000-G01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '327'
+      - MN350821
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG30840-C11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '328'
+      - KT619387
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG23322-E08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '329'
+      - KM840577
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG06389-E01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '330'
+      - MN360535
+      - Eupodidae sp. BIOUG23554-D11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '331'
+      - KT622514
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG23322-H07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '332'
+      - KT619671
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG23322-E12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '333'
+      - MN349766
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG30855-F01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '613'
+      - 83.7%
+      - '422.714'
+      - '9.44e-116'
+      - 89.8%
+    - - '334'
+      - KT621653
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG22873-H05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '611'
+      - 83.7%
+      - '418.75'
+      - '1.47e-114'
+      - 89.5%
+    - - '335'
+      - KR099349
+      - Eupodidae sp. BOLD:ACH3812 voucher BIOUG11780-A06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '602'
+      - 83.7%
+      - '416.767'
+      - '5.82e-114'
+      - 88.1%
+    - - '336'
+      - KR101115
+      - Eupodidae sp. BOLD:ACH3812 voucher BIOUG14106-G02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '594'
+      - 83.7%
+      - '408.838'
+      - '1.42e-111'
+      - 87.0%
+    - - '337'
+      - KR097075
+      - Eupodidae sp. BOLD:ACM5615 voucher BIOUG14106-H01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.7%
+      - '404.874'
+      - '2.22e-110'
+      - 86.1%
+    - - '338'
+      - KR099547
+      - Eupodidae sp. BOLD:ACO2247 voucher BIOUG13727-E10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.7%
+      - '404.874'
+      - '2.22e-110'
+      - 86.1%
+    - - '339'
+      - KR097023
+      - Eupodidae sp. BOLD:ACO2247 voucher BIOUG14402-F05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.7%
+      - '404.874'
+      - '2.22e-110'
+      - 86.1%
+    - - '340'
+      - KM838969
+      - Trombidiformes sp. BOLD:ACF7347 voucher BIOUG07423-C01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.7%
+      - '404.874'
+      - '2.22e-110'
+      - 86.1%
+    - - '341'
+      - KM832212
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG08509-C04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 83.7%
+      - '400.909'
+      - '3.46e-109'
+      - 85.2%
+    - - '342'
+      - KR095998
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG12114-D10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 83.7%
+      - '400.909'
+      - '3.46e-109'
+      - 85.2%
+    - - '343'
+      - KR069754
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG12113-D06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 83.7%
+      - '400.909'
+      - '3.46e-109'
+      - 85.2%
+    - - '344'
+      - MG314006
+      - Eupodidae sp. BIOUG23548-E03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '586'
+      - 83.7%
+      - '400.909'
+      - '3.46e-109'
+      - 85.8%
+    - - '345'
+      - MG317083
+      - Eupodidae sp. BIOUG26736-H11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '581'
+      - 83.7%
+      - '398.927'
+      - '1.37e-108'
+      - 85.1%
+    - - '346'
+      - MG318483
+      - Eupodidae sp. BIOUG26737-C02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '569'
+      - 83.7%
+      - '390.998'
+      - '3.33e-106'
+      - 83.3%
+    - - '347'
+      - KR102259
+      - Eupodidae sp. BOLD:ACM5248 voucher BIOUG11777-H11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 83.7%
+      - '389.016'
+      - '1.32e-105'
+      - 82.6%
+    - - '348'
+      - KR105044
+      - Eupodidae sp. BOLD:ACM5615 voucher BIOUG11778-F10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 83.7%
+      - '389.016'
+      - '1.32e-105'
+      - 82.6%
+    - - '349'
+      - MG317954
+      - Eupodidae sp. BIOUG23546-D01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '563'
+      - 83.7%
+      - '387.033'
+      - '5.20e-105'
+      - 82.4%
+    - - '350'
+      - MG321023
+      - Eupodidae sp. BIOUG23958-B06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 83.7%
+      - '385.051'
+      - '2.05e-104'
+      - 81.6%
+    - - '351'
+      - OZ286025
+      - 'Hydrotaea similis genome assembly, organelle: mitochondrion'
+      - '570'
+      - 83.7%
+      - '385.051'
+      - '2.05e-104'
+      - 83.5%
+    - - '352'
+      - MG317511
+      - Eupodidae sp. BIOUG23957-E08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '556'
+      - 83.7%
+      - '381.087'
+      - '3.21e-103'
+      - 81.4%
+    - - '353'
+      - KR101373
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG12114-B08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '546'
+      - 83.7%
+      - '377.122'
+      - '5.01e-102'
+      - 79.9%
+    - - '354'
+      - MF751910
+      - Eupodidae sp. BIOUG12159-G06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '528'
+      - 83.7%
+      - '367.211'
+      - '4.82e-99'
+      - 77.3%
+    - - '355'
+      - MF748194
+      - Eupodidae sp. BIOUG12160-A08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '521'
+      - 83.7%
+      - '361.264'
+      - '2.97e-97'
+      - 76.3%
+    - - '356'
+      - MF745037
+      - Eupodidae sp. BIOUG12113-D09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '519'
+      - 83.7%
+      - '357.299'
+      - '4.64e-96'
+      - 76.0%
+    - - '357'
+      - MF750090
+      - Eupodidae sp. BIOUG27600-D07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 83.6%
+      - '440.554'
+      - '4.02e-121'
+      - 95.8%
+    - - '358'
+      - MN360795
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG35006-B05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 83.6%
+      - '438.572'
+      - '1.59e-120'
+      - 95.0%
+    - - '359'
+      - MN364287
+      - Eupodidae sp. BIOUG34376-B05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 83.6%
+      - '438.572'
+      - '1.59e-120'
+      - 95.0%
+    - - '360'
+      - MN362206
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG34338-G11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 83.6%
+      - '438.572'
+      - '1.59e-120'
+      - 95.0%
+    - - '361'
+      - KM834679
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG06389-C10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '617'
+      - 83.6%
+      - '422.714'
+      - '9.44e-116'
+      - 90.3%
+    - - '362'
+      - KR098953
+      - Eupodidae sp. BOLD:ACM6702 voucher BIOUG13396-H08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '615'
+      - 83.6%
+      - '418.75'
+      - '1.47e-114'
+      - 90.0%
+    - - '363'
+      - KT707836
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG24005-H11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '609'
+      - 83.6%
+      - '414.785'
+      - '2.30e-113'
+      - 89.2%
+    - - '364'
+      - KR097790
+      - Eupodidae sp. BOLD:ACM5615 voucher BIOUG12158-G06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 83.6%
+      - '402.891'
+      - '8.75e-110'
+      - 86.4%
+    - - '365'
+      - KR069540
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG14440-G03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 83.6%
+      - '400.909'
+      - '3.46e-109'
+      - 86.4%
+    - - '366'
+      - KR102803
+      - Eupodidae sp. BOLD:ACM5989 voucher BIOUG11777-B03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '594'
+      - 83.6%
+      - '400.909'
+      - '3.46e-109'
+      - 87.0%
+    - - '367'
+      - KM838468
+      - Eupodidae sp. BOLD:ACE1726 voucher BIOUG09621-G07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '573'
+      - 83.6%
+      - '390.998'
+      - '3.33e-106'
+      - 83.9%
+    - - '368'
+      - KM828295
+      - Eupodidae sp. BOLD:ACE1726 voucher BIOUG09552-C05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '573'
+      - 83.6%
+      - '390.998'
+      - '3.33e-106'
+      - 83.9%
+    - - '369'
+      - KM839519
+      - Eupodidae sp. BOLD:ACE1726 voucher BIOUG06183-H09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '573'
+      - 83.6%
+      - '390.998'
+      - '3.33e-106'
+      - 83.9%
+    - - '370'
+      - KR069219
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG13396-H09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 83.6%
+      - '389.016'
+      - '1.32e-105'
+      - 83.7%
+    - - '371'
+      - KM825697
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG07436-F06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '571'
+      - 83.6%
+      - '387.033'
+      - '5.20e-105'
+      - 83.6%
+    - - '372'
+      - KM831828
+      - Eupodidae sp. BOLD:ACJ4157 voucher BIOUG07436-G04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '571'
+      - 83.6%
+      - '387.033'
+      - '5.20e-105'
+      - 83.6%
+    - - '373'
+      - KM830071
+      - Eupodidae sp. BOLD:ACK6553 voucher BIOUG09294-G11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 83.6%
+      - '387.033'
+      - '5.20e-105'
+      - 84.2%
+    - - '374'
+      - KJ841749
+      - Pararhinoleucophenga setipes voucher DIP124325 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '569'
+      - 83.6%
+      - '383.069'
+      - '8.12e-104'
+      - 83.3%
+    - - '375'
+      - MG315279
+      - Eupodidae sp. BIOUG26736-G12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.6%
+      - '377.122'
+      - '5.01e-102'
+      - 81.1%
+    - - '376'
+      - MG312385
+      - Eupodidae sp. BIOUG27284-A08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.6%
+      - '377.122'
+      - '5.01e-102'
+      - 81.1%
+    - - '377'
+      - MG312520
+      - Eupodidae sp. BIOUG24235-E05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.6%
+      - '377.122'
+      - '5.01e-102'
+      - 81.1%
+    - - '378'
+      - MG318262
+      - Eupodidae sp. BIOUG25799-D11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.6%
+      - '377.122'
+      - '5.01e-102'
+      - 81.1%
+    - - '379'
+      - MG320937
+      - Eupodidae sp. BIOUG26105-G03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.6%
+      - '377.122'
+      - '5.01e-102'
+      - 81.1%
+    - - '380'
+      - KT620843
+      - Eupodidae sp. BOLD:ACI9912 voucher BIOUG21884-A09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.6%
+      - '377.122'
+      - '5.01e-102'
+      - 81.1%
+    - - '381'
+      - KR099463
+      - Eupodidae sp. BOLD:ACM5989 voucher BIOUG12158-C08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 83.6%
+      - '377.122'
+      - '5.01e-102'
+      - 81.6%
+    - - '382'
+      - MG316718
+      - Eupodidae sp. BIOUG26320-D09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '548'
+      - 83.6%
+      - '373.158'
+      - '7.81e-101'
+      - 80.2%
+    - - '383'
+      - MG509214
+      - Eupodidae sp. BIOUG12112-G09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '528'
+      - 83.6%
+      - '357.299'
+      - '4.64e-96'
+      - 77.3%
+    - - '384'
+      - MN352422
+      - Eupodidae sp. BOLD:ACF9343 voucher BIOUG30849-A05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '618'
+      - 83.5%
+      - '416.767'
+      - '5.82e-114'
+      - 90.5%
+    - - '385'
+      - MN354794
+      - Eupodidae sp. BOLD:ACF9343 voucher BIOUG30844-H05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '618'
+      - 83.5%
+      - '416.767'
+      - '5.82e-114'
+      - 90.5%
+    - - '386'
+      - KM828439
+      - Eupodidae sp. BOLD:ACE1726 voucher BIOUG06183-D11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '610'
+      - 83.5%
+      - '408.838'
+      - '1.42e-111'
+      - 89.3%
+    - - '387'
+      - KR099485
+      - Eupodidae sp. BOLD:ACM6702 voucher BIOUG13379-F08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '610'
+      - 83.5%
+      - '406.856'
+      - '5.61e-111'
+      - 89.3%
+    - - '388'
+      - KR105051
+      - Eupodidae sp. BOLD:ACN7802 voucher BIOUG14440-H01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.5%
+      - '396.945'
+      - '5.40e-108'
+      - 86.1%
+    - - '389'
+      - KR101531
+      - Eupodidae sp. BOLD:ACH3812 voucher BIOUG11574-F04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.5%
+      - '396.945'
+      - '5.40e-108'
+      - 86.1%
+    - - '390'
+      - KR100338
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG14106-G09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '587'
+      - 83.5%
+      - '394.962'
+      - '2.13e-107'
+      - 85.9%
+    - - '391'
+      - KR099248
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11574-G04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 83.5%
+      - '392.98'
+      - '8.43e-107'
+      - 85.2%
+    - - '392'
+      - KR097907
+      - Eupodidae sp. BOLD:ACM5615 voucher BIOUG12160-A12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '581'
+      - 83.5%
+      - '390.998'
+      - '3.33e-106'
+      - 85.1%
+    - - '393'
+      - KR100700
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG13727-D02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 83.5%
+      - '381.087'
+      - '3.21e-103'
+      - 82.6%
+    - - '394'
+      - HE659612
+      - Anopheles messeae mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate M-27
+      - '568'
+      - 83.5%
+      - '381.087'
+      - '3.21e-103'
+      - 83.2%
+    - - '395'
+      - KR069216
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG11944-C02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '561'
+      - 83.5%
+      - '375.14'
+      - '1.98e-101'
+      - 82.1%
+    - - '396'
+      - KR096821
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11776-H06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '561'
+      - 83.5%
+      - '375.14'
+      - '1.98e-101'
+      - 82.1%
+    - - '397'
+      - OP431036
+      - Laothus barajo isolate IN04A011.L001 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '568'
+      - 83.5%
+      - '373.158'
+      - '7.81e-101'
+      - 83.2%
+    - - '398'
+      - KR099062
+      - Eupodidae sp. BOLD:ACM5615 voucher BIOUG12158-F06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '551'
+      - 83.5%
+      - '371.175'
+      - '3.09e-100'
+      - 80.7%
+    - - '399'
+      - KR096038
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11778-G06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '546'
+      - 83.5%
+      - '369.193'
+      - '1.22e-99'
+      - 79.9%
+    - - '400'
+      - KM838217
+      - Eupodidae sp. BOLD:ACG4222 voucher BIOUG09621-E12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '533'
+      - 83.5%
+      - '359.282'
+      - '1.17e-96'
+      - 78.0%
+    - - '401'
+      - MF744644
+      - Eupodidae sp. BIOUG27600-C10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 83.4%
+      - '434.608'
+      - '2.48e-119'
+      - 95.8%
+    - - '402'
+      - KM840496
+      - Eupodidae sp. BOLD:ACF9343 voucher BIOUG04191-H07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 83.4%
+      - '432.625'
+      - '9.80e-119'
+      - 95.8%
+    - - '403'
+      - MN360423
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG35005-F05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 83.4%
+      - '432.625'
+      - '9.80e-119'
+      - 95.0%
+    - - '404'
+      - KM836667
+      - Eupodidae sp. BOLD:ACG3427 voucher BIOUG05368-H03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 83.4%
+      - '432.625'
+      - '9.80e-119'
+      - 95.8%
+    - - '405'
+      - MN361440
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG34338-D03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 83.4%
+      - '430.643'
+      - '3.87e-118'
+      - 95.0%
+    - - '406'
+      - MN361669
+      - Eupodidae sp. BIOUG35268-C08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 83.4%
+      - '430.643'
+      - '3.87e-118'
+      - 95.0%
+    - - '407'
+      - MN358589
+      - Eupodidae sp. BOLD:AAF9096 voucher BIOUG34376-A12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 83.4%
+      - '430.643'
+      - '3.87e-118'
+      - 95.0%
+    - - '408'
+      - MN358851
+      - Eupodidae sp. BOLD:AAL8123 voucher BIOUG35269-C09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 83.4%
+      - '430.643'
+      - '3.87e-118'
+      - 95.0%
+    - - '409'
+      - MN361494
+      - Eupodidae sp. BIOUG35269-F08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '648'
+      - 83.4%
+      - '428.661'
+      - '1.53e-117'
+      - 94.9%
+    - - '410'
+      - KM828781
+      - Eupodidae sp. BOLD:ACG4222 voucher BIOUG06183-H02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '614'
+      - 83.4%
+      - '408.838'
+      - '1.42e-111'
+      - 89.9%
+    - - '411'
+      - KM834153
+      - Eupodidae sp. BOLD:ACG4222 voucher BIOUG06183-F02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '608'
+      - 83.4%
+      - '404.874'
+      - '2.22e-110'
+      - 89.0%
+    - - '412'
+      - KM832825
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG08287-D05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '587'
+      - 83.4%
+      - '387.033'
+      - '5.20e-105'
+      - 85.9%
+    - - '413'
+      - KM826096
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG08509-E10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '587'
+      - 83.4%
+      - '387.033'
+      - '5.20e-105'
+      - 85.9%
+    - - '414'
+      - KM834355
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG07382-F09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 83.4%
+      - '381.087'
+      - '3.21e-103'
+      - 83.7%
+    - - '415'
+      - KM828248
+      - Eupodidae sp. BOLD:ACJ4193 voucher BIOUG07436-G06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '571'
+      - 83.4%
+      - '379.104'
+      - '1.27e-102'
+      - 83.6%
+    - - '416'
+      - KR070032
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG12158-E03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 83.4%
+      - '373.158'
+      - '7.81e-101'
+      - 82.6%
+    - - '417'
+      - KR069311
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG11778-B01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 83.4%
+      - '373.158'
+      - '7.81e-101'
+      - 82.6%
+    - - '418'
+      - KR097825
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG14155-C08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '558'
+      - 83.4%
+      - '369.193'
+      - '1.22e-99'
+      - 81.7%
+    - - '419'
+      - KM836411
+      - Eupodidae sp. BOLD:ACF7347 voucher BIOUG08773-E03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '543'
+      - 83.4%
+      - '363.246'
+      - '7.53e-98'
+      - 79.5%
+    - - '420'
+      - KR070228
+      - Eupodidae sp. BOLD:AAZ6679 voucher BIOUG11922-D10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '546'
+      - 83.4%
+      - '361.264'
+      - '2.97e-97'
+      - 79.9%
+    - - '421'
+      - KR098119
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG13379-E07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '545'
+      - 83.4%
+      - '359.282'
+      - '1.17e-96'
+      - 79.8%
+    - - '422'
+      - MG507559
+      - Eupodidae sp. BIOUG12113-E10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '528'
+      - 83.4%
+      - '351.353'
+      - '2.86e-94'
+      - 77.3%
+    - - '423'
+      - MG514306
+      - Eupodidae sp. BIOUG12112-D02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '528'
+      - 83.4%
+      - '349.37'
+      - '1.13e-93'
+      - 77.3%
+    - - '424'
+      - MN361366
+      - Eupodidae sp. BIOUG35082-H02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 83.3%
+      - '432.625'
+      - '9.80e-119'
+      - 96.3%
+    - - '425'
+      - MN356581
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG34338-E04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 83.3%
+      - '422.714'
+      - '9.44e-116'
+      - 95.0%
+    - - '426'
+      - MN359992
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG34338-B12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 83.3%
+      - '422.714'
+      - '9.44e-116'
+      - 95.0%
+    - - '427'
+      - HM907404
+      - Eupodidae sp. CHACB999-10 voucher BIOUG
+      - '656'
+      - 83.3%
+      - '420.732'
+      - '3.73e-115'
+      - 96.0%
+    - - '428'
+      - KR095980
+      - Eupodidae sp. BOLD:ACL4184 voucher BIOUG10344-B04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '614'
+      - 83.3%
+      - '400.909'
+      - '3.46e-109'
+      - 89.9%
+    - - '429'
+      - KM837754
+      - Eupodidae sp. BOLD:ACG4222 voucher BIOUG06183-G04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '610'
+      - 83.3%
+      - '400.909'
+      - '3.46e-109'
+      - 89.3%
+    - - '430'
+      - KR097846
+      - Eupodidae sp. BOLD:ACM5989 voucher BIOUG11778-A10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '607'
+      - 83.3%
+      - '398.927'
+      - '1.37e-108'
+      - 88.9%
+    - - '431'
+      - KM825302
+      - Eupodidae sp. BOLD:ACE1726 voucher BIOUG04596-B06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '609'
+      - 83.3%
+      - '398.927'
+      - '1.37e-108'
+      - 89.2%
+    - - '432'
+      - KM839264
+      - Eupodidae sp. BOLD:ACE1726 voucher BIOUG05372-B12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '603'
+      - 83.3%
+      - '394.962'
+      - '2.13e-107'
+      - 88.3%
+    - - '433'
+      - KR105100
+      - Eupodidae sp. BOLD:ACM6702 voucher BIOUG12467-A12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 83.3%
+      - '387.033'
+      - '5.20e-105'
+      - 86.5%
+    - - '434'
+      - KR096950
+      - Eupodidae sp. BOLD:ACH3812 voucher BIOUG12158-A01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 83.3%
+      - '385.051'
+      - '2.05e-104'
+      - 85.2%
+    - - '435'
+      - MN351634
+      - Eupodidae sp. BOLD:AAZ5860 voucher BIOUG31163-E12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '562'
+      - 83.3%
+      - '375.14'
+      - '1.98e-101'
+      - 82.3%
+    - - '436'
+      - KR099666
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG11574-G10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 83.3%
+      - '373.158'
+      - '7.81e-101'
+      - 83.7%
+    - - '437'
+      - MH921577
+      - Hydrotaea similis voucher ASV0032418 cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '570'
+      - 83.3%
+      - '369.193'
+      - '1.22e-99'
+      - 83.5%
+    - - '438'
+      - OP524376
+      - Lispe dmitryi cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '569'
+      - 83.3%
+      - '367.211'
+      - '4.82e-99'
+      - 83.3%
+    - - '439'
+      - KR103096
+      - Eupodidae sp. BOLD:ACO2247 voucher BIOUG13732-F08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '561'
+      - 83.3%
+      - '367.211'
+      - '4.82e-99'
+      - 82.1%
+    - - '440'
+      - KR096683
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11778-D12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '551'
+      - 83.3%
+      - '363.246'
+      - '7.53e-98'
+      - 80.7%
+    - - '441'
+      - KR099829
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG12113-D10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '555'
+      - 83.3%
+      - '363.246'
+      - '7.53e-98'
+      - 81.3%
+    - - '442'
+      - KY491669
+      - Carinosmylus durus cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '563'
+      - 83.3%
+      - '355.317'
+      - '1.83e-95'
+      - 82.4%
+    - - '443'
+      - KR101660
+      - Eupodidae sp. BOLD:ACM5989 voucher BIOUG11922-B10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '524'
+      - 83.3%
+      - '341.441'
+      - '2.76e-91'
+      - 76.7%
+    - - '444'
+      - KR095684
+      - Eupodidae sp. BOLD:ACM5989 voucher BIOUG12112-F09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '524'
+      - 83.3%
+      - '341.441'
+      - '2.76e-91'
+      - 76.7%
+    - - '445'
+      - MG509612
+      - Eupodidae sp. BIOUG12114-D07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '519'
+      - 83.3%
+      - '339.459'
+      - '1.09e-90'
+      - 76.0%
+    - - '446'
+      - KR103666
+      - Eupodidae sp. BOLD:ACL4184 voucher BIOUG10586-E08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '609'
+      - 83.2%
+      - '390.998'
+      - '3.33e-106'
+      - 89.2%
+    - - '447'
+      - MN350478
+      - Eupodidae sp. BIOUG35466-A09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 83.2%
+      - '385.051'
+      - '2.05e-104'
+      - 86.4%
+    - - '448'
+      - MN353931
+      - Eupodidae sp. BOLD:AAL8123 voucher BIOUG35466-D01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.2%
+      - '381.087'
+      - '3.21e-103'
+      - 86.1%
+    - - '449'
+      - KR097794
+      - Eupodidae sp. BOLD:ACL4184 voucher BIOUG10344-H03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '592'
+      - 83.2%
+      - '381.087'
+      - '3.21e-103'
+      - 86.7%
+    - - '450'
+      - KR096164
+      - Eupodidae sp. BOLD:ACM6702 voucher BIOUG13397-D04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.2%
+      - '381.087'
+      - '3.21e-103'
+      - 86.1%
+    - - '451'
+      - KM838601
+      - Eupodidae sp. BOLD:ACF9343 voucher BIOUG06514-F08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '581'
+      - 83.2%
+      - '375.14'
+      - '1.98e-101'
+      - 85.1%
+    - - '452'
+      - KR100855
+      - Eupodidae sp. BOLD:ACH3812 voucher BIOUG10748-F07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '572'
+      - 83.2%
+      - '373.158'
+      - '7.81e-101'
+      - 83.7%
+    - - '453'
+      - KM824850
+      - Eupodidae sp. BOLD:ACG4222 voucher BIOUG09468-B12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 83.2%
+      - '371.175'
+      - '3.09e-100'
+      - 84.2%
+    - - '454'
+      - KR098202
+      - Eupodidae sp. BOLD:ACL6193 voucher BIOUG11776-C05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '548'
+      - 83.2%
+      - '357.299'
+      - '4.64e-96'
+      - 80.2%
+    - - '455'
+      - KR103347
+      - Eupodidae sp. BOLD:ACL4184 voucher BIOUG10344-F11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '607'
+      - 83.1%
+      - '387.033'
+      - '5.20e-105'
+      - 88.9%
+    - - '456'
+      - KR098059
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG11944-A02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 83.1%
+      - '379.104'
+      - '1.27e-102'
+      - 86.5%
+    - - '457'
+      - MG316425
+      - Eupodidae sp. BIOUG27291-H04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 83.1%
+      - '373.158'
+      - '7.81e-101'
+      - 86.1%
+    - - '458'
+      - KR102607
+      - Eupodidae sp. BOLD:ACL4184 voucher BIOUG10142-D04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '570'
+      - 83.1%
+      - '361.264'
+      - '2.97e-97'
+      - 83.5%
+    - - '459'
+      - OR200939
+      - Anopheles maculipennis voucher EDEN3-B5 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 83.1%
+      - '351.353'
+      - '2.86e-94'
+      - 81.6%
+    - - '460'
+      - KR100287
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG11779-B06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '537'
+      - 83.1%
+      - '343.424'
+      - '6.98e-92'
+      - 78.6%
+    - - '461'
+      - KR097945
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG11943-D01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '536'
+      - 83.1%
+      - '341.441'
+      - '2.76e-91'
+      - 78.5%
+    - - '462'
+      - MG093654
+      - Dziedzickia sp. BIOUG31106-A09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '532'
+      - 83.1%
+      - '333.512'
+      - '6.72e-89'
+      - 77.9%
+    - - '463'
+      - MN350038
+      - Eupodidae sp. BIOUG30562-E06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '614'
+      - 83.0%
+      - '385.051'
+      - '2.05e-104'
+      - 89.9%
+    - - '464'
+      - KM834557
+      - Eupodidae sp. BOLD:ACG4222 voucher BIOUG09621-E02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '592'
+      - 83.0%
+      - '373.158'
+      - '7.81e-101'
+      - 86.7%
+    - - '465'
+      - KM839361
+      - Eupodidae sp. BOLD:ACG4222 voucher BIOUG09621-C12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 83.0%
+      - '363.246'
+      - '7.53e-98'
+      - 84.2%
+    - - '466'
+      - KM838948
+      - Eupodidae sp. BOLD:ACG4222 voucher BIOUG09619-B11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '568'
+      - 83.0%
+      - '357.299'
+      - '4.64e-96'
+      - 83.2%
+    - - '467'
+      - KR105106
+      - Eupodidae sp. BOLD:ACH3812 voucher BIOUG11574-F02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 83.0%
+      - '353.335'
+      - '7.25e-95'
+      - 81.1%
+    - - '468'
+      - JF262050
+      - Turanana endymion voucher RV04G317 cytochrome oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome oxidase subunit II gene, partial cds; mitochondrial
+      - '568'
+      - 83.0%
+      - '349.37'
+      - '1.13e-93'
+      - 83.2%
+    - - '469'
+      - PV033868
+      - Deudorix epijarbas voucher DT15 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '568'
+      - 83.0%
+      - '349.37'
+      - '1.13e-93'
+      - 83.2%
+    - - '470'
+      - KR097795
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG12114-D03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '552'
+      - 83.0%
+      - '349.37'
+      - '1.13e-93'
+      - 80.8%
+    - - '471'
+      - MG508641
+      - Eupodidae sp. BIOUG12114-E02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '528'
+      - 83.0%
+      - '333.512'
+      - '6.72e-89'
+      - 77.3%
+    - - '472'
+      - MN358767
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG34338-B06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 82.9%
+      - '406.856'
+      - '5.61e-111'
+      - 95.0%
+    - - '473'
+      - MN359068
+      - Eupodidae sp. BOLD:ACV5912 voucher BIOUG34338-G08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '642'
+      - 82.9%
+      - '400.909'
+      - '3.46e-109'
+      - 94.0%
+    - - '474'
+      - KF549505
+      - Parajungiella pseudolongicornis voucher PSY61MMXI cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '558'
+      - 82.9%
+      - '345.406'
+      - '1.77e-92'
+      - 81.7%
+    - - '475'
+      - KM834051
+      - Eupodidae sp. BOLD:AAF9191 voucher BIOUG06183-D01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '611'
+      - 82.8%
+      - '371.175'
+      - '3.09e-100'
+      - 89.5%
+    - - '476'
+      - KR096144
+      - Eupodidae sp. BOLD:ACF9533 voucher BIOUG11944-C04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 82.8%
+      - '355.317'
+      - '1.83e-95'
+      - 84.2%
+    - - '477'
+      - KR095828
+      - Eupodidae sp. BOLD:ACM6589 voucher BIOUG12112-H09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '561'
+      - 82.8%
+      - '343.424'
+      - '6.98e-92'
+      - 82.1%
+    - - '478'
+      - KR098075
+      - Eupodidae sp. BOLD:ACM6702 voucher BIOUG13379-A09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '551'
+      - 82.8%
+      - '339.459'
+      - '1.09e-90'
+      - 80.7%
+    - - '479'
+      - KM830078
+      - Eupodidae sp. BOLD:ACG5484 voucher BIOUG06183-G07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '607'
+      - 82.7%
+      - '371.175'
+      - '3.09e-100'
+      - 88.9%
+    - - '480'
+      - KM837649
+      - Eupodidae sp. BOLD:ACG5484 voucher BIOUG06183-A09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '606'
+      - 82.7%
+      - '369.193'
+      - '1.22e-99'
+      - 88.7%
+    - - '481'
+      - MG312662
+      - Eupodidae sp. BIOUG24234-B01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 82.7%
+      - '355.317'
+      - '1.83e-95'
+      - 86.5%
+    - - '482'
+      - KR097802
+      - Eupodidae sp. BOLD:ACM6589 voucher BIOUG12111-F05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '577'
+      - 82.7%
+      - '351.353'
+      - '2.86e-94'
+      - 84.5%
+    - - '483'
+      - KM838573
+      - Eupodidae sp. BOLD:ACK8321 voucher BIOUG09468-C01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 82.7%
+      - '347.388'
+      - '4.47e-93'
+      - 84.2%
+    - - '484'
+      - MG312713
+      - Eupodidae sp. BIOUG27445-F12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '569'
+      - 82.7%
+      - '343.424'
+      - '6.98e-92'
+      - 83.3%
+    - - '485'
+      - MG319968
+      - Eupodidae sp. BIOUG24228-B11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '563'
+      - 82.7%
+      - '339.459'
+      - '1.09e-90'
+      - 82.4%
+    - - '486'
+      - KR095854
+      - Eupodidae sp. BOLD:ACM6702 voucher BIOUG11886-E08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '555'
+      - 82.7%
+      - '339.459'
+      - '1.09e-90'
+      - 81.3%
+    - - '487'
+      - KR102420
+      - Eupodidae sp. BOLD:ACM6589 voucher BIOUG11779-F11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 82.7%
+      - '337.477'
+      - '4.30e-90'
+      - 81.1%
+    - - '488'
+      - KR104780
+      - Eupodidae sp. BOLD:ACM6589 voucher BIOUG11779-E10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '546'
+      - 82.7%
+      - '329.548'
+      - '1.05e-87'
+      - 79.9%
+    - - '489'
+      - MG316554
+      - Eupodidae sp. BIOUG24229-B09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 82.6%
+      - '392.98'
+      - '8.43e-107'
+      - 95.8%
+    - - '490'
+      - KM836168
+      - Eupodidae sp. BOLD:ACG5484 voucher BIOUG06183-E01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '604'
+      - 82.6%
+      - '365.228'
+      - '1.90e-98'
+      - 88.4%
+    - - '491'
+      - MG312139
+      - Eupodidae sp. BIOUG27445-F08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 82.6%
+      - '349.37'
+      - '1.13e-93'
+      - 86.1%
+    - - '492'
+      - KM825529
+      - Eupodidae sp. BOLD:ACG5484 voucher BIOUG09621-E01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 82.6%
+      - '347.388'
+      - '4.47e-93'
+      - 84.2%
+    - - '493'
+      - KM826693
+      - Eupodidae sp. BOLD:ACG5484 voucher BIOUG09621-E06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 82.6%
+      - '347.388'
+      - '4.47e-93'
+      - 84.2%
+    - - '494'
+      - MG742171
+      - Anopheles funestus isolate AF13ICNC14-124 mitochondrion, complete genome
+      - '566'
+      - 82.6%
+      - '337.477'
+      - '4.30e-90'
+      - 82.9%
+    - - '495'
+      - KR103725
+      - Eupodidae sp. BOLD:ACM6589 voucher BIOUG12159-C10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '561'
+      - 82.6%
+      - '335.495'
+      - '1.70e-89'
+      - 82.1%
+    - - '496'
+      - MG315963
+      - Eupodidae sp. BIOUG24229-C09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '654'
+      - 82.5%
+      - '385.051'
+      - '2.05e-104'
+      - 95.8%
+    - - '497'
+      - MN352165
+      - Eupodidae sp. BOLD:ACV5409 voucher BIOUG30428-C09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '592'
+      - 82.5%
+      - '349.37'
+      - '1.13e-93'
+      - 86.7%
+    - - '498'
+      - MN348042
+      - Eupodidae sp. BOLD:ACV5409 voucher BIOUG30428-D01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '609'
+      - 82.4%
+      - '349.37'
+      - '1.13e-93'
+      - 89.2%
+    - - '499'
+      - KR099814
+      - Eupodidae sp. BOLD:ACM7100 voucher BIOUG11886-F04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '582'
+      - 82.4%
+      - '337.477'
+      - '4.30e-90'
+      - 85.2%
+    - - '500'
+      - MG314556
+      - Eupodidae sp. BIOUG27291-F07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '581'
+      - 82.4%
+      - '335.495'
+      - '1.70e-89'
+      - 85.1%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: MG314115
+      alignment: 'HSP 1/1 Alignment length: 625 Identity: 86.2% E-value: 6.09247e-154 Bitscore: 549.579 Query 52 TTAGGGGCTT CTATAAGAAT TATTATTCGA TTAAAACTTA -GAAATCCAG GTTTTATAGG TAATAATGAT CAAATTTATA ||||| |||| | ||||| || ||||||||| ||||| ||| ||||||| | |||||||| | || || |||||||||| Sbjct 38 TTAGGAGCTT CAATAAGCAT TATTATTCGT ATAAAA-TTA GGAAATCCTG AATTTATAGG ACAAAACGAC CAAATTTATA Query 132 ACGTTATAGT AACTGCTCAT GCTTTTGTAA TAATTTTTTT TATAGTTATA CCTATTATAA TTGGTGGTTT TGGAAACTGA | || ||||| || |||||| || ||||||| |||||||||| |||||| ||| || ||||||| |||||||||| ||| || ||| Sbjct 118 ATGTAATAGT TACAGCTCAT GCATTTGTAA TAATTTTTTT TATAGTAATA CCAATTATAA TTGGTGGTTT TGGTAATTGA Query 212 TTAGTACCTA TCATAATTGG TGCTCCTGAT ATAGCTTTCC CACGAATGAA TAATATAAGA TTTTGATTAT TACCACCATC |||||||||| | |||||||| || || ||| |||||||||| | ||||| || |||||||||| |||||||||| |||| || || Sbjct 198 TTAGTACCTA TAATAATTGG AGCACCAGAT ATAGCTTTCC CTCGAATAAA TAATATAAGA TTTTGATTAT TACCTCCTTC Query 292 AATTTGTATA TTATTATTAT CTCCTATAGC AGATTCTGGT GCCGGAACAG
+        GATGAACTGT TTATCCTCCT TTATCTAATC |||| |||| ||| | |||| | || | || ||| || || || |||| |||| || || ||||||||| || |||||| Sbjct 278 CATTTCTATA TTAATTTTAT CATCTTTTGC AGAAAGAGGA GCTGGGACAG GATGGACAGT TTATCCTCCA TTGTCTAATT Query 372 AAATATTTCA TGAAGGTATA G--CTGTTGA TTTAACTATT TTTTCTCTCC ACATAGCAGG TATTTCTTCA ATTTTAGGAG | |||||||| | ||| | | | |||| || ||| |||||| |||||| | | | |||||||| |||||||| |||||||||| Sbjct 358 ATATATTTCA TAGAGG-A-A GCTCTGTAGA TTTTACTATT TTTTCTTTAC ATATAGCAGG AATTTCTTCT ATTTTAGGAG Query 452 CTATTAATTT TATTACAACT ATTATAAATA TACGTTCTCC T-ATAATGGA TTTTGAACGG ATTCCTTTAT TTGTTTGATC | |||||||| |||| ||||| |||||||||| |||||||||| | || || ||||||||| || ||||| | |||| ||||| Sbjct 438 CAATTAATTT TATTTCAACT ATTATAAATA TACGTTCTCC TTAT-ATAAG TTTTGAACGA ATACCTTTGT TTGTATGATC Query 532 TGTATTAATT ACAGCAGTTT TATTATTATT ATCTTTACCA GTTTTAGCTG GAGCAATTAC AATATTATTA ACAGATCGAA |||||| ||| || ||| ||| |||||||||| ||||||||| |||||||| | |||||||||| ||||||||| || ||||||| Sbjct 518 TGTATTTATT ACTGCAATTT TATTATTATT
+        ATCTTTACCT GTTTTAGCAG GAGCAATTAC TATATTATTA ACTGATCGAA Query 612 ATTTTAATAC TTCATTTTTT GATCCAGCCG GAGGTGGAGA TCCAATTTTA TATCAACATT TATTT |||||||||| |||||||||| |||||||| | |||| ||||| |||||||||| |||||||||| ||||| Sbjct 598 ATTTTAATAC TTCATTTTTT GATCCAGCTG GAGGAGGAGA TCCAATTTTA TATCAACATT TATTT'
+      rank: 1
+    - accession: JX836859
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 86% E-value: 2.59602e-159 Bitscore: 567.419 Query 19 TTATATTTTC TTTTTGGGTT TTGGTCTGGT ATTTTAGGGG CTTCTATAAG AATTATTATT CGATTAAAAC TTAG-AAATC ||||||||| ||||||| || ||| ||||| |||||||| | |||| || || |||||||||| ||| ||||| |||| |||| Sbjct 05 TTATATTTTA TTTTTGGCTT TTGATCTGGA ATTTTAGGAG CTTCAATGAG AATTATTATT CGAATAAAA- TTAGCTAATC Query 99 CAGGTTTTAT AGGTAATAAT GATCAAATTT ATAACGTTAT AGTAACTGCT CATGCTTTTG TAATAATTTT TTTTATAGTT | || ||||| ||| | ||| |||||||||| |||| ||||| ||| |||||| |||||||||| | |||||||| |||||||||| Sbjct 85 CTGGATTTAT AGGACAAAAT GATCAAATTT ATAATGTTAT AGTTACTGCT CATGCTTTTG TTATAATTTT TTTTATAGTT Query 179 ATACCTATTA TAATTGGTGG TTTTGGAAAC TGATTAGTAC CTATCATAAT TGGTGCTCCT GATATAGCTT TCCCACGAAT |||||||||| ||||||| || |||||||| || ||||||| || | ||||| |||||||||| |||||||||| |||| || || Sbjct 165 ATACCTATTA TAATTGGAGG ATTTGGAAAT TGGTTAGTAC CTTTAATAAT TGGTGCTCCT GATATAGCTT TCCCTCGGAT Query 259 GAATAATATA AGATTTTGAT TATTACCACC ATCAATT-TG TATATTATTA
+        TTATCTCCTA TAGCAGATTC TGGTGCCGGA ||||| ||| |||||||||| ||||||| || || || || ||||||||| |||||| || | || || ||||| ||| Sbjct 245 AAATAACATA AGATTTTGAT TATTACCTCC TTCTCTTATG -ATATTATTA TTATCTTCTT TTGCTGAAAG AGGTGCAGGA Query 339 ACAGGATGAA CTGTTTATCC TCCTTTATCT AATCAAATAT TTCATGAAGG TATAGCTGTT GATTTAACTA TTTTTTCTCT || ||||||| |||||||||| |||||||||| ||| | ||| |||||| || || |||| |||||||||| |||||||| | Sbjct 325 ACTGGATGAA CTGTTTATCC TCCTTTATCT AATAATTTAT TTCATGGTGG AATTTCTGTA GATTTAACTA TTTTTTCTTT Query 419 CCACATAGCA GGTATTTCTT CAATTTTAGG AGCTATTAAT TTTATTACAA CTATTATAAA TATACGTTCT CCTATAATGG || |||||| || ||||||| | |||||||| ||||||||| |||||||||| | |||||||| ||||||| | |||| Sbjct 405 ACATATAGCA GGAATTTCTT CTATTTTAGG GGCTATTAAT TTTATTACAA CAATTATAAA TATACGTATA AGTTTAATAA Query 499 ATTTTGAACG GATTCCTTTA TTTGTTTGAT CTGTATTAAT TACAGCAGTT TTATTATTAT TATCTTTACC AGTTTTAGCT ||||||| || | |||||| |||||||||| |||||||||| ||| || ||| ||||||||| | |||||||| || |||||| Sbjct 485 ATTTTGAGCG TTTACCTTTA TTTGTTTGAT CTGTATTAAT
+        TACTGCTGTT TTATTATTAC TTTCTTTACC TGTGTTAGCT Query 579 GGAGCAATTA CAATATTATT AACAGATCGA AATTTTAATA CTTCATTTTT TGATCCAGCC GGAGGTGGAG ATCCAATTTT || || |||| | ||| | || ||| |||||| |||| ||||| |||| ||||| |||||| || || || |||| |||||||||| Sbjct 565 GGTGCTATTA CTATACTTTT AACTGATCGA AATTATAATA CTTCTTTTTT TGATCCTGCT GGTGGAGGAG ATCCAATTTT Query 659 ATATCAACAT TT |||||||||| || Sbjct 645 ATATCAACAT TT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BOLD:AAM8013
+      rank: 5
+    - accession: JX834440
+      alignment: 'HSP 1/1 Alignment length: 560 Identity: 85.9% E-value: 2.8852e-131 Bitscore: 474.253 Query 118 GATCAAATTT ATAACGTTAT AGTAACTGCT CATGCTTTTG TAATAATTTT TTTTATAGTT ATACCTATTA TAATTGGTGG |||||||||| |||| || || |||||| || |||||||||| ||||||| || |||||||||| ||||| || | ||||||| || Sbjct 104 GATCAAATTT ATAATGTAAT AGTAACAGCA CATGCTTTTG TAATAATCTT TTTTATAGTT ATACCAATCA TAATTGGAGG Query 198 TTTTGGAAAC TGATTAGTAC CTATCATAAT TGGTGCTCCT GATATAGCTT TCCCACGAAT GAATAATATA AGATTTTGAT |||||||||| |||||||||| |||||||||| ||| || ||| |||||||||| |||||||||| ||||| ||| || |||||| Sbjct 184 TTTTGGAAAC TGATTAGTAC CTATCATAAT TGGAGCCCCT GATATAGCTT TCCCACGAAT AAATAACATA AGTTTTTGAC Query 278 TATTACCACC ATCAATTTGT ATATTATT-A TTATCTC--C TA-TAGCAGA TTCTGGTGCC GGAACAGGAT GAACTGTTTA | |||||||| || ||| |||||||| | |||| || | || || | | | ||||| |||||||||| |||||||||| Sbjct 264 TTTTACCACC TTC--TTT-A ATATTATTAA TTATATCATC TATTATTA-A TAGAGGTGCA GGAACAGGAT GAACTGTTTA Query 358 TCCTCCTTTA TCTAATCAAA TATTTCATGA AGG-TATAGC TGTTGATTTA
+        ACTATTTTTT CTCTCCACAT AGCAGGTATT |||||| ||| |||| |||| |||||||| || | | | || ||| || || ||||||| | || ||||| ||| || ||| Sbjct 344 TCCTCCATTA TCTAGACAAA TATTTCATAG CGGCTCT-TC AGTAGATCTA ACAATTTTTT CCCTACACAT AGCTGGAATT Query 438 TCTTCAATTT TAGGAGCTAT TAATTTTATT ACAACTATTA TAAATATACG TTCTCCTATA ATGGATTTTG AACGGATTCC ||||| |||| |||| ||||| |||||||||| |||||||||| |||||||||| ||| ||| || |||||| |||| || || Sbjct 424 TCTTCTATTT TAGGGGCTAT TAATTTTATT ACAACTATTA TAAATATACG ATCTAAAATA ATAAATTTTG AACGTATGCC Query 518 TTTATTTGTT TGATCTGTAT TAATTACAGC AGTTTTATTA TTATTATCTT TACCAGTTTT AGCTGGAGCA ATTACAATAT ||||||||| || || ||| |||||||||| || |||||| ||| |||| | |||| || || ||| ||||| ||||||||| Sbjct 504 TTTATTTGTG TGGTCAGTAA TAATTACAGC TGTCTTATTA TTACTATCAT TACCTGTATT AGCAGGAGCT ATTACAATAC Query 598 TATTAACAGA TCGAAATTTT AATACTTCAT TTTTTGATCC AGCCGGAGGT GGAGATCCAA TTTTATATCA ACATTTATTT | ||||||| |||||||||| |||||||| | | |||||||| ||| |||||| |||||||| | |||||||||| |||||||||| Sbjct 584 TTCTAACAGA TCGAAATTTT AATACTTCTT
+        TCTTTGATCC AGCTGGAGGT GGAGATCCTA TTTTATATCA ACATTTATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BOLD:ABV1856
+      rank: 7
+    - accession: MN680519
+      alignment: 'HSP 1/1 Alignment length: 659 Identity: 85% E-value: 5.23848e-142 Bitscore: 509.934 Query 19 TTATATTTTC TTTTTGGGTT TTGGTCTGGT ATTTTAGGGG CTTCTATAAG AATTATTATT CGATTAAAAC TTAG-AAATC ||||||||| | ||||| || |||||||||| ||| |||| | |||||||||| |||||||||| ||| ||||| |||| |||| Sbjct 02 TTATATTTTA TCTTTGGTTT TTGGTCTGGT ATTCTAGGTG CTTCTATAAG AATTATTATT CGAATAAAA- TTAGCTAATC Query 99 CAGGTTTTAT AGGTAATAAT GATCAAATTT ATAACGTTAT AGTAACTGCT CATGCTTTTG TAATAATTTT TTTTATAGTT | |||||||| |||| | ||| |||||||| | |||||||||| |||||||||| ||||||||| | |||||||| ||||||||| Sbjct 82 CCGGTTTTAT AGGTCAAAAT GATCAAATCT ATAACGTTAT AGTAACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA Query 179 ATACCTATTA TAATTGGTGG TTTTGGAAAC TGATTAGTAC CTATCATAAT TGGTGCTCCT GATATAGCTT TCCCACGAAT ||||| || | ||||||| || |||||||||| |||||||| | | | ||||| ||| |||||| ||||| |||| |||| ||||| Sbjct 162 ATACCAATCA TAATTGGAGG TTTTGGAAAC TGATTAGTCC CCTTAATAAT TGGAGCTCCT GATATGGCTT TCCCTCGAAT Query 259 GAATAATATA AGATTTTGAT TATTACCACC ATCAATTTGT -ATATTATTA
+        TTATCTCCTA TAGCAGATTC TGGTGCCGGA ||||||||| || ||||||| ||||||| || ||| || | |||||| || |||||| || | || || || || || Sbjct 242 AAATAATATA AGCTTTTGAT TATTACCTCC TTCA-TTAAT AATATTACTA TTATCTTCTT TTGCTGAAAG AGGAGCAGGT Query 339 ACAGGATGAA CTGTTTATCC TCCTTTATCT AATCAAATAT TTCATGAAGG TATAGCTGTT GATTTAACTA TTTTTTCTCT |||||||||| | |||||||| |||||||||| | | | ||| |||| | || ||| | || |||||||||| |||||||| | Sbjct 322 ACAGGATGAA CGGTTTATCC TCCTTTATCT AGTTACTTAT TTCACGGTGG TATCTCAGTA GATTTAACTA TTTTTTCTTT Query 419 CCACATAGCA GGTATTTCTT CAATTTTAGG AGCTATTAAT TTTATTACAA CTATTATAAA TATACGT-TC --TCCTATAA || |||||| |||||||| | | |||||||| ||||||||| |||||||| | | ||| |||| ||||||| | | ||||| Sbjct 402 GCATATAGCA GGTATTTCAT CTATTTTAGG TGCTATTAAT TTTATTACCA CAATTTTAAA TATACGTATA AATGTTATAA Query 499 TGGATTTTGA ACGGATT-CC TTTATTTGTT TGATCTGTAT TAATTACAGC AGTTTTATTA TTATTATCTT TACCAGTTTT | |||| || || ||| || |||||| ||| ||||| || | ||||| || ||| || || |||||||||| |||| ||||| Sbjct 482 -G-ATTT-GA GCG-ATTACC TTTATTCGTT TGATCCGTTC
+        TTATTACTGC CGTTCTACTA TTATTATCTT TACCTGTTTT Query 579 AGCTGGAGCA ATTACAATAT TATTAACAGA TCGAAATTTT AATACTTCAT TTTTTGATCC AGCCGGAGGT GGAGATCCAA ||||||||| ||||| |||| ||||||| || |||||| | | |||||||| | |||||||||| || |||||| |||||||| | Sbjct 562 AGCTGGAGCT ATTACTATAT TATTAACTGA TCGAAACTAT AATACTTCTT TTTTTGATCC TGCAGGAGGT GGAGATCCTA Query 659 TTTTATATCA ACATTTATT |||||||||| |||| |||| Sbjct 642 TTTTATATCA ACATCTATT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - Eupodes
+      - - Species
+        - Eupodes sp. BOLD:AAF9196
+      rank: 41
+    - accession: MF750056
+      alignment: 'HSP 1/1 Alignment length: 585 Identity: 85% E-value: 1.09774e-127 Bitscore: 462.359 Query 25 TTTCTTTTTG GGTTTTGGTC TGGTATTTTA GGGGCTTCTA TAAGAATTAT TATTCGATTA AAACTTAGAA ATCCAGGTTT ||| |||||| | ||||| || |||| | ||| || ||||||| | |||||||| ||||||| | |||||| | |||| ||||| Sbjct 01 TTTATTTTTG GATTTTGATC TGGTTTATTA GGAGCTTCTA TGAGAATTAT TATTCGAATG AAACTTTCTA ATCCTGGTTT Query 105 TATAGGTAAT AATGATCAAA TTTATAACGT TATAGTAACT GCTCATGCTT TTGTAATAAT TTTTTTTATA GTTATACCTA |||||| | |||||||||| |||||||||| || ||| ||| | |||||||| |||||||||| |||||||||| || ||||| | Sbjct 081 TATAGGGCAA AATGATCAAA TTTATAACGT TACAGTTACT GTTCATGCTT TTGTAATAAT TTTTTTTATA GTAATACCAA Query 185 TTATAATTGG TGGTTTTGGA AACTGATTAG TACCTATCAT AATTGGTGCT CCTGATATAG CTTTCCCACG AATGAATAAT |||||||||| ||||||||| ||||| |||| | || | || |||||| ||| || ||||||| |||| || || || |||||| Sbjct 161 TTATAATTGG AGGTTTTGGA AACTGGTTAG TTCCCGTAAT AATTGGAGCT CCAGATATAG CTTTTCCTCG TATAAATAAT Query 265 ATAAGATTTT GATTATTACC ACCATCAATT TGTATATTAT TATTATCTCC
+        TATAGCAGAT TCTGGTGCCG GAACAGGATG |||||||||| |||||||||| ||| |||||| |||||| |||||||| | | ||||| ||| || | |||| || || Sbjct 241 ATAAGATTTT GATTATTACC ACCTTCAATT ATAATATTAA TATTATCTTT TTTTGCAGAA AATGGAGCAG GAACTGGTTG Query 345 AACTGTTTAT CCTCCTTTAT CTAATCAAAT ATTTCATGAA GGTATAGCTG TTGATTTAAC TATTTTTTCT CTCCACATAG |||||||||| |||||||||| ||||| | | ||||||| || || | | | || ||||| ||||||||| | ||||||| Sbjct 321 AACTGTTTAT CCTCCTTTAT CTAATTATTT GTTTCATGGT GGAATTTCAG TAGACTTAAC AATTTTTTCT TTACACATAG Query 425 CAGGTATTTC TTCAATTTTA GGAGCTATTA ATTTTATTAC AACTATTATA AATATACGTT CTCCTATAAT GGATTTTGAA ||||||| || ||| |||||| || ||||||| |||||||||| ||||||||| |||||||| ||||| |||||||| Sbjct 401 CAGGTATGTC TTCTATTTTA GGGGCTATTA ATTTTATTAC TACTATTATA AATATACGAA TAAAAATAAT AAATTTTGAA Query 505 CGGATTCCTT TATTTGTTTG ATCTGTATTA ATTACAGCAG TTTTATTATT ATTATCTTTA CCAGTTTTAG CTGGAGCAAT ||| | |||| |||||||||| ||||| || |||||||||| | |||||||| |||||||||| || ||||| | |||| || || Sbjct 481 CGGTTACCTT TATTTGTTTG GTCTGTTATA ATTACAGCAG
+        TATTATTATT ATTATCTTTA CCTGTTTTGG CTGGTGCTAT Query 585 TACAATATTA TTAACAGATC GAAAT ||| |||||| |||||||||| ||||| Sbjct 561 TACTATATTA TTAACAGATC GAAAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BIOUG19504-C10
+      rank: 43
+    - accession: MF752372
+      alignment: 'HSP 1/1 Alignment length: 424 Identity: 84.89999999999999% E-value: 1.04902e-87 Bitscore: 329.548 Query 16 ACATTATATT TTCTTTTTGG GTTTTGGTCT GGTATTTTAG GGGCTTCTAT AAGAATTATT ATTCGATTAA AACTTAGA-A ||||| |||| || ||||||| ||||| ||| || | ||| |||||||||| |||||||||| |||||| ||| | |||| | Sbjct 01 ACATTGTATT TTATTTTTGG TTTTTGATCT GGCTTACTAG GGGCTTCTAT AAGAATTATT ATTCGAATAA AG-TTAGCCA Query 96 ATCCAGGTTT TATAGGTAAT AATGATCAAA TTTATAACGT TATAGTAACT GCTCATGCTT TTGTAATAAT TTTTTTTATA |||| || || ||| ||| | |||||||||| ||||||| || |||||| ||| |||||||||| |||| ||||| |||||||||| Sbjct 81 ATCCTGGGTT TATGGGTCAA AATGATCAAA TTTATAATGT TATAGTTACT GCTCATGCTT TTGTGATAAT TTTTTTTATA Query 176 GTTATACCTA TTATAATTGG TGGTTTTGGA AACTGATTAG TACCTATCAT AATTGGTGCT CCTGATATAG CTTTCCCACG || || |||| |||||||||| ||||||||| |||||||||| | || | || |||||| ||| || ||||||| ||||||| || Sbjct 161 GTAATGCCTA TTATAATTGG TGGTTTTGGT AACTGATTAG TTCCAGTTAT AATTGGAGCT CCAGATATAG CTTTCCCTCG Query 256 AATGAATAAT ATAAGATTTT GATTATTACC ACCATCAATT
+        TGT-ATATTA TTATTATCTC CTATAGCAGA TTCTGGTGCC ||| || ||| |||||||||| ||||| | || |||||| || | || ||| ||||| ||| || | || || ||| || Sbjct 241 AATAAACAAT ATAAGATTTT GATTACTTCC CCCATCA-TT AATAATGTTA TTATTGTCTT CTTTTGCTGA GAGTGGAGCT Query 336 GGAACAGGAT GAACTGTTTA TCCTCCTTTA TCTAATCAAA TATTTCATGA AGGTATAGCT GTTGATTTAA CTATTTTTTC ||||| |||| |||||||||| ||||||||| ||||| | | ||||||| ||||| | |||||||||| |||||||||| Sbjct 321 GGAACTGGAT GAACTGTTTA TCCTCCTTTG TCTAACTATC TTTTTCATGG GGGTATTTCA GTTGATTTAA CTATTTTTTC Query 416 TCTCCACATA GCAGGTATTT CTTC |||||| ||| |||||||||| |||| Sbjct 401 TCTCCATATA GCAGGTATTT CTTC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BIOUG20090-G02
+      rank: 59
+    - accession: KR099879
+      alignment: 'HSP 1/1 Alignment length: 547 Identity: 84.8% E-value: 1.47351e-114 Bitscore: 418.75 Query 22 TATTTTCTTT TTGGGTTTTG GTCTGGTATT TTAGGGGCTT CTATAAGAAT TATTATTCGA TTAAAACTTA GA-AATCCAG |||||| ||| |||| ||||| |||||| | ||||||||| |||||||||| |||||||||| |||| ||| | ||||| | Sbjct 01 TATTTTATTT TTGGTTTTTG GTCTGGCTTA CTAGGGGCTT CTATAAGAAT TATTATTCGA ATAAAG-TTA GCTAATCCTG Query 102 GTTTTATAGG TAATAATGAT CAAATTTATA ACGTTATAGT AACTGCTCAT GCTTTTGTAA TAATTTTTTT TATAGTTATA | ||||| || | | |||||| |||||||||| | |||||||| ||||||||| |||||||| | |||||||||| |||||| ||| Sbjct 081 GGTTTATGGG TCAAAATGAT CAAATTTATA ATGTTATAGT TACTGCTCAT GCTTTTGTGA TAATTTTTTT TATAGTAATA Query 182 CCTATTATAA TTGGTGGTTT TGGAAACTGA TTAGTACCTA TCATAATTGG TGCTCCTGAT ATAGCTTTCC CACGAATGAA |||||||||| |||||||||| ||| |||||| ||||| || | |||||||| ||||| ||| |||||||||| | ||||| || Sbjct 161 CCTATTATAA TTGGTGGTTT TGGTAACTGA TTAGTTCCAG TAATAATTGG AGCTCCAGAT ATAGCTTTCC CTCGAATAAA Query 262 TAATATAAGA TTTTGATTAT TACCACCATC AATTTGT-AT ATTATTATTA
+        TCTCCTATAG CAGATTCTGG TGCCGGAACA |||||||| ||||||||| | || ||||| | || | || |||||||| ||| || | | | || ||| || ||||| Sbjct 241 CAATATAAGT TTTTGATTAC TTCCCCCATC A-TTAATAAT GTTATTATTG TCTTCTTTTG CTGAGAGTGG AGCTGGAACT Query 342 GGATGAACTG TTTATCCTCC TTTATCTAAT CAAATATTTC ATGAAGGTAT AGCTGTTGAT TTAACTATTT TTTCTCTCCA |||||||||| |||||||||| |||||||||| | | |||| ||| ||||| | ||||| |||||||||| |||||||||| Sbjct 321 GGATGAACTG TTTATCCTCC TTTATCTAAT TATCTTTTTC ATGGGGGTAT TTCAGTTGAC TTAACTATTT TTTCTCTCCA Query 422 CATAGCAGGT ATTTCTTCAA TTTTAGGAGC TATTAATTTT ATTACAACTA TTATAAATAT ACGTTCTCCT AT-AATGGAT ||||||||| |||||||| | ||||||| || ||||||||| ||||| || | |||||||||| || | || ||| | Sbjct 401 TATAGCAGGT ATTTCTTCCA TTTTAGGGGC CATTAATTTT ATTACTACAA TTATAAATAT GCGAA-TAAA ATGAATAACT Query 502 TTTGAACGGA TT-CCTTTAT TTGTTTGATC TGTATTAATT ACAGCAGTTT TATTATTATT ATCTTTA ||||| || | || ||||||| |||||||||| ||||||||| || ||||||| |||||||| | ||||||| Sbjct 481 TTTGAGCG-A TTACCTTTAT TTGTTTGATC AGTATTAATT ACTGCAGTTT TATTATTACT ATCTTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BOLD:ACL5277
+      rank: 69
+    - accession: MG513057
+      alignment: 'HSP 1/1 Alignment length: 467 Identity: 84.8% E-value: 7.52543e-98 Bitscore: 363.246 Query 16 ACATTATATT TTCTTTTTGG GTTTTGGTCT GGTATTTTAG GGGCTTCTAT AAGAATTATT ATTCGATTAA AACTTAGAAA ||||| |||| || ||||||| |||||||| || | |||| | |||||||| |||||||||| |||||| ||| | ||| ||| Sbjct 01 ACATTGTATT TTATTTTTGG ATTTTGGTCA GGGTTATTAG GTGCTTCTAT AAGAATTATT ATTCGAATAA AGCTTTCAAA Query 96 TCCAGGTTTT ATAGGTAATA ATGATCAAAT TTATAACGTT ATAGTAACTG CTCATGCTTT TGTAATAATT TTTTTTATAG ||| |||||| ||||| | | ||||||| || |||||||||| | || |||| |||||||||| |||||||||| |||||||| | Sbjct 81 TCCTGGTTTT ATAGGGCAAA ATGATCAGAT TTATAACGTT ACGGTTACTG CTCATGCTTT TGTAATAATT TTTTTTATGG Query 176 TTATACCTAT TATAATTGGT GGTTTTGGAA ACTGATTAGT ACCTATCATA ATTGGTGCTC CTGATATAGC TTTCCCACGA | ||||| || ||| ||||| |||||||||| | |||||||| ||| | ||| |||||||||| ||||||| || ||| || ||| Sbjct 161 TAATACCAAT TATGATTGGG GGTTTTGGAA ATTGATTAGT CCCTGTAATA ATTGGTGCTC CTGATATGGC TTTTCCCCGA Query 256 ATGAATAATA TAAGATTTTG ATTATTACCA CCATCAATTT GTATATTATT
+        ATTATCTCCT ATAGCAGATT CTGGTGCCGG || ||||||| |||||||||| |||||||||| ||||| ||| |||||| | |||||| | | || || ||| || || Sbjct 241 ATAAATAATA TAAGATTTTG ATTATTACCA CCATCTATTA TAATATTAAT ATTATCATTT TTTGCTGAAA ATGGGGCTGG Query 336 AACAGGATGA ACTGTTTATC CTCCTTTATC TAATCAAATA TTTCATGAAG GTATAGCTGT TGATTTAACT ATTTTTTCTC || |||||| |||||||||| ||||||| || |||| | || ||||||| | |||| |||| ||| ||||| ||||||||| Sbjct 321 GACTGGATGA ACTGTTTATC CTCCTTTGTC TAATTATTTA TTTCATGGGG GTATTTCTGT TGACTTAACA ATTTTTTCTT Query 416 TCCACATAGC AGGTATTTCT TCAATTTTAG GAGCTATTAA TTTTATTACA ACTATTATAA ATATACG | || ||||| ||||| || || ||||||| | || ||||| |||||||||| |||||| ||| ||||||| Sbjct 401 TGCATATAGC TGGTATATCG TCTATTTTAG GGGCCATTAA TTTTATTACA ACTATTTTAA ATATACG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BIOUG12113-A06
+      rank: 71
+    - accession: KR069979
+      alignment: 'HSP 1/1 Alignment length: 618 Identity: 84.5% E-value: 1.09774e-127 Bitscore: 462.359 Query 50 TTTTAGGGGC TTCTATAAGA ATTATTATTC GATTAAAACT TAGAAATCCA GGTTTTATAG GTAATAATGA TCAAATTTAT ||||||| || ||||||||| |||||||||| || |||| | |||||||| | ||||| | | | ||||| |||||||||| Sbjct 36 TTTTAGGAGC TTCTATAAGT ATTATTATTC GAATAAAGTT GGGAAATCCA GAATTTATGG GACAAAATGA TCAAATTTAT Query 130 AACGTTATAG TAACTGCTCA TGCTTTTGTA ATAATTTTTT TTATAGTTAT ACCTATTATA ATTGGTGGTT TTGGAAACTG || ||||||| |||| || || |||||||||| |||||||||| |||| ||||| |||||||||| ||||| || | ||||||| || Sbjct 116 AATGTTATAG TAACAGCACA TGCTTTTGTA ATAATTTTTT TTATGGTTAT ACCTATTATA ATTGGAGGAT TTGGAAATTG Query 210 ATTAGTACCT ATCATAATTG GTGCTCCTGA TATAGCTTTC CCACGAATGA ATAATATAAG ATTTTGATTA TTACCACCAT |||||| ||| || ||||||| | || ||||| |||||||||| || || || | |||||||||| |||||||||| |||||||| | Sbjct 196 ATTAGTTCCT ATAATAATTG GAGCACCTGA TATAGCTTTC CCCCGTATAA ATAATATAAG ATTTTGATTA TTACCACCCT Query 290 CAATTTGTAT ATTATTATTA TC-TCCTATA GCAGATTCTG GTGCCGGAAC
+        AGGATGAACT GTTTATCCTC CTTTATCTAA | ||| |||| | || | ||| || || | | ||||| | | || || || ||| |||||| || ||||||| | ||||| || Sbjct 276 CTATTAGTAT ACTAATTTTA TCCTCATTT- GCAGAAAGAG GAGCAGGTAC AGGTTGAACT GTATATCCTC CCTTATCAAA Query 370 TCAAATATTT CATGAAGGTA TAGCTGTTGA TTTAACTATT TTTTCTCTCC ACATAGCAGG TATTTCTTCA ATTTTAGGAG | | |||||| ||| ||| | | | ||||| ||| |||||| || ||| | | | |||||||| ||||||||| ||| | || | Sbjct 356 TTACATATTT CATAGAGGAA GATCAGTTGA TTTTACTATT TTCTCTTTAC ATATAGCAGG TATTTCTTCT ATTCTTGGGG Query 450 CTATTAATTT TATTACAACT ATTATAAATA TACGTTCTCC TATAATGGAT TTTGAACGGA TTCCTTTATT TGTTTGATCT |||||||||| |||| | ||| |||||||||| |||| || || | | ||| | |||||||| | | ||||||| |||||||||| Sbjct 436 CTATTAATTT TATTTCTACT ATTATAAATA TACGATCACC TTTTATGAGT TTTGAACGTA TATCTTTATT TGTTTGATCT Query 530 GTATTAATTA CAGCAGTTTT ATTATTATTA TCTTTACCAG TTTTAGCTGG AGCAATTACA ATATTATTAA CAGATCGAAA || || |||| | || |||| | |||||||| || |||| | | ||||| || || ||||| || ||||||| |||||||||| Sbjct 516 GTTTTTATTA CTGCTATTTT ACTATTATTA
+        TCACTACCTG TATTAGCAGG GGCTATTACC ATGTTATTAA CAGATCGAAA Query 610 TTTTAATACT TCATTTTTTG ATCCAGCCGG AGGTGGAGAT CCAATTTTAT ATCAACAT |||||||||| |||||||||| |||| || || || || ||| |||||||||| |||||||| Sbjct 596 TTTTAATACT TCATTTTTTG ATCCTGCTGG GGGAGGGGAT CCAATTTTAT ATCAACAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BOLD:ACI9912
+      rank: 100
+    - accession: KR097886
+      alignment: 'HSP 1/1 Alignment length: 510 Identity: 84.1% E-value: 1.22003e-99 Bitscore: 369.193 Query 52 TTAGGGGCTT CTATAAGAAT TATTATTCGA TTAAAACTTA GAAATCCAGG TTTTATAGGT AATAATGATC AAATTTATAA ||||| |||| |||||||||| |||||||||| |||| ||| |||||| || ||||||||| | ||||||| | |||||||| Sbjct 28 TTAGGTGCTT CTATAAGAAT TATTATTCGA ATAAAGCTTT CAAATCCTGG TTTTATAGGG CAAAATGATC AGATTTATAA Query 132 CGTTATAGTA ACTGCTCATG CTTTTGTAAT AATTTTTTTT ATAGTTATAC CTATTATAAT TGGTGGTTTT GGAAACTGAT ||||| || |||||||||| |||||||||| |||||||||| || || |||| | ||||| || ||| || ||| ||||| |||| Sbjct 108 CGTTACGGTT ACTGCTCATG CTTTTGTAAT AATTTTTTTT ATGGTAATAC CAATTATGAT TGGGGGGTTT GGAAATTGAT Query 212 TAGTACCTAT CATAATTGGT GCTCCTGATA TAGCTTTCCC ACGAATGAAT AATATAAGAT TTTGATTATT ACCACCATCA |||| ||| | ||||||||| |||||||||| | |||||||| ||||| ||| |||||||||| |||||||||| ||||||||| Sbjct 188 TAGTCCCTGT GATAATTGGT GCTCCTGATA TGGCTTTCCC CCGAATAAAT AATATAAGAT TTTGATTATT ACCACCATCT Query 292 ATTTGTATAT TATTATTATC TCCTATAGCA GATTCTGGTG CCGGAACAGG
+        ATGAACTGTT TATCCTCCTT TATCTAATCA ||| |||| || ||||||| | | || || ||| | | || || || |||||||||| |||||||||| | |||||| | Sbjct 268 ATTATAATAT TAATATTATC ATTTTTTGCT GAAAATGGGG CTGGGACTGG ATGAACTGTT TATCCTCCTT TGTCTAATTA Query 372 AATATTTCAT GAAGGTATAG CTGTTGATTT AACTATTTTT TCTCTCCACA TAGCAGGTAT TTCTTCAATT TTAGGAGCTA |||||||| | |||||| ||||||| || ||| |||||| ||| | || | | || ||||| || || ||| ||||| || | Sbjct 348 TTTATTTCAT GGAGGTATTT CTGTTGACTT AACAATTTTT TCTTTGCATA TGGCTGGTAT ATCATCTATT TTAGGGGCCA Query 452 TTAATTTTAT TACAACTATT ATAAATATAC GTTCTCCTAT AATGGATTTT GAACGGATTC CTTTATTTGT TTGATCTGTA | |||||||| |||||||||| ||||||||| | || ||| |||| |||||| | | | |||||||| |||||| ||| Sbjct 428 TCAATTTTAT TACAACTATT TTAAATATAC GAATAAAAAT GATGACTTTT GAACGGTTAC CATTATTTGT TTGATCAGTA Query 532 TTAATTACAG CAGTTTTATT ATTATTATCT |||||||||| |||| ||||| |||| ||||| Sbjct 508 TTAATTACAG CAGTATTATT ATTACTATCT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BOLD:ACM5248
+      rank: 190
+    - accession: KR070725
+      alignment: 'HSP 1/1 Alignment length: 583 Identity: 84% E-value: 2.30036e-113 Bitscore: 414.785 Query 25 TTTCTTTTTG GGTTTTGGTC TGGTATT-TT AGGGGCTTCT ATAAGAATTA TTATTCGATT AAAACTTAGA AATCCAGGTT ||| |||||| | ||||| || || ||| || ||| |||||| |||||||||| ||||||| | ||| ||| | ||||| || | Sbjct 01 TTTATTTTTG GTTTTTGATC AGG-ATTATT AGGTGCTTCT ATAAGAATTA TTATTCGGAT AAAGCTTTCA AATCCTGGGT Query 105 TTATAGGTAA TAATGATCAA ATTTATAACG TTATAGTAAC TGCTCATGCT TTTGTAATAA TTTTTTTTAT AGTTATACCT ||||||| | |||||||| |||||||||| ||| || || ||||||||| ||||| |||| |||||||||| || ||||| Sbjct 081 TTATAGGACA AAATGATCAG ATTTATAACG TTACGGTTAC CGCTCATGCT TTTGTGATAA TTTTTTTTAT GGTAATACCA Query 185 ATTATAATTG GTGGTTTTGG AAACTGATTA GTACCTATCA TAATTGGTGC TCCTGATATA GCTTTCCCAC GAATGAATAA ||||| |||| | || ||||| |||||||||| || ||| | | |||||||||| ||||||||| |||||||| | |||| ||||| Sbjct 161 ATTATGATTG GGGGGTTTGG AAACTGATTA GTCCCTGTAA TAATTGGTGC TCCTGATATG GCTTTCCCCC GAATAAATAA Query 265 TATAAGATTT TGATTATTAC CACCATCAAT T-TGTATATT ATTATTATCT
+        CCTATAGCAG ATTCTGGTGC CGGAACAGGA |||||||||| |||||||||| ||||||| || | || ||||| | ||||||| | | || | | ||| || || || ||| Sbjct 241 TATAAGATTT TGATTATTAC CACCATCTAT TATG-ATATT AATATTATCA TTTTTTGCTG AAAATGGAGC TGGTACTGGA Query 345 TGAACTGTTT ATCCTCCTTT ATCTAATCAA ATATTTCATG AAGGTATAGC TGTTGATTTA ACTATTTTTT CTCTCCACAT |||||||||| |||||||||| |||||| | ||||||||| |||||| | |||||| ||| || ||||||| || | || || Sbjct 321 TGAACTGTTT ATCCTCCTTT GTCTAATTAT TTATTTCATG GAGGTATTTC TGTTGACTTA ACAATTTTTT CTTTACATAT Query 425 AGCAGGTATT TCTTCAATTT TAGGAGCTAT TAATTTTATT ACAACTATTA TAAATATACG TTCTCCTATA ATGGATTTTG ||| ||||| || || |||| |||| || || |||||||||| ||||||||| |||||||||| || ||| ||||| Sbjct 401 AGCTGGTATA TCATCTATTT TAGGGGCCAT TAATTTTATT ACAACTATTT TAAATATACG AATAAAAATG ATGACTTTTG Query 505 AACGGATTCC TTTATTTGTT TGATCTGTAT TAATTACAGC AGTTTTATTA TTATTATCTT TACCAGTTTT AGCTGGAGCA ||||| | || ||||||||| ||||| || | |||||||||| ||| ||||| ||||||||| | || ||||| ||||||||| Sbjct 481 AACGGTTACC ATTATTTGTT TGATCAGTTT TAATTACAGC
+        AGTGCTATTA TTATTATCTC TTCCTGTTTT AGCTGGAGCT Query 585 ATTACAATAT TATTAACAGA TCG ||||| |||| |||||||||| ||| Sbjct 561 ATTACTATAT TATTAACAGA TCG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - No data
+      - - Family
+        - No data
+      - - Genus
+        - No data
+      - - Species
+        - Arachnida sp. BOLD:AAZ6679
+      rank: 205
+    - accession: KM832352
+      alignment: 'HSP 1/1 Alignment length: 655 Identity: 83.7% E-value: 6.52027e-123 Bitscore: 446.501 Query 16 ACATTATATT TTCTTTTTGG GTTTTGGTCT GGTATT-TTA GGGGCTTCTA TAAGAATTAT TATTCGATTA AAACTTAGAA |||||||||| || ||||||| ||||| || || ||| ||| || ||||||| ||||||| || ||||||| || || ||| || Sbjct 02 ACATTATATT TTATTTTTGG TTTTTGATCA GG-ATTATTA GGTGCTTCTA TAAGAATCAT TATTCGAATA AAGCTTTCAA Query 96 ATCCAGGTTT TATAGGTAAT AATGATCAAA TTTATAACGT TATAGTAACT GCTCATGCTT TTGTAATAAT TTTTTTTATA |||| ||||| |||||| | |||||||| | |||||||||| || || ||| |||||||||| |||||||||| ||||||||| Sbjct 82 ATCCTGGTTT TATAGGACAG AATGATCAGA TTTATAACGT TACGGTTACT GCTCATGCTT TTGTAATAAT TTTTTTTATG Query 176 GTTATACCTA TTATAATTGG TGGTTTTGGA AACTGATTAG TACCTATCAT AATTGGTGCT CCTGATATAG CTTTCCCACG || ||||| | |||| ||||| || |||||| || ||||||| | ||| | || |||||||||| |||||||| | ||||||| || Sbjct 162 GTAATACCAA TTATGATTGG GGGATTTGGA AATTGATTAG TCCCTGTAAT AATTGGTGCT CCTGATATGG CTTTCCCCCG Query 256 AATGAATAAT ATAAGATTTT GATTATTACC ACCATCAATT TGTATATTAT
+        TATTATCTCC TATAGCAGAT TCTGGTGCCG ||| |||||| |||||||||| |||||||||| |||||| ||| |||||| |||| || | | || || ||| || | Sbjct 242 AATAAATAAT ATAAGATTTT GATTATTACC ACCATCTATT ATAATATTAA TATTGTCATT TTTTGCTGAA AATGGAGCTG Query 336 GAACAGGATG AACTGTTTAT CCTCCTTTAT CTAATCAAAT ATTTCATGAA GGTATAGCTG TTGATTTAAC TATTTTTTCT | || || || ||| |||||| |||||||| | ||||| | | |||||||| ||||| ||| | |||||||| ||| |||||| Sbjct 322 GGACTGGGTG AACGGTTTAT CCTCCTTTGT CTAATTATTT ATTTCATGGG GGTATTTCTG TGGATTTAAC TATCTTTTCT Query 416 CTCCACATAG CAGGTATTTC TTCAATTTTA GGAGCTATTA ATTTTATTAC AACTATTATA AATATACGTT CTCCTATAAT | || |||| | ||||| || || |||||| || ||||||| |||||||||| ||||||| || ||||| || || || Sbjct 402 TTGCATATAG CTGGTATATC ATCTATTTTA GGGGCTATTA ATTTTATTAC AACTATTTTA AATATGCGAA TAAAAATGAT Query 496 GGATTTTGAA CGGATT-CCT TTATTTGTTT GATCTGTATT AATTACAGCA GTTTTATTAT TATTATCTTT ACCAGTTTTA | ||||||| || ||| || |||||||||| |||| || || ||| |||||| || ||||||| | |||||| | || |||||| Sbjct 482 GACTTTTGAA CG-ATTACCC TTATTTGTTT GATCAGTTTT
+        AATCACAGCA GTATTATTAT TGTTATCTCT TCCTGTTTTA Query 576 GCTGGAGCAA TTACAATATT ATTAACAGAT CGAAATTTTA ATACTTCATT TTTTGATCCA GCCGGAGGTG GAGATCCAAT ||||| || | |||| ||||| ||||||||| ||||||| || ||||||| || ||||||||| || ||||| | |||||||||| Sbjct 562 GCTGGTGCTA TTACTATATT ATTAACAGAC CGAAATTATA ATACTTCTTT TTTTGATCCT GCTGGAGGAG GAGATCCAAT Query 656 TTTATATCAA CATTT ||||||| ||||| Sbjct 642 CCTATATCAG CATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BOLD:ACF9533
+      rank: 321
+    - accession: KM838969
+      alignment: 'HSP 1/1 Alignment length: 589 Identity: 83.7% E-value: 2.21513e-110 Bitscore: 404.874 Query 16 ACATTATATT TTCTTTTTGG GTTTTGGTCT GGTATT-TTA GGGGCTTCTA TAAGAATTAT TATTCGATTA AAACTTAGAA ||||| |||| || ||||||| ||||| || || ||| ||| || ||||||| |||||||||| ||||||| || || ||| || Sbjct 02 ACATTGTATT TTATTTTTGG TTTTTGATCA GG-ATTATTA GGTGCTTCTA TAAGAATTAT TATTCGAATA AAGCTTTCAA Query 96 ATCCAGGTTT TATAGGTAAT AATGATCAAA TTTATAACGT TATAGTAACT GCTCATGCTT TTGTAATAAT TTTTTTTATA |||| ||||| |||||| | |||||||| | |||||||||| || || ||| || ||||||| |||||||||| ||||||||| Sbjct 82 ATCCTGGTTT TATAGGGCAA AATGATCAGA TTTATAACGT TACGGTTACT GCCCATGCTT TTGTAATAAT TTTTTTTATG Query 176 GTTATACCTA TTATAATTGG TGGTTTTGGA AACTGATTAG TACCTATCAT AATTGGTGCT CCTGATATAG CTTTCCCACG || ||||| | |||| ||||| || |||||| || ||||||| | ||| | || |||||||||| |||||||| | ||||||| || Sbjct 162 GTAATACCAA TTATGATTGG GGGGTTTGGA AATTGATTAG TCCCTGTAAT AATTGGTGCT CCTGATATGG CTTTCCCCCG Query 256 AATGAATAAT ATAAGATTTT GATTATTACC ACCATCAATT TGTATATTAT
+        TATTATCTCC TATAGCAGAT TCTGGTGCCG ||| |||||| |||||||||| |||||||||| |||||| || |||||| ||||||| | | || || ||| || | Sbjct 242 AATAAATAAT ATAAGATTTT GATTATTACC ACCATCTATC ATAATATTAA TATTATCATT TTTTGCTGAA AATGGGGCTG Query 336 GAACAGGATG AACTGTTTAT CCTCCTTTAT CTAATCAAAT ATTTCATGAA GGTATAGCTG TTGATTTAAC TATTTTTTCT | || ||||| |||||||||| |||||||| | ||||| | | |||||||| | ||||| ||| |||| ||||| ||||||||| Sbjct 322 GGACTGGATG AACTGTTTAT CCTCCTTTGT CTAATTATTT ATTTCATGGA GGTATTTCTG TTGACTTAAC AATTTTTTCT Query 416 CTCCACATAG CAGGTATTTC TTCAATTTTA GGAGCTATTA ATTTTATTAC AACTATTATA AATATACGTT CTCCTATAAT | || || | | ||||| || || |||||| || || |||| |||||||||| ||||||| || || ||||| || || Sbjct 402 TTGCATATGG CTGGTATATC ATCTATTTTA GGGGCCATTA ATTTTATTAC AACTATTTTA AACATACGAA TAAAAATGAT Query 496 GGATTTTGAA CGGATTCCTT TATTTGTTTG ATCTGTATTA ATTACAGCAG TTTTATTATT ATTATCTTTA CCAGTTTTAG | ||||||| ||| | || | |||||||||| ||| || ||| |||||||||| | ||||||| ||||||| | || ||||||| Sbjct 482 GACTTTTGAA CGGTTACCAT TATTTGTTTG ATCAGTTTTA
+        ATTACAGCAG TGCTATTATT ATTATCTCTT CCTGTTTTAG Query 576 CTGGAGCAAT TACAATATTA TTAACAGAT ||||||| || ||| |||||| ||||||||| Sbjct 562 CTGGAGCTAT TACTATATTA TTAACAGAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - No data
+      - - Genus
+        - No data
+      - - Species
+        - Trombidiformes sp. BOLD:ACF7347
+      rank: 340
+    - accession: OZ286025
+      alignment: 'HSP 1/1 Alignment length: 575 Identity: 83.7% E-value: 2.05402e-104 Bitscore: 385.051 Query 114 TAATGATCAA ATTTATAACG TTATAGTAAC TGCTCATGCT TTTGTAATAA TTTTTTTTAT AGTTATACCT ATTATAATTG |||||||||| |||||||| | | || ||||| ||||||||| ||| | || | |||||||||| |||||||||| |||||||||| Sbjct 4826 TAATGATCAA ATTTATAATG TAATTGTAAC AGCTCATGCT TTTATTATGA TTTTTTTTAT AGTTATACCT ATTATAATTG Query 194 GTGGTTTTGG AAACTGATTA GTACCTATCA TAATTGGTGC TCCTGATATA GCTTTCCCAC GAATGAATAA TATAAGATTT | || ||||| ||| |||||| || ||| | | || | || || |||||||||| || || || | |||| ||||| |||||| ||| Sbjct 4906 GAGGATTTGG AAATTGATTA GTTCCTTTAA TATTAGGAGC TCCTGATATA GCCTTTCCTC GAATAAATAA TATAAGCTTT Query 274 TGATTATTAC C-AC--CATC AATTTGTATA TTATTATTAT CTCCTATAGC AGATTCTGGT GCCGGAACAG GATGAACTGT ||| | |||| | | | | || || || || ||| || | |||| || ||| || || |||| | |||||||| Sbjct 4986 TGACTTTTAC CTCCTGCTTT AACTT-TA-C TT-TTAGTAA GTAGAATAGT TGAAAATGGA GCTGGTACAG GTTGAACTGT Query 354 TTATCCTCCT TTATCTAATC AAATATT--T CATGAAGGTA TAGCTGTTGA
+        TTTAACTATT TTTTCTCTCC ACATAGCAGG ||||||||| ||||| ||| |||||| | |||| |||| ||||||| |||| ||||| |||||| | | | ||||||| Sbjct 5066 TTATCCTCCA TTATC--ATC TAATATTGCT CATGGAGGTG CTTCTGTTGA TTTAGCTATT TTTTCTTTAC ATTTAGCAGG Query 434 TATTTCTTCA ATTTTAGGAG CTATTAATTT TATTACAACT ATTATAAATA TACGTTCTCC TATAATGGAT TTTGAACGGA ||||| ||| ||| |||||| || | ||||| |||||||||| | || |||| |||| || | | ||| | ||||| || | Sbjct 5146 AATTTCCTCA ATTCTAGGAG CTGTAAATTT TATTACAACT GTAATTAATA TACGATCAAC TGGAATTACT TTTGATCGAA Query 514 TTCCTTTATT TGTTTGATCT GTATTAATTA CAGCAGTTTT ATTATTATTA TCTTTACCAG TTTTAGCTGG AGCAATTACA | |||||||| |||||||||| ||| |||||| |||| |||| |||||||||| || ||||||| |||||||||| |||||||||| Sbjct 5226 TACCTTTATT TGTTTGATCT GTAGTAATTA CAGCTCTTTT ATTATTATTA TCATTACCAG TTTTAGCTGG AGCAATTACA Query 594 ATATTATTAA CAGATCGAAA TTTTAATACT TCATTTTTTG ATCCAGCCGG AGGTGGAGAT CCAATTTTAT ATCAACATTT |||||||||| |||||||||| ||| |||||| || ||||||| |||| || || ||| |||||| || ||||||| |||||||||| Sbjct 5306 ATATTATTAA CAGATCGAAA TTTAAATACT
+        TCTTTTTTTG ATCCTGCTGG AGGAGGAGAT CCTATTTTAT ATCAACATTT Query 674 ATTTTGATTT TTTGG |||||||||| ||||| Sbjct 5386 ATTTTGATTT TTTGG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Muscidae
+      - - Genus
+        - Hydrotaea
+      - - Species
+        - Hydrotaea similis
+      rank: 351
+    - accession: KR103096
+      alignment: 'HSP 1/1 Alignment length: 562 Identity: 83.3% E-value: 4.82048e-99 Bitscore: 367.211 Query 16 ACATTATATT TTCTTTTTGG GTTTTGGTCT GGTATT-TTA GGGGCTTCTA TAAGAATTAT TATTCGATTA AAACTTAGAA ||||| |||| || ||||||| ||||| || || ||| ||| || ||||||| |||||||||| |||||| || || ||| || Sbjct 01 ACATTGTATT TTATTTTTGG TTTTTGATCA GG-ATTATTA GGTGCTTCTA TAAGAATTAT TATTCGGATA AAGCTTTCAA Query 96 ATCCAGGTTT TATAGGTAAT AATGATCAAA TTTATAACGT TATAGTAACT GCTCATGCTT TTGTAATAAT TTTTTTTATA |||| || || |||||| | |||||||| | |||||||||| || || ||| |||||||||| |||||||||| ||||||||| Sbjct 81 ATCCTGGATT CATAGGTCAA AATGATCAGA TTTATAACGT TACGGTTACT GCTCATGCTT TTGTAATAAT TTTTTTTATG Query 176 GTTATACCTA TTATAATTGG TGGTTTTGGA AACTGATTAG TACCTATCAT AATTGGTGCT CCTGATATAG CTTTCCCACG || ||||| | |||| ||||| || |||||| || ||||||| | ||| | || |||||||||| |||||||| | ||||||| || Sbjct 161 GTAATACCAA TTATGATTGG GGGATTTGGA AATTGATTAG TTCCTGTAAT AATTGGTGCT CCTGATATGG CTTTCCCCCG Query 256 AATGAATAAT ATAAGATTTT GATTATTACC ACCATCAATT TGTATATTAT
+        TATTATCTCC TATAGCAGAT TCTGGTGCCG ||| |||||| |||||||||| |||||||||| ||| || ||| |||||| | ||||| | | || || ||| || | Sbjct 241 AATAAATAAT ATAAGATTTT GATTATTACC ACCGTCTATT ATAATATTAA TGTTATCATT TTTTGCTGAA AATGGAGCTG Query 336 GAACAGGATG AACTGTTTAT CCTCCTTTAT CTAATCAAAT ATTTCATGAA GGTATAGCTG TTGATTTAAC TATTTTTTCT | || ||||| ||||||||| |||||||||| ||||| | | |||||||| | ||||| ||| |||||||||| ||||||||| Sbjct 321 GGACTGGATG AACTGTTTAC CCTCCTTTAT CTAATTATTT ATTTCATGGA GGTATTTCTG TTGATTTAAC AATTTTTTCT Query 416 CTCCACATAG CAGGTATTTC TTCAATTTTA GGAGCTATTA ATTTTATTAC AACTATTATA AATATACGTT CTCCTATAAT | || |||| | ||||| || || |||||| || || |||| |||||||||| ||||||| || |||||||| || || Sbjct 401 TTACATATAG CTGGTATATC ATCTATTTTA GGGGCCATTA ATTTTATTAC AACTATTTTA AATATACGAA TAAGAATGAT Query 496 GGATTTTGAA CGGATTCCTT TATTTGTTTG ATCTGTATTA ATTACAGCAG TTTTATTATT ATTATCTTTA CCAGTTTTAG | ||||||| ||| | || | |||||||||| ||| || ||| |||||||||| | |||| || ||||||| | || ||||||| Sbjct 481 GACTTTTGAA CGGTTGCCAT TATTTGTTTG ATCAGTTTTA
+        ATTACAGCAG TACTATTGTT ATTATCTCTT CCTGTTTTAG Query 576 CT || Sbjct 561 CT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BOLD:ACO2247
+      rank: 439
+    - accession: MG508641
+      alignment: 'HSP 1/1 Alignment length: 528 Identity: 83% E-value: 6.71956e-89 Bitscore: 333.512 Query 16 ACATTATATT TTCTTTTTGG GTTTTGGTCT GGTATTTTAG GGGCTTCTAT AAGAATTATT ATTCGATTAA AACTTAGAAA ||||| |||| || ||||||| ||||| || || | |||| | |||||||| |||||||||| |||||| ||| | ||| ||| Sbjct 01 ACATTGTATT TTATTTTTGG TTTTTGATCA GGGTTATTAG GTGCTTCTAT AAGAATTATT ATTCGAATAA AGCTTTCAAA Query 96 TCCAGGTTTT ATAGGTAATA ATGATCAAAT TTATAACGTT ATAGTAACTG CTCATGCTTT TGTAATAATT TTTTTTATAG || || ||| ||||| | | ||||||| || |||||||||| | || |||| |||||||||| |||||||||| |||||||| | Sbjct 81 CCCTGGGTTT ATAGGACAAA ATGATCAGAT TTATAACGTT ACGGTTACTG CTCATGCTTT TGTAATAATT TTTTTTATGG Query 176 TTATACCTAT TATAATTGGT GGTTTTGGAA ACTGATTAGT ACCTATCATA ATTGGTGCTC CTGATATAGC TTTCCCACGA | ||||| || ||| ||||| || ||||||| |||||||||| ||| | ||| |||||||||| ||||||| || |||||| || Sbjct 161 TAATACCAAT TATGATTGGG GGGTTTGGAA ACTGATTAGT CCCTGTAATA ATTGGTGCTC CTGATATGGC TTTCCCCCGG Query 256 ATGAATAATA TAAGATTTTG ATTATTACCA CCATCAATTT GTATATTATT
+        ATTATCTCCT ATAGCAGATT CTGGTGCCGG || ||||||| |||||||||| |||||||||| ||||| ||| ||||| | |||||| | | || || ||| || || Sbjct 241 ATAAATAATA TAAGATTTTG ATTATTACCA CCATCTATTA TAATATTGAT ATTATCATTT TTTGCTGAAA ATGGAGCTGG Query 336 AACAGGATGA ACTGTTTATC CTCCTTTATC TAATCAAATA TTTCATGAAG GTATAGCTGT TGATTTAACT ATTTTTTCTC || |||||| |||||||||| ||||||| || |||| | || ||||||| | |||| |||| ||| ||||| ||||||||| Sbjct 321 GACTGGATGA ACTGTTTATC CTCCTTTGTC TAATTATTTA TTTCATGGGG GTATTTCTGT TGACTTAACA ATTTTTTCTT Query 416 TCCACATAGC AGGTATTTCT TCAATTTTAG GAGCTATTAA TTTTATTACA ACTATTATAA ATATACGTTC TCCTATAATG | || ||||| ||||| || || ||||||| | || ||||| |||||||||| |||||| ||| ||||||| || ||| Sbjct 401 TGCATATAGC TGGTATATCA TCTATTTTAG GGGCCATTAA TTTTATTACA ACTATTTTAA ATATACGAAT AAAAATGATG Query 496 GATTTTGAAC GGATTCCTTT ATTTGTTTGA TCTGTATTAA TTACAGCA |||||||| || | || || |||||||||| || || |||| |||||||| Sbjct 481 ACTTTTGAAC GGTTACCATT ATTTGTTTGA TCAGTTTTAA TTACAGCA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BIOUG12114-E02
+      rank: 471
+    - accession: KM834051
+      alignment: 'HSP 1/1 Alignment length: 618 Identity: 82.8% E-value: 3.0878e-100 Bitscore: 371.175 Query 17 CATTATATTT TCTTTTTGGG TTTTGGTCTG GTATTTTAGG GGCTTCTATA AGAATTATTA TTCGATTAAA ACTTAG-AAA |||| ||||| | ||||||| ||||| |||| || | ||||| ||||||||| |||||||||| ||||| |||| | |||| || Sbjct 03 CATTGTATTT TATTTTTGGT TTTTGATCTG GTTTATTAGG TGCTTCTATA AGAATTATTA TTCGAATAAA A-TTAGCTAA Query 97 TCCAGGTTTT ATAGGTAATA ATGATCAAAT TTATAACGTT ATAGTAACTG CTCATGCTTT TGTAATAATT TTTTTTATAG ||| |||||| ||||| | | ||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 83 TCCTGGTTTT ATAGGGCAAA ATGATCAAAC TTATAATGTT ATAGTAACTG CTCATGCTTT TGTAATAATT TTTTTTATAG Query 177 TTATACCTAT TATAATTGGT GGTTTTGGAA ACTGATTAGT ACCTATCATA ATTGGTGCTC CTGATATAGC TTTCCCACGA | ||||| || ||||||||| |||||||||| | || ||||| ||| | ||| ||||| |||| |||||||||| |||||| ||| Sbjct 163 TAATACCAAT TATAATTGGG GGTTTTGGAA ATTGGTTAGT TCCTTTAATA ATTGGAGCTC CTGATATAGC TTTCCCTCGA Query 257 ATGAATAATA TAAGATTTTG ATTATTACCA CCATCAATTT G-TA-TATTA
+        TTATTATCTC CTATAGCAGA TTCTGGTGCC || ||||||| |||||||||| |||| |||| || || ||| | || || | ||||||||| || | ||||| || || Sbjct 243 ATAAATAATA TAAGATTTTG ATTACTACCT CCTTC--TTT GATAATACTT TTATTATCTT CTTTCGCAGA AAGAGGAGCT Query 337 GGAACAGGAT GAACTGTTTA TCCTCCTTTA TCTAATCAAA TATTTCATGA AGGTATAGCT GTTGATTTAA CTATTTTTTC || || || | | |||||||| ||||||| | |||||| | ||||||||| || || | |||||||||| | |||||||| Sbjct 323 GGGACTGGTT GGACTGTTTA TCCTCCTCTC TCTAATTATT TATTTCATGG GGGGATTTCA GTTGATTTAA CAATTTTTTC Query 417 TCTCCACATA GCAGGTATTT CTTCAATTTT AGGAGCTATT AATTTTATTA CAACTATTAT AAATATACGT TCTCCTATAA | | |||||| || || |||| |||| ||||| || |||||| |||||||||| |||||||| | ||||||||| | | | Sbjct 403 TTTGCACATA GCTGGAATTT CTTCTATTTT GGGGGCTATT AATTTTATTA CAACTATTTT AAATATACGA A-T---AAAG Query 497 TGG--A--TT TTGAACGGAT TCCTTTATTT GTTTGATCTG TATTAATTAC AGCAGTTTTA TTATTATTAT CTTTACCAGT ||| | || ||||||| | || || ||| |||||||| | || ||||||| || |||||| ||||| |||| || | ||||| Sbjct 483 TGGGTATCTT TTGAACGTCT CCCATTGTTT GTTTGATCAG
+        TACTAATTAC GGCTGTTTTA TTATTGTTAT CTCTTCCAGT Query 577 TTTAGCTGGA GCAATTACAA TATTATTAAC AGATCGAAAT TTTAATACTT CATTTTTT |||||||| || ||||| | || || |||| ||||| ||| | ||| || | | |||||| Sbjct 563 GTTAGCTGGT GCTATTACTA TACTACTAAC TGATCGTAAT TATAACACAT CTTTTTTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BOLD:AAF9191
+      rank: 475
+    - accession: MG742171
+      alignment: 'HSP 1/1 Alignment length: 569 Identity: 82.6% E-value: 4.30427e-90 Bitscore: 337.477 Query 118 GATCAAATTT ATAACGTTAT AGTAACTGCT CATGCTTTTG TAATAATTTT TTTTATAGTT ATACCTATTA TAATTGGTGG |||||||||| |||| || || || |||||| ||||||||| | |||||||| ||||||||| |||||||||| ||||||| || Sbjct 1569 GATCAAATTT ATAATGTAAT TGTTACTGCT CATGCTTTTA TTATAATTTT TTTTATAGTA ATACCTATTA TAATTGGAGG Query 198 TTTTGGAAAC TGATTAGTAC CTATCATAAT TGGTGCTCCT GATATAGCTT TCCCACGAAT GAATAATATA AGATTTTGAT |||||||| ||| | |||| || | ||| | || || ||| |||||||||| |||| ||||| ||||||||| ||||||||| Sbjct 1649 GTTTGGAAAT TGACTTGTAC CTTTAATATT AGGAGCCCCT GATATAGCTT TCCCTCGAAT AAATAATATA AGATTTTGAA Query 278 TATTACCACC ATCAATTTGT ATA-TTATTA TTATCTCCTA TAGCAGATTC TGGTGCCGGA ACAGGATGAA CTGTTTATCC || | || || ||| | | || || || || | || ||| ||| ||| || ||| |||||||||| | |||||||| Sbjct 1729 TACTTCCTCC TTCATTAACT TTACTTCTTT CTA-GTAGTA TAGTAGAAAA TGGAGCAGGA ACAGGATGAA CAGTTTATCC Query 358 TCCTTTATCT AATCA--AAT ATTTCATGAA GGTATAGCTG TTGATTTAAC
+        TATTTTTTCT CTCCACATAG CAGGTATTTC |||||||| |||| ||| ||||| ||| | | |||||||| | ||||||||| | || ||| |||| ||||| Sbjct 1809 CCCTTTATC- -ATCAGGAAT TGCTCATGCT GGTGCTTCAG TTGATTTAGC TATTTTTTCA TTACATTTAG CAGGAATTTC Query 438 TTCAATTTTA GGAGCTATTA ATTTTATTAC AACTATTATA AATATACGTT CTCCTATAAT GGATTTTGAA CGGATTCCTT ||| |||||| ||||| | | |||||||||| |||| | || |||||||| | ||||| ||| |||| || || || || | Sbjct 1889 TTCTATTTTA GGAGCAGTAA ATTTTATTAC AACTGTAATT AATATACGAT CTCCTGGAAT TAATTTAGAT CGAATACCAT Query 518 TATTTGTTTG ATCTGTATTA ATTACAGCAG TTTTATTATT ATTATCTTTA CCAGTTTTAG CTGGAGCAAT TACAATATTA ||||||| || ||||||| || ||||||||| || | ||||| | | |||||| ||||| |||| ||||||| || |||||||||| Sbjct 1969 TATTTGTCTG ATCTGTAGTA ATTACAGCAA TTCTTTTATT ACTTTCTTTA CCAGTATTAG CTGGAGCTAT TACAATATTA Query 598 TTAACAGATC GAAATTTTAA TACTTCATTT TTTGATCCAG CCGGAGGTGG AGATCCAATT TTATATCAAC ATTTATTTTG |||||||||| ||||||| || |||||| ||| |||||||| | | ||||| || |||||||||| |||||||||| | |||||||| Sbjct 2049 TTAACAGATC GAAATTTAAA TACTTCTTTT
+        TTTGATCCTG CAGGAGGAGG AGATCCAATT TTATATCAAC ACTTATTTTG Query 678 ATTTTTTGG ||||||||| Sbjct 2129 ATTTTTTGG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Culicidae
+      - - Genus
+        - Anopheles
+      - - Species
+        - Anopheles funestus
+      rank: 494
+    - accession: MG315963
+      alignment: 'HSP 1/1 Alignment length: 657 Identity: 82.5% E-value: 2.05402e-104 Bitscore: 385.051 Query 19 TTATATTTTC TTTTTGGGTT TTGGTCTGGT ATTTTAGGGG CTTCTATAAG AATTATTATT CGATTAAAAC TTAG-AAATC ||||||||| ||||||| || ||| || || | ||||||| ||||||| || |||||||||| ||| |||||| | || |||| Sbjct 05 TTATATTTTG TTTTTGGTTT TTGATCAGGC TTATTAGGGG CTTCTATGAG AATTATTATT CGAATAAAAC T-AGCTAATC Query 99 CAGGTTTTAT AGGTAATAAT GATCAAATTT ATAACGTTAT AGTAACTGCT CATGCTTTTG TAATAATTTT TTTTATAGTT | || ||||| ||| | ||| |||||||||| |||| ||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 85 CGGGGTTTAT AGGACAAAAT GATCAAATTT ATAATGTTAT AGTAACTGCT CATGCTTTTG TAATAATCTT TTTTATAGTT Query 179 ATACCTATTA TAATTGGTGG TTTTGGAAAC TGATTAGTAC CTATCATAAT TGGTGCTCCT GATATAGCTT TCCCACGAAT |||||||||| | ||||| || |||||||| || || |||| || | ||||| |||||||||| ||||| || | |||| || || Sbjct 165 ATACCTATTA TGATTGGGGG ATTTGGAAAT TGGTTGGTAC CTTTAATAAT TGGTGCTCCT GATATGGCAT TCCCTCGTAT Query 259 GAATAATATA AGATTTTGAT TATTACCACC ATCAATT-TG TATATTATTA
+        TTATCTCCTA TAGCAGATTC TGGTGCCGGA ||||||||| |||||||||| | | || || || | || || |||||| |||||| || | || || || || ||| Sbjct 245 GAATAATATG AGATTTTGAT TGCTTCCTCC TTCTTTAATG -ATGTTATTA TTATCTTCTT TTGCTGAAAG AGGAGCGGGA Query 339 ACAGGATGAA CTGTTTATCC TCCTTTATCT AATCAAATAT TTCATGAAGG TATAGCTGTT GATTTAACTA TTTTTTCTCT ||||| |||| |||||||||| ||||||||| ||| | ||| |||||| || || |||| ||||| |||| |||||||| | Sbjct 325 ACAGGTTGAA CTGTTTATCC TCCTTTATCA AATTATTTAT TTCATGGGGG AATTTCTGTA GATTTGACTA TTTTTTCTTT Query 419 CCACATAGCA GGTATTTCTT CAATTTTAGG AGCTATTAAT TTTATTACAA CTATTATAAA TATACGTTCT CCTATAATGG || || || || ||||| | | |||||||| ||||||||| |||||||| | | ||||| || ||| || | | ||| Sbjct 405 ACATATGGCG GGGATTTCAT CGATTTTAGG GGCTATTAAT TTTATTACTA CCATTATGAA TATGCGGATA AATTTTATGA Query 499 ATTTTGAACG GATT-CCTTT ATTTGTTTGA TCTGTATTAA TTACAGCAGT TTTATTATTA TTATCTTTAC CAGTTTTAGC ||||||||| ||| || || ||| ||||| || || |||| |||| || || |||| ||||| |||||||||| | || |||| Sbjct 485 CTTTTGAACG -ATTACCCTT GTTTATTTGA TCAGTTTTAA
+        TTACGGCTGT TTTACTATTA TTATCTTTAC CCGTACTAGC Query 579 TGGAGCAATT ACAATATTAT TAACAGATCG AAATTTTAAT ACTTCATTTT TTGATCCAGC CGGAGGTGGA GATCCAATTT ||||| ||| || ||| ||| |||| ||||| ||||| |||| || || |||| ||||||| || ||||| ||| ||||| | | Sbjct 565 AGGAGCTATT ACTATACTAT TAACTGATCG AAATTATAAT ACATCTTTTT TTGATCCTGC TGGAGGAGGA GATCCTGTAT Query 659 TATATCAACA TTTATTT |||||||||| ||||||| Sbjct 645 TATATCAACA TTTATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BIOUG24229-C09
+      rank: 496
+    - accession: KR099814
+      alignment: 'HSP 1/1 Alignment length: 585 Identity: 82.39999999999999% E-value: 4.30427e-90 Bitscore: 337.477 Query 16 ACATTATATT TTCTTTTTGG GTTTTGGTCT GGTATT-TTA GGGGCTTCTA TAAGAATTAT TATTCGATTA AAACTTAGAA ||||| |||| || ||||||| |||||||| || ||| ||| |||||||||| |||||||||| ||||||| || || ||| || Sbjct 01 ACATTGTATT TTATTTTTGG TTTTTGGTC- GGGATTATTA GGGGCTTCTA TAAGAATTAT TATTCGAATA AAGCTTTCAA Query 96 ATCCAGGTTT TATAGGTAAT AATGATCAAA TTTATAACGT TATAGTAACT GCTCATGCTT TTGTAATAAT TTTTTTTATA |||| || || |||||| | |||||||| | | ||||| || || ||| ||| |||||||| | |||| ||||| |||||||||| Sbjct 81 ATCCTGGGTT TATAGGGCAG AATGATCAGA TCTATAATGT TACAGTTACT GCTCATGCAT TTGTCATAAT TTTTTTTATA Query 176 GTTATACCTA TTATAATTGG TGGTTTTGGA AACTGATTAG TACCTATCAT AATTGGTGCT CCTGATATAG CTTTCCCACG || ||||||| |||||||||| ||||| ||| || ||||||| | ||| | || ||||| ||| |||||||||| ||||||| || Sbjct 161 GTAATACCTA TTATAATTGG AGGTTTCGGA AATTGATTAG TGCCTGTAAT GATTGGAGCT CCTGATATAG CTTTCCCTCG Query 256 AATGAATAAT ATAAGATTTT GATTATTACC ACCATCAATT
+        -TGTATATTA TTATTATCTC CTATAGCAGA TTCTGGTGCC ||| |||||| |||||||||| |||||||||| || || ||| || ||| || || |||| | | || || |||| | Sbjct 241 AATAAATAAT ATAAGATTTT GATTATTACC GCCTTCTATT ATG-ATACTA ATAATATCAT TTTTTGCTGA AAATGGTTCA Query 336 GGAACAGGAT GAACTGTTTA TCCTCCTTTA TCTAATCAAA TATTTCATGA AGGTATAGCT GTTGATTTAA CTATTTTTTC ||||| || | ||||| |||| ||||||||| |||||| | ||||||||| ||| | || ||||| |||| | |||||||| Sbjct 321 GGAACTGGGT GAACTATTTA CCCTCCTTTA TCTAATTATT TATTTCATGG GGGTGTTTCT GTTGACTTAA CAATTTTTTC Query 416 TCTCCACATA GCAGGTATTT CTTCAATTTT AGGAGCTATT AATTTTATTA CAACTATTAT AAATATACGT TCTCCTATAA | | || || || || | | | || ||||| ||| |||||| |||||||||| | |||||| | |||||| || |||| Sbjct 401 TTTACATATG GCTGGAGTAT CATCTATTTT AGGGGCTATT AATTTTATTA CTACTATTTT AAATATGCGA ATGAAAATAA Query 496 TGGATTTTGA ACGGATT-CC TTTATTTGTT TGATCTGTAT TAATTACAGC AGTTTTATTA TTATTATCTT TACCAGTTTT || |||||| ||| ||| || ||| |||||| ||||| ||| |||||||||| | |||||| ||||||||| | || ||||| Sbjct 481 TGACTTTTGA ACG-ATTGCC TTTGTTTGTT
+        TGATCAGTAC TAATTACAGC TTTATTATTA TTATTATCTC TTCCTGTTTT Query 576 AGCTGGAGCA ATTACAATAT TATTA |||||| || ||||| |||| ||||| Sbjct 561 AGCTGGTGCT ATTACTATAT TATTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BOLD:ACM7100
+      rank: 499
 - id: tree_modal
   assertions:
   - id: title
@@ -256,6 +5294,11 @@ components:
   - id: min_node
     type: min
     value: null
+  - id: tree
+    type: exact
+    value:
+      present: false
+      leaves: []
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -294,3 +5337,117 @@ components:
   - id: match_identity
     type: list
     value: []
+  - id: row_order
+    type: exact
+    value:
+    - Eupodidae
+
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-221_2026-11-23_04_32_25.html
+    sha256: ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-221_2026-11-23_04_32_25.html
+    sha256: ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-221_2026-11-23_04_32_25.html
+    sha256: ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-221_2026-11-23_04_32_25.html
+    sha256: ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-221_2026-11-23_04_32_25.html
+    sha256: ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-221_2026-11-23_04_32_25.html
+    sha256: ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-221_2026-11-23_04_32_25.html
+    sha256: ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-221_2026-11-23_04_32_25.html
+    sha256: ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Eupodidae
+      charts: []
+    - role: toi
+      taxon: Eupodidae
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-221_2026-11-23_04_32_25.html
+    sha256: ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)

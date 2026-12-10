@@ -2,7 +2,8 @@
 
 Runs the real "Install and run pytest" step script under GitHub's default
 shell (`bash -e`) with stub python/pip/pytest/testkit, and checks that the
-step's exit status is pytest's, and that nothing lets the job ignore it.
+test failures take precedence, render failures remain visible, and neither
+can be ignored by the job.
 """
 import os
 from pathlib import Path
@@ -24,7 +25,9 @@ fi
 '''
 STUB_PYTEST = '#!/usr/bin/env bash\nexit "${FAKE_PYTEST_STATUS:-0}"\n'
 STUB_TESTKIT = '''#!/usr/bin/env bash
-[[ "${FAKE_RENDER_STATUS:-0}" == 0 ]] && echo '<html>' > review.html
+[[ "${FAKE_RENDER_STATUS:-0}" == 0 ]] && { echo '<html>' > review.html; echo 'Sample,Field,Type,Expected,Observed' > review.csv; }
+echo '## Selenium report tests' > selenium-summary.md
+echo 'Recorded report-test counts' >> selenium-summary.md
 exit "${FAKE_RENDER_STATUS:-0}"
 '''
 
@@ -54,14 +57,30 @@ class SeleniumGateTests(unittest.TestCase):
             if reports:
                 (reports_dir/'report_A.html').write_text('<html>')
             (temp/'runner/nf-test').mkdir(parents=True)
-            env = dict(os.environ, PATH=f'{stubs}:{os.environ["PATH"]}', STUB_BIN=str(stubs),
+            summary = temp/'summary.md'
+            summary.write_text('Core summary sentinel\n')
+            (work/'test/selenium/selenium-summary.md').write_text('STALE SUMMARY')
+            (work/'test/selenium/test-report.json').write_text('STALE JSON')
+            env = dict(os.environ, GITHUB_STEP_SUMMARY=str(summary), PATH=f'{stubs}:{os.environ["PATH"]}', STUB_BIN=str(stubs),
                        TEST_DIR=str(temp/'test_dir'), RUNNER_TEMP=str(temp/'runner'),
                        FAKE_PYTEST_STATUS=str(pytest_status), FAKE_RENDER_STATUS=str(render_status))
             # GitHub runs `run:` scripts with no `shell:` as `bash -e {0}`
             script = temp/'step.sh'
             script.write_text(step(path)['run'])
-            return subprocess.run(['bash', '-e', str(script)], cwd=work, env=env,
-                                  capture_output=True, text=True).returncode
+            result = subprocess.run(['bash', '-e', str(script)], cwd=work, env=env,
+                                    capture_output=True, text=True)
+            text = summary.read_text()
+            self.assertTrue(text.startswith('Core summary sentinel\n'))
+            self.assertEqual(text.count('## Selenium report tests'), 1)
+            self.assertNotIn('STALE', text)
+            self.assertFalse((work/'test/selenium/test-report.json').exists())
+            retained = (temp/'runner/nf-test/selenium-summary.md').read_text()
+            self.assertIn(retained, text)
+            if render_status or not reports:
+                self.assertIn('unavailable or incomplete', text)
+            else:
+                self.assertIn('Recorded report-test counts', text)
+            return result.returncode
 
     def test_step_returns_pytest_status(self):
         for path in WORKFLOWS:
@@ -70,6 +89,7 @@ class SeleniumGateTests(unittest.TestCase):
                 self.assertEqual(self.run_step(path, pytest_status=1), 1)
                 # A failed review render must not hide a pytest failure
                 self.assertEqual(self.run_step(path, pytest_status=1, render_status=2), 1)
+                self.assertEqual(self.run_step(path, pytest_status=0, render_status=2), 2)
                 self.assertNotEqual(self.run_step(path, reports=False), 0)
 
     def test_failure_is_not_ignored_by_the_job(self):
@@ -78,6 +98,16 @@ class SeleniumGateTests(unittest.TestCase):
                 self.assertEqual(step(path)['if'], 'always()')
                 self.assertNotIn('continue-on-error', step(path))
                 self.assertNotIn('continue-on-error', job(path))
+
+
+    def test_review_csv_is_retained_and_uploaded(self):
+        """CSV follows HTML retention and is uploaded even after a failed test."""
+        for path in WORKFLOWS:
+            self.assertIn('cp review.html review.csv $RUNNER_TEMP/nf-test/', step(path)['run'])
+            upload = next(item for item in job(path)['steps'] if item.get('name') == 'Upload review.csv')
+            self.assertEqual(upload['if'], 'always()')
+            self.assertEqual(upload['with']['path'], '${{ github.workspace }}/test/selenium/review.csv')
+            self.assertFalse(upload['with']['archive'])
 
 
 if __name__ == '__main__':

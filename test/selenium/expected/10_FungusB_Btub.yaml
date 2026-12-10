@@ -1,5 +1,111 @@
 sample_id: FungusB_Btub
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Fungi
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -9,6 +115,25 @@ components:
   - id: dna_sequence
     type: contains
     value: ATTGTAAGTACCTGCGCCTG
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - beta-tubulin
+    - - Preliminary ID
+      - Fungi
+    - - Taxa of interest
+      - ''
+    - - Country
+      - Australia
+    - - Host
+      - Vitis vinifera
+    - - Classification
+      - fungi
+    - - Sequencing platform
+      - nanopore
+    - - Sequencing read coverage
+      - 30x
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -49,6 +174,61 @@ components:
   - id: matching_species_weak
     type: int
     value: '0'
+  - id: summary_rows
+    type: exact
+    value:
+    - - Neofusicoccum australe
+      - '108'
+      - NA
+      - 100.0%
+      - 98.8%
+      - '-'
+      - NCBI BLAST
+    - - Neofusicoccum luteum
+      - '176'
+      - NA
+      - 99.7%
+      - 97.7%
+      - '-'
+      - NCBI BLAST
+    - - Neofusicoccum stellenboschiana
+      - '47'
+      - NA
+      - 99.6%
+      - 98.9%
+      - '-'
+      - NCBI BLAST
+    - - Neofusicoccum cryptoaustrale
+      - '29'
+      - NA
+      - 99.5%
+      - 99.3%
+      - '-'
+      - NCBI BLAST
+    - - Neofusicoccum laricinum
+      - '2'
+      - NA
+      - 99.1%
+      - 99.1%
+      - '-'
+      - NCBI BLAST
+    - - + 2 more species...
+  - id: target_rows
+    type: target_rows
+    value:
+    - - taxon: Fungi
+        cells:
+        - '-'
+        - '-'
+        - ''
+        - NA
+        match: NA
+    - []
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: >3 candidate species matched with high stringency (identity \u2265 98.5%)."
+    - 'Outcome: Cannot confirm or reject the preliminary ID. Reasoning: Insufficient evidence due to inconclusive taxonomy of the sample.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -78,6 +258,22 @@ components:
   - id: lowest_hit
     type: float
     value: '95.2'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: >3 candidate species matched with high stringency (identity \u2265 98.5%)."
+  - id: plot
+    type: exact
+    value:
+    - alt: Boxplot of BLAST hit identity percent grouped by genus
+      loaded: true
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -150,7 +346,45 @@ components:
     - NA
     - NA
     - NA
+  - id: row_order
+    type: exact
+    value:
+    - Neofusicoccum australe
+    - Neofusicoccum luteum
+    - Neofusicoccum stellenboschiana
+    - Neofusicoccum cryptoaustrale
+    - Neofusicoccum laricinum
+    - Neofusicoccum mangroviorum
+    - Neofusicoccum lumnitzerae
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Fungi
+      state: ''
+    - role: candidate
+      taxon: Neofusicoccum australe
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum luteum
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum stellenboschiana
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum cryptoaustrale
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum laricinum
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum mangroviorum
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum lumnitzerae
+      state: NA
   pmi:
   - assertions:
     - id: title
@@ -180,26 +414,164 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps: []
+        messages:
+        - 'Classification provided for this sample: "fungi". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        - Database coverage is not assessed for taxa at kingdom or domain rank (Fungi), because they are too broad for this analysis to be meaningful.
+        target:
+          present: false
+        related:
+          present: false
+        country:
+          present: false
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   toi: []
   candidate: []
 - id: publication_modal
-  candidates: []
+  assertions:
+  - id: subjects
+    type: exact
+    value:
+    - Publications supporting taxonomic association - Neofusicoccum australe
+    - Publications supporting taxonomic association - Neofusicoccum luteum
+    - Publications supporting taxonomic association - Neofusicoccum stellenboschiana
+    - Publications supporting taxonomic association - Neofusicoccum cryptoaustrale
+    - Publications supporting taxonomic association - Neofusicoccum laricinum
+    - Publications supporting taxonomic association - Neofusicoccum mangroviorum
+    - Publications supporting taxonomic association - Neofusicoccum lumnitzerae
+  candidates:
+  - name: Neofusicoccum australe
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Neofusicoccum luteum
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Neofusicoccum stellenboschiana
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Neofusicoccum cryptoaustrale
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Neofusicoccum laricinum
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Neofusicoccum mangroviorum
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Neofusicoccum lumnitzerae
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
 - id: blast_modal
   assertions:
   - id: title
@@ -259,6 +631,4918 @@ components:
   - id: species
     type: contains
     value: Neofusicoccum australe
+  - id: accessions
+    type: exact
+    value:
+    - GU251879
+    - KX505927
+    - KX464937
+    - MT592668
+    - JN595816
+    - OQ181384
+    - DQ008346
+    - PV835383
+    - MT309395
+    - JX679868
+    - MT347842
+    - MT347838
+    - MT347837
+    - MT347841
+    - MT592674
+    - KX871751
+    - KX871727
+    - KX871744
+    - KX871734
+    - KX871710
+    - MT592653
+    - KX871736
+    - KX871739
+    - KX871713
+    - KX871737
+    - KX871717
+    - KX871743
+    - KX871719
+    - KX871718
+    - PQ577446
+    - KX871716
+    - KX871746
+    - KX871726
+    - KX871712
+    - KX871738
+    - KX871725
+    - KX871715
+    - KX871729
+    - KX871752
+    - KX871740
+    - KX871733
+    - KX871721
+    - KX871745
+    - KX871732
+    - KX871709
+    - KX871748
+    - KX871741
+    - KX871750
+    - KX871730
+    - KX871720
+    - KX871742
+    - KX871724
+    - KX871728
+    - KX871747
+    - KX871722
+    - KX871749
+    - KX871711
+    - KX871714
+    - KX871731
+    - KX871753
+    - KX871735
+    - KX871723
+    - MT592673
+    - MT592659
+    - AY339252
+    - OL901311
+    - HM176498
+    - HM176497
+    - KF955889
+    - KX464931
+    - KX464929
+    - MT592654
+    - MT592662
+    - MH118934
+    - MT592660
+    - AY339255
+    - MT592669
+    - DQ093210
+    - AY615150
+    - DQ093209
+    - EF591945
+    - PV835380
+    - PV835384
+    - PV835389
+    - PV877753
+    - MT592734
+    - MT592740
+    - OQ091956
+    - OQ091957
+    - OQ091959
+    - OQ091958
+    - KX505930
+    - KY775302
+    - ON086294
+    - OL901365
+    - KX465050
+    - KX464942
+    - MT592672
+    - MT592677
+    - JQ918159
+    - JQ918160
+    - PX278621
+    - PX278568
+    - PX278630
+    - PX278582
+    - PX278574
+    - PX278598
+    - PX278595
+    - PX278585
+    - PX278565
+    - PX278634
+    - PX278624
+    - PX278579
+    - PX278629
+    - PX278583
+    - PX278643
+    - PX278658
+    - PX278571
+    - PX278618
+    - PX278616
+    - PX278575
+    - PX278580
+    - PX278572
+    - PX278615
+    - PX278586
+    - PX278569
+    - PX278640
+    - PX278567
+    - PX278623
+    - PX278639
+    - PX278622
+    - PX278594
+    - PX278570
+    - PX278584
+    - PV835390
+    - OQ401621
+    - OQ181393
+    - JX515686
+    - OQ401620
+    - OQ181395
+    - OQ181394
+    - PV877724
+    - PV925854
+    - PV835378
+    - PV835382
+    - PV835379
+    - PV835392
+    - PV835388
+    - PV877730
+    - MT592739
+    - GU251881
+    - KU836639
+    - KY000205
+    - MT592736
+    - JN191293
+    - EU375520
+    - KY000212
+    - GQ857668
+    - MT592737
+    - MT592689
+    - MT592741
+    - HQ392762
+    - KY000208
+    - KY000211
+    - MZ520704
+    - MZ520703
+    - KY000186
+    - KY000210
+    - KY000207
+    - KY000209
+    - KY000171
+    - KY000206
+    - PP393547
+    - PP393546
+    - KY000203
+    - KX464959
+    - MT592735
+    - OP764456
+    - OP764458
+    - OP764454
+    - OP764457
+    - OP764455
+    - MT592738
+    - OM222705
+    - AY615149
+    - KM103186
+    - KM103198
+    - JN017909
+    - PX278566
+    - PX278581
+    - PX278577
+    - PX278620
+    - PX278597
+    - PX278636
+    - PX278631
+    - PX278633
+    - PX278599
+    - PX278591
+    - PX278590
+    - PX278632
+    - MW419253
+    - PX278638
+    - PX278606
+    - PX278578
+    - PX278601
+    - PX278600
+    - PX278617
+    - PX278576
+    - PX278635
+    - AY339251
+    - OQ181387
+    - PV835385
+    - MZ476039
+    - OQ181386
+    - MZ476038
+    - DQ233625
+    - PV877734
+    - PV877736
+    - PV835386
+    - JF271781
+    - PV357249
+    - PV877735
+    - MZ073937
+    - MZ073936
+    - PQ577391
+    - PQ577425
+    - PQ577433
+    - PQ577383
+    - PQ577404
+    - PQ577378
+    - PQ577427
+    - KX871756
+    - PQ577389
+    - PQ577390
+    - KX871758
+    - PQ577432
+    - PQ577431
+    - PQ577436
+    - PQ577429
+    - PQ577379
+    - PQ577384
+    - PQ577405
+    - JF271777
+    - PQ577382
+    - PQ577386
+    - PQ577424
+    - HQ392751
+    - PQ577380
+    - HQ392741
+    - PQ577381
+    - PQ577409
+    - PQ577414
+    - PQ577399
+    - PQ577392
+    - PQ577401
+    - PQ577423
+    - KY000204
+    - KX871761
+    - PQ571137
+    - PQ577410
+    - PQ577418
+    - PQ577437
+    - KX871762
+    - PQ577411
+    - KX871759
+    - PQ577416
+    - KY436375
+    - PQ577388
+    - PQ577402
+    - KX505929
+    - DQ458848
+    - PQ577385
+    - PQ577398
+    - HQ392761
+    - PQ577400
+    - PQ577412
+    - PQ577422
+    - PQ577377
+    - PQ577393
+    - PQ577395
+    - PQ577435
+    - PQ577406
+    - PQ577438
+    - PQ577415
+    - PQ577428
+    - PQ577421
+    - PQ577387
+    - KX871755
+    - PQ577396
+    - PQ577417
+    - PQ577430
+    - PQ577397
+    - PQ577394
+    - PQ577434
+    - KX871763
+    - PQ577426
+    - KX871760
+    - PQ577403
+    - KX871754
+    - KX871757
+    - PQ577420
+    - MH118938
+    - MT592696
+    - PQ577413
+    - KY000177
+    - KY000215
+    - ON086293
+    - KY000200
+    - HQ392737
+    - KY000142
+    - KY000185
+    - KY000175
+    - PQ577444
+    - KY000179
+    - PQ577445
+    - AY339249
+    - HQ392746
+    - PQ577443
+    - JX898982
+    - PP393544
+    - PP393545
+    - JX898980
+    - HQ392752
+    - HQ392750
+    - OP764450
+    - OP764452
+    - KX464966
+    - JX898985
+    - OP764449
+    - OP764453
+    - OP764451
+    - JX898983
+    - KX464956
+    - MH006968
+    - JX898981
+    - OP209981
+    - MT592694
+    - MT592693
+    - MH006967
+    - KY000217
+    - JX898979
+    - OQ714614
+    - JX898984
+    - MT592699
+    - AY339250
+    - PP105773
+    - PV835387
+    - PQ665326
+    - PQ577408
+    - GQ857665
+    - MH006966
+    - OP209978
+    - HQ529730
+    - MT592687
+    - MT592698
+    - MT592700
+    - KY000174
+    - MT592701
+    - MT592685
+    - MT592697
+    - MT592702
+    - HQ529728
+    - HQ529731
+    - HQ529727
+    - GU251832
+    - HQ529733
+    - MT592718
+    - MT592719
+    - MT592720
+    - KX505922
+    - GQ857664
+    - HQ529732
+    - KX465010
+    - MT592745
+    - HQ529726
+    - MT592746
+    - HQ529729
+    - KX505924
+    - KX505926
+    - OP561953
+    - MT592732
+    - JQ080551
+    - KF886726
+    - MN839590
+    - KF886725
+    - MT592744
+    - GU251836
+    - MT592728
+    - MT592723
+    - MT592724
+    - MN839592
+    - MN318106
+    - MN318104
+    - MN839596
+    - MN839597
+    - MN839595
+    - MN839594
+    - MN839593
+    - PQ665323
+    - ON407018
+    - MW890133
+    - GU251837
+    - FJ238525
+    - PV209691
+    - MN318109
+    - ON041445
+    - HQ859954
+    - KX505918
+    - OL790430
+    - PQ227811
+    - KY000132
+    - OL415487
+    - KX505913
+    - GU062767
+    - OR776997
+    - OL456719
+    - KC960985
+    - KU997612
+    - KU997613
+    - OR551969
+    - OR551974
+    - OR551971
+    - OR551972
+    - MT592725
+    - OR551978
+    - OR551973
+    - MT592646
+    - OL539662
+    - KP690738
+    - KY435929
+    - MT592729
+    - GU251816
+    - GU251835
+    - HQ840417
+    - JX462257
+    - ON773422
+    - ON773421
+    - ON773420
+    - KU530157
+    - ON773427
+    - ON773426
+    - ON773428
+    - PV221998
+    - MW266972
+    - MW266970
+    - MW625871
+    - MK563987
+    - OQ939557
+    - OQ994781
+    - OP066357
+    - OP066359
+    - PX778008
+    - OP066358
+    - KC507808
+    - OQ401701
+    - OQ401702
+    - OP066361
+    - OP066363
+    - PX238375
+    - OP066362
+    - OL589061
+    - OQ579010
+    - GU251803
+    - MG879025
+    - OQ420443
+    - MG879024
+    - OP594291
+    - KC507806
+    - MW266973
+    - MW266974
+    - OQ939555
+    - KJ841779
+    - ON568670
+    - ON098141
+    - OQ994780
+    - OQ994783
+    - OQ994782
+    - OQ994784
+    - OM039456
+    - GU251809
+    - MW266971
+    - OL694623
+    - OM801237
+    - MG970283
+    - GU251783
+    - MT409397
+    - MN963816
+    - GU251787
+    - MT592680
+    - MT592679
+    - KC507807
+    - KU984493
+    - MT592743
+    - GU251788
+    - GU251804
+    - MK246814
+    - GU251784
+    - GU251807
+    - GU251786
+    - MN850331
+  - id: later_rows
+    type: exact
+    value:
+    - - '2'
+      - KX505927
+      - Neofusicoccum australe strain CAA434 beta-tubulin gene, partial cds
+      - '441'
+      - 100.0%
+      - '874.67'
+      - '0.00e+00'
+      - 67.8%
+    - - '3'
+      - KX464937
+      - Neofusicoccum australe culture CBS:110865 beta-tubulin (TUB2) gene, partial cds
+      - '428'
+      - 100.0%
+      - '848.901'
+      - '0.00e+00'
+      - 65.8%
+    - - '4'
+      - MT592668
+      - Neofusicoccum australe culture CPC:29004 beta-tubulin (tub2) gene, partial cds
+      - '420'
+      - 100.0%
+      - '833.043'
+      - '0.00e+00'
+      - 64.6%
+    - - '5'
+      - JN595816
+      - Neofusicoccum australe isolate 10720 beta-tubulin gene, partial sequence
+      - '419'
+      - 100.0%
+      - '831.06'
+      - '0.00e+00'
+      - 64.5%
+    - - '6'
+      - OQ181384
+      - Neofusicoccum australe isolate B018 beta-tubulin (TUB2) gene, partial cds
+      - '411'
+      - 100.0%
+      - '815.202'
+      - '0.00e+00'
+      - 63.2%
+    - - '7'
+      - DQ008346
+      - Botryosphaeria australis strain UCD1314So beta-tubulin gene, partial sequence
+      - '409'
+      - 100.0%
+      - '811.238'
+      - '0.00e+00'
+      - 62.9%
+    - - '8'
+      - PV835383
+      - Neofusicoccum australe strain UMAF A1948 beta-tubulin gene, partial cds
+      - '404'
+      - 100.0%
+      - '801.326'
+      - '0.00e+00'
+      - 62.2%
+    - - '9'
+      - MT309395
+      - Neofusicoccum australe strain CAA919 beta-tubulin (TUB) gene, partial cds
+      - '397'
+      - 100.0%
+      - '787.45'
+      - '0.00e+00'
+      - 61.1%
+    - - '10'
+      - JX679868
+      - Neofusicoccum australe isolate Vid-1559 beta-tubulin (tub2) gene, partial cds
+      - '394'
+      - 100.0%
+      - '781.504'
+      - '0.00e+00'
+      - 60.6%
+    - - '11'
+      - MT347842
+      - Neofusicoccum australe strain ID0656 beta-tublin gene, partial cds
+      - '389'
+      - 100.0%
+      - '771.592'
+      - '0.00e+00'
+      - 59.8%
+    - - '12'
+      - MT347838
+      - Neofusicoccum australe strain ID0677 beta-tublin gene, partial cds
+      - '389'
+      - 100.0%
+      - '771.592'
+      - '0.00e+00'
+      - 59.8%
+    - - '13'
+      - MT347837
+      - Neofusicoccum australe strain ID0679 beta-tublin gene, partial cds
+      - '389'
+      - 100.0%
+      - '771.592'
+      - '0.00e+00'
+      - 59.8%
+    - - '14'
+      - MT347841
+      - Neofusicoccum australe strain ID0659 beta-tublin gene, partial cds
+      - '389'
+      - 100.0%
+      - '771.592'
+      - '0.00e+00'
+      - 59.8%
+    - - '15'
+      - MT592674
+      - Neofusicoccum australe culture CPC:32013 beta-tubulin (tub2) gene, partial cds
+      - '505'
+      - 99.8%
+      - '993.606'
+      - '0.00e+00'
+      - 77.7%
+    - - '16'
+      - KX871751
+      - Neofusicoccum australe strain CAA749 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '17'
+      - KX871727
+      - Neofusicoccum australe strain CAA359 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '18'
+      - KX871744
+      - Neofusicoccum australe strain CAA647 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '19'
+      - KX871734
+      - Neofusicoccum australe strain CAA427 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '20'
+      - KX871710
+      - Neofusicoccum australe strain CAA184 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '21'
+      - MT592653
+      - Neofusicoccum australe culture CBS:110851 beta-tubulin (tub2) gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '22'
+      - KX871736
+      - Neofusicoccum australe strain CAA464 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '23'
+      - KX871739
+      - Neofusicoccum australe strain CAA475 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '24'
+      - KX871713
+      - Neofusicoccum australe strain CAA197 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '25'
+      - KX871737
+      - Neofusicoccum australe strain CAA466 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '26'
+      - KX871717
+      - Neofusicoccum australe strain CAA242 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '27'
+      - KX871743
+      - Neofusicoccum australe strain CAA571 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '28'
+      - KX871719
+      - Neofusicoccum australe strain CAA320 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '29'
+      - KX871718
+      - Neofusicoccum australe strain CAA319 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '30'
+      - PQ577446
+      - Neofusicoccum australe isolate FK-876 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '31'
+      - KX871716
+      - Neofusicoccum australe strain CAA233 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '32'
+      - KX871746
+      - Neofusicoccum australe strain CAA649 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '33'
+      - KX871726
+      - Neofusicoccum australe strain CAA357 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '34'
+      - KX871712
+      - Neofusicoccum australe strain CAA195 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '35'
+      - KX871738
+      - Neofusicoccum australe strain CAA468 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '36'
+      - KX871725
+      - Neofusicoccum australe strain CAA351 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '37'
+      - KX871715
+      - Neofusicoccum australe strain CAA231 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '38'
+      - KX871729
+      - Neofusicoccum australe strain CAA398 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '39'
+      - KX871752
+      - Neofusicoccum australe strain CAA750 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '40'
+      - KX871740
+      - Neofusicoccum australe strain CAA546 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '41'
+      - KX871733
+      - Neofusicoccum australe strain CAA420 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '42'
+      - KX871721
+      - Neofusicoccum australe strain CAA327 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '43'
+      - KX871745
+      - Neofusicoccum australe strain CAA648 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '44'
+      - KX871732
+      - Neofusicoccum australe strain CAA406 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '45'
+      - KX871709
+      - Neofusicoccum australe strain CAA178 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '46'
+      - KX871748
+      - Neofusicoccum australe strain CAA741 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '47'
+      - KX871741
+      - Neofusicoccum australe strain CAA549 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '48'
+      - KX871750
+      - Neofusicoccum australe strain CAA747 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '49'
+      - KX871730
+      - Neofusicoccum australe strain CAA400 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '50'
+      - KX871720
+      - Neofusicoccum australe strain CAA326 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '51'
+      - KX871742
+      - Neofusicoccum australe strain CAA550 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '52'
+      - KX871724
+      - Neofusicoccum australe strain CAA344 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '53'
+      - KX871728
+      - Neofusicoccum australe strain CAA392 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '54'
+      - KX871747
+      - Neofusicoccum australe strain CAA723 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '55'
+      - KX871722
+      - Neofusicoccum australe strain CAA332 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '56'
+      - KX871749
+      - Neofusicoccum australe strain CAA743 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '57'
+      - KX871711
+      - Neofusicoccum australe strain CAA191 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '58'
+      - KX871714
+      - Neofusicoccum australe strain CAA202 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '59'
+      - KX871731
+      - Neofusicoccum australe strain CAA401 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '60'
+      - KX871753
+      - Neofusicoccum australe strain CAA751 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '61'
+      - KX871735
+      - Neofusicoccum australe strain CAA441 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '62'
+      - KX871723
+      - Neofusicoccum australe strain CAA341 beta-tubulin gene, partial cds
+      - '441'
+      - 99.8%
+      - '866.741'
+      - '0.00e+00'
+      - 67.8%
+    - - '63'
+      - MT592673
+      - Neofusicoccum australe culture CPC:31418 beta-tubulin (tub2) gene, partial cds
+      - '437'
+      - 99.8%
+      - '858.812'
+      - '0.00e+00'
+      - 67.2%
+    - - '64'
+      - MT592659
+      - Neofusicoccum australe culture CBS:115502 beta-tubulin (tub2) gene, partial cds
+      - '436'
+      - 99.8%
+      - '856.83'
+      - '0.00e+00'
+      - 67.1%
+    - - '65'
+      - AY339252
+      - Botryosphaeria australis CMW9072 beta tubulin gene, exons 3 through 6 and partial cds
+      - '430'
+      - 99.8%
+      - '844.936'
+      - '0.00e+00'
+      - 66.2%
+    - - '66'
+      - OL901311
+      - Neofusicoccum australe strain ICMP 17597 beta-tubulin (btub) gene, partial cds
+      - '430'
+      - 99.8%
+      - '844.936'
+      - '0.00e+00'
+      - 66.2%
+    - - '67'
+      - HM176498
+      - Neofusicoccum australe strain CMW822 beta-tubulin (BT) gene, partial cds
+      - '429'
+      - 99.8%
+      - '842.954'
+      - '0.00e+00'
+      - 66.0%
+    - - '68'
+      - HM176497
+      - Neofusicoccum australe strain CMW821 beta-tubulin (BT) gene, partial cds
+      - '429'
+      - 99.8%
+      - '842.954'
+      - '0.00e+00'
+      - 66.0%
+    - - '69'
+      - KF955889
+      - Neofusicoccum australe strain 6B39 beta-tubulin gene, exons 3 through 6 and partial cds
+      - '428'
+      - 99.8%
+      - '840.972'
+      - '0.00e+00'
+      - 65.8%
+    - - '70'
+      - KX464931
+      - Neofusicoccum australe culture CBS:110490 beta-tubulin (TUB2) gene, partial cds
+      - '428'
+      - 99.8%
+      - '840.972'
+      - '0.00e+00'
+      - 65.8%
+    - - '71'
+      - KX464929
+      - Neofusicoccum australe culture CBS:110485 beta-tubulin (TUB2) gene, partial cds
+      - '428'
+      - 99.8%
+      - '840.972'
+      - '0.00e+00'
+      - 65.8%
+    - - '72'
+      - MT592654
+      - Neofusicoccum australe culture CBS:112877 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.8%
+      - '838.989'
+      - '0.00e+00'
+      - 65.7%
+    - - '73'
+      - MT592662
+      - Neofusicoccum australe culture CBS:125786 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.8%
+      - '838.989'
+      - '0.00e+00'
+      - 65.7%
+    - - '74'
+      - MH118934
+      - Neofusicoccum australe isolate EFA 437 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.8%
+      - '838.989'
+      - '0.00e+00'
+      - 65.7%
+    - - '75'
+      - MT592660
+      - Neofusicoccum australe culture CBS:119132 beta-tubulin (tub2) gene, partial cds
+      - '426'
+      - 99.8%
+      - '837.007'
+      - '0.00e+00'
+      - 65.5%
+    - - '76'
+      - AY339255
+      - Botryosphaeria australis CMW6853 beta tubulin gene, exons 3 through 6 and partial cds
+      - '424'
+      - 99.8%
+      - '833.043'
+      - '0.00e+00'
+      - 65.2%
+    - - '77'
+      - MT592669
+      - Neofusicoccum australe culture CPC:29026 beta-tubulin (tub2) gene, partial cds
+      - '424'
+      - 99.8%
+      - '833.043'
+      - '0.00e+00'
+      - 65.2%
+    - - '78'
+      - DQ093210
+      - Botryosphaeria australis strain CMW15954 beta-tubulin gene, partial cds
+      - '423'
+      - 99.8%
+      - '831.06'
+      - '0.00e+00'
+      - 65.1%
+    - - '79'
+      - AY615150
+      - Botryosphaeria australis isolate CMW1110 beta-tubulin gene, exons 3 through 6 and partial cds
+      - '421'
+      - 99.8%
+      - '827.096'
+      - '0.00e+00'
+      - 64.8%
+    - - '80'
+      - DQ093209
+      - Botryosphaeria australis strain WAC12399 beta-tubulin gene, partial cds
+      - '420'
+      - 99.8%
+      - '825.113'
+      - '0.00e+00'
+      - 64.6%
+    - - '81'
+      - EF591945
+      - Neofusicoccum australe strain MUCC479 beta-tubulin gene, partial sequence
+      - '418'
+      - 99.8%
+      - '821.149'
+      - '0.00e+00'
+      - 64.3%
+    - - '82'
+      - PV835380
+      - Neofusicoccum australe strain UMAF A1923 beta-tubulin gene, partial cds
+      - '398'
+      - 99.7%
+      - '779.521'
+      - '0.00e+00'
+      - 61.2%
+    - - '83'
+      - PV835384
+      - Neofusicoccum australe strain UMAF A1951 beta-tubulin gene, partial cds
+      - '397'
+      - 99.7%
+      - '779.521'
+      - '0.00e+00'
+      - 61.1%
+    - - '84'
+      - PV835389
+      - Neofusicoccum luteum strain UMAF A1987 beta-tubulin gene, partial cds
+      - '397'
+      - 99.7%
+      - '779.521'
+      - '0.00e+00'
+      - 61.1%
+    - - '85'
+      - PV877753
+      - Neofusicoccum australe strain UMAF A19125 beta-tubulin gene, partial cds
+      - '394'
+      - 99.7%
+      - '773.575'
+      - '0.00e+00'
+      - 60.6%
+    - - '86'
+      - MT592734
+      - Neofusicoccum stellenboschiana culture CBS:110866 beta-tubulin (tub2) gene, partial cds
+      - '496'
+      - 99.6%
+      - '967.836'
+      - '0.00e+00'
+      - 76.3%
+    - - '87'
+      - MT592740
+      - Neofusicoccum stellenboschiana culture CPC:29767 beta-tubulin (tub2) gene, partial cds
+      - '650'
+      - 99.5%
+      - '1265.18'
+      - '0.00e+00'
+      - 100.0%
+    - - '88'
+      - OQ091956
+      - Neofusicoccum stellenboschiana CREA-DC TPR OL.60 beta-tubulin 2 (TUB2) gene, partial cds
+      - '636'
+      - 99.5%
+      - '1237.42'
+      - '0.00e+00'
+      - 97.8%
+    - - '89'
+      - OQ091957
+      - Neofusicoccum stellenboschiana CREA-DC TPR OL.431 beta-tubulin 2 (TUB2) gene, partial cds
+      - '635'
+      - 99.5%
+      - '1235.44'
+      - '0.00e+00'
+      - 97.7%
+    - - '90'
+      - OQ091959
+      - Neofusicoccum stellenboschiana CREA-DC TPR OL.453 beta-tubulin 2 (TUB2) gene, partial cds
+      - '635'
+      - 99.5%
+      - '1235.44'
+      - '0.00e+00'
+      - 97.7%
+    - - '91'
+      - OQ091958
+      - Neofusicoccum stellenboschiana CREA-DC TPR OL.438 beta-tubulin 2 (TUB2) gene, partial cds
+      - '635'
+      - 99.5%
+      - '1235.44'
+      - '0.00e+00'
+      - 97.7%
+    - - '92'
+      - KX505930
+      - Neofusicoccum cryptoaustrale strain LM03 beta-tubulin gene, partial cds
+      - '441'
+      - 99.5%
+      - '858.812'
+      - '0.00e+00'
+      - 67.8%
+    - - '93'
+      - KY775302
+      - Neofusicoccum australe strain STEU8044 beta-tubulin gene, exons 2 through 4 and partial cds
+      - '433'
+      - 99.5%
+      - '842.954'
+      - '0.00e+00'
+      - 66.6%
+    - - '94'
+      - ON086294
+      - Neofusicoccum australe strain ICMP 18453 beta-tubulin (btub) gene, partial cds
+      - '432'
+      - 99.5%
+      - '840.972'
+      - '0.00e+00'
+      - 66.5%
+    - - '95'
+      - OL901365
+      - Neofusicoccum australe strain ICMP 15810 beta-tubulin (btub) gene, partial cds
+      - '430'
+      - 99.5%
+      - '837.007'
+      - '0.00e+00'
+      - 66.2%
+    - - '96'
+      - KX465050
+      - Neofusicoccum stellenboschiana culture CBS:121561 beta-tubulin (TUB2) gene, partial cds
+      - '428'
+      - 99.5%
+      - '833.043'
+      - '0.00e+00'
+      - 65.8%
+    - - '97'
+      - KX464942
+      - Neofusicoccum australe culture CBS:112662 beta-tubulin (TUB2) gene, partial cds
+      - '428'
+      - 99.5%
+      - '833.043'
+      - '0.00e+00'
+      - 65.8%
+    - - '98'
+      - MT592672
+      - Neofusicoccum australe culture CPC:31414 beta-tubulin (tub2) gene, partial cds
+      - '428'
+      - 99.5%
+      - '833.043'
+      - '0.00e+00'
+      - 65.8%
+    - - '99'
+      - MT592677
+      - Neofusicoccum australe culture CPC:32263 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.5%
+      - '831.06'
+      - '0.00e+00'
+      - 65.7%
+    - - '100'
+      - JQ918159
+      - Neofusicoccum australe isolate 11219_1 beta-tubulin gene, partial cds
+      - '419'
+      - 99.5%
+      - '819.167'
+      - '0.00e+00'
+      - 64.5%
+    - - '101'
+      - JQ918160
+      - Neofusicoccum australe isolate NZFS 3554 beta-tubulin gene, partial cds
+      - '419'
+      - 99.5%
+      - '815.202'
+      - '0.00e+00'
+      - 64.5%
+    - - '102'
+      - PX278621
+      - Neofusicoccum stellenboschiana isolate D69 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '103'
+      - PX278568
+      - Neofusicoccum stellenboschiana isolate D4 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '104'
+      - PX278630
+      - Neofusicoccum stellenboschiana isolate D83 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '105'
+      - PX278582
+      - Neofusicoccum stellenboschiana isolate D20 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '106'
+      - PX278574
+      - Neofusicoccum stellenboschiana isolate D10 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '107'
+      - PX278598
+      - Neofusicoccum stellenboschiana isolate D43 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '108'
+      - PX278595
+      - Neofusicoccum cryptoaustrale isolate D39 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '109'
+      - PX278585
+      - Neofusicoccum stellenboschiana isolate D23 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '110'
+      - PX278565
+      - Neofusicoccum stellenboschiana isolate D1 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '111'
+      - PX278634
+      - Neofusicoccum stellenboschiana isolate D87 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '112'
+      - PX278624
+      - Neofusicoccum stellenboschiana isolate D77 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '113'
+      - PX278579
+      - Neofusicoccum stellenboschiana isolate D17 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '114'
+      - PX278629
+      - Neofusicoccum stellenboschiana isolate D82 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '115'
+      - PX278583
+      - Neofusicoccum stellenboschiana isolate D21 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '116'
+      - PX278643
+      - Neofusicoccum stellenboschiana isolate D96 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '117'
+      - PX278658
+      - Neofusicoccum stellenboschiana isolate D116 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '118'
+      - PX278571
+      - Neofusicoccum stellenboschiana isolate D7 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '119'
+      - PX278618
+      - Neofusicoccum stellenboschiana isolate D66 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '120'
+      - PX278616
+      - Neofusicoccum luteum isolate D64 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '121'
+      - PX278575
+      - Neofusicoccum stellenboschiana isolate D11 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '122'
+      - PX278580
+      - Neofusicoccum stellenboschiana isolate D18 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '123'
+      - PX278572
+      - Neofusicoccum stellenboschiana isolate D8 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '124'
+      - PX278615
+      - Neofusicoccum stellenboschiana isolate D63 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '125'
+      - PX278586
+      - Neofusicoccum stellenboschiana isolate D25 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '126'
+      - PX278569
+      - Neofusicoccum stellenboschiana isolate D5 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '127'
+      - PX278640
+      - Neofusicoccum stellenboschiana isolate D93 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '128'
+      - PX278567
+      - Neofusicoccum stellenboschiana isolate D3 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '129'
+      - PX278623
+      - Neofusicoccum stellenboschiana isolate D76 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '130'
+      - PX278639
+      - Neofusicoccum stellenboschiana isolate D92 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '131'
+      - PX278622
+      - Neofusicoccum stellenboschiana isolate D70 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '132'
+      - PX278594
+      - Neofusicoccum stellenboschiana isolate D38 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '133'
+      - PX278570
+      - Neofusicoccum stellenboschiana isolate D6 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '134'
+      - PX278584
+      - Neofusicoccum stellenboschiana isolate D22 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.5%
+      - '803.309'
+      - '0.00e+00'
+      - 63.5%
+    - - '135'
+      - PV835390
+      - Neofusicoccum australe strain UMAF A1994 beta-tubulin gene, partial cds
+      - '412'
+      - 99.5%
+      - '801.326'
+      - '0.00e+00'
+      - 63.4%
+    - - '136'
+      - OQ401621
+      - Neofusicoccum cryptoaustrale isolate B029 beta-tubulin (TUB2) gene, partial cds
+      - '411'
+      - 99.5%
+      - '799.344'
+      - '0.00e+00'
+      - 63.2%
+    - - '137'
+      - OQ181393
+      - Neofusicoccum cryptoaustrale isolate B041 beta-tubulin (TUB2) gene, partial cds
+      - '411'
+      - 99.5%
+      - '799.344'
+      - '0.00e+00'
+      - 63.2%
+    - - '138'
+      - JX515686
+      - Neofusicoccum luteum strain UCD360-Oe beta-tubulin (BT) gene, partial cds
+      - '411'
+      - 99.5%
+      - '799.344'
+      - '0.00e+00'
+      - 63.2%
+    - - '139'
+      - OQ401620
+      - Neofusicoccum cryptoaustrale isolate B043 beta-tubulin (TUB2) gene, partial cds
+      - '411'
+      - 99.5%
+      - '799.344'
+      - '0.00e+00'
+      - 63.2%
+    - - '140'
+      - OQ181395
+      - Neofusicoccum cryptoaustrale isolate B012 beta-tubulin (TUB2) gene, partial cds
+      - '411'
+      - 99.5%
+      - '799.344'
+      - '0.00e+00'
+      - 63.2%
+    - - '141'
+      - OQ181394
+      - Neofusicoccum cryptoaustrale isolate B055 beta-tubulin (TUB2) gene, partial cds
+      - '411'
+      - 99.5%
+      - '799.344'
+      - '0.00e+00'
+      - 63.2%
+    - - '142'
+      - PV877724
+      - Neofusicoccum australe strain UMAF A1986 beta-tubulin gene, partial cds
+      - '406'
+      - 99.5%
+      - '789.433'
+      - '0.00e+00'
+      - 62.5%
+    - - '143'
+      - PV925854
+      - Neofusicoccum australe strain UMAF A19132 beta-tubulin gene, partial cds
+      - '404'
+      - 99.5%
+      - '785.468'
+      - '0.00e+00'
+      - 62.2%
+    - - '144'
+      - PV835378
+      - Neofusicoccum australe strain UMAF A1905 beta-tubulin gene, partial cds
+      - '404'
+      - 99.5%
+      - '785.468'
+      - '0.00e+00'
+      - 62.2%
+    - - '145'
+      - PV835382
+      - Neofusicoccum australe strain UMAF A1943 beta-tubulin gene, partial cds
+      - '403'
+      - 99.5%
+      - '783.486'
+      - '0.00e+00'
+      - 62.0%
+    - - '146'
+      - PV835379
+      - Neofusicoccum australe strain UMAF A1917 beta-tubulin gene, partial cds
+      - '401'
+      - 99.5%
+      - '779.521'
+      - '0.00e+00'
+      - 61.7%
+    - - '147'
+      - PV835392
+      - Neofusicoccum luteum strain UMAF A19117 beta-tubulin gene, partial cds
+      - '397'
+      - 99.5%
+      - '771.592'
+      - '0.00e+00'
+      - 61.1%
+    - - '148'
+      - PV835388
+      - Neofusicoccum luteum strain UMAF A1966 beta-tubulin gene, partial cds
+      - '397'
+      - 99.5%
+      - '771.592'
+      - '0.00e+00'
+      - 61.1%
+    - - '149'
+      - PV877730
+      - Neofusicoccum luteum strain UMAF A1993 beta-tubulin gene, partial cds
+      - '397'
+      - 99.5%
+      - '771.592'
+      - '0.00e+00'
+      - 61.1%
+    - - '150'
+      - MT592739
+      - Neofusicoccum stellenboschiana culture CPC:28950 beta-tubulin (tub2) gene, partial cds
+      - '643'
+      - 99.4%
+      - '1243.37'
+      - '0.00e+00'
+      - 98.9%
+    - - '151'
+      - GU251881
+      - Neofusicoccum luteum strain PD285 beta tubulin gene, partial cds
+      - '489'
+      - 99.4%
+      - '946.032'
+      - '0.00e+00'
+      - 75.2%
+    - - '152'
+      - KU836639
+      - Neofusicoccum australe isolate CUZF10AV1 beta-tubulin gene, partial cds
+      - '612'
+      - 99.3%
+      - '1179.94'
+      - '0.00e+00'
+      - 94.2%
+    - - '153'
+      - KY000205
+      - Neofusicoccum cryptoaustrale isolate PEL05 beta-tubulin (BT) gene, partial cds
+      - '441'
+      - 99.3%
+      - '850.883'
+      - '0.00e+00'
+      - 67.8%
+    - - '154'
+      - MT592736
+      - Neofusicoccum stellenboschiana culture CBS:133326 beta-tubulin (tub2) gene, partial cds
+      - '441'
+      - 99.3%
+      - '850.883'
+      - '0.00e+00'
+      - 67.8%
+    - - '155'
+      - JN191293
+      - Neofusicoccum australe isolate Nau-1 beta-tubulin gene, partial cds
+      - '441'
+      - 99.3%
+      - '850.883'
+      - '0.00e+00'
+      - 67.8%
+    - - '156'
+      - EU375520
+      - Neofusicoccum australe isolate JL619 beta-tubulin gene, exons 3 through 6 and partial cds
+      - '441'
+      - 99.3%
+      - '850.883'
+      - '0.00e+00'
+      - 67.8%
+    - - '157'
+      - KY000212
+      - Neofusicoccum cryptoaustrale isolate PEL19 beta-tubulin (BT) gene, partial cds
+      - '441'
+      - 99.3%
+      - '850.883'
+      - '0.00e+00'
+      - 67.8%
+    - - '158'
+      - GQ857668
+      - Neofusicoccum australe strain UCR739 beta-tubulin gene, partial sequence
+      - '440'
+      - 99.3%
+      - '846.918'
+      - '0.00e+00'
+      - 67.7%
+    - - '159'
+      - MT592737
+      - Neofusicoccum stellenboschiana culture CBS:139666 beta-tubulin (tub2) gene, partial cds
+      - '437'
+      - 99.3%
+      - '842.954'
+      - '0.00e+00'
+      - 67.2%
+    - - '160'
+      - MT592689
+      - Neofusicoccum luteum culture CBS:133502 beta-tubulin (tub2) gene, partial cds
+      - '434'
+      - 99.3%
+      - '837.007'
+      - '0.00e+00'
+      - 66.8%
+    - - '161'
+      - MT592741
+      - Neofusicoccum stellenboschiana culture CPC:35286 beta-tubulin (tub2) gene, partial cds
+      - '433'
+      - 99.3%
+      - '835.025'
+      - '0.00e+00'
+      - 66.6%
+    - - '162'
+      - HQ392762
+      - Neofusicoccum luteum isolate HH197-1 beta-tubulin gene, partial sequence
+      - '432'
+      - 99.3%
+      - '833.043'
+      - '0.00e+00'
+      - 66.5%
+    - - '163'
+      - KY000208
+      - Neofusicoccum cryptoaustrale isolate PEL09 beta-tubulin (BT) gene, partial cds
+      - '432'
+      - 99.3%
+      - '833.043'
+      - '0.00e+00'
+      - 66.5%
+    - - '164'
+      - KY000211
+      - Neofusicoccum cryptoaustrale isolate PEL17 beta-tubulin (BT) gene, partial cds
+      - '432'
+      - 99.3%
+      - '833.043'
+      - '0.00e+00'
+      - 66.5%
+    - - '165'
+      - MZ520704
+      - Neofusicoccum cryptoaustrale isolate Nc.LIB09 beta-tubulin gene, partial cds
+      - '431'
+      - 99.3%
+      - '831.06'
+      - '0.00e+00'
+      - 66.3%
+    - - '166'
+      - MZ520703
+      - Neofusicoccum cryptoaustrale isolate Nc.LIB07 beta-tubulin gene, partial cds
+      - '431'
+      - 99.3%
+      - '831.06'
+      - '0.00e+00'
+      - 66.3%
+    - - '167'
+      - KY000186
+      - Neofusicoccum cryptoaustrale isolate EL14 beta-tubulin (BT) gene, partial cds
+      - '431'
+      - 99.3%
+      - '831.06'
+      - '0.00e+00'
+      - 66.3%
+    - - '168'
+      - KY000210
+      - Neofusicoccum cryptoaustrale isolate PEL16 beta-tubulin (BT) gene, partial cds
+      - '431'
+      - 99.3%
+      - '831.06'
+      - '0.00e+00'
+      - 66.3%
+    - - '169'
+      - KY000207
+      - Neofusicoccum cryptoaustrale isolate PEL07 beta-tubulin (BT) gene, partial cds
+      - '430'
+      - 99.3%
+      - '829.078'
+      - '0.00e+00'
+      - 66.2%
+    - - '170'
+      - KY000209
+      - Neofusicoccum cryptoaustrale isolate PEL10 beta-tubulin (BT) gene, partial cds
+      - '430'
+      - 99.3%
+      - '829.078'
+      - '0.00e+00'
+      - 66.2%
+    - - '171'
+      - KY000171
+      - Neofusicoccum cryptoaustrale isolate PED04 beta-tubulin (BT) gene, partial cds
+      - '430'
+      - 99.3%
+      - '829.078'
+      - '0.00e+00'
+      - 66.2%
+    - - '172'
+      - KY000206
+      - Neofusicoccum cryptoaustrale isolate PEL06 beta-tubulin (BT) gene, partial cds
+      - '430'
+      - 99.3%
+      - '829.078'
+      - '0.00e+00'
+      - 66.2%
+    - - '173'
+      - PP393547
+      - Neofusicoccum stellenboschiana isolate UCD10840 beta-tubulin (tub2) gene, partial cds
+      - '429'
+      - 99.3%
+      - '827.096'
+      - '0.00e+00'
+      - 66.0%
+    - - '174'
+      - PP393546
+      - Neofusicoccum stellenboschiana isolate UCD10568 beta-tubulin (tub2) gene, partial cds
+      - '429'
+      - 99.3%
+      - '827.096'
+      - '0.00e+00'
+      - 66.0%
+    - - '175'
+      - KY000203
+      - Neofusicoccum cryptoaustrale isolate PEL01 beta-tubulin (BT) gene, partial cds
+      - '429'
+      - 99.3%
+      - '827.096'
+      - '0.00e+00'
+      - 66.0%
+    - - '176'
+      - KX464959
+      - Neofusicoccum cryptoaustrale culture CBS:121559 beta-tubulin (TUB2) gene, partial cds
+      - '428'
+      - 99.3%
+      - '825.113'
+      - '0.00e+00'
+      - 65.8%
+    - - '177'
+      - MT592735
+      - Neofusicoccum stellenboschiana culture CBS:118839 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.3%
+      - '823.131'
+      - '0.00e+00'
+      - 65.7%
+    - - '178'
+      - OP764456
+      - Neofusicoccum cryptoaustrale isolate AVORAM3 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.3%
+      - '823.131'
+      - '0.00e+00'
+      - 65.7%
+    - - '179'
+      - OP764458
+      - Neofusicoccum cryptoaustrale isolate AVORAM5 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.3%
+      - '823.131'
+      - '0.00e+00'
+      - 65.7%
+    - - '180'
+      - OP764454
+      - Neofusicoccum cryptoaustrale isolate AVORAM1 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.3%
+      - '823.131'
+      - '0.00e+00'
+      - 65.7%
+    - - '181'
+      - OP764457
+      - Neofusicoccum cryptoaustrale isolate AVORAM4 beta-tubulin gene beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.3%
+      - '823.131'
+      - '0.00e+00'
+      - 65.7%
+    - - '182'
+      - OP764455
+      - Neofusicoccum cryptoaustrale isolate AVORAM2 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.3%
+      - '823.131'
+      - '0.00e+00'
+      - 65.7%
+    - - '183'
+      - MT592738
+      - Neofusicoccum stellenboschiana culture CBS:189.28 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.3%
+      - '823.131'
+      - '0.00e+00'
+      - 65.7%
+    - - '184'
+      - OM222705
+      - Neofusicoccum cryptoaustrale isolate Wn-4 beta-tubulin gene, partial cds
+      - '422'
+      - 99.3%
+      - '813.22'
+      - '0.00e+00'
+      - 64.9%
+    - - '185'
+      - AY615149
+      - Botryosphaeria australis isolate CMW3386 beta-tubulin gene, exons 3 through 6 and partial cds
+      - '420'
+      - 99.3%
+      - '809.255'
+      - '0.00e+00'
+      - 64.6%
+    - - '186'
+      - KM103186
+      - Neofusicoccum cryptoaustrale strain CMW35461 beta-tubulin gene, partial cds
+      - '420'
+      - 99.3%
+      - '809.255'
+      - '0.00e+00'
+      - 64.6%
+    - - '187'
+      - KM103198
+      - Neofusicoccum cryptoaustrale strain CMW35509 beta-tubulin gene, partial cds
+      - '419'
+      - 99.3%
+      - '807.273'
+      - '0.00e+00'
+      - 64.5%
+    - - '188'
+      - JN017909
+      - Neofusicoccum luteum isolate NZFS3232 beta-tubulin gene, partial sequence
+      - '419'
+      - 99.3%
+      - '807.273'
+      - '0.00e+00'
+      - 64.5%
+    - - '189'
+      - PX278566
+      - Neofusicoccum luteum isolate D2 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '190'
+      - PX278581
+      - Neofusicoccum luteum isolate D19 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '191'
+      - PX278577
+      - Neofusicoccum luteum isolate D13 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '192'
+      - PX278620
+      - Neofusicoccum luteum isolate D68 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '193'
+      - PX278597
+      - Neofusicoccum luteum isolate D42 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '194'
+      - PX278636
+      - Neofusicoccum luteum isolate D89 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '195'
+      - PX278631
+      - Neofusicoccum luteum isolate D84 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '196'
+      - PX278633
+      - Neofusicoccum luteum isolate D86 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '197'
+      - PX278599
+      - Neofusicoccum luteum isolate D44 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '198'
+      - PX278591
+      - Neofusicoccum luteum isolate D32 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '199'
+      - PX278590
+      - Neofusicoccum luteum isolate D30 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '200'
+      - PX278632
+      - Neofusicoccum luteum isolate D85 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '201'
+      - MW419253
+      - Neofusicoccum luteum strain CPC27961 beta-tubulin gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '202'
+      - PX278638
+      - Neofusicoccum luteum isolate D91 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '203'
+      - PX278606
+      - Neofusicoccum luteum isolate D52 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '204'
+      - PX278578
+      - Neofusicoccum luteum isolate D15 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '205'
+      - PX278601
+      - Neofusicoccum luteum isolate D47 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '206'
+      - PX278600
+      - Neofusicoccum luteum isolate D46 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '207'
+      - PX278617
+      - Neofusicoccum luteum isolate D65 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '208'
+      - PX278576
+      - Neofusicoccum luteum isolate D12 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '209'
+      - PX278635
+      - Neofusicoccum luteum isolate D88 beta-tubulin (tub2) gene, partial cds
+      - '413'
+      - 99.3%
+      - '795.38'
+      - '0.00e+00'
+      - 63.5%
+    - - '210'
+      - AY339251
+      - Botryosphaeria lutea CMW10310 beta tubulin gene, exons 3 through 6 and partial cds
+      - '412'
+      - 99.3%
+      - '793.397'
+      - '0.00e+00'
+      - 63.4%
+    - - '211'
+      - OQ181387
+      - Neofusicoccum luteum isolate B024 beta-tubulin (TUB2) gene, partial cds
+      - '411'
+      - 99.3%
+      - '791.415'
+      - '0.00e+00'
+      - 63.2%
+    - - '212'
+      - PV835385
+      - Neofusicoccum luteum strain UMAF A1955 beta-tubulin gene, partial cds
+      - '411'
+      - 99.3%
+      - '791.415'
+      - '0.00e+00'
+      - 63.2%
+    - - '213'
+      - MZ476039
+      - Neofusicoccum luteum isolate F34K-HB beta-tubulin (tub2) gene, partial cds
+      - '411'
+      - 99.3%
+      - '791.415'
+      - '0.00e+00'
+      - 63.2%
+    - - '214'
+      - OQ181386
+      - Neofusicoccum luteum isolate B003 beta-tubulin (TUB2) gene, partial cds
+      - '411'
+      - 99.3%
+      - '791.415'
+      - '0.00e+00'
+      - 63.2%
+    - - '215'
+      - MZ476038
+      - Neofusicoccum luteum isolate F34K-LF beta-tubulin (tub2) gene, partial cds
+      - '410'
+      - 99.3%
+      - '789.433'
+      - '0.00e+00'
+      - 63.1%
+    - - '216'
+      - DQ233625
+      - Botryosphaeria lutea strain UCD2057Te beta-tubulin gene, partial cds
+      - '409'
+      - 99.3%
+      - '787.45'
+      - '0.00e+00'
+      - 62.9%
+    - - '217'
+      - PV877734
+      - Neofusicoccum luteum strain UMAF A19105 beta-tubulin gene, partial cds
+      - '406'
+      - 99.3%
+      - '781.504'
+      - '0.00e+00'
+      - 62.5%
+    - - '218'
+      - PV877736
+      - Neofusicoccum luteum strain UMAF A19107 beta-tubulin gene, partial cds
+      - '405'
+      - 99.3%
+      - '779.521'
+      - '0.00e+00'
+      - 62.3%
+    - - '219'
+      - PV835386
+      - Neofusicoccum luteum strain UMAF A1957 beta-tubulin gene, partial cds
+      - '404'
+      - 99.3%
+      - '777.539'
+      - '0.00e+00'
+      - 62.2%
+    - - '220'
+      - JF271781
+      - Neofusicoccum luteum strain UCR1177 beta-tubulin gene, partial sequence
+      - '403'
+      - 99.3%
+      - '775.557'
+      - '0.00e+00'
+      - 62.0%
+    - - '221'
+      - PV357249
+      - Neofusicoccum luteum strain UMAF A1963 beta-tubulin gene, partial cds
+      - '403'
+      - 99.3%
+      - '775.557'
+      - '0.00e+00'
+      - 62.0%
+    - - '222'
+      - PV877735
+      - Neofusicoccum luteum strain UMAF A19106 beta-tubulin gene, partial cds
+      - '402'
+      - 99.3%
+      - '773.575'
+      - '0.00e+00'
+      - 61.8%
+    - - '223'
+      - MZ073937
+      - Neofusicoccum laricinum strain MAFF 410188 beta-tubulin (tub2) gene, partial cds
+      - '650'
+      - 99.1%
+      - '1241.39'
+      - '0.00e+00'
+      - 100.0%
+    - - '224'
+      - MZ073936
+      - Neofusicoccum laricinum strain MAFF 410183 beta-tubulin (tub2) gene, partial cds
+      - '650'
+      - 99.1%
+      - '1241.39'
+      - '0.00e+00'
+      - 100.0%
+    - - '225'
+      - PQ577391
+      - Neofusicoccum luteum isolate FK-122 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '226'
+      - PQ577425
+      - Neofusicoccum luteum isolate FK-768 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '227'
+      - PQ577433
+      - Neofusicoccum luteum isolate FK-860 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '228'
+      - PQ577383
+      - Neofusicoccum luteum isolate FK-71 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '229'
+      - PQ577404
+      - Neofusicoccum luteum isolate FK-379 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '230'
+      - PQ577378
+      - Neofusicoccum luteum isolate FK-32 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '231'
+      - PQ577427
+      - Neofusicoccum luteum isolate FK-814 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '232'
+      - KX871756
+      - Neofusicoccum luteum strain CAA352 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '233'
+      - PQ577389
+      - Neofusicoccum luteum isolate FK-120 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '234'
+      - PQ577390
+      - Neofusicoccum luteum isolate FK-121 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '235'
+      - KX871758
+      - Neofusicoccum luteum strain CAA362 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '236'
+      - PQ577432
+      - Neofusicoccum luteum isolate FK-848 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '237'
+      - PQ577431
+      - Neofusicoccum luteum isolate FK-822 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '238'
+      - PQ577436
+      - Neofusicoccum luteum isolate FK-879 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '239'
+      - PQ577429
+      - Neofusicoccum luteum isolate FK-817 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '240'
+      - PQ577379
+      - Neofusicoccum luteum isolate FK-34 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '241'
+      - PQ577384
+      - Neofusicoccum luteum isolate FK-72 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '242'
+      - PQ577405
+      - Neofusicoccum luteum isolate FK-384 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '243'
+      - JF271777
+      - Neofusicoccum australe strain UCR1111 beta-tubulin gene, partial sequence
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '244'
+      - PQ577382
+      - Neofusicoccum luteum isolate FK-61 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '245'
+      - PQ577386
+      - Neofusicoccum luteum isolate FK-110 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '246'
+      - PQ577424
+      - Neofusicoccum luteum isolate FK-765 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '247'
+      - HQ392751
+      - Neofusicoccum luteum isolate FF23-1 beta-tubulin gene, partial sequence
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '248'
+      - PQ577380
+      - Neofusicoccum luteum isolate FK-35 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '249'
+      - HQ392741
+      - Neofusicoccum luteum isolate BB127-1 beta-tubulin gene, partial sequence
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '250'
+      - PQ577381
+      - Neofusicoccum luteum isolate FK-54 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '251'
+      - PQ577409
+      - Neofusicoccum luteum isolate FK-680 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '252'
+      - PQ577414
+      - Neofusicoccum luteum isolate FK-712 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '253'
+      - PQ577399
+      - Neofusicoccum luteum isolate FK-255 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '254'
+      - PQ577392
+      - Neofusicoccum luteum isolate FK-124 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '255'
+      - PQ577401
+      - Neofusicoccum luteum isolate FK-257 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '256'
+      - PQ577423
+      - Neofusicoccum luteum isolate FK-763 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '257'
+      - KY000204
+      - Neofusicoccum luteum isolate PEL04 beta-tubulin (BT) gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '258'
+      - KX871761
+      - Neofusicoccum luteum strain CAA412 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '259'
+      - PQ571137
+      - Neofusicoccum luteum beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '260'
+      - PQ577410
+      - Neofusicoccum luteum isolate FK-698 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '261'
+      - PQ577418
+      - Neofusicoccum luteum isolate FK-746 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '262'
+      - PQ577437
+      - Neofusicoccum luteum isolate FK-889 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '263'
+      - KX871762
+      - Neofusicoccum luteum strain CAA505 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '264'
+      - PQ577411
+      - Neofusicoccum luteum isolate FK-705 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '265'
+      - KX871759
+      - Neofusicoccum luteum strain CAA365 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '266'
+      - PQ577416
+      - Neofusicoccum luteum isolate FK-715 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '267'
+      - KY436375
+      - Neofusicoccum luteum isolate Nl37 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '268'
+      - PQ577388
+      - Neofusicoccum luteum isolate FK-119 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '269'
+      - PQ577402
+      - Neofusicoccum luteum isolate FK-302 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '270'
+      - KX505929
+      - Neofusicoccum luteum strain CAA628 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '271'
+      - DQ458848
+      - Botryosphaeria lutea strain CBS110299 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '272'
+      - PQ577385
+      - Neofusicoccum luteum isolate FK-77 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '273'
+      - PQ577398
+      - Neofusicoccum luteum isolate FK-254 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '274'
+      - HQ392761
+      - Neofusicoccum luteum isolate HH119-1 beta-tubulin gene, partial sequence
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '275'
+      - PQ577400
+      - Neofusicoccum luteum isolate FK-256 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '276'
+      - PQ577412
+      - Neofusicoccum luteum isolate FK-706 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '277'
+      - PQ577422
+      - Neofusicoccum luteum isolate FK-755 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '278'
+      - PQ577377
+      - Neofusicoccum luteum isolate FK-28 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '279'
+      - PQ577393
+      - Neofusicoccum luteum isolate FK-185 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '280'
+      - PQ577395
+      - Neofusicoccum luteum isolate FK-191 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '281'
+      - PQ577435
+      - Neofusicoccum luteum isolate FK-878 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '282'
+      - PQ577406
+      - Neofusicoccum luteum isolate FK-386 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '283'
+      - PQ577438
+      - Neofusicoccum luteum isolate FK-891 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '284'
+      - PQ577415
+      - Neofusicoccum luteum isolate FK-714 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '285'
+      - PQ577428
+      - Neofusicoccum luteum isolate FK-816 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '286'
+      - PQ577421
+      - Neofusicoccum luteum isolate FK-752 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '287'
+      - PQ577387
+      - Neofusicoccum luteum isolate FK-118 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '288'
+      - KX871755
+      - Neofusicoccum luteum strain CAA203 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '289'
+      - PQ577396
+      - Neofusicoccum luteum isolate FK-252 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '290'
+      - PQ577417
+      - Neofusicoccum luteum isolate FK-743 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '291'
+      - PQ577430
+      - Neofusicoccum luteum isolate FK-818 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '292'
+      - PQ577397
+      - Neofusicoccum luteum isolate FK-253 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '293'
+      - PQ577394
+      - Neofusicoccum luteum isolate FK-186 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '294'
+      - PQ577434
+      - Neofusicoccum luteum isolate FK-877 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '295'
+      - KX871763
+      - Neofusicoccum luteum strain CAA720 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '296'
+      - PQ577426
+      - Neofusicoccum luteum isolate FK-803 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '297'
+      - KX871760
+      - Neofusicoccum luteum strain CAA379 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '298'
+      - PQ577403
+      - Neofusicoccum luteum isolate FK-372 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '299'
+      - KX871754
+      - Neofusicoccum luteum strain CAA200 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '300'
+      - KX871757
+      - Neofusicoccum luteum strain CAA360 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '301'
+      - PQ577420
+      - Neofusicoccum luteum isolate FK-748 beta-tubulin gene, partial cds
+      - '441'
+      - 99.1%
+      - '842.954'
+      - '0.00e+00'
+      - 67.8%
+    - - '302'
+      - MH118938
+      - Neofusicoccum luteum isolate EFA 469 beta-tubulin (tub2) gene, partial cds
+      - '438'
+      - 99.1%
+      - '837.007'
+      - '0.00e+00'
+      - 67.4%
+    - - '303'
+      - MT592696
+      - Neofusicoccum luteum culture CPC:35437 beta-tubulin (tub2) gene, partial cds
+      - '438'
+      - 99.1%
+      - '837.007'
+      - '0.00e+00'
+      - 67.4%
+    - - '304'
+      - PQ577413
+      - Neofusicoccum luteum isolate FK-709 beta-tubulin gene, partial cds
+      - '434'
+      - 99.1%
+      - '829.078'
+      - '0.00e+00'
+      - 66.8%
+    - - '305'
+      - KY000177
+      - Neofusicoccum luteum isolate PED16 beta-tubulin (BT) gene, partial cds
+      - '432'
+      - 99.1%
+      - '825.113'
+      - '0.00e+00'
+      - 66.5%
+    - - '306'
+      - KY000215
+      - Neofusicoccum luteum isolate PEL27 beta-tubulin (BT) gene, partial cds
+      - '432'
+      - 99.1%
+      - '825.113'
+      - '0.00e+00'
+      - 66.5%
+    - - '307'
+      - ON086293
+      - Neofusicoccum australe strain ICMP 18452 beta-tubulin (btub) gene, partial cds
+      - '432'
+      - 99.1%
+      - '825.113'
+      - '0.00e+00'
+      - 66.5%
+    - - '308'
+      - KY000200
+      - Neofusicoccum luteum isolate EL56 beta-tubulin (BT) gene, partial cds
+      - '432'
+      - 99.1%
+      - '825.113'
+      - '0.00e+00'
+      - 66.5%
+    - - '309'
+      - HQ392737
+      - Neofusicoccum luteum isolate BB29-1 beta-tubulin gene, partial sequence
+      - '432'
+      - 99.1%
+      - '825.113'
+      - '0.00e+00'
+      - 66.5%
+    - - '310'
+      - KY000142
+      - Neofusicoccum luteum isolate RB13 beta-tubulin (BT) gene, partial cds
+      - '431'
+      - 99.1%
+      - '823.131'
+      - '0.00e+00'
+      - 66.3%
+    - - '311'
+      - KY000185
+      - Neofusicoccum luteum isolate EL12 beta-tubulin (BT) gene, partial cds
+      - '431'
+      - 99.1%
+      - '823.131'
+      - '0.00e+00'
+      - 66.3%
+    - - '312'
+      - KY000175
+      - Neofusicoccum luteum isolate PED12 beta-tubulin (BT) gene, partial cds
+      - '430'
+      - 99.1%
+      - '821.149'
+      - '0.00e+00'
+      - 66.2%
+    - - '313'
+      - PQ577444
+      - Neofusicoccum luteum isolate FK-248 beta-tubulin gene, partial cds
+      - '430'
+      - 99.1%
+      - '821.149'
+      - '0.00e+00'
+      - 66.2%
+    - - '314'
+      - KY000179
+      - Neofusicoccum luteum isolate PED27 beta-tubulin (BT) gene, partial cds
+      - '430'
+      - 99.1%
+      - '821.149'
+      - '0.00e+00'
+      - 66.2%
+    - - '315'
+      - PQ577445
+      - Neofusicoccum luteum isolate FK-378 beta-tubulin gene, partial cds
+      - '430'
+      - 99.1%
+      - '821.149'
+      - '0.00e+00'
+      - 66.2%
+    - - '316'
+      - AY339249
+      - Botryosphaeria lutea CMW9076 beta tubulin gene, exons 3 through 6 and partial cds
+      - '430'
+      - 99.1%
+      - '821.149'
+      - '0.00e+00'
+      - 66.2%
+    - - '317'
+      - HQ392746
+      - Neofusicoccum luteum isolate BB161-2 beta-tubulin gene, partial sequence
+      - '430'
+      - 99.1%
+      - '821.149'
+      - '0.00e+00'
+      - 66.2%
+    - - '318'
+      - PQ577443
+      - Neofusicoccum luteum isolate FK-181 beta-tubulin gene, partial cds
+      - '430'
+      - 99.1%
+      - '821.149'
+      - '0.00e+00'
+      - 66.2%
+    - - '319'
+      - JX898982
+      - Neofusicoccum luteum isolate UCR1273 beta-tubulin gene, partial cds
+      - '429'
+      - 99.1%
+      - '819.167'
+      - '0.00e+00'
+      - 66.0%
+    - - '320'
+      - PP393544
+      - Neofusicoccum luteum isolate UCD9262 beta-tubulin (tub2) gene, partial cds
+      - '429'
+      - 99.1%
+      - '819.167'
+      - '0.00e+00'
+      - 66.0%
+    - - '321'
+      - PP393545
+      - Neofusicoccum luteum isolate UCD9279 beta-tubulin (tub2) gene, partial cds
+      - '429'
+      - 99.1%
+      - '819.167'
+      - '0.00e+00'
+      - 66.0%
+    - - '322'
+      - JX898980
+      - Neofusicoccum luteum isolate UCR1211 beta-tubulin gene, partial cds
+      - '429'
+      - 99.1%
+      - '819.167'
+      - '0.00e+00'
+      - 66.0%
+    - - '323'
+      - HQ392752
+      - Neofusicoccum luteum isolate H12-1 beta-tubulin gene, partial sequence
+      - '429'
+      - 99.1%
+      - '819.167'
+      - '0.00e+00'
+      - 66.0%
+    - - '324'
+      - HQ392750
+      - Neofusicoccum luteum isolate BB192-1 beta-tubulin gene, partial sequence
+      - '429'
+      - 99.1%
+      - '819.167'
+      - '0.00e+00'
+      - 66.0%
+    - - '325'
+      - OP764450
+      - Neofusicoccum luteum isolate AVF5 beta-tubulin (tub2) gene, partial cds
+      - '428'
+      - 99.1%
+      - '817.184'
+      - '0.00e+00'
+      - 65.8%
+    - - '326'
+      - OP764452
+      - Neofusicoccum luteum isolate AVF7 beta-tubulin (tub2) gene, partial cds
+      - '428'
+      - 99.1%
+      - '817.184'
+      - '0.00e+00'
+      - 65.8%
+    - - '327'
+      - KX464966
+      - Neofusicoccum luteum culture CBS:110487 beta-tubulin (TUB2) gene, partial cds
+      - '428'
+      - 99.1%
+      - '817.184'
+      - '0.00e+00'
+      - 65.8%
+    - - '328'
+      - JX898985
+      - Neofusicoccum luteum isolate UCR1340 beta-tubulin gene, partial cds
+      - '428'
+      - 99.1%
+      - '817.184'
+      - '0.00e+00'
+      - 65.8%
+    - - '329'
+      - OP764449
+      - Neofusicoccum luteum isolate AVF3 beta-tubulin (tub2) gene, partial cds
+      - '428'
+      - 99.1%
+      - '817.184'
+      - '0.00e+00'
+      - 65.8%
+    - - '330'
+      - OP764453
+      - Neofusicoccum luteum isolate AVF8 beta-tubulin (tub2) gene, partial cds
+      - '428'
+      - 99.1%
+      - '817.184'
+      - '0.00e+00'
+      - 65.8%
+    - - '331'
+      - OP764451
+      - Neofusicoccum luteum isolate AVF6 beta-tubulin (tub2) gene, partial cds
+      - '428'
+      - 99.1%
+      - '817.184'
+      - '0.00e+00'
+      - 65.8%
+    - - '332'
+      - JX898983
+      - Neofusicoccum luteum isolate UCR1275 beta-tubulin gene, partial cds
+      - '428'
+      - 99.1%
+      - '817.184'
+      - '0.00e+00'
+      - 65.8%
+    - - '333'
+      - KX464956
+      - Neofusicoccum luteum culture CBS:655.77 beta-tubulin (TUB2) gene, partial cds
+      - '428'
+      - 99.1%
+      - '817.184'
+      - '0.00e+00'
+      - 65.8%
+    - - '334'
+      - MH006968
+      - Neofusicoccum luteum isolate palb2022 beta-tubulin gene, partial cds
+      - '427'
+      - 99.1%
+      - '815.202'
+      - '0.00e+00'
+      - 65.7%
+    - - '335'
+      - JX898981
+      - Neofusicoccum luteum isolate UCR1214 beta-tubulin gene, partial cds
+      - '427'
+      - 99.1%
+      - '815.202'
+      - '0.00e+00'
+      - 65.7%
+    - - '336'
+      - OP209981
+      - Neofusicoccum australe isolate SS1 beta-tubulin (BT) gene, partial cds
+      - '428'
+      - 99.1%
+      - '815.202'
+      - '0.00e+00'
+      - 65.8%
+    - - '337'
+      - MT592694
+      - Neofusicoccum luteum culture CPC:32641 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.1%
+      - '815.202'
+      - '0.00e+00'
+      - 65.7%
+    - - '338'
+      - MT592693
+      - Neofusicoccum luteum culture CPC:32388 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 99.1%
+      - '815.202'
+      - '0.00e+00'
+      - 65.7%
+    - - '339'
+      - MH006967
+      - Neofusicoccum luteum isolate palb2018 beta-tubulin gene, partial cds
+      - '427'
+      - 99.1%
+      - '815.202'
+      - '0.00e+00'
+      - 65.7%
+    - - '340'
+      - KY000217
+      - Neofusicoccum luteum isolate PEL42 beta-tubulin (BT) gene, partial cds
+      - '427'
+      - 99.1%
+      - '815.202'
+      - '0.00e+00'
+      - 65.7%
+    - - '341'
+      - JX898979
+      - Neofusicoccum luteum isolate UCR1359 beta-tubulin gene, partial cds
+      - '426'
+      - 99.1%
+      - '813.22'
+      - '0.00e+00'
+      - 65.5%
+    - - '342'
+      - OQ714614
+      - Neofusicoccum luteum isolate C9 beta-tubulin (tub2) gene, partial cds
+      - '425'
+      - 99.1%
+      - '811.238'
+      - '0.00e+00'
+      - 65.4%
+    - - '343'
+      - JX898984
+      - Neofusicoccum luteum isolate UCR1336 beta-tubulin gene, partial cds
+      - '423'
+      - 99.1%
+      - '807.273'
+      - '0.00e+00'
+      - 65.1%
+    - - '344'
+      - MT592699
+      - Neofusicoccum mangroviorum culture CBS:140739 beta-tubulin (tub2) gene, partial cds
+      - '493'
+      - 99.0%
+      - '938.102'
+      - '0.00e+00'
+      - 75.8%
+    - - '345'
+      - AY339250
+      - Botryosphaeria lutea CMW10309 beta tubulin gene, exons 3 through 6 and partial cds
+      - '420'
+      - 99.0%
+      - '801.326'
+      - '0.00e+00'
+      - 64.6%
+    - - '346'
+      - PP105773
+      - Neofusicoccum luteum strain BOT1 beta-tubulin (tub2) gene, partial cds
+      - '420'
+      - 99.0%
+      - '801.326'
+      - '0.00e+00'
+      - 64.6%
+    - - '347'
+      - PV835387
+      - Neofusicoccum luteum strain UMAF A1959 beta-tubulin gene, partial cds
+      - '411'
+      - 99.0%
+      - '781.504'
+      - '0.00e+00'
+      - 63.2%
+    - - '348'
+      - PQ665326
+      - Neofusicoccum stellenboschiana isolate SuRDC2371 beta-tubulin (tub2) gene, partial cds
+      - '438'
+      - 98.9%
+      - '837.007'
+      - '0.00e+00'
+      - 67.4%
+    - - '349'
+      - PQ577408
+      - Neofusicoccum luteum isolate FK-679 beta-tubulin gene, partial cds
+      - '441'
+      - 98.9%
+      - '835.025'
+      - '0.00e+00'
+      - 67.8%
+    - - '350'
+      - GQ857665
+      - Neofusicoccum australe strain UCR509 beta-tubulin gene, partial sequence
+      - '441'
+      - 98.9%
+      - '835.025'
+      - '0.00e+00'
+      - 67.8%
+    - - '351'
+      - MH006966
+      - Neofusicoccum luteum isolate palb2017 beta-tubulin gene, partial cds
+      - '427'
+      - 98.8%
+      - '811.238'
+      - '0.00e+00'
+      - 65.7%
+    - - '352'
+      - OP209978
+      - Neofusicoccum australe isolate SS2 beta-tubulin (BT) gene, partial cds
+      - '425'
+      - 98.8%
+      - '803.309'
+      - '0.00e+00'
+      - 65.4%
+    - - '353'
+      - HQ529730
+      - Neofusicoccum luteum isolate UCR654 beta-tubulin gene, partial sequence
+      - '441'
+      - 98.6%
+      - '829.078'
+      - '0.00e+00'
+      - 67.8%
+    - - '354'
+      - MT592687
+      - Neofusicoccum luteum culture CBS:110862 beta-tubulin (tub2) gene, partial cds
+      - '441'
+      - 98.6%
+      - '827.096'
+      - '0.00e+00'
+      - 67.8%
+    - - '355'
+      - MT592698
+      - Neofusicoccum mangroviorum culture CBS:140738 beta-tubulin (tub2) gene, partial cds
+      - '438'
+      - 98.6%
+      - '821.149'
+      - '0.00e+00'
+      - 67.4%
+    - - '356'
+      - MT592700
+      - Neofusicoccum mangroviorum culture CBS:140740 beta-tubulin (tub2) gene, partial cds
+      - '435'
+      - 98.6%
+      - '815.202'
+      - '0.00e+00'
+      - 66.9%
+    - - '357'
+      - KY000174
+      - Neofusicoccum luteum isolate PED11 beta-tubulin (BT) gene, partial cds
+      - '431'
+      - 98.6%
+      - '807.273'
+      - '0.00e+00'
+      - 66.3%
+    - - '358'
+      - MT592701
+      - Neofusicoccum mangroviorum culture CPC:32482 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 98.6%
+      - '799.344'
+      - '0.00e+00'
+      - 65.7%
+    - - '359'
+      - MT592685
+      - Neofusicoccum lumnitzerae culture CBS:139675 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 98.6%
+      - '799.344'
+      - '0.00e+00'
+      - 65.7%
+    - - '360'
+      - MT592697
+      - Neofusicoccum mangroviorum culture CBS:111492 beta-tubulin (tub2) gene, partial cds
+      - '426'
+      - 98.6%
+      - '797.362'
+      - '0.00e+00'
+      - 65.5%
+    - - '361'
+      - MT592702
+      - Neofusicoccum mangroviorum culture CPC:32580 beta-tubulin (tub2) gene, partial cds
+      - '426'
+      - 98.6%
+      - '797.362'
+      - '0.00e+00'
+      - 65.5%
+    - - '362'
+      - HQ529728
+      - Neofusicoccum luteum isolate UCR539 beta-tubulin gene, partial sequence
+      - '442'
+      - 98.4%
+      - '823.131'
+      - '0.00e+00'
+      - 68.0%
+    - - '363'
+      - HQ529731
+      - Neofusicoccum luteum isolate UCR548 beta-tubulin gene, partial sequence
+      - '441'
+      - 98.4%
+      - '819.167'
+      - '0.00e+00'
+      - 67.8%
+    - - '364'
+      - HQ529727
+      - Neofusicoccum luteum isolate UCR516 beta-tubulin gene, partial sequence
+      - '441'
+      - 98.4%
+      - '819.167'
+      - '0.00e+00'
+      - 67.8%
+    - - '365'
+      - GU251832
+      - Dichomera eucalypti strain PD290 beta tubulin gene, partial cds
+      - '489'
+      - 98.2%
+      - '898.457'
+      - '0.00e+00'
+      - 75.2%
+    - - '366'
+      - HQ529733
+      - Neofusicoccum luteum isolate UCR526 beta-tubulin gene, partial sequence
+      - '441'
+      - 98.2%
+      - '809.255'
+      - '0.00e+00'
+      - 67.8%
+    - - '367'
+      - MT592718
+      - Neofusicoccum rapaneae culture CBS:145973 beta-tubulin (tub2) gene, partial cds
+      - '435'
+      - 98.2%
+      - '799.344'
+      - '0.00e+00'
+      - 66.9%
+    - - '368'
+      - MT592719
+      - Neofusicoccum rapaneae culture CPC:32578 beta-tubulin (tub2) gene, partial cds
+      - '430'
+      - 98.1%
+      - '789.433'
+      - '0.00e+00'
+      - 66.2%
+    - - '369'
+      - MT592720
+      - Neofusicoccum rapaneae culture CPC:35288 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 98.1%
+      - '783.486'
+      - '0.00e+00'
+      - 65.7%
+    - - '370'
+      - KX505922
+      - Neofusicoccum vitifusiforme strain B8 beta-tubulin gene, partial cds
+      - '441'
+      - 98.0%
+      - '803.309'
+      - '0.00e+00'
+      - 67.8%
+    - - '371'
+      - GQ857664
+      - Botryosphaeria lutea strain UCR211 beta-tubulin gene, partial sequence
+      - '439'
+      - 98.0%
+      - '801.326'
+      - '0.00e+00'
+      - 67.5%
+    - - '372'
+      - HQ529732
+      - Neofusicoccum luteum isolate UCR524 beta-tubulin gene, partial sequence
+      - '441'
+      - 98.0%
+      - '801.326'
+      - '0.00e+00'
+      - 67.8%
+    - - '373'
+      - KX465010
+      - Neofusicoccum sp. CBS 118100 culture CBS:118100 beta-tubulin (TUB2) gene, partial cds
+      - '428'
+      - 97.9%
+      - '777.539'
+      - '0.00e+00'
+      - 65.8%
+    - - '374'
+      - MT592745
+      - Neofusicoccum ursorum culture CBS:131680 beta-tubulin (tub2) gene, partial cds
+      - '650'
+      - 97.8%
+      - '1177.96'
+      - '0.00e+00'
+      - 100.0%
+    - - '375'
+      - HQ529726
+      - Neofusicoccum luteum isolate UCR455 beta-tubulin gene, partial sequence
+      - '441'
+      - 97.8%
+      - '801.326'
+      - '0.00e+00'
+      - 67.8%
+    - - '376'
+      - MT592746
+      - Neofusicoccum vitifusiforme culture CBS:121113 beta-tubulin (tub2) gene, partial cds
+      - '441'
+      - 97.7%
+      - '795.38'
+      - '0.00e+00'
+      - 67.8%
+    - - '377'
+      - HQ529729
+      - Neofusicoccum luteum isolate UCR594 beta-tubulin gene, partial sequence
+      - '441'
+      - 97.7%
+      - '795.38'
+      - '0.00e+00'
+      - 67.8%
+    - - '378'
+      - KX505924
+      - Neofusicoccum mediterraneum strain CAA001 beta-tubulin gene, partial cds
+      - '441'
+      - 97.7%
+      - '795.38'
+      - '0.00e+00'
+      - 67.8%
+    - - '379'
+      - KX505926
+      - Neofusicoccum mediterraneum strain SPA9 beta-tubulin gene, partial cds
+      - '441'
+      - 97.7%
+      - '795.38'
+      - '0.00e+00'
+      - 67.8%
+    - - '380'
+      - OP561953
+      - Neofusicoccum mediterraneum isolate UCD10439 beta-tubulin gene, partial cds
+      - '440'
+      - 97.7%
+      - '793.397'
+      - '0.00e+00'
+      - 67.7%
+    - - '381'
+      - MT592732
+      - Neofusicoccum protearum culture CBS:115198 beta-tubulin (tub2) gene, partial cds
+      - '438'
+      - 97.7%
+      - '789.433'
+      - '0.00e+00'
+      - 67.4%
+    - - '382'
+      - JQ080551
+      - Neofusicoccum mediterraneum strain UCRF11 beta-tubulin gene, partial sequence
+      - '433'
+      - 97.7%
+      - '779.521'
+      - '0.00e+00'
+      - 66.6%
+    - - '383'
+      - KF886726
+      - Neofusicoccum vitifusiforme strain CMW18666 beta-tubulin gene, partial cds
+      - '432'
+      - 97.7%
+      - '777.539'
+      - '0.00e+00'
+      - 66.5%
+    - - '384'
+      - MN839590
+      - Neofusicoccum mediterraneum isolate ColPat-454 beta-tubulin gene, partial cds
+      - '432'
+      - 97.7%
+      - '777.539'
+      - '0.00e+00'
+      - 66.5%
+    - - '385'
+      - KF886725
+      - Neofusicoccum vitifusiforme strain CMW18655 beta-tubulin gene, partial cds
+      - '431'
+      - 97.7%
+      - '775.557'
+      - '0.00e+00'
+      - 66.3%
+    - - '386'
+      - MT592744
+      - Neofusicoccum ursorum culture CBS:131679 beta-tubulin (tub2) gene, partial cds
+      - '430'
+      - 97.7%
+      - '773.575'
+      - '0.00e+00'
+      - 66.2%
+    - - '387'
+      - GU251836
+      - Neofusicoccum mediterraneum strain PD312 beta tubulin gene, partial cds
+      - '489'
+      - 97.5%
+      - '874.67'
+      - '0.00e+00'
+      - 75.2%
+    - - '388'
+      - MT592728
+      - Neofusicoccum protearum culture CBS:115499 beta-tubulin (tub2) gene, partial cds
+      - '448'
+      - 97.5%
+      - '801.326'
+      - '0.00e+00'
+      - 68.9%
+    - - '389'
+      - MT592723
+      - Neofusicoccum protearum culture CBS:113071 beta-tubulin (tub2) gene, partial cds
+      - '442'
+      - 97.5%
+      - '789.433'
+      - '0.00e+00'
+      - 68.0%
+    - - '390'
+      - MT592724
+      - Neofusicoccum protearum culture CBS:113076 beta-tubulin (tub2) gene, partial cds
+      - '442'
+      - 97.5%
+      - '789.433'
+      - '0.00e+00'
+      - 68.0%
+    - - '391'
+      - MN839592
+      - Neofusicoccum mediterraneum isolate ColPat-613 beta-tubulin gene, partial cds
+      - '441'
+      - 97.5%
+      - '787.45'
+      - '0.00e+00'
+      - 67.8%
+    - - '392'
+      - MN318106
+      - Neofusicoccum mediterraneum isolate KARE1302 beta-tubulin gene, partial cds
+      - '441'
+      - 97.5%
+      - '787.45'
+      - '0.00e+00'
+      - 67.8%
+    - - '393'
+      - MN318104
+      - Neofusicoccum mediterraneum isolate KARE1460 beta-tubulin gene, partial cds
+      - '441'
+      - 97.5%
+      - '787.45'
+      - '0.00e+00'
+      - 67.8%
+    - - '394'
+      - MN839596
+      - Neofusicoccum mediterraneum isolate ColPat-640 beta-tubulin gene, partial cds
+      - '441'
+      - 97.5%
+      - '787.45'
+      - '0.00e+00'
+      - 67.8%
+    - - '395'
+      - MN839597
+      - Neofusicoccum mediterraneum isolate ColPat-641 beta-tubulin gene, partial cds
+      - '441'
+      - 97.5%
+      - '787.45'
+      - '0.00e+00'
+      - 67.8%
+    - - '396'
+      - MN839595
+      - Neofusicoccum mediterraneum isolate ColPat-639 beta-tubulin gene, partial cds
+      - '441'
+      - 97.5%
+      - '787.45'
+      - '0.00e+00'
+      - 67.8%
+    - - '397'
+      - MN839594
+      - Neofusicoccum mediterraneum isolate ColPat-627 beta-tubulin gene, partial cds
+      - '441'
+      - 97.5%
+      - '787.45'
+      - '0.00e+00'
+      - 67.8%
+    - - '398'
+      - MN839593
+      - Neofusicoccum mediterraneum isolate ColPat-626 beta-tubulin gene, partial cds
+      - '441'
+      - 97.5%
+      - '787.45'
+      - '0.00e+00'
+      - 67.8%
+    - - '399'
+      - PQ665323
+      - Dothiorella iberica isolate SuRDC2399 beta-tubulin (tub2) gene, partial cds
+      - '440'
+      - 97.5%
+      - '785.468'
+      - '0.00e+00'
+      - 67.7%
+    - - '400'
+      - ON407018
+      - Neofusicoccum vitifusiforme isolate PV-709 beta-tubulin gene, partial cds
+      - '441'
+      - 97.5%
+      - '785.468'
+      - '0.00e+00'
+      - 67.8%
+    - - '401'
+      - MW890133
+      - Neofusicoccum mystacidii strain CPC:39221 beta-tubulin (tub2) gene, partial cds
+      - '587'
+      - 97.3%
+      - '1037.22'
+      - '0.00e+00'
+      - 90.3%
+    - - '402'
+      - GU251837
+      - Neofusicoccum mediterraneum strain PD1 beta tubulin gene, partial cds
+      - '489'
+      - 97.3%
+      - '866.741'
+      - '0.00e+00'
+      - 75.2%
+    - - '403'
+      - FJ238525
+      - Botryosphaeria parva strain SDAU07-16 beta-tubulin gene, partial sequence
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '404'
+      - PV209691
+      - Neofusicoccum parvum strain -7 beta-tubulin (btub) gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '405'
+      - MN318109
+      - Neofusicoccum parvum isolate KARE599 beta-tubulin gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '406'
+      - ON041445
+      - Neofusicoccum parvum strain YJX beta-tubulin (TUB) gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '407'
+      - HQ859954
+      - Neofusicoccum parvum strain CDZ1-1s3 beta-tubulin gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '408'
+      - KX505918
+      - Neofusicoccum nonquaesitum strain IMI500168 beta-tubulin gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '409'
+      - OL790430
+      - Neofusicoccum parvum strain WHG-3 beta-tubulin gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '410'
+      - PQ227811
+      - Neofusicoccum parvum isolate YBF5-1 beta-tubulin (TUB) gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '411'
+      - KY000132
+      - Neofusicoccum parvum isolate MTZ31 beta-tubulin (BT) gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '412'
+      - OL415487
+      - Neofusicoccum parvum isolate 414G-19 beta-tubulin (btub) gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '413'
+      - KX505913
+      - Neofusicoccum sp. CAA192 beta-tubulin gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '414'
+      - GU062767
+      - Neofusicoccum sp. B794 beta-tubulin gene, partial sequence
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '415'
+      - OR776997
+      - Neofusicoccum parvum isolate ZJUP1112-1 beta-tubulin (tub2) gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '416'
+      - OL456719
+      - Neofusicoccum parvum strain 413G-19 beta-tubulin (btub) gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '417'
+      - KC960985
+      - Neofusicoccum parvum strain DS2921 beta-tubulin (BT) gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '418'
+      - KU997612
+      - Neofusicoccum parvum isolate MAR24128 beta-tubulin gene, partial cds
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '419'
+      - KU997613
+      - Neofusicoccum parvum isolate MAR24138 beta-tubulin gene, partial cds
+      - '440'
+      - 97.3%
+      - '777.539'
+      - '0.00e+00'
+      - 67.7%
+    - - '420'
+      - OR551969
+      - Neofusicoccum parvum isolate B1 beta-tubulin (BT) gene, partial cds
+      - '440'
+      - 97.3%
+      - '777.539'
+      - '0.00e+00'
+      - 67.7%
+    - - '421'
+      - OR551974
+      - Neofusicoccum parvum isolate B7 beta-tubulin (BT) gene, partial cds
+      - '440'
+      - 97.3%
+      - '777.539'
+      - '0.00e+00'
+      - 67.7%
+    - - '422'
+      - OR551971
+      - Neofusicoccum parvum isolate B3 beta-tubulin (BT) gene, partial cds
+      - '440'
+      - 97.3%
+      - '777.539'
+      - '0.00e+00'
+      - 67.7%
+    - - '423'
+      - OR551972
+      - Neofusicoccum parvum isolate B5 beta-tubulin (BT) gene, partial cds
+      - '440'
+      - 97.3%
+      - '777.539'
+      - '0.00e+00'
+      - 67.7%
+    - - '424'
+      - MT592725
+      - Neofusicoccum protearum culture CBS:113079 beta-tubulin (tub2) gene, partial cds
+      - '440'
+      - 97.3%
+      - '777.539'
+      - '0.00e+00'
+      - 67.7%
+    - - '425'
+      - OR551978
+      - Neofusicoccum parvum isolate B12 beta-tubulin (BT) gene, partial cds
+      - '440'
+      - 97.3%
+      - '777.539'
+      - '0.00e+00'
+      - 67.7%
+    - - '426'
+      - OR551973
+      - Neofusicoccum parvum isolate B6 beta-tubulin (BT) gene, partial cds
+      - '440'
+      - 97.3%
+      - '775.557'
+      - '0.00e+00'
+      - 67.7%
+    - - '427'
+      - MT592646
+      - Neofusicoccum parvum culture CBS:139672 beta-tubulin (tub2) gene, partial cds
+      - '437'
+      - 97.3%
+      - '771.592'
+      - '0.00e+00'
+      - 67.2%
+    - - '428'
+      - OL539662
+      - Neofusicoccum mediterraneum voucher CREA-DC TPR OL.427 beta-tubulin (TUB2) gene, partial cds
+      - '633'
+      - 97.2%
+      - '1110.56'
+      - '0.00e+00'
+      - 97.4%
+    - - '429'
+      - KP690738
+      - Neofusicoccum mangiferae isolate QIUQE3 beta-tubulin gene, partial cds
+      - '606'
+      - 97.2%
+      - '1066.95'
+      - '0.00e+00'
+      - 93.2%
+    - - '430'
+      - KY435929
+      - Neofusicoccum mangiferae strain wbhs2 beta-tubulin gene, partial cds
+      - '620'
+      - 97.1%
+      - '1084.79'
+      - '0.00e+00'
+      - 95.4%
+    - - '431'
+      - MT592729
+      - Neofusicoccum protearum culture CPC:29008 beta-tubulin (tub2) gene, partial cds
+      - '553'
+      - 97.1%
+      - '967.836'
+      - '0.00e+00'
+      - 85.1%
+    - - '432'
+      - GU251816
+      - Neofusicoccum nonquaesitum strain PD86 beta tubulin gene, partial cds
+      - '489'
+      - 97.1%
+      - '858.812'
+      - '0.00e+00'
+      - 75.2%
+    - - '433'
+      - GU251835
+      - Neofusicoccum mediterraneum strain PD311 beta tubulin gene, partial cds
+      - '489'
+      - 97.1%
+      - '858.812'
+      - '0.00e+00'
+      - 75.2%
+    - - '434'
+      - HQ840417
+      - Neofusicoccum parvum strain CDZ1-1s1 beta-tubulin gene, partial cds
+      - '441'
+      - 97.1%
+      - '771.592'
+      - '0.00e+00'
+      - 67.8%
+    - - '435'
+      - JX462257
+      - Neofusicoccum parvum strain AH-3-1-01s beta-tubulin (BT) gene, partial cds
+      - '441'
+      - 97.1%
+      - '771.592'
+      - '0.00e+00'
+      - 67.8%
+    - - '436'
+      - ON773422
+      - Neofusicoccum parvum isolate LSCKS8-7 beta-tubulin gene, partial cds
+      - '634'
+      - 97.0%
+      - '1106.59'
+      - '0.00e+00'
+      - 97.5%
+    - - '437'
+      - ON773421
+      - Neofusicoccum parvum isolate LSCKS8-6 beta-tubulin gene, partial cds
+      - '634'
+      - 97.0%
+      - '1106.59'
+      - '0.00e+00'
+      - 97.5%
+    - - '438'
+      - ON773420
+      - Neofusicoccum parvum isolate LSCKS8-5 beta-tubulin gene, partial cds
+      - '634'
+      - 97.0%
+      - '1106.59'
+      - '0.00e+00'
+      - 97.5%
+    - - '439'
+      - KU530157
+      - Neofusicoccum parvum strain GEVB10 beta-tubulin gene, partial cds
+      - '608'
+      - 97.0%
+      - '1062.99'
+      - '0.00e+00'
+      - 93.5%
+    - - '440'
+      - ON773427
+      - Neofusicoccum parvum isolate LSCKS8-3 beta-tubulin 2 gene, partial cds
+      - '650'
+      - 96.9%
+      - '1130.38'
+      - '0.00e+00'
+      - 100.0%
+    - - '441'
+      - ON773426
+      - Neofusicoccum parvum isolate LSCKS8-2 beta-tubulin 2 gene, partial cds
+      - '650'
+      - 96.9%
+      - '1130.38'
+      - '0.00e+00'
+      - 100.0%
+    - - '442'
+      - ON773428
+      - Neofusicoccum parvum isolate LSCKS8-4 beta-tubulin 2 gene, partial cds
+      - '650'
+      - 96.9%
+      - '1130.38'
+      - '0.00e+00'
+      - 100.0%
+    - - '443'
+      - PV221998
+      - Neofusicoccum sichuanense strain 182-2 beta-tubulin (tub2) gene, partial cds
+      - '649'
+      - 96.9%
+      - '1128.4'
+      - '0.00e+00'
+      - 99.8%
+    - - '444'
+      - MW266972
+      - Neofusicoccum parvum strain BM12 beta-tubulin gene, partial cds
+      - '642'
+      - 96.9%
+      - '1114.52'
+      - '0.00e+00'
+      - 98.8%
+    - - '445'
+      - MW266970
+      - Neofusicoccum parvum strain CY2 beta-tubulin gene, partial cds
+      - '642'
+      - 96.9%
+      - '1114.52'
+      - '0.00e+00'
+      - 98.8%
+    - - '446'
+      - MW625871
+      - Neofusicoccum parvum beta-tubulin (tub2) gene, partial cds
+      - '621'
+      - 96.9%
+      - '1080.83'
+      - '0.00e+00'
+      - 95.5%
+    - - '447'
+      - MK563987
+      - Neofusicoccum parvum isolate LY-J beta-tubulin gene, partial cds
+      - '621'
+      - 96.9%
+      - '1080.83'
+      - '0.00e+00'
+      - 95.5%
+    - - '448'
+      - OQ939557
+      - Neofusicoccum parvum strain A-92-19 beta-tubulin gene, partial cds
+      - '611'
+      - 96.9%
+      - '1061.0'
+      - '0.00e+00'
+      - 94.0%
+    - - '449'
+      - OQ994781
+      - Neofusicoccum parvum strain MEND-F-0377 beta-tubulin (tub2) gene, partial cds
+      - '608'
+      - 96.9%
+      - '1055.06'
+      - '0.00e+00'
+      - 93.5%
+    - - '450'
+      - OP066357
+      - Neofusicoccum sp. voucher 202105041 beta-tubulin (TUB) gene, partial cds
+      - '581'
+      - 96.9%
+      - '1009.46'
+      - '0.00e+00'
+      - 89.4%
+    - - '451'
+      - OP066359
+      - Neofusicoccum sp. voucher 202105043-1 beta-tubulin (TUB) gene, partial cds
+      - '581'
+      - 96.9%
+      - '1009.46'
+      - '0.00e+00'
+      - 89.4%
+    - - '452'
+      - PX778008
+      - Neofusicoccum parvum isolate MN001 beta-tubulin (tub2) gene, partial cds
+      - '581'
+      - 96.9%
+      - '1009.46'
+      - '0.00e+00'
+      - 89.4%
+    - - '453'
+      - OP066358
+      - Neofusicoccum sp. voucher 202105043 beta-tubulin (TUB) gene, partial cds
+      - '581'
+      - 96.9%
+      - '1009.46'
+      - '0.00e+00'
+      - 89.4%
+    - - '454'
+      - KC507808
+      - Neofusicoccum parvum strain CCF216 beta-tubulin gene, partial cds
+      - '649'
+      - 96.8%
+      - '1120.47'
+      - '0.00e+00'
+      - 99.8%
+    - - '455'
+      - OQ401701
+      - Neofusicoccum parvum strain MEND-F-1154 beta-tubulin (tub2) gene, partial cds
+      - '601'
+      - 96.8%
+      - '1041.18'
+      - '0.00e+00'
+      - 92.5%
+    - - '456'
+      - OQ401702
+      - Neofusicoccum parvum strain MEND-F-1155 beta-tubulin (tub2) gene, partial cds
+      - '600'
+      - 96.8%
+      - '1039.2'
+      - '0.00e+00'
+      - 92.3%
+    - - '457'
+      - OP066361
+      - Neofusicoccum sp. voucher 202105052 beta-tubulin (TUB) gene, partial cds
+      - '595'
+      - 96.8%
+      - '1029.29'
+      - '0.00e+00'
+      - 91.5%
+    - - '458'
+      - OP066363
+      - Neofusicoccum sp. voucher 202105009 beta-tubulin (TUB) gene, partial cds
+      - '595'
+      - 96.8%
+      - '1029.29'
+      - '0.00e+00'
+      - 91.5%
+    - - '459'
+      - PX238375
+      - Neofusicoccum sichuanense strain HKAS:131632 beta-tubulin (tub2) gene, partial cds
+      - '570'
+      - 96.8%
+      - '987.659'
+      - '0.00e+00'
+      - 87.7%
+    - - '460'
+      - OP066362
+      - Neofusicoccum sp. voucher 202108015 beta-tubulin (TUB) gene, partial cds
+      - '498'
+      - 96.8%
+      - '860.794'
+      - '0.00e+00'
+      - 76.6%
+    - - '461'
+      - OL589061
+      - Neofusicoccum parvum isolate MXH8 beta-tubulin (TUB2) gene, partial cds
+      - '468'
+      - 96.8%
+      - '809.255'
+      - '0.00e+00'
+      - 72.0%
+    - - '462'
+      - OQ579010
+      - Neofusicoccum parvum isolate IRNHM-BT23 beta-tubulin (TUB2) gene, partial cds
+      - '640'
+      - 96.7%
+      - '1102.63'
+      - '0.00e+00'
+      - 98.5%
+    - - '463'
+      - GU251803
+      - Neofusicoccum parvum strain PD17 beta tubulin gene, partial cds
+      - '489'
+      - 96.7%
+      - '842.954'
+      - '0.00e+00'
+      - 75.2%
+    - - '464'
+      - MG879025
+      - Neofusicoccum parvum strain LW45-1 beta-tubulin gene, partial cds
+      - '650'
+      - 96.6%
+      - '1114.52'
+      - '0.00e+00'
+      - 100.0%
+    - - '465'
+      - OQ420443
+      - Neofusicoccum parvum strain KARE1463 beta-tubulin (BT) gene, partial cds
+      - '650'
+      - 96.6%
+      - '1114.52'
+      - '0.00e+00'
+      - 100.0%
+    - - '466'
+      - MG879024
+      - Neofusicoccum parvum strain LW43-2 beta-tubulin gene, partial cds
+      - '650'
+      - 96.6%
+      - '1114.52'
+      - '0.00e+00'
+      - 100.0%
+    - - '467'
+      - OP594291
+      - Neofusicoccum parvum isolate WN5-161 beta-tubulin (TUB) gene, partial cds
+      - '644'
+      - 96.6%
+      - '1102.63'
+      - '0.00e+00'
+      - 99.1%
+    - - '468'
+      - KC507806
+      - Neofusicoccum parvum strain CCF109 beta-tubulin gene, partial cds
+      - '643'
+      - 96.6%
+      - '1100.65'
+      - '0.00e+00'
+      - 98.9%
+    - - '469'
+      - MW266973
+      - Neofusicoccum parvum strain BM9 beta-tubulin gene, partial cds
+      - '642'
+      - 96.6%
+      - '1098.67'
+      - '0.00e+00'
+      - 98.8%
+    - - '470'
+      - MW266974
+      - Neofusicoccum parvum strain BM10 beta-tubulin gene, partial cds
+      - '642'
+      - 96.6%
+      - '1098.67'
+      - '0.00e+00'
+      - 98.8%
+    - - '471'
+      - OQ939555
+      - Neofusicoccum parvum strain A-61-14 beta-tubulin gene, partial cds
+      - '615'
+      - 96.6%
+      - '1053.07'
+      - '0.00e+00'
+      - 94.6%
+    - - '472'
+      - KJ841779
+      - Neofusicoccum parvum strain NpS92 beta-tubulin gene, partial cds
+      - '584'
+      - 96.6%
+      - '999.553'
+      - '0.00e+00'
+      - 89.8%
+    - - '473'
+      - ON568670
+      - Neofusicoccum parvum strain 22_20_O beta-tubulin (tub2) gene, partial cds
+      - '526'
+      - 96.6%
+      - '900.439'
+      - '0.00e+00'
+      - 80.9%
+    - - '474'
+      - ON098141
+      - Neofusicoccum parvum strain JAMH13 beta-tubulin gene, partial cds
+      - '632'
+      - 96.5%
+      - '1078.84'
+      - '0.00e+00'
+      - 97.2%
+    - - '475'
+      - OQ994780
+      - Neofusicoccum parvum strain MEND-F-0376 beta-tubulin (tub2) gene, partial cds
+      - '608'
+      - 96.5%
+      - '1039.2'
+      - '0.00e+00'
+      - 93.5%
+    - - '476'
+      - OQ994783
+      - Neofusicoccum parvum strain MEND-F-0373 beta-tubulin (tub2) gene, partial cds
+      - '608'
+      - 96.5%
+      - '1039.2'
+      - '0.00e+00'
+      - 93.5%
+    - - '477'
+      - OQ994782
+      - Neofusicoccum parvum strain MEND-F-0374 beta-tubulin (tub2) gene, partial cds
+      - '608'
+      - 96.5%
+      - '1039.2'
+      - '0.00e+00'
+      - 93.5%
+    - - '478'
+      - OQ994784
+      - Neofusicoccum parvum strain MEND-F-0384 beta-tubulin (tub2) gene, partial cds
+      - '608'
+      - 96.5%
+      - '1039.2'
+      - '0.00e+00'
+      - 93.5%
+    - - '479'
+      - OM039456
+      - Neofusicoccum parvum beta-tubulin (tub1) gene, partial cds
+      - '598'
+      - 96.5%
+      - '1019.38'
+      - '0.00e+00'
+      - 92.0%
+    - - '480'
+      - GU251809
+      - Neofusicoccum arbuti strain PD244 beta tubulin gene, partial cds
+      - '489'
+      - 96.5%
+      - '835.025'
+      - '0.00e+00'
+      - 75.2%
+    - - '481'
+      - MW266971
+      - Neofusicoccum parvum strain ZL4 beta-tubulin gene, partial cds
+      - '642'
+      - 96.4%
+      - '1090.74'
+      - '0.00e+00'
+      - 98.8%
+    - - '482'
+      - OL694623
+      - Neofusicoccum parvum beta-tubulin (tub) gene, partial cds
+      - '639'
+      - 96.4%
+      - '1084.79'
+      - '0.00e+00'
+      - 98.3%
+    - - '483'
+      - OM801237
+      - Neofusicoccum parvum strain JAMK beta-tubulin gene, partial cds
+      - '632'
+      - 96.4%
+      - '1068.93'
+      - '0.00e+00'
+      - 97.2%
+    - - '484'
+      - MG970283
+      - Neofusicoccum parvum isolate MEKA205 beta-tubulin (BT) gene, partial cds
+      - '499'
+      - 96.4%
+      - '846.918'
+      - '0.00e+00'
+      - 76.8%
+    - - '485'
+      - GU251783
+      - Neofusicoccum parvum strain PD250 beta tubulin gene, partial cds
+      - '489'
+      - 96.3%
+      - '827.096'
+      - '0.00e+00'
+      - 75.2%
+    - - '486'
+      - MT409397
+      - Neofusicoccum parvum strain YYcbCZ beta-tubulin gene, partial cds
+      - '489'
+      - 96.3%
+      - '827.096'
+      - '0.00e+00'
+      - 75.2%
+    - - '487'
+      - MN963816
+      - Neofusicoccum parvum isolate DBL-1 beta-tubulin gene, partial cds
+      - '553'
+      - 96.2%
+      - '930.173'
+      - '0.00e+00'
+      - 85.1%
+    - - '488'
+      - GU251787
+      - Neofusicoccum ribis strain PD288 beta tubulin gene, partial cds
+      - '489'
+      - 96.1%
+      - '819.167'
+      - '0.00e+00'
+      - 75.2%
+    - - '489'
+      - MT592680
+      - Neofusicoccum batangarum culture CPC:29625 beta-tubulin (tub2) gene, partial cds
+      - '650'
+      - 96.0%
+      - '1082.81'
+      - '0.00e+00'
+      - 100.0%
+    - - '490'
+      - MT592679
+      - Neofusicoccum batangarum culture CPC:29624 beta-tubulin (tub2) gene, partial cds
+      - '650'
+      - 96.0%
+      - '1082.81'
+      - '0.00e+00'
+      - 100.0%
+    - - '491'
+      - KC507807
+      - Neofusicoccum kwambonambiense strain CCF110 beta-tubulin gene, partial cds
+      - '645'
+      - 96.0%
+      - '1070.91'
+      - '0.00e+00'
+      - 99.2%
+    - - '492'
+      - KU984493
+      - Neofusicoccum parvum strain THS5-20 beta-tubulin gene, partial cds
+      - '629'
+      - 96.0%
+      - '1049.11'
+      - '0.00e+00'
+      - 96.8%
+    - - '493'
+      - MT592743
+      - Neofusicoccum umdonicola culture CPC:29626 beta-tubulin (tub2) gene, partial cds
+      - '640'
+      - 95.9%
+      - '1062.99'
+      - '0.00e+00'
+      - 98.5%
+    - - '494'
+      - GU251788
+      - Neofusicoccum ribis strain PD289 beta tubulin gene, partial cds
+      - '489'
+      - 95.9%
+      - '811.238'
+      - '0.00e+00'
+      - 75.2%
+    - - '495'
+      - GU251804
+      - Neofusicoccum parvum strain PD39 beta tubulin gene, partial cds
+      - '489'
+      - 95.9%
+      - '811.238'
+      - '0.00e+00'
+      - 75.2%
+    - - '496'
+      - MK246814
+      - Neofusicoccum kwambonambiense beta-tubulin gene, partial cds
+      - '647'
+      - 95.8%
+      - '1066.95'
+      - '0.00e+00'
+      - 99.5%
+    - - '497'
+      - GU251784
+      - Neofusicoccum parvum strain PD251 beta tubulin gene, partial cds
+      - '489'
+      - 95.7%
+      - '803.309'
+      - '0.00e+00'
+      - 75.2%
+    - - '498'
+      - GU251807
+      - Neofusicoccum ribis strain PD299 beta tubulin gene, partial cds
+      - '489'
+      - 95.7%
+      - '803.309'
+      - '0.00e+00'
+      - 75.2%
+    - - '499'
+      - GU251786
+      - Neofusicoccum ribis strain PD254 beta tubulin gene, partial cds
+      - '489'
+      - 95.5%
+      - '795.38'
+      - '0.00e+00'
+      - 75.2%
+    - - '500'
+      - MN850331
+      - Neofusicoccum parvum isolate ZD51 beta-tubulin (BT1) gene, partial cds
+      - '646'
+      - 95.2%
+      - '1035.23'
+      - '0.00e+00'
+      - 99.4%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: GU251879
+      alignment: 'HSP 1/1 Alignment length: 489 Identity: 100% E-value: 0 Bitscore: 969.819 Query 154 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC Query 234 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC Query 314 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG Query 394 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA
+        CTCTCTCACT AATCGCACAA ACACGTAAAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCACT AATCGCACAA ACACGTAAAG Query 474 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG Query 554 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG Query 634 GTAACAACT ||||||||| Sbjct 481 GTAACAACT'
+      rank: 1
+    - accession: MT592740
+      alignment: 'HSP 1/1 Alignment length: 650 Identity: 99.5% E-value: 0 Bitscore: 1265.18 Query 1 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 5 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA Query 81 CGGGGTCAAC ACCGCTGCGC ACTCGTGCTA ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 85 CGGGGTCAAC ACCGCTGCGC ACTCCTGCTA ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA Query 161 AGTCTCCTCA CATCCGCTGG AATCGCTGCA TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 165 AGTCTCCTCA CATCCGCTGG AATCGCTGCA TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG Query 241 TTGCCAAAAC ACCGCCGCTC CCGCGCTCCC GCTGACGCGA ATCGACACCG
+        CAGGCAGACC ATTTCTGGCG AGCACGGCCT |||||||||| || ||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 245 TTGCCAAAAC ACTGCCGCTC CCGCGCCCCC GCTGACGCGA ATCGACACCG CAGGCAGACC ATTTCTGGCG AGCACGGCCT Query 321 GGACGGCTCT GGCGTGTAAG TCTGCGCCGT TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 325 GGACGGCTCT GGCGTGTAAG TCTGCGCCGT TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC Query 401 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 405 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA Query 481 ATCTTCTGAA CGCGCAGCAG GCGTCGAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 485 ATCTTCTGAA
+        CGCGCAGCAG GCGTCGAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG Query 561 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 565 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA Query 641 CTGGGCCAAG |||||||||| Sbjct 645 CTGGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum stellenboschiana
+      rank: 87
+    - accession: KX505930
+      alignment: 'HSP 1/1 Alignment length: 441 Identity: 99.5% E-value: 0 Bitscore: 858.812 Query 210 GGTAACCAAA TCGGTGCTGC CTTCTGGTTT GTTGCCAAAA CACCGCCGCT CCCGCGCTCC CGCTGACGCG AATCGACACC |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||||| || |||||||||| |||||||||| Sbjct 001 GGTAACCAAA TCGGTGCTGC CTTCTGGTTT GTTGCCAAAA CACTGCCGCT CCCGCGCCCC CGCTGACGCG AATCGACACC Query 290 GCAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCTTGCGC GAATGGCAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 GCAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCTTGCGC GAATGGCAAT Query 370 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT Query 450 CACTAATCGC ACAAACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA
+        GGCGTCGAAC AACAAGTACG TTCCTCGTGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 CACTAATCGC ACAAACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA GGCGTCGAAC AACAAGTACG TTCCTCGTGC Query 530 CGTCCTCGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 CGTCCTCGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT Query 610 TTGTCTTCGG CCAGTCTGGT GCCGGTAACA ACTGGGCCAA G |||||||||| |||||||||| |||||||||| |||||||||| | Sbjct 401 TTGTCTTCGG CCAGTCTGGT GCCGGTAACA ACTGGGCCAA G'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum cryptoaustrale
+      rank: 92
+    - accession: JF271781
+      alignment: 'HSP 1/1 Alignment length: 403 Identity: 99.3% E-value: 0 Bitscore: 775.557 Query 236 GTTTGTTGCC AAAACACCGC CGCTCCCGCG CTCCCGCTGA CGCGAATCGA CACCGCAGGC AGACCATTTC TGGCGAGCAC |||||||||| ||||||| || |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 GTTTGTTGCC AAAACACTGC CGCTCCCGCG CCCCCGCTGA CGCGAATCGA CACCGCAGGC AGACCATTTC TGGCGAGCAC Query 316 GGCCTGGACG GCTCTGGCGT GTAAGTCTGC GCCGTTTCTT GCGCGAATGG CAATGGCTGA CCCGCAGCAG CTACAATGGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 GGCCTGGACG GCTCTGGCGT GTAAGTCTGC GCCGTTTCTT GCGCGAATGG CAATGGCTGA CCCGCAGCAG CTACAATGGC Query 396 ACCTCCGACC TCCAGCTCGA GCGCATGAAC GTCTACTTCA ACGAGGTACT CTCTCACTAA TCGCACAAAC ACGTAAAGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 161 ACCTCCGACC TCCAGCTCGA GCGCATGAAC GTCTACTTCA ACGAGGTACT CTCTCACTAA TCGCACGAAC ACGTAAAGTA Query 476 TGGCAATCTT CTGAACGCGC AGCAGGCGTC GAACAACAAG TACGTTCCTC
+        GTGCCGTCCT CGTCGACCTC GAGCCCGGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TGGCAATCTT CTGAACGCGC AGCAGGCGTC GAACAACAAG TACGTTCCTC GTGCCGTCCT CGTCGACCTC GAGCCCGGCA Query 556 CCATGGATGC CGTCCGCGCC GGCCCCTTCG GCCAGCTCTT CCGCCCCGAC AACTTTGTCT TCGGCCAGTC TGGTGCCGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 CCATGGATGC CGTCCGCGCC GGCCCCTTCG GCCAGCTCTT CCGCCCCGAC AACTTTGTCT TCGGCCAGTC TGGTGCCGGT Query 636 AAC ||| Sbjct 401 AAC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum luteum
+      rank: 220
+    - accession: MT592699
+      alignment: 'HSP 1/1 Alignment length: 493 Identity: 99% E-value: 0 Bitscore: 938.102 Query 158 GTAAGTCTCC TCACATCCGC TGGAATCGCT GCATCGCGCT GACTTTGCCC AGGGTAACCA AATCGGTGCT GCCTTCTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 GTAAGTCTCC TCACATCCGC TGGAATCGCT GCATCGCGCT GACTTTGCCC AGGGTAACCA AATCGGTGCT GCCTTCTGGT Query 238 TTGTTGCCAA AACACCGCCG CTCCCGCGCT CCCGCTGACG CGAATCGACA CCGCAGGCAG ACCATTTCTG GCGAGCACGG |||||||||| ||||| |||| | ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 TTGTTGCCAA AACACTGCCG CCCCCGCGCC CCCGCTGACG CGAATCGACA CCGCAGGCAG ACCATTTCTG GCGAGCACGG Query 318 CCTGGACGGC TCTGGCGTGT AAGTCTGCGC CGTTTCTTGC GCGAATGGCA ATGGCTGACC CGCAGCAGCT ACAATGGCAC |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 CCTGGACGGC TCTGGCGTGT AAGTCTGCGT CGTTTCTTGC GCGAATGGCA ATGGCTGACC CGCAGCAGCT ACAATGGCAC Query 398 CTCCGACCTC CAGCTCGAGC GCATGAACGT CTACTTCAAC GAGGTACTCT
+        CTCACTAATC GCACAAACAC GTAAAGTATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| Sbjct 241 CTCCGACCTC CAGCTCGAGC GCATGAACGT CTACTTCAAC GAGGTACTCT CTCACTAATC GCACGAACAC GTAAAGTATG Query 478 GCAATCTTCT GAACGCGCAG CAGGCGTCGA ACAACAAGTA CGTTCCTCGT GCCGTCCTCG TCGACCTCGA GCCCGGCACC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GCAATCTTCT GAACGCGCAG CAGGCGTCGA ACAACAAGTA CGTTCCTCGT GCCGTCCTCG TCGACCTCGA GCCCGGCACC Query 558 ATGGATGCCG TCCGCGCCGG CCCCTTCGGC CAGCTCTTCC GCCCCGACAA CTTTGTCTTC GGCCAGTCTG GTGCCGGTAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 ATGGATGCCG TCCGCGCCGG CCCCTTCGGC CAGCTCTTCC GCCCCGACAA CTTTGTCTTC GGCCAGTCTG GTGCCGGTAA Query 638 CAACTGGGCC AAG |||||||||| ||| Sbjct 481 CAACTGGGCC AAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum mangroviorum
+      rank: 344
+    - accession: MT592685
+      alignment: 'HSP 1/1 Alignment length: 427 Identity: 98.6% E-value: 0 Bitscore: 799.344 Query 224 TGCTGCCTTC TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT |||||| ||| |||||||||| ||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 001 TGCTGCTTTC TGGTTTGTTG CCAAAACACT GCCGCTCCCG CGCCCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT Query 304 TCTGGCGAGC ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 TCTGGCGAGC ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC Query 384 AGCTACAATG GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCACT AATCGCACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 AGCTACAATG GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCACT AATCGCACAA Query 464 ACACGTAAAG TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA
+        AGTACGTTCC TCGTGCCGTC CTCGTCGACC |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| || ||||||| Sbjct 241 ACACGTAAAG TATGGCAATC TTCTGAACGC GCAGCAGGCG TCCAACAACA AGTACGTTCC TCGTGCCGTC CTTGTCGACC Query 544 TCGAGCCCGG CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TCGAGCCCGG CACCATGGAT GCCGTACGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG Query 624 TCTGGTGCCG GTAACAACTG GGCCAAG |||||||||| |||||||||| ||||||| Sbjct 401 TCTGGTGCCG GTAACAACTG GGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum lumnitzerae
+      rank: 359
+    - accession: KX505922
+      alignment: 'HSP 1/1 Alignment length: 441 Identity: 98% E-value: 0 Bitscore: 803.309 Query 210 GGTAACCAAA TCGGTGCTGC CTTCTGGTTT GTTGCCAAAA CACCGCCGCT CCCGCGCTCC CGCTGACGCG AATCGACACC |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||||| || |||||||||| |||||||||| Sbjct 001 GGTAACCAAA TCGGTGCTGC CTTCTGGTTT GTTGCCAAAA CACTGCCGCT CCCGCGCCCC CGCTGACGCG AATCGACACC Query 290 GCAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCTTGCGC GAATGGCAAT ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 ACAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCTTGCGC GAATGGCAAT Query 370 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT Query 450 CACTAATCGC ACAAACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA
+        GGCGTCGAAC AACAAGTACG TTCCTCGTGC ||||||| || || |||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 241 CACTAATTGC ACGCACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA GGCGTCCAAC AACAAGTACG TTCCTCGTGC Query 530 CGTCCTCGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 CGTCCTTGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT Query 610 TTGTCTTCGG CCAGTCTGGT GCCGGTAACA ACTGGGCCAA G |||||||||| |||||||||| || ||||||| |||||||||| | Sbjct 401 TTGTCTTCGG CCAGTCTGGT GCTGGTAACA ACTGGGCCAA G'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum vitifusiforme
+      rank: 370
+    - accession: KX465010
+      alignment: 'HSP 1/1 Alignment length: 428 Identity: 97.89999999999999% E-value: 0 Bitscore: 777.539 Query 223 GTGCTGCCTT CTGGTTTGTT GCCAAAACAC CGCCGCTCCC GCGCTCCCGC TGACGCGAAT CGACACCGCA GGCAGACCAT |||||||||| |||||||||| |||||||||| ||||||||| |||| ||||| |||||||||| ||||||| || |||||||||| Sbjct 001 GTGCTGCCTT CTGGTTTGTT GCCAAAACAC TGCCGCTCCC GCGCCCCCGC TGACGCGAAT CGACACCACA GGCAGACCAT Query 303 TTCTGGCGAG CACGGCCTGG ACGGCTCTGG CGTGTAAGTC TGCGCCGTTT CTTGCGCGAA TGGCAATGGC TGACCCGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 TTCTGGCGAG CACGGCCTGG ACGGCTCTGG CGTGTAAGTC TGCGCCGTTT CTTGCGCGAA TGGCAATGGC TGACCCGCAG Query 383 CAGCTACAAT GGCACCTCCG ACCTCCAGCT CGAGCGCATG AACGTCTACT TCAACGAGGT ACTCTCTCAC TAATCGCACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| |||| Sbjct 161 CAGCTACAAT GGCACCTCCG ACCTCCAGCT CGAGCGCATG AACGTCTACT TCAACGAGGT ACTCTCTCAC TAATTGCACG Query 463 AACACGTAAA GTATGGCAAT CTTCTGAACG CGCAGCAGGC
+        GTCGAACAAC AAGTACGTTC CTCGTGCCGT CCTCGTCGAC ||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| ||| |||||| Sbjct 241 CACACGTAAA GTATGGCAAT CTTCTGAACG CGCAGCAGGC GTCCAACAAC AAGTACGTTC CTCGTGCCGT CCTTGTCGAC Query 543 CTCGAGCCCG GCACCATGGA TGCCGTCCGC GCCGGCCCCT TCGGCCAGCT CTTCCGCCCC GACAACTTTG TCTTCGGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 CTCGAGCCCG GCACCATGGA TGCCGTCCGC GCCGGCCCCT TCGGCCAGCT CTTCCGCCCC GACAACTTTG TCTTCGGCCA Query 623 GTCTGGTGCC GGTAACAACT GGGCCAAG ||||||||| |||||||||| |||||||| Sbjct 401 GTCTGGTGCT GGTAACAACT GGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum sp. CBS 118100
+      rank: 373
+    - accession: MT592745
+      alignment: 'HSP 1/1 Alignment length: 650 Identity: 97.8% E-value: 0 Bitscore: 1177.96 Query 1 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 5 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA Query 81 CGGGGTCAAC ACCGCTGCGC ACTCGTGCTA ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA |||||||||| |||||||||| |||| ||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 85 CGGGGTCAAC ACCGCTGCGC ACTCCTGCTA ACATCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA Query 161 AGTCTCCTCA CATCCGCTGG AATCGCTGCA TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG |||||||||| ||||||| | ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 165 AGTCTCCTCA CATCCGCCGA AATCGCTGCG TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG Query 241 TTGCCAAAAC ACCGCCGCTC CCGCGCTCCC GCTGACGCGA ATCGACACCG
+        CAGGCAGACC ATTTCTGGCG AGCACGGCCT |||||||||| || |||||| |||||| ||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 245 TTGCCAAAAC ACTCCCGCTC CCGCGCCCCC GCTGACGCGA ATCGACACCA CAGGCAGACC ATTTCTGGCG AGCACGGCCT Query 321 GGACGGCTCT GGCGTGTAAG TCTGCGCCGT TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC |||||||||| |||||||||| |||||||| | |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 325 GGACGGCTCT GGCGTGTAAG TCTGCGCCAT TTCTTGCGCG AACGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC Query 401 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||| ||| |||||||||| |||||||||| Sbjct 405 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ATTAATTGCA CAAACACGTA AAGTATGGCA Query 481 ATCTTCTGAA CGCGCAGCAG GCGTCGAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 485 ATCTTCTGAA CGCGCAGCAG
+        GCGTCCAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG Query 561 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 565 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA Query 641 CTGGGCCAAG |||||||||| Sbjct 645 CTGGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum ursorum
+      rank: 374
+    - accession: GU251836
+      alignment: 'HSP 1/1 Alignment length: 489 Identity: 97.5% E-value: 0 Bitscore: 874.67 Query 154 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC |||||||||| |||||||||| |||| | ||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ATGCGTAAGT CTCCTCACAT CCGCCGAAAT CGCTGCGTCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC Query 234 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC |||||||||| ||||||||| ||||||||| ||| |||||| |||||||||| |||||| ||| |||||||||| || ||||||| Sbjct 081 TGGTTTGTTG CCAAAACACT CCCGCTCCCG CGCCCCCGCT GACGCGAATC GACACCACAG GCAGACCATT TCCGGCGAGC Query 314 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCATTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG Query 394 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA
+        CTCTCTCACT AATCGCACAA ACACGTAAAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | ||| |||||| |||||||||| Sbjct 241 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCATT AATTGCACAA ACACGTAAAG Query 474 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCCAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG Query 554 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG Query 634 GTAACAACT ||||||||| Sbjct 481 GTAACAACT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum mediterraneum
+      rank: 387
+    - accession: MT592724
+      alignment: 'HSP 1/1 Alignment length: 442 Identity: 97.5% E-value: 0 Bitscore: 789.433 Query 209 GGGTAACCAA ATCGGTGCTG CCTTCTGGTT TGTTGCCAAA ACACCGCCGC TCCCGCGCTC CCGCTGACGC GAATCGACAC |||||||||| |||||||||| |||||||||| |||||||||| |||| |||| |||||||| | |||||||||| |||||| ||| Sbjct 001 GGGTAACCAA ATCGGTGCTG CCTTCTGGTT TGTTGCCAAA ACACTCCCGC TCCCGCGCCC CCGCTGACGC GAATCGGCAC Query 289 CGCAGGCAGA CCATTTCTGG CGAGCACGGC CTGGACGGCT CTGGCGTGTA AGTCTGCGCC GTTTCTTGCG CGAATGGCAA |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 081 CGCAGGCAGA CCATTTCTGG CGAGCACGGC CTGGATGGCT CTGGCGTGTA AGTCTGCGCC ATTTCTTGCG CGAATGGCAA Query 369 TGGCTGACCC GCAGCAGCTA CAATGGCACC TCCGACCTCC AGCTCGAGCG CATGAACGTC TACTTCAACG AGGTACTCTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||||| || Sbjct 161 TGGCTGACCC GCAGCAGCTA CAATGGCACC TCCGACCTCC AGCTCGAGCG CATGAATGTC TACTTCAACG AGGTACTGTC Query 449 TCACTAATCG CACAAACACG TAAAGTATGG CAATCTTCTG AACGCGCAGC
+        AGGCGTCGAA CAACAAGTAC GTTCCTCGTG |||||| ||| ||||| |||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| Sbjct 241 TCACTAGTCG CACAAGCACG TAAAGTATGG CAATCTTCTG AACGCGCAGC AGGCGTCCAA CAACAAGTAC GTTCCTCGTG Query 529 CCGTCCTCGT CGACCTCGAG CCCGGCACCA TGGATGCCGT CCGCGCCGGC CCCTTCGGCC AGCTCTTCCG CCCCGACAAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 CCGTCCTCGT CGACCTCGAG CCCGGCACCA TGGATGCCGT CCGCGCCGGC CCCTTCGGCC AGCTCTTCCG CCCCGACAAC Query 609 TTTGTCTTCG GCCAGTCTGG TGCCGGTAAC AACTGGGCCA AG |||||||||| |||||||||| |||||||||| |||||||||| || Sbjct 401 TTTGTCTTCG GCCAGTCTGG TGCCGGTAAC AACTGGGCCA AG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum protearum
+      rank: 390
+    - accession: MW890133
+      alignment: 'HSP 1/1 Alignment length: 587 Identity: 97.3% E-value: 0 Bitscore: 1037.22 Query 23 CGCTTGTTTT TCTACGCGTC CCCTGACAGC CCCGCGTCTT GCCCCCCGGC TACGACAACG GGGTCAACAC CGCTGCGCAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 01 CGCTTGTTTT TCTACGCGTC CCCTGACAGC CCCGCGTCTT GCCCCCCGGC TACGACAACA GGGTCAACAC CGCTGCGCAC Query 103 TCGTGCTAAC GTCGTCTTTT CGCATCCATA GGTTCACCTC CAGACCGGCC AATGCGTAAG TCTCCTCACA TCCGCTGGAA || ||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| | || Sbjct 081 TCCTGCTAAC ATCGTCTTTT CGCATCCATA GGTTCACCTC CAGACCGGCC AATGCGTAAG TCTCCTCACA TCCGCCGAAA Query 183 TCGCTGCATC GCGCTGACTT TGCCCAGGGT AACCAAATCG GTGCTGCCTT CTGGTTTGTT GCCAAAACAC CGCCGCTCCC ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| | Sbjct 161 TCGCTGCGTC GCGCTGACTT TGCCCAGGGT AACCAAATCG GTGCTGCCTT CTGGTTTGTT GCCAAAACAC TCCCGCTCGC Query 263 GCGCTCCCGC TGACGCGAAT CGACACCGCA GGCAGACCAT TTCTGGCGAG
+        CACGGCCTGG ACGGCTCTGG CGTGTAAGTC ||| ||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 GCGGCCCCGC TGACGCGAAT CGACACCACA GGCAGACCAT TTCTGGCGAG CACGGCCTGG ACGGCTCTGG CGTGTAAGTC Query 343 TGCGCCGTTT CTTGCGCGAA TGGCAATGGC TGACCCGCAG CAGCTACAAT GGCACCTCCG ACCTCCAGCT CGAGCGCATG |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TGCGCCGTTT CCTGCGCGAA TGGCAATGGC TGACCCGCAG CAGCTACAAT GGCACCTCCG ACCTCCAGCT CGAGCGCATG Query 423 AACGTCTACT TCAACGAGGT ACTCTCTCAC TAATCGCACA AACACGTAAA GTATGGCAAT CTTCTGAACG CGCAGCAGGC |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 401 AACGTCTACT TCAACGAGGT ACTCTCTCAC TAATTGCACA AACACGTAAA GTATGGCAAT CCTCTGAACG CGCAGCAGGC Query 503 GTCGAACAAC AAGTACGTTC CTCGTGCCGT CCTCGTCGAC CTCGAGCCCG GCACCATGGA TGCCGTCCGC GCCGGCCCCT ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 GTCCAACAAC AAGTACGTTC
+        CTCGTGCCGT CCTCGTCGAC CTCGAGCCCG GCACCATGGA TGCCGTCCGC GCCGGCCCCT Query 583 TCGGCCAGCT CTTCCGCCCC GACAACT |||||||||| |||||||||| ||||||| Sbjct 561 TCGGCCAGCT CTTCCGCCCC GACAACT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum mystacidii
+      rank: 401
+    - accession: FJ238525
+      alignment: 'HSP 1/1 Alignment length: 441 Identity: 97.3% E-value: 0 Bitscore: 779.521 Query 210 GGTAACCAAA TCGGTGCTGC CTTCTGGTTT GTTGCCAAAA CACCGCCGCT CCCGCGCTCC CGCTGACGCG AATCGACACC |||||||||| |||||||||| ||||||||| |||||||||| ||| ||||| ||||||| || |||||||||| |||||||||| Sbjct 459 GGTAACCAAA TCGGTGCTGC TTTCTGGTTT GTTGCCAAAA CACTCCCGCT CCCGCGCCCC CGCTGACGCG AATCGACACC Query 290 GCAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCTTGCGC GAATGGCAAT ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| |||| |||||||||| Sbjct 539 ACAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCCCGCGC GAATGGCAAT Query 370 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 619 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTGCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT Query 450 CACTAATCGC ACAAACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA
+        GGCGTCGAAC AACAAGTACG TTCCTCGTGC ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 699 CACTAATTGC ACAAACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA GGCGTCCAAC AACAAGTACG TTCCTCGTGC Query 530 CGTCCTCGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 779 CGTCCTCGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT Query 610 TTGTCTTCGG CCAGTCTGGT GCCGGTAACA ACTGGGCCAA G | |||||||| ||||||||| |||||||||| |||||||||| | Sbjct 859 TCGTCTTCGG CCAGTCTGGC GCCGGTAACA ACTGGGCCAA G'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum parvum
+      rank: 403
+    - accession: KY435929
+      alignment: 'HSP 1/1 Alignment length: 620 Identity: 97.1% E-value: 0 Bitscore: 1084.79 Query 31 TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA CGGGGTCAAC ACCGCTGCGC ACTCGTGCTA |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 18 TTTCTACGCG T-CCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA CGGGGTCAAC ACCGCTGCGC ACTCCTGCTA Query 111 ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA AGTCTCCTCA CATCCGCTGG AATCGCTGCA || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 098 ACATCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA AGTCTCCTCA CATCCGCTGG AATCGCTGCA Query 191 TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG TTGCCAAAAC ACCGCCGCTC CCGCGCTCCC |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| || |||||| |||||| ||| Sbjct 178 TCGCGCTGAC TTTGCCTAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG TTGCCAAAAC ACTCCCGCTC CCGCGCCCCC Query 271 GCTGACGCGA ATCGACACCG CAGGCAGACC ATTTCTGGCG AGCACGGCCT
+        GGACGGCTCT GGCGTGTAAG TCTGCGCCGT |||||||||| ||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| Sbjct 258 GCTGACGCGA ATCGACACCA CAGGCAGACT ATTTCTGGCG AGCACGGCCT GGACGGCTCT GGCGTGTAAG TTTGCGCCGT Query 351 TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC CGACCTCCAG CTCGAGCGCA TGAACGTCTA || ||||| |||||||||| ||||||| || | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 338 TTTCCGCGCG AATGGCAATG GCTGACCTGC AACAGCTACA ATGGCACCTC CGACCTCCAG CTCGAGCGCA TGAACGTCTA Query 431 CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA ATCTTCTGAA CGCGCAGCAG GCGTCGAACA |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 418 CTTCAACGAG GTACTCTCTC ACTAATCACA CAAACACGTA AAGTATGGCA ATCTTCTGAA CGCGCAGCAG GCGTCCAACA Query 511 ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG GATGCCGTCC GCGCCGGCCC CTTCGGCCAG |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 498 ACAAGTACGT TCCTCGTGCC
+        GTCCTTGTCG ACCTCGAGCC CGGCACCATG GATGCCGTCC GCGCCGGCCC CTTCGGCCAG Query 591 CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA CTGGGCCAAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 578 CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA CTGGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum mangiferae
+      rank: 430
+    - accession: PV221998
+      alignment: 'HSP 1/1 Alignment length: 649 Identity: 96.89999999999999% E-value: 0 Bitscore: 1128.4 Query 2 TTGTAAGTAC CTGCGCCTGC CCGCTTGTTT TTCTACGCGT CCCCTGACAG CCCCGCGTCT TGCCCCCCGG CTACGACAAC |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 1 TTGTAAGTTC CTGCGCCTGC CCGCTTGTTT TTCTACGCGT CCCCTGACAG CCCCGCGTCT GGCCCCCCGG CTACGACAAC Query 82 GGGGTCAACA CCGCTGCGCA CTCGTGCTAA CGTCGTCTTT TCGCATCCAT AGGTTCACCT CCAGACCGGC CAATGCGTAA |||||||||| |||||||||| ||| |||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 GGGGTCAACA CCGCTGCGCA CTCCTGCTAA CATCGTCTTT TCGCATCCAT AGGTTCACCT CCAGACCGGC CAATGCGTAA Query 162 GTCTCCTCAC ATCCGCTGGA ATCGCTGCAT CGCGCTGACT TTGCCCAGGG TAACCAAATC GGTGCTGCCT TCTGGTTTGT |||||||| | |||||||| | |||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 161 GTCTCCTCGC ATCCGCTGCA CTCGCTGCAC CGCGCTGACT TTGCCCAGGG TAACCAAATC GGTGCCGCCT TCTGGTTTGT Query 242 TGCCAAAACA CCGCCGCTCC CGCGCTCCCG CTGACGCGAA
+        TCGACACCGC AGGCAGACCA TTTCTGGCGA GCACGGCCTG |||||||||| | ||||||| ||||| |||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 241 TGCCAAAACA CTCCCGCTCC CGCGCCCCCG CTGACGCGAA TCGACACCAC AGGCAGACCA TTTCTGGCGA GCACGGCCTG Query 322 GACGGCTCTG GCGTGTAAGT CTGCGCCGTT TCTTGCGCGA ATGGCAATGG CTGACCCGCA GCAGCTACAA TGGCACCTCC |||||||||| |||||||||| |||||||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GACGGCTCTG GCGTGTAAGT CTGCGCCGTT TCCCGCGCGA ATGGCAATGG CTGACCCGCA GCAGCTACAA TGGCACCTCC Query 402 GACCTCCAGC TCGAGCGCAT GAACGTCTAC TTCAACGAGG TACTCTCTCA CTAATCGCAC AAACACGTAA AGTATGGCAA ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 401 GACCTGCAGC TCGAGCGCAT GAACGTCTAC TTCAACGAGG TACTCTCTCA CTAATTGCAC AAACACGTAA AGTATGGCAA Query 482 TCTTCTGAAC GCGCAGCAGG CGTCGAACAA CAAGTACGTT CCTCGTGCCG TCCTCGTCGA CCTCGAGCCC GGCACCATGG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TCTTCTGAAC
+        GCGCAGCAGG CGTCCAACAA CAAGTACGTT CCTCGTGCCG TCCTCGTCGA CCTCGAGCCC GGCACCATGG Query 562 ATGCCGTCCG CGCCGGCCCC TTCGGCCAGC TCTTCCGCCC CGACAACTTT GTCTTCGGCC AGTCTGGTGC CGGTAACAAC |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| Sbjct 561 ATGCCGTCCG CGCCGGCCCC TTCGGCCAGC TCTTCCGCCC CGACAACTTC GTCTTCGGCC AGTCTGGCGC CGGTAACAAC Query 642 TGGGCCAAG ||||||||| Sbjct 641 TGGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum sp. RB-2023b
+      rank: 443
+    - accession: OP066357
+      alignment: 'HSP 1/1 Alignment length: 581 Identity: 96.89999999999999% E-value: 0 Bitscore: 1009.46 Query 70 GGCTACGACA ACGGGGTCAA CACCGCTGCG CACTCGTGCT AACGTCGTCT TTTCGCATCC ATAGGTTCAC CTCCAGACCG |||||||||| |||||||||| |||||||||| ||||| |||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 01 GGCTACGACA ACGGGGTCAA CACCGCTGCG CACTCCTGCT AACATCGTCT TTTCGCATCC ATAGGTTCAC CTCCAGACCG Query 150 GCCAATGCGT AAGTCTCCTC ACATCCGCTG GAATCGCTGC ATCGCGCTGA CTTTGCCCAG GGTAACCAAA TCGGTGCTGC |||||||||| |||||||||| ||||||||| | ||||||| | |||||||| |||||||||| |||||||||| ||||||| || Sbjct 081 GCCAATGCGT AAGTCTCCTC GCATCCGCTG CACTCGCTGC ACCGCGCTGA CTTTGCCCAG GGTAACCAAA TCGGTGCCGC Query 230 CTTCTGGTTT GTTGCCAAAA CACCGCCGCT CCCGCGCTCC CGCTGACGCG AATCGACACC GCAGGCAGAC CATTTCTGGC |||||||||| |||||||||| ||| ||||| ||||||| || |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 161 CTTCTGGTTT GTTGCCAAAA CACTCCCGCT CCCGCGCCCC CGCTGACGCG AATCGACACC ACAGGCAGAC CATTTCTGGC Query 310 GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG
+        TTTCTTGCGC GAATGGCAAT GGCTGACCCG CAGCAGCTAC |||||||||| |||||||||| |||||||||| |||||||||| |||| |||| |||||||||| |||||||||| |||||||||| Sbjct 241 GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCCCGCGC GAATGGCAAT GGCTGACCCG CAGCAGCTAC Query 390 AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT CACTAATCGC ACAAACACGT |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 321 AATGGCACCT CCGACCTGCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT CACTAATTGC ACAAACACGT Query 470 AAAGTATGGC AATCTTCTGA ACGCGCAGCA GGCGTCGAAC AACAAGTACG TTCCTCGTGC CGTCCTCGTC GACCTCGAGC |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 AAAGTATGGC AATCTTCTGA ACGCGCAGCA GGCGTCCAAC AACAAGTACG TTCCTCGTGC CGTCCTCGTC GACCTCGAGC Query 550 CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT TTGTCTTCGG CCAGTCTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| ||||||||| Sbjct 481 CCGGCACCAT
+        GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT TCGTCTTCGG CCAGTCTGGC Query 630 GCCGGTAACA ACTGGGCCAA G |||||||||| |||||||||| | Sbjct 561 GCCGGTAACA ACTGGGCCAA G'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum sp.
+      rank: 450
+    - accession: GU251809
+      alignment: 'HSP 1/1 Alignment length: 489 Identity: 96.5% E-value: 0 Bitscore: 835.025 Query 154 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC |||||||||| |||||||||| || ||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ATGCGTAAGT CTCCTCACAT CCACTGGACT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC Query 234 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC |||||||||| ||||||||| ||||||||| ||| |||||| |||||||||| |||||| ||| |||||||||| || ||||||| Sbjct 081 TGGTTTGTTG CCAAAACACT CCCGCTCCCG CGCCCCCGCT GACGCGAATC GACACCACAG GCAGACCATT TCCGGCGAGC Query 314 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG |||||||||| |||||||||| |||||||||| |||||||||| |||| ||| |||||||||| |||||||| | |||||||||| Sbjct 161 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC CCGCGCAAAT GGCAATGGCT GACCCGCAAC AGCTACAATG Query 394 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA
+        CTCTCTCACT AATCGCACAA ACACGTAAAG |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| || ||||||| ||| |||||| |||||| ||| Sbjct 241 GCACCTCCGA CCTGCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTATCTCACT AATGGCACAA ACACGTGAAG Query 474 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCCAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG Query 554 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 401 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGCGCCG Query 634 GTAACAACT ||||||||| Sbjct 481 GTAACAACT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum arbuti
+      rank: 480
+    - accession: MT592679
+      alignment: 'HSP 1/1 Alignment length: 650 Identity: 96% E-value: 0 Bitscore: 1082.81 Query 1 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 5 ATTGTAAGTT CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TGGCCCCCCG GCTACGACAA Query 81 CGGGGTCAAC ACCGCTGCGC ACTCGTGCTA ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA |||||||||| |||||||||| |||| ||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 85 CGGGGTCAAC ACCGCTGCGC ACTCCTGCTA ACATCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA Query 161 AGTCTCCTCA CATCCGCTGG AATCGCTGCA TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG |||||||||| |||| |||| | ||||| || ||||||||| | |||||||| |||||||||| |||||| ||| |||||||||| Sbjct 165 AGTCTCCTCA CATCTGCTGT ACTCGCTTCA CCGCGCTGAC TCTGCCCAGG GTAACCAAAT CGGTGCCGCC TTCTGGTTTG Query 241 TTGCCAAAAC ACCGCCGCTC CCGCGCTCCC GCTGACGCGA ATCGACACCG CAGGCAGACC
+        ATTTCTGGCG AGCACGGCCT |||||||||| || |||||| |||||| ||| |||||||||| ||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 245 TTGCCAAAAC ACTCCCGCTC CCGCGCCCCC GCTGACGCGA ATCGACACCA CAGGCAGACC ATTTCCGGCG AGCACGGCCT Query 321 GGACGGCTCT GGCGTGTAAG TCTGCGCCGT TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC |||||||||| ||||||| || |||||||||| ||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 325 GGACGGCTCT GGCGTGTGAG TCTGCGCCGT TTCCCGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC Query 401 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 405 CGACCTGCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATTGCA CAAACACGTA AAGTATGGCA Query 481 ATCTTCTGAA CGCGCAGCAG GCGTCGAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 485 ATCTTCTGAA CGCGCAGCAG GCGTCCAACA
+        ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG Query 561 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||| |||||||| | |||||||||| Sbjct 565 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CTGACAACTT CGTCTTCGGT CAGTCTGGCG CCGGTAACAA Query 641 CTGGGCCAAG |||||||||| Sbjct 645 CTGGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum batangarum
+      rank: 490
+    - accession: GU251786
+      alignment: 'HSP 1/1 Alignment length: 489 Identity: 95.5% E-value: 0 Bitscore: 795.38 Query 154 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC |||||||||| |||||||||| | |||| | | ||||||| || |||||||| | |||||||||| |||||||||| ||| |||||| Sbjct 001 ATGCGTAAGT CTCCTCACAT CTGCTGTACT CGCTGCACCG CGCTGACTCT GCCCAGGGTA ACCAAATCGG TGCCGCCTTC Query 234 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC |||||||||| ||||||||| ||||||||| ||| |||||| |||||||||| |||||| ||| |||||||||| || ||||||| Sbjct 081 TGGTTTGTTG CCAAAACACT CCCGCTCCCG CGCCCCCGCT GACGCGAATC GACACCACAG GCAGACCATT TCCGGCGAGC Query 314 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||| |||||||||| |||||| ||| |||||||||| Sbjct 161 ACGGCCTGGA CGGCTCTGGC GTGTGAGTCT GCGCCGTTTC CCGCGCGAAT GGCAATGGCT GACCCGTAGC AGCTACAATG Query 394 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA
+        CTCTCTCACT AATCGCACAA ACACGTAAAG |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| Sbjct 241 GCACCTCCGA CCTGCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCACT AATTGCACAA ACACGTAAAG Query 474 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCCAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG Query 554 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | ||||||| || |||||| ||| ||||| |||| Sbjct 401 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCTG ACAACTTCGT CTTCGGTCAG TCTGGCGCCG Query 634 GTAACAACT ||||||||| Sbjct 481 GTAACAACT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum ribis
+      rank: 499
+    - accession: MN850331
+      alignment: 'HSP 1/1 Alignment length: 647 Identity: 95.19999999999999% E-value: 0 Bitscore: 1035.23 Query 3 TGTAAGTACC TGCGCCTGCC CGCTTGTTTT TCTACGCGTC CCCTGACAGC CCCGCGTCTT G-CCCCCCGG CTACGACAAC ||||||| | |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| | |||||||| |||||||||| Sbjct 1 TGTAAGTTCT TGCGCCTGCC CGCTTGTTTT TCTACGCGTC CCCTGACAGC CCCGCGTCTG GCCCCCCCGG CTACGACAAC Query 83 GGGGTCAACA CCGCTGCGCA CTCGTGCTAA CGTCGTCTTT TCGCATCCAT AGGTTCACCT CCAGACCGGC CAATGCGTAA |||||||||| |||||||||| ||| |||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 GGGGTCAACA CCGCTGCGCA CTCCTGCTAA CATCGTCTTT TCGCATCCAT AGGTTCACCT CCAGACCGGC CAATGCGTAA Query 163 GTCTCCTCAC ATCCGCTGGA ATCGCTGCAT CGCGCTGACT TTGCCCAGGG TAACCAAATC GGTGCTGCCT TCTGGTTTGT |||||||| | |||||||| | |||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 161 GTCTCCTCGC ATCCGCTGCA CTCGCTGCAC CGCGCTGACT TTGCCCAGGG TAACCAAATC GGTGCCGCCT TCTGGTTTGT Query 243 TGCCAAAACA CCGCCGCTCC CGCGCTCCCG CTGACGCGAA
+        TCGACACCGC AGGCAGACCA TTTCTGGCGA GCACGGCCTG |||||||||| | ||||||| ||||| |||| |||||||||| |||||||| | |||||||||| |||| ||||| |||||||||| Sbjct 241 TGCCAAAACA CTCCCGCTCC CGCGCCCCCG CTGACGCGAA TCGACACCAC AGGCAGACCA TTTCCGGCGA GCACGGCCTG Query 323 GACGGCTCTG GCGTGTAAGT CTGCGCCGTT TCTTGCGCGA ATGGCAATGG CTGACCCGCA GCAGCTACAA TGGCACCTCC |||||||||| |||||| ||| ||||||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GACGGCTCTG GCGTGTGAGT TTGCGCCGTT TCCCGCGCGA ATGGCAATGG CTGACCCGCA GCAGCTACAA TGGCACCTCC Query 403 GACCTCCAGC TCGAGCGCAT GAACGTCTAC TTCAACGAGG TACTCTCTCA CTAATCGCAC AAACACGTAA AGTATGGCAA ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||| | Sbjct 401 GACCTGCAGC TCGAGCGCAT GAACGTCTAC TTCAACGAGG TACTCTCTCA CTAATTGCAC AAACACGTAA AGTATGGTAC Query 483 TCTTCTGAAC GCGCAGCAGG CGTCGAACAA CAAGTACGTT CCTCGTGCCG TCCTCGTCGA CCTCGAGCCC GGCACCATGG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 481 TCTTCTGAAC
+        GCGCAGCAGG CGTCCAACAA CAAGTACGTT CCTCGTGCCG TTCTCGTCGA CCTCGAGCCC GGCACCATGG Query 563 ATGCCGTCCG CGCCGGCCCC TTCGGCCAGC TCTTCCGCCC CGACAACTTT GTCTTCGGCC AGTCTGGTGC CGGTAACAAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||| | ||||||| || ||||||||| Sbjct 561 ATGCCGTCCG CGCCGGCCCC TTCGGCCAGC TCTTCCGCCC TGACAACTTC GTCTTCGGTC AGTCTGGCGC TGGTAACAAC Query 643 TGGGCCA ||||||| Sbjct 641 TGGGCCA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum parvum
+      rank: 500
 - id: tree_modal
   assertions:
   - id: title
@@ -267,6 +5551,115 @@ components:
   - id: min_node
     type: min
     value: '51'
+  - id: tree
+    type: exact
+    value:
+      present: true
+      leaves:
+      - - EF591945
+        - Neofusicoccum australe EF591945
+      - - FJ238525
+        - Neofusicoccum parvum FJ238525
+      - - GU251816
+        - Neofusicoccum nonquaesitum GU251816
+      - - GU251832
+        - Neofusicoccum eucalypti GU251832
+      - - GU251835
+        - Neofusicoccum mediterraneum GU251835
+      - - GU251879
+        - Neofusicoccum australe GU251879
+      - - HQ529729
+        - Neofusicoccum luteum HQ529729
+      - - KF886726
+        - Neofusicoccum vitifusiforme KF886726
+      - - KM103198
+        - Neofusicoccum cryptoaustrale KM103198
+      - - KX465010
+        - Neofusicoccum sp. CBS 118100 KX465010
+      - - KX505918
+        - Neofusicoccum nonquaesitum KX505918
+      - - KX505922
+        - Neofusicoccum vitifusiforme KX505922
+      - - KX505924
+        - Neofusicoccum mediterraneum KX505924
+      - - KX505929
+        - Neofusicoccum luteum KX505929
+      - - KX505930
+        - Neofusicoccum cryptoaustrale KX505930
+      - - KX871719
+        - Neofusicoccum australe KX871719
+      - - KX871722
+        - Neofusicoccum australe KX871722
+      - - KY000179
+        - Neofusicoccum luteum KY000179
+      - - KY000205
+        - Neofusicoccum cryptoaustrale KY000205
+      - - KY000210
+        - Neofusicoccum cryptoaustrale KY000210
+      - - MN318104
+        - Neofusicoccum mediterraneum MN318104
+      - - MN850331
+        - Neofusicoccum parvum MN850331
+      - - MT592685
+        - Neofusicoccum lumnitzerae MT592685
+      - - MT592697
+        - Neofusicoccum mangroviorum MT592697
+      - - MT592698
+        - Neofusicoccum mangroviorum MT592698
+      - - MT592699
+        - Neofusicoccum mangroviorum MT592699
+      - - MT592700
+        - Neofusicoccum mangroviorum MT592700
+      - - MT592702
+        - Neofusicoccum mangroviorum MT592702
+      - - MT592718
+        - Neofusicoccum rapaneae MT592718
+      - - MT592719
+        - Neofusicoccum rapaneae MT592719
+      - - MT592720
+        - Neofusicoccum rapaneae MT592720
+      - - MT592723
+        - Neofusicoccum protearum MT592723
+      - - MT592729
+        - Neofusicoccum protearum MT592729
+      - - MT592732
+        - Neofusicoccum protearum MT592732
+      - - MT592734
+        - Neofusicoccum stellenboschiana MT592734
+      - - MT592744
+        - Neofusicoccum ursorum MT592744
+      - - MT592745
+        - Neofusicoccum ursorum MT592745
+      - - MW890133
+        - Neofusicoccum mystacidii MW890133
+      - - MZ073936
+        - Neofusicoccum laricinum MZ073936
+      - - MZ073937
+        - Neofusicoccum laricinum MZ073937
+      - - ON407018
+        - Neofusicoccum vitifusiforme ON407018
+      - - OP209978
+        - Neofusicoccum australe OP209978
+      - - OP764456
+        - Neofusicoccum cryptoaustrale OP764456
+      - - OQ939557
+        - Neofusicoccum parvum OQ939557
+      - - PQ577391
+        - Neofusicoccum luteum PQ577391
+      - - PQ665323
+        - Dothiorella iberica PQ665323
+      - - PQ665326
+        - Neofusicoccum stellenboschiana PQ665326
+      - - PV835389
+        - Neofusicoccum luteum PV835389
+      - - PX278598
+        - Neofusicoccum stellenboschiana PX278598
+      - - PX278618
+        - Neofusicoccum stellenboschiana PX278618
+      - - PX278622
+        - Neofusicoccum stellenboschiana PX278622
+      query: true
+      canvas: true
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -303,4 +5696,7 @@ components:
     value: []
   - id: match_identity
     type: list
+    value: []
+  - id: row_order
+    type: exact
     value: []

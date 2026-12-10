@@ -1,5 +1,423 @@
 sample_id: 512503_1_Andrew
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Bulimulus Sporadicus
+      charts:
+      - chart: related/dbcov-plot-related-pmi-218c410158
+        display_order: top to bottom
+        rows: 101
+        selected:
+        - position: 1
+          species: Bulimulus guadalupensis
+          count: 19
+        - position: 51
+          species: Bulimulus limnoides
+          count: 0
+        - position: 101
+          species: Adzharia renschi
+          count: 0
+    - role: toi
+      taxon: Bulimulus sporadicus
+      charts:
+      - chart: related/dbcov-plot-related-toi-cc4d940b6e
+        display_order: top to bottom
+        rows: 101
+        selected:
+        - position: 1
+          species: Bulimulus guadalupensis
+          count: 19
+        - position: 51
+          species: Bulimulus limnoides
+          count: 0
+        - position: 101
+          species: Adzharia renschi
+          count: 0
+    - role: candidate
+      taxon: Bulimulus aff. sporadicus ASHB-2015
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
+    sha256: 66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
+  chart_promotions:
+  - group: pmi
+    row: 0
+    subject: Bulimulus Sporadicus
+    chart: related/dbcov-plot-related-pmi-218c410158
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_512503_1_Andrew_2026-11-27_01_07_08.html
+    sha256: fb1e19ddb0f65045d4600237b372fc0385f495cae73ac0cb5cb16c05cac94b4e
+    membership:
+    - Bulimulus guadalupensis
+    - Bulimulus tenuissimus
+    - Bulimulus corumbaensis
+    - Bulimulus corneus
+    - Bulimulus hummelincki
+    - Bulimulus gracilis
+    - Bulimulus fraterculus
+    - Cuphea coxeiranus
+    - Bulimulus wiebesi
+    - Bulimulus vesicalis
+    - Bulimulus versicolor
+    - Bulimulus unicolor
+    - Bulimulus ucayalensis
+    - Bulimulus tyleri
+    - Bulimulus turritella
+    - Bulimulus transparens
+    - Bulimulus sula
+    - Bulimulus stilbe
+    - Bulimulus sepulcralis
+    - Bulimulus schadei
+    - Bulimulus sarcodes
+    - Bulimulus sanmarcosensis
+    - Bulimulus rushii
+    - Bulimulus riisei
+    - Bulimulus punctilineatus
+    - Bulimulus ptyalum
+    - Bulimulus prosopidis
+    - Bulimulus pliculatus
+    - Bulimulus pervius
+    - Bulimulus ouallensis
+    - Bulimulus orbignyi
+    - Bulimulus monachus
+    - Bulimulus mollicellus
+    - Bulimulus marcidus
+    - Bulimulus limnoides
+    - Bulimulus lherminieri
+    - Bulimulus lehmanni
+    - Bulimulus krebsianus
+    - Bulimulus juvenilis
+    - Bulimulus istapensis
+    - Bulimulus inutilis
+    - Bulimulus inermis
+    - Bulimulus haplochrous
+    - Bulimulus gorritiensis
+    - Bulimulus glandiniformis
+    - Bulimulus gittenbergeri
+    - Bulimulus fuscus
+    - Bulimulus fourniersi
+    - Bulimulus eyriesii
+    - Bulimulus erectus
+    - Bulimulus elatior
+    - Bulimulus eganus
+    - Bulimulus effeminatus
+    - Bulimulus dysoni
+    - Bulimulus deridderi
+    - Bulimulus coriaceus
+    - Bulimulus corderoi
+    - Bulimulus chemitzioides
+    - Bulimulus castelneaui
+    - Bulimulus carmen
+    - Bulimulus cacticolus
+    - Bulimulus buenavistensis
+    - Bulimulus brunoi
+    - Bulimulus bonariensis
+    - Bulimulus beckianum
+    - Bulimulus asperatus
+    - Bulimulus angustus
+    - Bulimulus ambarinus
+    - Bulimulus albus
+    - Bulimulus albermalensis
+    - Bulimulus adserseni
+    - Auris rhodospira
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Bulimulus guadalupensis
+      count: 19
+      observed_count: 19
+    - position: 35
+      species: Bulimulus lherminieri
+      count: 0
+      observed_count: 0
+    - position: 71
+      species: Auris rhodospira
+      count: 0
+      observed_count: 0
+  - group: toi
+    row: 0
+    subject: Bulimulus sporadicus
+    chart: related/dbcov-plot-related-toi-cc4d940b6e
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_512503_1_Andrew_2026-11-27_01_07_08.html
+    sha256: fb1e19ddb0f65045d4600237b372fc0385f495cae73ac0cb5cb16c05cac94b4e
+    membership:
+    - Bulimulus guadalupensis
+    - Bulimulus tenuissimus
+    - Bulimulus corumbaensis
+    - Bulimulus corneus
+    - Bulimulus hummelincki
+    - Bulimulus gracilis
+    - Bulimulus fraterculus
+    - Cuphea coxeiranus
+    - Bulimulus wiebesi
+    - Bulimulus vesicalis
+    - Bulimulus versicolor
+    - Bulimulus unicolor
+    - Bulimulus ucayalensis
+    - Bulimulus tyleri
+    - Bulimulus turritella
+    - Bulimulus transparens
+    - Bulimulus sula
+    - Bulimulus stilbe
+    - Bulimulus sepulcralis
+    - Bulimulus schadei
+    - Bulimulus sarcodes
+    - Bulimulus sanmarcosensis
+    - Bulimulus rushii
+    - Bulimulus riisei
+    - Bulimulus punctilineatus
+    - Bulimulus ptyalum
+    - Bulimulus prosopidis
+    - Bulimulus pliculatus
+    - Bulimulus pervius
+    - Bulimulus ouallensis
+    - Bulimulus orbignyi
+    - Bulimulus monachus
+    - Bulimulus mollicellus
+    - Bulimulus marcidus
+    - Bulimulus limnoides
+    - Bulimulus lherminieri
+    - Bulimulus lehmanni
+    - Bulimulus krebsianus
+    - Bulimulus juvenilis
+    - Bulimulus istapensis
+    - Bulimulus inutilis
+    - Bulimulus inermis
+    - Bulimulus haplochrous
+    - Bulimulus gorritiensis
+    - Bulimulus glandiniformis
+    - Bulimulus gittenbergeri
+    - Bulimulus fuscus
+    - Bulimulus fourniersi
+    - Bulimulus eyriesii
+    - Bulimulus erectus
+    - Bulimulus elatior
+    - Bulimulus eganus
+    - Bulimulus effeminatus
+    - Bulimulus dysoni
+    - Bulimulus deridderi
+    - Bulimulus coriaceus
+    - Bulimulus corderoi
+    - Bulimulus chemitzioides
+    - Bulimulus castelneaui
+    - Bulimulus carmen
+    - Bulimulus cacticolus
+    - Bulimulus buenavistensis
+    - Bulimulus brunoi
+    - Bulimulus bonariensis
+    - Bulimulus beckianum
+    - Bulimulus asperatus
+    - Bulimulus angustus
+    - Bulimulus ambarinus
+    - Bulimulus albus
+    - Bulimulus albermalensis
+    - Bulimulus adserseni
+    - Auris rhodospira
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Bulimulus guadalupensis
+      count: 19
+      observed_count: 19
+    - position: 35
+      species: Bulimulus lherminieri
+      count: 0
+      observed_count: 0
+    - position: 71
+      species: Auris rhodospira
+      count: 0
+      observed_count: 0
+  - group: candidate
+    row: 0
+    subject: Bulimulus aff. sporadicus ASHB-2015
+    chart: related/dbcov-plot-related-candidate-ae0fb6a22d
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_512503_1_Andrew_2026-11-27_01_07_08.html
+    sha256: fb1e19ddb0f65045d4600237b372fc0385f495cae73ac0cb5cb16c05cac94b4e
+    membership:
+    - Bulimulus guadalupensis
+    - Bulimulus tenuissimus
+    - Bulimulus corumbaensis
+    - Bulimulus corneus
+    - Bulimulus hummelincki
+    - Bulimulus gracilis
+    - Bulimulus fraterculus
+    - Cuphea coxeiranus
+    - Bulimulus wiebesi
+    - Bulimulus vesicalis
+    - Bulimulus versicolor
+    - Bulimulus unicolor
+    - Bulimulus ucayalensis
+    - Bulimulus tyleri
+    - Bulimulus turritella
+    - Bulimulus transparens
+    - Bulimulus sula
+    - Bulimulus stilbe
+    - Bulimulus sepulcralis
+    - Bulimulus schadei
+    - Bulimulus sarcodes
+    - Bulimulus sanmarcosensis
+    - Bulimulus rushii
+    - Bulimulus riisei
+    - Bulimulus punctilineatus
+    - Bulimulus ptyalum
+    - Bulimulus prosopidis
+    - Bulimulus pliculatus
+    - Bulimulus pervius
+    - Bulimulus ouallensis
+    - Bulimulus orbignyi
+    - Bulimulus monachus
+    - Bulimulus mollicellus
+    - Bulimulus marcidus
+    - Bulimulus limnoides
+    - Bulimulus lherminieri
+    - Bulimulus lehmanni
+    - Bulimulus krebsianus
+    - Bulimulus juvenilis
+    - Bulimulus istapensis
+    - Bulimulus inutilis
+    - Bulimulus inermis
+    - Bulimulus haplochrous
+    - Bulimulus gorritiensis
+    - Bulimulus glandiniformis
+    - Bulimulus gittenbergeri
+    - Bulimulus fuscus
+    - Bulimulus fourniersi
+    - Bulimulus eyriesii
+    - Bulimulus erectus
+    - Bulimulus elatior
+    - Bulimulus eganus
+    - Bulimulus effeminatus
+    - Bulimulus dysoni
+    - Bulimulus deridderi
+    - Bulimulus coriaceus
+    - Bulimulus corderoi
+    - Bulimulus chemitzioides
+    - Bulimulus castelneaui
+    - Bulimulus carmen
+    - Bulimulus cacticolus
+    - Bulimulus buenavistensis
+    - Bulimulus brunoi
+    - Bulimulus bonariensis
+    - Bulimulus beckianum
+    - Bulimulus asperatus
+    - Bulimulus angustus
+    - Bulimulus ambarinus
+    - Bulimulus albus
+    - Bulimulus albermalensis
+    - Bulimulus adserseni
+    - Auris rhodospira
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Bulimulus guadalupensis
+      count: 19
+      observed_count: 19
+    - position: 35
+      species: Bulimulus lherminieri
+      count: 0
+      observed_count: 0
+    - position: 71
+      species: Auris rhodospira
+      count: 0
+      observed_count: 0
 components:
 - id: input_sequence_modal
   assertions:
@@ -9,6 +427,25 @@ components:
   - id: dna_sequence
     type: contains
     value: ACTTTATATATACTTTTTGG
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - CO1
+    - - Preliminary ID
+      - Bulimulus Sporadicus
+    - - Taxa of interest
+      - Bulimulus sporadicus
+    - - Country
+      - ''
+    - - Host
+      - ''
+    - - Classification
+      - ''
+    - - Sequencing platform
+      - ''
+    - - Sequencing read coverage
+      - ''
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -44,6 +481,38 @@ components:
   - id: matching_species_weak
     type: int
     value: '87'
+  - id: summary_rows
+    type: exact
+    value:
+    - - Bulimulus aff. sporadicus ASHB-2015
+      - '1'
+      - '1'
+      - 98.6%
+      - 98.6%
+      - 10%
+      - NCBI BLAST
+  - id: target_rows
+    type: target_rows
+    value:
+    - - taxon: Bulimulus Sporadicus
+        cells:
+        - '0'
+        - 10%
+        - ''
+        - NCBI BLAST
+        match: ''
+    - - taxon: Bulimulus sporadicus
+        cells:
+        - '0'
+        - 10%
+        - ''
+        - NCBI BLAST
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: Positive species identification, pending verification of reference data. Reasoning: 1 candidate species matched with high stringency (identity \u2265 98.5%), but reference sequences lack independent publications."
+    - 'Outcome: The molecular data contradicts the preliminary identification. Reasoning: Identified species is not consistent with preliminary ID.'
+    - 'Outcome: None of the taxa of interest matched the candidates species. Reasoning: Taxon of interest NOT detected in candidate species.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -73,6 +542,20 @@ components:
   - id: lowest_hit
     type: float
     value: '78.3'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: Positive species identification. Reasoning: 1 candidate species matched with high stringency (identity \u2265 98.5%)."
+  - id: plot
+    type: exact
+    value: []
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -103,7 +586,24 @@ components:
     type: list
     value:
     - '1'
+  - id: row_order
+    type: exact
+    value:
+    - Bulimulus aff. sporadicus ASHB-2015
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Bulimulus Sporadicus
+      state: ''
+    - role: toi
+      taxon: Bulimulus sporadicus
+      state: ''
+    - role: candidate
+      taxon: Bulimulus aff. sporadicus ASHB-2015
+      state: ''
   pmi:
   - assertions:
     - id: title
@@ -133,22 +633,122 @@ components:
       flex: 0.1
       value:
       - '72'
-    - id: min_bar_count
-      type: min
-      value: '72'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bulimulus guadalupensis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '19'
     - id: country_message
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Bulimulus Sporadicus. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Issues encountered: Target taxon ''Bulimulus Sporadicus'' is listed as a synonym in GBIF. This taxon has been processed using the accepted name ''Bulimulus bonariensis''.'
+        target:
+          present: true
+          heading: Database coverage of Bulimulus Sporadicus
+          messages:
+          - 'The reference data are likely to be unreliable for this species Reasoning: The given locus for this taxon is not present in reference database (0 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Bulimulus
+          coverage_percent:
+          - 10%
+          messages:
+          - "The reference data offers little support for species in this genus Reasoning: \u226410% of taxon have reference sequence(s) at the given locus"
+        country:
+          present: true
+          heading: Database coverage of species in genus Bulimulus that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-pmi-218c410158:
+        - Bulimulus guadalupensis
+        - Bulimulus tenuissimus
+        - Bulimulus corumbaensis
+        - Bulimulus corneus
+        - Bulimulus hummelincki
+        - Bulimulus gracilis
+        - Bulimulus fraterculus
+        - Cuphea coxeiranus
+        - Bulimulus wiebesi
+        - Bulimulus vesicalis
+        - Bulimulus versicolor
+        - Bulimulus unicolor
+        - Bulimulus ucayalensis
+        - Bulimulus tyleri
+        - Bulimulus turritella
+        - Bulimulus transparens
+        - Bulimulus sula
+        - Bulimulus stilbe
+        - Bulimulus sepulcralis
+        - Bulimulus schadei
+        - Bulimulus sarcodes
+        - Bulimulus sanmarcosensis
+        - Bulimulus rushii
+        - Bulimulus riisei
+        - Bulimulus punctilineatus
+        - Bulimulus ptyalum
+        - Bulimulus prosopidis
+        - Bulimulus pliculatus
+        - Bulimulus pervius
+        - Bulimulus ouallensis
+        - Bulimulus orbignyi
+        - Bulimulus monachus
+        - Bulimulus mollicellus
+        - Bulimulus marcidus
+        - Bulimulus limnoides
+        - Bulimulus lherminieri
+        - Bulimulus lehmanni
+        - Bulimulus krebsianus
+        - Bulimulus juvenilis
+        - Bulimulus istapensis
+        - Bulimulus inutilis
+        - Bulimulus inermis
+        - Bulimulus haplochrous
+        - Bulimulus gorritiensis
+        - Bulimulus glandiniformis
+        - Bulimulus gittenbergeri
+        - Bulimulus fuscus
+        - Bulimulus fourniersi
+        - Bulimulus eyriesii
+        - Bulimulus erectus
+        - Bulimulus elatior
+        - Bulimulus eganus
+        - Bulimulus effeminatus
+        - Bulimulus dysoni
+        - Bulimulus deridderi
+        - Bulimulus coriaceus
+        - Bulimulus corderoi
+        - Bulimulus chemitzioides
+        - Bulimulus castelneaui
+        - Bulimulus carmen
+        - Bulimulus cacticolus
+        - Bulimulus buenavistensis
+        - Bulimulus brunoi
+        - Bulimulus bonariensis
+        - Bulimulus beckianum
+        - Bulimulus asperatus
+        - Bulimulus angustus
+        - Bulimulus ambarinus
+        - Bulimulus albus
+        - Bulimulus albermalensis
+        - Bulimulus adserseni
+        - Auris rhodospira
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-pmi-218c410158:
+          Bulimulus guadalupensis: 19
+          Bulimulus lherminieri: 0
+          Auris rhodospira: 0
   toi:
   - assertions:
     - id: title
@@ -178,22 +778,122 @@ components:
       flex: 0.1
       value:
       - '72'
-    - id: min_bar_count
-      type: min
-      value: '72'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bulimulus guadalupensis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '19'
     - id: country_message
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Bulimulus sporadicus. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Issues encountered: Target taxon ''Bulimulus sporadicus'' is listed as a synonym in GBIF. This taxon has been processed using the accepted name ''Bulimulus bonariensis''.'
+        target:
+          present: true
+          heading: Database coverage of Bulimulus sporadicus
+          messages:
+          - 'The reference data are likely to be unreliable for this species Reasoning: The given locus for this taxon is not present in reference database (0 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Bulimulus
+          coverage_percent:
+          - 10%
+          messages:
+          - "The reference data offers little support for species in this genus Reasoning: \u226410% of taxon have reference sequence(s) at the given locus"
+        country:
+          present: true
+          heading: Database coverage of species in genus Bulimulus that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-cc4d940b6e:
+        - Bulimulus guadalupensis
+        - Bulimulus tenuissimus
+        - Bulimulus corumbaensis
+        - Bulimulus corneus
+        - Bulimulus hummelincki
+        - Bulimulus gracilis
+        - Bulimulus fraterculus
+        - Cuphea coxeiranus
+        - Bulimulus wiebesi
+        - Bulimulus vesicalis
+        - Bulimulus versicolor
+        - Bulimulus unicolor
+        - Bulimulus ucayalensis
+        - Bulimulus tyleri
+        - Bulimulus turritella
+        - Bulimulus transparens
+        - Bulimulus sula
+        - Bulimulus stilbe
+        - Bulimulus sepulcralis
+        - Bulimulus schadei
+        - Bulimulus sarcodes
+        - Bulimulus sanmarcosensis
+        - Bulimulus rushii
+        - Bulimulus riisei
+        - Bulimulus punctilineatus
+        - Bulimulus ptyalum
+        - Bulimulus prosopidis
+        - Bulimulus pliculatus
+        - Bulimulus pervius
+        - Bulimulus ouallensis
+        - Bulimulus orbignyi
+        - Bulimulus monachus
+        - Bulimulus mollicellus
+        - Bulimulus marcidus
+        - Bulimulus limnoides
+        - Bulimulus lherminieri
+        - Bulimulus lehmanni
+        - Bulimulus krebsianus
+        - Bulimulus juvenilis
+        - Bulimulus istapensis
+        - Bulimulus inutilis
+        - Bulimulus inermis
+        - Bulimulus haplochrous
+        - Bulimulus gorritiensis
+        - Bulimulus glandiniformis
+        - Bulimulus gittenbergeri
+        - Bulimulus fuscus
+        - Bulimulus fourniersi
+        - Bulimulus eyriesii
+        - Bulimulus erectus
+        - Bulimulus elatior
+        - Bulimulus eganus
+        - Bulimulus effeminatus
+        - Bulimulus dysoni
+        - Bulimulus deridderi
+        - Bulimulus coriaceus
+        - Bulimulus corderoi
+        - Bulimulus chemitzioides
+        - Bulimulus castelneaui
+        - Bulimulus carmen
+        - Bulimulus cacticolus
+        - Bulimulus buenavistensis
+        - Bulimulus brunoi
+        - Bulimulus bonariensis
+        - Bulimulus beckianum
+        - Bulimulus asperatus
+        - Bulimulus angustus
+        - Bulimulus ambarinus
+        - Bulimulus albus
+        - Bulimulus albermalensis
+        - Bulimulus adserseni
+        - Auris rhodospira
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-cc4d940b6e:
+          Bulimulus guadalupensis: 19
+          Bulimulus lherminieri: 0
+          Auris rhodospira: 0
   candidate:
   - assertions:
     - id: title
@@ -223,23 +923,128 @@ components:
       flex: 0.1
       value:
       - '72'
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bulimulus guadalupensis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '19'
     - id: country_message
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Bulimulus aff. sporadicus ASHB-2015. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Issues encountered: ''Bulimulus aff. sporadicus ASHB-2015'' is not in the Catalogue of Life (COL) taxonomy used by GBIF. This is common for unclassified viruses and virus common names. Reference sequence records (flag 5.1) were counted using its NCBI taxid 1688793. No occurrence map is available. ''Bulimulus aff. sporadicus ASHB-2015'' is not in COL; related-species checks use its NCBI genus ''Bulimulus'' (COL key 298825849).'
+        target:
+          present: true
+          heading: Database coverage of Bulimulus aff. sporadicus ASHB-2015
+          messages:
+          - 'The reference data are likely to be unreliable for this species Reasoning: The given locus for this taxon is not present in reference database (0 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Bulimulus
+          coverage_percent:
+          - 10%
+          messages:
+          - "The reference data offers little support for species in this genus Reasoning: \u226410% of taxon have reference sequence(s) at the given locus"
+        country:
+          present: true
+          heading: Database coverage of species in genus Bulimulus that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-candidate-ae0fb6a22d:
+        - Bulimulus guadalupensis
+        - Bulimulus tenuissimus
+        - Bulimulus corumbaensis
+        - Bulimulus corneus
+        - Bulimulus hummelincki
+        - Bulimulus gracilis
+        - Bulimulus fraterculus
+        - Cuphea coxeiranus
+        - Bulimulus wiebesi
+        - Bulimulus vesicalis
+        - Bulimulus versicolor
+        - Bulimulus unicolor
+        - Bulimulus ucayalensis
+        - Bulimulus tyleri
+        - Bulimulus turritella
+        - Bulimulus transparens
+        - Bulimulus sula
+        - Bulimulus stilbe
+        - Bulimulus sepulcralis
+        - Bulimulus schadei
+        - Bulimulus sarcodes
+        - Bulimulus sanmarcosensis
+        - Bulimulus rushii
+        - Bulimulus riisei
+        - Bulimulus punctilineatus
+        - Bulimulus ptyalum
+        - Bulimulus prosopidis
+        - Bulimulus pliculatus
+        - Bulimulus pervius
+        - Bulimulus ouallensis
+        - Bulimulus orbignyi
+        - Bulimulus monachus
+        - Bulimulus mollicellus
+        - Bulimulus marcidus
+        - Bulimulus limnoides
+        - Bulimulus lherminieri
+        - Bulimulus lehmanni
+        - Bulimulus krebsianus
+        - Bulimulus juvenilis
+        - Bulimulus istapensis
+        - Bulimulus inutilis
+        - Bulimulus inermis
+        - Bulimulus haplochrous
+        - Bulimulus gorritiensis
+        - Bulimulus glandiniformis
+        - Bulimulus gittenbergeri
+        - Bulimulus fuscus
+        - Bulimulus fourniersi
+        - Bulimulus eyriesii
+        - Bulimulus erectus
+        - Bulimulus elatior
+        - Bulimulus eganus
+        - Bulimulus effeminatus
+        - Bulimulus dysoni
+        - Bulimulus deridderi
+        - Bulimulus coriaceus
+        - Bulimulus corderoi
+        - Bulimulus chemitzioides
+        - Bulimulus castelneaui
+        - Bulimulus carmen
+        - Bulimulus cacticolus
+        - Bulimulus buenavistensis
+        - Bulimulus brunoi
+        - Bulimulus bonariensis
+        - Bulimulus beckianum
+        - Bulimulus asperatus
+        - Bulimulus angustus
+        - Bulimulus ambarinus
+        - Bulimulus albus
+        - Bulimulus albermalensis
+        - Bulimulus adserseni
+        - Auris rhodospira
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-candidate-ae0fb6a22d:
+          Bulimulus guadalupensis: 19
+          Bulimulus lherminieri: 0
+          Auris rhodospira: 0
 - id: publication_modal
+  assertions:
+  - id: subjects
+    type: exact
+    value:
+    - Publications supporting taxonomic association - Bulimulus aff. sporadicus ASHB-2015
   candidates:
   - name: Bulimulus aff. sporadicus ASHB-2015
     assertions:
@@ -255,6 +1060,24 @@ components:
       type: list
       value:
       - '1'
+    - id: details
+      type: exact
+      value:
+        sources:
+        - - - KP117235
+            - 'False'
+            - Breure,A.S.
+            - 'Caribbean Bulimulus revisited: physical moves and molecular traces (Mollusca, Gastropoda, Bulimulidae)'
+            - PeerJ 4, E1836 (2016)
+          - - KP117235
+            - 'False'
+            - Breure,A.S.H.
+            - Direct Submission
+            - Submitted (07-NOV-2014) Naturalis Biodiversity Center, PO Box 9517, Leiden 2300RA, Netherlands
+        flag4:
+        - Flag 4B
+        explanations:
+        - 'Outcome: Reference sequence sources lack diversity and may therefore be unreliable. Reasoning: Matching sequence records for this species have only 1-5 independent sources.'
 - id: blast_modal
   assertions:
   - id: title
@@ -314,6 +1137,4912 @@ components:
   - id: species
     type: contains
     value: Bulimulus aff. sporadicus ASHB-2015
+  - id: accessions
+    type: exact
+    value:
+    - KP117235
+    - PQ883465
+    - PQ883780
+    - PQ883534
+    - PQ496649
+    - PQ883428
+    - PQ883438
+    - OP459706
+    - OP459682
+    - PQ883603
+    - GU801124
+    - GU801986
+    - KP849048
+    - MZ660009
+    - MZ660955
+    - MZ658283
+    - MG120203
+    - HQ949552
+    - OQ810093
+    - PQ539654
+    - KM954852
+    - KM948738
+    - JN291256
+    - PQ539655
+    - MN076605
+    - KM952872
+    - GU801985
+    - OM142755
+    - KC315450
+    - GU675874
+    - HM402431
+    - MF836755
+    - MK296023
+    - MK295985
+    - MZ632836
+    - MK295992
+    - HQ932228
+    - OR890822
+    - GU675650
+    - OM415151
+    - MK295987
+    - MN143355
+    - MH420040
+    - MK295997
+    - MZ657989
+    - MH418960
+    - MN141424
+    - MK295975
+    - MF831611
+    - JQ080283
+    - GU676285
+    - MK295995
+    - MN411125
+    - MK295998
+    - PQ483903
+    - MK295996
+    - JQ575975
+    - MK296005
+    - MN140557
+    - MH419411
+    - MK295976
+    - MK295989
+    - HM401889
+    - MK296024
+    - MK296004
+    - MK295982
+    - GU699710
+    - MK295978
+    - KP899682
+    - MH418619
+    - MK296000
+    - OZ219097
+    - HQ004615
+    - JX150319
+    - KF714602
+    - HM381360
+    - KY832857
+    - OP160611
+    - OP160594
+    - OP160613
+    - OP160587
+    - OP160605
+    - OP160598
+    - OP160550
+    - GU725096
+    - OP160553
+    - OP160584
+    - MT709049
+    - OP160622
+    - OP160575
+    - JX150961
+    - OP160616
+    - HM902705
+    - OP160606
+    - OP160620
+    - OP160539
+    - KF261121
+    - HM432062
+    - MK812917
+    - JN267184
+    - OP160556
+    - MN132480
+    - JN267185
+    - OP160608
+    - OP160590
+    - OP160585
+    - KY842531
+    - KC354733
+    - OP160570
+    - KF391228
+    - KC354734
+    - GU725182
+    - OP160548
+    - OP160586
+    - OP160545
+    - OP160614
+    - OP160623
+    - OP160546
+    - OP160574
+    - OP160615
+    - OP160562
+    - OP160600
+    - OP160621
+    - KC354735
+    - OP160618
+    - OP160571
+    - GU725140
+    - GU725324
+    - MK812912
+    - OP160561
+    - KF395124
+    - OP160609
+    - OP160610
+    - OP160589
+    - OP160572
+    - OP160601
+    - MF637716
+    - OP160599
+    - OP160619
+    - OP160555
+    - OP160596
+    - KF972208
+    - GQ433533
+    - OP160580
+    - MF632691
+    - OP160626
+    - OP160544
+    - OP160540
+    - OP160625
+    - OP160554
+    - OP160604
+    - MT709027
+    - OP160582
+    - OP160541
+    - JF854981
+    - OP160538
+    - KU380809
+    - OP160597
+    - OP160617
+    - OP160547
+    - OP160568
+    - OP160543
+    - OP160592
+    - MZ328128
+    - OP160579
+    - OP160591
+    - OP160602
+    - OP160552
+    - OP160603
+    - HQ949554
+    - OP160549
+    - OP160569
+    - OP160607
+    - OP160563
+    - KU874920
+    - AY336026
+    - KT000569
+    - KT000552
+    - KT000534
+    - KT000568
+    - MW059094
+    - KY270048
+    - KY268594
+    - KY269353
+    - KY268752
+    - KY268508
+    - KX537103
+    - KY269998
+    - KY268502
+    - KX536886
+    - KT000505
+    - KT000523
+    - KT000511
+    - KT000554
+    - MZ622729
+    - MF982142
+    - KT000561
+    - KT000512
+    - KT000559
+    - JX911300
+    - MN241261
+    - PX024690
+    - EU512135
+    - MN241305
+    - JF514633
+    - KY249175
+    - MZ559020
+    - MZ559098
+    - MZ559101
+    - MZ559096
+    - KU869780
+    - KM612023
+    - KM612076
+    - PP920074
+    - KP085376
+    - PP920073
+    - PP920076
+    - PP920078
+    - LN515537
+    - MZ559008
+    - MZ559006
+    - ON603555
+    - MZ559011
+    - MZ559012
+    - KP117236
+    - OP361048
+    - AY150074
+    - KC608325
+    - OM142453
+    - MT357166
+    - OM142459
+    - MN073662
+    - MN073618
+    - MN073574
+    - MK858423
+    - MK858416
+    - MK858428
+    - MK858414
+    - MK858436
+    - MK858459
+    - MK858460
+    - MK858457
+    - MK858443
+    - MK858458
+    - MK858430
+    - MK858450
+    - MK858413
+    - MK858452
+    - MK858437
+    - AF199086
+    - KY249196
+    - KY662432
+    - KY662391
+    - MW532770
+    - MW532775
+    - MW532794
+    - MW532773
+    - MW532780
+    - MW532776
+    - MW532772
+    - OM142455
+    - MT364992
+    - PP854925
+    - MK858429
+    - MK858415
+    - MK858422
+    - MK858426
+    - MK858421
+    - MW532769
+    - MW532766
+    - MW532785
+    - MW532809
+    - PV176515
+    - MW532815
+    - KY662405
+    - KY662437
+    - OM142460
+    - OM142452
+    - MF983633
+    - OM142461
+    - MF983637
+    - MW532761
+    - MK851180
+    - MW532786
+    - MW532793
+    - MK858433
+    - MK858432
+    - MK858434
+    - MN073569
+    - MN654048
+    - MN792588
+    - MH819400
+    - MT364993
+    - MK858427
+    - MK858445
+    - MK858419
+    - MK858431
+    - MK858454
+    - MK858456
+    - MK858455
+    - MW532765
+    - MW532756
+    - MW532757
+    - MW532795
+    - LC901298
+    - MH819398
+    - MW532781
+    - MW532759
+    - MW532774
+    - MK858409
+    - MK858410
+    - MK858412
+    - MK858444
+    - MK858438
+    - MK858411
+    - MT357169
+    - MW703625
+    - MF983657
+    - MW532777
+    - MK858439
+    - MK858451
+    - MK858418
+    - MK858442
+    - MK858417
+    - MK858424
+    - MK858420
+    - MK858446
+    - MK858447
+    - MK858449
+    - MK858453
+    - MK858448
+    - MK858425
+    - MK858435
+    - MT357167
+    - FJ262246
+    - MN654028
+    - MH465638
+    - OP361005
+    - MT894119
+    - JF514627
+    - MT364987
+    - MN807149
+    - MW703621
+    - MT894118
+    - MN073648
+    - MT894091
+    - PV478749
+    - OM142456
+    - MW703622
+    - MH248113
+    - MH248110
+    - MT357168
+    - MN073611
+    - MT894083
+    - MT364985
+    - MT364939
+    - MT364937
+    - MN073610
+    - OP425779
+    - OP361055
+    - GU391049
+    - MT894069
+    - MT894090
+    - MW649942
+    - KT602790
+    - HQ204422
+    - HQ204420
+    - FJ160660
+    - MT894070
+    - AY350520
+    - AY350522
+    - MW649937
+    - MW649936
+    - MW649939
+    - MW649938
+    - MW649940
+    - MN193648
+    - HQ204402
+    - MN193651
+    - MN193656
+    - MN193654
+    - MN807150
+    - MT357170
+    - PP854975
+    - MZ087644
+    - MW649941
+    - ON365477
+    - MG421953
+    - PP920075
+    - FJ262300
+    - MN193716
+    - HQ204404
+    - MN193717
+    - KY904741
+    - KC118689
+    - KY490102
+    - MN193690
+    - MN193715
+    - MN193683
+    - MN193681
+    - MN193701
+    - MN193675
+    - MN193693
+    - MN193669
+    - MN193699
+    - MN193694
+    - MN193686
+    - MN193696
+    - MN193687
+    - MN193697
+    - HQ204405
+    - MN193698
+    - MN193680
+    - KJ151513
+    - MN193682
+    - MN193703
+    - MN193700
+    - KC118690
+    - KY818378
+    - MN193678
+    - MN193658
+    - MN193659
+    - MN193668
+    - MG422255
+    - MT364942
+    - JN941059
+    - MH626424
+    - OM142450
+    - KT602776
+    - MN193652
+    - MN193649
+    - MN193653
+    - MN193650
+    - MT947400
+    - KY490101
+    - MK801557
+    - MK801559
+    - KF596887
+    - JX156857
+    - MG421983
+    - FJ786484
+    - FJ786487
+    - MN207264
+    - MF983631
+    - MF983626
+    - MN073536
+    - MG422619
+    - MG421962
+    - NC_026043
+    - MN510613
+    - MK801558
+    - JX156858
+    - ON045124
+    - KT000575
+    - MG422893
+    - KY818350
+    - MK801554
+    - OR661217
+    - KT000526
+    - OQ312158
+    - KT000524
+    - MN510512
+    - PV840073
+    - PV839867
+    - KT000557
+    - KT000551
+    - KT000572
+    - KT000522
+    - MN510556
+    - AB242505
+    - AB455471
+    - MZ558886
+    - MZ559162
+    - MZ558926
+    - KU519254
+    - AB242506
+    - AB242504
+    - MZ558934
+    - KT000560
+    - KT000567
+    - MN510497
+    - MN241279
+    - MN510623
+    - MK754449
+    - MN241267
+    - KT000521
+    - AB242507
+    - MZ559021
+    - KT000507
+    - MZ559143
+    - KT000573
+    - MN512675
+    - MZ558927
+    - MZ559121
+    - MZ559144
+    - MZ559010
+    - MZ559024
+    - MZ559023
+    - MN807147
+    - MZ559003
+  - id: later_rows
+    type: exact
+    value:
+    - - '2'
+      - PQ883465
+      - Cheilosia mutabilis voucher ZFMK-TIS-8011579 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '112'
+      - 93.8%
+      - '167.002'
+      - '8.55e-39'
+      - 17.2%
+    - - '3'
+      - PQ883780
+      - Cheilosia mutabilis voucher ZFMK-TIS-8010112 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '112'
+      - 93.8%
+      - '167.002'
+      - '8.55e-39'
+      - 17.2%
+    - - '4'
+      - PQ883534
+      - Cheilosia mutabilis voucher ZFMK-TIS-8009661 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '112'
+      - 92.9%
+      - '159.073'
+      - '2.08e-36'
+      - 17.2%
+    - - '5'
+      - PQ496649
+      - Cheilosia sp. isolate S88 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '112'
+      - 92.9%
+      - '159.073'
+      - '2.08e-36'
+      - 17.2%
+    - - '6'
+      - PQ883428
+      - Cheilosia mutabilis voucher ZFMK-TIS-8014429 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '109'
+      - 92.7%
+      - '153.126'
+      - '1.28e-34'
+      - 16.7%
+    - - '7'
+      - PQ883438
+      - Cheilosia mutabilis voucher ZFMK-TIS-8027954 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '109'
+      - 92.7%
+      - '153.126'
+      - '1.28e-34'
+      - 16.7%
+    - - '8'
+      - OP459706
+      - Coleoptera sp. voucher 132179078 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '116'
+      - 92.2%
+      - '159.073'
+      - '2.08e-36'
+      - 17.8%
+    - - '9'
+      - OP459682
+      - Coleoptera sp. voucher 144591668 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '116'
+      - 92.2%
+      - '159.073'
+      - '2.08e-36'
+      - 17.8%
+    - - '10'
+      - PQ883603
+      - Cheilosia mutabilis voucher ZFMK-TIS-8028526 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '112'
+      - 92.0%
+      - '153.126'
+      - '1.28e-34'
+      - 17.2%
+    - - '11'
+      - GU801124
+      - Gonioterma mistrella voucher BIOUG
+      - '124'
+      - 91.9%
+      - '167.002'
+      - '8.55e-39'
+      - 19.0%
+    - - '12'
+      - GU801986
+      - Gonioterma mistrella voucher BIOUG
+      - '124'
+      - 91.9%
+      - '167.002'
+      - '8.55e-39'
+      - 19.0%
+    - - '13'
+      - KP849048
+      - Lamprospilus collucia voucher YB-BCI56121 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.8%
+      - '163.038'
+      - '1.33e-37'
+      - 18.7%
+    - - '14'
+      - MZ660009
+      - Nanocladius rectinervis voucher ZMUO.024683 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '121'
+      - 91.7%
+      - '161.055'
+      - '5.27e-37'
+      - 18.5%
+    - - '15'
+      - MZ660955
+      - Nanocladius rectinervis voucher ZMUO.024682 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '121'
+      - 91.7%
+      - '161.055'
+      - '5.27e-37'
+      - 18.5%
+    - - '16'
+      - MZ658283
+      - Nanocladius sp. ZMUO 026243 voucher ZMUO.026243 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '121'
+      - 91.7%
+      - '161.055'
+      - '5.27e-37'
+      - 18.5%
+    - - '17'
+      - MG120203
+      - Agromyzidae sp. BIOUG23528-B03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 91.2%
+      - '161.055'
+      - '5.27e-37'
+      - 19.1%
+    - - '18'
+      - HQ949552
+      - Erebidae sp. Oruza1 lithochroma voucher 10ANIC-06246 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 91.2%
+      - '161.055'
+      - '5.27e-37'
+      - 19.1%
+    - - '19'
+      - OQ810093
+      - Trichotanypus posticalis isolate EAM72 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '20'
+      - PQ539654
+      - Campylomyza odae voucher NIBRIN0000919408 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '21'
+      - KM954852
+      - Mycetophilidae sp. BOLD:ACG3593 voucher BIOUG05293-B04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '22'
+      - KM948738
+      - Mycetophilidae sp. BOLD:ACG3593 voucher BIOUG05792-A06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '23'
+      - JN291256
+      - Diptera sp. BOLD:AAV5611 voucher BIOUG
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '24'
+      - PQ539655
+      - Campylomyza odae voucher NIBRIN0000992641 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '25'
+      - MN076605
+      - Abia berezowskii voucher CSCSHymM00393 cytochrome oxidase subunit 1 gene, partial cds; mitochondrial
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '26'
+      - KM952872
+      - Mycetophilidae sp. BOLD:ACG3593 voucher BIOUG05298-F12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '27'
+      - GU801985
+      - Gonioterma mistrella voucher BIOUG
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '28'
+      - OM142755
+      - Gribodia cupreipennis voucher IEBR_Ves_227 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '29'
+      - KC315450
+      - Eana georgiella cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '124'
+      - 91.1%
+      - '159.073'
+      - '2.08e-36'
+      - 19.0%
+    - - '30'
+      - GU675874
+      - Leptotes pirithous voucher RVcoll.08-J825 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '31'
+      - HM402431
+      - Lepidoptera sp. BOLD:AAG0596 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '32'
+      - MF836755
+      - Catharosia sp. BIOUG20613-D02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '33'
+      - MK296023
+      - Leptotes pirithous voucher JM-121 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '34'
+      - MK295985
+      - Leptotes pirithous voucher JM-75 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '35'
+      - MZ632836
+      - Allantus basalis voucher ZMUO.028243 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '36'
+      - MK295992
+      - Leptotes pirithous voucher JM-91 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '37'
+      - HQ932228
+      - Lamprospilus sp. 1YB voucher YB-BCI141 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '38'
+      - OR890822
+      - Leptotes pirithous voucher KA-7701 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '39'
+      - GU675650
+      - Leptotes pirithous voucher RVcoll.08-R158 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '40'
+      - OM415151
+      - Lamprospilus collucia voucher YB-BCI153206 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '41'
+      - MK295987
+      - Leptotes pirithous voucher JM-81 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '42'
+      - MN143355
+      - Leptotes pirithous voucher RVcoll.12-N001 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '43'
+      - MH420040
+      - Leptotes pirithous voucher RVcoll.11-D170 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '44'
+      - MK295997
+      - Leptotes pirithous voucher LYC076 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '45'
+      - MZ657989
+      - Allantus cingulatus voucher ZMUO.031257 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '46'
+      - MH418960
+      - Leptotes pirithous voucher RVcoll16L042 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '47'
+      - MN141424
+      - Leptotes pirithous voucher RVcoll.14-B476 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '48'
+      - MK295975
+      - Leptotes pirithous voucher JM-35 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '49'
+      - MF831611
+      - Catharosia sp. BIOUG21426-B01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '50'
+      - JQ080283
+      - Leptotes pirithous voucher MW11005 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '51'
+      - GU676285
+      - Leptotes pirithous voucher RVcoll.08-L762 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '52'
+      - MK295995
+      - Leptotes pirithous voucher JM-99 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '53'
+      - MN411125
+      - Thelairosoma sp. CCDB-31126-F04 voucher USNM:ENT:01343452 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '54'
+      - MK295998
+      - Leptotes pirithous voucher LYC092 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '55'
+      - PQ483903
+      - Frontina laeta mitochondrion, complete genome
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '56'
+      - MK295996
+      - Leptotes pirithous voucher LYC045 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '57'
+      - JQ575975
+      - Tachinidae gen. tachJanzen01 sp. Janzen01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '58'
+      - MK296005
+      - Leptotes pirithous voucher ZF-LY-001567 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '59'
+      - MN140557
+      - Leptotes pirithous voucher RVcoll.12-Q104 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '60'
+      - MH419411
+      - Leptotes pirithous voucher RVcoll.11-H616 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '61'
+      - MK295976
+      - Leptotes pirithous voucher JM-37 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '62'
+      - MK295989
+      - Leptotes pirithous voucher JM-85 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '63'
+      - HM401889
+      - Lepidoptera sp. BOLD:AAG0596 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '64'
+      - MK296024
+      - Leptotes pirithous voucher JM-122 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '65'
+      - MK296004
+      - Leptotes pirithous voucher ZF-LY-001309 cytochrome c oxidase subunit I and cytochrome c oxidase subunit II genes, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '66'
+      - MK295982
+      - Leptotes pirithous voucher JM-70 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '67'
+      - GU699710
+      - Lepidoptera sp. BOLD:AAG0596 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '68'
+      - MK295978
+      - Leptotes pirithous voucher JM-66 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '69'
+      - KP899682
+      - Catharosia cf. nebuosa T481 cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '70'
+      - MH418619
+      - Leptotes pirithous voucher RVcoll16L023 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '71'
+      - MK296000
+      - Leptotes pirithous voucher LYC121 cytochrome c oxidase subunit I gene, partial cds; tRNA-Leu gene, complete sequence; and cytochrome c oxidase subunit II gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '72'
+      - OZ219097
+      - 'Leptotes pirithous genome assembly, organelle: mitochondrion'
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '73'
+      - HQ004615
+      - Leptotes pirithous voucher RVcoll.08-M581 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '74'
+      - JX150319
+      - Cyclophora sp. BOLD:AAP2686 voucher ID 18199 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '122'
+      - 91.0%
+      - '155.109'
+      - '3.25e-35'
+      - 18.7%
+    - - '75'
+      - KF714602
+      - Rhodostrophia vibicaria voucher BC ZSM SS Lep 0086 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '121'
+      - 90.9%
+      - '153.126'
+      - '1.28e-34'
+      - 18.5%
+    - - '76'
+      - HM381360
+      - Rhodostrophia vibicaria voucher TLMF Lep 00444 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '121'
+      - 90.9%
+      - '153.126'
+      - '1.28e-34'
+      - 18.5%
+    - - '77'
+      - KY832857
+      - Agromyzidae sp. BIOUG02376-C08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '155.109'
+      - '3.25e-35'
+      - 19.1%
+    - - '78'
+      - OP160611
+      - Rachiplusia nu isolate Sa19S-20 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '79'
+      - OP160594
+      - Rachiplusia nu isolate Lu21A-7 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '80'
+      - OP160613
+      - Rachiplusia nu isolate Sa19S-22 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '81'
+      - OP160587
+      - Rachiplusia nu isolate MJ21A-9 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '82'
+      - OP160605
+      - Rachiplusia nu isolate Sa19S-11 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '83'
+      - OP160598
+      - Rachiplusia nu isolate Sa19S-4 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '84'
+      - OP160550
+      - Rachiplusia nu isolate LP21S-21 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '85'
+      - GU725096
+      - Eois nr. violada PS-2010 voucher Eo00020 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '86'
+      - OP160553
+      - Rachiplusia nu isolate LP21S-24 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '87'
+      - OP160584
+      - Rachiplusia nu isolate MJ21A-6 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '88'
+      - MT709049
+      - Rachiplusia nu isolate RVL1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '89'
+      - OP160622
+      - Rachiplusia nu isolate Sa19S-37 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '90'
+      - OP160575
+      - Rachiplusia nu isolate SR20A-2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '91'
+      - JX150961
+      - Eois violada group sp. BOLD:AAW5637 voucher ID 22248 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '92'
+      - OP160616
+      - Rachiplusia nu isolate Sa19S-25 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '93'
+      - HM902705
+      - Lepidoptera sp. BOLD:AAH5193 voucher USNM ENT 00662033 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '94'
+      - OP160606
+      - Rachiplusia nu isolate Sa19S-14 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '95'
+      - OP160620
+      - Rachiplusia nu isolate Sa19S-35 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '96'
+      - OP160539
+      - Rachiplusia nu isolate LP21S-4 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '97'
+      - KF261121
+      - Rachiplusia nu voucher Rn426 MtR cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '98'
+      - HM432062
+      - Simopteryx sp. BOLD:AAH2958 voucher ID 16955 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '99'
+      - MK812917
+      - Ecpatia grisescens voucher NO2 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '100'
+      - JN267184
+      - Capusa stenophara voucher 11ANIC-01359 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '101'
+      - OP160556
+      - Rachiplusia nu isolate SR16G-3 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '102'
+      - MN132480
+      - Lepidoptera sp. Lep5593 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '103'
+      - JN267185
+      - Capusa stenophara voucher 11ANIC-01360 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '104'
+      - OP160608
+      - Rachiplusia nu isolate Sa19S-17 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '105'
+      - OP160590
+      - Rachiplusia nu isolate Lu21A-3 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '106'
+      - OP160585
+      - Rachiplusia nu isolate MJ21A-7 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '107'
+      - KY842531
+      - Agromyzidae sp. BIOUG02370-A09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '108'
+      - KC354733
+      - Rachiplusia nu voucher Rn268_RS cytochrome oxidase (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '109'
+      - OP160570
+      - Rachiplusia nu isolate SR19S-2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '110'
+      - KF391228
+      - Capusa stenophara voucher 11ANIC-01362 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '111'
+      - KC354734
+      - Rachiplusia nu voucher Rn269_RS cytochrome oxidase (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '112'
+      - GU725182
+      - Eois nr. violada PS-2010 voucher Eo00158 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '113'
+      - OP160548
+      - Rachiplusia nu isolate LP21S-19 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '114'
+      - OP160586
+      - Rachiplusia nu isolate MJ21A-8 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '115'
+      - OP160545
+      - Rachiplusia nu isolate LP21S-14 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '116'
+      - OP160614
+      - Rachiplusia nu isolate Sa19S-23 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '117'
+      - OP160623
+      - Rachiplusia nu isolate Sa19S-38 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '118'
+      - OP160546
+      - Rachiplusia nu isolate LP21S-15 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '119'
+      - OP160574
+      - Rachiplusia nu isolate SR20A-1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '120'
+      - OP160615
+      - Rachiplusia nu isolate Sa19S-24 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '121'
+      - OP160562
+      - Rachiplusia nu isolate SR16G-9 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '122'
+      - OP160600
+      - Rachiplusia nu isolate Sa19S-6 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '123'
+      - OP160621
+      - Rachiplusia nu isolate Sa19S-36 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '124'
+      - KC354735
+      - Rachiplusia nu voucher Rn270_RS cytochrome oxidase (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '125'
+      - OP160618
+      - Rachiplusia nu isolate Sa19S-33 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '126'
+      - OP160571
+      - Rachiplusia nu isolate SR19S-3 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '127'
+      - GU725140
+      - Eois nr. violada PS-2010 voucher Eo00101 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '128'
+      - GU725324
+      - Eois nr. violada PS-2010 voucher Eo00366 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '129'
+      - MK812912
+      - Ecpatia grisescens voucher NO1 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '130'
+      - OP160561
+      - Rachiplusia nu isolate SR16G-8 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '131'
+      - KF395124
+      - Capusa stenophara voucher 11ANIC-01365 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '132'
+      - OP160609
+      - Rachiplusia nu isolate Sa19S-18 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '133'
+      - OP160610
+      - Rachiplusia nu isolate Sa19S-19 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '134'
+      - OP160589
+      - Rachiplusia nu isolate Lu21A-1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '135'
+      - OP160572
+      - Rachiplusia nu isolate SR19S-4 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '136'
+      - OP160601
+      - Rachiplusia nu isolate Sa19S-7 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '137'
+      - MF637716
+      - Agromyzidae sp. BIOUG21274-E05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '138'
+      - OP160599
+      - Rachiplusia nu isolate Sa19S-5 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '139'
+      - OP160619
+      - Rachiplusia nu isolate Sa19S-34 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '140'
+      - OP160555
+      - Rachiplusia nu isolate SR16G-2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '141'
+      - OP160596
+      - Rachiplusia nu isolate Lu21A-10 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '142'
+      - KF972208
+      - Acrapex sp. 3 GJK-2014 voucher ACASG3738 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '143'
+      - GQ433533
+      - Eois ciocolatina voucher Eo00097 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '144'
+      - OP160580
+      - Rachiplusia nu isolate MJ21S-3 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '145'
+      - MF632691
+      - Agromyzidae sp. BIOUG21283-D04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '146'
+      - OP160626
+      - Rachiplusia nu isolate Go21T-3 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '147'
+      - OP160544
+      - Rachiplusia nu isolate LP21S-11 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '148'
+      - OP160540
+      - Rachiplusia nu isolate LP21S-5 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '149'
+      - OP160625
+      - Rachiplusia nu isolate Go21T-2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '150'
+      - OP160554
+      - Rachiplusia nu isolate SR16G-1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '151'
+      - OP160604
+      - Rachiplusia nu isolate Sa19S-10 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '152'
+      - MT709027
+      - Rachiplusia nu isolate RPY2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '153'
+      - OP160582
+      - Rachiplusia nu isolate MJ21A-1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '154'
+      - OP160541
+      - Rachiplusia nu isolate LP21S-6 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '155'
+      - JF854981
+      - Pseudoplusia includens voucher MMZ0373 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '156'
+      - OP160538
+      - Rachiplusia nu isolate LP21S-1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '157'
+      - KU380809
+      - Eois ambarilla voucher ID 15604 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '158'
+      - OP160597
+      - Rachiplusia nu isolate Sa19S-3 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '159'
+      - OP160617
+      - Rachiplusia nu isolate Sa19S-27 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '160'
+      - OP160547
+      - Rachiplusia nu isolate LP21S-16 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '161'
+      - OP160568
+      - Rachiplusia nu isolate SR17A-6 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '162'
+      - OP160543
+      - Rachiplusia nu isolate LP21S-10 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '163'
+      - OP160592
+      - Rachiplusia nu isolate Lu21A-5 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '164'
+      - MZ328128
+      - Rachiplusia nu isolate 01 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '165'
+      - OP160579
+      - Rachiplusia nu isolate MJ21S-2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '166'
+      - OP160591
+      - Rachiplusia nu isolate Lu21A-4 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '167'
+      - OP160602
+      - Rachiplusia nu isolate Sa19S-8 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '168'
+      - OP160552
+      - Rachiplusia nu isolate LP21S-23 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '169'
+      - OP160603
+      - Rachiplusia nu isolate Sa19S-9 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '170'
+      - HQ949554
+      - Oruza lithochroma voucher 10ANIC-06248 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '171'
+      - OP160549
+      - Rachiplusia nu isolate LP21S-20 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '172'
+      - OP160569
+      - Rachiplusia nu isolate SR19S-1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '173'
+      - OP160607
+      - Rachiplusia nu isolate Sa19S-16 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '174'
+      - OP160563
+      - Rachiplusia nu isolate SR17A-1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '125'
+      - 90.4%
+      - '153.126'
+      - '1.28e-34'
+      - 19.1%
+    - - '175'
+      - KU874920
+      - Eana osseana voucher KWP:Ento:15036 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '124'
+      - 90.3%
+      - '153.126'
+      - '1.28e-34'
+      - 19.0%
+    - - '176'
+      - AY336026
+      - Oceanobdella sp. PT-2003 isolate Ocean_Pi3 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '155'
+      - 89.1%
+      - '172.949'
+      - '1.39e-40'
+      - 23.7%
+    - - '177'
+      - KT000569
+      - Circassina lasistana voucher ZMH-96371-2197 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 88.6%
+      - '180.878'
+      - '5.68e-43'
+      - 25.6%
+    - - '178'
+      - KT000552
+      - Circassina frutis frutis voucher ZMH-100291-1730 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 88.6%
+      - '180.878'
+      - '5.68e-43'
+      - 25.6%
+    - - '179'
+      - KT000534
+      - Circassina frutis veselyi voucher ZMH-81830-1540 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 88.6%
+      - '180.878'
+      - '5.68e-43'
+      - 25.6%
+    - - '180'
+      - KT000568
+      - Circassina lasistana voucher ZMH-96371-2196 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 88.6%
+      - '180.878'
+      - '5.68e-43'
+      - 25.6%
+    - - '181'
+      - MW059094
+      - Poecilosclerida sp. 5 JV-2020 voucher KBOA061118128 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '156'
+      - 88.5%
+      - '167.002'
+      - '8.55e-39'
+      - 23.9%
+    - - '182'
+      - KY270048
+      - Nigma flavescens voucher ZFMK-TIS-20892 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '155'
+      - 88.5%
+      - '165.02'
+      - '3.38e-38'
+      - 23.7%
+    - - '183'
+      - KY268594
+      - Nigma flavescens voucher ZFMK-TIS-18513 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '155'
+      - 88.5%
+      - '165.02'
+      - '3.38e-38'
+      - 23.7%
+    - - '184'
+      - KY269353
+      - Nigma flavescens voucher ZFMK-TIS-7169 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '155'
+      - 88.5%
+      - '165.02'
+      - '3.38e-38'
+      - 23.7%
+    - - '185'
+      - KY268752
+      - Nigma flavescens voucher ZFMK-TIS-18512 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '155'
+      - 88.5%
+      - '165.02'
+      - '3.38e-38'
+      - 23.7%
+    - - '186'
+      - KY268508
+      - Nigma flavescens voucher GBOL-26201 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '155'
+      - 88.5%
+      - '165.02'
+      - '3.38e-38'
+      - 23.7%
+    - - '187'
+      - KX537103
+      - Nigma flavescens voucher BC ZSM ARA 00304 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '155'
+      - 88.5%
+      - '165.02'
+      - '3.38e-38'
+      - 23.7%
+    - - '188'
+      - KY269998
+      - Nigma flavescens voucher ZFMK-TIS-2516845 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '155'
+      - 88.5%
+      - '165.02'
+      - '3.38e-38'
+      - 23.7%
+    - - '189'
+      - KY268502
+      - Nigma flavescens voucher ZFMK-TIS-2280 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '155'
+      - 88.5%
+      - '165.02'
+      - '3.38e-38'
+      - 23.7%
+    - - '190'
+      - KX536886
+      - Nigma flavescens voucher BC ZSM ARA 00305 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '155'
+      - 88.5%
+      - '165.02'
+      - '3.38e-38'
+      - 23.7%
+    - - '191'
+      - KT000505
+      - Circassina frutis circassica voucher ZMH-81655-1510 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 88.0%
+      - '172.949'
+      - '1.39e-40'
+      - 25.6%
+    - - '192'
+      - KT000523
+      - Circassina frutis frutis voucher ZMH-81951-1528 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 88.0%
+      - '172.949'
+      - '1.39e-40'
+      - 25.6%
+    - - '193'
+      - KT000511
+      - Circassina frutis veselyi voucher ZMH-81700-1516 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 88.0%
+      - '172.949'
+      - '1.39e-40'
+      - 25.6%
+    - - '194'
+      - KT000554
+      - Circassina frutis frutis voucher ZMH-100384-1732 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 88.0%
+      - '172.949'
+      - '1.39e-40'
+      - 25.6%
+    - - '195'
+      - MZ622729
+      - Agromyza albipennis voucher jka09-05816 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '155'
+      - 87.7%
+      - '157.091'
+      - '8.23e-36'
+      - 23.7%
+    - - '196'
+      - MF982142
+      - Arion sp. USCM6391 cytochrome oxidase subunit 1 (cox1) gene, partial cds; mitochondrial
+      - '155'
+      - 87.7%
+      - '157.091'
+      - '8.23e-36'
+      - 23.7%
+    - - '197'
+      - KT000561
+      - Circassina frutis veselyi voucher ZMH-100642-1739 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 87.4%
+      - '165.02'
+      - '3.38e-38'
+      - 25.6%
+    - - '198'
+      - KT000512
+      - Circassina frutis veselyi voucher ZMH-81752-1517 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 87.4%
+      - '165.02'
+      - '3.38e-38'
+      - 25.6%
+    - - '199'
+      - KT000559
+      - Circassina frutis veselyi voucher ZMH-100474-1737 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '167'
+      - 87.4%
+      - '165.02'
+      - '3.38e-38'
+      - 25.6%
+    - - '200'
+      - JX911300
+      - Eobania vermiculata isolate Ev cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '173'
+      - 87.3%
+      - '168.984'
+      - '2.16e-39'
+      - 26.5%
+    - - '201'
+      - MN241261
+      - Eobania vermiculata voucher EHUMC-2274 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '173'
+      - 87.3%
+      - '168.984'
+      - '2.16e-39'
+      - 26.5%
+    - - '202'
+      - PX024690
+      - Arion ater voucher USCM-13596 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '158'
+      - 87.3%
+      - '155.109'
+      - '3.25e-35'
+      - 24.2%
+    - - '203'
+      - EU512135
+      - Glossodoris sp. 7 SU-2008 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '189'
+      - 85.7%
+      - '161.055'
+      - '5.27e-37'
+      - 28.9%
+    - - '204'
+      - MN241305
+      - Otala xanthodon voucher MVHN-2171 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '254'
+      - 84.3%
+      - '186.825'
+      - '9.22e-45'
+      - 38.9%
+    - - '205'
+      - JF514633
+      - Bulimulus diaphanus cytochrome oxidase subunit I (CO1) gene, partial cds; mitochondrial
+      - '644'
+      - 84.2%
+      - '468.306'
+      - '1.70e-129'
+      - 98.6%
+    - - '206'
+      - KY249175
+      - Globorhagada confusa voucher AM:S58483_Ht cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '272'
+      - 84.2%
+      - '198.718'
+      - '2.42e-48'
+      - 41.7%
+    - - '207'
+      - MZ559020
+      - Monadenia fidelis voucher OSAC:0001259203 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '263'
+      - 84.1%
+      - '188.807'
+      - '2.33e-45'
+      - 40.3%
+    - - '208'
+      - MZ559098
+      - Monadenia fidelis voucher OSAC:0001259244 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '263'
+      - 84.1%
+      - '188.807'
+      - '2.33e-45'
+      - 40.3%
+    - - '209'
+      - MZ559101
+      - Monadenia fidelis voucher OSAC:0001259243 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '263'
+      - 84.1%
+      - '188.807'
+      - '2.33e-45'
+      - 40.3%
+    - - '210'
+      - MZ559096
+      - Monadenia fidelis voucher OSAC:0001259240 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '263'
+      - 84.1%
+      - '188.807'
+      - '2.33e-45'
+      - 40.3%
+    - - '211'
+      - KU869780
+      - Helix sp. RAL1 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '293'
+      - 84.0%
+      - '208.63'
+      - '2.52e-51'
+      - 44.9%
+    - - '212'
+      - KM612023
+      - Allogona lombardii voucher BIOUG00775-A09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '275'
+      - 83.7%
+      - '188.807'
+      - '2.33e-45'
+      - 42.1%
+    - - '213'
+      - KM612076
+      - Allogona lombardii voucher BIOUG00774-B05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '275'
+      - 83.7%
+      - '188.807'
+      - '2.33e-45'
+      - 42.1%
+    - - '214'
+      - PP920074
+      - Drymaeus magus voucher Drymaeus_aff_magus_RP cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '648'
+      - 83.3%
+      - '428.661'
+      - '1.46e-117'
+      - 99.2%
+    - - '215'
+      - KP085376
+      - Globorhagada sp. WAM S49595 clone a cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '275'
+      - 83.3%
+      - '180.878'
+      - '5.68e-43'
+      - 42.1%
+    - - '216'
+      - PP920073
+      - Drymaeus magus voucher Drymaeus_aff_magus_MZSP cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '648'
+      - 83.2%
+      - '420.732'
+      - '3.56e-115'
+      - 99.2%
+    - - '217'
+      - PP920076
+      - Drymaeus magus voucher Drymaeus_cf_magus_RP cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '648'
+      - 83.2%
+      - '420.732'
+      - '3.56e-115'
+      - 99.2%
+    - - '218'
+      - PP920078
+      - Drymaeus magus voucher Drymaeus_magus_MZSP cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '648'
+      - 83.2%
+      - '420.732'
+      - '3.56e-115'
+      - 99.2%
+    - - '219'
+      - LN515537
+      - Stagnicola montenegrinus mitochondrial partial COI gene for cytochrome oxidase subunit 1, specimen voucher SNSD Moll S2313
+      - '290'
+      - 83.1%
+      - '186.825'
+      - '9.22e-45'
+      - 44.4%
+    - - '220'
+      - MZ559008
+      - Monadenia fidelis voucher OSAC:0001259065 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '263'
+      - 83.0%
+      - '165.02'
+      - '3.38e-38'
+      - 40.3%
+    - - '221'
+      - MZ559006
+      - Monadenia fidelis voucher OSAC:0001259063 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '263'
+      - 83.0%
+      - '165.02'
+      - '3.38e-38'
+      - 40.3%
+    - - '222'
+      - ON603555
+      - Stagnicola montenegrinus voucher RMBH MLym763 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '290'
+      - 82.8%
+      - '178.896'
+      - '2.25e-42'
+      - 44.4%
+    - - '223'
+      - MZ559011
+      - Monadenia fidelis voucher OSAC:0001259051 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '261'
+      - 82.8%
+      - '161.055'
+      - '5.27e-37'
+      - 40.0%
+    - - '224'
+      - MZ559012
+      - Monadenia fidelis voucher OSAC:0001259052 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '261'
+      - 82.8%
+      - '161.055'
+      - '5.27e-37'
+      - 40.0%
+    - - '225'
+      - KP117236
+      - Bulimulus sp. ASHB-2015 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '647'
+      - 82.7%
+      - '394.962'
+      - '2.04e-107'
+      - 99.1%
+    - - '226'
+      - OP361048
+      - Rabdotus dealbatus voucher UF 328358 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '648'
+      - 82.5%
+      - '381.087'
+      - '3.06e-103'
+      - 99.2%
+    - - '227'
+      - AY150074
+      - Succinea lumbalis isolate SL1 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial gene for mitochondrial product
+      - '548'
+      - 82.4%
+      - '317.654'
+      - '3.81e-84'
+      - 83.9%
+    - - '228'
+      - KC608325
+      - Paraba phocaica voucher MZUSP PL 1200 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '290'
+      - 82.4%
+      - '170.967'
+      - '5.47e-40'
+      - 44.4%
+    - - '229'
+      - OM142453
+      - Hemiplecta siamensis voucher 14011 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 82.3%
+      - '377.122'
+      - '4.78e-102'
+      - 99.5%
+    - - '230'
+      - MT357166
+      - Haploptychius sp. 2 TS-2020 voucher CUMZ
+      - '554'
+      - 82.3%
+      - '321.619'
+      - '2.44e-85'
+      - 84.8%
+    - - '231'
+      - OM142459
+      - Hemiplecta siamensis voucher 14016 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 82.2%
+      - '369.193'
+      - '1.16e-99'
+      - 99.5%
+    - - '232'
+      - MN073662
+      - Stanisicarion freycineti isolate Y930 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 82.2%
+      - '369.193'
+      - '1.16e-99'
+      - 99.5%
+    - - '233'
+      - MN073618
+      - Fastosarion minerva isolate Y639 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 82.2%
+      - '369.193'
+      - '1.16e-99'
+      - 99.5%
+    - - '234'
+      - MN073574
+      - Stanisicarion freycineti isolate Y440 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 82.2%
+      - '369.193'
+      - '1.16e-99'
+      - 99.5%
+    - - '235'
+      - MK858423
+      - Cryptozona siamensis isolate Cs37MKM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '236'
+      - MK858416
+      - Cryptozona siamensis isolate Cs28BRM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '237'
+      - MK858428
+      - Cryptozona siamensis isolate Cs47CPN TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '238'
+      - MK858414
+      - Cryptozona siamensis isolate Cs26BRM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '239'
+      - MK858436
+      - Cryptozona siamensis isolate Cs99LEI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '240'
+      - MK858459
+      - Cryptozona siamensis isolate Cs318NBP TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '241'
+      - MK858460
+      - Cryptozona siamensis isolate Cs319NBP TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '242'
+      - MK858457
+      - Cryptozona siamensis isolate Cs312NBP TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '243'
+      - MK858443
+      - Cryptozona siamensis isolate Cs176CRI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '244'
+      - MK858458
+      - Cryptozona siamensis isolate Cs317NBP TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '245'
+      - MK858430
+      - Cryptozona siamensis isolate Cs50CPN TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '246'
+      - MK858450
+      - Cryptozona siamensis isolate Cs221CPM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '247'
+      - MK858413
+      - Cryptozona siamensis isolate Cs24BRM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '248'
+      - MK858452
+      - Cryptozona siamensis isolate Cs224CPM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '249'
+      - MK858437
+      - Cryptozona siamensis isolate Cs100LEI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.2%
+      - '339.459'
+      - '1.04e-90'
+      - 91.7%
+    - - '250'
+      - AF199086
+      - Gyraulus chinensis cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial gene for mitochondrial product
+      - '350'
+      - 82.2%
+      - '194.754'
+      - '3.78e-47'
+      - 53.6%
+    - - '251'
+      - KY249196
+      - Globorhagada sp. SYM voucher WAM:S49599b cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '275'
+      - 82.2%
+      - '157.091'
+      - '8.23e-36'
+      - 42.1%
+    - - '252'
+      - KY662432
+      - Parmavitrina disposita voucher QM MO44334 cytochrome c oxidase subunit 1 gene, partial cds; mitochondrial
+      - '647'
+      - 82.1%
+      - '363.246'
+      - '7.18e-98'
+      - 99.1%
+    - - '253'
+      - KY662391
+      - Parmavitrina disposita voucher QM MO47512 cytochrome c oxidase subunit 1 gene, partial cds; mitochondrial
+      - '647'
+      - 82.1%
+      - '363.246'
+      - '7.18e-98'
+      - 99.1%
+    - - '254'
+      - MW532770
+      - Anguispira nimapuna isolate MA18BG00837_1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.1%
+      - '337.477'
+      - '4.11e-90'
+      - 92.2%
+    - - '255'
+      - MW532775
+      - Anguispira nimapuna isolate MA24AG00867 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.1%
+      - '337.477'
+      - '4.11e-90'
+      - 92.2%
+    - - '256'
+      - MW532794
+      - Anguispira nimapuna isolate MA28AG01355 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.1%
+      - '337.477'
+      - '4.11e-90'
+      - 92.2%
+    - - '257'
+      - MW532773
+      - Anguispira nimapuna isolate UN6DG00932_2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.1%
+      - '337.477'
+      - '4.11e-90'
+      - 92.2%
+    - - '258'
+      - MW532780
+      - Anguispira nimapuna isolate MA25DG01419 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.1%
+      - '337.477'
+      - '4.11e-90'
+      - 92.2%
+    - - '259'
+      - MW532776
+      - Anguispira nimapuna isolate MA45AG00783 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.1%
+      - '337.477'
+      - '4.11e-90'
+      - 92.2%
+    - - '260'
+      - MW532772
+      - Anguispira nimapuna isolate UN6DG00932_1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.1%
+      - '337.477'
+      - '4.11e-90'
+      - 92.2%
+    - - '261'
+      - OM142455
+      - Hemiplecta siamensis voucher 14013 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 82.0%
+      - '361.264'
+      - '2.84e-97'
+      - 99.5%
+    - - '262'
+      - MT364992
+      - Cryptozona siamensis voucher CUMZ7240 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 82.0%
+      - '361.264'
+      - '2.84e-97'
+      - 99.5%
+    - - '263'
+      - PP854925
+      - Setomedea monteithi isolate L228 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '653'
+      - 82.0%
+      - '359.282'
+      - '1.12e-96'
+      - 100.0%
+    - - '264'
+      - MK858429
+      - Cryptozona siamensis isolate Cs48CPN TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.0%
+      - '331.53'
+      - '2.53e-88'
+      - 91.7%
+    - - '265'
+      - MK858415
+      - Cryptozona siamensis isolate Cs27BRM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.0%
+      - '331.53'
+      - '2.53e-88'
+      - 91.7%
+    - - '266'
+      - MK858422
+      - Cryptozona siamensis isolate Cs36MKM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.0%
+      - '331.53'
+      - '2.53e-88'
+      - 91.7%
+    - - '267'
+      - MK858426
+      - Cryptozona siamensis isolate Cs45CPN TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.0%
+      - '331.53'
+      - '2.53e-88'
+      - 91.7%
+    - - '268'
+      - MK858421
+      - Cryptozona siamensis isolate Cs35MKM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 82.0%
+      - '331.53'
+      - '2.53e-88'
+      - 91.7%
+    - - '269'
+      - MW532769
+      - Anguispira nimapuna isolate MA8CG00834 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.0%
+      - '329.548'
+      - '1.00e-87'
+      - 92.2%
+    - - '270'
+      - MW532766
+      - Anguispira nimapuna isolate MA36DG01586 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.0%
+      - '329.548'
+      - '1.00e-87'
+      - 92.2%
+    - - '271'
+      - MW532785
+      - Anguispira nimapuna isolate MA32BG00851 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.0%
+      - '329.548'
+      - '1.00e-87'
+      - 92.2%
+    - - '272'
+      - MW532809
+      - Anguispira nimapuna isolate UN5DG00780 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 82.0%
+      - '329.548'
+      - '1.00e-87'
+      - 92.2%
+    - - '273'
+      - PV176515
+      - Parmarion martensi voucher Parmarion_martensi_MZB.Gst.24193_MJB7 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '515'
+      - 82.0%
+      - '283.956'
+      - '5.31e-74'
+      - 78.9%
+    - - '274'
+      - MW532815
+      - Anguispira nimapuna isolate MA42DG01646 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '449'
+      - 82.0%
+      - '248.275'
+      - '2.93e-63'
+      - 68.8%
+    - - '275'
+      - KY662405
+      - Parmavitrina disposita voucher AM_C460268 cytochrome c oxidase subunit 1 gene, partial cds; mitochondrial
+      - '647'
+      - 81.9%
+      - '355.317'
+      - '1.75e-95'
+      - 99.1%
+    - - '276'
+      - KY662437
+      - Parmavitrina planilabris voucher AM C168849 cytochrome c oxidase subunit 1 gene, partial cds; mitochondrial
+      - '647'
+      - 81.9%
+      - '355.317'
+      - '1.75e-95'
+      - 99.1%
+    - - '277'
+      - OM142460
+      - Hemiplecta siamensis voucher 14018 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.9%
+      - '353.335'
+      - '6.92e-95'
+      - 99.5%
+    - - '278'
+      - OM142452
+      - Hemiplecta siamensis voucher 14006 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.9%
+      - '353.335'
+      - '6.92e-95'
+      - 99.5%
+    - - '279'
+      - MF983633
+      - Macrochlamys sp. FLMNH 494021 voucher FLMNH494021 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 81.9%
+      - '353.335'
+      - '6.92e-95'
+      - 99.5%
+    - - '280'
+      - OM142461
+      - Hemiplecta siamensis voucher 14019 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.9%
+      - '353.335'
+      - '6.92e-95'
+      - 99.5%
+    - - '281'
+      - MF983637
+      - Macrochlamys resplendens voucher FLMNH494142 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '647'
+      - 81.9%
+      - '347.388'
+      - '4.27e-93'
+      - 99.1%
+    - - '282'
+      - MW532761
+      - Anguispira nimapuna isolate MA38BG01662_1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 81.9%
+      - '329.548'
+      - '1.00e-87'
+      - 92.2%
+    - - '283'
+      - MK851180
+      - Coneuplecta calculosa voucher KPH01977.01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '602'
+      - 81.9%
+      - '329.548'
+      - '1.00e-87'
+      - 92.2%
+    - - '284'
+      - MW532786
+      - Anguispira nimapuna isolate UF_444779 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 81.9%
+      - '329.548'
+      - '1.00e-87'
+      - 92.2%
+    - - '285'
+      - MW532793
+      - Anguispira nimapuna isolate MA28AG01412 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 81.9%
+      - '329.548'
+      - '1.00e-87'
+      - 92.2%
+    - - '286'
+      - MK858433
+      - Cryptozona siamensis isolate Cs77NPT TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.9%
+      - '323.601'
+      - '6.18e-86'
+      - 91.7%
+    - - '287'
+      - MK858432
+      - Cryptozona siamensis isolate Cs75NPT TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.9%
+      - '323.601'
+      - '6.18e-86'
+      - 91.7%
+    - - '288'
+      - MK858434
+      - Cryptozona siamensis isolate Cs78NPT TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.9%
+      - '323.601'
+      - '6.18e-86'
+      - 91.7%
+    - - '289'
+      - MN073569
+      - Fastosarion papillosus isolate Y405 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 81.9%
+      - '295.849'
+      - '1.40e-77'
+      - 85.3%
+    - - '290'
+      - MN654048
+      - Parmacochlea smithi isolate Y902 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 81.8%
+      - '353.335'
+      - '6.92e-95'
+      - 99.5%
+    - - '291'
+      - MN792588
+      - Anguispira nimapuna voucher FMNH 386201 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.8%
+      - '353.335'
+      - '6.92e-95'
+      - 99.5%
+    - - '292'
+      - MH819400
+      - Eurychlamys sp. BNHS GAS 64 cytochrome c oxidase subunit 1 gene, partial cds; mitochondrial
+      - '653'
+      - 81.8%
+      - '351.353'
+      - '2.73e-94'
+      - 100.0%
+    - - '293'
+      - MT364993
+      - Cryptozona siamensis voucher CUMZ7239 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.8%
+      - '345.406'
+      - '1.69e-92'
+      - 99.5%
+    - - '294'
+      - MK858427
+      - Cryptozona siamensis isolate Cs46CPN TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.8%
+      - '323.601'
+      - '6.18e-86'
+      - 91.7%
+    - - '295'
+      - MK858445
+      - Cryptozona siamensis isolate Cs185CMI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.8%
+      - '323.601'
+      - '6.18e-86'
+      - 91.7%
+    - - '296'
+      - MK858419
+      - Cryptozona siamensis isolate Cs32PNB TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.8%
+      - '323.601'
+      - '6.18e-86'
+      - 91.7%
+    - - '297'
+      - MK858431
+      - Cryptozona siamensis isolate Cs72NPT TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.8%
+      - '323.601'
+      - '6.18e-86'
+      - 91.7%
+    - - '298'
+      - MK858454
+      - Cryptozona siamensis isolate Cs277SNI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.8%
+      - '323.601'
+      - '6.18e-86'
+      - 91.7%
+    - - '299'
+      - MK858456
+      - Cryptozona siamensis isolate Cs280SNI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.8%
+      - '323.601'
+      - '6.18e-86'
+      - 91.7%
+    - - '300'
+      - MK858455
+      - Cryptozona siamensis isolate Cs278SNI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.8%
+      - '323.601'
+      - '6.18e-86'
+      - 91.7%
+    - - '301'
+      - MW532765
+      - Anguispira nimapuna isolate MA36DG01587 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 81.8%
+      - '321.619'
+      - '2.44e-85'
+      - 92.2%
+    - - '302'
+      - MW532756
+      - Anguispira nimapuna isolate UN5CG00781_1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 81.8%
+      - '321.619'
+      - '2.44e-85'
+      - 92.2%
+    - - '303'
+      - MW532757
+      - Anguispira nimapuna isolate UN5CG00781_2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 81.8%
+      - '321.619'
+      - '2.44e-85'
+      - 92.2%
+    - - '304'
+      - MW532795
+      - Anguispira nimapuna isolate MA16AG01394_1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 81.8%
+      - '321.619'
+      - '2.44e-85'
+      - 92.2%
+    - - '305'
+      - LC901298
+      - Parasitala reinhardti TT385 mitochondrial COI gene for cytochrome c oxidase subunit 1, partial cds
+      - '650'
+      - 81.7%
+      - '345.406'
+      - '1.69e-92'
+      - 99.5%
+    - - '306'
+      - MH819398
+      - Eurychlamys sp. BNHS GAS 62 cytochrome c oxidase subunit 1 gene, partial cds; mitochondrial
+      - '653'
+      - 81.7%
+      - '343.424'
+      - '6.66e-92'
+      - 100.0%
+    - - '307'
+      - MW532781
+      - Anguispira nimapuna isolate MA44CG00884 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 81.7%
+      - '321.619'
+      - '2.44e-85'
+      - 92.2%
+    - - '308'
+      - MW532759
+      - Anguispira nimapuna isolate MA27CG01407_1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 81.7%
+      - '321.619'
+      - '2.44e-85'
+      - 92.2%
+    - - '309'
+      - MW532774
+      - Anguispira nimapuna isolate MA24BG00800 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '602'
+      - 81.7%
+      - '321.619'
+      - '2.44e-85'
+      - 92.2%
+    - - '310'
+      - MK858409
+      - Cryptozona siamensis isolate Cs5PLK TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.7%
+      - '315.672'
+      - '1.51e-83'
+      - 91.7%
+    - - '311'
+      - MK858410
+      - Cryptozona siamensis isolate Cs7PLK TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.7%
+      - '315.672'
+      - '1.51e-83'
+      - 91.7%
+    - - '312'
+      - MK858412
+      - Cryptozona siamensis isolate Cs10PLK TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.7%
+      - '315.672'
+      - '1.51e-83'
+      - 91.7%
+    - - '313'
+      - MK858444
+      - Cryptozona siamensis isolate Cs181CMI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.7%
+      - '315.672'
+      - '1.51e-83'
+      - 91.7%
+    - - '314'
+      - MK858438
+      - Cryptozona siamensis isolate Cs101LEI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.7%
+      - '315.672'
+      - '1.51e-83'
+      - 91.7%
+    - - '315'
+      - MK858411
+      - Cryptozona siamensis isolate Cs8PLK TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.7%
+      - '315.672'
+      - '1.51e-83'
+      - 91.7%
+    - - '316'
+      - MT357169
+      - Haploptychius sp. 2 TS-2020 voucher CUMZ
+      - '557'
+      - 81.7%
+      - '295.849'
+      - '1.40e-77'
+      - 85.3%
+    - - '317'
+      - MW703625
+      - Macrochlamys mitis voucher 7917 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.6%
+      - '337.477'
+      - '4.11e-90'
+      - 99.5%
+    - - '318'
+      - MF983657
+      - Ovachlamys sp. FLMNH 494050 voucher FLMNH494050 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '637'
+      - 81.6%
+      - '335.495'
+      - '1.62e-89'
+      - 97.5%
+    - - '319'
+      - MW532777
+      - Anguispira nimapuna isolate MA45AG00831 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '315.672'
+      - '1.51e-83'
+      - 91.7%
+    - - '320'
+      - MK858439
+      - Cryptozona siamensis isolate Cs104LEI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '321'
+      - MK858451
+      - Cryptozona siamensis isolate Cs223CPM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '322'
+      - MK858418
+      - Cryptozona siamensis isolate Cs30PNB TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '323'
+      - MK858442
+      - Cryptozona siamensis isolate Cs171CRI TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '324'
+      - MK858417
+      - Cryptozona siamensis isolate Cs29PNB TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '325'
+      - MK858424
+      - Cryptozona siamensis isolate Cs38MKM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '326'
+      - MK858420
+      - Cryptozona siamensis isolate Cs33PNB TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '327'
+      - MK858446
+      - Cryptozona siamensis isolate Cs212PTE TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '328'
+      - MK858447
+      - Cryptozona siamensis isolate Cs213PTE TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '329'
+      - MK858449
+      - Cryptozona siamensis isolate Cs215PTE TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '330'
+      - MK858453
+      - Cryptozona siamensis isolate Cs225CPM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '331'
+      - MK858448
+      - Cryptozona siamensis isolate Cs214PTE TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '332'
+      - MK858425
+      - Cryptozona siamensis isolate Cs39MKM TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '333'
+      - MK858435
+      - Cryptozona siamensis isolate Cs84UTT TH cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '599'
+      - 81.6%
+      - '307.743'
+      - '3.67e-81'
+      - 91.7%
+    - - '334'
+      - MT357167
+      - Haploptychius sp. 2 TS-2020 voucher CUMZ
+      - '554'
+      - 81.6%
+      - '289.902'
+      - '8.61e-76'
+      - 84.8%
+    - - '335'
+      - FJ262246
+      - Natalina beyrichi isolate W4125 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 81.6%
+      - '289.902'
+      - '8.61e-76'
+      - 84.8%
+    - - '336'
+      - MN654028
+      - Parmacochlea smithi isolate Y329 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 81.5%
+      - '337.477'
+      - '4.11e-90'
+      - 99.5%
+    - - '337'
+      - MH465638
+      - Bostryx primigenius voucher RMNH:MOL:201572 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '648'
+      - 81.5%
+      - '333.512'
+      - '6.42e-89'
+      - 99.2%
+    - - '338'
+      - OP361005
+      - Aposcutalus atlanticus voucher MZSP 143832 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '647'
+      - 81.5%
+      - '331.53'
+      - '2.53e-88'
+      - 99.1%
+    - - '339'
+      - MT894119
+      - Sarika solemi voucher 7911.2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.5%
+      - '329.548'
+      - '1.00e-87'
+      - 99.5%
+    - - '340'
+      - JF514627
+      - Neopetraeus tessellatus cytochrome oxidase subunit I (CO1) gene, partial cds; mitochondrial
+      - '557'
+      - 81.5%
+      - '291.885'
+      - '2.18e-76'
+      - 85.3%
+    - - '341'
+      - MT364987
+      - Tanychlamys caverna voucher CUMZ7111 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '554'
+      - 81.5%
+      - '281.973'
+      - '2.10e-73'
+      - 84.8%
+    - - '342'
+      - MN807149
+      - Platevindex luteus isolate 3225 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '335'
+      - 81.5%
+      - '172.949'
+      - '1.39e-40'
+      - 51.3%
+    - - '343'
+      - MW703621
+      - Macrochlamys mitis voucher 7921.1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.4%
+      - '329.548'
+      - '1.00e-87'
+      - 99.5%
+    - - '344'
+      - MT894118
+      - Sarika solemi voucher 7503 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.4%
+      - '329.548'
+      - '1.00e-87'
+      - 99.5%
+    - - '345'
+      - MN073648
+      - Fastosarion papillosus isolate Y851 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 81.4%
+      - '329.548'
+      - '1.00e-87'
+      - 99.5%
+    - - '346'
+      - MT894091
+      - Sarika lactospira voucher 7291.1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.4%
+      - '321.619'
+      - '2.44e-85'
+      - 99.5%
+    - - '347'
+      - PV478749
+      - Malacolimax wiktori isolate D1123 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '653'
+      - 81.3%
+      - '327.565'
+      - '3.96e-87'
+      - 100.0%
+    - - '348'
+      - OM142456
+      - Hemiplecta siamensis voucher 14002 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.3%
+      - '321.619'
+      - '2.44e-85'
+      - 99.5%
+    - - '349'
+      - MW703622
+      - Macrochlamys mitis voucher 7921.2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.3%
+      - '321.619'
+      - '2.44e-85'
+      - 99.5%
+    - - '350'
+      - MH248113
+      - Nitor sp. 5 FK-2017 isolate Y631 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '648'
+      - 81.3%
+      - '317.654'
+      - '3.81e-84'
+      - 99.2%
+    - - '351'
+      - MH248110
+      - Nitor sp. 5 FK-2017 isolate Y397 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '648'
+      - 81.3%
+      - '317.654'
+      - '3.81e-84'
+      - 99.2%
+    - - '352'
+      - MT357168
+      - Haploptychius sp. 2 TS-2020 voucher CUMZ
+      - '557'
+      - 81.3%
+      - '279.991'
+      - '8.29e-73'
+      - 85.3%
+    - - '353'
+      - MN073611
+      - Fastosarion minerva isolate Y599 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 81.2%
+      - '321.619'
+      - '2.44e-85'
+      - 99.5%
+    - - '354'
+      - MT894083
+      - Sarika kawtaoensis voucher 7759 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.2%
+      - '313.69'
+      - '5.95e-83'
+      - 99.5%
+    - - '355'
+      - MT364985
+      - Tanychlamys tanymentula voucher CUMZ7119 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '557'
+      - 81.2%
+      - '272.062'
+      - '2.02e-70'
+      - 85.3%
+    - - '356'
+      - MT364939
+      - Taphrenalla macrosulcata voucher CUMZ7162.3 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '557'
+      - 81.2%
+      - '272.062'
+      - '2.02e-70'
+      - 85.3%
+    - - '357'
+      - MT364937
+      - Taphrenalla macrosulcata voucher CUMZ7162.1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '557'
+      - 81.2%
+      - '272.062'
+      - '2.02e-70'
+      - 85.3%
+    - - '358'
+      - MN073610
+      - Fastosarion minerva isolate Y598 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 81.1%
+      - '313.69'
+      - '5.95e-83'
+      - 99.5%
+    - - '359'
+      - OP425779
+      - Palmervillea elevata isolate Y638 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '653'
+      - 81.1%
+      - '311.707'
+      - '2.35e-82'
+      - 100.0%
+    - - '360'
+      - OP361055
+      - Simpulopsis tryoni voucher MZSP 106539 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '554'
+      - 81.1%
+      - '266.115'
+      - '1.25e-68'
+      - 84.8%
+    - - '361'
+      - GU391049
+      - Ferrissia rivularis isolate WAS1 cytochrome oxidase I gene, partial cds; mitochondrial
+      - '554'
+      - 81.1%
+      - '266.115'
+      - '1.25e-68'
+      - 84.8%
+    - - '362'
+      - MT894069
+      - Sarika dohrniana voucher 7627 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.0%
+      - '305.761'
+      - '1.45e-80'
+      - 99.5%
+    - - '363'
+      - MT894090
+      - Sarika lactospira voucher 7287.2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 81.0%
+      - '305.761'
+      - '1.45e-80'
+      - 99.5%
+    - - '364'
+      - MW649942
+      - Amphidromus dautzenbergi voucher VTAD5_Aegistohadra_dautzenbergi cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '635'
+      - 81.0%
+      - '299.814'
+      - '8.94e-79'
+      - 97.2%
+    - - '365'
+      - KT602790
+      - Brachypodella caymanensis voucher DUW01348 cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 81.0%
+      - '264.133'
+      - '4.93e-68'
+      - 85.3%
+    - - '366'
+      - HQ204422
+      - Noricella oreinos isolate 999_32 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 81.0%
+      - '258.186'
+      - '3.04e-66'
+      - 84.8%
+    - - '367'
+      - HQ204420
+      - Noricella oreinos isolate 857_32 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 81.0%
+      - '258.186'
+      - '3.04e-66'
+      - 84.8%
+    - - '368'
+      - FJ160660
+      - Everettia klemmantanica voucher P935 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '500'
+      - 81.0%
+      - '230.435'
+      - '6.87e-58'
+      - 76.6%
+    - - '369'
+      - MT894070
+      - Sarika dohrniana voucher 7611 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 80.9%
+      - '297.832'
+      - '3.53e-78'
+      - 99.5%
+    - - '370'
+      - AY350520
+      - Ancylus sp. H28 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial gene for mitochondrial product
+      - '554'
+      - 80.9%
+      - '258.186'
+      - '3.04e-66'
+      - 84.8%
+    - - '371'
+      - AY350522
+      - Ancylus sp. H36 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial gene for mitochondrial product
+      - '554'
+      - 80.9%
+      - '258.186'
+      - '3.04e-66'
+      - 84.8%
+    - - '372'
+      - MW649937
+      - Amphidromus dautzenbergi voucher VTAB1_Aegistohadra_dautzenbergi cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '635'
+      - 80.8%
+      - '291.885'
+      - '2.18e-76'
+      - 97.2%
+    - - '373'
+      - MW649936
+      - Amphidromus dautzenbergi voucher VTAA2_Aegistohadra_dautzenbergi cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '635'
+      - 80.8%
+      - '291.885'
+      - '2.18e-76'
+      - 97.2%
+    - - '374'
+      - MW649939
+      - Amphidromus dautzenbergi voucher VTAC1_Aegistohadra_dautzenbergi cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '635'
+      - 80.8%
+      - '291.885'
+      - '2.18e-76'
+      - 97.2%
+    - - '375'
+      - MW649938
+      - Amphidromus dautzenbergi voucher VTAB2_Aegistohadra_dautzenbergi cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '635'
+      - 80.8%
+      - '291.885'
+      - '2.18e-76'
+      - 97.2%
+    - - '376'
+      - MW649940
+      - Amphidromus dautzenbergi voucher VTAC5_Aegistohadra_dautzenbergi cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '635'
+      - 80.8%
+      - '291.885'
+      - '2.18e-76'
+      - 97.2%
+    - - '377'
+      - MN193648
+      - Noricella oreinos isolate 7213_779 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.8%
+      - '250.257'
+      - '7.40e-64'
+      - 84.8%
+    - - '378'
+      - HQ204402
+      - Noricella oreinos isolate 4132_33 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.8%
+      - '250.257'
+      - '7.40e-64'
+      - 84.8%
+    - - '379'
+      - MN193651
+      - Noricella oreinos isolate 7216_779 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.8%
+      - '250.257'
+      - '7.40e-64'
+      - 84.8%
+    - - '380'
+      - MN193656
+      - Noricella oreinos isolate 7221_779 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.8%
+      - '250.257'
+      - '7.40e-64'
+      - 84.8%
+    - - '381'
+      - MN193654
+      - Noricella oreinos isolate 7219_779 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.8%
+      - '250.257'
+      - '7.40e-64'
+      - 84.8%
+    - - '382'
+      - MN807150
+      - Platevindex luteus isolate 3280 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '338'
+      - 80.8%
+      - '155.109'
+      - '3.25e-35'
+      - 51.8%
+    - - '383'
+      - MT357170
+      - Haploptychius sp. 2 TS-2020 voucher CUMZ
+      - '653'
+      - 80.7%
+      - '295.849'
+      - '1.40e-77'
+      - 100.0%
+    - - '384'
+      - PP854975
+      - Pseudocharopa balli isolate L653 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 80.7%
+      - '289.902'
+      - '8.61e-76'
+      - 99.5%
+    - - '385'
+      - MZ087644
+      - Oxychilus mavromoustakisi voucher ZMH79406-1648 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '636'
+      - 80.7%
+      - '285.938'
+      - '1.34e-74'
+      - 97.4%
+    - - '386'
+      - MW649941
+      - Amphidromus dautzenbergi voucher VTAD1_Aegistohadra_dautzenbergi cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '635'
+      - 80.7%
+      - '283.956'
+      - '5.31e-74'
+      - 97.2%
+    - - '387'
+      - ON365477
+      - Pseudallodiscus ponderi voucher OZD Ppond-1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '637'
+      - 80.7%
+      - '279.991'
+      - '8.29e-73'
+      - 97.5%
+    - - '388'
+      - MG421953
+      - Mediappendix sp. BIOUG27664-D10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '480'
+      - 80.7%
+      - '214.576'
+      - '4.08e-53'
+      - 73.5%
+    - - '389'
+      - PP920075
+      - Drymaeus magus voucher Drymaeus_castilhensis cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 80.6%
+      - '289.902'
+      - '8.61e-76'
+      - 99.5%
+    - - '390'
+      - FJ262300
+      - Natalina kraussi isolate W3297 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '626'
+      - 80.6%
+      - '274.044'
+      - '5.11e-71'
+      - 95.9%
+    - - '391'
+      - MN193716
+      - Noricella oreinos isolate 7660_399 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.6%
+      - '242.328'
+      - '1.80e-61'
+      - 84.8%
+    - - '392'
+      - HQ204404
+      - Noricella oreinos isolate 4134_33 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.6%
+      - '242.328'
+      - '1.80e-61'
+      - 84.8%
+    - - '393'
+      - MN193717
+      - Noricella oreinos isolate 3197_338 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.6%
+      - '242.328'
+      - '1.80e-61'
+      - 84.8%
+    - - '394'
+      - KY904741
+      - Succinea sp. voucher 2279 cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '653'
+      - 80.5%
+      - '279.991'
+      - '8.29e-73'
+      - 100.0%
+    - - '395'
+      - KC118689
+      - Torresitrachia sp. 'clade sco1' voucher AM:C.462771_a cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '648'
+      - 80.5%
+      - '278.009'
+      - '3.28e-72'
+      - 99.2%
+    - - '396'
+      - KY490102
+      - Haplotrema vancouverense isolate Till2-1A cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 80.4%
+      - '274.044'
+      - '5.11e-71'
+      - 99.5%
+    - - '397'
+      - MN193690
+      - Noricella oreinos isolate 7258_785 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '398'
+      - MN193715
+      - Noricella oreinos isolate 7647_785 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '399'
+      - MN193683
+      - Noricella oreinos isolate 7250_783 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '400'
+      - MN193681
+      - Noricella oreinos isolate 7248_783 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '401'
+      - MN193701
+      - Noricella oreinos isolate 7269_784 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '402'
+      - MN193675
+      - Noricella oreinos isolate 7242_782 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '403'
+      - MN193693
+      - Noricella oreinos isolate 7261_785 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '404'
+      - MN193669
+      - Noricella oreinos isolate 7236_782 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '405'
+      - MN193699
+      - Noricella oreinos isolate 7267_784 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '406'
+      - MN193694
+      - Noricella oreinos isolate 7262_785 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '407'
+      - MN193686
+      - Noricella oreinos isolate 7254_785 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '408'
+      - MN193696
+      - Noricella oreinos isolate 7264_784 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '409'
+      - MN193687
+      - Noricella oreinos isolate 7255_785 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '410'
+      - MN193697
+      - Noricella oreinos isolate 7265_784 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '411'
+      - HQ204405
+      - Noricella oreinos isolate 1320_27 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '412'
+      - MN193698
+      - Noricella oreinos isolate 7266_784 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '413'
+      - MN193680
+      - Noricella oreinos isolate 7247_783 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '414'
+      - KJ151513
+      - Noricella oreinos isolate 6226_588 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '415'
+      - MN193682
+      - Noricella oreinos isolate 7249_783 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '416'
+      - MN193703
+      - Noricella oreinos isolate 7272_784 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '417'
+      - MN193700
+      - Noricella oreinos isolate 7268_784 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.4%
+      - '234.399'
+      - '4.40e-59'
+      - 84.8%
+    - - '418'
+      - KC118690
+      - Torresitrachia sp. 'clade sco1' voucher AM:C.462771_b cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '648'
+      - 80.3%
+      - '270.08'
+      - '7.98e-70'
+      - 99.2%
+    - - '419'
+      - KY818378
+      - Anoplitella schaposchnikovi voucher 2525 cytochrome oxidase subunit 1 (cox1) gene, partial cds; mitochondrial
+      - '548'
+      - 80.3%
+      - '230.435'
+      - '6.87e-58'
+      - 83.9%
+    - - '420'
+      - MN193678
+      - Noricella oreinos isolate 7245_783 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.3%
+      - '226.47'
+      - '1.07e-56'
+      - 84.8%
+    - - '421'
+      - MN193658
+      - Noricella oreinos isolate 7223_781 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.3%
+      - '226.47'
+      - '1.07e-56'
+      - 84.8%
+    - - '422'
+      - MN193659
+      - Noricella oreinos isolate 7226_781 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.3%
+      - '226.47'
+      - '1.07e-56'
+      - 84.8%
+    - - '423'
+      - MN193668
+      - Noricella oreinos isolate 7235_782 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.3%
+      - '226.47'
+      - '1.07e-56'
+      - 84.8%
+    - - '424'
+      - MG422255
+      - Gyraulus circumstriatus voucher 07PROBE-08272 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '553'
+      - 80.3%
+      - '224.488'
+      - '4.23e-56'
+      - 84.7%
+    - - '425'
+      - MT364942
+      - Taphrenalla diadema voucher CUMZ7180 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '647'
+      - 80.2%
+      - '268.098'
+      - '3.15e-69'
+      - 99.1%
+    - - '426'
+      - JN941059
+      - Gastrocopta procera cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 80.2%
+      - '224.488'
+      - '4.23e-56'
+      - 85.3%
+    - - '427'
+      - MH626424
+      - Gastrocopta mimula isolate Gan_EG17 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '650'
+      - 80.1%
+      - '262.151'
+      - '1.95e-67'
+      - 99.5%
+    - - '428'
+      - OM142450
+      - Sarika costata voucher 7947.1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 80.1%
+      - '258.186'
+      - '3.04e-66'
+      - 99.5%
+    - - '429'
+      - KT602776
+      - Poeycoptis lituus stearnsi voucher DUW01435 cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '559'
+      - 80.1%
+      - '228.452'
+      - '2.71e-57'
+      - 85.6%
+    - - '430'
+      - MN193652
+      - Noricella oreinos isolate 7217_779 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.1%
+      - '218.541'
+      - '2.61e-54'
+      - 84.8%
+    - - '431'
+      - MN193649
+      - Noricella oreinos isolate 7214_779 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.1%
+      - '218.541'
+      - '2.61e-54'
+      - 84.8%
+    - - '432'
+      - MN193653
+      - Noricella oreinos isolate 7218_779 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.1%
+      - '218.541'
+      - '2.61e-54'
+      - 84.8%
+    - - '433'
+      - MN193650
+      - Noricella oreinos isolate 7215_779 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '554'
+      - 80.1%
+      - '218.541'
+      - '2.61e-54'
+      - 84.8%
+    - - '434'
+      - MT947400
+      - Helix borealis isolate BR21A cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 80.0%
+      - '258.186'
+      - '3.04e-66'
+      - 99.5%
+    - - '435'
+      - KY490101
+      - Haplotrema vancouverense isolate PCT1-1 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 80.0%
+      - '250.257'
+      - '7.40e-64'
+      - 99.5%
+    - - '436'
+      - MK801557
+      - Xerocampylaea waldemari voucher NHMW_112002/3373 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '558'
+      - 80.0%
+      - '218.541'
+      - '2.61e-54'
+      - 85.5%
+    - - '437'
+      - MK801559
+      - Xerocampylaea waldemari voucher NHMW_112001/3377 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '558'
+      - 80.0%
+      - '218.541'
+      - '2.61e-54'
+      - 85.5%
+    - - '438'
+      - KF596887
+      - Kosicia intermedia voucher NHM109000/AL/00519/2114 cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 80.0%
+      - '216.559'
+      - '1.03e-53'
+      - 85.3%
+    - - '439'
+      - JX156857
+      - Chilostoma intermedium voucher 121_Kos.interm._2740_93576 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 80.0%
+      - '216.559'
+      - '1.03e-53'
+      - 85.3%
+    - - '440'
+      - MG421983
+      - Gyraulus circumstriatus voucher 07PROBE-08267 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '546'
+      - 80.0%
+      - '210.612'
+      - '6.37e-52'
+      - 83.6%
+    - - '441'
+      - FJ786484
+      - Oestophora ortizi cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '519'
+      - 80.0%
+      - '204.665'
+      - '3.93e-50'
+      - 79.5%
+    - - '442'
+      - FJ786487
+      - Oestophora tarnieri cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '519'
+      - 80.0%
+      - '204.665'
+      - '3.93e-50'
+      - 79.5%
+    - - '443'
+      - MN207264
+      - Oestophora tarnieri voucher EHU-62 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '519'
+      - 80.0%
+      - '204.665'
+      - '3.93e-50'
+      - 79.5%
+    - - '444'
+      - MF983631
+      - Macrochlamys sp. FLMNH 494047 voucher FLMNH494047 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '647'
+      - 79.9%
+      - '252.239'
+      - '1.87e-64'
+      - 99.1%
+    - - '445'
+      - MF983626
+      - Macrochlamys sp. FLMNH 494048 voucher FLMNH494048 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '647'
+      - 79.9%
+      - '252.239'
+      - '1.87e-64'
+      - 99.1%
+    - - '446'
+      - MN073536
+      - Fastosarion katatonos isolate Y109 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 79.9%
+      - '250.257'
+      - '7.40e-64'
+      - 99.5%
+    - - '447'
+      - MG422619
+      - Gyraulus circumstriatus voucher 07PROBE-08247 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '553'
+      - 79.9%
+      - '208.63'
+      - '2.52e-51'
+      - 84.7%
+    - - '448'
+      - MG421962
+      - Gyraulus circumstriatus voucher 07PROBE-08249 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '543'
+      - 79.9%
+      - '204.665'
+      - '3.93e-50'
+      - 83.2%
+    - - '449'
+      - NC_026043
+      - Gastrocopta cristata mitochondrion, complete genome
+      - '653'
+      - 79.8%
+      - '240.346'
+      - '7.13e-61'
+      - 100.0%
+    - - '450'
+      - MN510613
+      - Austrochloritis sp. NE9 isolate 3342 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 79.8%
+      - '234.399'
+      - '4.40e-59'
+      - 99.5%
+    - - '451'
+      - MK801558
+      - Xerocampylaea waldemari voucher NHMW_112002/3374 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '558'
+      - 79.8%
+      - '210.612'
+      - '6.37e-52'
+      - 85.5%
+    - - '452'
+      - JX156858
+      - Chilostoma intermedium voucher 122_Kos.interm._93589 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '557'
+      - 79.8%
+      - '208.63'
+      - '2.52e-51'
+      - 85.3%
+    - - '453'
+      - ON045124
+      - Cornu aspersum isolate A2 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '554'
+      - 79.8%
+      - '202.683'
+      - '1.55e-49'
+      - 84.8%
+    - - '454'
+      - KT000575
+      - Circassina frutis frutis voucher ZMH-96543-2208 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.7%
+      - '242.328'
+      - '1.80e-61'
+      - 99.5%
+    - - '455'
+      - MG422893
+      - Gyraulus circumstriatus voucher 09PROBE-02276 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '553'
+      - 79.7%
+      - '200.701'
+      - '6.13e-49'
+      - 84.7%
+    - - '456'
+      - KY818350
+      - Satiella membranacea voucher 3657 cytochrome oxidase subunit 1 (cox1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.5%
+      - '226.47'
+      - '1.07e-56'
+      - 99.5%
+    - - '457'
+      - MK801554
+      - Xerocampylaea waldemari voucher NHMW_112002/3372 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '555'
+      - 79.5%
+      - '196.736'
+      - '9.57e-48'
+      - 85.0%
+    - - '458'
+      - OR661217
+      - Acusta redfieldi isolate SI01 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '514'
+      - 79.5%
+      - '178.896'
+      - '2.25e-42'
+      - 78.7%
+    - - '459'
+      - KT000526
+      - Circassina frutis frutis voucher ZMH-86473-1531 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.4%
+      - '226.47'
+      - '1.07e-56'
+      - 99.5%
+    - - '460'
+      - OQ312158
+      - Xerosecta promissa voucher MVHN-1375 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.4%
+      - '226.47'
+      - '1.07e-56'
+      - 99.5%
+    - - '461'
+      - KT000524
+      - Circassina frutis frutis voucher ZMH-86056-1529 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.4%
+      - '226.47'
+      - '1.07e-56'
+      - 99.5%
+    - - '462'
+      - MN510512
+      - Austrochloritis sp. MV8 isolate 3080 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 79.4%
+      - '218.541'
+      - '2.61e-54'
+      - 99.5%
+    - - '463'
+      - PV840073
+      - Gyraulus sp. voucher VTF10901_LCO_HCO_Gyraulus cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '551'
+      - 79.4%
+      - '188.807'
+      - '2.33e-45'
+      - 84.4%
+    - - '464'
+      - PV839867
+      - Gyraulus sp. voucher VVN10901_LCO_HCO_Gyraulus_connollyi cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '551'
+      - 79.4%
+      - '188.807'
+      - '2.33e-45'
+      - 84.4%
+    - - '465'
+      - KT000557
+      - Circassina frutis frutis voucher ZMH-100419-1735 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.3%
+      - '218.541'
+      - '2.61e-54'
+      - 99.5%
+    - - '466'
+      - KT000551
+      - Circassina frutis frutis voucher ZMH-100279-1729 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.3%
+      - '218.541'
+      - '2.61e-54'
+      - 99.5%
+    - - '467'
+      - KT000572
+      - Circassina frutis frutis voucher ZMH-96318-2200 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.3%
+      - '218.541'
+      - '2.61e-54'
+      - 99.5%
+    - - '468'
+      - KT000522
+      - Circassina frutis frutis voucher ZMH-81903-1527 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.3%
+      - '218.541'
+      - '2.61e-54'
+      - 99.5%
+    - - '469'
+      - MN510556
+      - Austrochloritis sp. MV8 isolate 3158 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 79.3%
+      - '210.612'
+      - '6.37e-52'
+      - 99.5%
+    - - '470'
+      - AB242505
+      - 'Satsuma largillierti mitochondrial COI gene for cytochrome oxidase subunit 1, partial cds, haplotype: L13'
+      - '552'
+      - 79.3%
+      - '190.789'
+      - '5.90e-46'
+      - 84.5%
+    - - '471'
+      - AB455471
+      - 'Satsuma largillierti mitochondrial COI gene for cytochrome oxidase subunit 1, partial cds, isolate: SRMb4'
+      - '552'
+      - 79.3%
+      - '190.789'
+      - '5.90e-46'
+      - 84.5%
+    - - '472'
+      - MZ558886
+      - Monadenia fidelis voucher OSAC:0001259013 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 79.3%
+      - '188.807'
+      - '2.33e-45'
+      - 85.0%
+    - - '473'
+      - MZ559162
+      - Monadenia fidelis voucher OSAC:0001259202 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 79.3%
+      - '188.807'
+      - '2.33e-45'
+      - 85.0%
+    - - '474'
+      - MZ558926
+      - Monadenia fidelis voucher OSAC:0001259066 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 79.3%
+      - '188.807'
+      - '2.33e-45'
+      - 85.0%
+    - - '475'
+      - KU519254
+      - Basedowena sp. S FC-2016 voucher WAM:S34783a cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 79.2%
+      - '208.63'
+      - '2.52e-51'
+      - 99.4%
+    - - '476'
+      - AB242506
+      - 'Satsuma largillierti mitochondrial COI gene for cytochrome oxidase subunit 1, partial cds, haplotype: L14'
+      - '552'
+      - 79.2%
+      - '182.86'
+      - '1.44e-43'
+      - 84.5%
+    - - '477'
+      - AB242504
+      - 'Satsuma largillierti mitochondrial COI gene for cytochrome oxidase subunit 1, partial cds, haplotype: L12'
+      - '552'
+      - 79.2%
+      - '182.86'
+      - '1.44e-43'
+      - 84.5%
+    - - '478'
+      - MZ558934
+      - Monadenia fidelis voucher OSAC:0001259074 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '519'
+      - 79.2%
+      - '172.949'
+      - '1.39e-40'
+      - 79.5%
+    - - '479'
+      - KT000560
+      - Circassina frutis frutis voucher ZMH-100631-1738 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.1%
+      - '210.612'
+      - '6.37e-52'
+      - 99.5%
+    - - '480'
+      - KT000567
+      - Circassina lasistana voucher ZMH-96215-2195 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.1%
+      - '210.612'
+      - '6.37e-52'
+      - 99.5%
+    - - '481'
+      - MN510497
+      - Austrochloritis sp. AM C.506321 isolate 3057 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 79.1%
+      - '202.683'
+      - '1.55e-49'
+      - 99.5%
+    - - '482'
+      - MN241279
+      - Loxana rerayana voucher M088 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '650'
+      - 79.1%
+      - '202.683'
+      - '1.55e-49'
+      - 99.5%
+    - - '483'
+      - MN510623
+      - Austrochloritis sp. NE9 isolate 3371 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 79.1%
+      - '202.683'
+      - '1.55e-49'
+      - 99.5%
+    - - '484'
+      - MK754449
+      - Otala xanthodon voucher 549820 cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '644'
+      - 79.1%
+      - '198.718'
+      - '2.42e-48'
+      - 98.6%
+    - - '485'
+      - MN241267
+      - Eobania vermiculata voucher MVHN-280610ZB16 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '557'
+      - 79.1%
+      - '176.913'
+      - '8.87e-42'
+      - 85.3%
+    - - '486'
+      - KT000521
+      - Circassina frutis frutis voucher ZMH-81894-1526 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 79.0%
+      - '202.683'
+      - '1.55e-49'
+      - 99.5%
+    - - '487'
+      - AB242507
+      - 'Satsuma largillierti mitochondrial COI gene for cytochrome oxidase subunit 1, partial cds, haplotype: L15'
+      - '552'
+      - 79.0%
+      - '174.931'
+      - '3.51e-41'
+      - 84.5%
+    - - '488'
+      - MZ559021
+      - Monadenia fidelis voucher OSAC:0001259205 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 79.0%
+      - '172.949'
+      - '1.39e-40'
+      - 85.0%
+    - - '489'
+      - KT000507
+      - Circassina lasistana voucher ZMH-81876-1512 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 78.9%
+      - '202.683'
+      - '1.55e-49'
+      - 99.5%
+    - - '490'
+      - MZ559143
+      - Monadenia fidelis voucher OSAC:0001259054 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 78.9%
+      - '172.949'
+      - '1.39e-40'
+      - 85.0%
+    - - '491'
+      - KT000573
+      - Circassina frutis frutis voucher ZMH-96479-2205 cytochrome c oxidase subunit 1 (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 78.8%
+      - '194.754'
+      - '3.78e-47'
+      - 99.5%
+    - - '492'
+      - MN512675
+      - Austrochloritis sp. NE9 isolate 3371 cytochrome c oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 78.8%
+      - '186.825'
+      - '9.22e-45'
+      - 99.5%
+    - - '493'
+      - MZ558927
+      - Monadenia fidelis voucher OSAC:0001259067 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 78.8%
+      - '165.02'
+      - '3.38e-38'
+      - 85.0%
+    - - '494'
+      - MZ559121
+      - Monadenia fidelis voucher OSAC:0001259056 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 78.6%
+      - '157.091'
+      - '8.23e-36'
+      - 85.0%
+    - - '495'
+      - MZ559144
+      - Monadenia fidelis voucher OSAC:0001259055 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 78.6%
+      - '157.091'
+      - '8.23e-36'
+      - 85.0%
+    - - '496'
+      - MZ559010
+      - Monadenia fidelis voucher OSAC:0001259050 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 78.6%
+      - '157.091'
+      - '8.23e-36'
+      - 85.0%
+    - - '497'
+      - MZ559024
+      - Monadenia fidelis voucher OSAC:0001259010 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 78.6%
+      - '157.091'
+      - '8.23e-36'
+      - 85.0%
+    - - '498'
+      - MZ559023
+      - Monadenia fidelis voucher OSAC:0001259009 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '555'
+      - 78.6%
+      - '157.091'
+      - '8.23e-36'
+      - 85.0%
+    - - '499'
+      - MN807147
+      - Platevindex luteus isolate 3198 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '630'
+      - 78.4%
+      - '170.967'
+      - '5.47e-40'
+      - 96.5%
+    - - '500'
+      - MZ559003
+      - Monadenia fidelis voucher OSAC:0001259230 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 78.3%
+      - '170.967'
+      - '5.47e-40'
+      - 99.5%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: KP117235
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 98.6% E-value: 0 Bitscore: 1223.55 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA |||||||||| |||||||||| |||||||||| ||||||||| || ||||||| |||||||||| |||||||||| ||||| |||| Sbjct 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTC GTCACAGCCC ATGCGTTTGT TATGATTTTT TTTATAGTAA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT
+        TTCAAGAATG GTTGAAGGAG GGGCCGGCAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT TTCAAGAATG GTTGAAGGAG GGGCCGGCAC Query 321 GGGGTGGACA GTGTATCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 AGGGTGGACA GTGTACCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC Query 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACGTGCCGG AGGGATAACC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| Sbjct 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACGAGCCGG AGGGATAACC Query 481 ATGGAACGAG TGAGATTATT TGTATGATCT ATTTTAGTGA CTGTGTTTTT ACTGTTACTA TCTTTACCGG TATTGGCAGG |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| Sbjct 481 ATGGAACGAG TGAGCTTATT
+        TGTATGATCT ATTTTAGTGA CTGTGTTTTT ACTATTACTA TCTTTACCGG TATTGGCAGG Query 561 AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT ACCTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 561 AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT ACCTTTTTTG ACCCCGCCGG AGGAGGCGAT CCTATTTTAT Query 641 ATCAACATTT GTT |||||||||| ||| Sbjct 641 ATCAACATTT GTT'
+      rank: 1
+    - accession: OP459706
+      alignment: 'HSP 1/1 Alignment length: 116 Identity: 92.2% E-value: 2.08264e-36 Bitscore: 159.073 Query 535 TTACTATCTT TACCGGTATT GGCAGGAGCT ATTACTATAT TATTAACAGA TCGCAATTTT AATACTACCT TTTTTGACCC ||| |||||| |||| ||||| ||||||||| |||||||||| |||||||||| ||| ||||| |||||| ||| |||||||||| Sbjct 197 TTATTATCTT TACCCGTATT AGCAGGAGCT ATTACTATAT TATTAACAGA TCGAAATTTG AATACTTCCT TTTTTGACCC Query 615 CGCCGGAGGA GGGGATCCTA TTTTATATCA ACATTT ||||||||| || || |||| |||||||||| |||||| Sbjct 277 AGCCGGAGGA GGAGACCCTA TTTTATATCA ACATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Coleoptera
+      - - Family
+        - No data
+      - - Genus
+        - No data
+      - - Species
+        - Coleoptera sp.
+      rank: 8
+    - accession: MG120203
+      alignment: 'HSP 1/1 Alignment length: 125 Identity: 91.2% E-value: 5.271e-37 Bitscore: 161.055 Query 526 TTTTTACTGT TACTATCTTT ACCGGTATTG GCAGGAGCTA TTACTATATT ATTAACAGAT CGCAATTTTA ATACTACCTT |||||||| | || ||||||| ||| ||||| |||||||||| |||||||||| |||||||||| || ||||||| |||| | || Sbjct 530 TTTTTACTAT TATTATCTTT ACCTGTATTA GCAGGAGCTA TTACTATATT ATTAACAGAT CGAAATTTTA ATACATCATT Query 606 TTTTGACCCC GCCGGAGGAG GGGATCCTAT TTTATATCAA CATTT ||||||||| || ||||| | |||||||||| |||||||||| ||||| Sbjct 610 TTTTGACCCA GCAGGAGGTG GGGATCCTAT TTTATATCAA CATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Agromyzidae
+      - - Genus
+        - No data
+      - - Species
+        - Agromyzidae sp. BIOUG23528-B03
+      rank: 17
+    - accession: OZ219097
+      alignment: 'HSP 1/1 Alignment length: 122 Identity: 91% E-value: 3.25129e-35 Bitscore: 155.109 Query 529 TTACTGTTAC TATCTTTACC GGTATTGGCA GGAGCTATTA CTATATTATT AACAGATCGC AATTTTAATA CTACCTTTTT ||||| ||| |||||||||| ||||| ||| |||||||||| |||||||||| ||||||||| ||||| |||| || | ||||| Sbjct 4439 TTACTATTAT TATCTTTACC TGTATTAGCA GGAGCTATTA CTATATTATT AACAGATCGA AATTTAAATA CTTCATTTTT Query 609 TGACCCCGCC GGAGGAGGGG ATCCTATTTT ATATCAACAT TT |||||| ||| |||||||| | |||| ||||| |||||||||| || Sbjct 4519 TGACCCTGCC GGAGGAGGAG ATCCAATTTT ATATCAACAT TT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Lycaenidae
+      - - Genus
+        - Leptotes
+      - - Species
+        - Leptotes pirithous
+      rank: 72
+    - accession: MW059094
+      alignment: 'HSP 1/1 Alignment length: 157 Identity: 88.5% E-value: 8.54538e-39 Bitscore: 167.002 Query 495 ATTATTTGTA TGATCTATTT TAGTGACTG- TGTTTTTACT GTTACTATCT TTACCGGTAT TGGCAGGAGC TATTACTATA |||||| || |||||||||| |||| |||| || ||||| | ||||||||| |||||||||| |||| || || ||||||||| Sbjct 456 ATTATTCGTT TGATCTATTT TAGTAACTGC TG-TTTTATT ATTACTATCT TTACCGGTAT TGGCTGGGGC TATTACTATG Query 575 TTATTAACAG ATCGCAATTT TAATACTACC TTTTTTGACC CCGCCGGAGG AGGGGATCCT ATTTTATATC AACATTT |||||||| | || | ||||| ||||||| | |||||||| | | || ||||| |||||||||| |||||||||| ||||||| Sbjct 536 TTATTAACGG ATAGAAATTT TAATACTGCT TTTTTTGATC CTGCGGGAGG AGGGGATCCT ATTTTATATC AACATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Porifera
+      - - Class
+        - Demospongiae
+      - - Order
+        - Poecilosclerida
+      - - Family
+        - No data
+      - - Genus
+        - No data
+      - - Species
+        - Poecilosclerida sp. 5 JV-2020
+      rank: 181
+    - accession: EU512135
+      alignment: 'HSP 1/1 Alignment length: 189 Identity: 85.7% E-value: 5.271e-37 Bitscore: 161.055 Query 97 GATGATCATT TTTATAATGT TGTTGTGACA GCCCATGCGT TTGTTATGAT TTTTTTTATG GTAATACCCC TTATGATTGG |||||||||| |||| ||||| |||| || |||||||||| ||||||| || |||||||||| || ||||| | || ||||| Sbjct 71 GATGATCATT TTTACAATGT AATTGTAACG GCCCATGCGT TTGTTATAAT TTTTTTTATG GTTATACCTT TAATAATTGG Query 177 AGGGTTCGGA AACTGAATGG TGCCTTTATT AATTGGTGCT CCAGATATAT CTTTTCCACG AATAAACAAT ATAAGCTTTT ||| ||||| || ||||||| |||||||||| |||||||||| || |||||| |||||| || ||||| ||| || || |||| Sbjct 151 AGGATTCGGT AATTGAATGG TGCCTTTATT AATTGGTGCT CCTGATATAA GTTTTCCTCG TATAAATAAT ATGAGTTTTT Query 257 GATTACTCCC TCCTGCATTT ATTTTATTA || | | || |||| ||||| ||||||||| Sbjct 231 GACTTTTACC TCCTTCATTT ATTTTATTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Nudibranchia
+      - - Family
+        - Chromodorididae
+      - - Genus
+        - Glossodoris
+      - - Species
+        - Glossodoris sp. 7 SU-2008
+      rank: 203
+    - accession: MN241305
+      alignment: 'HSP 1/1 Alignment length: 254 Identity: 84.3% E-value: 9.21564e-45 Bitscore: 186.825 Query 4 TTATATATAC TTTTTGGGGT GTGATGTGGT ATGGTTGGAA CAGGATTATC ATTACTTATT CGGTTAGAGC TCGGGACTAC |||||||||| ||||||| || ||||| ||| || || |||| || ||||| |||||| ||| ||||||||| | ||||| | Sbjct 4 TTATATATAC TTTTTGGTGT ATGATGCGGT ATAGTAGGAA GGGGTTTATC ATTACTGATT CGGTTAGAGT TAGGGACGTC Query 84 AGGTGTTCTT TTGGATGATC ATTTTTATAA TGTTGTTGTG ACAGCCCATG CGTTTGTTAT GATTTTTTTT ATGGTAATAC |||||||| ||||||| |||||||||| |||||||||| |||||||||| | ||||| || |||||||| || || || | Sbjct 84 TGGTGTTCTA ACAGATGATC ATTTTTATAA TGTTGTTGTG ACAGCCCATG CATTTGTAAT AATTTTTTTC ATAGTTATGC Query 164 CCCTTATGAT TGGAGGGTTC GGAAACTGAA TGGTGCCTTT ATTAATTGGT GCTCCAGATA TATCTTTTCC ACGAATAAAC | |||| || ||||||||| || ||||| | |||| ||||| | |||||||| |||||||||| || ||||| || ||||| Sbjct 164 CTATTATAAT TGGAGGGTTT GGTAACTGGA TGGTTCCTTT ACTAATTGGT GCTCCAGATA TAAGCTTTCC TCGGATAAAT Query 244 AATATAAGCT TTTG |||||||| | |||| Sbjct 244 AATATAAGTT TTTG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Helicidae
+      - - Genus
+        - Otala
+      - - Species
+        - Otala xanthodon
+      rank: 204
+    - accession: PP920074
+      alignment: 'HSP 1/1 Alignment length: 648 Identity: 83.3% E-value: 1.46086e-117 Bitscore: 428.661 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| ||| |||||| || || |||| | || ||||| ||| ||| | ||||| || | || | || || Sbjct 12 ACTTTATATA TAATTTTTGG GGTATGATGT GGAATAGTTG GTACTGGATT ATCCTTATTA ATTCGATTGG AGTTAGGAAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA | | ||||| | | |||| |||||||||| ||||||| || || || || | |||| ||||| ||| |||||| ||||| |||| Sbjct 92 TTCTGGTGTG TTAATAGATG ATCATTTTTA TAATGTTATT GTAACTGCTC ATGCTTTTGT TATAATTTTT TTTATAGTAA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||| | || |||||||| || ||||| | |||| || || |||| ||||| |||||||| | ||||| ||| ||||||||| Sbjct 172 TACCATTAAT AATTGGAGGT TTTGGAAATT GAATAGTTCC TTTACTAATT GGTGCTCCGG ATATAAGTTT TCCACGAATG Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT
+        TTCAAGAATG GTTGAAGGAG GGGCCGGCAC |||||||| | | |||||||| ||| ||||| || ||||||| |||||||||| || ||||| |||||||| | | || || || Sbjct 252 AACAATATGA GATTTTGATT ACTACCTCCA GCTTTTATTT TATTAATTGT GTCTAGAATA GTTGAAGGGG GAGCGGGTAC Query 321 GGGGTGGACA GTGTATCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC || || ||| || || || | | ||||| | ||| | | ||||| || | ||||||| || |||||||||| || || |||| Sbjct 332 TGGATGAACA GTTTACCCTC CTCTGAGCTC TTCAGTGGCT CATAGAGGAG CATCAGTAGA TTTAGCTATT TTTTCTTTAC Query 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACGTGCCGG AGGGATAACC |||| || || || || ||| ||||| |||| ||||||| || ||||| || |||| ||||| | ||| | ||| |||| Sbjct 412 ACTTGGCCGG GATGTCCTCA ATTTTGGGGG CTATTAATTT TATTACCACT ATCTTTAATA TGCGTTCAAC AGGTTTAACA Query 481 ATGGAACGAG TGAGATTATT TGTATGATCT ATTTTAGTGA CTGTGTTTTT ACTGTTACTA TCTTTACCGG TATTGGCAGG || ||||||| | |||||||| ||| |||||| |||||||||| |||| ||||| |||| || |||||||| | |||||||||| Sbjct 492 ATAGAACGAG TTAGATTATT TGTGTGATCT
+        ATTTTAGTGA CTGTATTTTT GTTGTTGCTT TCTTTACCAG TATTGGCAGG Query 561 AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT ACCTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT |||||||||| |||||||||| ||||||| || |||||||||| ||||||||| | || || || |||||| ||| |||||| ||| Sbjct 572 AGCTATTACT ATATTATTAA CAGATCGAAA TTTTAATACT TCCTTTTTTG ATCCTGCAGG AGGAGGTGAT CCTATTCTAT Query 641 ATCAACAT |||||||| Sbjct 652 ATCAACAT'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - No data
+      - - Phylum
+        - No data
+      - - Class
+        - No data
+      - - Order
+        - No data
+      - - Family
+        - No data
+      - - Genus
+        - No data
+      - - Species
+        - No data
+      rank: 214
+    - accession: LN515537
+      alignment: 'HSP 1/1 Alignment length: 290 Identity: 83.1% E-value: 9.21564e-45 Bitscore: 186.825 Query 361 CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT |||||||| |||| || || ||||||||| || ||||||| | |||||||| | ||| | |||||||| | | ||||| || Sbjct 333 CATAGGGGTT CATCTGTAGA TTTAGCTATC TTTTCATTAC ATTTAGCAGG TCTTTCTAGA ATTTTAGGAG CAATTAATTT Query 441 CATTACAACC ATCTATAATA TACGTGCCGG AGGGATAACC ATGGAACGAG TGAGATTATT TGTATGATCT ATTTTAGTGA ||||| || || | ||||| ||||| | ||| || || | |||||| | |||||||| ||| |||||| ||||||| | Sbjct 413 TATTACTACT ATTTTTAATA TACGTTCACC AGGAATCACT TTAGAACGAA TAAGATTATT TGTTTGATCT GTTTTAGTTA Query 521 CTGTGTTTTT ACTGTTACTA TCTTTACCGG TATTGGCAGG AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT | | ||||| || ||| || |||||||| | | |||||||| ||||||||| ||| |||||| ||||||| || |||||| ||| Sbjct 493 CAGCTTTTTT GCTTTTATTA TCTTTACCTG TTTTGGCAGG AGCTATTACC ATACTATTAA CAGATCGTAA TTTTAACACT Query 601 ACCTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT ATCAACATTT
+        || ||||||| |||||||||| |||||||||| |||||||||| | || ||||| Sbjct 573 ACTTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT ACCAGCATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - No data
+      - - Family
+        - Lymnaeidae
+      - - Genus
+        - Stagnicola
+      - - Species
+        - Stagnicola montenegrinus
+      rank: 219
+    - accession: MT357166
+      alignment: 'HSP 1/1 Alignment length: 554 Identity: 82.3% E-value: 2.44075e-85 Bitscore: 321.619 Query 97 GATGATCATT TTTATAATGT TGTTGTGACA GCCCATGCGT TTGTTATGAT TTTTTTTATG GTAATACCCC TTATGATTGG |||||||||| ||| |||||| | |||| || || ||||| | |||| || || ||||||||| || ||||| | |||||||| Sbjct 100 GATGATCATT TTTTTAATGT TATTGTTACT GCTCATGCTT TTGTAATAAT TTTTTTTATA GTTATACCAT TGATGATTGG Query 177 AGGGTTCGGA AACTGAATGG TGCCTTTATT AATTGGTGCT CCAGATATAT CTTTTCCACG AATAAACAAT ATAAGCTTTT ||||| ||| |||||||||| | || ||| | |||||||||| || |||||| ||||||||| |||||| ||| ||||| |||| Sbjct 180 GGGGTTTGGA AACTGAATGG TTCCGTTACT AATTGGTGCT CCTGATATAA GTTTTCCACG AATAAATAAT ATAAGATTTT Query 257 GATTACTCCC TCCTGCATTT ATTTTATTAA TTGTTTCAAG AATGGTTGAA GGAGGGGCCG GCACGGGGTG GACAGTGTAT ||||||| || ||| | ||| ||||| ||| || ||||||| || ||||| || || || | | || || || || || ||| Sbjct 260 GATTACTTCC TCCATCTTTT ATTTTTTTAC TTATTTCAAG TATAATTGAA GGTGGTGCAG GTACTGGTTG AACGGTTTAT Query 337 CCCCCCCTGA GAAGATTAGT AGGTCATAGG GGGGCATCAG TTGATTTAGC
+        TATTTTCTCA TTACACTTAG CAGGAATATC || || | | |||| ||||| || ||| | || || || | ||||||||| |||||| || ||||| |||| | || ||||| Sbjct 340 CCTCCATTAA GAAGTTTAGT TGGACATGGT GGTGCTTCTG TTGATTTAGT TATTTTTTCT TTACATTTAG CTGGGATATC Query 417 TTCAATTTTA GGGGCTATTA ACTTCATTAC AACCATCTAT AATATACGTG CCGGAGGGAT AACCATGGAA CGAGTGAGAT || |||||| || |||||| | || ||||| || || | | |||||||| | ||||| ||| || ||| || | |||| Sbjct 420 GTCTATTTTA GGTTCTATTA ATTTTATTAC TACTATTTTT AATATACGAT CTCCTGGGAT AACTATAGAA CGTTTAAGAT Query 497 TATTTGTATG ATCTATTTTA GTGACTGTGT TTTTACTGTT ACTATCTTTA CCGGTATTGG CAGGAGCTAT TACTATATTA ||||||| || |||||||||| || ||||| | ||||||| || | ||||| | ||||| || | |||||||||| |||||||||| Sbjct 500 TATTTGTTTG ATCTATTTTA GTAACTGTAT TTTTACTTTT ATTATCTCTT CCGGTTTTAG CAGGAGCTAT TACTATATTA Query 577 TTAACAGATC GCAATTTTAA TACTACCTTT TTTGACCCCG CCGGAGGAGG GGATCCTATT TTATATCAAC ATTT |||||||||| | |||||||| |||| | ||| ||||| || | | || || || |||||||||| |||||||||| |||| Sbjct 580 TTAACAGATC GTAATTTTAA TACTTCTTTT TTTGATCCTG
+        CTGGTGGTGG GGATCCTATT TTATATCAAC ATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Streptaxidae
+      - - Genus
+        - Haploptychius
+      - - Species
+        - Haploptychius sp. 2 TS-2020
+      rank: 230
+    - accession: AF199086
+      alignment: 'HSP 1/1 Alignment length: 353 Identity: 82.19999999999999% E-value: 3.78132e-47 Bitscore: 194.754 Query 97 GATGATCATT TTTATAATGT TGTTGTGACA GCCCATGCGT TTGTTATGAT TTTTTTTATG GTAATACCCC TTATGATTGG ||||| |||| | ||||| || |||| ||| || ||||| | || |||| || |||||||||| || ||||| | || ||||| Sbjct 67 GATGAACATT TCTATAACGT AATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATG GTTATACCTA TAATAATTGG Query 177 AGGGTTCGGA AACTGAATGG TGCCTTTATT AATTGGTGCT CCAGATATAT CTTTTCCACG AATAAACAAT ATAAGCTTTT ||| || ||| ||||| || | | || ||||| |||||||||| |||||||||| ||||||| || |||||| ||| ||| |||| Sbjct 147 AGGATTTGGA AACTGGATAG TTCCATTATT AATTGGTGCT CCAGATATAT CTTTTCCCCG AATAAATAAT ATATCTTTTT Query 257 GATTACTCCC TCCTGCATTT ATTTTATTAA TTGTTTCAAG AATGGTTGAA GGAGGGGCCG GCACGGGGTG GACAGTGTAT ||||| | || ||| | ||| |||||||| | |||||||| |||||||||| || ||||| | | || || || || || ||| Sbjct 227 GATTATTACC TCCATCTTTT ATTTTATTGT TAGTTTCAAG AATGGTTGAA GGTGGGGCAG GAACTGGTTG AACGGTTTAT Query 337 CCCCCCCTGA GAAGAT-TA- G-TAGGTCAT AGGGGGGCAT
+        CAGTTGATTT AGCTATTTTC TCATTACACT TAGCAGGAAT || || | | | | | || | ||||||| ||||| || | | || ||||| ||||||||| |||||||| | ||||||| || Sbjct 307 CCACCTTT-A -A-GTTCTAC GTTAGGTCAC AGGGGAGCTT CTGTGGATTT AGCTATTTTT TCATTACATT TAGCAGGTAT Query 417 ATCTTCAATT TTAGGGGCTA TTAACTTCAT TAC |||||| ||| |||||||| | ||||||| || ||| Sbjct 387 ATCTTCGATT TTAGGGGCAA TTAACTTTAT TAC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - No data
+      - - Family
+        - Planorbidae
+      - - Genus
+        - Gyraulus
+      - - Species
+        - Gyraulus chinensis
+      rank: 250
+    - accession: PV176515
+      alignment: 'HSP 1/1 Alignment length: 517 Identity: 82% E-value: 5.31147e-74 Bitscore: 283.956 Query 97 GATGATCATT TTTATAATGT TGTTGTGACA GCCCATGCGT TTGTTATGAT TTTTTTTATG GTAATACCCC TTATGATTGG |||||||||| ||| |||||| | |||| ||| || ||||| | |||| || || ||||||||| |||||||| |||| ||||| Sbjct 71 GATGATCATT TTTTTAATGT TATTGTAACA GCTCATGCAT TTGTAATAAT TTTTTTTATA GTAATACCTA TTATAATTGG Query 177 AGGGTTCGGA AACTGAATGG TGCCTTTATT AATTGGTGCT CCAGATATAT CTTTTCCACG AATAAACAAT ATAAGCTTTT || || || || ||||| | | |||||||| |||||||||| || |||||| ||||| || |||||| ||| ||||| |||| Sbjct 151 TGGATTTGGT AATTGAATAG TACCTTTATT AATTGGTGCT CCTGATATAA GCTTTCCTCG AATAAATAAT ATAAGGTTTT Query 257 GATTACTCCC TCCTGCATTT ATTTTATTAA TTGTTTCAAG AATGGTTGAA GGAGGGGCCG GCACGGGGTG GACAGTGTAT ||||||| || |||| | ||| ||||| |||| || |||||| |||||||||| || || |||| | || ||| || | ||||| Sbjct 231 GATTACTTCC TCCTTCTTTT ATTTTTTTAA TTTGTTCAAG AATGGTTGAA GGTGGAGCCG GAAC-TGGTT GA-ACTGTAT Query 337 -CCC-CCCCT GAGAAGATTA GTAGGTCATA GGGGGGCATC AGTTGATTTA
+        GCTATTTTCT CATTACACTT AGCAGGAATA ||| || | ||| | || || ||| || || || || |||||| || ||||| | ||||||| || ||| || ||| Sbjct 311 ACCCACCTTT AAGAGGCCCT GTTGGACATG CTGGTGCTTC TGTAGATTTA GCAATTTTTT CATTACATTT AGCTGGTATA Query 417 TCTTCAATTT TAGGGGCTAT TAACTTCATT ACAACCATCT ATAATATACG TGCCGGAGGG ATAACCATGG AACGAGTGAG ||||| |||| |||| || || ||| || ||| || || || | ||||||||| || ||| ||||| || | |||| || || Sbjct 391 TCTTCTATTT TAGGTGCAAT TAATTTTATT ACTACTATTT TTAATATACG ATCCCCAGGA ATAACAATAG AACGTGTAAG Query 497 ATTATTTGTA TGATCTATTT TAGTGACTGT GTTTTTACTG TTACTATCTT TACCGGTATT GGCAGGAGCT ATTACTATAT |||||||||| ||||| |||| |||| ||||| |||||| | ||| |||||| |||| ||||| || |||||| |||||||||| Sbjct 471 ATTATTTGTA TGATCAATTT TAGTTACTGT ATTTTTATTA TTATTATCTT TACCTGTATT AGCTGGAGCT ATTACTATAT Query 577 TATTAACAGA TCGCAATTTT AATACTACCT TTTTTGA |||||||||| ||| |||||| ||||||| | ||||||| Sbjct 551 TATTAACAGA TCGAAATTTT AATACTAGTT TTTTTGA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Helicarionidae
+      - - Genus
+        - Parmarion
+      - - Species
+        - Parmarion martensi
+      rank: 273
+    - accession: MW532815
+      alignment: 'HSP 1/1 Alignment length: 449 Identity: 82% E-value: 2.92541e-63 Bitscore: 248.275 Query 199 CCTTTATTAA TTGGTGCTCC AGATATATCT TTTCCACGAA TAAACAATAT AAGCTTTTGA TTACTCCCTC CTGCATTTAT |||||| ||| |||| ||||| |||||| |||||||||| |||||||||| ||| |||||| ||||| || | |||| ||| | Sbjct 001 CCTTTACTAA TTGGAGCTCC TGATATAAGA TTTCCACGAA TAAACAATAT AAGATTTTGA TTACTACCCC CTGCTTTTGT Query 279 TTTATTAATT GTTTCAAGAA TGGTTGAAGG AGGGGCCGGC ACGGGGTGGA CAGTGTATCC CCCCCTGAGA AGATTAGTAG |||||||||| ||||||| | |||||||||| || || || || || || | | || ||||| || || || || | ||| Sbjct 081 TTTATTAATT ATTTCAAGTA TGGTTGAAGG GGGAGCAGGT ACAGGTTGAA CTGTATATCC TCCACTTAGT AGTCTCATAG Query 359 GTCATAGGGG GGCATCAGTT GATTTAGCTA TTTTCTCATT ACACTTAGCA GGAATATCTT CAATTTTAGG GGCTATTAAC ||||||| || || || || |||||||||| |||| ||||| ||| |||||| || ||||| | | |||||||| ||||||| Sbjct 161 GTCATAGAGG AGCTTCTGTA GATTTAGCTA TTTTTTCATT ACATTTAGCA GGTATATCAT CTATTTTAGG ATCTATTAAT Query 439 TTCATTACAA CCATCTATAA TATACGTGCC GGAGGGATAA CCATGGAACG
+        AGTGAGATTA TTTGTATGAT CTATTTTAGT || ||||| | | || | ||| ||| || | ||| ||| || | || || |||||||| |||||||||| |||||||||| Sbjct 241 TTTATTACCA CTATTTTTAA TATGCGATCT CCAGGATTAA CCTTAGAGCG TATGAGATTA TTTGTATGAT CTATTTTAGT Query 519 GACTGTGTTT TTACTGTTAC TATCTTTACC GGTATTGGCA GGAGCTATTA CTATATTATT AACAGATCGC AATTTTAATA ||||||||| ||||| |||| |||| ||||| ||| | || || ||||||| | |||||||| ||| ||||| |||||||||| Sbjct 321 AACTGTGTTT TTACTTTTAC TATCATTACC TGTACTTGCT GGTGCTATTA CAATATTATT AACTGATCGT AATTTTAATA Query 599 CTACCTTTTT TGACCCCGCC GGAGGAGGGG ATCCTATTTT ATATCAACA || | ||||| ||| || | || ||||| | | |||||||| ||||||||| Sbjct 401 CTGCATTTTT TGATCCTTCT GGTGGAGGAG ACCCTATTTT ATATCAACA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Discidae
+      - - Genus
+        - Anguispira
+      - - Species
+        - Anguispira nimapuna
+      rank: 274
+    - accession: MK858439
+      alignment: 'HSP 1/1 Alignment length: 602 Identity: 81.6% E-value: 3.66917e-81 Bitscore: 307.743 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| ||| || || ||||| ||| | || || | |||||||||| ||||| | | || | || || Sbjct 1 ACTTTATATA TAATTTTTGG GGTTTGGTGC GGTATAATTG GTACTGGGCT ATCATTACTT ATTCGTCTTG AGTTAGGAAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA | | || ||| | || |||| ||||||||| ||||||| || || || || | |||| ||||| |||||||||| ||||| || | Sbjct 81 TGCTGGAGTT TTATTAGATG ATCATTTTTT TAATGTTATT GTAACCGCGC ATGCATTTGT TATGATTTTT TTTATAGTTA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||| |||| ||||| || || || || | |||| || || |||||||||| ||||| || | ||||| || ||| |||||| Sbjct 161 TACCAATTAT AATTGGTGGT TTTGGTAATT GAATAGTTCC TTTATTAATT GGTGCACCTG ATATAAGGTT TCCTCGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTT-ATT TTATTAATTG
+        TTTCAAGAAT GGTTGAAGGA GGGGCCGGCA || ||||||| | |||||||| ||| || ||| ||||| || || ||| ||| ||| || || |||||||| ||||| || | Sbjct 241 AATAATATAA GGTTTTGATT ACTGCCGCCT TCATTTGTTT TTCTTATTTG -TTCTAGTAT AGTTGAAGGT GGGGCAGGGA Query 321 CGGGGTGGAC AGTGTAT-CC CCCCCTGAGA AGATT-AGTA GGTCATAGGG GGGCATCAGT TGATTTAGCT ATTTTCTCAT | ||||| | | ||||| || | || | | | || | || || ||| | | ||||| || |||||| ||| ||||| || | Sbjct 321 CTGGGTG-A- ACTGTATACC CGCCTTTAAG CGGTTCAATA GGGCATGCTG GAGCATCTGT TGATTTGGCT ATTTTTTCTT Query 401 TACACTTAGC AGGAATATCT TCAATTTTAG GGGCTATTAA CTTCATTACA ACCATCTATA ATATACGTGC CGGAGGGATA |||||||||| ||||||||| || ||||||| | |||||||| || |||||| || || | || ||||||| | ||| ||| Sbjct 401 TACACTTAGC AGGAATATCA TCTATTTTAG GTGCTATTAA TTTTATTACA ACAATTTTTA ATATACGATC ACCAGGTATA Query 481 ACCATGGAAC GAGTGAGATT ATTTGTATGA TCTATTTTAG TGACTGTGTT TTTACTGTTA CTATCTTTAC CGGTATTGGC ||||| |||| | || ||||| ||||||||| |||||||||| | ||||| || |||||| ||| || || |||| | |||||||| Sbjct 481 ACCATAGAAC GGGTAAGATT ATTTGTATGG
+        TCTATTTTAG TAACTGTATT TTTACTTTTA CTTTCGTTAC CCGTATTGGC Query 561 AGGAGCTATT ACTATATTAT TAACAGATCG CAATTTTAAT AC ||||||||| |||||||||| |||||||||| ||||||||| || Sbjct 561 GGGAGCTATT ACTATATTAT TAACAGATCG AAATTTTAAT AC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Ariophantidae
+      - - Genus
+        - Cryptozona
+      - - Species
+        - Cryptozona siamensis
+      rank: 320
+    - accession: MG421953
+      alignment: 'HSP 1/1 Alignment length: 481 Identity: 80.7% E-value: 4.0779e-53 Bitscore: 214.576 Query 97 GATGATCATT TTTATAATGT TGTTGTGACA GCCCATGCGT TTGTTATGAT TTTTTTTATG GTAATACCCC TTATGATTGG |||||||||| | |||||||| | |||| || || ||||| | |||| || || ||| ||||| || ||||| |||| ||||| Sbjct 98 GATGATCATT TATATAATGT TATTGTTACT GCACATGCAT TTGTAATAAT TTTCTTTATA GTTATACCTA TTATAATTGG Query 177 AGGGTTCGGA AACTGAATGG TGCCTTTATT AATTGGTGCT CCAGATATAT CTTTTCCACG AATAAACAAT ATAAGCTTTT ||||| || |||||||| | | |||||||| |||||| || ||||| ||| ||||||||| |||||| ||| |||||||||| Sbjct 178 GGGGTTTGGT AACTGAATAG TTCCTTTATT AATTGGAGCA CCAGACATAA GTTTTCCACG AATAAATAAT ATAAGCTTTT Query 257 GATTACTCCC TCCTGCATTT ATTTTATTAA TTGT-TTCAA GAATGGTTGA AGGAGGGGCC GGCACGGGGT GGACAGTGTA || | || || ||| | ||| |||||||| || | ||||| | || ||||| |||||| || || || || | | || || || Sbjct 258 GACTTCTTCC TCCATCTTTT ATTTTATT-G TTATGTTCAA GTATAGTTGA AGGAGGTGCA GGTACTGGAT GAACTGTTTA Query 337 TCCCCCCCTG AGAAGATTAG TAGGTCATAG GGGGGCATCA GTTGATTTAG
+        CTATTTTCTC ATTACACTTA GCAGGAATAT ||| || || ||||| ||| | || ||||| ||||| ||| |||||||||| |||||||||| |||||| || || || || | Sbjct 338 TCCACCTCTA AGAAGCTTAA TTGGACATAG AGGGGCTTCA GTTGATTTAG CTATTTTCTC ATTACATCTA GCGGGGATCT Query 417 CTTCAATTTT AGGGGCTATT AACTTCATTA CAACCATCTA TAATATACGT GCCGGAGGGA TAACCATGGA ACGAGTGAGA | |||||||| ||| |||||| || || |||| |||| || | ||| |||||| ||| | |||| || || |||| | ||| Sbjct 418 CATCAATTTT AGGAGCTATT AATTTTATTA CAACTATTTT TAACATACGT CAATTAGGTA TAACTATAGA ACGATTAAGA Query 497 TTATTTGTAT GATCTATTTT AGTGACTGTG TTTTTACTGT TACTATCTTT ACCGGTATTG GCAGGAGCTA TTACTATATT ||||||| | |||| ||||| ||| || || ||| | | |||||||||| ||| || || || || |||| |||||||||| Sbjct 498 CTATTTGTTT GATCAATTTT AGTTACAGTA TTTCTTTTAC TACTATCTTT ACCTGTTTTA GCTGGTGCTA TTACTATATT Query 577 A | Sbjct 578 A'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Succineidae
+      - - Genus
+        - Mediappendix
+      - - Species
+        - Mediappendix sp. BIOUG27664-D10
+      rank: 388
+    - accession: KY904741
+      alignment: 'HSP 1/1 Alignment length: 657 Identity: 80.5% E-value: 8.29194e-73 Bitscore: 279.991 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| || ||| | ||||| ||| | || || || ||| ||||| ||||| | | || | ||||| Sbjct 5 ACTTTATATA TAATTTTTGG TGTTTGAGCT GGTATAATTG GTACTGGTTT ATCCTTACTA ATTCGCTATG AGTTAGGGAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA |||||||| | || |||| ||||||| || ||||||| || || || || | |||| ||||| ||| |||||| ||||| || | Sbjct 85 ATCAGGTGTT TTATTAGATG ATCATTTATA TAATGTTATT GTAACTGCAC ATGCTTTTGT TATAATTTTT TTTATAGTTA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||| |||| ||||| ||| || ||||||| |||||||||| |||||||||| || || |||| ||||| || || |||||| Sbjct 165 TACCTATTAT AATTGGTGGG TTTGGAAACT GAATGGTGCC TTTATTAATT GGGGCACCAG ATATAAGATT CCCTCGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAAT-TG TTTCAAGAAT
+        GGTTGAAGGA GGGGCCGGCA || ||||||| | |||||| | ||| |||||| | ||||||| ||||| | || |||||| || |||||||| || || || | Sbjct 245 AATAATATAA GTTTTTGACT ACTTCCTCCT TCTTTTATTT TATTATTATG -TTCAAGTAT AGTTGAAGGG GGAGCAGGGA Query 321 CGGGGTGGAC AGTGTATCCC CCCCTGA-GA AGATTAGTAG GTCATAGGGG GGCATCAGTT GATTTAGCTA TTTT--CTCA | || || || || || ||| || | | || || || ||| |||| || || || || ||| |||||||||| |||| ||| Sbjct 325 CAGGTTGAAC TGTTTA-CCC TCCTTTAAGA AGTTTGATAG GTCACAGAGG AGCTTCTGTT GATTTAGCTA TTTTTTCTC- Query 401 TTACACTTAG CAGGAATATC TTCAATTTTA GGGGCTATTA ACTTCATTAC AACCATCTAT AATATACGTG CCGGAGGGAT || || |||| | || || || ||| |||||| || ||||||| | || ||||| || || | | ||||||||| ||| || Sbjct 405 TT-CATTTAG CTGGGATTTC TTCTATTTTA GGTGCTATTA ATTTTATTAC TACAATTTTT AATATACGTC AATTAGGAAT Query 481 AACCATGGAA CGAGTGAGAT TATTTGTATG ATCTATTTTA GTGACTGTGT TTTTACTGTT ACTATCTTTA CCGGTATTGG ||| || ||| || |||| | ||||||| || |||||||||| || || || | ||||||| | || || | || || || | Sbjct 485 AACAATAGAA CGGTTGAGGT TATTTGTTTG ATCTATTTTA
+        GTAACAGTTT TTTTACTTCT TCTTTCCCTT CCTGTTTTAG Query 561 CAGGAGCTAT TACTATATTA TTAACAGATC GCAATTTTAA TACTACCTTT TTTGACCCCG CCGGAGGAGG GGATCCTATT |||||||||| |||||||||| ||||| |||| | |||||||| ||| | ||| ||||| || | | |||||||| ||||||||| Sbjct 565 CAGGAGCTAT TACTATATTA TTAACTGATC GAAATTTTAA TACATCTTTT TTTGATCCAG CTGGAGGAGG TGATCCTATT Query 641 TTATATCAAC ATTTGTT | ||||||| ||||||| Sbjct 645 CTTTATCAAC ATTTGTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Succineidae
+      - - Genus
+        - Succinea
+      - - Species
+        - Succinea sp. voucher 2279
+      rank: 394
+    - accession: KT602776
+      alignment: 'HSP 1/1 Alignment length: 559 Identity: 80.10000000000001% E-value: 2.71264e-57 Bitscore: 228.452 Query 95 TGGATGATCA TTTTTATAAT GTTGTTGTGA CAGCCCATGC GTTTGTTATG ATTTTTTTTA TGGTAATACC CCTTATGATT ||||||| || |||||||||| || |||| | |||| ||||| |||||||| |||||||||| | || ||||| |||| ||| Sbjct 96 TGGATGAACA TTTTTATAAT GTAATTGTAA CAGCTCATGC TTTTGTTATA ATTTTTTTTA TAGTTATACC AATTATAATT Query 175 GGAGGGTTCG GAAACTGAAT GGTGCCTTTA TTAATTGGTG CTCCAGATAT ATCTTTTCCA CGAATAAACA ATATAAGCTT ||||| || | |||| || || | ||| | |||||||| | |||||||||| | ||||| |||||||| | ||||||| || Sbjct 176 GGAGGATTTG GAAATTGGAT ACTTCCTCTG TTAATTGGGG CTCCAGATAT AAGATTTCCT CGAATAAATA ATATAAGTTT Query 255 TTGATTACTC CCTCCTGCAT TTATTTTATT AATTGTTTCA AGAATGGTTG AAGGAGGGGC CGGCACGGGG TGGACAGTGT ||||| | || ||| | | ||| |||||| |||||| | ||||| |||| | ||||| || || || || || || || | Sbjct 256 CTGATTGTTG CCACCTTCTT TTACTTTATT AATTGTAAGA AGAATAGTTG AGGGAGGTGC TGGGACAGGA TGAACTGTAT Query 335 ATCCCCCCCT GAGAAGATTA GTAGGTCATA GGGGGGCATC
+        AGTTGATTTA GCTATTTTCT CATTACACTT AGCAGGAATA |||| || | |||| ||| | || |||| | || || || || ||| || || ||||| | | ||||| || ||| || ||| Sbjct 336 ATCCACCATT AAGAACTTTA ATTGGGCATA GAGGTGCGTC TGTGGATCTA GCAATTTTTT CTTTACATTT AGCTGGTATA Query 415 TCTTCAATTT TAGGGGCTAT TAACTTCATT ACAACCATCT ATAATATACG TGCCGGAGGG ATAACCATGG AACGAGTGAG |||||||||| |||| ||||| ||| || ||| || || | | ||||||||| | | || |||| | | ||||| | || Sbjct 416 TCTTCAATTT TAGGTGCTAT TAATTTTATT ACCACAGTAT TTAATATACG TTCTCCTGGA CTAACTTTTG AACGATTAAG Query 495 ATTATTTGTA TGATCTATTT TAGTGACTGT GTTTTTACTG TTACTATCTT TACCGGTATT GGCAGGAGCT ATTACTATAT ||||||||| |||||||||| | || ||||| ||||| || ||| |||||| | || ||||| ||||| || |||||||||| Sbjct 496 GTTATTTGTA TGATCTATTT TGGTTACTGT CTTTTTGCTT TTATTATCTT TGCCTGTATT AGCAGGTGCC ATTACTATAT Query 575 TATTAACAGA TCGCAATTTT AATACTACCT TTTTTGACCC CGCCGGAGGA GGGGATCCTA TTTTATATCA ACATTTGTT | |||||||| ||| |||||| |||||| | | ||||||| || || || || |||||||||| |||||||||| ||||||||| Sbjct 576 TGTTAACAGA TCGAAATTTT
+        AATACTTCTT TTTTTGATCC TGCTGGTGGT GGGGATCCTA TTTTATATCA ACATTTGTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Urocoptidae
+      - - Genus
+        - Poeycoptis
+      - - Species
+        - Poeycoptis lituus
+      rank: 429
+    - accession: NC_026043
+      alignment: 'HSP 1/1 Alignment length: 659 Identity: 79.80000000000001% E-value: 7.12966e-61 Bitscore: 240.346 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| || |||||| || || |||| | || ||||| ||| ||| | ||||| | | | | || || Sbjct 41 ACTTTATATA TAATTTTTGG AGTTTGATGT GGAATAGTTG GGACCGGATT ATCTTTATTA ATTCGTCTTG AATTAGGAAC Query 81 TACAGGTGTT CTT-TTGGAT GATCATTTTT ATAATGTTGT TGTGACAGCC CATGCGTTTG TTATGATTTT TTTTATGGTA | | || | | ||| | ||| |||||||||| |||||| || || ||||| ||||| |||| |||| ||||| |||||| ||| Sbjct 121 TTCTGG-GGT CTTAATAGAT GATCATTTTT TTAATGTGGT AGTTACAGCT CATGCTTTTG TTATAATTTT TTTTATAGTA Query 161 ATACCCCTTA TGATTGGAGG GTTCGGAAAC TGAATGGTGC CTTTATTAAT TGGTGCTCCA GATATATCTT TTCCACGAAT ||||| ||| | |||||||| || |||||| |||||||| | | |||| || ||||||||| |||||| | |||| ||||| Sbjct 201 ATACCTATTA TAATTGGAGG ATTTGGAAAC TGAATGGTTC CACTATTGAT TGGTGCTCCC GATATAAGAT TTCCTCGAAT Query 241 AAACAATATA AGCTTTTGAT TACTCCCTCC TGCATTTATT
+        TTATTAATTG TTTCAAGAAT GGTTGAAGGA GGGGCCGGCA ||| |||||| || |||||| | | || || | | |||||| ||| | ||| || ||||| |||||||| ||||| || | Sbjct 281 AAATAATATA AGATTTTGAC TTTTGCCCCC TTCTTTTATT TTACTCATTA GATCGAGAAT AGTTGAAGGT GGGGCAGGAA Query 321 CGGGGTGGAC AGTGTAT-CC CCCC-CTGAG AAG-ATTAGT AGGTCATAGG GGGGCATCAG TTGATTTAGC TA--TTTTCT | || || | | ||||| || |||| | || | | |||| | || || || ||||| || | | ||| | || || |||||| Sbjct 361 CAGGATG-A- ACTGTATACC CCCCATTAAG AGGAATTACT -GGACACAGT GGGGCTTCGG TGGATCTTGC TATTTTTTCT Query 401 CATTACACTT AGCAGGAATA TCTTCAATTT TAGGGGCTAT TAACTTCATT ACAACCATCT ATAATATACG TGCCGGAGGG | || ||||| || |||||| ||||| |||| |||| || || ||| || ||| ||||| || | ||||||||| || ||| Sbjct 441 C-TT-CACTT GGCTGGAATA TCTTCTATTT TAGGAGCAAT TAATTTTATT ACAACTATTT TTAATATACG AGCTCCAGGA Query 481 ATAACCATGG AACGAGTGAG ATTATTTGTA TGATCTATTT TAGTGACTGT GTTTTTACTG TTACTATCTT TACCGGTATT |||||| | | ||||| |||| |||||||||| |||||||||| |||||||||| |||||| | | || |||| |||| || || Sbjct 521 ATAACCTTTG AACGATTGAG
+        ATTATTTGTA TGATCTATTT TAGTGACTGT TTTTTTATTA CTTCTTTCTT TACCTGTTTT Query 561 GGCAGGAGCT ATTACTATAT TATTAACAGA TCGCAATTTT AATACTACCT TTTTTGACCC CGCCGGAGGA GGGGATCCTA || || ||| ||||| || | |||||||| ||| |||||| ||||| | | ||||||| || || || || |||||||| | Sbjct 601 AGCTGGTGCT ATTACAATGC TTTTAACAGA TCGTAATTTT AATACAAGAT TTTTTGATCC TGCTGGTGGC GGGGATCCAA Query 641 TTTTATATCA ACATTTGTT |||||||||| ||||||||| Sbjct 681 TTTTATATCA ACATTTGTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Pupillidae
+      - - Genus
+        - Gastrocopta
+      - - Species
+        - Gastrocopta cristata
+      rank: 449
+    - accession: OR661217
+      alignment: 'HSP 1/1 Alignment length: 516 Identity: 79.5% E-value: 2.24599e-42 Bitscore: 178.896 Query 98 ATGATCATTT TTATAATGTT GTTGTGACAG CCCATGCGTT TGTTATGATT TTTTTTATGG TAATACCCCT TATGATTGGA |||| ||||| || ||| || ||||||| | | ||||| || |||||| ||| |||||||||| | ||||| | |||||||||| Sbjct 01 ATGAGCATTT TTTTAACGTA ATTGTGACCG CTCATGCTTT TGTTATAATT TTTTTTATGG TCATACCTAT TATGATTGGA Query 178 GGGTTCGGAA ACTGAATGGT GCCTTTATTA ATTGGTGCTC CAGATAT-AT CTTTTCCACG AATAAACAAT ATAAGCTTTT || || || | | ||||| || || | ||| ||||| |||| | ||||| | | ||||| || ||||| ||| ||||| |||| Sbjct 081 GGTTTTGGTA ATTGAATAGT TCCACTTTTA ATTGGGGCTC CTGATATGAG C-TTTCCCCG TATAAATAAT ATAAGGTTTT Query 258 GATTACTCCC TCCTGCATTT ATTTTATTAA TTGTTTCAAG AATGGTTGAA GGAGGGGCCG GCACGGGGTG GACAGTGTAT |||| | || |||| | ||| ||||| ||| || ||| | |||||| || ||||| | | || || || ||| || || Sbjct 161 GATTGTTACC TCCTTCTTTT GTTTTACTAA TTAGAAGAAG GTTAGTTGAA GGTGGGGCTG GAACTGGTTG GACCGTTTAC Query 338 CCCCCCCTGA GAAGATT-AG TAGGTCATAG GGGGGCATCA GTTGATTTAG
+        CTATTTTCTC ATTACACTTA GCAGGAATAT || || || | || ||| | | || ||||| || || || || ||||||| ||||||| || |||||||| || ||||||| Sbjct 241 CCGCCGCTAA GATCATTGAC T-GGCCATAG TGGCGCTTCG GTGGATTTAG CTATTTTTTC TCTACACTTA GCTGGAATAT Query 418 CTTCAATTTT AGGGGCTATT AACTTCATTA CAACCATCTA TAATATACGT GCCGGAGGGA TAACCATGGA ACGAGTGAGA |||| ||||| ||| || ||| ||||| || | | || || | ||||||||| ||| ||| | | || || || ||||||||| Sbjct 321 CTTCTATTTT AGGAGCCATT AACTTTATCA CTACTATTTT TAATATACGG GCCCCAGGAA TTACAATAGA ACGAGTGAGT Query 498 TTATTTGTAT GATCTATTTT AGTGACTGTG TTTTTACTGT TACTATCTTT ACCGGTATTG GCAGGAGCTA TTACTATATT ||||| |||| | || ||||| ||| || || |||||| | | | | ||| | ||| ||| | |||||||||| |||||||||| Sbjct 401 TTATTCGTAT GGTCGATTTT AGTTACAGTT TTTTTATTAT TGTTGTCTCT ACCTGTACTA GCAGGAGCTA TTACTATATT Query 578 ATTAACAGAT CGCAATTTTA ATACTACCTT TTTTGA |||||||||| || ||||| | ||||| |||| |||||| Sbjct 481 ATTAACAGAT CGTAATTTCA ATACTTCCTT TTTTGA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Camaenidae
+      - - Genus
+        - Acusta
+      - - Species
+        - Acusta redfieldi
+      rank: 458
+    - accession: MN807147
+      alignment: 'HSP 1/1 Alignment length: 631 Identity: 78.4% E-value: 5.47382e-40 Bitscore: 170.967 Query 1 ACTTTATATA TACTTTTTGG GGTGTGATGT GGTATGGTTG GAACAGGATT ATCATTACTT ATTCGGTTAG AGCTCGGGAC |||||||||| || ||||||| || |||||| || || | | |||| || || ||| |||| ||||| || | || | ||||| Sbjct 1 ACTTTATATA TAATTTTTGG TGTTTGATGT GGGTTGATCG GAACTGGTTT GTCACTACTA ATTCGTTTTG AGTTAGGGAC Query 81 TACAGGTGTT CTTTTGGATG ATCATTTTTA TAATGTTGTT GTGACAGCCC ATGCGTTTGT TATGATTTTT TTTATGGTAA |||| ||| |||||||||| |||||||||| ||||||| || || ||||| | | || ||||| ||| |||||| ||||| |||| Sbjct 81 AGCAGGAGTT CTTTTGGATG ATCATTTTTA TAATGTTATT GTCACAGCTC ACGCATTTGT TATAATTTTT TTTATAGTAA Query 161 TACCCCTTAT GATTGGAGGG TTCGGAAACT GAATGGTGCC TTTATTAATT GGTGCTCCAG ATATATCTTT TCCACGAATA |||| | || |||||| || || || || | ||||||| || ||| |||| |||||||||| ||||| || ||| |||||| Sbjct 161 TACCTTTAAT GATTGGTGGT TTTGGTAATT GAATGGTCCC ATTACTAATC GGTGCTCCAG ATATAAGGTT TCCTCGAATA Query 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT
+        TTCAAGAATG GTTGAAGGAG GGGCCGGCAC || ||||| | | ||||| | | |||||| | ||||||| || ||||||| || || | || ||||| | |||| || || Sbjct 241 AATAATATGA GTTTTTGGCT TTTACCTCCT TCTTTTATTT TACTAATTGT ATCTAGCTTA GTAGAAGGTG GGGCTGGAAC Query 321 GGGGTGGACA GTGTATCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC ||||| ||| ||||| || | | || ||| | | | | ||| || | | || || || ||||| |||| || || |||| Sbjct 321 AGGGTGAACA GTGTACCCTC CTCTTAGAGG GCCAACTGCT CATGCTGGAG CCTCTGTAGA TTTAGTTATT TTTTCTTTAC Query 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACG-TGCCG GAGGGATAAC | ||||| || ||||| || ||| | || | ||||||| || ||||| ||| || | ||||| |||| | | |||||||| Sbjct 401 ATTTAGCTGG GATATCATCT ATTCTTGGTG CTATTAATTT TATTACCACC ATTTTTAATA TACGATCACC T-GGGATAAC Query 481 CATGGAACGA GTGAGATTAT TTGTATGATC TATTTTAGTG ACTGTGTTTT TACTGTTACT ATCTTTACCG GTATTGGCAG || ||||| || | |||| |||| || || ||| |||| |||||||||| || | | || ||| |||| |||||||| | Sbjct 481 TATAGAACGT GTTAATTTAT TTGTTTGGTC TATCCTAGTT
+        ACTGTGTTTT TATTACTTCT ATCCCTACCT GTATTGGCCG Query 561 GAGCTATTAC TATATTATTA ACAGATCGCA ATTTTAATAC TACCTTTTTT GACCCCGCCG GAGGAGGGGA T | |||||||| ||| | ||| || ||||| | |||||||||| || ||||| ||||| || | | |||||||| | Sbjct 561 GTGCTATTAC TATGCTTTTA ACTGATCGTA ATTTTAATAC TAGATTTTTC GACCCAGCTG GTGGAGGGGA T'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Systellommatophora
+      - - Family
+        - Onchidiidae
+      - - Genus
+        - Platevindex
+      - - Species
+        - Platevindex luteus
+      rank: 499
 - id: tree_modal
   assertions:
   - id: title
@@ -322,6 +6051,57 @@ components:
   - id: min_node
     type: min
     value: '22'
+  - id: tree
+    type: exact
+    value:
+      present: true
+      leaves:
+      - - AY150074
+        - Succinea lumbalis AY150074
+      - - JF514633
+        - Bulimulus diaphanus JF514633
+      - - KP117235
+        - Bulimulus aff. sporadicus ASHB-2015 KP117235
+      - - KP117236
+        - Bulimulus sp. ASHB-2015 KP117236
+      - - MK858423
+        - Cryptozona siamensis MK858423
+      - - MK858435
+        - Cryptozona siamensis MK858435
+      - - MK858445
+        - Cryptozona siamensis MK858445
+      - - MN073574
+        - Stanisicarion freycineti MN073574
+      - - MN073610
+        - Fastosarion minerva MN073610
+      - - MN073611
+        - Fastosarion minerva MN073611
+      - - MN073618
+        - Fastosarion minerva MN073618
+      - - MN073662
+        - Stanisicarion freycineti MN073662
+      - - MT357166
+        - Haploptychius sp. 2 TS-2020 MT357166
+      - - MT357167
+        - Haploptychius sp. 2 TS-2020 MT357167
+      - - MT357170
+        - Haploptychius sp. 2 TS-2020 MT357170
+      - - OM142453
+        - Hemiplecta siamensis OM142453
+      - - OM142456
+        - Hemiplecta siamensis OM142456
+      - - OM142460
+        - Hemiplecta siamensis OM142460
+      - - OP361048
+        - Rabdotus dealbatus OP361048
+      - - PP920074
+        - Unknown PP920074
+      - - PP920075
+        - Unknown PP920075
+      - - PP920076
+        - Unknown PP920076
+      query: true
+      canvas: true
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -360,3 +6140,7 @@ components:
   - id: match_identity
     type: list
     value: []
+  - id: row_order
+    type: exact
+    value:
+    - Bulimulus sporadicus

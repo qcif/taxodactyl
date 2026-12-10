@@ -1,5 +1,114 @@
 sample_id: Scenario_03
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Lepidoptera
+      charts: []
+    - role: toi
+      taxon: Lepidoptera
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -9,6 +118,25 @@ components:
   - id: dna_sequence
     type: contains
     value: TTTATATTTTATCTTTGGAA
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - CO1
+    - - Preliminary ID
+      - Lepidoptera
+    - - Taxa of interest
+      - Lepidoptera
+    - - Country
+      - Australia
+    - - Host
+      - Lotus pedunculatus
+    - - Classification
+      - animalia
+    - - Sequencing platform
+      - P2_whole_mtDNA
+    - - Sequencing read coverage
+      - 50x
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -47,6 +175,66 @@ components:
   - id: matching_species_weak
     type: int
     value: '32'
+  - id: summary_rows
+    type: exact
+    value:
+    - - Leptidea sinapis
+      - '226'
+      - NA
+      - 100.0%
+      - 98.7%
+      - '-'
+      - NCBI BLAST
+    - - Ophiuroglypha carinifera
+      - '1'
+      - NA
+      - 100.0%
+      - 100.0%
+      - '-'
+      - NCBI BLAST
+    - - Erebia pandrose
+      - '1'
+      - NA
+      - 99.8%
+      - 99.8%
+      - '-'
+      - NCBI BLAST
+    - - Leptidea reali
+      - '38'
+      - NA
+      - 98.9%
+      - 96.8%
+      - '-'
+      - NCBI BLAST
+    - - Lepidoptera sp. BOLD:AAA6298
+      - '2'
+      - NA
+      - 98.5%
+      - 98.5%
+      - '-'
+      - NCBI BLAST
+  - id: target_rows
+    type: target_rows
+    value:
+    - - taxon: Lepidoptera
+        cells:
+        - '641736'
+        - '-'
+        - ''
+        - NCBI BLAST
+        match: NA
+    - - taxon: Lepidoptera
+        cells:
+        - '641736'
+        - '-'
+        - ''
+        - NCBI BLAST
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: >3 candidate species matched with high stringency (identity \u2265 98.5%)."
+    - 'Outcome: Cannot confirm or reject the preliminary ID. Reasoning: Insufficient evidence due to inconclusive taxonomy of the sample.'
+    - 'Outcome: At least one of the taxa of interest matched the candidates species. Reasoning: Taxon of interest detected in candidate species.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -76,6 +264,22 @@ components:
   - id: lowest_hit
     type: float
     value: '88.4'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: >3 candidate species matched with high stringency (identity \u2265 98.5%)."
+  - id: plot
+    type: exact
+    value:
+    - alt: Boxplot of BLAST hit identity percent grouped by genus
+      loaded: true
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -134,7 +338,40 @@ components:
     - NA
     - NA
     - NA
+  - id: row_order
+    type: exact
+    value:
+    - Leptidea sinapis
+    - Ophiuroglypha carinifera
+    - Erebia pandrose
+    - Leptidea reali
+    - Lepidoptera sp. BOLD:AAA6298
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Lepidoptera
+      state: ''
+    - role: toi
+      taxon: Lepidoptera
+      state: ''
+    - role: candidate
+      taxon: Leptidea sinapis
+      state: NA
+    - role: candidate
+      taxon: Ophiuroglypha carinifera
+      state: NA
+    - role: candidate
+      taxon: Erebia pandrose
+      state: NA
+    - role: candidate
+      taxon: Leptidea reali
+      state: NA
+    - role: candidate
+      taxon: Lepidoptera sp. BOLD:AAA6298
+      state: NA
   pmi:
   - assertions:
     - id: title
@@ -149,7 +386,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '641603'
+      - '641736'
     - id: flag_text2
       type: list
       value:
@@ -164,22 +401,46 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Lepidoptera. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Classification provided for this sample: "animalia". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        target:
+          present: true
+          heading: Database coverage of Lepidoptera
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        related:
+          present: true
+          heading: Database coverage of species in genus
+          coverage_percent: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        country:
+          present: true
+          heading: Database coverage of species in genus that occur in country of origin Australia
+          flag3:
+          - Flag 5.3NA
+          numbers: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   toi:
   - assertions:
     - id: title
@@ -194,7 +455,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '641603'
+      - '641736'
     - id: flag_text2
       type: list
       value:
@@ -209,25 +470,143 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Lepidoptera. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Classification provided for this sample: "animalia". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        target:
+          present: true
+          heading: Database coverage of Lepidoptera
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        related:
+          present: true
+          heading: Database coverage of species in genus
+          coverage_percent: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        country:
+          present: true
+          heading: Database coverage of species in genus that occur in country of origin Australia
+          flag3:
+          - Flag 5.3NA
+          numbers: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   candidate: []
 - id: publication_modal
-  candidates: []
+  assertions:
+  - id: subjects
+    type: exact
+    value:
+    - Publications supporting taxonomic association - Leptidea sinapis
+    - Publications supporting taxonomic association - Ophiuroglypha carinifera
+    - Publications supporting taxonomic association - Erebia pandrose
+    - Publications supporting taxonomic association - Leptidea reali
+    - Publications supporting taxonomic association - Lepidoptera sp. BOLD:AAA6298
+  candidates:
+  - name: Leptidea sinapis
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Ophiuroglypha carinifera
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Erebia pandrose
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Leptidea reali
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
+  - name: Lepidoptera sp. BOLD:AAA6298
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations: []
 - id: blast_modal
   assertions:
   - id: title
@@ -287,6 +666,4930 @@ components:
   - id: species
     type: contains
     value: Leptidea sinapis
+  - id: accessions
+    type: exact
+    value:
+    - MW499644
+    - MW499384
+    - MK186481
+    - MK186482
+    - KU355289
+    - ON175819
+    - MW499841
+    - MW503190
+    - MW502819
+    - MG491392
+    - MW499623
+    - HG969225
+    - MW500347
+    - MW502231
+    - GU669641
+    - JF512579
+    - MW498997
+    - MW503553
+    - MW503571
+    - MW499040
+    - MW502242
+    - MW501584
+    - EF599633
+    - EF599636
+    - MG491420
+    - KM488575
+    - HG969224
+    - PX466801
+    - KC866133
+    - PX875914
+    - MW499599
+    - MW501890
+    - HM871036
+    - PQ611793
+    - PX875913
+    - MK186480
+    - PQ611795
+    - KC866128
+    - PX875923
+    - MN141906
+    - JF512721
+    - PX875912
+    - EF599632
+    - OR890821
+    - MZ622839
+    - MZ628594
+    - MZ610429
+    - MZ628360
+    - MZ623372
+    - MZ623386
+    - MZ625664
+    - KP871000
+    - HQ004613
+    - MW500200
+    - KM488580
+    - MW499226
+    - MW502537
+    - MW501268
+    - JF513025
+    - HG969226
+    - MW501106
+    - GU828859
+    - MG491456
+    - MG491403
+    - MG491459
+    - MW503668
+    - JF513026
+    - MW500853
+    - ON175821
+    - MW502679
+    - KC866101
+    - MT407193
+    - MW502752
+    - MW502921
+    - MW502366
+    - JF512583
+    - MW499945
+    - KC866102
+    - GU676879
+    - MW501510
+    - AY954565
+    - MW501867
+    - MZ607291
+    - MW503629
+    - MT260580
+    - MG491393
+    - GU675910
+    - HM393183
+    - KC866040
+    - MW503514
+    - MW503278
+    - MW501592
+    - JF512592
+    - MW500292
+    - MW500268
+    - JF512623
+    - MW501261
+    - MW499920
+    - MW501046
+    - MG491434
+    - KU355292
+    - KC866098
+    - OQ359853
+    - MG491421
+    - EF599635
+    - GU669777
+    - EF599637
+    - MW750693
+    - MW750513
+    - MW750694
+    - HM910593
+    - GU676739
+    - DQ387045
+    - KC866127
+    - KC866129
+    - KC866132
+    - KC866135
+    - KC866119
+    - MW502461
+    - GU688533
+    - PQ611794
+    - GU676340
+    - PX875918
+    - PX875927
+    - MK186479
+    - PX875926
+    - OQ359871
+    - EF599639
+    - PX875925
+    - OQ359843
+    - MW501096
+    - OR890820
+    - FJ663718
+    - MZ631933
+    - MN141986
+    - PX875911
+    - MT407197
+    - KP870893
+    - MW499465
+    - FJ663719
+    - OQ359848
+    - MW498989
+    - KC865993
+    - JF513027
+    - MW499209
+    - MW503230
+    - KC866100
+    - MW501223
+    - JF512598
+    - MN139254
+    - HM910500
+    - PX875910
+    - KP871088
+    - MW501207
+    - OQ359844
+    - MW499441
+    - KC866089
+    - MW502170
+    - MG491395
+    - KC866002
+    - MW500828
+    - KC866104
+    - JF513047
+    - JF512599
+    - KU355294
+    - KC866081
+    - MW502626
+    - JF512593
+    - MW500559
+    - MT407196
+    - JF512601
+    - GU676793
+    - MG491409
+    - MW502750
+    - KU355293
+    - JF512664
+    - MW500938
+    - JF512595
+    - MG491398
+    - JF513034
+    - JF512602
+    - MG491396
+    - GU675693
+    - MW503639
+    - MW500384
+    - MW501382
+    - GU675855
+    - JF513046
+    - MW500029
+    - EF599638
+    - EF599634
+    - MW750515
+    - HG969223
+    - MN144558
+    - PX875916
+    - KX041054
+    - MN138828
+    - MN144365
+    - MN145445
+    - MN143236
+    - PX875909
+    - FJ663716
+    - FJ663717
+    - GU675913
+    - MH420081
+    - KC866088
+    - FR990201
+    - MG491429
+    - GU675857
+    - MG491406
+    - MN139850
+    - KC866097
+    - GU688515
+    - MW502768
+    - PQ611792
+    - MG491416
+    - MG491425
+    - MW502826
+    - MZ627028
+    - MG491466
+    - OQ359852
+    - XM_050816575
+    - OQ359847
+    - OQ359845
+    - GU675656
+    - JF512615
+    - JF512704
+    - OQ359842
+    - OQ359855
+    - OQ359867
+    - OQ359862
+    - ON437240
+    - JF512617
+    - MW502324
+    - GU675654
+    - MW503599
+    - MW502220
+    - JF512603
+    - MW500412
+    - MW500566
+    - MW502091
+    - MW502146
+    - MW502043
+    - MW500908
+    - MW750512
+    - KM488587
+    - MN142330
+    - KM488589
+    - JF512720
+    - GU676968
+    - KC866117
+    - MN143588
+    - GU676645
+    - JF512712
+    - JF512616
+    - KP871136
+    - MN144389
+    - MK186478
+    - MZ623448
+    - EF599642
+    - MZ626359
+    - PX875797
+    - HG969227
+    - KC866131
+    - PX875901
+    - PX875906
+    - MZ624087
+    - MZ626191
+    - JF512648
+    - JF512713
+    - MG491464
+    - KC865982
+    - JF512650
+    - KM488583
+    - EF599643
+    - EF599644
+    - MN138499
+    - PX875898
+    - KC866121
+    - GU707144
+    - KC866130
+    - PX875903
+    - PX875900
+    - MZ627230
+    - MZ624037
+    - MZ622848
+    - MZ624845
+    - PX875799
+    - MZ623042
+    - MW499396
+    - JF512573
+    - MW499477
+    - MW503012
+    - HQ004594
+    - MW500149
+    - MW499258
+    - MW503416
+    - MW501527
+    - MW501240
+    - MW500493
+    - PX875800
+    - MW502656
+    - MW503270
+    - MW498996
+    - MW503006
+    - HG969220
+    - MW503551
+    - MW500769
+    - MW501177
+    - MW501292
+    - MW502289
+    - MW503601
+    - MW502020
+    - MW503181
+    - MW500629
+    - KU355279
+    - MW503623
+    - MW503476
+    - MW502261
+    - MW502817
+    - MW500375
+    - MG491400
+    - MW500089
+    - MW501944
+    - MW501101
+    - MW501016
+    - MW499739
+    - MW501178
+    - MW503465
+    - MW501367
+    - MW501464
+    - MW503445
+    - EF599641
+    - EF599646
+    - KM488590
+    - HG969221
+    - PX875905
+    - PX875908
+    - HM872935
+    - KC866126
+    - PX875902
+    - PX875795
+    - PX875798
+    - MZ626222
+    - OR890818
+    - MZ627290
+    - OK065156
+    - MZ622833
+    - MZ624600
+    - MZ627598
+    - MZ623490
+    - MZ628192
+    - MZ624763
+    - MZ626117
+    - MZ627390
+    - MZ633191
+    - MZ628019
+    - MZ628070
+    - MZ625910
+    - OK065257
+    - JF512647
+    - MW501498
+    - MW502816
+    - KU355288
+    - GU655014
+    - JF512578
+    - MW503127
+    - JF512649
+    - MZ611165
+    - MN144995
+    - MW503467
+    - PX875899
+    - MW500931
+    - MG491452
+    - MK559290
+    - GU707187
+    - EF599640
+    - EF599645
+    - HG969218
+    - KM572994
+    - MZ628408
+    - MZ627988
+    - MZ624919
+    - MZ625522
+    - OR890819
+    - MW750614
+    - MW750610
+    - MW750611
+    - HQ004596
+    - MW750615
+    - MW500259
+    - MW750613
+    - MW501893
+    - MW750612
+    - MZ609546
+    - HG969219
+    - HG969222
+    - MZ623151
+    - MZ627004
+    - PX875796
+    - PX875897
+    - MG491444
+    - MZ626286
+    - MZ626727
+    - JF512717
+    - JF512718
+    - JF512719
+    - MG491390
+    - MG491481
+    - ON175841
+    - MG491473
+    - FJ663714
+    - JF512619
+    - MG491477
+    - HG969243
+    - HG969246
+    - HG969244
+    - HG969241
+    - GU372563
+    - JF512618
+    - MG491472
+    - FJ663715
+    - OR491808
+    - HG969251
+    - HG969242
+    - HG969250
+    - MN139845
+    - MN143501
+    - HQ004590
+    - MW501236
+    - JF512620
+    - FJ663713
+    - HG969232
+    - HG969238
+    - KR363156
+    - NC_022686
+    - GU372562
+    - JF512622
+    - JF512621
+    - FJ663710
+    - FJ663711
+    - KR363158
+    - KR363157
+    - HM408511
+    - HM390547
+    - PP079597
+    - OQ518947
+    - NC_080336
+    - HM893568
+    - KM553958
+    - HQ949224
+    - KM539891
+    - PP079598
+    - KP848672
+    - HM390272
+    - JF846203
+    - MF102993
+    - PQ857849
+    - GU152946
+    - HQ949729
+    - HQ949730
+    - KM540173
+    - GU162836
+    - ON435923
+    - KM541334
+    - MW378698
+    - HQ949223
+    - GU149883
+    - MF546258
+    - KF405081
+    - JF754141
+    - HQ949225
+    - OQ064200
+    - KF393849
+    - JN270835
+    - OQ199984
+    - JF753114
+    - MH850897
+    - OQ236075
+    - OQ064103
+    - GU152948
+    - KP848674
+    - OQ199890
+    - KX843668
+    - DQ293178
+    - ON436804
+    - OQ064169
+    - GU666988
+    - JN271144
+    - KF397224
+    - JN270834
+    - GU162857
+    - MF102892
+    - MH850896
+    - HQ988117
+    - OR830756
+    - MW549197
+    - HM428222
+    - JN271143
+    - JF778295
+  - id: later_rows
+    type: exact
+    value:
+    - - '2'
+      - MW499384
+      - Leptidea sinapis voucher OXB-TGS-1328 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '3'
+      - MK186481
+      - Leptidea sinapis voucher GBIFCH-BOL_LEPAA_0848 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '4'
+      - MK186482
+      - Leptidea sinapis voucher GBIFCH-BOL_LEPAA_0745 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '5'
+      - KU355289
+      - Leptidea sinapis isolate RVcoll.14-B816 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '6'
+      - ON175819
+      - Leptidea sinapis isolate Komi, Prokopievka - N15 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '7'
+      - MW499841
+      - Leptidea sinapis voucher RVcoll16J037 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '8'
+      - MW503190
+      - Leptidea sinapis voucher TLMF Lep 05494 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '9'
+      - MW502819
+      - Leptidea sinapis voucher RVcoll11D553 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '10'
+      - MG491392
+      - Leptidea sinapis isolate Sokolovka-1 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '11'
+      - MW499623
+      - Leptidea sinapis voucher OXB-TGS-1323 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '12'
+      - HG969225
+      - Leptidea sinapis mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L17
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '13'
+      - MW500347
+      - Leptidea sinapis voucher OXB-TGS-1297 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '14'
+      - MW502231
+      - Leptidea sinapis voucher RVcoll14E325 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '15'
+      - GU669641
+      - Ophiura carinifera voucher RVcoll.08-M555 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '16'
+      - JF512579
+      - Leptidea sinapis voucher RVcoll.06-H638 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '17'
+      - MW498997
+      - Leptidea sinapis voucher MM23844 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '18'
+      - MW503553
+      - Leptidea sinapis voucher RVcoll15P017 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '19'
+      - MW503571
+      - Leptidea sinapis voucher MM25693 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '20'
+      - MW499040
+      - Leptidea sinapis voucher RVcoll16H010 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '21'
+      - MW502242
+      - Leptidea sinapis voucher OXB-TGS-1301 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '22'
+      - MW501584
+      - Leptidea sinapis voucher OXB-TGS-1302 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 100.0%
+      - '1292.93'
+      - '0.00e+00'
+      - 100.0%
+    - - '23'
+      - EF599633
+      - Leptidea sinapis isolate VR3 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 100.0%
+      - '1286.98'
+      - '0.00e+00'
+      - 99.5%
+    - - '24'
+      - EF599636
+      - Leptidea sinapis isolate TI04 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 100.0%
+      - '1286.98'
+      - '0.00e+00'
+      - 99.5%
+    - - '25'
+      - MG491420
+      - Leptidea sinapis isolate RBK-9 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '648'
+      - 100.0%
+      - '1285.0'
+      - '0.00e+00'
+      - 99.4%
+    - - '26'
+      - KM488575
+      - Leptidea sinapis voucher LF04 cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '648'
+      - 100.0%
+      - '1285.0'
+      - '0.00e+00'
+      - 99.4%
+    - - '27'
+      - HG969224
+      - Leptidea sinapis mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L16
+      - '646'
+      - 100.0%
+      - '1281.03'
+      - '0.00e+00'
+      - 99.1%
+    - - '28'
+      - PX466801
+      - Leptidea sinapis isolate EY150 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '641'
+      - 100.0%
+      - '1271.12'
+      - '0.00e+00'
+      - 98.3%
+    - - '29'
+      - KC866133
+      - Leptidea sinapis voucher RVcoll.MF10 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '639'
+      - 100.0%
+      - '1267.16'
+      - '0.00e+00'
+      - 98.0%
+    - - '30'
+      - PX875914
+      - Leptidea sinapis voucher 2018VLu108 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '636'
+      - 100.0%
+      - '1261.21'
+      - '0.00e+00'
+      - 97.5%
+    - - '31'
+      - MW499599
+      - Leptidea sinapis voucher OXB-TGS-1329 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '635'
+      - 100.0%
+      - '1259.23'
+      - '0.00e+00'
+      - 97.4%
+    - - '32'
+      - MW501890
+      - Leptidea sinapis voucher BC ZSM Lep 86148 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '635'
+      - 100.0%
+      - '1259.23'
+      - '0.00e+00'
+      - 97.4%
+    - - '33'
+      - HM871036
+      - Leptidea sinapis voucher MM00498 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '632'
+      - 100.0%
+      - '1253.28'
+      - '0.00e+00'
+      - 96.9%
+    - - '34'
+      - PQ611793
+      - Leptidea sinapis voucher EY129 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '632'
+      - 100.0%
+      - '1253.28'
+      - '0.00e+00'
+      - 96.9%
+    - - '35'
+      - PX875913
+      - Leptidea sinapis voucher 2018VLu107 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '631'
+      - 100.0%
+      - '1251.3'
+      - '0.00e+00'
+      - 96.8%
+    - - '36'
+      - MK186480
+      - Leptidea sinapis voucher GBIFCH-BOL_LEPAA_0081 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '628'
+      - 100.0%
+      - '1245.35'
+      - '0.00e+00'
+      - 96.3%
+    - - '37'
+      - PQ611795
+      - Leptidea sinapis voucher EY131 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '627'
+      - 100.0%
+      - '1243.37'
+      - '0.00e+00'
+      - 96.2%
+    - - '38'
+      - KC866128
+      - Leptidea sinapis voucher RVcoll.NWJM114 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '625'
+      - 100.0%
+      - '1239.41'
+      - '0.00e+00'
+      - 95.9%
+    - - '39'
+      - PX875923
+      - Leptidea sinapis voucher 102018 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '624'
+      - 100.0%
+      - '1237.42'
+      - '0.00e+00'
+      - 95.7%
+    - - '40'
+      - MN141906
+      - Leptidea sinapis voucher TLMF Lep 21564 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '619'
+      - 100.0%
+      - '1227.51'
+      - '0.00e+00'
+      - 94.9%
+    - - '41'
+      - JF512721
+      - Leptidea sinapis voucher RVcoll.LR08-D577 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '618'
+      - 100.0%
+      - '1225.53'
+      - '0.00e+00'
+      - 94.8%
+    - - '42'
+      - PX875912
+      - Leptidea sinapis voucher 2018VLu97 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '617'
+      - 100.0%
+      - '1223.55'
+      - '0.00e+00'
+      - 94.6%
+    - - '43'
+      - EF599632
+      - Leptidea sinapis isolate VR14 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '615'
+      - 100.0%
+      - '1219.58'
+      - '0.00e+00'
+      - 94.3%
+    - - '44'
+      - OR890821
+      - Leptidea sinapis voucher KA-6658 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '600'
+      - 100.0%
+      - '1189.85'
+      - '0.00e+00'
+      - 92.0%
+    - - '45'
+      - MZ622839
+      - Leptidea sinapis voucher AT-2014-007 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 100.0%
+      - '1140.29'
+      - '0.00e+00'
+      - 88.2%
+    - - '46'
+      - MZ628594
+      - Leptidea sinapis voucher AT-2014-008 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 100.0%
+      - '1140.29'
+      - '0.00e+00'
+      - 88.2%
+    - - '47'
+      - MZ610429
+      - Leptidea sinapis voucher SaLe-14-2 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 100.0%
+      - '1140.29'
+      - '0.00e+00'
+      - 88.2%
+    - - '48'
+      - MZ628360
+      - Leptidea sinapis voucher AT-2014-009 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 100.0%
+      - '1140.29'
+      - '0.00e+00'
+      - 88.2%
+    - - '49'
+      - MZ623372
+      - Leptidea sinapis voucher AT-2014-010 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 100.0%
+      - '1140.29'
+      - '0.00e+00'
+      - 88.2%
+    - - '50'
+      - MZ623386
+      - Leptidea sinapis voucher AT-2014-006 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 100.0%
+      - '1140.29'
+      - '0.00e+00'
+      - 88.2%
+    - - '51'
+      - MZ625664
+      - Leptidea sinapis voucher AT-2014-013 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 100.0%
+      - '1140.29'
+      - '0.00e+00'
+      - 88.2%
+    - - '52'
+      - KP871000
+      - Leptidea sinapis voucher RVcoll.07-F504 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '404'
+      - 100.0%
+      - '801.326'
+      - '0.00e+00'
+      - 62.0%
+    - - '53'
+      - HQ004613
+      - Leptidea sinapis voucher RVcoll.08-M201 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1286.98'
+      - '0.00e+00'
+      - 100.0%
+    - - '54'
+      - MW500200
+      - Leptidea sinapis voucher ZMBSU-02154 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1286.98'
+      - '0.00e+00'
+      - 100.0%
+    - - '55'
+      - KM488580
+      - Leptidea sinapis voucher LF14 cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '56'
+      - MW499226
+      - Leptidea sinapis voucher RVcoll17D388 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '57'
+      - MW502537
+      - Leptidea sinapis voucher RVcoll14V699 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '58'
+      - MW501268
+      - Leptidea sinapis voucher RVcoll12L213 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '59'
+      - JF513025
+      - Leptidea sinapis voucher RVcoll.06-H631 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '60'
+      - HG969226
+      - Leptidea sinapis mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L18
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '61'
+      - MW501106
+      - Leptidea sinapis voucher OXB-TGS-1331 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '62'
+      - GU828859
+      - Leptidea sinapis voucher NW149-5 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '63'
+      - MG491456
+      - Leptidea sinapis isolate Chud-4 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '64'
+      - MG491403
+      - Leptidea sinapis isolate Sedyu-2 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '65'
+      - MG491459
+      - Leptidea sinapis isolate Chud-7 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '66'
+      - MW503668
+      - Leptidea sinapis voucher RVcollLR08D204 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '67'
+      - JF513026
+      - Leptidea sinapis voucher RVcoll.07-D938 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '68'
+      - MW500853
+      - Leptidea sinapis voucher LEP-SS-00696 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '69'
+      - ON175821
+      - Leptidea sinapis isolate Komi, Prokopievka - N18 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '70'
+      - MW502679
+      - Leptidea sinapis voucher RVcoll15Q098 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '71'
+      - KC866101
+      - Leptidea sinapis voucher RVcoll.MF174 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '72'
+      - MT407193
+      - Leptidea sinapis voucher RVcoll09X169 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '73'
+      - MW502752
+      - Leptidea sinapis voucher RVcoll12L187 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '74'
+      - MW502921
+      - Leptidea sinapis voucher RVcoll15O482 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '75'
+      - MW502366
+      - Leptidea sinapis voucher RVcoll12L189 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '76'
+      - JF512583
+      - Leptidea sinapis voucher RVcoll.06-H640 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '77'
+      - MW499945
+      - Leptidea sinapis voucher RVcoll12L216 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '78'
+      - KC866102
+      - Leptidea sinapis voucher RVcoll.MF63 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '79'
+      - GU676879
+      - Leptidea sinapis voucher RVcoll.08-H902 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '80'
+      - MW501510
+      - Leptidea sinapis voucher OXB-TGS-1327 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '81'
+      - AY954565
+      - Leptidea sinapis cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '82'
+      - MW501867
+      - Leptidea sinapis voucher RVcoll12L197 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '83'
+      - MZ607291
+      - Leptidea sinapis voucher THS-20160075 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '84'
+      - MW503629
+      - Leptidea sinapis voucher RVcoll12L188 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '85'
+      - MT260580
+      - Leptidea sinapis voucher RVcoll07D938 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '86'
+      - MG491393
+      - Leptidea sinapis isolate Sokolovka-2 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '87'
+      - GU675910
+      - Leptidea sinapis voucher RVcoll.08-R034 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '88'
+      - HM393183
+      - Leptidea sinapis voucher BC ZSM Lep 30662 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '89'
+      - KC866040
+      - Leptidea sinapis voucher RVcoll.08H777 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '90'
+      - MW503514
+      - Leptidea sinapis voucher RVcoll12L198 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '91'
+      - MW503278
+      - Leptidea sinapis voucher OXB-TGS-1293 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '92'
+      - MW501592
+      - Leptidea sinapis voucher RVcoll14V696 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '93'
+      - JF512592
+      - Leptidea sinapis voucher RVcoll.07-C210 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '94'
+      - MW500292
+      - Leptidea sinapis voucher RVcoll14V697 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '95'
+      - MW500268
+      - Leptidea sinapis voucher OXB-TGS-1294 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '96'
+      - JF512623
+      - Leptidea sinapis voucher RVcoll.07-C470 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '97'
+      - MW501261
+      - Leptidea sinapis voucher RVcoll16I778 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '98'
+      - MW499920
+      - Leptidea sinapis voucher RVcoll14B991 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '99'
+      - MW501046
+      - Leptidea sinapis voucher RVcoll12M263 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '100'
+      - MG491434
+      - Leptidea sinapis isolate Krasny Yar-3 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '101'
+      - KU355292
+      - Leptidea sinapis isolate RVcoll.14-F713 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '102'
+      - KC866098
+      - Leptidea sinapis voucher RVcoll.11K071 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '103'
+      - OQ359853
+      - Leptidea sinapis voucher RVcoll11H082 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.8%
+      - '1285.0'
+      - '0.00e+00'
+      - 100.0%
+    - - '104'
+      - MG491421
+      - Leptidea sinapis isolate RBK-10 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '650'
+      - 99.8%
+      - '1281.03'
+      - '0.00e+00'
+      - 99.7%
+    - - '105'
+      - EF599635
+      - Leptidea sinapis isolate VR07 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 99.8%
+      - '1279.05'
+      - '0.00e+00'
+      - 99.5%
+    - - '106'
+      - GU669777
+      - Erebia pandrose voucher RVcoll.08-J393 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 99.8%
+      - '1279.05'
+      - '0.00e+00'
+      - 99.5%
+    - - '107'
+      - EF599637
+      - Leptidea sinapis isolate BA11 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 99.8%
+      - '1279.05'
+      - '0.00e+00'
+      - 99.5%
+    - - '108'
+      - MW750693
+      - Leptidea sinapis voucher Vlcoll.19-LP2-02 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '647'
+      - 99.8%
+      - '1275.09'
+      - '0.00e+00'
+      - 99.2%
+    - - '109'
+      - MW750513
+      - Leptidea sinapis voucher Vlcoll.19-LP2-01 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '647'
+      - 99.8%
+      - '1275.09'
+      - '0.00e+00'
+      - 99.2%
+    - - '110'
+      - MW750694
+      - Leptidea sinapis voucher Vlcoll.19-LP2-03 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '647'
+      - 99.8%
+      - '1275.09'
+      - '0.00e+00'
+      - 99.2%
+    - - '111'
+      - HM910593
+      - Leptidea sinapis voucher BC ZSM Lep 31963 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '643'
+      - 99.8%
+      - '1267.16'
+      - '0.00e+00'
+      - 98.6%
+    - - '112'
+      - GU676739
+      - Leptidea sinapis voucher RVcoll.08-J660 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '643'
+      - 99.8%
+      - '1267.16'
+      - '0.00e+00'
+      - 98.6%
+    - - '113'
+      - DQ387045
+      - Leptidea sinapis cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '642'
+      - 99.8%
+      - '1265.18'
+      - '0.00e+00'
+      - 98.5%
+    - - '114'
+      - KC866127
+      - Leptidea sinapis voucher RVcoll.MF103 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '642'
+      - 99.8%
+      - '1265.18'
+      - '0.00e+00'
+      - 98.5%
+    - - '115'
+      - KC866129
+      - Leptidea sinapis voucher RVcoll.MF36 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '641'
+      - 99.8%
+      - '1263.19'
+      - '0.00e+00'
+      - 98.3%
+    - - '116'
+      - KC866132
+      - Leptidea sinapis voucher RVcoll.09V343 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '640'
+      - 99.8%
+      - '1261.21'
+      - '0.00e+00'
+      - 98.2%
+    - - '117'
+      - KC866135
+      - Leptidea sinapis voucher RVcoll.MF17 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '639'
+      - 99.8%
+      - '1259.23'
+      - '0.00e+00'
+      - 98.0%
+    - - '118'
+      - KC866119
+      - Leptidea sinapis voucher RVcoll.07C467 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '637'
+      - 99.8%
+      - '1255.26'
+      - '0.00e+00'
+      - 97.7%
+    - - '119'
+      - MW502461
+      - Leptidea sinapis voucher OXB-TGS-1303 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '635'
+      - 99.8%
+      - '1251.3'
+      - '0.00e+00'
+      - 97.4%
+    - - '120'
+      - GU688533
+      - Leptidea sinapis voucher BC ZSM Lep 30473 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '633'
+      - 99.8%
+      - '1247.34'
+      - '0.00e+00'
+      - 97.1%
+    - - '121'
+      - PQ611794
+      - Leptidea sinapis voucher EY130 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '632'
+      - 99.8%
+      - '1245.35'
+      - '0.00e+00'
+      - 96.9%
+    - - '122'
+      - GU676340
+      - Leptidea sinapis voucher RVcoll.08-L617 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '631'
+      - 99.8%
+      - '1243.37'
+      - '0.00e+00'
+      - 96.8%
+    - - '123'
+      - PX875918
+      - Leptidea sinapis voucher 2019VL3-01 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '628'
+      - 99.8%
+      - '1237.42'
+      - '0.00e+00'
+      - 96.3%
+    - - '124'
+      - PX875927
+      - Leptidea sinapis voucher 96015 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '624'
+      - 99.8%
+      - '1229.5'
+      - '0.00e+00'
+      - 95.7%
+    - - '125'
+      - MK186479
+      - Leptidea sinapis voucher GBIFCH-BOL_LEPAA_0625 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '616'
+      - 99.8%
+      - '1213.64'
+      - '0.00e+00'
+      - 94.5%
+    - - '126'
+      - PX875926
+      - Leptidea sinapis voucher 163009 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '615'
+      - 99.8%
+      - '1211.65'
+      - '0.00e+00'
+      - 94.3%
+    - - '127'
+      - OQ359871
+      - Leptidea sinapis voucher DNAwthLeptidea005 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '615'
+      - 99.8%
+      - '1211.65'
+      - '0.00e+00'
+      - 94.3%
+    - - '128'
+      - EF599639
+      - Leptidea sinapis isolate VR16 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '615'
+      - 99.8%
+      - '1211.65'
+      - '0.00e+00'
+      - 94.3%
+    - - '129'
+      - PX875925
+      - Leptidea sinapis voucher 138023 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '614'
+      - 99.8%
+      - '1209.67'
+      - '0.00e+00'
+      - 94.2%
+    - - '130'
+      - OQ359843
+      - Leptidea sinapis voucher DNAwthLeptidea007 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '611'
+      - 99.8%
+      - '1203.73'
+      - '0.00e+00'
+      - 93.7%
+    - - '131'
+      - MW501096
+      - Leptidea sinapis voucher LR-08-D095 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '611'
+      - 99.8%
+      - '1203.73'
+      - '0.00e+00'
+      - 93.7%
+    - - '132'
+      - OR890820
+      - Leptidea sinapis voucher KA-6645 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '606'
+      - 99.8%
+      - '1193.81'
+      - '0.00e+00'
+      - 92.9%
+    - - '133'
+      - FJ663718
+      - Leptidea sinapis voucher 2005-LOWA-301 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '604'
+      - 99.8%
+      - '1189.85'
+      - '0.00e+00'
+      - 92.6%
+    - - '134'
+      - MZ631933
+      - Leptidea sinapis voucher SaLe-14-1 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '604'
+      - 99.8%
+      - '1189.85'
+      - '0.00e+00'
+      - 92.6%
+    - - '135'
+      - MN141986
+      - Leptidea sinapis voucher TLMF Lep 13792 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '602'
+      - 99.8%
+      - '1187.87'
+      - '0.00e+00'
+      - 92.3%
+    - - '136'
+      - PX875911
+      - Leptidea sinapis voucher LOWAM247-11 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '580'
+      - 99.8%
+      - '1142.28'
+      - '0.00e+00'
+      - 89.0%
+    - - '137'
+      - MT407197
+      - Leptidea sinapis voucher RVcoll09X170 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '566'
+      - 99.8%
+      - '1114.52'
+      - '0.00e+00'
+      - 86.8%
+    - - '138'
+      - KP870893
+      - Leptidea sinapis voucher RVcoll.06-G558 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '476'
+      - 99.8%
+      - '936.12'
+      - '0.00e+00'
+      - 73.0%
+    - - '139'
+      - MW499465
+      - Leptidea sinapis voucher RVcoll09V669 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1281.03'
+      - '0.00e+00'
+      - 100.0%
+    - - '140'
+      - FJ663719
+      - Leptidea sinapis voucher 2005-LOWA-300 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1279.05'
+      - '0.00e+00'
+      - 100.0%
+    - - '141'
+      - OQ359848
+      - Leptidea sinapis voucher DNAwthLeptidea006 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1279.05'
+      - '0.00e+00'
+      - 100.0%
+    - - '142'
+      - MW498989
+      - Leptidea sinapis voucher RVcoll16C770 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '143'
+      - KC865993
+      - Leptidea sinapis voucher RVcoll.08H717 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '144'
+      - JF513027
+      - Leptidea sinapis voucher RVcoll.06-H637 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '145'
+      - MW499209
+      - Leptidea sinapis voucher RVcoll17D351 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '146'
+      - MW503230
+      - Leptidea sinapis voucher RVcoll14V702 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '147'
+      - KC866100
+      - Leptidea sinapis voucher RVcoll.MF155 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '148'
+      - MW501223
+      - Leptidea sinapis voucher RVcoll12L208 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '149'
+      - JF512598
+      - Leptidea sinapis voucher RVcoll.07-E254 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '150'
+      - MN139254
+      - Leptidea sinapis voucher RVcoll12Q589 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '151'
+      - HM910500
+      - Lepidoptera sp. BOLD:AAA6298 voucher BC ZSM Lep 30337 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '152'
+      - PX875910
+      - Leptidea sinapis voucher LOWAM249-11 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '153'
+      - KP871088
+      - Leptidea sinapis voucher Rvcoll. 12-L113 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '154'
+      - MW501207
+      - Leptidea sinapis voucher RVcoll14V704 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '155'
+      - OQ359844
+      - Leptidea sinapis voucher RVcoll17E601 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '156'
+      - MW499441
+      - Leptidea sinapis voucher RVcoll16C772 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '157'
+      - KC866089
+      - Leptidea sinapis voucher RVcoll.10C262 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '158'
+      - MW502170
+      - Leptidea sinapis voucher RVcoll12R805 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '159'
+      - MG491395
+      - Leptidea sinapis isolate Sokolovka-4 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '160'
+      - KC866002
+      - Leptidea sinapis voucher RVcoll.08H525 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '161'
+      - MW500828
+      - Leptidea sinapis voucher RVcoll17D378 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '162'
+      - KC866104
+      - Leptidea sinapis voucher RVcoll.11K078 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '163'
+      - JF513047
+      - Leptidea sinapis voucher RVcoll.06-H632 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '164'
+      - JF512599
+      - Leptidea sinapis voucher RVcoll.07-E255 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '165'
+      - KU355294
+      - Leptidea sinapis isolate RVcoll.14-G518 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '166'
+      - KC866081
+      - Leptidea sinapis voucher RVcoll.09X553 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '167'
+      - MW502626
+      - Leptidea sinapis voucher OXB-TGS-1298 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '168'
+      - JF512593
+      - Leptidea sinapis voucher RVcoll.07-E140 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '169'
+      - MW500559
+      - Leptidea sinapis voucher RVcoll12L196 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '170'
+      - MT407196
+      - Leptidea sinapis voucher RVcoll08R437 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '171'
+      - JF512601
+      - Leptidea sinapis voucher RVcoll.07-Z237 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '172'
+      - GU676793
+      - Leptidea sinapis voucher RVcoll.08-R045 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '173'
+      - MG491409
+      - Leptidea sinapis isolate Sedyu-8 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '174'
+      - MW502750
+      - Leptidea sinapis voucher RVcoll14V698 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '175'
+      - KU355293
+      - Leptidea sinapis isolate RVcoll.14-G428 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '176'
+      - JF512664
+      - Leptidea sinapis voucher RVcoll.06-H641 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '177'
+      - MW500938
+      - Leptidea sinapis voucher RVcoll17D350 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '178'
+      - JF512595
+      - Leptidea sinapis voucher RVcoll.07-E174 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '179'
+      - MG491398
+      - Leptidea sinapis isolate Sokolovka-7 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '180'
+      - JF513034
+      - Leptidea sinapis voucher RVcoll.07-E250 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '181'
+      - JF512602
+      - Leptidea sinapis voucher RVcoll.07-Z210 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '182'
+      - MG491396
+      - Leptidea sinapis isolate Sokolovka-5 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '183'
+      - GU675693
+      - Leptidea sinapis voucher RVcoll.08-P652 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '184'
+      - MW503639
+      - Leptidea sinapis voucher RVcoll15O481 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '185'
+      - MW500384
+      - Leptidea sinapis voucher RVcoll17D367 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '186'
+      - MW501382
+      - Leptidea sinapis voucher RVcoll15O480 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '187'
+      - GU675855
+      - Leptidea sinapis voucher RVcoll.08-R438 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '188'
+      - JF513046
+      - Leptidea sinapis voucher RVcoll.07-Z211 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '189'
+      - MW500029
+      - Leptidea sinapis voucher RVcoll12R807 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.7%
+      - '1277.07'
+      - '0.00e+00'
+      - 100.0%
+    - - '190'
+      - EF599638
+      - Leptidea sinapis isolate VR10 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 99.7%
+      - '1271.12'
+      - '0.00e+00'
+      - 99.5%
+    - - '191'
+      - EF599634
+      - Leptidea sinapis isolate TI03 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 99.7%
+      - '1271.12'
+      - '0.00e+00'
+      - 99.5%
+    - - '192'
+      - MW750515
+      - Leptidea sinapis voucher VLcoll.18-LV8 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '647'
+      - 99.7%
+      - '1267.16'
+      - '0.00e+00'
+      - 99.2%
+    - - '193'
+      - HG969223
+      - Leptidea sinapis mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L15
+      - '647'
+      - 99.7%
+      - '1267.16'
+      - '0.00e+00'
+      - 99.2%
+    - - '194'
+      - MN144558
+      - Leptidea sinapis voucher RVcoll.12-O633 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '643'
+      - 99.7%
+      - '1259.23'
+      - '0.00e+00'
+      - 98.6%
+    - - '195'
+      - PX875916
+      - Leptidea sinapis voucher 2018VLu110 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '636'
+      - 99.7%
+      - '1245.35'
+      - '0.00e+00'
+      - 97.5%
+    - - '196'
+      - KX041054
+      - Leptidea sinapis voucher BC ZSM Lep 41853 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '634'
+      - 99.7%
+      - '1241.39'
+      - '0.00e+00'
+      - 97.2%
+    - - '197'
+      - MN138828
+      - Leptidea sinapis voucher TLMF Lep 09092 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '632'
+      - 99.7%
+      - '1237.42'
+      - '0.00e+00'
+      - 96.9%
+    - - '198'
+      - MN144365
+      - Leptidea sinapis voucher TLMF Lep 15929 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '631'
+      - 99.7%
+      - '1235.44'
+      - '0.00e+00'
+      - 96.8%
+    - - '199'
+      - MN145445
+      - Leptidea sinapis voucher 15-A668 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '629'
+      - 99.7%
+      - '1231.48'
+      - '0.00e+00'
+      - 96.5%
+    - - '200'
+      - MN143236
+      - Leptidea sinapis voucher TLMF Lep 09094 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '628'
+      - 99.7%
+      - '1229.5'
+      - '0.00e+00'
+      - 96.3%
+    - - '201'
+      - PX875909
+      - Leptidea sinapis voucher LOWAM250-11 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '606'
+      - 99.7%
+      - '1185.89'
+      - '0.00e+00'
+      - 92.9%
+    - - '202'
+      - FJ663716
+      - Leptidea sinapis voucher 2005-LOWA-712 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '539'
+      - 99.6%
+      - '1053.07'
+      - '0.00e+00'
+      - 82.7%
+    - - '203'
+      - FJ663717
+      - Leptidea sinapis voucher 2005-LOWA-711 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '528'
+      - 99.6%
+      - '1035.23'
+      - '0.00e+00'
+      - 81.0%
+    - - '204'
+      - GU675913
+      - Leptidea sinapis voucher RVcoll.08-J897 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.5%
+      - '1271.12'
+      - '0.00e+00'
+      - 100.0%
+    - - '205'
+      - MH420081
+      - Leptidea sinapis voucher BC ZSM Lep 87204 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.5%
+      - '1271.12'
+      - '0.00e+00'
+      - 100.0%
+    - - '206'
+      - KC866088
+      - Leptidea sinapis voucher RVcoll.10B320 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.5%
+      - '1269.14'
+      - '0.00e+00'
+      - 100.0%
+    - - '207'
+      - FR990201
+      - 'Leptidea sinapis genome assembly, organelle: mitochondrion'
+      - '652'
+      - 99.5%
+      - '1269.14'
+      - '0.00e+00'
+      - 100.0%
+    - - '208'
+      - MG491429
+      - Leptidea sinapis isolate RBK-17 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.5%
+      - '1269.14'
+      - '0.00e+00'
+      - 100.0%
+    - - '209'
+      - GU675857
+      - Leptidea sinapis voucher RVcoll.08-R436 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.5%
+      - '1269.14'
+      - '0.00e+00'
+      - 100.0%
+    - - '210'
+      - MG491406
+      - Leptidea sinapis isolate Sedyu-5 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.5%
+      - '1269.14'
+      - '0.00e+00'
+      - 100.0%
+    - - '211'
+      - MN139850
+      - Leptidea sinapis voucher RVcoll13S302 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.5%
+      - '1269.14'
+      - '0.00e+00'
+      - 100.0%
+    - - '212'
+      - KC866097
+      - Leptidea sinapis voucher RVcoll.11J544 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.5%
+      - '1269.14'
+      - '0.00e+00'
+      - 100.0%
+    - - '213'
+      - GU688515
+      - Leptidea sinapis voucher BC ZSM Lep 30544 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.5%
+      - '1269.14'
+      - '0.00e+00'
+      - 100.0%
+    - - '214'
+      - MW502768
+      - Leptidea sinapis voucher RVcoll13S284 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.5%
+      - '1269.14'
+      - '0.00e+00'
+      - 100.0%
+    - - '215'
+      - PQ611792
+      - Leptidea sinapis voucher EY084 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '627'
+      - 99.5%
+      - '1221.57'
+      - '0.00e+00'
+      - 96.2%
+    - - '216'
+      - MG491416
+      - Leptidea sinapis isolate RBK-5 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.4%
+      - '1261.21'
+      - '0.00e+00'
+      - 100.0%
+    - - '217'
+      - MG491425
+      - Leptidea sinapis isolate RBK-13 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.4%
+      - '1261.21'
+      - '0.00e+00'
+      - 100.0%
+    - - '218'
+      - MW502826
+      - Leptidea sinapis voucher RVcoll12L209 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 99.4%
+      - '1261.21'
+      - '0.00e+00'
+      - 100.0%
+    - - '219'
+      - MZ627028
+      - Leptidea sinapis voucher EJV-20120057 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '607'
+      - 99.3%
+      - '1173.99'
+      - '0.00e+00'
+      - 93.1%
+    - - '220'
+      - MG491466
+      - Leptidea sinapis isolate Kobra-7 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 99.2%
+      - '1253.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '221'
+      - OQ359852
+      - Leptidea sinapis voucher DNAwthLeptidea012 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '581'
+      - 99.1%
+      - '1116.51'
+      - '0.00e+00'
+      - 89.1%
+    - - '222'
+      - XM_050816575
+      - 'PREDICTED: Leptidea sinapis cytochrome c oxidase subunit 1-like (LOC126970584), partial mRNA'
+      - '652'
+      - 98.9%
+      - '1237.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '223'
+      - OQ359847
+      - Leptidea sinapis voucher VLU399 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.9%
+      - '1237.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '224'
+      - OQ359845
+      - Leptidea sinapis voucher DNAwthLeptidea002 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '638'
+      - 98.9%
+      - '1209.67'
+      - '0.00e+00'
+      - 97.9%
+    - - '225'
+      - GU675656
+      - Leptidea reali voucher RVcoll.08-J391 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '624'
+      - 98.9%
+      - '1181.92'
+      - '0.00e+00'
+      - 95.7%
+    - - '226'
+      - JF512615
+      - Leptidea reali voucher RVcoll.10-C264 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.8%
+      - '1229.5'
+      - '0.00e+00'
+      - 100.0%
+    - - '227'
+      - JF512704
+      - Leptidea reali voucher RVcoll.10-C270 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.8%
+      - '1229.5'
+      - '0.00e+00'
+      - 100.0%
+    - - '228'
+      - OQ359842
+      - Leptidea sinapis voucher ARPI-112j-001 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '608'
+      - 98.8%
+      - '1150.2'
+      - '0.00e+00'
+      - 93.3%
+    - - '229'
+      - OQ359855
+      - Leptidea sinapis voucher MR ZF 449 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '414'
+      - 98.8%
+      - '781.504'
+      - '0.00e+00'
+      - 63.5%
+    - - '230'
+      - OQ359867
+      - Leptidea sinapis voucher DNAwthLeptidea009 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '405'
+      - 98.8%
+      - '763.663'
+      - '0.00e+00'
+      - 62.1%
+    - - '231'
+      - OQ359862
+      - Leptidea sinapis voucher ARPI-330d-001 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '385'
+      - 98.7%
+      - '724.018'
+      - '0.00e+00'
+      - 59.0%
+    - - '232'
+      - ON437240
+      - Leptidea reali cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '233'
+      - JF512617
+      - Leptidea reali voucher RVcoll.03-H535 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '234'
+      - MW502324
+      - Leptidea reali voucher OXB-TGS-1299 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '235'
+      - GU675654
+      - Leptidea reali voucher RVcoll.07-C636 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '236'
+      - MW503599
+      - Leptidea reali voucher OXB-TGS-1322 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '237'
+      - MW502220
+      - Leptidea reali voucher RVcoll17D396 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '238'
+      - JF512603
+      - Leptidea reali voucher RVcoll.08-J396 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '239'
+      - MW500412
+      - Leptidea reali voucher OXB-TGS-1300 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '240'
+      - MW500566
+      - Leptidea reali voucher OXB-TGS-1296 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '241'
+      - MW502091
+      - Leptidea reali voucher RVcoll11E286 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '242'
+      - MW502146
+      - Leptidea reali voucher OXB-TGS-1325 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '243'
+      - MW502043
+      - Leptidea reali voucher RVcoll11H408 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '244'
+      - MW500908
+      - Leptidea reali voucher OXB-TGS-1295 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.6%
+      - '1221.57'
+      - '0.00e+00'
+      - 100.0%
+    - - '245'
+      - MW750512
+      - Leptidea reali voucher VLcoll.08-x3 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 98.6%
+      - '1217.6'
+      - '0.00e+00'
+      - 99.7%
+    - - '246'
+      - KM488587
+      - Leptidea reali voucher LF25 cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '649'
+      - 98.6%
+      - '1215.62'
+      - '0.00e+00'
+      - 99.5%
+    - - '247'
+      - MN142330
+      - Leptidea reali voucher RVcoll12P040 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '642'
+      - 98.6%
+      - '1201.74'
+      - '0.00e+00'
+      - 98.5%
+    - - '248'
+      - KM488589
+      - Leptidea reali voucher LF62 cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '641'
+      - 98.6%
+      - '1199.76'
+      - '0.00e+00'
+      - 98.3%
+    - - '249'
+      - JF512720
+      - Leptidea reali voucher RVcoll.09-T203 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '640'
+      - 98.6%
+      - '1197.78'
+      - '0.00e+00'
+      - 98.2%
+    - - '250'
+      - GU676968
+      - Lepidoptera sp. BOLD:AAA6298 voucher RVcoll.07-W154 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.5%
+      - '1215.62'
+      - '0.00e+00'
+      - 100.0%
+    - - '251'
+      - KC866117
+      - Leptidea reali voucher RVcoll.MF90 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.5%
+      - '1213.64'
+      - '0.00e+00'
+      - 100.0%
+    - - '252'
+      - MN143588
+      - Leptidea reali voucher RVcoll11E280 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.5%
+      - '1213.64'
+      - '0.00e+00'
+      - 100.0%
+    - - '253'
+      - GU676645
+      - Lepidoptera sp. BOLD:AAA6298 voucher RVcoll.08-H468 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.5%
+      - '1213.64'
+      - '0.00e+00'
+      - 100.0%
+    - - '254'
+      - JF512712
+      - Leptidea reali voucher RVcoll.07-E083 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.5%
+      - '1213.64'
+      - '0.00e+00'
+      - 100.0%
+    - - '255'
+      - JF512616
+      - Leptidea reali voucher RVcoll.10-C269 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.5%
+      - '1213.64'
+      - '0.00e+00'
+      - 100.0%
+    - - '256'
+      - KP871136
+      - Leptidea reali voucher Rvcoll. 12-L116 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.5%
+      - '1213.64'
+      - '0.00e+00'
+      - 100.0%
+    - - '257'
+      - MN144389
+      - Leptidea juvernica voucher RVcoll09X182 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '569'
+      - 97.7%
+      - '1025.32'
+      - '0.00e+00'
+      - 87.3%
+    - - '258'
+      - MK186478
+      - Leptidea juvernica voucher GBIFCH-BOL_LEPAA_0080 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '628'
+      - 97.5%
+      - '1118.49'
+      - '0.00e+00'
+      - 96.3%
+    - - '259'
+      - MZ623448
+      - Leptidea juvernica voucher EJV-20120027 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '603'
+      - 97.5%
+      - '1076.86'
+      - '0.00e+00'
+      - 92.5%
+    - - '260'
+      - EF599642
+      - Leptidea reali isolate BA05 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '615'
+      - 97.4%
+      - '1092.72'
+      - '0.00e+00'
+      - 94.3%
+    - - '261'
+      - MZ626359
+      - Leptidea juvernica voucher EJV-20120065 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '607'
+      - 97.4%
+      - '1076.86'
+      - '0.00e+00'
+      - 93.1%
+    - - '262'
+      - PX875797
+      - Leptidea darvazensis voucher VL1157 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '540'
+      - 97.4%
+      - '959.907'
+      - '0.00e+00'
+      - 82.8%
+    - - '263'
+      - HG969227
+      - Leptidea juvernica mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L19
+      - '639'
+      - 97.3%
+      - '1132.36'
+      - '0.00e+00'
+      - 98.0%
+    - - '264'
+      - KC866131
+      - Leptidea juvernica voucher RVcoll.MF6 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '639'
+      - 97.3%
+      - '1132.36'
+      - '0.00e+00'
+      - 98.0%
+    - - '265'
+      - PX875901
+      - Leptidea juvernica voucher 2018VLu100 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '636'
+      - 97.3%
+      - '1126.42'
+      - '0.00e+00'
+      - 97.5%
+    - - '266'
+      - PX875906
+      - Leptidea juvernica voucher 2019VL3-06 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '628'
+      - 97.3%
+      - '1110.56'
+      - '0.00e+00'
+      - 96.3%
+    - - '267'
+      - MZ624087
+      - Leptidea juvernica voucher EJV-20120035 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '626'
+      - 97.3%
+      - '1108.58'
+      - '0.00e+00'
+      - 96.0%
+    - - '268'
+      - MZ626191
+      - Leptidea juvernica voucher EJV-20120058 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '590'
+      - 97.3%
+      - '1047.13'
+      - '0.00e+00'
+      - 90.5%
+    - - '269'
+      - JF512648
+      - Leptidea juvernica voucher RVcoll.07-Z082 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.2%
+      - '1150.2'
+      - '0.00e+00'
+      - 100.0%
+    - - '270'
+      - JF512713
+      - Leptidea juvernica voucher RVcoll.09-X176 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.2%
+      - '1150.2'
+      - '0.00e+00'
+      - 100.0%
+    - - '271'
+      - MG491464
+      - Leptidea juvernica isolate Chud-12 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 97.2%
+      - '1150.2'
+      - '0.00e+00'
+      - 100.0%
+    - - '272'
+      - KC865982
+      - Leptidea juvernica voucher RVcoll.11G219 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.2%
+      - '1150.2'
+      - '0.00e+00'
+      - 100.0%
+    - - '273'
+      - JF512650
+      - Leptidea juvernica voucher RVcoll.09-X268 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.2%
+      - '1150.2'
+      - '0.00e+00'
+      - 100.0%
+    - - '274'
+      - KM488583
+      - Leptidea juvernica voucher LF18 cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '650'
+      - 97.2%
+      - '1146.24'
+      - '0.00e+00'
+      - 99.7%
+    - - '275'
+      - EF599643
+      - Leptidea reali isolate BA06 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 97.2%
+      - '1144.26'
+      - '0.00e+00'
+      - 99.5%
+    - - '276'
+      - EF599644
+      - Leptidea reali isolate VR06 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 97.2%
+      - '1144.26'
+      - '0.00e+00'
+      - 99.5%
+    - - '277'
+      - MN138499
+      - Leptidea juvernica voucher RVcoll12R538 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '646'
+      - 97.2%
+      - '1138.31'
+      - '0.00e+00'
+      - 99.1%
+    - - '278'
+      - PX875898
+      - Leptidea juvernica voucher Go151 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '639'
+      - 97.2%
+      - '1124.44'
+      - '0.00e+00'
+      - 98.0%
+    - - '279'
+      - KC866121
+      - Leptidea juvernica voucher RVcoll.MFF11 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '639'
+      - 97.2%
+      - '1124.44'
+      - '0.00e+00'
+      - 98.0%
+    - - '280'
+      - GU707144
+      - Leptidea reali voucher BC ZSM Lep 27033 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '639'
+      - 97.2%
+      - '1124.44'
+      - '0.00e+00'
+      - 98.0%
+    - - '281'
+      - KC866130
+      - Leptidea juvernica voucher RVcoll.MF14 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '639'
+      - 97.2%
+      - '1124.44'
+      - '0.00e+00'
+      - 98.0%
+    - - '282'
+      - PX875903
+      - Leptidea juvernica voucher 2018VLu102 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '636'
+      - 97.2%
+      - '1118.49'
+      - '0.00e+00'
+      - 97.5%
+    - - '283'
+      - PX875900
+      - Leptidea juvernica voucher 2018VLu98 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '617'
+      - 97.2%
+      - '1088.75'
+      - '0.00e+00'
+      - 94.6%
+    - - '284'
+      - MZ627230
+      - Leptidea juvernica voucher EJV-20120066 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '607'
+      - 97.2%
+      - '1068.93'
+      - '0.00e+00'
+      - 93.1%
+    - - '285'
+      - MZ624037
+      - Leptidea juvernica voucher EJV-20120067 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '607'
+      - 97.2%
+      - '1068.93'
+      - '0.00e+00'
+      - 93.1%
+    - - '286'
+      - MZ622848
+      - Leptidea juvernica voucher EJV-20120030 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.2%
+      - '1013.43'
+      - '0.00e+00'
+      - 88.2%
+    - - '287'
+      - MZ624845
+      - Leptidea juvernica voucher EJV-20120034 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.2%
+      - '1013.43'
+      - '0.00e+00'
+      - 88.2%
+    - - '288'
+      - PX875799
+      - Leptidea darvazensis voucher VL1159 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '566'
+      - 97.2%
+      - '995.588'
+      - '0.00e+00'
+      - 86.8%
+    - - '289'
+      - MZ623042
+      - Leptidea juvernica voucher EJV-20120071 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '564'
+      - 97.2%
+      - '991.624'
+      - '0.00e+00'
+      - 86.5%
+    - - '290'
+      - MW499396
+      - Leptidea juvernica voucher RVcoll09V655 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '291'
+      - JF512573
+      - Leptidea juvernica voucher RVcoll.08-M325 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '292'
+      - MW499477
+      - Leptidea juvernica voucher RVcoll08Y010 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '293'
+      - MW503012
+      - Leptidea juvernica voucher RVcoll09V652 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '294'
+      - HQ004594
+      - Leptidea reali voucher RVcoll.08-M323 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '295'
+      - MW500149
+      - Leptidea juvernica voucher MM24186 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '296'
+      - MW499258
+      - Leptidea juvernica voucher RVcoll09V637 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '297'
+      - MW503416
+      - Leptidea juvernica voucher RVcoll11D555 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '298'
+      - MW501527
+      - Leptidea juvernica voucher MM25524 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '299'
+      - MW501240
+      - Leptidea juvernica voucher RVcoll08Y007 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '300'
+      - MW500493
+      - Leptidea juvernica voucher RVcoll09V641 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '301'
+      - PX875800
+      - Leptidea darvazensis voucher LOWAM248-11 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '302'
+      - MW502656
+      - Leptidea juvernica voucher RVcoll08M313 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '303'
+      - MW503270
+      - Leptidea juvernica voucher MM23843 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '304'
+      - MW498996
+      - Leptidea juvernica voucher RVcollKK0902 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '305'
+      - MW503006
+      - Leptidea juvernica voucher MM23366 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '306'
+      - HG969220
+      - Leptidea juvernica mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L12
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '307'
+      - MW503551
+      - Leptidea juvernica voucher RVcollKK0904 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '308'
+      - MW500769
+      - Leptidea juvernica voucher RVcoll11D557 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '309'
+      - MW501177
+      - Leptidea juvernica voucher RVcoll09V648 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '310'
+      - MW501292
+      - Leptidea juvernica voucher RVcoll08Y012 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '311'
+      - MW502289
+      - Leptidea juvernica voucher RVcollKK0908 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '312'
+      - MW503601
+      - Leptidea juvernica voucher RVcoll08Y002 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '313'
+      - MW502020
+      - Leptidea juvernica voucher RVcoll09V639 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '314'
+      - MW503181
+      - Leptidea juvernica voucher RVcoll08Y003 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '315'
+      - MW500629
+      - Leptidea juvernica voucher RVcollKK0906 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '316'
+      - KU355279
+      - Leptidea juvernica isolate RVcoll.12-M089 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '317'
+      - MW503623
+      - Leptidea juvernica voucher MM23255 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '318'
+      - MW503476
+      - Leptidea juvernica voucher RVcoll08Y009 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '319'
+      - MW502261
+      - Leptidea juvernica voucher RVcollKK0903 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '320'
+      - MW502817
+      - Leptidea juvernica voucher RVcoll09V644 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '321'
+      - MW500375
+      - Leptidea juvernica voucher RVcoll09V664 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '322'
+      - MG491400
+      - Leptidea juvernica isolate Kobra-1 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '323'
+      - MW500089
+      - Leptidea juvernica voucher RVcoll14E324 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '324'
+      - MW501944
+      - Leptidea juvernica voucher RVcoll08Y001 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '325'
+      - MW501101
+      - Leptidea juvernica voucher RVcoll09V633 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '326'
+      - MW501016
+      - Leptidea juvernica voucher RVcoll11D556 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '327'
+      - MW499739
+      - Leptidea juvernica voucher RVcollKK0905 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '328'
+      - MW501178
+      - Leptidea juvernica voucher RVcoll08Y006 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '329'
+      - MW503465
+      - Leptidea juvernica voucher RVcoll08Y005 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '330'
+      - MW501367
+      - Leptidea juvernica voucher RVcoll11D554 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '331'
+      - MW501464
+      - Leptidea juvernica voucher RVcoll08M325 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '332'
+      - MW503445
+      - Leptidea juvernica voucher RVcoll08Y011 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 97.1%
+      - '1142.28'
+      - '0.00e+00'
+      - 100.0%
+    - - '333'
+      - EF599641
+      - Leptidea reali isolate VR08 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 97.1%
+      - '1136.33'
+      - '0.00e+00'
+      - 99.5%
+    - - '334'
+      - EF599646
+      - Leptidea reali isolate BA10 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 97.1%
+      - '1136.33'
+      - '0.00e+00'
+      - 99.5%
+    - - '335'
+      - KM488590
+      - Leptidea juvernica voucher LF67 cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '647'
+      - 97.1%
+      - '1132.36'
+      - '0.00e+00'
+      - 99.2%
+    - - '336'
+      - HG969221
+      - Leptidea juvernica mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L13
+      - '646'
+      - 97.1%
+      - '1130.38'
+      - '0.00e+00'
+      - 99.1%
+    - - '337'
+      - PX875905
+      - Leptidea juvernica voucher 2018VLu105 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '630'
+      - 97.1%
+      - '1106.59'
+      - '0.00e+00'
+      - 96.6%
+    - - '338'
+      - PX875908
+      - Leptidea juvernica voucher 17029 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '624'
+      - 97.1%
+      - '1094.7'
+      - '0.00e+00'
+      - 95.7%
+    - - '339'
+      - HM872935
+      - Leptidea juvernica voucher MM05862 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '619'
+      - 97.1%
+      - '1084.79'
+      - '0.00e+00'
+      - 94.9%
+    - - '340'
+      - KC866126
+      - Leptidea juvernica voucher RVcoll.MFF12 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '639'
+      - 97.0%
+      - '1116.51'
+      - '0.00e+00'
+      - 98.0%
+    - - '341'
+      - PX875902
+      - Leptidea juvernica voucher 2018VLu101 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '636'
+      - 97.0%
+      - '1110.56'
+      - '0.00e+00'
+      - 97.5%
+    - - '342'
+      - PX875795
+      - Leptidea darvazensis voucher VL753 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '633'
+      - 97.0%
+      - '1104.61'
+      - '0.00e+00'
+      - 97.1%
+    - - '343'
+      - PX875798
+      - Leptidea darvazensis voucher VL1158 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '623'
+      - 97.0%
+      - '1084.79'
+      - '0.00e+00'
+      - 95.6%
+    - - '344'
+      - MZ626222
+      - Leptidea juvernica voucher EJV-20120064 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '607'
+      - 97.0%
+      - '1061.0'
+      - '0.00e+00'
+      - 93.1%
+    - - '345'
+      - OR890818
+      - Leptidea juvernica voucher CS3-2 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '605'
+      - 97.0%
+      - '1057.04'
+      - '0.00e+00'
+      - 92.8%
+    - - '346'
+      - MZ627290
+      - Leptidea juvernica voucher AAT-2013004 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '592'
+      - 97.0%
+      - '1031.27'
+      - '0.00e+00'
+      - 90.8%
+    - - '347'
+      - OK065156
+      - Leptidea juvernica voucher AAT-2013006 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '591'
+      - 97.0%
+      - '1029.29'
+      - '0.00e+00'
+      - 90.6%
+    - - '348'
+      - MZ622833
+      - Leptidea juvernica voucher AT-2014-005 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '349'
+      - MZ624600
+      - Leptidea juvernica voucher AT-2014-012 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '350'
+      - MZ627598
+      - Leptidea juvernica voucher EJV-20120023 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '351'
+      - MZ623490
+      - Leptidea juvernica voucher EJV-20120039 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '352'
+      - MZ628192
+      - Leptidea juvernica voucher EJV-20120028 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '353'
+      - MZ624763
+      - Leptidea juvernica voucher EJV-20120026 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '354'
+      - MZ626117
+      - Leptidea juvernica voucher AT-2014-011 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '355'
+      - MZ627390
+      - Leptidea juvernica voucher EJV-20120036 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '356'
+      - MZ633191
+      - Leptidea juvernica voucher SaLe-14-4 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '357'
+      - MZ628019
+      - Leptidea juvernica voucher EJV-20120029 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '358'
+      - MZ628070
+      - Leptidea juvernica voucher EJV-20120021 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '359'
+      - MZ625910
+      - Leptidea juvernica voucher EJV-20120038 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '360'
+      - OK065257
+      - Leptidea juvernica voucher SaLe-14-3 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.0%
+      - '1005.5'
+      - '0.00e+00'
+      - 88.2%
+    - - '361'
+      - JF512647
+      - Leptidea juvernica voucher RVcoll.06-H636 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '362'
+      - MW501498
+      - Leptidea juvernica voucher MM23842 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '363'
+      - MW502816
+      - Leptidea juvernica voucher RVcollKK0901 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '364'
+      - KU355288
+      - Leptidea juvernica isolate RVcoll.13-T351 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '365'
+      - GU655014
+      - Leptidea reali voucher BC ZSM Lep 25436 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '366'
+      - JF512578
+      - Leptidea juvernica voucher RVcoll.08-Y008 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '367'
+      - MW503127
+      - Leptidea juvernica voucher RVcoll08Y004 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '368'
+      - JF512649
+      - Leptidea juvernica voucher RVcoll.08-Y004 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '369'
+      - MZ611165
+      - Leptidea juvernica voucher THS-20160074 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '370'
+      - MN144995
+      - Leptidea juvernica voucher BC ZSM Lep 78737 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '371'
+      - MW503467
+      - Leptidea juvernica voucher RVcoll08Y008 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '372'
+      - PX875899
+      - Leptidea juvernica voucher BPALB074-16 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '373'
+      - MW500931
+      - Leptidea juvernica voucher RVcollKK0907 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '374'
+      - MG491452
+      - Leptidea juvernica isolate Chud-1 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 96.9%
+      - '1134.35'
+      - '0.00e+00'
+      - 100.0%
+    - - '375'
+      - MK559290
+      - Leptidea juvernica isolate BPALB074-16 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 96.9%
+      - '1132.36'
+      - '0.00e+00'
+      - 99.8%
+    - - '376'
+      - GU707187
+      - Leptidea reali voucher BC ZSM Lep 25628 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '650'
+      - 96.9%
+      - '1130.38'
+      - '0.00e+00'
+      - 99.7%
+    - - '377'
+      - EF599640
+      - Leptidea reali isolate VR05 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 96.9%
+      - '1128.4'
+      - '0.00e+00'
+      - 99.5%
+    - - '378'
+      - EF599645
+      - Leptidea reali isolate BA09 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 96.9%
+      - '1128.4'
+      - '0.00e+00'
+      - 99.5%
+    - - '379'
+      - HG969218
+      - Leptidea juvernica mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L10
+      - '639'
+      - 96.9%
+      - '1108.58'
+      - '0.00e+00'
+      - 98.0%
+    - - '380'
+      - KM572994
+      - Leptidea juvernica voucher TLMF Lep 08294 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '612'
+      - 96.9%
+      - '1062.99'
+      - '0.00e+00'
+      - 93.9%
+    - - '381'
+      - MZ628408
+      - Leptidea juvernica voucher AT-2014-014 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 96.9%
+      - '1003.52'
+      - '0.00e+00'
+      - 88.2%
+    - - '382'
+      - MZ627988
+      - Leptidea juvernica voucher EJV-20120033 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 96.9%
+      - '1001.53'
+      - '0.00e+00'
+      - 88.2%
+    - - '383'
+      - MZ624919
+      - Leptidea juvernica voucher EJV-20120024 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 96.9%
+      - '1001.53'
+      - '0.00e+00'
+      - 88.2%
+    - - '384'
+      - MZ625522
+      - Leptidea juvernica voucher EJV-20120025 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 96.9%
+      - '997.57'
+      - '0.00e+00'
+      - 88.2%
+    - - '385'
+      - OR890819
+      - Leptidea juvernica voucher CS3-5 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.8%
+      - '1128.4'
+      - '0.00e+00'
+      - 100.0%
+    - - '386'
+      - MW750614
+      - Leptidea darvazensis voucher Vlcoll.17-AB025 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 96.8%
+      - '1126.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '387'
+      - MW750610
+      - Leptidea darvazensis voucher Vlcoll.17-AB021 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 96.8%
+      - '1126.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '388'
+      - MW750611
+      - Leptidea darvazensis voucher Vlcoll.17-AB022 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 96.8%
+      - '1126.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '389'
+      - HQ004596
+      - Leptidea reali voucher RVcoll.08-M322 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.8%
+      - '1126.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '390'
+      - MW750615
+      - Leptidea darvazensis voucher Vlcoll.17-AB026 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 96.8%
+      - '1126.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '391'
+      - MW500259
+      - Leptidea juvernica voucher RVcoll09V638 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.8%
+      - '1126.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '392'
+      - MW750613
+      - Leptidea darvazensis voucher Vlcoll.17-AB024 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 96.8%
+      - '1126.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '393'
+      - MW501893
+      - Leptidea juvernica voucher RVcoll09V653 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.8%
+      - '1126.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '394'
+      - MW750612
+      - Leptidea darvazensis voucher Vlcoll.17-AB023 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 96.8%
+      - '1126.42'
+      - '0.00e+00'
+      - 100.0%
+    - - '395'
+      - MZ609546
+      - Leptidea juvernica voucher SML-20120001 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '633'
+      - 96.8%
+      - '1098.67'
+      - '0.00e+00'
+      - 97.1%
+    - - '396'
+      - HG969219
+      - Leptidea juvernica mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L11
+      - '644'
+      - 96.7%
+      - '1110.56'
+      - '0.00e+00'
+      - 98.8%
+    - - '397'
+      - HG969222
+      - Leptidea juvernica mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L14
+      - '644'
+      - 96.7%
+      - '1110.56'
+      - '0.00e+00'
+      - 98.8%
+    - - '398'
+      - MZ623151
+      - Leptidea juvernica voucher EJV-20120062 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '603'
+      - 96.7%
+      - '1037.22'
+      - '0.00e+00'
+      - 92.5%
+    - - '399'
+      - MZ627004
+      - Leptidea juvernica voucher AT-2014-015 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 96.7%
+      - '995.588'
+      - '0.00e+00'
+      - 88.2%
+    - - '400'
+      - PX875796
+      - Leptidea darvazensis voucher VL754 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '639'
+      - 96.6%
+      - '1094.7'
+      - '0.00e+00'
+      - 98.0%
+    - - '401'
+      - PX875897
+      - Leptidea juvernica voucher VL1030 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 96.3%
+      - '1112.54'
+      - '0.00e+00'
+      - 100.0%
+    - - '402'
+      - MG491444
+      - Leptidea juvernica isolate Kobra-5 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 96.2%
+      - '1094.7'
+      - '0.00e+00'
+      - 100.0%
+    - - '403'
+      - MZ626286
+      - Leptidea juvernica voucher EJV-20120031 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 96.2%
+      - '983.695'
+      - '0.00e+00'
+      - 88.2%
+    - - '404'
+      - MZ626727
+      - Leptidea juvernica voucher EJV-20120063 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '585'
+      - 96.1%
+      - '977.748'
+      - '0.00e+00'
+      - 89.7%
+    - - '405'
+      - JF512717
+      - Leptidea lactea voucher RVcoll.10-C189 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.0%
+      - '1090.74'
+      - '0.00e+00'
+      - 100.0%
+    - - '406'
+      - JF512718
+      - Leptidea lactea voucher RVcoll.10-C195 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 96.0%
+      - '1086.77'
+      - '0.00e+00'
+      - 100.0%
+    - - '407'
+      - JF512719
+      - Leptidea lactea voucher RVcoll.10-C194 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 95.9%
+      - '1090.74'
+      - '0.00e+00'
+      - 100.0%
+    - - '408'
+      - MG491390
+      - Leptidea morsei isolate Prepolar Ural-1 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 95.9%
+      - '1078.84'
+      - '0.00e+00'
+      - 100.0%
+    - - '409'
+      - MG491481
+      - Leptidea morsei isolate Chud-27 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 95.9%
+      - '1078.84'
+      - '0.00e+00'
+      - 100.0%
+    - - '410'
+      - ON175841
+      - Leptidea morsei isolate Komi, Don - O5 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 95.9%
+      - '1078.84'
+      - '0.00e+00'
+      - 100.0%
+    - - '411'
+      - MG491473
+      - Leptidea morsei isolate Chud-20 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 95.9%
+      - '1078.84'
+      - '0.00e+00'
+      - 100.0%
+    - - '412'
+      - FJ663714
+      - Leptidea morsei voucher 2005-LOWA-182 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 95.9%
+      - '1078.84'
+      - '0.00e+00'
+      - 100.0%
+    - - '413'
+      - JF512619
+      - Leptidea morsei voucher RVcoll.07-Z083 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 95.9%
+      - '1078.84'
+      - '0.00e+00'
+      - 100.0%
+    - - '414'
+      - MG491477
+      - Leptidea morsei isolate Kobra-8 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 95.9%
+      - '1078.84'
+      - '0.00e+00'
+      - 100.0%
+    - - '415'
+      - HG969243
+      - Leptidea morsei mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L62
+      - '652'
+      - 95.9%
+      - '1078.84'
+      - '0.00e+00'
+      - 100.0%
+    - - '416'
+      - HG969246
+      - Leptidea morsei mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L65
+      - '648'
+      - 95.8%
+      - '1070.91'
+      - '0.00e+00'
+      - 99.4%
+    - - '417'
+      - HG969244
+      - Leptidea morsei mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L63
+      - '639'
+      - 95.8%
+      - '1053.07'
+      - '0.00e+00'
+      - 98.0%
+    - - '418'
+      - HG969241
+      - Leptidea morsei mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L60
+      - '639'
+      - 95.8%
+      - '1053.07'
+      - '0.00e+00'
+      - 98.0%
+    - - '419'
+      - GU372563
+      - Leptidea morsei morseides cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 95.7%
+      - '1070.91'
+      - '0.00e+00'
+      - 100.0%
+    - - '420'
+      - JF512618
+      - Leptidea morsei voucher RVcoll.07-Z124 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 95.7%
+      - '1070.91'
+      - '0.00e+00'
+      - 100.0%
+    - - '421'
+      - MG491472
+      - Leptidea morsei isolate Chud-19 cytochrome oxidase subunit 1 (CO1) gene, partial cds; mitochondrial
+      - '652'
+      - 95.7%
+      - '1070.91'
+      - '0.00e+00'
+      - 100.0%
+    - - '422'
+      - FJ663715
+      - Leptidea morsei voucher 2005-LOWA-181 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 95.7%
+      - '1070.91'
+      - '0.00e+00'
+      - 100.0%
+    - - '423'
+      - OR491808
+      - Leptidea morsei isolate lm1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 95.7%
+      - '1070.91'
+      - '0.00e+00'
+      - 100.0%
+    - - '424'
+      - HG969251
+      - Leptidea morsei mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L70
+      - '646'
+      - 95.7%
+      - '1064.97'
+      - '0.00e+00'
+      - 99.1%
+    - - '425'
+      - HG969242
+      - Leptidea morsei mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L61
+      - '646'
+      - 95.7%
+      - '1061.0'
+      - '0.00e+00'
+      - 99.1%
+    - - '426'
+      - HG969250
+      - Leptidea morsei mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L69
+      - '644'
+      - 95.7%
+      - '1057.04'
+      - '0.00e+00'
+      - 98.8%
+    - - '427'
+      - MN139845
+      - Leptidea morsei voucher RVcoll.14-U869 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '610'
+      - 95.7%
+      - '1003.52'
+      - '0.00e+00'
+      - 93.6%
+    - - '428'
+      - MN143501
+      - Leptidea morsei voucher RVcoll.14-U868 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '607'
+      - 95.7%
+      - '997.57'
+      - '0.00e+00'
+      - 93.1%
+    - - '429'
+      - HQ004590
+      - Leptidea morsei voucher RVcoll.08-M499 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 95.4%
+      - '1055.06'
+      - '0.00e+00'
+      - 100.0%
+    - - '430'
+      - MW501236
+      - Leptidea morsei voucher RVcoll14O558 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 95.4%
+      - '1055.06'
+      - '0.00e+00'
+      - 100.0%
+    - - '431'
+      - JF512620
+      - Leptidea amurensis voucher RVcoll.Nz075 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 94.8%
+      - '1023.34'
+      - '0.00e+00'
+      - 100.0%
+    - - '432'
+      - FJ663713
+      - Leptidea amurensis voucher 2005-LOWA-157 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 94.8%
+      - '1023.34'
+      - '0.00e+00'
+      - 100.0%
+    - - '433'
+      - HG969232
+      - Leptidea amurensis mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L51
+      - '639'
+      - 94.8%
+      - '1005.5'
+      - '0.00e+00'
+      - 98.0%
+    - - '434'
+      - HG969238
+      - Leptidea amurensis mitochondrial partial COI gene for cytochrome oxidase subunit 1, isolate L57
+      - '639'
+      - 94.7%
+      - '997.57'
+      - '0.00e+00'
+      - 98.0%
+    - - '435'
+      - KR363156
+      - Leptidea amurensis voucher LaM02 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '627'
+      - 94.7%
+      - '981.712'
+      - '0.00e+00'
+      - 96.2%
+    - - '436'
+      - NC_022686
+      - Leptidea morsei mitochondrion, complete genome
+      - '652'
+      - 94.6%
+      - '1015.41'
+      - '0.00e+00'
+      - 100.0%
+    - - '437'
+      - GU372562
+      - Leptidea amurensis cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 94.6%
+      - '1015.41'
+      - '0.00e+00'
+      - 100.0%
+    - - '438'
+      - JF512622
+      - Leptidea amurensis voucher RVcoll.10-C186 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 94.6%
+      - '1015.41'
+      - '0.00e+00'
+      - 100.0%
+    - - '439'
+      - JF512621
+      - Leptidea amurensis voucher RVcoll.Nz091 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 94.6%
+      - '1015.41'
+      - '0.00e+00'
+      - 100.0%
+    - - '440'
+      - FJ663710
+      - Leptidea amurensis voucher 2005-LOWA-548 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 94.6%
+      - '1015.41'
+      - '0.00e+00'
+      - 100.0%
+    - - '441'
+      - FJ663711
+      - Leptidea amurensis voucher 2005-LOWA-547 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '553'
+      - 94.6%
+      - '858.812'
+      - '0.00e+00'
+      - 84.8%
+    - - '442'
+      - KR363158
+      - Leptidea amurensis voucher LaF06 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 94.5%
+      - '1007.48'
+      - '0.00e+00'
+      - 100.0%
+    - - '443'
+      - KR363157
+      - Leptidea amurensis voucher LaM06 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 94.5%
+      - '1007.48'
+      - '0.00e+00'
+      - 100.0%
+    - - '444'
+      - HM408511
+      - Lepidoptera sp. BOLD:AAH5497 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 89.1%
+      - '729.965'
+      - '0.00e+00'
+      - 100.0%
+    - - '445'
+      - HM390547
+      - Noctuidae sp. BOLD:AAG6136 voucher TDGAB-0337 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 89.1%
+      - '727.983'
+      - '0.00e+00'
+      - 99.8%
+    - - '446'
+      - PP079597
+      - Ticherra acte acte isolate 2023ACT01 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 89.0%
+      - '722.036'
+      - '0.00e+00'
+      - 100.0%
+    - - '447'
+      - OQ518947
+      - Ticherra acte voucher BFBSV311 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 89.0%
+      - '722.036'
+      - '0.00e+00'
+      - 100.0%
+    - - '448'
+      - NC_080336
+      - Graphium eurous mitochondrion, complete genome
+      - '651'
+      - 89.0%
+      - '720.054'
+      - '0.00e+00'
+      - 99.8%
+    - - '449'
+      - HM893568
+      - Noctuidae sp. BOLD:AAG6136 voucher TDGAB-1983 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 89.0%
+      - '720.054'
+      - '0.00e+00'
+      - 99.8%
+    - - '450'
+      - KM553958
+      - Chionodes occlusa voucher 08BBLEP-03149 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '637'
+      - 88.9%
+      - '700.231'
+      - '0.00e+00'
+      - 97.7%
+    - - '451'
+      - HQ949224
+      - Parerastria castaneata voucher 10ANIC-05838 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.8%
+      - '714.107'
+      - '0.00e+00'
+      - 100.0%
+    - - '452'
+      - KM539891
+      - Chionodes occlusa voucher 08BBLEP-02933 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.8%
+      - '714.107'
+      - '0.00e+00'
+      - 100.0%
+    - - '453'
+      - PP079598
+      - Ticherra acte acte isolate 2023ACT02 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 88.8%
+      - '714.107'
+      - '0.00e+00'
+      - 100.0%
+    - - '454'
+      - KP848672
+      - Calephelis borealis voucher YB-BCI55878 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.8%
+      - '712.124'
+      - '0.00e+00'
+      - 99.8%
+    - - '455'
+      - HM390272
+      - Noctuidae sp. BOLD:AAG6136 voucher TDGAB-0043 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.8%
+      - '712.124'
+      - '0.00e+00'
+      - 99.8%
+    - - '456'
+      - JF846203
+      - Lepidoptera sp. BOLD:AAQ1465 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.8%
+      - '712.124'
+      - '0.00e+00'
+      - 99.8%
+    - - '457'
+      - MF102993
+      - Datana drexelii voucher 11-MISC-711 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.8%
+      - '712.124'
+      - '0.00e+00'
+      - 99.8%
+    - - '458'
+      - PQ857849
+      - Musotiminae sp. voucher MFNLEP-PYRALBORN01-G06 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '651'
+      - 88.8%
+      - '712.124'
+      - '0.00e+00'
+      - 99.8%
+    - - '459'
+      - GU152946
+      - Anteros sp. carausiusDHJ02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.8%
+      - '712.124'
+      - '0.00e+00'
+      - 99.8%
+    - - '460'
+      - HQ949729
+      - Crioa hades voucher 10ANIC-06437 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.8%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '461'
+      - HQ949730
+      - Crioa hades voucher 10ANIC-06438 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.8%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '462'
+      - KM540173
+      - Chionodes occlusa voucher 08BBLEP-03139 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '633'
+      - 88.8%
+      - '692.302'
+      - '0.00e+00'
+      - 97.1%
+    - - '463'
+      - GU162836
+      - Panthiades sp. bitiasDHJ01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '464'
+      - ON435923
+      - Phanus grandis cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '465'
+      - KM541334
+      - Chionodes occlusa voucher 08BBLEP-03074 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '466'
+      - MW378698
+      - Hyperlais rosseti voucher TLMF Lep 22311 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '467'
+      - HQ949223
+      - Parerastria castaneata voucher 10ANIC-05837 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '468'
+      - GU149883
+      - Quadrus francesius cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '469'
+      - MF546258
+      - Evansiella cordela voucher MACN-Bar-Lep-ct 01275 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '470'
+      - KF405081
+      - Eurema herla voucher 11ANIC-06860 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '471'
+      - JF754141
+      - Quadrus francesius cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '472'
+      - HQ949225
+      - Parerastria castaneata voucher 10ANIC-05839 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '473'
+      - OQ064200
+      - Paectes cristatrix voucher RZ535 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '474'
+      - KF393849
+      - Macrobathra sp. ANIC26 voucher 11ANIC-13559 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '475'
+      - JN270835
+      - Ardozyga sp. ANIC3 voucher 11ANIC-14395 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '476'
+      - OQ199984
+      - Paectes roseovincta voucher BIOUG08651-D04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '477'
+      - JF753114
+      - Quadrus francesius cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.7%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '478'
+      - MH850897
+      - Manga fuliginosa voucher MATAG3691 cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.7%
+      - '704.195'
+      - '0.00e+00'
+      - 99.8%
+    - - '479'
+      - OQ236075
+      - Lophoptera sp. voucher GWOSX384-11 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '650'
+      - 88.7%
+      - '702.213'
+      - '0.00e+00'
+      - 99.7%
+    - - '480'
+      - OQ064103
+      - Lophoptera huma voucher CFIA-LEP4352 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '636'
+      - 88.7%
+      - '690.32'
+      - '0.00e+00'
+      - 97.5%
+    - - '481'
+      - GU152948
+      - Anteros sp. carausiusDHJ02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.6%
+      - '704.195'
+      - '0.00e+00'
+      - 99.8%
+    - - '482'
+      - KP848674
+      - Calephelis borealis voucher YB-BCI63523 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.6%
+      - '704.195'
+      - '0.00e+00'
+      - 99.8%
+    - - '483'
+      - OQ199890
+      - Lophoptera sp. voucher BIOUG12316-G09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.6%
+      - '698.249'
+      - '0.00e+00'
+      - 100.0%
+    - - '484'
+      - KX843668
+      - Echeta rhodoptera voucher MILA 1466 mitochondrion, complete genome
+      - '647'
+      - 88.6%
+      - '696.266'
+      - '0.00e+00'
+      - 99.2%
+    - - '485'
+      - DQ293178
+      - Quadrus francesius voucher 04-SRNP-3262 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.5%
+      - '698.249'
+      - '0.00e+00'
+      - 100.0%
+    - - '486'
+      - ON436804
+      - Ticherra acte acte cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 88.5%
+      - '698.249'
+      - '0.00e+00'
+      - 100.0%
+    - - '487'
+      - OQ064169
+      - Paectes roseovincta voucher NW17772 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 88.5%
+      - '698.249'
+      - '0.00e+00'
+      - 100.0%
+    - - '488'
+      - GU666988
+      - Lepidoptera sp. BOLD:AAB4215 voucher DHJanzen:08-SRNP-66256 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.5%
+      - '698.249'
+      - '0.00e+00'
+      - 100.0%
+    - - '489'
+      - JN271144
+      - Lepidoptera sp. BOLD:AAV7794 voucher TLMF Lep 03322 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.5%
+      - '698.249'
+      - '0.00e+00'
+      - 100.0%
+    - - '490'
+      - KF397224
+      - Eurema herla voucher 11ANIC-06859 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.5%
+      - '698.249'
+      - '0.00e+00'
+      - 100.0%
+    - - '491'
+      - JN270834
+      - Ardozyga sp. ANIC3 voucher 11ANIC-14394 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.5%
+      - '698.249'
+      - '0.00e+00'
+      - 100.0%
+    - - '492'
+      - GU162857
+      - Panthiades sp. bitiasDHJ02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.5%
+      - '698.249'
+      - '0.00e+00'
+      - 100.0%
+    - - '493'
+      - MF102892
+      - Datana angusii voucher 11-NCCC-877 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.5%
+      - '696.266'
+      - '0.00e+00'
+      - 99.8%
+    - - '494'
+      - MH850896
+      - Manga fuliginosa voucher MATAG3690 cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.5%
+      - '696.266'
+      - '0.00e+00'
+      - 99.8%
+    - - '495'
+      - HQ988117
+      - Datana drexelii voucher 10-NCCC-201 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.5%
+      - '696.266'
+      - '0.00e+00'
+      - 99.8%
+    - - '496'
+      - OR830756
+      - Graphium eurous sikkimica isolate 2008EUR01 voucher YNU-LEP-PAP-2008EUR01 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '651'
+      - 88.5%
+      - '696.266'
+      - '0.00e+00'
+      - 99.8%
+    - - '497'
+      - MW549197
+      - Graphium mullah chungianus mitochondrion, complete genome
+      - '651'
+      - 88.5%
+      - '696.266'
+      - '0.00e+00'
+      - 99.8%
+    - - '498'
+      - HM428222
+      - Calephelis arizonensis voucher BIOUG
+      - '651'
+      - 88.5%
+      - '696.266'
+      - '0.00e+00'
+      - 99.8%
+    - - '499'
+      - JN271143
+      - Lepidoptera sp. BOLD:AAV7794 voucher TLMF Lep 03321 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.4%
+      - '690.32'
+      - '0.00e+00'
+      - 100.0%
+    - - '500'
+      - JF778295
+      - Panthiades sp. bitiasDHJ02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.4%
+      - '690.32'
+      - '0.00e+00'
+      - 100.0%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: MW499644
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 100% E-value: 0 Bitscore: 1292.93 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA
+        CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 ATTTGATCAA
+        ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
+      rank: 1
+    - accession: GU669777
+      alignment: 'HSP 1/1 Alignment length: 649 Identity: 99.8% E-value: 0 Bitscore: 1279.05 Query 4 ATATTTTATC TTTGGAATTT GAGCTGGTAT AGTAGGAACT TCATTAAGTT TATTAATTCG AACAGAGTTA GGAAATCCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 1 ATATTTTATC TTTGGAATTT GAGCTGGTAT AGTAGGAACT TCATTAAGTT TATTAATTCG AACAGAATTA GGAAATCCTG Query 84 GATCTTTAAT TGGAGATGAT CAAGTTTATA ATACTATTGT TACTGCTCAT GCTTTTATCA TAATTTTTTT TATAGTAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 GATCTTTAAT TGGAGATGAT CAAGTTTATA ATACTATTGT TACTGCTCAT GCTTTTATCA TAATTTTTTT TATAGTAATA Query 164 CCAATCATAA TTGGAGGATT CGGAAATTGA TTAATTCCTT TAATACTTGG AGCTCCAGAT ATAGCTTTCC CCCGTATAAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 CCAATCATAA TTGGAGGATT CGGAAATTGA TTAATTCCTT TAATACTTGG AGCTCCAGAT ATAGCTTTCC CCCGTATAAA Query 244 TAATATAAGT TTCTGAATAC TCCCCCCCTC TCTTTTAATT TTAATTACAA
+        GAAGTGTAGT AGAAAATGGA GCAGGTACTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TAATATAAGT TTCTGAATAC TCCCCCCCTC TCTTTTAATT TTAATTACAA GAAGTGTAGT AGAAAATGGA GCAGGTACTG Query 324 GATGAACAGT TTATCCCCCG CTTTCATCTA ATATTGCTCA TAGAGGATCA TCAGTTGATT TAGCTATTTT TTCCCTTCAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GATGAACAGT TTATCCCCCG CTTTCATCTA ATATTGCTCA TAGAGGATCA TCAGTTGATT TAGCTATTTT TTCCCTTCAT Query 404 TTAGCTGGAA TTTCCTCTAT TCTTGGGGCA ATTAATTTTA TTACAACCAT TATTAATATA CGAATTAATA ATTTATCATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TTAGCTGGAA TTTCCTCTAT TCTTGGGGCA ATTAATTTTA TTACAACCAT TATTAATATA CGAATTAATA ATTTATCATT Query 484 TGATCAAATA CCTTTATTTG TATGAGCCGT AGGAATTACA GCTTTATTAC TTTTATTATC TCTTCCTGTT TTAGCTGGAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TGATCAAATA
+        CCTTTATTTG TATGAGCCGT AGGAATTACA GCTTTATTAC TTTTATTATC TCTTCCTGTT TTAGCTGGAG Query 564 CTATTACTAT ATTACTCACT GATCGAAATT TAAATACATC ATTTTTTGAT CCAGCAGGAG GAGGGGATCC AATTCTTTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 561 CTATTACTAT ATTACTCACT GATCGAAATT TAAATACATC ATTTTTTGAT CCAGCAGGAG GAGGGGATCC AATTCTTTAT Query 644 CAACATTTA ||||||||| Sbjct 641 CAACATTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Nymphalidae
+      - - Genus
+        - Erebia
+      - - Species
+        - Erebia pandrose
+      rank: 106
+    - accession: GU676968
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 98.5% E-value: 0 Bitscore: 1215.62 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 CTGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTCTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA
+        CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTATCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 CATTTAGCTG GAATTTCCTC TATTCTTGGA GCAATTAATT TCATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 ATTTGATCAA ATACCTTTAT
+        TTGTATGAGC TGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| || || ||||||||| Sbjct 564 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGGGGAGA NCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - No data
+      - - Genus
+        - No data
+      - - Species
+        - Lepidoptera sp. BOLD:AAA6298
+      rank: 250
+    - accession: EF599642
+      alignment: 'HSP 1/1 Alignment length: 615 Identity: 97.39999999999999% E-value: 0 Bitscore: 1092.72 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 615 TTTATATTTT ATTTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA | |||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| | |||||||| |||||| ||| Sbjct 695 CCGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TTATAATTTT TTTTATGGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 775 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTCTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA
+        ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 855 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||| ||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 935 CTGGATGAAC AGTTTACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCTCTC Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||| | |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 1015 CATTTAGCCG GAATTTCCTC TATTCTTGGA GCAATTAATT TCATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1095
+        ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCC |||||||||| |||||||||| ||||| |||| |||||||||| ||| |||||| ||||| Sbjct 1175 GAGCTATTAC TATATTACTC ACTGACCGAA ATTTAAATAC ATCTTTTTTT GATCC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea reali
+      rank: 260
+    - accession: PX875799
+      alignment: 'HSP 1/1 Alignment length: 566 Identity: 97.2% E-value: 0 Bitscore: 995.588 Query 87 CTTTAATTGG AGATGATCAA GTTTATAATA CTATTGTTAC TGCTCATGCT TTTATCATAA TTTTTTTTAT AGTAATACCA |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 01 CTTTAATTGG AGATGATCAA ATTTATAATA CTATTGTTAC TGCTCATGCT TTTATTATAA TTTTTTTTAT AGTAATACCA Query 167 ATCATAATTG GAGGATTCGG AAATTGATTA ATTCCTTTAA TACTTGGAGC TCCAGATATA GCTTTCCCCC GTATAAATAA |||||||||| |||||||||| |||||||||| |||||| ||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 081 ATCATAATTG GAGGATTCGG AAATTGATTA ATTCCTCTAA TACTCGGAGC TCCAGATATA GCTTTCCCCC GTATAAATAA Query 247 TATAAGTTTC TGAATACTCC CCCCCTCTCT TTTAATTTTA ATTACAAGAA GTGTAGTAGA AAATGGAGCA GGTACTGGAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 TATAAGTTTC TGAATACTCC CCCCCTCTCT TTTAATTTTA ATTACAAGAA GTGTAGTAGA AAATGGAGCA GGTACTGGAT Query 327 GAACAGTTTA TCCCCCGCTT TCATCTAATA TTGCTCATAG AGGATCATCA
+        GTTGATTTAG CTATTTTTTC CCTTCATTTA |||||||||| ||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || |||||| Sbjct 241 GAACAGTTTA CCCCCCACTT TCATCTAATA TTGCTCATAG AGGATCATCA GTTGATTTAG CTATTTTTTC TCTCCATTTA Query 407 GCTGGAATTT CCTCTATTCT TGGGGCAATT AATTTTATTA CAACCATTAT TAATATACGA ATTAATAATT TATCATTTGA |||||||||| |||||||||| |||||||||| ||||| |||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GCTGGAATTT CCTCTATTCT TGGGGCAATT AATTTCATTA CAACTATTAT TAATATACGA ATTAATAATT TATCATTTGA Query 487 TCAAATACCT TTATTTGTAT GAGCCGTAGG AATTACAGCT TTATTACTTT TATTATCTCT TCCTGTTTTA GCTGGAGCTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TCAAATACCT TTATTTGTAT GAGCCGTAGG AATTACAGCT TTATTACTTT TATTATCTCT TCCTGTTTTA GCTGGAGCTA Query 567 TTACTATATT ACTCACTGAT CGAAATTTAA ATACATCATT TTTTGATCCA GCAGGAGGAG GGGATCCAAT TCTTTATCAA |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| |||||||| | | || ||||| ||| |||||| Sbjct 481 TTACTATATT ACTCACTGAC
+        CGAAATTTAA ATACATCTTT TTTTGATCCA GCAGGAGGGG GAGACCCAAT TCTCTATCAA Query 647 CATTTA |||||| Sbjct 561 CATTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea darvazensis
+      rank: 288
+    - accession: MZ627290
+      alignment: 'HSP 1/1 Alignment length: 592 Identity: 97% E-value: 0 Bitscore: 1031.27 Query 61 TCGAACAGAG TTAGGAAATC CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA ||||||||| |||||||||| | |||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 01 TCGAACAGAA TTAGGAAATC CCGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA Query 141 TCATAATTTT TTTTATAGTA ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA | |||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| Sbjct 081 TTATAATTTT TTTTATGGTA ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTCTAATACT TGGAGCTCCA Query 221 GATATAGCTT TCCCCCGTAT AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 GATATAGCTT TCCCCCGTAT AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT Query 301 AGTAGAAAAT GGAGCAGGTA CTGGATGAAC AGTTTATCCC CCGCTTTCAT
+        CTAATATTGC TCATAGAGGA TCATCAGTTG |||||||||| |||||||||| |||||||||| |||||| ||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 AGTAGAAAAT GGAGCAGGTA CTGGATGAAC AGTTTACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG Query 381 ATTTAGCTAT TTTTTCCCTT CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT |||||||||| |||||| || |||||||| | |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| Sbjct 321 ATTTAGCTAT TTTTTCTCTC CATTTAGCCG GAATTTCCTC TATTCTTGGA GCAATTAATT TCATTACAAC CATTATTAAT Query 461 ATACGAATTA ATAATTTATC ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 ATACGAATTA ATAATTTATC ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT Query 541 ATCTCTTCCT GTTTTAGCTG GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||| |||||| ||||| |||| Sbjct 481 ATCTCTTCCT GTTTTAGCTG
+        GAGCTATTAC TATATTACTC ACTGACCGAA ATTTAAATAC ATCTTTTTTT GATCCGGCAG Query 621 GAGGAGGGGA TCCAATTCTT TATCAACATT TA |||||||||| |||||||| |||||||||| || Sbjct 561 GAGGAGGGGA CCCAATTCTC TATCAACATT TA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea juvernica
+      rank: 346
+    - accession: JF512719
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 95.89999999999999% E-value: 0 Bitscore: 1090.74 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| |||||||| | Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG AATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAAYC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||| ||| |||||| ||| |||||||||| |||||||||| |||||||||| | |||||||| |||||| ||| Sbjct 84 CTGGATCTTT AATTGGGGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TTATAATTTT TTTTATGGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| ||||||| || |||||||||| |||||||||| || ||||||| ||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGGGG ATTCGGAAAT TGATTAATTC CTCTAATACT AGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA
+        ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA ||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATG AGTTTCTGAA TACTCCCCCC CTCTCTTATA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||| ||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 324 CTGGATGAAC AGTTTACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCTCTC Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||| ||||| ||||||||| |||||||||| |||||||||| |||||||| ||||| |||| |||||||||| Sbjct 404 CATTTAGCTG GAATCTCCTC TATTCTTGGA GCAATTAATT TTATTACAAC TATTATTAAC ATACGRATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 484 ATTTGATCAA
+        ATACCCTTAT TTGTATGAGC TGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTYCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 564 GAGCTATTAC TATATTACTT ACTGACCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGAGA TCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea lactea
+      rank: 407
+    - accession: NC_022686
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 94.6% E-value: 0 Bitscore: 1015.41 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| ||||||||| |||||||| | Sbjct 1480 TTTATATTTT ATCTTTGGAA TTTGAGCTGG AATAGTAGGG ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAACC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||| ||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 1560 CTGGTTCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TTATAATTTT TTTTATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| ||| |||||| |||||||||| || | ||||| ||| || ||| |||||||||| | || ||||| Sbjct 1640 ATACCAATCA TAATTGGAGG ATTTGGAAAT TGATTAATTC CTCTTATACT TGGGGCCCCA GATATAGCTT TTCCTCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA
+        CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| Sbjct 1720 AAATAATATA AGTTTCTGAA TACTTCCCCC CTCTCTTTTA ATTTTAATTA CAAGTAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| ||| || ||| || ||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 1800 CTGGATGAAC AGTATACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ACTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||| | |||||||||| |||| | ||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1880 CATTTAGCAG GAATTTCCTC TATTTTAGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA GTAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||| ||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 1960 ATTTGATCAA
+        ATACCTCTAT TTGTGTGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTCCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||| |||| ||||| |||| || ||||||| |||||||||| ||||| |||| ||||||| || ||||||||| Sbjct 2040 GAGCTATTAC TATACTACTT ACTGACCGAA ATCTAAATAC ATCATTTTTT GATCCGGCAG GAGGAGGAGA CCCAATTCTT Query 641 TATCAACATT TA || ||||||| || Sbjct 2120 TACCAACATT TA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea morsei
+      rank: 436
+    - accession: FJ663711
+      alignment: 'HSP 1/1 Alignment length: 553 Identity: 94.6% E-value: 0 Bitscore: 858.812 Query 32 ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC TGGATCTTTA ATTGGAGATG ATCAAGTTTA ||| |||| | |||||||||| |||||||||| |||||||| | ||||||| || | | |||||| |||||||||| ||||| |||| Sbjct 04 ATAATAGGGA CTTCATTAAG TTTATTAATT CGAACAGAAT TAGGAAACCC TAGTTCTTTA ATTGGAGATG ATCAAATTTA Query 112 TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA TACCAATCAT AATTGGAGGA TTCGGAAATT |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| || ||||||| Sbjct 084 TAATACTATT GTTACTGCTC ATGCTTTTAT TATAATTTTT TTTATAGTAA TACCAATCAT AATTGGAGGA TTTGGAAATT Query 192 GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA AATAATATAA GTTTCTGAAT ACTCCCCCCC |||||||||| | | |||||| || || |||| |||||||||| || |||||| |||||||||| |||||||||| ||| |||||| Sbjct 164 GATTAATTCC TCTTATACTT GGGGCCCCAG ATATAGCTTT TCCTCGTATA AATAATATAA GTTTCTGAAT ACTTCCCCCC Query 272 TCTCTTTTAA TTTTAATTAC AAGAAGTGTA GTAGAAAATG GAGCAGGTAC
+        TGGATGAACA GTTTATCCCC CGCTTTCATC |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| || || |||| | |||||||| Sbjct 244 TCTCTTTTAA TTTTAATTAC AAGTAGTGTA GTAGAAAATG GAGCAGGTAC TGGATGAACA GTATACCCCC CACTTTCATC Query 352 TAATATTGCT CATAGAGGAT CATCAGTTGA TTTAGCTATT TTTTCCCTTC ATTTAGCTGG AATTTCCTCT ATTCTTGGGG |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| ||| | |||| Sbjct 324 TAATATTGCT CATAGAGGAT CATCAGTTGA CTTAGCTATT TTTTCCCTTC ATTTAGCAGG AATTTCCTCT ATTTTAGGGG Query 432 CAATTAATTT TATTACAACC ATTATTAATA TACGAATTAA TAATTTATCA TTTGATCAAA TACCTTTATT TGTATGAGCC |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||| |||| ||| |||||| Sbjct 404 CAATTAATTT TATTACAACC ATTATTAATA TACGAATTAG TAATTTATCA TTTGATCAAA TACCTCTATT TGTGTGAGCC Query 512 GTAGGAATTA CAGCTTTATT ACTTTTATTA TCTCTTCCTG TTTTAGCTGG AGCTATTACT ATATTACTCA CTG |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| ||| |||| | ||| Sbjct 484 GTAGGAATTA CAGCTTTATT ACTTTTATTA
+        TCTCTCCCTG TTTTAGCTGG AGCTATTACT ATACTACTTA CTG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea amurensis
+      rank: 441
+    - accession: HM390547
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 89.1% E-value: 0 Bitscore: 727.983 Query 2 TTATATTTTA TCTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC |||||||| | | |||||||| |||||||||| |||||||||| |||||||||| ||| ||||| ||| |||| | |||| | || Sbjct 5 TTATATTTCA TTTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG ATTACTAATT CGAGCAGAAT TAGGTACCCC Query 82 TGGATCTTTA ATTGGAGATG ATCAAGTTTA TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA ||||||||| |||||||||| ||||| |||| |||||| ||| ||||| || | |||||||||| ||||||||| |||||||||| Sbjct 85 CGGATCTTTA ATTGGAGATG ATCAAATTTA TAATACCATT GTTACAGCCC ATGCTTTTAT TATAATTTTT TTTATAGTAA Query 162 TACCAATCAT AATTGGAGGA TTCGGAAATT GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA |||| || || |||||||||| || || |||| ||||| | || ||||||| | || ||||| | |||||||||| || || ||| Sbjct 165 TACCTATTAT AATTGGAGGA TTTGGTAATT GATTAGTACC TTTAATATTA GGGGCTCCTG ATATAGCTTT TCCTCGAATA Query 242 AATAATATAA GTTTCTGAAT ACTCCCCCCC TCTCTTTTAA --TTTTAATT ACAAGAAGTG
+        TAGTAGAAAA TGGAGCAGGT |||||||||| |||||||| | |||||||| | ||||| | |||||||| ||||||| | |||||||| ||||||||| Sbjct 245 AATAATATAA GTTTCTGACT CCTCCCCCC- T-TCTTTAAC TCTTTTAATT TCAAGAAGAA TTGTAGAAAA TGGAGCAGGA Query 322 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| | ||||||| |||||||||| ||||||| || Sbjct 325 ACTGGATGAA CAGTTTATCC CCCACTTTCA TCTAATATTG CTCATAGAGG AAGATCAGTT GATTTAGCTA TTTTTTCTCT Query 402 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT |||||||||| |||||||| | | ||| | || ||||||||| |||||||| | | |||||||| ||||||| | ||||| ||| Sbjct 405 TCATTTAGCT GGAATTTCAT CAATTTTAGG AGCAATTAAT TTTATTACTA CAATTATTAA TATACGATTA AATAACCTAT Query 482 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT |||||||||| |||||||||| ||| | |||| | |||||||| ||||||||| |||||||||| |||| | || |||||||||| Sbjct 485 CATTTGATCA AATACCTTTA TTTATTTGAG CTGTAGGAAT
+        TACAGCTTTC TTACTTTTAT TATCATTGCC TGTTTTAGCT Query 562 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCCAATTCT |||||||||| |||||||| | || |||||| |||||||||| |||| ||||| ||||||||| |||||||| | |||| ||||| Sbjct 565 GGAGCTATTA CTATATTATT AACAGATCGA AATTTAAATA CATCTTTTTT TGATCCAGCT GGAGGAGGAG ATCCTATTCT Query 642 TTATCAACAT TTA ||| |||||| ||| Sbjct 645 TTACCAACAT TTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Noctuidae
+      - - Genus
+        - No data
+      - - Species
+        - Noctuidae sp. BOLD:AAG6136
+      rank: 445
+    - accession: OQ518947
+      alignment: 'HSP 1/1 Alignment length: 654 Identity: 89% E-value: 0 Bitscore: 722.036 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||| |||| || || |||| | | ||||| |||| ||| |||||| || Sbjct 3 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATATTAGGT ACATCTTTAA GAATTTTAAT TCGATTAGAA CTAGGAACTC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||| ||| |||||||||| | |||||||| ||||||||| Sbjct 83 CTGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTTATAGTT Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||| | |||||||||| ||| |||||| |||||| ||| |||||||| | ||||| || |||||||||| |||| || || Sbjct 163 ATACCAATTA TAATTGGAGG ATTTGGAAAT TGATTAGTTC CTTTAATATT AGGAGCCCCT GATATAGCTT TCCCTCGAAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTT-T AATTTTAATT ACAAGAAGTG
+        TAGTAGAAAA TGGAGCAGGT |||||||||| ||||| ||| |||| ||||| || ||| | | |||||||| ||||||| | || ||||| ||||||||| Sbjct 243 AAATAATATA AGTTTTTGAT TACTACCCCC ATC-CTTAAT ACTTTTAATT TCAAGAAGAA TTGTTGAAAA TGGAGCAGGA Query 321 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT |||||||||| |||||||||| || | ||| |||||||||| |||||||||| |||||| ||| ||| |||||| |||||||||| Sbjct 323 ACTGGATGAA CAGTTTATCC TCCTTTATCA TCTAATATTG CTCATAGAGG ATCATCTGTT GATCTAGCTA TTTTTTCCCT Query 401 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| |||||||||| | ||| | || ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 403 TCATTTAGCC GGAATTTCCT CAATTTTAGG AGCAATTAAT TTTATTACAA CTATTATTAA TATACGAATT AATAATTTAT Query 481 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTT-C CTGTTTTAGC | |||||||| |||| | ||| ||| | |||| | |||||||| |||||| ||| ||| | |||| |||| ||| | | |||||||| Sbjct 483 CCTTTGATCA AATATCCTTA TTTATTTGAG
+        CTGTAGGAAT TACAGCATTA TTATTATTAT TATC-CTTAC CAGTTTTAGC Query 561 TGGAGCTATT ACTATATTAC TCACTGATCG AAATTTAAAT ACATCATTTT TTGATCCAGC AGGAGGAGGG GATCCAATTC |||||||||| ||||||||| | |||||||| |||||||||| ||||| |||| ||||||| || |||||||| |||||||||| Sbjct 563 TGGAGCTATT ACTATATTAT TAACTGATCG AAATTTAAAT ACATCTTTTT TTGATCCTGC TGGAGGAGGA GATCCAATTC Query 641 TTTATCAACA TTTA |||||||||| |||| Sbjct 643 TTTATCAACA TTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Lycaenidae
+      - - Genus
+        - Ticherra
+      - - Species
+        - Ticherra acte
+      rank: 447
+    - accession: NC_080336
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 89% E-value: 0 Bitscore: 720.054 Query 2 TTATATTTTA TCTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC |||||||| | | ||||| || |||||||||| |||||||||| |||| ||||| ||||||||| || || || | |||||||||| Sbjct 1482 TTATATTTCA TTTTTGGTAT TTGAGCTGGT ATAGTAGGAA CTTCTTTAAG ATTATTAATT CGTACTGAAT TAGGAAATCC Query 82 TGGATCTTTA ATTGGAGATG ATCAAGTTTA TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA ||| || ||| |||||||||| | ||| |||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||| | Sbjct 1562 TGGCTCATTA ATTGGAGATG ACCAAATTTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTTA Query 162 TACCAATCAT AATTGGAGGA TTCGGAAATT GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA ||||||| || |||||||||| || || |||| ||||| |||| |||||||| ||||| |||| |||||||||| ||| || ||| Sbjct 1642 TACCAATTAT AATTGGAGGA TTTGGTAATT GATTAGTTCC CTTAATACTA GGAGCCCCAG ATATAGCTTT CCCACGAATA Query 242 AATAATATAA GTTTCTGAAT ACTCCCCCCC TCTCTTTTAA T-T-TTAATT
+        ACAAGAAGTG TAGTAGAAAA TGGAGCAGGT |||||||||| | || ||| | ||| |||||| |||||| | | | |||||| ||||||| | || ||||| ||||||||| Sbjct 1722 AATAATATAA GATTTTGATT ACT-CCCCCC -CTCTTTAAT TCTCTTAATT TCAAGAAGAA TTGTCGAAAA TGGAGCAGGA Query 322 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT || ||||||| |||||||||| ||| |||||| |||||||||| ||||| |||| | ||||||| |||||||||| |||||||||| Sbjct 1802 ACAGGATGAA CAGTTTATCC CCCACTTTCA TCTAATATTG CTCATGGAGG AAGATCAGTT GATTTAGCTA TTTTTTCCCT Query 402 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| |||||||| | | ||||| || || |||||| |||||||| | | |||||||| ||||||| || |||||| ||| Sbjct 1882 TCATTTAGCA GGAATTTCTT CAATTCTAGG AGCTATTAAT TTTATTACCA CTATTATTAA TATACGAGTT AATAATATAT Query 482 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT |||||||||| |||||||||| ||||| |||| | ||||| || ||| || ||| ||| | |||| ||||| | || ||| ||||| Sbjct 1962 CATTTGATCA AATACCTTTA
+        TTTGTTTGAG CTGTAGGTAT TACTGCATTA TTATTATTAT TATCTTTACC TGTATTAGCA Query 562 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCCAATTCT |||||||||| |||||||| | || |||||| |||||||||| | |||||||| |||||| ||| |||||||| | |||| ||||| Sbjct 2042 GGAGCTATTA CTATATTATT AACAGATCGA AATTTAAATA CCTCATTTTT TGATCCTGCA GGAGGAGGTG ATCCTATTCT Query 642 TTATCAACAT TTA |||||||||| ||| Sbjct 2122 TTATCAACAT TTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Papilionidae
+      - - Genus
+        - Graphium
+      - - Species
+        - Graphium eurous
+      rank: 448
+    - accession: HQ949729
+      alignment: 'HSP 1/1 Alignment length: 658 Identity: 88.8% E-value: 0 Bitscore: 706.178 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||||||||| || || |||| |||||||||| |||| |||| |||||||||| Sbjct 4 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATAGTAGGA ACATCTTTAA GTTTATTAAT TCGAGCAGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||| || || |||||||||| |||||| ||| |||||||||| |||||| ||| |||||||||| | |||||||| ||| |||||| Sbjct 84 CTGGCTCATT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTCATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||| | |||||||||| ||| |||||| |||||||||| |||||||| | || ||||| |||||||||| ||||||| || Sbjct 164 ATACCAATTA TAATTGGAGG ATTTGGAAAT TGATTAATTC CTTTAATATT AGGTGCTCCT GATATAGCTT TCCCCCGGAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA AT-TT-TAAT TACAAGAAGT
+        GTAGTAGAAA ATGGAGCAGG |||||||||| ||||||||| | || |||| || ||||| | | || |||| | ||||||| | ||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAC TTCT-TCCCC CT-TCTTTAA CTCTTCTAAT TTCAAGAAGA ATTGTAGAAA ATGGAGCAGG Query 321 TACTGGATGA ACAGTTTATC CCCCGCTT-T CATCTAATAT TGCTCATAGA GGATCATCAG TTGATTTAGC TATTTTTTCC ||||||||| |||||||| | |||| ||| | | |||||||| ||| |||||| ||| ||||| | |||||||| ||||||||| Sbjct 324 AACTGGATGA ACAGTTTA-C CCCCCCTTAT CTTCTAATAT TGCCCATAGA GGAAGATCAG TAGATTTAGC AATTTTTTCC Query 401 CTTCATTTAG CTGGAATTTC CTCTATTCTT GGGGCAATTA ATTTTATTAC AACCATTATT AATATACGAA TTAATAATTT ||||| |||| | |||||||| |||||||| || || |||| |||||||||| || |||||| ||||||||| | |||||||| Sbjct 404 CTTCACTTAG CAGGAATTTC ATCTATTCTA GGAGCTATTA ATTTTATTAC TACAATTATT AATATACGAT TAAATAATTT Query 481 ATCATTTGAT CAAATACCTT TATTTGTATG AGCCGTAGGA ATTACAGCTT TATTACTTTT ATTA-TCTC- TT-CCTGTTT | ||||||| |||||||||| ||||||| || ||| || || |||||||||| | | ||||| |||| | || || ||||||| Sbjct 484 AATATTTGAT CAAATACCTT TATTTGTTTG AGCTGTTGGT
+        ATTACAGCTT T-T--CTTTT ATTACTTTCC TTACCTGTTT Query 561 TAGCTGGAGC TATTACTATA TTACTCACTG ATCGAAATTT AAATACATCA TTTTTTGATC CAGCAGGAGG AGGGGATCCA |||| ||||| |||||||||| ||| | |||| |||||||||| |||||||||| |||||||| | |||| ||||| ||| || || Sbjct 564 TAGCAGGAGC TATTACTATA TTATTAACTG ATCGAAATTT AAATACATCA TTTTTTGACC CAGCTGGAGG AGGAGACCCT Query 641 ATTCTTTATC AACATTTA |||||||||| |||||||| Sbjct 644 ATTCTTTATC AACATTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Erebidae
+      - - Genus
+        - Crioa
+      - - Species
+        - Crioa hades
+      rank: 460
+    - accession: KM540173
+      alignment: 'HSP 1/1 Alignment length: 634 Identity: 88.8% E-value: 0 Bitscore: 692.302 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||||||||| || ||||||| |||||||||| |||| | || |||||||||| Sbjct 4 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATAGTAGGA ACATCATTAA GTTTATTAAT TCGAGCTGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA ||||||| || |||||||||| |||||| ||| |||||||||| ||| || ||| |||||||||| | |||||||| ||| ||||| Sbjct 84 CTGGATCATT AATTGGAGAT GATCAAATTT ATAATACTAT TGTAACAGCT CATGCTTTTA TTATAATTTT TTTCATAGTT Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT ||||| || | |||||||||| ||| |||||| |||||| | | |||||||| | |||||||| |||||||||| ||||||| || Sbjct 164 ATACCTATTA TAATTGGAGG ATTTGGAAAT TGATTAGTAC CTTTAATATT AGGAGCTCCC GATATAGCTT TCCCCCGAAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT
+        AGTAGAAAAT GGAGCAGGTA |||||||||| ||||| ||| | |||||||| ||||||| |||||||| ||||||| | ||||||||| |||||||| | Sbjct 244 AAATAATATA AGTTTTTGAC TTCTCCCCCC CTCTCTTACT CTTTTAATTT CAAGAAGAAT TGTAGAAAAT GGAGCAGGAA Query 321 CTGGATGAAC AGTTTATCCC CCGCTT-TCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT | |||||||| ||||| ||| || || || |||||||||| | |||||||| | ||| || |||||||| | |||||||||| Sbjct 324 CAGGATGAAC TGTTTA-CCC CCCTTTATCT TCTAATATTG CCCATAGAGG AAGATCCGTA GATTTAGCAA TTTTTTCCCT Query 401 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| |||||||||| | ||| | || |||||||| |||||||| | | |||||||| |||||||||| |||| |||| Sbjct 404 TCATTTAGCA GGAATTTCCT CAATTTTAGG AGCAATTAAC TTTATTACTA CAATTATTAA TATACGAATT AATAGCTTAT Query 481 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT | |||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||| | ||| | || ||||| |||||||||| Sbjct 484 CTTTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT
+        TACTGCTTTA TTATTATTAC TTTCCCTTCC TGTTTTAGCT Query 561 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCC |||||||||| |||||||| | || ||||| |||||||||| | |||||||| |||||| ||| |||||||||| |||| Sbjct 564 GGAGCTATTA CTATATTATT AACAGATCGT AATTTAAATA CTTCATTTTT TGATCCTGCA GGAGGAGGGG ATCC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Gelechiidae
+      - - Genus
+        - Chionodes
+      - - Species
+        - Chionodes occlusa
+      rank: 462
+    - accession: OQ064103
+      alignment: 'HSP 1/1 Alignment length: 638 Identity: 88.7% E-value: 0 Bitscore: 690.32 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || |||||||||| ||||| |||| | |||||||| |||| | || |||||||||| Sbjct 5 TTTATATTTT ATTTTTGGAA TTTGAGCAGG TATAGTAGGA ACTTCTTTAA GATTATTAAT TCGAGCTGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA | |||||||| |||||||||| |||||| ||| |||||||||| |||||| ||| |||||||||| | |||||||| ||||||||| Sbjct 85 CAGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTTATAGTT Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||| | |||||||||| |||||| ||| ||| | | | |||||||||| ||||| ||| |||||||||| ||||||| || Sbjct 165 ATACCAATTA TAATTGGAGG ATTCGGTAAT TGACTTGTAC CTTTAATACT AGGAGCCCCA GATATAGCTT TCCCCCGAAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA -ATT-TTAAT TACAAGAAGT
+        GTAGTAGAAA ATGGAGCAGG |||||||||| ||||| ||| ||||||| | | ||| || | ||| ||||| | ||||||| | ||||||| |||||||||| Sbjct 245 AAATAATATA AGTTTTTGAT TACTCCC-AC C-CTCATTAA CATTATTAAT TTCAAGAAGA ATTGTAGAAA ATGGAGCAGG Query 321 TACTGGATGA ACAGTTTATC CCCCGCTTTC ATCTAATATT GCTCATAGAG GATCATCAGT TGATTTAGCT ATTTTTTCCC ||| |||||| |||||||| | |||| ||||| |||||||||| || ||| ||| || |||||| |||||||||| |||||||| Sbjct 325 TACAGGATGA ACAGTTTACC CCCCACTTTC ATCTAATATT GCCCATGGAG GAAGATCAGT TGATTTAGCT ATTTTTTCAT Query 401 TTCATTTAGC TGGAATTTCC TCTATTCTTG GGGCAATTAA TTTTATTACA ACCATTATTA ATATACGAAT TAATAATTTA | |||||||| ||| ||||| |||||||| | | |||||||| ||||||||| || ||||||| |||||||| | ||||||||| Sbjct 405 TACATTTAGC TGGTATTTCT TCTATTCTAG GTGCAATTAA TTTTATTACT ACAATTATTA ATATACGATT AAATAATTTA Query 481 TCATTTGATC AAATACCTTT ATTTGTATGA GCCGTAGGAA TTACAGCTTT ATTACTTTTA TTATCTCTTC CTGTTTTAGC || || |||| |||||||||| |||| | ||| || ||||| | |||| ||||| ||| | ||| ||||| | | |||||||||| Sbjct 485 TCTTTCGATC AAATACCTTT ATTTATTTGA GCAGTAGGTA
+        TTACTGCTTT TTTATTATTA TTATCATTAC CTGTTTTAGC Query 561 TGGAGCTATT ACTATATTAC TCACTGATCG AAATTTAAAT ACATCATTTT TTGATCCAGC AGGAGGAGGG GATCCAAT |||||||||| ||||||||| | |||||||| ||||||||| |||||||| | |||||||||| ||||| || |||||||| Sbjct 565 TGGAGCTATT ACTATATTAT TAACTGATCG TAATTTAAAT ACATCATTCT TTGATCCAGC TGGAGGTGGA GATCCAAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Euteliidae
+      - - Genus
+        - Lophoptera
+      - - Species
+        - Lophoptera huma
+      rank: 480
+    - accession: OQ199890
+      alignment: 'HSP 1/1 Alignment length: 657 Identity: 88.6% E-value: 0 Bitscore: 698.249 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||||||||| ||||| |||| | |||||||| ||| | || |||||||||| Sbjct 4 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATAGTAGGA ACTTCTTTAA GATTATTAAT TCGGGCTGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||| ||| |||||||||| | |||||||| ||||||||| Sbjct 84 CTGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTTATAGTT Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT ||||| || | |||||||||| ||| || ||| ||| | ||| | |||||| | |||||||| |||||||||| |||| ||||| Sbjct 164 ATACCTATTA TAATTGGAGG ATTTGGTAAT TGACTTGTTC CCTTAATATT AGGAGCTCCT GATATAGCTT TCCCTCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA A-TT-TTAAT TACAAGAAGT
+        GTAGTAGAAA ATGGAGCAGG |||||||||| ||||| ||| |||| |||| | |||||| | || ||||| | ||||||| | ||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTTTGAT TACT-TCCCC C-CTCTTTAA CTTTATTAAT TTCAAGAAGA ATTGTAGAAA ATGGAGCAGG Query 321 TACTGGATGA ACAGTTTATC CCCCGCTTTC ATCTAATATT GCTCATAGAG GATCATCAGT TGATTTAGCT ATTTTTTCCC ||| |||||| |||||||| | |||| ||||| |||||||||| |||||| ||| || || || ||||||||| |||||||||| Sbjct 324 TACAGGATGA ACAGTTTACC CCCCACTTTC ATCTAATATT GCTCATGGAG GAAGTTCTGT AGATTTAGCT ATTTTTTCCC Query 401 TTCATTTAGC TGGAATTTCC TCTATTCTTG GGGCAATTAA TTTTATTACA ACCATTATTA ATATACGAAT TAATAATTTA |||||||||| ||||||||| |||||||| | | || ||||| ||||||||| || ||||||| |||||||| | ||||||||| Sbjct 404 TTCATTTAGC TGGAATTTCA TCTATTCTAG GAGCTATTAA TTTTATTACC ACAATTATTA ATATACGATT AAATAATTTA Query 481 TCATTTGATC AAATACCTTT ATTTGTATGA GCCGTAGGAA TTACAGCTTT ATTACTTTTA TTATC-TC-T T-CCTGTTTT || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||| |||| || | | ||||| || Sbjct 484 TCTTTTGATC AAATACCTTT ATTTGTATGA GCCGTAGGAA
+        TTACAGCTTT -T--CTTTTA TTATTATCAT TACCTGTATT Query 561 AGCTGGAGCT ATTACTATAT TACTCACTGA TCGAAATTTA AATACATCAT TTTTTGATCC AGCAGGAGGA GGGGATCCAA |||||||||| |||||||||| || | ||||| || |||||| |||||||||| |||||||||| || |||||| || ||||| | Sbjct 564 AGCTGGAGCT ATTACTATAT TATTAACTGA CCGTAATTTA AATACATCAT TTTTTGATCC TGCTGGAGGA GGAGATCCTA Query 641 TTCTTTATCA ACATTTA || | || || ||||||| Sbjct 644 TTTTATACCA ACATTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Euteliidae
+      - - Genus
+        - Lophoptera
+      - - Species
+        - Lophoptera sp.
+      rank: 483
+    - accession: KX843668
+      alignment: 'HSP 1/1 Alignment length: 649 Identity: 88.6% E-value: 0 Bitscore: 696.266 Query 2 TTATATTTTA TCTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC |||||||||| | ||||| || |||||| || |||||||||| |||||||||| ||||||||| ||| | || | ||||||| || Sbjct 5 TTATATTTTA TTTTTGGTAT TTGAGCAGGA ATAGTAGGAA CTTCATTAAG ATTATTAATT CGAGCTGAAT TAGGAAACCC Query 82 TGGATCTTTA ATTGGAGATG ATCAAGTTTA TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA ||||| ||| |||||||||| ||||| |||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||| | Sbjct 85 AGGATCATTA ATTGGAGATG ATCAAATTTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTTA Query 162 TACCAATCAT AATTGGAGGA TTCGGAAATT GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA ||||||| || |||||||||| || ||||||| ||||| |||| ||||||| | |||||||||| |||||||||| ||| || ||| Sbjct 165 TACCAATTAT AATTGGAGGA TTTGGAAATT GATTAGTTCC TTTAATATTA GGAGCTCCAG ATATAGCTTT CCCTCGAATA Query 242 AATAATATAA GTTTCTGAAT ACTCCCCCCC TCTCTTTTAA -TT-TTAATT ACAAGAAGTG
+        TAGTAGAAAA TGGAGCAGGT |||||||||| |||| ||| | || ||||| |||||| | || |||||| ||||||| | |||||||| ||||||||| Sbjct 245 AATAATATAA GTTTTTGACT TCT-TCCCCC -CTCTTTAAC TTTATTAATT TCAAGAAGAA TTGTAGAAAA TGGAGCAGGA Query 322 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT || ||||||| |||||||||| ||| | ||| |||||||||| ||||| |||| | ||||||| |||||||||| ||||||| | Sbjct 325 ACAGGATGAA CAGTTTATCC CCCATTATCA TCTAATATTG CTCATGGAGG AAGATCAGTT GATTTAGCTA TTTTTTCTTT Query 402 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| || ||||||| | |||||||| ||||||||| |||||||| | | |||||||| |||||| | |||||||||| Sbjct 405 ACATTTAGCT GGGATTTCCT CAATTCTTGG AGCAATTAAT TTTATTACTA CAATTATTAA CATACGATTA AATAATTTAT Query 482 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT |||||||||| |||||||||| ||||| |||| | ||||| || |||||| || ||||| |||| ||||| | || |||||||||| Sbjct 485 CATTTGATCA AATACCTTTA TTTGTGTGAG CAGTAGGTAT
+        TACAGCATTT TTACTATTAT TATCTTTACC TGTTTTAGCT Query 562 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCCAATTCT ||||| |||| ||||| || | || |||||| |||||||| | | |||||||| |||||| || |||||||| | | |||||||| Sbjct 565 GGAGCCATTA CTATACTATT AACAGATCGA AATTTAAACA CCTCATTTTT TGATCCTGCT GGAGGAGGAG ACCCAATTCT Query 642 TTATCAACA ||||||||| Sbjct 645 TTATCAACA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Erebidae
+      - - Genus
+        - Echeta
+      - - Species
+        - Echeta rhodoptera
+      rank: 484
+    - accession: MF102892
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 88.5% E-value: 0 Bitscore: 696.266 Query 2 TTATATTTTA TCTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC |||||||||| | |||||||| |||||| || |||||||||| |||||||||| ||||||||| ||| |||| | |||| ||||| Sbjct 5 TTATATTTTA TTTTTGGAAT TTGAGCAGGA ATAGTAGGAA CTTCATTAAG ATTATTAATT CGAGCAGAAT TAGGTAATCC Query 82 TGGATCTTTA ATTGGAGATG ATCAAGTTTA TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA |||||||||| |||||||||| ||||| |||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| Sbjct 85 TGGATCTTTA ATTGGAGATG ATCAAATTTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTAA Query 162 TACCAATCAT AATTGGAGGA TTCGGAAATT GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA |||| || || |||||||||| || ||||||| ||||| |||| ||||||| | ||||| |||| ||||||| || || |||||| Sbjct 165 TACCTATTAT AATTGGAGGA TTTGGAAATT GATTAGTTCC TTTAATATTA GGAGCCCCAG ATATAGCATT TCCTCGTATA Query 242 AATAATATAA GTTTCTGAAT ACTCCCCCCC TCTCTTTTAA --TTTTAATT ACAAGAAGTG
+        TAGTAGAAAA TGGAGCAGGT |||||||||| |||| ||| | | | ||||| | ||||| | |||||||| ||||||| | |||||||| ||||||||| Sbjct 245 AATAATATAA GTTTTTGACT ATTACCCCC- T-TCTTTAAC TCTTTTAATT TCAAGAAGAA TTGTAGAAAA TGGAGCAGGA Query 322 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT |||||||||| ||||||| || ||| |||||| |||||||||| | ||| |||| | ||||||| |||||||||| ||||||| | Sbjct 325 ACTGGATGAA CAGTTTACCC CCCACTTTCA TCTAATATTG CCCATGGAGG AAGATCAGTT GATTTAGCTA TTTTTTCTTT Query 402 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| ||||| || | ||||||| || ||||||||| |||||||||| | |||||||| ||||||| || |||||| ||| Sbjct 405 ACATTTAGCT GGAATCTCTT CTATTCTAGG AGCAATTAAT TTTATTACAA CAATTATTAA TATACGACTT AATAATATAT Query 482 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT | |||||||| |||||||||| ||||| |||| | || ||||| ||||||||| ||| | | | ||||| | || ||||||||| Sbjct 485 CTTTTGATCA AATACCTTTA TTTGTTTGAG CTGTTGGAAT
+        TACAGCTTTC TTATTACTTT TATCTTTACC AGTTTTAGCT Query 562 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCCAATTCT ||||| |||| |||||||| | ||||||||| |||||||||| | || ||||| ||| || || |||||||| | |||||||| | Sbjct 565 GGAGCAATTA CTATATTATT AACTGATCGA AATTTAAATA CTTCTTTTTT TGACCCTGCT GGAGGAGGAG ATCCAATTTT Query 642 TTATCAACAT TTA || |||||| ||| Sbjct 645 ATACCAACAT TTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Notodontidae
+      - - Genus
+        - Datana
+      - - Species
+        - Datana angusii
+      rank: 493
+    - accession: MW549197
+      alignment: 'HSP 1/1 Alignment length: 654 Identity: 88.5% E-value: 0 Bitscore: 696.266 Query 2 TTATATTTTA TCTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC |||||||| | | ||||| || |||||||||| |||||||||| |||| ||||| ||||||||| || || || | |||||||||| Sbjct 1483 TTATATTTCA TTTTTGGTAT TTGAGCTGGT ATAGTAGGAA CTTCTTTAAG ATTATTAATT CGTACTGAAT TAGGAAATCC Query 82 TGGATCTTTA ATTGGAGATG ATCAAGTTTA TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA ||| || ||| |||||||||| ||||| |||| |||||||||| ||||| |||| |||||||||| ||||||||| || ||||| | Sbjct 1563 TGGTTCATTA ATTGGAGATG ATCAAATTTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTCATAGTTA Query 162 TACCAATCAT AATTGGAGGA TTCGGAAATT GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA ||||||| || |||||||||| || || |||| ||||| |||| |||||| | ||||| |||| |||||||||| || || ||| Sbjct 1643 TACCAATTAT AATTGGAGGA TTTGGTAATT GATTAGTTCC CTTAATATTA GGAGCCCCAG ATATAGCTTT TCCACGAATA Query 242 AATAATATAA GTTTCTGAAT ACTCCCCCCC TCTCTTTTAA TT-T--TAAT
+        TACAAGAAGT GTAGTAGAAA ATGGAGCAGG |||||||||| | || ||| | ||| |||||| ||| ||||| || | |||| | ||||||| | || |||| |||||||||| Sbjct 1723 AATAATATAA GATTTTGATT ACT-CCCCCC -CTC-TTTAA TTCTCCTAAT TTCAAGAAGA ATTGTCGAAA ATGGAGCAGG Query 322 TACTGGATGA ACAGTTTATC CCCCGCTTTC ATCTAATATT GCTCATAGAG GATCATCAGT TGATTTAGCT ATTTTTTCCC || |||||| |||||||||| |||| ||||| |||||||||| |||||| ||| || |||||| ||| |||||| |||||||||| Sbjct 1803 AACAGGATGA ACAGTTTATC CCCCACTTTC ATCTAATATT GCTCATGGAG GAAGATCAGT TGACTTAGCT ATTTTTTCCC Query 402 TTCATTTAGC TGGAATTTCC TCTATTCTTG GGGCAATTAA TTTTATTACA ACCATTATTA ATATACGAAT TAATAATTTA |||||||||| |||||||| || ||||| | | || ||||| ||||||||| || ||||||| | |||||| | ||||||| || Sbjct 1883 TTCATTTAGC AGGAATTTCT TCAATTCTAG GAGCTATTAA TTTTATTACT ACTATTATTA ACATACGAGT TAATAATATA Query 482 TCATTTGATC AAATACCTTT ATTTGTATGA GCCGTAGGAA TTACAGCTTT ATTACTTTTA TTATCTCTTC CTGTTTTAGC |||||||||| |||||||||| |||||| ||| || ||||| | |||| || || |||| | ||| |||||| | | |||||||||| Sbjct 1963 TCATTTGATC AAATACCTTT
+        ATTTGTTTGA GCTGTAGGTA TTACTGCATT ATTATTATTA TTATCTTTAC CTGTTTTAGC Query 562 TGGAGCTATT ACTATATTAC TCACTGATCG AAATTTAAAT ACATCATTTT TTGATCCAGC AGGAGGAGGG GATCCAATTC ||||||||| ||||||||| | || ||||| |||||||||| || ||||||| ||||||| || ||||||||| ||||| |||| Sbjct 2043 AGGAGCTATT ACTATATTAT TAACAGATCG AAATTTAAAT ACCTCATTTT TTGATCCTGC AGGAGGAGGT GATCCTATTC Query 642 TTTATCAACA TTTA |||||||||| |||| Sbjct 2123 TTTATCAACA TTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Papilionidae
+      - - Genus
+        - Graphium
+      - - Species
+        - Graphium mullah
+      rank: 497
+    - accession: JN271143
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 88.4% E-value: 0 Bitscore: 690.32 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||||||||| || || |||| | |||||||| |||| | || |||||||| | Sbjct 4 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATAGTAGGA ACATCTTTAA GATTATTAAT TCGAGCTGAA TTAGGAAACC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||| || || |||||| ||| |||||| ||| ||||||| || |||||| ||| |||||||||| | |||||||| |||||| ||| Sbjct 84 CTGGTTCATT AATTGGTGAT GATCAAATTT ATAATACAAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTTATGGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT ||||| || | |||||||||| ||| |||||| |||||| ||| || ||||| | |||||||| |||||||||| ||||||| || Sbjct 164 ATACCTATTA TAATTGGAGG ATTTGGAAAT TGATTAGTTC CTCTAATATT AGGAGCTCCT GATATAGCTT TCCCCCGAAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT
+        AGTAGAAAAT GGAGCAGGTA |||||||||| || || ||| || | ||||| ||||||| |||||||| ||||||| || |||||||| | ||||| || | Sbjct 244 AAATAATATA AGATTTTGAT TATTACCCCC CTCTCTTACT CTTTTAATTT CAAGAAGAGT AGTAGAAACT GGAGCTGGAA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||| || || ||||||| ||||||| || |||||||||| |||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTACCCA CCACTTTCAT CTAATATCGC TCATAGAGGA AGATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATA-ATTTAT |||||||||| ||||||| || ||| | || || ||||||| ||||||| || ||||||||| |||||||| | || | || | Sbjct 404 CATTTAGCTG GAATTTCTTC AATTTTAGGA GCTATTAATT TTATTACTAC TATTATTAAT ATACGAATAA ATGGACTT-T Query 481 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT | |||||||| |||||||||| ||||| |||| | ||||| || |||||||||| |||||| | | |||||||||| |||||||||| Sbjct 484 CTTTTGATCA AATACCTTTA TTTGTTTGAG CTGTAGGTAT
+        TACAGCTTTA TTACTTCTTT TATCTCTTCC TGTTTTAGCT Query 561 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCCAATTCT |||||||||| |||| ||| | || ||||| |||||||||| |||||||||| |||||| || |||||||| | |||||||| | Sbjct 564 GGAGCTATTA CTATGTTATT AACAGATCGT AATTTAAATA CATCATTTTT TGATCCTGCT GGAGGAGGAG ATCCAATTTT Query 641 TTATCAACAT TTA ||||||||| ||| Sbjct 644 ATATCAACAT TTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Gelechiidae
+      - - Genus
+        - Scrobipalpa
+      - - Species
+        - Scrobipalpa vasconiella
+      rank: 499
 - id: tree_modal
   assertions:
   - id: title
@@ -295,6 +5598,71 @@ components:
   - id: min_node
     type: min
     value: '29'
+  - id: tree
+    type: exact
+    value:
+      present: true
+      leaves:
+      - - EF599644
+        - Leptidea reali EF599644
+      - - GU669641
+        - Ophiuroglypha carinifera GU669641
+      - - GU669777
+        - Erebia pandrose GU669777
+      - - GU675656
+        - Leptidea reali GU675656
+      - - GU676645
+        - Lepidoptera sp. BOLD:AAA6298 GU676645
+      - - GU676793
+        - Leptidea sinapis GU676793
+      - - GU676968
+        - Lepidoptera sp. BOLD:AAA6298 GU676968
+      - - HQ004596
+        - Leptidea reali HQ004596
+      - - JF512603
+        - Leptidea reali JF512603
+      - - JF512618
+        - Leptidea morsei JF512618
+      - - JF512620
+        - Leptidea amurensis JF512620
+      - - JF512622
+        - Leptidea amurensis JF512622
+      - - JF512717
+        - Leptidea lactea JF512717
+      - - JF512718
+        - Leptidea lactea JF512718
+      - - JF512719
+        - Leptidea lactea JF512719
+      - - KC866129
+        - Leptidea sinapis KC866129
+      - - KR363157
+        - Leptidea amurensis KR363157
+      - - MG491390
+        - Leptidea morsei MG491390
+      - - MN142330
+        - Leptidea reali MN142330
+      - - MN144389
+        - Leptidea juvernica MN144389
+      - - MW499644
+        - Leptidea sinapis MW499644
+      - - MW499739
+        - Leptidea juvernica MW499739
+      - - MW501268
+        - Leptidea sinapis MW501268
+      - - MW750610
+        - Leptidea darvazensis MW750610
+      - - MZ626727
+        - Leptidea juvernica MZ626727
+      - - NC_022686
+        - Leptidea morsei NC_022686
+      - - OQ359862
+        - Leptidea sinapis OQ359862
+      - - PX875796
+        - Leptidea darvazensis PX875796
+      - - PX875797
+        - Leptidea darvazensis PX875797
+      query: true
+      canvas: true
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -338,3 +5706,7 @@ components:
     type: list
     value:
     - '100.0'
+  - id: row_order
+    type: exact
+    value:
+    - Lepidoptera

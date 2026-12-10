@@ -108,6 +108,19 @@ class CandidateTabCollector(TabCollector):
         CandidateTableCollector().collect_from(pane, driver, report)
         BlastModalCollector().collect_from(pane, driver, report)
         TreeModalCollector().collect_from(pane, driver, report)
+        from lib.complete import pane_values, evaluate, collect_publications
+        from lib.additions import candidate_additions, membership, observe_group_details
+        values = pane_values(driver, self.tab_id, self.pane_id)
+        report.set_observed(self.component_id, candidate_additions(values))
+        report.set_observed('candidate_tab_table', {'row_order': membership(values['tables'][2])})
+        report.set_observed(self.component_id, {'plot': evaluate(driver, """
+            return Array.from(document.querySelectorAll('img[alt^="Boxplot of BLAST"]')).map(img => ({
+                alt: img.alt, loaded: img.complete && img.naturalWidth > 0,
+            }));
+        """)})
+        publications = collect_publications(driver)
+        report.set_observed('publication_modal', {'subjects': [item['title'] for item in publications]})
+        observe_group_details(report, 'publication_modal', 'candidates', publications)
 
     def _extract_tab_title(self, pane):
         return first_h_text(pane, "h2")
@@ -258,12 +271,18 @@ class BlastModalCollector(Collector):
             "species": extract_taxonomy_value(modal, "Species"),
         })
         close_modal(modal, driver)
+        from lib.complete import collect_hits, hit_selection
+        from lib.additions import hit_additions
+        hits, details = collect_hits(driver, hit_selection(report.sample_id))
+        report.set_observed(self.component_id, hit_additions(hits, details))
 
 
 class TreeModalCollector(Collector):
     component_id = "tree_modal"
 
     def collect_from(self, candidate_pane, driver, report):
+        from lib.complete import collect_tree
+        report.set_observed(self.component_id, {'tree': collect_tree(driver)})
         buttons = candidate_pane.find_elements(
             By.CSS_SELECTOR,
             'button[data-bs-target="#distanceTreeModal"]',

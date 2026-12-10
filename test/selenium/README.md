@@ -188,4 +188,214 @@ Fields that reflect a live, non-static resource (e.g. GenBank record counts unde
   - '495'
 ```
 
-`flex` is **not** something to hand-edit in a fixture. It's declared once, in code, next to the collector that extracts the field (see `GENBANK_FLEX_FIELDS` in [lib/database_coverage.py](lib/database_coverage.py)), and is stamped onto the fixture by `testkit ingest`/`testkit promote` purely so reviewers can see the tolerance in effect. `testkit promote` always offers every value that differs from the observed report — including ones within tolerance — so a fixture never silently drifts out of sync with the real report; `flex` only relaxes pass/fail for `pytest`.
+`flex` is **not** something to hand-edit in a fixture. It's declared once, in code, next to the collector that extracts the field (see `GENBANK_FLEX_FIELDS` in [lib/database_coverage.py](lib/database_coverage.py) and `COUNT_FLEX` in [lib/chart_assertions.py](lib/chart_assertions.py)), and is stamped onto the fixture by `testkit ingest`/`testkit promote` purely so reviewers can see the tolerance in effect. `testkit promote` always offers every value that differs from the observed report — including ones within tolerance — so a fixture never silently drifts out of sync with the real report; `flex` only relaxes pass/fail for `pytest`.
+
+## Complete report values
+
+The [coverage inventory](coverage.md) maps fields to all 20 samples.
+
+New checks live in the existing report sections. They cover full BLAST
+hit membership and order, source groups, coverage states and charts, map
+captions, and tree labels. Hit details use the fixed selection in
+[hit_selection.json](hit_selection.json): 20 hits per sample, or all hits for
+the two-hit sample. The task brief records why each hit was selected.
+
+Lists retain their order and duplicates. Empty lists and false values are
+checked; a missing expectation or observation fails. Exact fields have no count
+tolerance. Coverage charts use the separate species membership and sampled-count
+contract below. Other cells, flags, blank expectations and tolerances keep
+their original meaning. Overlapping aggregate values are removed; only missing
+checks and complete membership/order checks are added.
+
+Failures identify the changed field inside a table or collection. The review
+page shows only changed values and includes the accession or taxon where it
+is available. The original assertions keep their existing values and rules.
+
+The first values for these fields come from the reports in
+`2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports`.
+Each fixture records the source path, file digest and reference-data versions
+under `provenance.<component>`, with the new fields listed. This historical run used taxdump
+`2026-05-08` and the `2026-07-29/subset_core_nt` BLAST database. Its API-cache
+version is unknown. Its values may differ from older reference HTMLs and
+from a current workflow run.
+
+When adding a field, inspect the source report independently of its collector.
+Append only the new assertion and record its source. Preserve existing
+assertions, including blanks, dates, types and tolerances, except for the
+explicit coverage-chart migration described below. For task 16,
+do not use `promote`, rewrite existing expectations or replace reference HTMLs
+to make a run pass. Review legacy differences separately from new-field
+failures.
+
+Run the comparison tests and browser mutation checks from this directory:
+
+```bash
+pytest test_assertions.py -v --dir /path/to/reports
+pytest test_report_mutations.py -v --dir /path/to/reports
+```
+
+The mutation checks need the Scenario_01 report. They change disposable copies
+in pytest's temporary directory and verify that changes to selected hit details, an unselected hit
+or chart bar, wrong flags, missing sections and extra rows are detected. Each
+case saves `differences.txt` and `review.html` next to its temporary report.
+The source report stays unchanged.
+
+To use locally installed browser binaries, set `SELENIUM_CHROME_BINARY` and
+`SELENIUM_CHROMEDRIVER` to their full paths. Without overrides the existing
+ChromeDriverManager setup is used. `SELENIUM_NO_SANDBOX=1` is an explicit
+option for environments that cannot start Chrome's sandbox; it is off by
+default. Activate the repository's `scripts/venv/bin/activate` before Python
+commands, as required by `AGENTS.md`.
+
+### Known selected-hit taxonomy regression
+
+The complete per-hit check requires `No data` for a rank when the source hit
+has no taxonomy. Some reports instead retain the previously selected hit's
+taxonomy because their click handler throws on a null taxonomy record. The
+user chose to keep this regression failing on 2026-12-04. Do not accept the
+stale values, skip those hits or mark this check as an expected failure.
+The production fix is tracked in `tasks/todo.md` separately from task 16.
+
+The supplied historical reports show only the last alignment segment for a
+hit with multiple segments. Their new alignment expectations describe that
+visible segment. Current reports can show all segments; differences from the
+historical display need review, not automatic promotion.
+
+
+## Coverage chart comparisons
+
+Related-species and country-species charts compare all species names without
+using row order. Each chart reports one set of missing and unexpected names.
+Duplicate names are a separate failure. For example, replacing species A with
+species B reports `missing: [A], unexpected: [B]` instead of shifting every row.
+
+Counts are checked for up to three fixed species in each chart. They were
+selected once from the November 23 baseline's displayed first, middle and last
+rows. For an even number of rows, the earlier middle row is used. Charts with
+fewer than three species use all of them. Fixture provenance records each
+selected name, count and position. Later reports find those species by name;
+adding a species at the top does not change which counts are tested.
+
+The `chart_species` assertion uses `species_membership`. The `chart_counts`
+assertion uses `species_counts` with `flex: 0.1`. Counts use the existing rounded
+integer bounds: 100 accepts 90–110, 5 accepts 4–6, 1 accepts 0–2, and 0 accepts
+only 0. Missing selected species, malformed counts and duplicate species fail.
+An unselected count change alone does not fail the sampled-count check.
+Independent flags, summaries and percentages still check their own values.
+Strict drift review can show changes within tolerance; nothing is accepted
+automatically, and serializing observed counts retains the same selected names.
+
+These fields replace ordered chart-species arrays, exhaustive per-species count
+arrays, and the legacy `first_bar_species`, `first_bar_count`, `min_bar_count`
+checks. Unrelated assertions and reference HTMLs remain unchanged. See
+[coverage.md](coverage.md) and [consolidation.json](consolidation.json) for the
+migration evidence. The existing review renderer shows grouped membership
+differences and named count failures with their allowed intervals.
+
+### Review CSV and named table differences
+
+`python testkit.py render` now writes both `review.html` and `review.csv` from
+`test-report.json`. The CSV has one row per displayed difference, with columns
+`Sample, Field, Type, Expected, Observed`. Collection errors have their own
+`error` row. A clean run produces only the header. Lists and objects are JSON
+inside CSV cells; quoted values and line breaks are preserved.
+
+```bash
+python testkit.py render test-report.json --out /tmp/review.html
+python testkit.py render test-report.json --out /tmp/review.html --csv-out /tmp/differences.csv
+```
+
+The default CSV path follows the HTML path with a `.csv` suffix. CI uploads
+both files and keeps both beside the runner's other review artifacts. A render
+failure fails the CI step when tests pass; an existing pytest failure keeps
+its own exit status. Browser setup failures appear as error rows too. The
+CSV uses the same failure view as HTML; changes within tolerance are offered
+by strict promotion but are not counted as test failures.
+
+Overview differences include the table title, species or taxon, column heading
+and original cell path. A changed row identity shows both names. For example,
+`overview_tab.target_rows.[0][0].cells[0] (Preliminary ID / Drosophila / DB records)`
+identifies the database record count, without requiring the reader to decode
+the indexes. When a report has no usable header, the original path remains.
+
+The `target_rows` assertion type checks every cell and allows ±10% only for
+the **DB records** column in preliminary-ID and taxa-of-interest rows. Counts
+use the same rounded bounds as coverage charts: 100 accepts 90–110, 5 accepts
+4–6, and 0 accepts only 0. Names, percentages and other columns remain exact;
+blank/NA markers do not become zero. Existing expected numbers are retained.
+
+### Accepting a disappeared chart species
+
+Run promotion only after inspecting the report and deciding that its changes
+are legitimate:
+
+```bash
+python testkit.py promote 18 -d /path/to/reviewed/reports
+```
+
+For each changed coverage chart, promotion shows the old/new species membership
+and fixed counts. After accepting membership it asks separately whether to
+select the displayed first, middle and last species from the new chart. For
+an even-sized chart it takes the earlier middle row; with fewer than three
+species it takes every row. A valid empty chart gets an empty selection.
+
+If a selected species disappeared, declining or quitting reselection leaves
+both membership and counts for that chart unchanged. Missing charts, duplicate
+species and invalid counts cannot be promoted. Accept-all does not answer the
+reselection question. Count-only drift keeps the same species names. Later
+test runs keep tracking the accepted names, even if chart order changes.
+
+Accepted chart updates record their source HTML path, SHA-256 digest and
+selected positions in fixture provenance. As before, a successful promotion
+backs up the YAML and replaces its reference HTML. Reviewing one chart does
+not refresh other chart expectations; the replacement HTML can therefore
+still differ from expectations that you declined. These commands are manual
+review actions, never an automatic response to a failing test.
+
+
+### GitHub Actions summary
+
+The `nf-test.yml` run page shows a short Selenium summary beside the core
+assertion summary. It lists recorded report-test outcomes and failed sample
+names. Counts describe report tests, not individual assertions. A failed
+pytest run stays failed even when its saved results are partial. Missing
+reports or unavailable results are reported explicitly.
+
+Download `review.html`, `review.csv` and `test-report.json` from the run's
+artifacts for details. The self-hosted runner also retains
+`selenium-summary.md` with the run files.
+
+To render a saved result locally, pass the exit status from its pytest run:
+
+```bash
+python testkit.py render test-report.json --summary-out selenium-summary.md --pytest-status 1
+```
+
+Omit `--pytest-status` when it is unknown; the summary will say that the run
+status is unavailable. Rendering does not change fixtures or test outcomes.
+
+
+### Accepting a newly observed coverage chart
+
+A chart marked `absent` → `present` has no saved chart baseline. `promote` now
+shows its species list and proposes up to three count checks: first, middle
+and last species. Accept the membership and then confirm the count selection.
+Both entries are saved together. Even `--yes` still asks you to confirm the
+selection. Declining either choice leaves the new chart unchanged.
+
+For example, review sample 3 against your chosen report directory:
+
+```bash
+./testkit.py promote 3 -d /path/to/reports
+```
+
+Repeat the same command after saving. An accepted chart should no longer be
+offered. Other differences may still need review. Missing observations,
+duplicate species, invalid counts and half-written baseline pairs remain
+explicitly unresolved; they are not accepted automatically. A valid empty
+chart is different from unavailable chart data.
+
+Promotion records the source report hash, membership and selected counts in
+`provenance.chart_promotions`. The newest matching record describes the current
+selection; the original `database_coverage.chart_selection` remains as history.
+The consistency check uses that history only for charts without a promotion.

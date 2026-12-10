@@ -51,3 +51,11 @@ One bullet per item: what needs doing and why, its origin
   (P3-D-008). Task 12's core check `C.pmi` deliberately fails until this is
   fixed (user decision). Add a Python unit test. Origin: task
   12_core_nf_test_assertions, 2026-11-23.
+- Clear or explicitly mark the selected-hit taxonomy unavailable when
+  `TAXONOMY[hit.accession]` is null in
+  `scripts/src/report/templates/components/results/1a-blast-hits-modal.html`.
+  Clicking such a hit throws and leaves the previous hit's taxonomy visible.
+  Observed in the supplied November 23 reports for `512503_1_Andrew` and
+  `MP23-0432_matK`; task 16 adds report assertions but does not change
+  production report rendering. Origin: task 16_complete_selenium_report_assertions,
+  #380, 2026-12-04.

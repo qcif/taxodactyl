@@ -1,5 +1,161 @@
 sample_id: barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
+    sha256: 7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
+    sha256: 7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
+    sha256: 7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
+    sha256: 7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
+    sha256: 7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
+    sha256: 7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
+    sha256: 7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
+    sha256: 7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Grapevine vitivirus
+      charts: []
+    - role: toi
+      taxon: Grapevine vitivirus
+      charts: []
+    - role: candidate
+      taxon: Vitivirus etavitis
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
+    sha256: 7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
+  chart_promotions:
+  - group: candidate
+    row: 0
+    subject: Vitivirus etavitis
+    chart: related/dbcov-plot-related-candidate-df3b1a5788
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-27_01_07_08.html
+    sha256: 3d6e7897cee13be26e25b03e1786a985584a12b119215b2743463de1a63ba100
+    membership:
+    - Vitivirus alphavitis
+    - Vitivirus betavitis
+    - Vitivirus etavitis
+    - Vitivirus epsilonvitis
+    - Vitivirus phivitis
+    - Vitivirus alphactinidiae
+    - Vitivirus betactinidiae
+    - Vitivirus iotavitis
+    - Vitivirus gammavitis
+    - Vitivirus deltavitis
+    - Vitivirus alpharubi
+    - Vitivirus nuvitis
+    - Vitivirus latensheraclei
+    - Vitivirus ananasae
+    - Vitivirus viarracaciae
+    - Vitivirus jeivitis
+    - Vitivirus duomenthae
+    - Vitivirus vaccinii
+    - Vitivirus rhoviti
+    - Vitivirus muviti
+    - Vitivirus lambdavitis
+    - Vitivirus gammactinidiae
+    counts_updated: true
+    selections:
+    - position: 0
+      species: Vitivirus alphavitis
+      count: 754
+      observed_count: 754
+    - position: 10
+      species: Vitivirus alpharubi
+      count: 14
+      observed_count: 14
+    - position: 21
+      species: Vitivirus gammactinidiae
+      count: 0
+      observed_count: 0
 components:
 - id: input_sequence_modal
   assertions:
@@ -9,6 +165,25 @@ components:
   - id: dna_sequence
     type: contains
     value: GAAAGGGGTTCATTTGAGTA
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - NA
+    - - Preliminary ID
+      - Grapevine vitivirus
+    - - Taxa of interest
+      - Grapevine vitivirus
+    - - Country
+      - ''
+    - - Host
+      - ''
+    - - Classification
+      - viruses
+    - - Sequencing platform
+      - ''
+    - - Sequencing read coverage
+      - ''
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -43,6 +218,38 @@ components:
   - id: matching_species_weak
     type: int
     value: '0'
+  - id: summary_rows
+    type: exact
+    value:
+    - - Vitivirus etavitis
+      - '101'
+      - '4'
+      - 99.5%
+      - 96.7%
+      - 77%
+      - NCBI BLAST
+  - id: target_rows
+    type: target_rows
+    value:
+    - - taxon: Grapevine vitivirus
+        cells:
+        - '-'
+        - '-'
+        - ''
+        - NA
+        match: ''
+    - - taxon: Grapevine vitivirus
+        cells:
+        - '-'
+        - '-'
+        - ''
+        - NA
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: Positive species identification, pending verification of reference data. Reasoning: 1 candidate species matched with high stringency (identity \u2265 98.5%), but reference sequences lack independent publications."
+    - 'Outcome: The molecular data contradicts the preliminary identification. Reasoning: Identified species is not consistent with preliminary ID.'
+    - 'Outcome: None of the taxa of interest matched the candidates species. Reasoning: Taxon of interest NOT detected in candidate species.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -72,6 +279,20 @@ components:
   - id: lowest_hit
     type: float
     value: '96.7'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: Positive species identification. Reasoning: 1 candidate species matched with high stringency (identity \u2265 98.5%)."
+  - id: plot
+    type: exact
+    value: []
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -102,7 +323,24 @@ components:
     type: list
     value:
     - '4'
+  - id: row_order
+    type: exact
+    value:
+    - Vitivirus etavitis
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Grapevine vitivirus
+      state: ''
+    - role: toi
+      taxon: Grapevine vitivirus
+      state: ''
+    - role: candidate
+      taxon: Vitivirus etavitis
+      state: ''
   pmi:
   - assertions:
     - id: title
@@ -132,22 +370,32 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps: []
+        messages:
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        - 'Issues encountered: ''Grapevine vitivirus'' is not in the Catalogue of Life (COL) taxonomy used by GBIF. This is common for unclassified viruses and virus common names. No NCBI taxid was found for it either, so its database coverage could not be evaluated. Taxonkit failed to produce a taxid for this taxon. If this seems unlikely, perhaps check that the taxon name and the classification provided in the sample metadata are correct for this sample?'
+        - No database coverage information is available for this taxon. This is likely because the data are insufficient or inappropriate for this analysis, or because an error was encountered during the analysis.
+        target:
+          present: false
+        related:
+          present: false
+        country:
+          present: false
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   toi:
   - assertions:
     - id: title
@@ -177,22 +425,32 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps: []
+        messages:
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        - 'Issues encountered: ''Grapevine vitivirus'' is not in the Catalogue of Life (COL) taxonomy used by GBIF. This is common for unclassified viruses and virus common names. No NCBI taxid was found for it either, so its database coverage could not be evaluated. Taxonkit failed to produce a taxid for this taxon. If this seems unlikely, perhaps check that the taxon name and the classification provided in the sample metadata are correct for this sample?'
+        - No database coverage information is available for this taxon. This is likely because the data are insufficient or inappropriate for this analysis, or because an error was encountered during the analysis.
+        target:
+          present: false
+        related:
+          present: false
+        country:
+          present: false
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   candidate:
   - assertions:
     - id: title
@@ -222,23 +480,79 @@ components:
       flex: 0.1
       value:
       - '22'
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - Vitivirus alphavitis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '754'
     - id: country_message
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Vitivirus etavitis. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Classification provided for this sample: "viruses". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        target:
+          present: true
+          heading: Database coverage of Vitivirus etavitis
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Vitivirus
+          coverage_percent:
+          - 77%
+          messages:
+          - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s)'
+        country:
+          present: true
+          heading: Database coverage of species in genus Vitivirus that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-candidate-df3b1a5788:
+        - Vitivirus alphavitis
+        - Vitivirus betavitis
+        - Vitivirus etavitis
+        - Vitivirus epsilonvitis
+        - Vitivirus phivitis
+        - Vitivirus alphactinidiae
+        - Vitivirus betactinidiae
+        - Vitivirus iotavitis
+        - Vitivirus gammavitis
+        - Vitivirus deltavitis
+        - Vitivirus alpharubi
+        - Vitivirus nuvitis
+        - Vitivirus latensheraclei
+        - Vitivirus ananasae
+        - Vitivirus viarracaciae
+        - Vitivirus jeivitis
+        - Vitivirus duomenthae
+        - Vitivirus vaccinii
+        - Vitivirus rhoviti
+        - Vitivirus muviti
+        - Vitivirus lambdavitis
+        - Vitivirus gammactinidiae
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-candidate-df3b1a5788:
+          Vitivirus alphavitis: 754
+          Vitivirus alpharubi: 14
+          Vitivirus gammactinidiae: 0
 - id: publication_modal
+  assertions:
+  - id: subjects
+    type: exact
+    value:
+    - Publications supporting taxonomic association - Vitivirus etavitis
   candidates:
   - name: Vitivirus etavitis
     assertions:
@@ -254,6 +568,249 @@ components:
       type: list
       value:
       - '4'
+    - id: details
+      type: exact
+      value:
+        sources:
+        - - - OR031870
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031870
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031864
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031864
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031875
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031875
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031872
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031872
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031860
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031860
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031865
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031865
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031911
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031911
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031899
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031899
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031914
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031914
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031902
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031902
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031882
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031882
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031913
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031913
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031907
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031907
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031905
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031905
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+          - - OR031862
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D.Z.H. Pietersen,G.
+            - Metaviromic Characterization of Betaflexivirus Populations Associated with a Vitis cultivar Collection in South Africa
+            - Viruses 15 (7), 1474 (2023)
+          - - OR031862
+            - 'False'
+            - Read,D.A. Thompson,G. Swanevelder,D. Pietersen,G.
+            - Direct Submission
+            - Submitted (04-MAY-2023) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute, University of Pretoria, Lunnon Road, Pretoria, Gauteng 0110, South Africa
+        - - - NC_040545
+            - 'False'
+            - Candresse,T. Theil,S. Faure,C. Marais,A.
+            - Determination of the complete genomic sequence of grapevine virus H, a novel vitivirus infecting grapevine
+            - Arch. Virol. (2017) In press
+          - - NC_040545
+            - 'False'
+            - ''
+            - Direct Submission
+            - Submitted (12-FEB-2019) National Center for Biotechnology Information, NIH, Bethesda, MD 20894, USA
+          - - NC_040545
+            - 'False'
+            - Marais,A. Faure,C. Theil,S. Candresse,T.
+            - Direct Submission
+            - Submitted (20-JUL-2017) Virology, INRA, 71 avenue E. Bourlaux CS20032, Villenave d'Ornon Cedex, Villenave d'Ornon 33882, France
+        - - - MW309682
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+            - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South Africa
+            - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+          - - MW309682
+            - 'False'
+            - Read,D.A. Pietersen,G.
+            - Direct Submission
+            - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road, Pretoria, Gauteng 0110, South Africa
+          - - MW309673
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+            - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South Africa
+            - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+          - - MW309673
+            - 'False'
+            - Read,D.A. Pietersen,G.
+            - Direct Submission
+            - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road, Pretoria, Gauteng 0110, South Africa
+          - - MW309692
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+            - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South Africa
+            - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+          - - MW309692
+            - 'False'
+            - Read,D.A. Pietersen,G.
+            - Direct Submission
+            - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road, Pretoria, Gauteng 0110, South Africa
+          - - MW309702
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+            - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South Africa
+            - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+          - - MW309702
+            - 'False'
+            - Read,D.A. Pietersen,G.
+            - Direct Submission
+            - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road, Pretoria, Gauteng 0110, South Africa
+          - - MW309695
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+            - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South Africa
+            - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+          - - MW309695
+            - 'False'
+            - Read,D.A. Pietersen,G.
+            - Direct Submission
+            - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road, Pretoria, Gauteng 0110, South Africa
+          - - MW309697
+            - 'False'
+            - Read,D.A. Thompson,G.D. Swanevelder,D. Pietersen,G.
+            - Detection and diversity of grapevine virus L from a Vitis cultivar collection in Stellenbosch, South Africa
+            - Eur J Plant Pathol 161 (4), 1007-1011 (2021)
+          - - MW309697
+            - 'False'
+            - Read,D.A. Pietersen,G.
+            - Direct Submission
+            - Submitted (30-NOV-2020) Biotechnology Platform, Agricultural Research Council, 100 Old Soutpan Road, Pretoria, Gauteng 0110, South Africa
+        - - - PX501548
+            - 'False'
+            - Karpova,D. Belkina,D. Porotikova,E. Yurchenko,E. Vinogradova,S.
+            - Comprehensive microbiome analysis of the grapevine with decline symptoms revealed Grapevine flavescence doree phytoplasma in Russia
+            - Unpublished
+          - - PX501548
+            - 'False'
+            - Karpova,D. Belkina,D. Porotikova,E. Yurchenko,E. Vinogradova,S.
+            - Direct Submission
+            - Submitted (08-OCT-2025) Group of Molecular Plant Pathology, Institute of Bioengineering, Research Center of Biotechnology of the Russian Academy of Sciences, Leninsky Prospect 33-2, Moscow 119071, Russia
+        flag4:
+        - Flag 4B
+        explanations:
+        - 'Outcome: Reference sequence sources lack diversity and may therefore be unreliable. Reasoning: Matching sequence records for this species have only 1-5 independent sources.'
 - id: blast_modal
   assertions:
   - id: title
@@ -313,6 +870,1299 @@ components:
   - id: species
     type: contains
     value: Vitivirus etavitis
+  - id: accessions
+    type: exact
+    value:
+    - OR031870
+    - OR031864
+    - OR031875
+    - OR031872
+    - NC_040545
+    - OR031860
+    - OR031865
+    - OR031911
+    - OR031899
+    - OR031914
+    - MW309682
+    - OR031902
+    - OR031882
+    - OR031913
+    - MW309673
+    - OR031907
+    - MW309692
+    - MW309702
+    - MW309695
+    - OR031905
+    - PX501548
+    - OR031862
+    - MW309697
+    - OR031863
+    - OR031881
+    - OR031871
+    - OR031897
+    - OR031874
+    - MW309701
+    - MW309674
+    - OR031891
+    - OR031906
+    - OR031909
+    - OR031866
+    - OR031904
+    - OR031901
+    - MW309687
+    - MW309688
+    - OR031898
+    - MW309708
+    - OR031855
+    - OR031896
+    - MW309699
+    - OR031861
+    - MW309678
+    - OR031878
+    - MW309672
+    - OR031910
+    - OR031885
+    - MN716768
+    - OR031877
+    - MW309689
+    - OR031900
+    - MW309677
+    - MW309700
+    - OR031859
+    - OR031858
+    - MW309679
+    - MW309696
+    - OR031903
+    - OR031873
+    - MW309676
+    - OR031883
+    - MW309704
+    - OR031868
+    - OR031867
+    - OR031917
+    - OR031856
+    - OR031908
+    - MW309694
+    - MW309680
+    - OR031857
+    - OQ079124
+    - MW309709
+    - OR031894
+    - MW309707
+    - OQ079123
+    - MW309690
+    - MW309693
+    - MW309705
+    - MW309691
+    - MW309681
+    - OR031888
+    - OR031912
+    - OR031879
+    - OR031890
+    - OR031895
+    - OR031915
+    - MW309703
+    - OR031889
+    - OR031869
+    - OR031892
+    - OR031887
+    - OR031886
+    - MW309706
+    - OR031884
+    - OR031893
+    - OR031916
+    - OR031880
+    - OR031876
+    - MW309683
+  - id: later_rows
+    type: exact
+    value:
+    - - '2'
+      - OR031864
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '3'
+      - OR031875
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '4'
+      - OR031872
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '5'
+      - NC_040545
+      - Grapevine virus H isolate TT2016-3, complete genome
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '6'
+      - OR031860
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 99.5%
+      - '353.335'
+      - '1.87e-95'
+      - 95.3%
+    - - '7'
+      - OR031865
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '8'
+      - OR031911
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '9'
+      - OR031899
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '10'
+      - OR031914
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '11'
+      - MW309682
+      - Grapevine virus H strain RSA-22-12_Muller_Thurgau_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '12'
+      - OR031902
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '13'
+      - OR031882
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '14'
+      - OR031913
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '15'
+      - MW309673
+      - Grapevine virus H strain RSA-05-08_Baroque_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '16'
+      - OR031907
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '17'
+      - MW309692
+      - Grapevine virus H strain RSA-33-06_Teoulier_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '18'
+      - MW309702
+      - Grapevine virus H strain RSA-38-10_Kuhlmann_188-2_Marechal_Foch_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '19'
+      - MW309695
+      - Grapevine virus H strain RSA-35-08_Vital_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '20'
+      - OR031905
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '21'
+      - PX501548
+      - Grapevine virus H isolate N76, complete genome
+      - '182'
+      - 98.9%
+      - '345.406'
+      - '4.56e-93'
+      - 95.3%
+    - - '22'
+      - OR031862
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '179'
+      - 98.9%
+      - '339.459'
+      - '2.81e-91'
+      - 93.7%
+    - - '23'
+      - MW309697
+      - Grapevine virus H strain RSA-35-15_Weisser_Vernatsch_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '179'
+      - 98.9%
+      - '339.459'
+      - '2.81e-91'
+      - 93.7%
+    - - '24'
+      - OR031863
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '25'
+      - OR031881
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '26'
+      - OR031871
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '27'
+      - OR031897
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '28'
+      - OR031874
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '29'
+      - MW309701
+      - Grapevine virus H strain RSA-36-13_Welschriesling_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '30'
+      - MW309674
+      - Grapevine virus H strain RSA-05-09_Barrocal_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '31'
+      - OR031891
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '32'
+      - OR031906
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '33'
+      - OR031909
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '34'
+      - OR031866
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '35'
+      - OR031904
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '36'
+      - OR031901
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '37'
+      - MW309687
+      - Grapevine virus H strain RSA-29-01_Savagnin_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '38'
+      - MW309688
+      - Grapevine virus H strain RSA-29-02_Sauvignon_Blanc_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '39'
+      - OR031898
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '40'
+      - MW309708
+      - Grapevine virus H strain RSA-54-13_Merzling_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '41'
+      - OR031855
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '42'
+      - OR031896
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '43'
+      - MW309699
+      - Grapevine virus H strain RSA-36-06_Zinfandel_2_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '44'
+      - OR031861
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '45'
+      - MW309678
+      - Grapevine virus H strain RSA-14-14_Gamay_Hatif_des_Vosges_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '46'
+      - OR031878
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '47'
+      - MW309672
+      - Grapevine virus H strain RSA-04-15_Aligote_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '48'
+      - OR031910
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '49'
+      - OR031885
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '50'
+      - MN716768
+      - Grapevine virus H strain Cultivated-TN1 putative replicase (ORF1), hypothetical protein (ORF2), putative movement protein (ORF3), putative coat protein (ORF4), and putative nucleic acid binding protein (ORF5) genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '51'
+      - OR031877
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '52'
+      - MW309689
+      - Grapevine virus H strain RSA-29-04_Sangioveto_Chiantigiani_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '53'
+      - OR031900
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '54'
+      - MW309677
+      - Grapevine virus H strain RSA-14-07_Gobernador_Benegas_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '55'
+      - MW309700
+      - Grapevine virus H strain RSA-36-12_Witberger_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '56'
+      - OR031859
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '57'
+      - OR031858
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '58'
+      - MW309679
+      - Grapevine virus H strain RSA-15-01_Graciano_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '59'
+      - MW309696
+      - Grapevine virus H strain RSA-35-14_Riesling_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '60'
+      - OR031903
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '61'
+      - OR031873
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '62'
+      - MW309676
+      - Grapevine virus H strain RSA-07-15_Cataratto_2_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '63'
+      - OR031883
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '64'
+      - MW309704
+      - Grapevine virus H strain RSA-44-05_White_Sultana_Sugraone_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '65'
+      - OR031868
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '66'
+      - OR031867
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 98.4%
+      - '337.477'
+      - '1.11e-90'
+      - 95.3%
+    - - '67'
+      - OR031917
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '68'
+      - OR031856
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '69'
+      - OR031908
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '70'
+      - MW309694
+      - Grapevine virus H strain RSA-35-02_Valse_Inzolia_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '71'
+      - MW309680
+      - Grapevine virus H strain RSA-18-02_Limberger_GVH replicase, hypothetical protein, movement protein, and coat protein genes, complete cds; and RNA-binding protein gene, partial cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '72'
+      - OR031857
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '73'
+      - OQ079124
+      - Grapevine virus H isolate AN, complete genome
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '74'
+      - MW309709
+      - Grapevine virus H strain RSA-55-01_Staufer_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '75'
+      - OR031894
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '76'
+      - MW309707
+      - Grapevine virus H strain RSA-48-03_Auxerrois_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '77'
+      - OQ079123
+      - Grapevine virus H isolate SS, complete genome
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '78'
+      - MW309690
+      - Grapevine virus H strain RSA-30-05_Schonberger_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '79'
+      - MW309693
+      - Grapevine virus H strain RSA-34-10_Tinta_Roriz_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '80'
+      - MW309705
+      - Grapevine virus H strain RSA-45-01_Touriga_Nacional_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '81'
+      - MW309691
+      - Grapevine virus H strain RSA-30-07_Emperor_Seedless_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '82'
+      - MW309681
+      - Grapevine virus H strain RSA-21-05_Merlot_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '83'
+      - OR031888
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '84'
+      - OR031912
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '85'
+      - OR031879
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '86'
+      - OR031890
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '87'
+      - OR031895
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '88'
+      - OR031915
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '89'
+      - MW309703
+      - Grapevine virus H strain RSA-44-02_Katta_Khurgan_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '90'
+      - OR031889
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '91'
+      - OR031869
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '92'
+      - OR031892
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '93'
+      - OR031887
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '94'
+      - OR031886
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '95'
+      - MW309706
+      - Grapevine virus H strain RSA-47-01_Deckrot_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '96'
+      - OR031884
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.8%
+      - '329.548'
+      - '2.71e-88'
+      - 95.3%
+    - - '97'
+      - OR031893
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.3%
+      - '321.619'
+      - '6.60e-86'
+      - 95.3%
+    - - '98'
+      - OR031916
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.3%
+      - '321.619'
+      - '6.60e-86'
+      - 95.3%
+    - - '99'
+      - OR031880
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 97.3%
+      - '321.619'
+      - '6.60e-86'
+      - 95.3%
+    - - '100'
+      - OR031876
+      - 'MAG: Grapevine virus H replicase protein, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds'
+      - '182'
+      - 96.7%
+      - '313.69'
+      - '1.61e-83'
+      - 95.3%
+    - - '101'
+      - MW309683
+      - Grapevine virus H strain RSA-23-15_Muscat_St_Laurent_GVH replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '182'
+      - 96.7%
+      - '313.69'
+      - '1.61e-83'
+      - 95.3%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: OR031870
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 99.5% E-value: 1.87186e-95 Bitscore: 353.335 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4883 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4963 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5043 TGTTGCATAT CGTGTTAAAA AA'
+      rank: 1
+    - accession: OR031875
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 99.5% E-value: 1.87186e-95 Bitscore: 353.335 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 3
+    - accession: NC_040545
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 99.5% E-value: 1.87186e-95 Bitscore: 353.335 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 5
+    - accession: OR031860
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 99.5% E-value: 1.87186e-95 Bitscore: 353.335 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 6
+    - accession: OR031882
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 13
+    - accession: MW309673
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4901 GGTTCATTCG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4981 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5061 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 15
+    - accession: OR031905
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| |||||||||| | ||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4872 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTTAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4952 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5032 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 20
+    - accession: PX501548
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.9% E-value: 4.56201e-93 Bitscore: 345.406 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4872 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4952 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||| ||| || Sbjct 5032 TGTTGCATAT CGTGTTGAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 21
+    - accession: OR031862
+      alignment: 'HSP 1/1 Alignment length: 179 Identity: 98.9% E-value: 2.81396e-91 Bitscore: 339.459 Query 10 TCATTTGAGT AGTGCACCTT TGCCTTCAAG GTCAGGCTCT TGATCACCTC ATCATACTCA TGCTTCTGTT TGAGGGTACC ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4891 TCATTCGAGT AGTGCACCTT TGCCTTCAAG GTCAGGCTCT TGATCACCTC ATCATACTCA TGCTTCTGTT TGAGGGTACC Query 90 TGGGCTGTAC ATGTCATCTC CGGCGAAGCA GAGTGGGGTT TCTTTAGTTA CATGATAGCG CATGCATGTG AAAGCCATGT ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4971 TGGACTGTAC ATGTCATCTC CGGCGAAGCA GAGTGGGGTT TCTTTAGTTA CATGATAGCG CATGCATGTG AAAGCCATGT Query 170 TGCATATCGT GTTAAAAAA |||||||||| ||||||||| Sbjct 5051 TGCATATCGT GTTAAAAAA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 22
+    - accession: OR031863
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4872 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4952 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5032 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 24
+    - accession: MW309674
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||| | |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4894 GGTTCATTCG AGTAGTGCAC CTTTGCCTTC AAGGTTAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4974 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5054 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 30
+    - accession: OR031898
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 39
+    - accession: MW309699
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 98.4% E-value: 1.11183e-90 Bitscore: 337.477 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4892 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTCAGGC TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4972 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5052 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 43
+    - accession: MW309694
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| |||||||||| | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 70
+    - accession: MW309680
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | || ||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4894 GGTTCATTTG AATAATGCAC CTTTGCCTTC AGGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4974 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA | |||||||| |||||||||| || Sbjct 5054 TATTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 71
+    - accession: OQ079124
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4915 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA ||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 4995 GCCTGGGCTG TACATGTCAT CTCCGGCAAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAATGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5075 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 73
+    - accession: OQ079123
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4895 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA ||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 4975 GCCTGGGCTG TACATGTCGT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAATGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5055 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 77
+    - accession: OR031915
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.8% E-value: 2.7097e-88 Bitscore: 329.548 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| | |||||||| |||||||||| | ||| |||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 4893 GGTTCATTTG AATAGTGCAC CTTTGCCTTC AGGGTTAGGC TCTTGATCAC TTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4973 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5053 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 88
+    - accession: OR031916
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 97.3% E-value: 6.60395e-86 Bitscore: 321.619 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| |||||||||| | ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4887 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGAGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA |||||| ||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 4967 ACCTGGACTG TACATGTCAT CTCCGGCGAA GCAGAGTGGA GTTTCTTTAG TTACATGATA ACGCATGCAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5047 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 98
+    - accession: MW309683
+      alignment: 'HSP 1/1 Alignment length: 182 Identity: 96.7% E-value: 1.60948e-83 Bitscore: 313.69 Query 7 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AAGGTCAGGC TCTTGATCAC CTCATCATAC TCATGCTTCT GTTTGAGGGT |||||||||| |||||||||| |||||||||| | ||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 4894 GGTTCATTTG AGTAGTGCAC CTTTGCCTTC AGAGTCAGGC TCTTGATCAC CTCATCGTAC TCATGCTTCT GTTTGAGGGT Query 87 ACCTGGGCTG TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA GCGCATGCAT GTGAAAGCCA ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| ||| |||||||||| Sbjct 4974 ACCTGGGCTA TACATGTCAT CTCCGGCGAA GCAGAGTGGG GTTTCTTTAG TTACATGATA ACGCATACAT GTGAAAGCCA Query 167 TGTTGCATAT CGTGTTAAAA AA |||||||||| |||||||||| || Sbjct 5054 TGTTGCATAT CGTGTTAAAA AA'
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus etavitis
+      rank: 101
 - id: tree_modal
   assertions:
   - id: title
@@ -321,6 +2171,23 @@ components:
   - id: min_node
     type: min
     value: '5'
+  - id: tree
+    type: exact
+    value:
+      present: true
+      leaves:
+      - - MW309683
+        - Vitivirus etavitis MW309683
+      - - MW309707
+        - Vitivirus etavitis MW309707
+      - - OR031870
+        - Vitivirus etavitis OR031870
+      - - OR031871
+        - Vitivirus etavitis OR031871
+      - - OR031877
+        - Vitivirus etavitis OR031877
+      query: true
+      canvas: true
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -359,3 +2226,7 @@ components:
   - id: match_identity
     type: list
     value: []
+  - id: row_order
+    type: exact
+    value:
+    - Grapevine vitivirus

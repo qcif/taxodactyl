@@ -98,9 +98,6 @@ GROUPED_COMPONENTS = {
             "flag_text2": "list",
             "species_count": "list",
             "species_total": "list",
-            "min_bar_count": "min",
-            "first_bar_species": "list",
-            "first_bar_count": "list",
             "country_message": "list",
         },
     },
@@ -127,3 +124,28 @@ COMPONENT_ORDER = (
     "toi_tab",
     "toi_table",
 )
+
+
+REQUIRED_FIELDS = {
+    "input_sequence_modal": ("metadata",),
+    "overview_tab": ("summary_rows", "target_rows", "explanations"),
+    "candidate_tab": ("analysis_settings", "explanations", "plot"),
+    "candidate_tab_table": ("row_order",),
+    "blast_modal": ("accessions", "later_rows", "selected_details"),
+    "tree_modal": ("tree",),
+    "toi_table": ("row_order",),
+    "database_coverage": ("targets",),
+    "publication_modal": ("subjects",),
+}
+
+for component, fields in REQUIRED_FIELDS.items():
+    SIMPLE_COMPONENTS.setdefault(component, {}).update({field: "exact" for field in fields})
+GROUPED_COMPONENTS["database_coverage"]["fields"]["details"] = "exact"
+GROUPED_COMPONENTS["publication_modal"]["fields"]["details"] = "exact"
+
+GROUPED_COMPONENTS["database_coverage"]["fields"].update({
+    "chart_species": "species_membership",
+    "chart_counts": "species_counts",
+})
+
+SIMPLE_COMPONENTS["overview_tab"]["target_rows"] = "target_rows"

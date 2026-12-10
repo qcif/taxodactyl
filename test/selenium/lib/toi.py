@@ -28,6 +28,10 @@ class ToiTabCollector(TabCollector):
         pane = self._open(driver)
         report.set_observed(self.component_id, self._collect_dict(pane))
         ToiTableCollector().collect_from(pane, report)
+        from lib.complete import pane_values
+        from lib.additions import membership
+        value = pane_values(driver, self.tab_id, self.pane_id)
+        report.set_observed('toi_table', {'row_order': membership(value['tables'][0]) if value['tables'] else []})
 
     def _extract_toi_flag_text(self, pane):
         return extract_flag_badge(pane)

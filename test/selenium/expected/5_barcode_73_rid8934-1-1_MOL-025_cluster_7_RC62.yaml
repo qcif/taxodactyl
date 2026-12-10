@@ -1,5 +1,114 @@
 sample_id: barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62
-date: '2026-11-17T01:27:54'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - accessions
+    - later_rows
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_selection:
+    - role: pmi
+      taxon: Xanthomonas gyrase B
+      charts: []
+    - role: toi
+      taxon: Xanthomonas gyrase B
+      charts: []
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62_2026-11-23_04_32_25.html
+    sha256: 369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -9,6 +118,25 @@ components:
   - id: dna_sequence
     type: contains
     value: GTCGGCTGCCACCGCGTCCT
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - NA
+    - - Preliminary ID
+      - Xanthomonas gyrase B
+    - - Taxa of interest
+      - Xanthomonas gyrase B
+    - - Country
+      - ''
+    - - Host
+      - ''
+    - - Classification
+      - bacteria
+    - - Sequencing platform
+      - ''
+    - - Sequencing read coverage
+      - ''
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -43,6 +171,32 @@ components:
   - id: matching_species_weak
     type: int
     value: '41'
+  - id: summary_rows
+    type: exact
+    value:
+    - - No candidates identified
+  - id: target_rows
+    type: target_rows
+    value:
+    - - taxon: Xanthomonas gyrase B
+        cells:
+        - '-'
+        - '-'
+        - ''
+        - NA
+        match: NA
+    - - taxon: Xanthomonas gyrase B
+        cells:
+        - '-'
+        - '-'
+        - ''
+        - NA
+  - id: explanations
+    type: exact
+    value:
+    - 'Outcome: Identification not possible (potential unknown species). Reasoning: No candidate species matched.'
+    - 'Outcome: Cannot confirm or reject the preliminary ID. Reasoning: Insufficient evidence due to inconclusive taxonomy of the sample.'
+    - 'Outcome: None of the taxa of interest matched the candidates species. Reasoning: Taxon of interest NOT detected in candidate species.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -72,6 +226,20 @@ components:
   - id: lowest_hit
     type: float
     value: '84.3'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - 'Outcome: Identification not possible (potential unknown species). Reasoning: No candidate species matched.'
+  - id: plot
+    type: exact
+    value: []
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -95,7 +263,21 @@ components:
   - id: publication
     type: list
     value: []
+  - id: row_order
+    type: exact
+    value:
+    - No candidate species identified
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Xanthomonas gyrase B
+      state: ''
+    - role: toi
+      taxon: Xanthomonas gyrase B
+      state: ''
   pmi:
   - assertions:
     - id: title
@@ -125,22 +307,32 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps: []
+        messages:
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Classification provided for this sample: "bacteria". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        - 'Issues encountered: ''Xanthomonas gyrase B'' is not in the Catalogue of Life (COL) taxonomy used by GBIF. This is common for unclassified viruses and virus common names. No NCBI taxid was found for it either, so its database coverage could not be evaluated. Taxonkit failed to produce a taxid for this taxon. If this seems unlikely, perhaps check that the taxon name and the classification provided in the sample metadata are correct for this sample?'
+        - No database coverage information is available for this taxon. This is likely because the data are insufficient or inappropriate for this analysis, or because an error was encountered during the analysis.
+        target:
+          present: false
+        related:
+          present: false
+        country:
+          present: false
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   toi:
   - assertions:
     - id: title
@@ -170,24 +362,38 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps: []
+        messages:
+        - 'Warning: no locus provided Database coverage results are compromised, because a locus was not provided for this sample in metadata.csv. The coverage shown corresponds to the entire genome of the target taxon, and therefore provides weak evidence for database coverage at the locus of the sample sequence. Therefore, it is possible that the database has no representation of this taxon, which means that it cannot be confidently excluded as an identity for the sample based on sequence alignment alone.'
+        - 'Classification provided for this sample: "bacteria". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        - 'Issues encountered: ''Xanthomonas gyrase B'' is not in the Catalogue of Life (COL) taxonomy used by GBIF. This is common for unclassified viruses and virus common names. No NCBI taxid was found for it either, so its database coverage could not be evaluated. Taxonkit failed to produce a taxid for this taxon. If this seems unlikely, perhaps check that the taxon name and the classification provided in the sample metadata are correct for this sample?'
+        - No database coverage information is available for this taxon. This is likely because the data are insufficient or inappropriate for this analysis, or because an error was encountered during the analysis.
+        target:
+          present: false
+        related:
+          present: false
+        country:
+          present: false
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   candidate: []
 - id: publication_modal
+  assertions:
+  - id: subjects
+    type: exact
+    value: []
   candidates: []
 - id: blast_modal
   assertions:
@@ -248,6 +454,4913 @@ components:
   - id: species
     type: contains
     value: Lysobacter sp. 5GHs7-4
+  - id: accessions
+    type: exact
+    value:
+    - CP089924
+    - CP072597
+    - CP118161
+    - CP076253
+    - CP076252
+    - CP076254
+    - CP076257
+    - CP042218
+    - CP067395
+    - CP091317
+    - EU499004
+    - CP172310
+    - CP071518
+    - CP183976
+    - CP046603
+    - CP117873
+    - CP064002
+    - CP064000
+    - CP043500
+    - CP159782
+    - CP093447
+    - CP147771
+    - CP072990
+    - CP093449
+    - CP134704
+    - CP089584
+    - CP162523
+    - CP074361
+    - CP072988
+    - CP064003
+    - CP008714
+    - CP086333
+    - CP063997
+    - CP064001
+    - CP089999
+    - LT604072
+    - CP090000
+    - CP159781
+    - CP134702
+    - CP063996
+    - CP076248
+    - CP156747
+    - CP074363
+    - CP093446
+    - CP076249
+    - CP043540
+    - CP096570
+    - CP064004
+    - CP093450
+    - CP009750
+    - CP063993
+    - CP086332
+    - CP093448
+    - EU499065
+    - EU499064
+    - CP076255
+    - CP061714
+    - CP132343
+    - EU499063
+    - CP076250
+    - CP170548
+    - EU499008
+    - EU499010
+    - CP076251
+    - EU499009
+    - CP170559
+    - LC919038
+    - CP051189
+    - CP151802
+    - CP141262
+    - MG986059
+    - CP159925
+    - AP044739
+    - CP060820
+    - CP060711
+    - AE008923
+    - CP021012
+    - CP160242
+    - CP186917
+    - CP072205
+    - CP186146
+    - CP186182
+    - CP062255
+    - CP186127
+    - CP106941
+    - CP186099
+    - CP006857
+    - CP160276
+    - CP186108
+    - CP009010
+    - CP160299
+    - CP009034
+    - CP106935
+    - CP156909
+    - CP106931
+    - CP168208
+    - CP186091
+    - CP136133
+    - CP106938
+    - CP160252
+    - CP084548
+    - CP009019
+    - CP160265
+    - CP174366
+    - EU498949
+    - CP186138
+    - CP009016
+    - CP008989
+    - CP106940
+    - CP060470
+    - CP160278
+    - CP160260
+    - CP009001
+    - CP023285
+    - CP009040
+    - CP160282
+    - CP059992
+    - CP186176
+    - CP084891
+    - EU499027
+    - CP023294
+    - CP186155
+    - CP018847
+    - CP008992
+    - CP106933
+    - CP029270
+    - CP186143
+    - CP186120
+    - CP186118
+    - CP168199
+    - CP156913
+    - CP160249
+    - CP186103
+    - CP008998
+    - CP075325
+    - CP060446
+    - CP167815
+    - CP018858
+    - CP009025
+    - LC919036
+    - LC919037
+    - CP018850
+    - CP009013
+    - CP106942
+    - CP021006
+    - CP004399
+    - CP096227
+    - CP186141
+    - CP023661
+    - CP012055
+    - CP060002
+    - CP009007
+    - CP160243
+    - CP167834
+    - CP011160
+    - CP048044
+    - CP021018
+    - LC919027
+    - FO681494
+    - CP073209
+    - CP135995
+    - CP160288
+    - CP003778
+    - CP106936
+    - CP020882
+    - CP186101
+    - CP011163
+    - CP160295
+    - CP186154
+    - CP029267
+    - CP106934
+    - CP160267
+    - CP156905
+    - CP009031
+    - EU498950
+    - CP160271
+    - CP023662
+    - CP009028
+    - CP060460
+    - CP186131
+    - CP160274
+    - CP186109
+    - CP009022
+    - CP020998
+    - CP018854
+    - CP048712
+    - CP160257
+    - CP186095
+    - EU499013
+    - CP021001
+    - CP186150
+    - CP160290
+    - CP186164
+    - CP059999
+    - CP020885
+    - CP024057
+    - CP106932
+    - CP186117
+    - CP186115
+    - MT422811
+    - CP009004
+    - CP009037
+    - CP186100
+    - CP197477
+    - CP020992
+    - CP008995
+    - PP133904
+    - CP012051
+    - CP186130
+    - CP160293
+    - CP060453
+    - CP011827
+    - CP060465
+    - CP072396
+    - CP160244
+    - CP012053
+    - CP106937
+    - CP106939
+    - CP160255
+    - CP020889
+    - CP066343
+    - CP029264
+    - CP156748
+    - EU498967
+    - CP060476
+    - CP098032
+    - PX711346
+    - PX711344
+    - PX711345
+    - KY287889
+    - KY849802
+    - CP095475
+    - EU499024
+    - CP022263
+    - EU498973
+    - MZ275573
+    - MZ275571
+    - CP049205
+    - AY055110
+    - CP050113
+    - CP118871
+    - PX711347
+    - PX711348
+    - KY984203
+    - CP083376
+    - CP036253
+    - CP092971
+    - CP036252
+    - CP036256
+    - CP127225
+    - CP036254
+    - CP191181
+    - KT074913
+    - PQ539453
+    - CP182560
+    - EU498952
+    - MZ574079
+    - PQ539454
+    - EU498981
+    - PP133916
+    - EU498971
+    - MZ574085
+    - PP681458
+    - CP041382
+    - GU144270
+    - CP137539
+    - KU314997
+    - CP156693
+    - PQ539460
+    - CP092898
+    - CP029273
+    - GU144267
+    - MZ569011
+    - CP167226
+    - CP020985
+    - EU498997
+    - CP167849
+    - CP020987
+    - CP137532
+    - CP092896
+    - EU499051
+    - CP002914
+    - CP155049
+    - MZ574083
+    - CP170252
+    - GU144268
+    - GQ368187
+    - EU499047
+    - CP167224
+    - CP026331
+    - PV177161
+    - GQ461738
+    - EU499048
+    - MZ574082
+    - PQ539452
+    - CP167868
+    - MN165763
+    - CP167827
+    - AM039952
+    - GU144264
+    - CP011250
+    - CP019725
+    - CP167216
+    - PQ539457
+    - CP186166
+    - CP020979
+    - CP167847
+    - CP041380
+    - PQ539458
+    - CP116309
+    - CP167232
+    - CP116305
+    - CP167822
+    - MZ574080
+    - PQ539455
+    - CP018475
+    - HQ215596
+    - CP072268
+    - CP186168
+    - CP020981
+    - CP020989
+    - EU498962
+    - CP173422
+    - CP012002
+    - CP180391
+    - CP166448
+    - CP162103
+    - PP507120
+    - CP167222
+    - CP018467
+    - MZ574081
+    - PQ539461
+    - CP167219
+    - EU498955
+    - PQ539456
+    - PQ539459
+    - CP017190
+    - CP167866
+    - CP186170
+    - CP167228
+    - CP186178
+    - CP014347
+    - CP191183
+    - CP191180
+    - CP046148
+    - CP036255
+    - CP020975
+    - CP012057
+    - CP022270
+    - CP020983
+    - CP012060
+    - CP020971
+    - CP094243
+    - EU499006
+    - CP110315
+    - CP110309
+    - CP110306
+    - CP012048
+    - EU499046
+    - CP110303
+    - CP029280
+    - CP021015
+    - CP029277
+    - CP012063
+    - CP020964
+    - CP110296
+    - CP020967
+    - EU499015
+    - OR288204
+    - CP022267
+    - CP029275
+    - EU498970
+    - CP167230
+    - CP167818
+    - CP166098
+    - CP110313
+    - CP110298
+    - CP083575
+    - CP029284
+    - CP110301
+    - KP265384
+    - CP167841
+    - CP169746
+    - CP072393
+    - MZ275601
+    - CP033177
+    - CP047494
+    - CP025610
+    - CP033179
+    - CP036378
+    - CP000967
+    - CP101702
+    - CP033196
+    - CP033183
+    - CP033173
+    - CP019092
+    - CP064780
+    - CP033176
+    - CP101719
+    - CP031462
+    - CP033193
+    - CP019091
+    - CP033175
+    - CP166917
+    - CP025609
+    - CP019085
+    - CP033184
+    - CP073820
+    - CP019090
+    - CP019087
+    - CP033174
+    - CP059579
+    - CP059580
+    - CP033181
+    - CP033172
+    - CP033185
+    - CP019086
+    - CP033197
+    - CP033182
+    - CP047492
+    - CP101703
+    - CP033186
+    - CP101704
+    - CP033170
+    - CP019088
+    - CP101847
+    - CP033171
+    - CP040687
+    - CP013666
+    - CP059587
+    - CP019089
+    - CP036377
+    - CP033178
+    - CP033180
+    - EU498972
+    - AE013598
+    - KY432568
+    - CP100647
+    - EU499032
+    - CP156689
+    - CP036251
+    - EU499033
+    - CP150835
+    - EU498992
+    - CP186158
+    - EU498969
+    - CP034649
+    - CP053649
+    - CP071517
+    - CP134270
+    - CP023465
+    - CP134269
+    - CP059710
+    - CP191178
+    - CP150120
+    - CP135059
+    - CP011960
+    - CP050849
+    - CP011961
+    - CP150117
+    - CP126568
+    - CP161825
+    - CP011955
+    - CP150119
+    - CP191173
+    - CP191174
+    - CP064794
+    - CP045912
+    - CP191177
+    - CP064871
+    - CP003057
+    - HQ112342
+    - CP150121
+    - CP151422
+    - MF284713
+    - CP011957
+    - CP007221
+    - CP011958
+    - CP143562
+    - CP080589
+    - CP011962
+    - EU499050
+    - CP043403
+    - CP011956
+    - CP167813
+    - MF284714
+    - CP191182
+    - CP034653
+    - CP025272
+    - CP028127
+    - CP034655
+    - EU498974
+    - CP034657
+    - CP011130
+    - CP094357
+    - CP139470
+    - CP019797
+    - CP176501
+    - CP003093
+    - CP002446
+  - id: later_rows
+    type: exact
+    value:
+    - - '2'
+      - CP072597
+      - Lysobacter sp. K5869 chromosome, complete genome
+      - '322'
+      - 90.7%
+      - '400.909'
+      - '3.54e-109'
+      - 46.1%
+    - - '3'
+      - CP118161
+      - Xanthomonas graminis pv. graminis strain NCPPB 3709 chromosome, complete genome
+      - '327'
+      - 90.2%
+      - '435.09950000000003'
+      - '1.81e-119'
+      - 46.8%
+    - - '4'
+      - CP076253
+      - Xanthomonas graminis pv. graminis strain ART-Xtg2 chromosome, complete genome
+      - '327'
+      - 90.2%
+      - '435.09950000000003'
+      - '1.81e-119'
+      - 46.8%
+    - - '5'
+      - CP076252
+      - Xanthomonas graminis pv. graminis strain ART-Xtg9 chromosome, complete genome
+      - '327'
+      - 90.2%
+      - '435.09950000000003'
+      - '1.81e-119'
+      - 46.8%
+    - - '6'
+      - CP076254
+      - Xanthomonas graminis pv. graminis strain LMG 726 chromosome, complete genome
+      - '327'
+      - 90.2%
+      - '435.09950000000003'
+      - '1.81e-119'
+      - 46.8%
+    - - '7'
+      - CP076257
+      - Xanthomonas graminis pv. graminis strain ART-Xtg29 chromosome, complete genome
+      - '327'
+      - 90.2%
+      - '435.09950000000003'
+      - '1.81e-119'
+      - 46.8%
+    - - '8'
+      - CP042218
+      - Luteimonas granuli strain Gr-4 chromosome, complete genome
+      - '290'
+      - 89.7%
+      - '337.477'
+      - '4.41e-90'
+      - 41.5%
+    - - '9'
+      - CP067395
+      - Lysobacter enzymogenes strain CX03 chromosome, complete genome
+      - '322'
+      - 89.5%
+      - '369.193'
+      - '1.25e-99'
+      - 46.1%
+    - - '10'
+      - CP091317
+      - Lysobacter soli strain RCu6 chromosome, complete genome
+      - '321'
+      - 89.5%
+      - '367.211'
+      - '4.94e-99'
+      - 45.9%
+    - - '11'
+      - EU499004
+      - Xanthomonas translucens pv. graminis strain ICMP 5733 gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 89.4%
+      - '371.175'
+      - '3.16e-100'
+      - 46.8%
+    - - '12'
+      - CP172310
+      - Lysobacter soli strain P18 chromosome, complete genome
+      - '321'
+      - 89.2%
+      - '359.282'
+      - '1.20e-96'
+      - 45.9%
+    - - '13'
+      - CP071518
+      - Agrilutibacter solisilvae strain R19 chromosome, complete genome
+      - '327'
+      - 89.0%
+      - '363.246'
+      - '7.71e-98'
+      - 46.8%
+    - - '14'
+      - CP183976
+      - Lysobacter soli strain E-23 chromosome, complete genome
+      - '321'
+      - 88.9%
+      - '351.353'
+      - '2.93e-94'
+      - 45.9%
+    - - '15'
+      - CP046603
+      - Lysobacter soli strain XL170 chromosome, complete genome
+      - '321'
+      - 88.9%
+      - '351.353'
+      - '2.93e-94'
+      - 45.9%
+    - - '16'
+      - CP117873
+      - Lysobacter enzymogenes strain Lj46 chromosome, complete genome
+      - '322'
+      - 88.8%
+      - '353.335'
+      - '7.42e-95'
+      - 46.1%
+    - - '17'
+      - CP064002
+      - Xanthomonas translucens pv. translucens strain XtKm33 chromosome, complete genome
+      - '327'
+      - 88.6%
+      - '393.4723'
+      - '6.14e-107'
+      - 46.8%
+    - - '18'
+      - CP064000
+      - Xanthomonas translucens pv. undulosa strain XtKm12 chromosome, complete genome
+      - '327'
+      - 88.6%
+      - '393.4723'
+      - '6.14e-107'
+      - 46.8%
+    - - '19'
+      - CP043500
+      - Xanthomonas translucens pv. undulosa strain P3 chromosome, complete genome
+      - '327'
+      - 88.6%
+      - '393.4723'
+      - '6.14e-107'
+      - 46.8%
+    - - '20'
+      - CP159782
+      - Xanthomonas translucens pv. translucens strain CIX84 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '21'
+      - CP093447
+      - Xanthomonas translucens strain CIX282 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '22'
+      - CP147771
+      - Xanthomonas translucens pv. undulosa strain ARGTr 7-1 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '23'
+      - CP072990
+      - Xanthomonas translucens pv. translucens strain CIX95 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '24'
+      - CP093449
+      - Xanthomonas translucens strain CIX162 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '25'
+      - CP134704
+      - Xanthomonas translucens pv. translucens strain CO236 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '26'
+      - CP089584
+      - Xanthomonas translucens pv. undulosa strain MAI5034 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '27'
+      - CP162523
+      - Xanthomonas translucens pv. undulosa strain UPB 513 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '28'
+      - CP074361
+      - Xanthomonas translucens pv. undulosa strain CFBP 2055 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '29'
+      - CP072988
+      - Xanthomonas translucens pv. translucens strain CIX43 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '30'
+      - CP064003
+      - Xanthomonas translucens pv. translucens strain Km9 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '31'
+      - CP008714
+      - Xanthomonas translucens pv. undulosa strain Xtu 4699, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '32'
+      - CP086333
+      - Xanthomonas graminis pv. arrhenatheri strain LMG 727 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '33'
+      - CP063997
+      - Xanthomonas translucens pv. undulosa strain XtKm15 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '34'
+      - CP064001
+      - Xanthomonas translucens pv. translucens strain XtKm34 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '35'
+      - CP089999
+      - Xanthomonas translucens strain B8GF chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '36'
+      - LT604072
+      - 'Xanthomonas translucens pv. translucens DSM 18974 isolate peng1 genome assembly, chromosome: I'
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '37'
+      - CP090000
+      - Xanthomonas translucens strain B1FA chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '38'
+      - CP159781
+      - Xanthomonas translucens pv. translucens strain UPB545 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '39'
+      - CP134702
+      - Xanthomonas translucens pv. undulosa strain CO237 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '40'
+      - CP063996
+      - Xanthomonas translucens pv. undulosa strain XtFa1 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '41'
+      - CP076248
+      - Xanthomonas translucens pv. hordei strain UPB947 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '42'
+      - CP156747
+      - Xanthomonas translucens pv. undulosa strain XtXJ-1 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '43'
+      - CP074363
+      - Xanthomonas translucens pv. secalis strain CFBP 2539 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '44'
+      - CP093446
+      - Xanthomonas translucens strain CIX303 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '45'
+      - CP076249
+      - Xanthomonas translucens pv. hordei strain UPB458 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '46'
+      - CP043540
+      - Xanthomonas translucens pv. undulosa strain LW16 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '47'
+      - CP096570
+      - Xanthomonas translucens pv. undulosa strain Xtu-UPB513 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '48'
+      - CP064004
+      - Xanthomonas translucens pv. translucens strain Km8 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '49'
+      - CP093450
+      - Xanthomonas translucens strain CIX40 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '50'
+      - CP009750
+      - Xanthomonas translucens pv. undulosa strain ICMP11055 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '51'
+      - CP063993
+      - Xanthomonas translucens pv. undulosa strain XtLr8 chromosome, complete genome
+      - '327'
+      - 88.5%
+      - '387.5255'
+      - '3.79e-105'
+      - 46.8%
+    - - '52'
+      - CP086332
+      - Xanthomonas graminis pv. phlei strain LMG 843 chromosome, complete genome
+      - '327'
+      - 88.3%
+      - '385.5432'
+      - '1.50e-104'
+      - 46.8%
+    - - '53'
+      - CP093448
+      - Xanthomonas translucens strain CIX207 chromosome, complete genome
+      - '327'
+      - 88.3%
+      - '379.59650000000005'
+      - '9.23e-103'
+      - 46.8%
+    - - '54'
+      - EU499065
+      - Xanthomonas sacchari strain ICMP 16918 gyrase subunit B (gyrB) gene, partial cds
+      - '314'
+      - 88.0%
+      - '321.619'
+      - '2.62e-85'
+      - 44.9%
+    - - '55'
+      - EU499064
+      - Xanthomonas sacchari strain ICMP 16917 gyrase subunit B (gyrB) gene, partial cds
+      - '314'
+      - 88.0%
+      - '321.619'
+      - '2.62e-85'
+      - 44.9%
+    - - '56'
+      - CP076255
+      - Xanthomonas graminis pv. graminis strain NCPPB 3711 chromosome, complete genome
+      - '327'
+      - 88.0%
+      - '371.6675'
+      - '2.25e-100'
+      - 46.8%
+    - - '57'
+      - CP061714
+      - Luteimonas sp. MC1825 chromosome, complete genome
+      - '396'
+      - 87.9%
+      - '487.1304'
+      - '3.93e-135'
+      - 56.7%
+    - - '58'
+      - CP132343
+      - Xanthomonas sacchari strain CFBP4641 chromosome, complete genome
+      - '324'
+      - 87.7%
+      - '325.583'
+      - '1.68e-86'
+      - 46.4%
+    - - '59'
+      - EU499063
+      - Xanthomonas sacchari strain ICMP 16916 gyrase subunit B (gyrB) gene, partial cds
+      - '324'
+      - 87.7%
+      - '325.583'
+      - '1.68e-86'
+      - 46.4%
+    - - '60'
+      - CP076250
+      - Xanthomonas graminis pv. poae strain LMG 728 chromosome, complete genome
+      - '327'
+      - 87.7%
+      - '363.73850000000004'
+      - '5.48e-98'
+      - 46.8%
+    - - '61'
+      - CP170548
+      - Pseudoxanthomonas sp. UC29_72 chromosome, complete genome
+      - '699'
+      - 87.6%
+      - '692.302'
+      - '0.00e+00'
+      - 100.0%
+    - - '62'
+      - EU499008
+      - Xanthomonas translucens pv. secalis strain ICMP 5749 gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 87.6%
+      - '323.601'
+      - '6.63e-86'
+      - 46.8%
+    - - '63'
+      - EU499010
+      - Xanthomonas translucens pv. undulosa strain ICMP 5755 gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 87.6%
+      - '323.601'
+      - '6.63e-86'
+      - 46.8%
+    - - '64'
+      - CP076251
+      - Xanthomonas graminis pv. phlei strain LMG 730 chromosome, complete genome
+      - '327'
+      - 87.6%
+      - '323.601'
+      - '6.63e-86'
+      - 46.8%
+    - - '65'
+      - EU499009
+      - Xanthomonas translucens strain ICMP 5752 gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 87.6%
+      - '323.601'
+      - '6.63e-86'
+      - 46.8%
+    - - '66'
+      - CP170559
+      - Pseudoxanthomonas sp. UC19_8 chromosome, complete genome
+      - '699'
+      - 87.4%
+      - '684.373'
+      - '0.00e+00'
+      - 100.0%
+    - - '67'
+      - LC919038
+      - Xanthomonas sp. XcM2918 gyrB gene for DNA gyrase subunit B, partial cds
+      - '324'
+      - 87.4%
+      - '317.654'
+      - '4.09e-84'
+      - 46.4%
+    - - '68'
+      - CP051189
+      - Xanthomonas sp. GW chromosome, complete genome
+      - '327'
+      - 87.3%
+      - '315.672'
+      - '1.62e-83'
+      - 46.8%
+    - - '69'
+      - CP151802
+      - Lysobacter sp. FW306-1B-D06B chromosome, complete genome
+      - '305'
+      - 87.3%
+      - '295.849'
+      - '1.50e-77'
+      - 43.6%
+    - - '70'
+      - CP141262
+      - Luteimonas sp. R10 chromosome, complete genome
+      - '327'
+      - 87.2%
+      - '315.672'
+      - '1.62e-83'
+      - 46.8%
+    - - '71'
+      - MG986059
+      - Xanthomonas translucens pv. undulosa strain XVRU3 gyrase B subunit (gyrB) gene, partial cds
+      - '326'
+      - 87.2%
+      - '313.69'
+      - '6.38e-83'
+      - 46.6%
+    - - '72'
+      - CP159925
+      - Lysobacter firmicutimachus strain SR10 chromosome, complete genome
+      - '312'
+      - 87.2%
+      - '301.796'
+      - '2.43e-79'
+      - 44.6%
+    - - '73'
+      - AP044739
+      - Pseudoxanthomonas winnipegensis JUPW001 DNA, complete genome
+      - '699'
+      - 87.1%
+      - '668.515'
+      - '0.00e+00'
+      - 100.0%
+    - - '74'
+      - CP060820
+      - Agrilutibacter terrestris strain II4 chromosome, complete genome
+      - '303'
+      - 87.1%
+      - '291.885'
+      - '2.34e-76'
+      - 43.3%
+    - - '75'
+      - CP060711
+      - Thermomonas brevis strain KACC 16975 chromosome, complete genome
+      - '320'
+      - 87.0%
+      - '301.796'
+      - '2.43e-79'
+      - 45.8%
+    - - '76'
+      - AE008923
+      - Xanthomonas axonopodis pv. citri str. 306, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '77'
+      - CP021012
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP7767, complete sequence
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '78'
+      - CP160242
+      - Xanthomonas citri pv. anacardii strain T52 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '79'
+      - CP186917
+      - Xanthomonas citri pv. mangiferaeindicae strain B3 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '80'
+      - CP072205
+      - 'MAG: Xanthomonas citri pv. citri isolate Herb_1937 chromosome'
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '81'
+      - CP186146
+      - Xanthomonas citri pv. citri strain MN05_4165_4960_1 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '82'
+      - CP186182
+      - Xanthomonas citri pv. fuscans strain DAR65944 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '83'
+      - CP062255
+      - Xanthomonas sp. WG16 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '84'
+      - CP186127
+      - Xanthomonas citri pv. citri strain DAR84824 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '85'
+      - CP106941
+      - Xanthomonas citri pv. citri strain HERB_1963 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '86'
+      - CP186099
+      - Xanthomonas citri pv. citri strain DAR65863 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '87'
+      - CP006857
+      - Xanthomonas citri subsp. citri A306, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '88'
+      - CP160276
+      - Xanthomonas citri pv. mangiferaeindicae strain T23 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '89'
+      - CP186108
+      - Xanthomonas citri pv. citri strain DAR73910 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '90'
+      - CP009010
+      - Xanthomonas citri subsp. citri strain jx5, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '91'
+      - CP160299
+      - Xanthomonas citri pv. mangiferaeindicae strain T3 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '92'
+      - CP009034
+      - Xanthomonas citri subsp. citri strain AW14, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '93'
+      - CP106935
+      - Xanthomonas citri pv. citri strain HERB_1865 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '94'
+      - CP156909
+      - Xanthomonas citri pv. mangiferaeindicae strain CFBP 9184 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '95'
+      - CP106931
+      - Xanthomonas citri pv. citri strain HERB_1845 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '96'
+      - CP168208
+      - Xanthomonas citri pv. citri strain WHRI 10264 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '97'
+      - CP186091
+      - Xanthomonas citri pv. citri strain 389_7A chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '98'
+      - CP136133
+      - Xanthomonas citri pv. citri strain JS584 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '99'
+      - CP106938
+      - Xanthomonas citri pv. citri strain HERB_1915 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '100'
+      - CP160252
+      - Xanthomonas citri pv. mangiferaeindicae strain T43 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '101'
+      - CP084548
+      - Xanthomonas citri pv. viticola strain LMG 965 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '102'
+      - CP009019
+      - Xanthomonas citri subsp. citri strain gd2, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '103'
+      - CP160265
+      - Xanthomonas citri pv. mangiferaeindicae strain T35 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '104'
+      - CP174366
+      - Xanthomonas citri pv. mangiferaeindicae strain GXBS06 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '105'
+      - EU498949
+      - Xanthomonas axonopodis pv. citri strain ICMP 21 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '106'
+      - CP186138
+      - Xanthomonas citri pv. citri strain DAR84831 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '107'
+      - CP009016
+      - Xanthomonas citri subsp. citri strain gd3, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '108'
+      - CP008989
+      - Xanthomonas citri subsp. citri strain UI7, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '109'
+      - CP106940
+      - Xanthomonas citri pv. citri strain HERB_1946 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '110'
+      - CP060470
+      - Xanthomonas citri pv. citri strain DAR73889 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '111'
+      - CP160278
+      - Xanthomonas citri pv. mangiferaeindicae strain T21 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '112'
+      - CP160260
+      - Xanthomonas citri pv. mangiferaeindicae strain T38 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '113'
+      - CP009001
+      - Xanthomonas citri subsp. citri strain MN11, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '114'
+      - CP023285
+      - Xanthomonas citri pv. citri strain 03-1638-1-1 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '115'
+      - CP009040
+      - Xanthomonas citri subsp. citri strain AW16, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '116'
+      - CP160282
+      - Xanthomonas citri pv. mangiferaeindicae strain T12 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '117'
+      - CP059992
+      - Xanthomonas citri strain T4 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '118'
+      - CP186176
+      - Xanthomonas citri pv. fuscans strain BRIP39054 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '119'
+      - CP084891
+      - Xanthomonas citri pv. mangiferaeindicae strain GZ09 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '120'
+      - EU499027
+      - Xanthomonas axonopodis pv. aurantifolii strain ICMP 8432 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '121'
+      - CP023294
+      - Xanthomonas citri pv. fuscans strain Xff49 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '122'
+      - CP186155
+      - Xanthomonas citri pv. citri strain XS97_3_1 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '123'
+      - CP018847
+      - Xanthomonas citri pv. citri strain LL074-4 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '124'
+      - CP008992
+      - Xanthomonas citri subsp. citri UI6, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '125'
+      - CP106933
+      - Xanthomonas citri pv. citri strain HERB_1854 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '126'
+      - CP029270
+      - Xanthomonas citri pv. fuscans strain FH61 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '127'
+      - CP186143
+      - Xanthomonas citri pv. citri strain DAR84952 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '128'
+      - CP186120
+      - Xanthomonas citri pv. citri strain DAR84823 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '129'
+      - CP186118
+      - Xanthomonas citri pv. citri strain DAR76577 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '130'
+      - CP168199
+      - Xanthomonas citri strain WHRI 6104 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '131'
+      - CP156913
+      - Xanthomonas citri pv. mangiferaeindicae strain CFBP 1716 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '132'
+      - CP160249
+      - Xanthomonas citri pv. mangiferaeindicae strain T44 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '133'
+      - CP186103
+      - Xanthomonas citri pv. citri strain DAR73872 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '134'
+      - CP008998
+      - Xanthomonas citri subsp. citri strain MN12, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '135'
+      - CP075325
+      - Xanthomonas citri pv. citri strain GD82 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '136'
+      - CP060446
+      - Xanthomonas citri pv. citri strain DAR72029 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '137'
+      - CP167815
+      - Xanthomonas citri pv. fuscans strain WHRI 10261 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '138'
+      - CP018858
+      - Xanthomonas citri pv. citri strain LH201 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '139'
+      - CP009025
+      - Xanthomonas citri subsp. citri strain BL18, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '140'
+      - LC919036
+      - Xanthomonas sp. XcM2913 gyrB gene for DNA gyrase subunit B, partial cds
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '141'
+      - LC919037
+      - Xanthomonas sp. XcM2924 gyrB gene for DNA gyrase subunit B, partial cds
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '142'
+      - CP018850
+      - Xanthomonas citri pv. citri strain LJ207-7 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '143'
+      - CP009013
+      - Xanthomonas citri subsp. citri strain jx4, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '144'
+      - CP106942
+      - Xanthomonas citri pv. citri strain HERB_1974 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '145'
+      - CP021006
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6975, complete sequence
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '146'
+      - CP004399
+      - Xanthomonas axonopodis Xac29-1, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '147'
+      - CP096227
+      - Xanthomonas citri pv. citri strain CQ13 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '148'
+      - CP186141
+      - Xanthomonas citri pv. citri strain DAR84847 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '149'
+      - CP023661
+      - Xanthomonas citri pv. citri strain Xcc29-1 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '150'
+      - CP012055
+      - Xanthomonas fuscans subsp. fuscans strain ISO12C3, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '151'
+      - CP060002
+      - Xanthomonas citri pv. citri strain SN3-3 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '152'
+      - CP009007
+      - Xanthomonas citri subsp. citri strain mf20, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '153'
+      - CP160243
+      - Xanthomonas citri pv. anacardii strain T51 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '154'
+      - CP167834
+      - Xanthomonas axonopodis pv. cajani strain NCPPB 2063 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '155'
+      - CP011160
+      - Xanthomonas fuscans subsp. aurantifolii strain FDC 1559, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '156'
+      - CP048044
+      - Xanthomonas citri strain UnB-Xtec2D chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '157'
+      - CP021018
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6167, complete sequence
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '158'
+      - LC919027
+      - Xanthomonas citri pv. mangiferaeindicae MAFF 302800 gyrB gene for DNA gyrase subunit B, partial cds
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '159'
+      - FO681494
+      - Xanthomonas fuscans subsp. fuscans str. 4834-R, chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '160'
+      - CP073209
+      - Xanthomonas citri pv. mangiferaeindicae strain GXG07 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '161'
+      - CP135995
+      - Xanthomonas citri pv. citri strain LE20 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '162'
+      - CP160288
+      - Xanthomonas citri pv. mangiferaeindicae strain T11 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '163'
+      - CP003778
+      - Xanthomonas citri subsp. citri Aw12879, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '164'
+      - CP106936
+      - Xanthomonas citri pv. citri strain HERB_1884 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '165'
+      - CP020882
+      - Xanthomonas citri pv. citri strain TX160042 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '166'
+      - CP186101
+      - Xanthomonas citri pv. citri strain DAR73871 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '167'
+      - CP011163
+      - Xanthomonas fuscans subsp. aurantifolii strain FDC 1609, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '168'
+      - CP160295
+      - Xanthomonas citri pv. mangiferaeindicae strain T4 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '169'
+      - CP186154
+      - Xanthomonas citri pv. citri strain x04_1469 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '170'
+      - CP029267
+      - Xanthomonas citri pv. fuscans strain M12 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '171'
+      - CP106934
+      - Xanthomonas citri pv. citri strain HERB_1859 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '172'
+      - CP160267
+      - Xanthomonas citri pv. mangiferaeindicae strain T29 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '173'
+      - CP156905
+      - Xanthomonas citri pv. mangiferaeindicae strain CFBP 9185 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '174'
+      - CP009031
+      - Xanthomonas citri subsp. citri strain AW13, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '175'
+      - EU498950
+      - Xanthomonas axonopodis pv. citri strain ICMP 24 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '176'
+      - CP160271
+      - Xanthomonas citri pv. mangiferaeindicae strain T27 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '177'
+      - CP023662
+      - Xanthomonas citri pv. citri strain Xcc49 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '178'
+      - CP009028
+      - Xanthomonas citri subsp. citri strain 5208, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '179'
+      - CP060460
+      - Xanthomonas citri pv. citri strain DAR84832 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '180'
+      - CP186131
+      - Xanthomonas citri pv. citri strain DAR84830 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '181'
+      - CP160274
+      - Xanthomonas citri pv. mangiferaeindicae strain T24 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '182'
+      - CP186109
+      - Xanthomonas citri pv. citri strain DAR76571 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '183'
+      - CP009022
+      - Xanthomonas citri subsp. citri strain FB19, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '184'
+      - CP020998
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6165, complete sequence
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '185'
+      - CP018854
+      - Xanthomonas citri pv. citri strain LH276 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '186'
+      - CP048712
+      - Xanthomonas citri strain UnB-XtecTG02-2 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '187'
+      - CP160257
+      - Xanthomonas citri pv. mangiferaeindicae strain T39 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '188'
+      - CP186095
+      - Xanthomonas citri pv. citri strain ATCC 49118 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '189'
+      - EU499013
+      - Xanthomonas axonopodis pv. phaseoli strain ICMP 5807 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '190'
+      - CP021001
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6166, complete sequence
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '191'
+      - CP186150
+      - Xanthomonas citri pv. citri strain X02_1035 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '192'
+      - CP160290
+      - Xanthomonas citri pv. mangiferaeindicae strain T9 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '193'
+      - CP186164
+      - Xanthomonas citri pv. fuscans strain BRIP38875 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '194'
+      - CP059999
+      - Xanthomonas citri pv. citri strain B2 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '195'
+      - CP020885
+      - Xanthomonas citri pv. citri strain TX160149 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '196'
+      - CP024057
+      - Xanthomonas citri pv. anacardii CFBP 2913 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '197'
+      - CP106932
+      - Xanthomonas citri pv. citri strain HERB_1852 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '198'
+      - CP186117
+      - Xanthomonas citri pv. citri strain DAR76576 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '199'
+      - CP186115
+      - Xanthomonas citri pv. citri strain DAR76573 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '200'
+      - MT422811
+      - Xanthomonas citri pv. citri strain IR97 gyrase subunit B gene, partial cds
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '201'
+      - CP009004
+      - Xanthomonas citri subsp. citri strain MN10, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '202'
+      - CP009037
+      - Xanthomonas citri subsp. citri strain AW15, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '203'
+      - CP186100
+      - Xanthomonas citri pv. citri strain DAR65869 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '204'
+      - CP197477
+      - Xanthomonas citri pv. citri strain zlm1908 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '205'
+      - CP020992
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP4885, complete sequence
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '206'
+      - CP008995
+      - Xanthomonas citri subsp. citri strain NT17, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '207'
+      - PP133904
+      - Xanthomonas citri pv. mangiferaeindicae culture ICMP:6658 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '208'
+      - CP012051
+      - Xanthomonas citri pv. fuscans strain ISO118C5, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '209'
+      - CP186130
+      - Xanthomonas citri pv. citri strain DAR84826 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '210'
+      - CP160293
+      - Xanthomonas citri pv. mangiferaeindicae strain T6 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '211'
+      - CP060453
+      - Xanthomonas citri pv. citri strain DAR73909 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '212'
+      - CP011827
+      - Xanthomonas citri pv. citri strain jx-6, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '213'
+      - CP060465
+      - Xanthomonas citri pv. citri strain DAR73886 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '214'
+      - CP072396
+      - Xanthomonas citri pv. fuscans strain 6165R(delta)tal22B chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '215'
+      - CP160244
+      - Xanthomonas citri pv. mangiferaeindicae strain T45 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '216'
+      - CP012053
+      - Xanthomonas fuscans subsp. fuscans strain ISO118C1, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '217'
+      - CP106937
+      - Xanthomonas citri pv. citri strain HERB_1911 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '218'
+      - CP106939
+      - Xanthomonas citri pv. citri strain HERB_1922 chromosome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '219'
+      - CP160255
+      - Xanthomonas citri pv. mangiferaeindicae strain T40 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '220'
+      - CP020889
+      - Xanthomonas citri pv. citri strain TX160197 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '221'
+      - CP066343
+      - Xanthomonas citri pv. durantae strain LMG696 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '222'
+      - CP029264
+      - Xanthomonas citri pv. fuscans strain PR8F chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '223'
+      - CP156748
+      - Xanthomonas citri pv. anacardii strain CCRMTAQ13 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '224'
+      - EU498967
+      - Xanthomonas axonopodis pv. phaseoli strain ICMP 239 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.9%
+      - '307.743'
+      - '3.94e-81'
+      - 47.4%
+    - - '225'
+      - CP060476
+      - Xanthomonas citri pv. citri strain DAR73910 chromosome, complete genome
+      - '331'
+      - 86.9%
+      - '305.761'
+      - '1.56e-80'
+      - 47.4%
+    - - '226'
+      - CP098032
+      - Xanthomonas oryzae pv. oryzae strain KK_Xoo chromosome, complete genome
+      - '303'
+      - 86.9%
+      - '283.956'
+      - '5.70e-74'
+      - 43.3%
+    - - '227'
+      - PX711346
+      - Xanthomonas citri pv. viticola strain UFRPE:CCRMXCV03 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '329'
+      - 86.8%
+      - '303.778'
+      - '6.14e-80'
+      - 47.1%
+    - - '228'
+      - PX711344
+      - Xanthomonas citri pv. viticola strain UFRPE:CCRMXCV01 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '329'
+      - 86.8%
+      - '303.778'
+      - '6.14e-80'
+      - 47.1%
+    - - '229'
+      - PX711345
+      - Xanthomonas citri pv. viticola strain UFRPE:CCRMXCV02 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '329'
+      - 86.8%
+      - '303.778'
+      - '6.14e-80'
+      - 47.1%
+    - - '230'
+      - KY287889
+      - Xanthomonas axonopodis strain LPF 564 gyrase subunit B (gyrB) gene, partial cds
+      - '322'
+      - 86.8%
+      - '297.832'
+      - '3.79e-78'
+      - 46.1%
+    - - '231'
+      - KY849802
+      - Xanthomonas citri pv. citri strain G14 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '320'
+      - 86.7%
+      - '293.867'
+      - '5.92e-77'
+      - 45.8%
+    - - '232'
+      - CP095475
+      - Pseudoxanthomonas winnipegensis strain ZSY-33 chromosome, complete genome
+      - '699'
+      - 86.6%
+      - '636.798'
+      - '3.46e-180'
+      - 100.0%
+    - - '233'
+      - EU499024
+      - Xanthomonas axonopodis pv. citri strain ICMP 7493 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.6%
+      - '299.814'
+      - '9.59e-79'
+      - 47.4%
+    - - '234'
+      - CP022263
+      - Xanthomonas citri pv. vignicola strain CFBP7111 chromosome, complete genome
+      - '331'
+      - 86.6%
+      - '299.814'
+      - '9.59e-79'
+      - 47.4%
+    - - '235'
+      - EU498973
+      - Xanthomonas axonopodis pv. cajani strain ICMP 444 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.6%
+      - '299.814'
+      - '9.59e-79'
+      - 47.4%
+    - - '236'
+      - MZ275573
+      - Xanthomonas citri pv. fuscans strain BRM27257 DNA topoisomerase (ATP-hydrolyzing) subunit B (gyrB) gene, partial cds
+      - '318'
+      - 86.6%
+      - '289.902'
+      - '9.24e-76'
+      - 45.5%
+    - - '237'
+      - MZ275571
+      - Xanthomonas citri pv. fuscans strain IBSBF253 DNA topoisomerase (ATP-hydrolyzing) subunit B (gyrB) gene, partial cds
+      - '318'
+      - 86.6%
+      - '289.902'
+      - '9.24e-76'
+      - 45.5%
+    - - '238'
+      - CP049205
+      - Xanthomonas oryzae pv. oryzae strain K1 chromosome, complete genome
+      - '303'
+      - 86.6%
+      - '276.027'
+      - '1.39e-71'
+      - 43.3%
+    - - '239'
+      - AY055110
+      - Xanthomonas oryzae pv. oryzae KACC10331 BAC clone 4K15, complete sequence
+      - '303'
+      - 86.6%
+      - '276.027'
+      - '1.39e-71'
+      - 43.3%
+    - - '240'
+      - CP050113
+      - Xanthomonas oryzae pv. oryzae strain K2 chromosome, complete genome
+      - '303'
+      - 86.6%
+      - '276.027'
+      - '1.39e-71'
+      - 43.3%
+    - - '241'
+      - CP118871
+      - Xanthomonas oryzae pv. oryzae strain CIX4507 chromosome
+      - '303'
+      - 86.6%
+      - '276.027'
+      - '1.39e-71'
+      - 43.3%
+    - - '242'
+      - PX711347
+      - Xanthomonas citri pv. viticola strain UFRPE:CCRMXCV04 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '329'
+      - 86.5%
+      - '295.849'
+      - '1.50e-77'
+      - 47.1%
+    - - '243'
+      - PX711348
+      - Xanthomonas citri pv. viticola strain UFRPE:CCRMXCV05 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '329'
+      - 86.5%
+      - '295.849'
+      - '1.50e-77'
+      - 47.1%
+    - - '244'
+      - KY984203
+      - Xanthomonas citri pv. mangiferaeindicae strain CFBP 1716 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '314'
+      - 86.5%
+      - '281.973'
+      - '2.25e-73'
+      - 44.9%
+    - - '245'
+      - CP083376
+      - Pseudoxanthomonas sp. X-1 chromosome, complete genome
+      - '699'
+      - 86.4%
+      - '628.869'
+      - '8.44e-178'
+      - 100.0%
+    - - '246'
+      - CP036253
+      - Xanthomonas oryzae strain NCPPB 4346 chromosome, complete genome
+      - '327'
+      - 86.4%
+      - '291.885'
+      - '2.34e-76'
+      - 46.8%
+    - - '247'
+      - CP092971
+      - Xanthomonas oryzae strain NJ01 chromosome, complete genome
+      - '327'
+      - 86.4%
+      - '291.885'
+      - '2.34e-76'
+      - 46.8%
+    - - '248'
+      - CP036252
+      - Xanthomonas oryzae strain NJ611 chromosome, complete genome
+      - '327'
+      - 86.4%
+      - '291.885'
+      - '2.34e-76'
+      - 46.8%
+    - - '249'
+      - CP036256
+      - Xanthomonas oryzae strain BAI23 chromosome, complete genome
+      - '327'
+      - 86.4%
+      - '291.885'
+      - '2.34e-76'
+      - 46.8%
+    - - '250'
+      - CP127225
+      - Xanthomonas oryzae pv. leersiae strain YNJC chromosome, complete genome
+      - '327'
+      - 86.4%
+      - '291.885'
+      - '2.34e-76'
+      - 46.8%
+    - - '251'
+      - CP036254
+      - Xanthomonas oryzae strain BB156-2 chromosome, complete genome
+      - '327'
+      - 86.4%
+      - '291.885'
+      - '2.34e-76'
+      - 46.8%
+    - - '252'
+      - CP191181
+      - Xanthomonas oryzae strain BAI118 chromosome
+      - '327'
+      - 86.4%
+      - '291.885'
+      - '2.34e-76'
+      - 46.8%
+    - - '253'
+      - KT074913
+      - Xanthomonas citri pv. viticola strain IBSBF1967 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '313'
+      - 86.4%
+      - '279.991'
+      - '8.90e-73'
+      - 44.8%
+    - - '254'
+      - PQ539453
+      - Xanthomonas euvesicatoria strain nm-3 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '255'
+      - CP182560
+      - Xanthomonas perforans strain JK22-3 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '256'
+      - EU498952
+      - Xanthomonas axonopodis pv. axonopodis strain ICMP 50 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '257'
+      - MZ574079
+      - Xanthomonas euvesicatoria strain 4p DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '258'
+      - PQ539454
+      - Xanthomonas euvesicatoria strain nm-5 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '259'
+      - EU498981
+      - Xanthomonas axonopodis strain ICMP 698 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '260'
+      - PP133916
+      - Xanthomonas euvesicatoria culture ICMP:9582 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '261'
+      - EU498971
+      - Xanthomonas axonopodis pv. vasculorum strain ICMP 356 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '262'
+      - MZ574085
+      - Xanthomonas euvesicatoria strain 26p DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '263'
+      - PP681458
+      - Xanthomonas euvesicatoria pv. euvesicatoria strain ICMP 5051 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '264'
+      - CP041382
+      - Xanthomonas phaseoli pv. dieffenbachiae strain PL36 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '265'
+      - GU144270
+      - Xanthomonas axonopodis pv. poinsettiicola strain R22578 DNA gyrase subunit B-like (gyrB) gene, partial sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '266'
+      - CP137539
+      - Xanthomonas euvesicatoria strain T0319-01 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '267'
+      - KU314997
+      - Xanthomonas euvesicatoria strain Xeu3 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '268'
+      - CP156693
+      - Xanthomonas axonopodis pv. vasculorum strain LMG 903 plasmid p2XAV_LMG903, complete sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '269'
+      - PQ539460
+      - Xanthomonas euvesicatoria strain nm-Y1 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '270'
+      - CP092898
+      - Xanthomonas euvesicatoria strain A1891 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '271'
+      - CP029273
+      - Xanthomonas citri strain T21 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '272'
+      - GU144267
+      - Xanthomonas axonopodis pv. poinsettiicola strain HN-1 DNA gyrase subunit B-like (gyrB) gene, partial sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '273'
+      - MZ569011
+      - Xanthomonas euvesicatoria strain 1p DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '274'
+      - CP167226
+      - Xanthomonas campestris pv. fici strain NCPPB 3886 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '275'
+      - CP020985
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6992, complete sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '276'
+      - EU498997
+      - Xanthomonas axonopodis pv. alfalfae strain ICMP 4765 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '277'
+      - CP167849
+      - Xanthomonas sp. NCPPB 3443 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '278'
+      - CP020987
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6994R, complete sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '279'
+      - CP137532
+      - Xanthomonas euvesicatoria strain XpT39 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '280'
+      - CP092896
+      - Xanthomonas euvesicatoria strain A3808 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '281'
+      - EU499051
+      - Xanthomonas axonopodis pv. phaseoli strain ICMP 12325 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '282'
+      - CP002914
+      - Xanthomonas axonopodis pv. citrumelo F1, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '283'
+      - CP155049
+      - Xanthomonas perforans strain JK1-7 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '284'
+      - MZ574083
+      - Xanthomonas euvesicatoria strain 20p DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '285'
+      - CP170252
+      - Xanthomonas euvesicatoria strain Xe173 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '286'
+      - GU144268
+      - Xanthomonas axonopodis pv. poinsettiicola strain HN-18 DNA gyrase subunit B-like (gyrB) gene, partial sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '287'
+      - GQ368187
+      - Xanthomonas perforans strain BC 2642 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '288'
+      - EU499047
+      - Xanthomonas axonopodis pv. aurantifolii strain ICMP 10030 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '289'
+      - CP167224
+      - Xanthomonas campestris pv. fici strain NCPPB 3797 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '290'
+      - CP026331
+      - Xanthomonas citri pv. fuscans CFBP 6988 chromosome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '291'
+      - PV177161
+      - Xanthomonas euvesicatoria pv. euvesicatoria strain ICMP 98 GyrB (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '292'
+      - GQ461738
+      - Xanthomonas euvesicatoria ICMP:109 gyrase B segment (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '293'
+      - EU499048
+      - Xanthomonas albilineans strain ICMP 10041 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '294'
+      - MZ574082
+      - Xanthomonas euvesicatoria strain 17p DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '295'
+      - PQ539452
+      - Xanthomonas euvesicatoria strain nm-1 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '296'
+      - CP167868
+      - Xanthomonas axonopodis pv. poinsettiicola strain NCPPB:3948 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '297'
+      - MN165763
+      - Xanthomonas euvesicatoria pv. euvesicatoria strain CCRMXe03 GyrB protein (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '298'
+      - CP167827
+      - Xanthomonas euvesicatoria strain WHRI 8301 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '299'
+      - AM039952
+      - Xanthomonas campestris pv. vesicatoria complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '300'
+      - GU144264
+      - Xanthomonas axonopodis pv. poinsettiicola strain LMG 5401 DNA gyrase subunit B-like (gyrB) gene, partial sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '301'
+      - CP011250
+      - Xanthomonas fuscans subsp. aurantifolii strain FDC 1561, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '302'
+      - CP019725
+      - Xanthomonas perforans 91-118 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '303'
+      - CP167216
+      - Xanthomonas campestris pv. fici strain NCPPB 2372 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '304'
+      - PQ539457
+      - Xanthomonas euvesicatoria strain nm-8 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '305'
+      - CP186166
+      - Xanthomonas citri pv. fuscans strain BRIP38886 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '306'
+      - CP020979
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6988R, complete sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '307'
+      - CP167847
+      - Xanthomonas sp. NCPPB 3569 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '308'
+      - CP041380
+      - Xanthomonas phaseoli pv. dieffenbachiae strain D182 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '309'
+      - PQ539458
+      - Xanthomonas euvesicatoria strain nm-9 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '310'
+      - CP116309
+      - Xanthomonas perforans strain GEV1001 chromosome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '311'
+      - CP167232
+      - Xanthomonas axonopodis pv. desmodiigangetici strain NCPPB 577 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '312'
+      - CP116305
+      - Xanthomonas perforans strain GEV872 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '313'
+      - CP167822
+      - Xanthomonas perforans strain WHRI 8957 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '314'
+      - MZ574080
+      - Xanthomonas euvesicatoria strain 5p DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '315'
+      - PQ539455
+      - Xanthomonas euvesicatoria strain nm-6 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '316'
+      - CP018475
+      - Xanthomonas perforans strain LH3 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '317'
+      - HQ215596
+      - Xanthomonas axonopodis pv. poinsettiicola strain NIB Z 1654 gyrase subunit B-like (gyrB) gene, partial sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '318'
+      - CP072268
+      - Xanthomonas euvesicatoria pv. alfalfae strain CFBP3836 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '319'
+      - CP186168
+      - Xanthomonas citri pv. fuscans strain BRIP38891 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '320'
+      - CP020981
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6989, complete sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '321'
+      - CP020989
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6996R, complete sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '322'
+      - EU498962
+      - Xanthomonas axonopodis pv. begoniae strain ICMP 194 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '323'
+      - CP173422
+      - Xanthomonas perforans strain GEV1001 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '324'
+      - CP012002
+      - Xanthomonas fuscans subsp. aurantifolii strain 1566, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '325'
+      - CP180391
+      - Xanthomonas euvesicatoria pv. polysciadis strain Pgu1 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '326'
+      - CP166448
+      - Xanthomonas euvesicatoria strain XTN47 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '327'
+      - CP162103
+      - Xanthomonas perforans strain GEV2048 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '328'
+      - PP507120
+      - Xanthomonas euvesicatoria pv. sesami strain S813 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '329'
+      - CP167222
+      - Xanthomonas campestris pv. fici strain NCPPB 3796 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '330'
+      - CP018467
+      - Xanthomonas euvesicatoria strain LMG930 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '331'
+      - MZ574081
+      - Xanthomonas euvesicatoria strain 6p DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '332'
+      - PQ539461
+      - Xanthomonas euvesicatoria strain nm-Y2 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '333'
+      - CP167219
+      - Xanthomonas campestris pv. fici strain NCPPB 3795 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '334'
+      - EU498955
+      - Xanthomonas perforans strain ICMP 109 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '335'
+      - PQ539456
+      - Xanthomonas euvesicatoria strain nm-7 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '336'
+      - PQ539459
+      - Xanthomonas euvesicatoria strain nm-G1 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '337'
+      - CP017190
+      - Xanthomonas euvesicatoria pv. vesicatoria str. 85-10, complete sequence
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '338'
+      - CP167866
+      - Xanthomonas axonopodis pv. poinsettiicola strain NCPPB:581 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '339'
+      - CP186170
+      - Xanthomonas citri pv. fuscans strain BRIP38920 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '340'
+      - CP167228
+      - Xanthomonas campestris pv. fici strain NCPPB 3887 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '341'
+      - CP186178
+      - Xanthomonas citri pv. fuscans strain DAR58726 chromosome, complete genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '342'
+      - CP014347
+      - Xanthomonas phaseoli pv. dieffenbachiae LMG 695, partial genome
+      - '331'
+      - 86.3%
+      - '291.885'
+      - '2.34e-76'
+      - 47.4%
+    - - '343'
+      - CP191183
+      - Xanthomonas oryzae pv. oryzicola strain BAI6 chromosome
+      - '303'
+      - 86.3%
+      - '268.098'
+      - '3.38e-69'
+      - 43.3%
+    - - '344'
+      - CP191180
+      - Xanthomonas oryzae pv. oryzicola strain MAI23 chromosome
+      - '303'
+      - 86.3%
+      - '268.098'
+      - '3.38e-69'
+      - 43.3%
+    - - '345'
+      - CP046148
+      - Xanthomonas oryzae pv. oryzae strain ITCCBB0002 chromosome, complete genome
+      - '327'
+      - 86.1%
+      - '283.956'
+      - '5.70e-74'
+      - 46.8%
+    - - '346'
+      - CP036255
+      - Xanthomonas oryzae strain BB151-3 chromosome, complete genome
+      - '327'
+      - 86.1%
+      - '283.956'
+      - '5.70e-74'
+      - 46.8%
+    - - '347'
+      - CP020975
+      - Xanthomonas phaseoli pv. phaseoli strain CFBP6982, complete sequence
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '348'
+      - CP012057
+      - Xanthomonas phaseoli pv. phaseoli strain ISO98C12, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '349'
+      - CP022270
+      - Xanthomonas citri pv. vignicola strain CFBP7113 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '350'
+      - CP020983
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6990, complete sequence
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '351'
+      - CP012060
+      - Xanthomonas sp. ISO98C4, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '352'
+      - CP020971
+      - Xanthomonas phaseoli pv. phaseoli strain CFBP6546R, complete sequence
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '353'
+      - CP094243
+      - Xanthomonas phaseoli pv. phaseoli strain ATCC 49119 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '354'
+      - EU499006
+      - Xanthomonas axonopodis pv. manihotis strain ICMP 5741 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '355'
+      - CP110315
+      - Xanthomonas phaseoli pv. phaseoli strain UnB187 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '356'
+      - CP110309
+      - Xanthomonas phaseoli pv. phaseoli strain CFBP 7423 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '357'
+      - CP110306
+      - Xanthomonas phaseoli pv. phaseoli strain BB075a chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '358'
+      - CP012048
+      - Xanthomonas axonopodis pv. phaseoli strain ISO18C2, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '359'
+      - EU499046
+      - Xanthomonas axonopodis pv. aurantifolii strain ICMP 10027 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '360'
+      - CP110303
+      - Xanthomonas phaseoli pv. phaseoli strain BB013a chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '361'
+      - CP029280
+      - Xanthomonas phaseoli pv. phaseoli strain Px100 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '362'
+      - CP021015
+      - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP6991, complete sequence
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '363'
+      - CP029277
+      - Xanthomonas phaseoli pv. phaseoli strain PR1 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '364'
+      - CP012063
+      - Xanthomonas axonopodis pv. phaseoli strain ISO18C8, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '365'
+      - CP020964
+      - Xanthomonas phaseoli pv. phaseoli strain CFBP412, complete sequence
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '366'
+      - CP110296
+      - Xanthomonas citri pv. fuscans strain LNPV 30.30 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '367'
+      - CP020967
+      - Xanthomonas phaseoli pv. phaseoli strain CFBP6164, complete sequence
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '368'
+      - EU499015
+      - Xanthomonas axonopodis pv. phaseoli strain ICMP 5834 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '369'
+      - OR288204
+      - Xanthomonas phaseoli pv. manihotis strain CIX4170 DNA topoisomerase (ATP-hydrolyzing) subunit B gene, complete cds
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '370'
+      - CP022267
+      - Xanthomonas citri pv. vignicola strain CFBP7112 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '371'
+      - CP029275
+      - Xanthomonas citri strain M11 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '372'
+      - EU498970
+      - Xanthomonas axonopodis pv. vignicola strain ICMP 333 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '373'
+      - CP167230
+      - Xanthomonas axonopodis pv. phyllanthi strain NCPPB 2066 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '374'
+      - CP167818
+      - Xanthomonas citri pv. fuscans strain WHRI 10263 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '375'
+      - CP166098
+      - Xanthomonas phaseoli pv. phaseoli strain NCPPB 3035 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '376'
+      - CP110313
+      - Xanthomonas phaseoli pv. phaseoli strain BB007a chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '377'
+      - CP110298
+      - Xanthomonas citri pv. fuscans strain BRM48906 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '378'
+      - CP083575
+      - Xanthomonas phaseoli pv. manihotis strain CHN01 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '379'
+      - CP029284
+      - Xanthomonas phaseoli pv. phaseoli strain Xcp25 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '380'
+      - CP110301
+      - Xanthomonas citri pv. fuscans strain CFBP 6533 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '381'
+      - KP265384
+      - Xanthomonas axonopodis pv. manihotis strain CI-2 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '382'
+      - CP167841
+      - Xanthomonas sp. NCPPB 3761 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '383'
+      - CP169746
+      - Xanthomonas campestris pv. passiflorae strain M129 chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '384'
+      - CP072393
+      - Xanthomonas phaseoli pv. phaseoli strain 6546R(delta)tal18H chromosome, complete genome
+      - '331'
+      - 86.0%
+      - '283.956'
+      - '5.70e-74'
+      - 47.4%
+    - - '385'
+      - MZ275601
+      - Xanthomonas citri pv. fuscans strain BRM48902 DNA topoisomerase (ATP-hydrolyzing) subunit B (gyrB) gene, partial cds
+      - '318'
+      - 86.0%
+      - '274.044'
+      - '5.49e-71'
+      - 45.5%
+    - - '386'
+      - CP033177
+      - Xanthomonas oryzae pv. oryzae strain CFBP7324 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '387'
+      - CP047494
+      - Xanthomonas oryzae pv. oryzae strain IXO645 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '388'
+      - CP025610
+      - Xanthomonas oryzae pv. oryzae strain BAI3 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '389'
+      - CP033179
+      - Xanthomonas oryzae pv. oryzae strain CFBP7322 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '390'
+      - CP036378
+      - Xanthomonas oryzae pv. oryzae strain CIX298 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '391'
+      - CP000967
+      - Xanthomonas oryzae pv. oryzae PXO99A, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '392'
+      - CP101702
+      - Xanthomonas oryzae pv. oryzae strain CIX4509 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '393'
+      - CP033196
+      - Xanthomonas oryzae pv. oryzae strain AUST2013 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '394'
+      - CP033183
+      - Xanthomonas oryzae pv. oryzae strain CFBP1951 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '395'
+      - CP033173
+      - Xanthomonas oryzae pv. oryzae strain CFBP8172 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '396'
+      - CP019092
+      - Xanthomonas oryzae pv. oryzae strain MAI145 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '397'
+      - CP064780
+      - Xanthomonas oryzae pv. oryzae strain DY89031(J18) chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '398'
+      - CP033176
+      - Xanthomonas oryzae pv. oryzae strain CFBP7325 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '399'
+      - CP101719
+      - Xanthomonas oryzae pv. oryzae strain CIX2779 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '400'
+      - CP031462
+      - Xanthomonas oryzae pv. oryzae strain PX079 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '401'
+      - CP033193
+      - Xanthomonas oryzae pv. oryzae strain JW11089 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '402'
+      - CP019091
+      - Xanthomonas oryzae pv. oryzae strain MAI134 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '403'
+      - CP033175
+      - Xanthomonas oryzae pv. oryzae strain CFBP7337 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '404'
+      - CP166917
+      - Xanthomonas oryzae pv. oryzae strain A3857I10 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '405'
+      - CP025609
+      - Xanthomonas oryzae pv. oryzae strain MAI1 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '406'
+      - CP019085
+      - Xanthomonas oryzae pv. oryzae strain MAI68 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '407'
+      - CP033184
+      - Xanthomonas oryzae pv. oryzae strain CFBP1949 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '408'
+      - CP073820
+      - Xanthomonas oryzae strain PXO99A-gx chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '409'
+      - CP019090
+      - Xanthomonas oryzae pv. oryzae strain MAI129 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '410'
+      - CP019087
+      - Xanthomonas oryzae pv. oryzae strain MAI95 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '411'
+      - CP033174
+      - Xanthomonas oryzae pv. oryzae strain CFBP7340 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '412'
+      - CP059579
+      - Xanthomonas oryzae pv. oryzae strain DXO-174 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '413'
+      - CP059580
+      - Xanthomonas oryzae pv. oryzae strain DXO-233 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '414'
+      - CP033181
+      - Xanthomonas oryzae pv. oryzae strain CFBP7319 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '415'
+      - CP033172
+      - Xanthomonas oryzae pv. oryzae strain Dak16 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '416'
+      - CP033185
+      - Xanthomonas oryzae pv. oryzae strain CFBP1948 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '417'
+      - CP019086
+      - Xanthomonas oryzae pv. oryzae strain MAI73 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '418'
+      - CP033197
+      - Xanthomonas oryzae pv. oryzae strain KXO85 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '419'
+      - CP033182
+      - Xanthomonas oryzae pv. oryzae strain CFBP1952 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '420'
+      - CP047492
+      - Xanthomonas oryzae pv. oryzae strain IXO1104 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '421'
+      - CP101703
+      - Xanthomonas oryzae pv. oryzae strain CIX4506 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '422'
+      - CP033186
+      - Xanthomonas oryzae pv. oryzae strain CFBP7320 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '423'
+      - CP101704
+      - Xanthomonas oryzae pv. oryzae strain CIX4462 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '424'
+      - CP033170
+      - Xanthomonas oryzae pv. oryzae strain Ug11 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '425'
+      - CP019088
+      - Xanthomonas oryzae pv. oryzae strain MAI99 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '426'
+      - CP101847
+      - Xanthomonas oryzae pv. oryzae strain YNCX chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '427'
+      - CP033171
+      - Xanthomonas oryzae pv. oryzae strain T19 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '428'
+      - CP040687
+      - Xanthomonas oryzae pv. oryzae strain IXO1088 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '429'
+      - CP013666
+      - Xanthomonas oryzae pv. oryzae strain AXO1947, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '430'
+      - CP059587
+      - Xanthomonas oryzae pv. oryzae strain IXO644 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '431'
+      - CP019089
+      - Xanthomonas oryzae pv. oryzae strain MAI106 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '432'
+      - CP036377
+      - Xanthomonas oryzae pv. oryzae strain CIX2374 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '433'
+      - CP033178
+      - Xanthomonas oryzae pv. oryzae strain CFBP7323 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '434'
+      - CP033180
+      - Xanthomonas oryzae pv. oryzae strain CFBP7321 chromosome, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '435'
+      - EU498972
+      - Xanthomonas oryzae strain ICMP 440 gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '436'
+      - AE013598
+      - Xanthomonas oryzae pv. oryzae KACC 10331, complete genome
+      - '327'
+      - 85.8%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '437'
+      - KY432568
+      - Xanthomonas sacchari strain DD13 DNA gyrase B gene, complete cds
+      - '369'
+      - 85.7%
+      - '311.707'
+      - '2.52e-82'
+      - 52.8%
+    - - '438'
+      - CP100647
+      - Xanthomonas sacchari strain DD13 chromosome, complete genome
+      - '369'
+      - 85.7%
+      - '311.707'
+      - '2.52e-82'
+      - 52.8%
+    - - '439'
+      - EU499032
+      - Xanthomonas melonis strain ICMP 8683 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 85.7%
+      - '276.027'
+      - '1.39e-71'
+      - 47.4%
+    - - '440'
+      - CP156689
+      - Xanthomonas axonopodis pv. vasculorum strain LMG 901 chromosome, complete genome
+      - '331'
+      - 85.7%
+      - '276.027'
+      - '1.39e-71'
+      - 47.4%
+    - - '441'
+      - CP036251
+      - Xanthomonas oryzae strain X11-5A chromosome, complete genome
+      - '327'
+      - 85.7%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '442'
+      - EU499033
+      - Xanthomonas melonis strain ICMP 8686 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 85.7%
+      - '276.027'
+      - '1.39e-71'
+      - 47.4%
+    - - '443'
+      - CP150835
+      - Xanthomonas axonopodis pv. vasculorum strain LMG 894 chromosome, complete genome
+      - '331'
+      - 85.7%
+      - '276.027'
+      - '1.39e-71'
+      - 47.4%
+    - - '444'
+      - EU498992
+      - Xanthomonas vasicola strain ICMP 3103 gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 85.7%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '445'
+      - CP186158
+      - Xanthomonas citri pv. aurantifolii strain 1622 chromosome, complete genome
+      - '331'
+      - 85.7%
+      - '276.027'
+      - '1.39e-71'
+      - 47.4%
+    - - '446'
+      - EU498969
+      - Xanthomonas axonopodis pv. vasculorum strain ICMP 304 gyrase subunit B (gyrB) gene, partial cds
+      - '331'
+      - 85.7%
+      - '276.027'
+      - '1.39e-71'
+      - 47.4%
+    - - '447'
+      - CP034649
+      - Xanthomonas vasicola strain NCPPB 1060 chromosome, complete genome
+      - '327'
+      - 85.7%
+      - '276.027'
+      - '1.39e-71'
+      - 46.8%
+    - - '448'
+      - CP053649
+      - Xanthomonas axonopodis pv. vasculorum strain NCPPB 796 chromosome, complete genome
+      - '331'
+      - 85.7%
+      - '276.027'
+      - '1.39e-71'
+      - 47.4%
+    - - '449'
+      - CP071517
+      - Lysobacter arenosi strain R7 chromosome, complete genome
+      - '321'
+      - 85.7%
+      - '272.062'
+      - '2.17e-70'
+      - 45.9%
+    - - '450'
+      - CP134270
+      - Lysobacter capsici strain XL1 chromosome, complete genome
+      - '390'
+      - 85.5%
+      - '321.619'
+      - '2.62e-85'
+      - 55.8%
+    - - '451'
+      - CP023465
+      - Lysobacter capsici strain KNU-14 chromosome, complete genome
+      - '390'
+      - 85.5%
+      - '321.619'
+      - '2.62e-85'
+      - 55.8%
+    - - '452'
+      - CP134269
+      - Lysobacter capsici strain XL2 chromosome, complete genome
+      - '390'
+      - 85.5%
+      - '321.619'
+      - '2.62e-85'
+      - 55.8%
+    - - '453'
+      - CP059710
+      - Xanthomonas oryzae pv. oryzicola strain ML5 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '454'
+      - CP191178
+      - Xanthomonas oryzae pv. oryzicola strain MD-P13-1-7 chromosome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '455'
+      - CP150120
+      - Xanthomonas oryzae pv. oryzicola strain TanzP11-2L chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '456'
+      - CP135059
+      - Xanthomonas oryzae pv. oryzicola strain HERB_Xoc_1931 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '457'
+      - CP011960
+      - Xanthomonas oryzae pv. oryzicola strain L8, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '458'
+      - CP050849
+      - Xanthomonas oryzae pv. oryzicola strain GX2019 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '459'
+      - CP011961
+      - Xanthomonas oryzae pv. oryzicola strain RS105, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '460'
+      - CP150117
+      - Xanthomonas oryzae pv. oryzicola strain MD-P1-1B chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '461'
+      - CP126568
+      - Xanthomonas oryzae pv. oryzicola strain HB8 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '462'
+      - CP161825
+      - Xanthomonas oryzae strain Xoc GD41 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '463'
+      - CP011955
+      - Xanthomonas oryzae pv. oryzicola strain B8-12, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '464'
+      - CP150119
+      - Xanthomonas oryzae pv. oryzicola strain MD-Ivory-1-B chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '465'
+      - CP191173
+      - Xanthomonas oryzae pv. oryzicola strain 241-SCRID-1 chromosome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '466'
+      - CP191174
+      - Xanthomonas oryzae pv. oryzicola strain Xoc010 chromosome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '467'
+      - CP064794
+      - Xanthomonas oryzae pv. oryzicola strain HGA4 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '468'
+      - CP045912
+      - Xanthomonas oryzae pv. oryzicola strain 0-9 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '469'
+      - CP191177
+      - Xanthomonas oryzae pv. oryzicola strain S23-1-10 chromosome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '470'
+      - CP064871
+      - Xanthomonas oryzae pv. oryzicola strain YN01 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '471'
+      - CP003057
+      - Xanthomonas oryzae pv. oryzicola BLS256, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '472'
+      - HQ112342
+      - Xanthomonas oryzae pv. oryzicola strain BAI5 gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '473'
+      - CP150121
+      - Xanthomonas oryzae pv. oryzicola strain Selingue 50 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '474'
+      - CP151422
+      - Xanthomonas oryzae pv. oryzicola strain MAI3 chromosome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '475'
+      - MF284713
+      - Xanthomonas oryzae pv. oryzicola strain KN_1 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '476'
+      - CP011957
+      - Xanthomonas oryzae pv. oryzicola strain BXOR1, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '477'
+      - CP007221
+      - Xanthomonas oryzae pv. oryzicola strain CFBP7342, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '478'
+      - CP011958
+      - Xanthomonas oryzae pv. oryzicola strain CFBP7331, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '479'
+      - CP143562
+      - Xanthomonas oryzae pv. oryzicola strain GD06 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '480'
+      - CP080589
+      - Xanthomonas oryzae pv. oryzicola strain GX01 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '481'
+      - CP011962
+      - Xanthomonas oryzae pv. oryzicola strain CFBP2286, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '482'
+      - EU499050
+      - Xanthomonas oryzae pv. oryzicola strain ICMP 12013 gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '483'
+      - CP043403
+      - Xanthomonas oryzae pv. oryzicola strain GX01 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '484'
+      - CP011956
+      - Xanthomonas oryzae pv. oryzicola strain BLS279, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '485'
+      - CP167813
+      - Xanthomonas oryzae pv. oryzicola strain WHRI 5234 chromosome, complete genome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '486'
+      - MF284714
+      - Xanthomonas oryzae pv. oryzicola strain KN_2 DNA gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '487'
+      - CP191182
+      - Xanthomonas oryzae pv. oryzicola strain BAI7 chromosome
+      - '327'
+      - 85.5%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '488'
+      - CP034653
+      - Xanthomonas vasicola pv. arecae strain NCPPB 2649 chromosome, complete genome
+      - '327'
+      - 85.4%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '489'
+      - CP025272
+      - Xanthomonas vasicola pv. vasculorum strain Xv1601 chromosome, complete genome
+      - '327'
+      - 85.4%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '490'
+      - CP028127
+      - Xanthomonas vasicola pv. vasculorum strain SAM119 chromosome, complete genome
+      - '327'
+      - 85.4%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '491'
+      - CP034655
+      - Xanthomonas vasicola pv. musacearum NCPPB 4379 chromosome, complete genome
+      - '327'
+      - 85.4%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '492'
+      - EU498974
+      - Xanthomonas vasicola strain ICMP 451 gyrase subunit B (gyrB) gene, partial cds
+      - '327'
+      - 85.4%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '493'
+      - CP034657
+      - Xanthomonas vasicola strain NCPPB 902 chromosome, complete genome
+      - '327'
+      - 85.4%
+      - '268.098'
+      - '3.38e-69'
+      - 46.8%
+    - - '494'
+      - CP011130
+      - Lysobacter capsici strain 55, complete genome
+      - '390'
+      - 85.2%
+      - '313.69'
+      - '6.38e-83'
+      - 55.8%
+    - - '495'
+      - CP094357
+      - Lysobacter capsici strain VKM B-2533 chromosome, complete genome
+      - '390'
+      - 85.2%
+      - '313.69'
+      - '6.38e-83'
+      - 55.8%
+    - - '496'
+      - CP139470
+      - Stenotrophomonas acidaminiphila strain BK-E778.1A chromosome
+      - '360'
+      - 85.2%
+      - '285.938'
+      - '1.44e-74'
+      - 51.5%
+    - - '497'
+      - CP019797
+      - Stenotrophomonas acidaminiphila strain SUNEO chromosome, complete genome
+      - '360'
+      - 85.2%
+      - '285.938'
+      - '1.44e-74'
+      - 51.5%
+    - - '498'
+      - CP176501
+      - Stenotrophomonas sp. Y-13 chromosome, complete genome
+      - '360'
+      - 85.2%
+      - '285.938'
+      - '1.44e-74'
+      - 51.5%
+    - - '499'
+      - CP003093
+      - Pseudoxanthomonas spadix BD-a59, complete genome
+      - '699'
+      - 84.4%
+      - '536.1947'
+      - '6.67e-150'
+      - 100.0%
+    - - '500'
+      - CP002446
+      - Pseudoxanthomonas suwonensis 11-1, complete genome
+      - '427'
+      - 84.3%
+      - '307.743'
+      - '3.94e-81'
+      - 61.1%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: CP089924
+      alignment: 'HSP 1/1 Alignment length: 326 Identity: 91.4% E-value: 2.4466e-116 Bitscore: 424.696 Query 2 TCGGCTGCCA CCGCGTCCTC GATCCGCACC TGCAGCAGGC GGCGGGTGTC CGGGTTCACC GTGGTGTCCC ACAGCTGCTC ||||| |||| |||||||||| ||| |||||| |||||||||| |||| || || ||| || ||| |||||||||| |||||||||| Sbjct 351975 TCGGCGGCCA CCGCGTCCTC GATGCGCACC TGCAGCAGGC GGCGCGTCTC CGGATTGACC GTGGTGTCCC ACAGCTGCTC Query 82 CGGGTTCATT TCGCCCAGGC CCTTGAAGCG CTGGACCTGG CGGCCCTTCT TGGCCTCCTC CAGCAGCCAG GCCTGGGCCT ||||||||| |||||||||| |||||||||| |||| |||| |||||||||| |||| ||||| ||||||||| ||||| |||| Sbjct 352055 GGGGTTCATT TCGCCCAGGC CCTTGAAGCG TTGGATCTGG CGGCCCTTCT TGGCTTCCTC GAGCAGCCAG GCCTGCGCCT Query 162 GGGCGAAGCT GCGGATCGGC TGGCTGCGGT TGCCGCGCAG GATCTGCGCG CCTTCGCGCA CCAGGCCGTG CAGCAGGGCG |||||||||| | || |||| ||| ||||| ||||||||| |||||||||| |||||||| | |||||||||| |||||| | | Sbjct 352135 GGGCGAAGCT GTCGACCGGC TGGGCGCGGT TGCCGCGCAC GATCTGCGCG CCTTCGCGGA CCAGGCCGTG CAGCAGCGAG Query 242 GCGACCTCGC GCACGGCGCG CAGCTCGCCG CTCTCGAAGG
+        CCGACAGCGG CAGCACCTGG GTCAGCTCCT CGCCCATGTG ||| |||||| ||| |||||| |||||||||| | |||||| | |||||||||| |||||||||| ||||| |||| ||||||||| Sbjct 352215 GCGGCCTCGC GCAGGGCGCG CAGCTCGCCG CCCTCGAATG CCGACAGCGG CAGCACCTGG GTCAGTTCCT GGCCCATGTG Query 322 GCGGCG || ||| Sbjct 352295 GCTGCG'
+      rank: 1
+    - accession: CP072597
+      alignment: 'HSP 1/1 Alignment length: 322 Identity: 90.7% E-value: 3.5417e-109 Bitscore: 400.909 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||||||||| |||||||||| |||||||| | |||| ||||| |||||||||| |||||||||| Sbjct 1066838 GTCGGCGGCG ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTTT CCGGATTCAC CGTGGTGTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||| |||| ||| |||||| |||||||||| Sbjct 1066918 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCTTCCT CCATCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC || |||||| || | || |||| ||||| |||||||||| ||||||||| ||| |||||| ||||| |||| ||||||| || Sbjct 1066998 TGACCGAAGC TGGACACCGC CTGGGTGCGG TTGCCGCGCA CGATCTGCGC GCCGTCGCGC ACCAGCCCGT GCAGCAGCGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG
+        GCCGACAGCG GCAGCACCTG GGTCAGCTCC TCGCCCATGT ||| | ||| |||| |||| |||||||||| ||| |||||| | || ||||| |||||||||| |||||| ||| | |||||||| Sbjct 1067078 CGCGGCTTCG CGCAGCGCGC GCAGCTCGCC GCTGTCGAAG GACGCCAGCG GCAGCACCTG GGTCAGTTCC TGGCCCATGT Query 321 GG || Sbjct 1067158 GG'
+      rank: 2
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Lysobacter
+      - - Species
+        - Lysobacter sp. K5869
+    - accession: CP042218
+      alignment: 'HSP 1/1 Alignment length: 291 Identity: 89.7% E-value: 4.4083e-90 Bitscore: 337.477 Query 11 ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT CCGGGTTCAT ||||| |||| ||||| ||| |||||||||| |||||||| | | || ||||| |||||||||| |||||||||| | || ||||| Sbjct 1616620 ACCGCATCCT CGATCGTCAC CTGCAGCAGG CGGCGGGTCT CTGGATTCAC CGTGGTGTCC CACAGCTGCT CGGGATTCAT Query 91 TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC TGGGCGAAGC |||||||||| |||||||||| |||||| ||| |||||||||| || || |||| |||||||||| |||||||||| |||||||||| Sbjct 1616700 TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTCGCTTCCT CCAGCAGCCA GGCCTGGGCC TGGGCGAAGC Query 171 TGCGGATCGG CTG-GCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG CGGCGACCTC || || ||| ||| || ||| ||||||||| | |||||||| |||||||||| |||||||||| |||||||| | | || | || Sbjct 1616780 TGGTGACCGG CTGTGC-GCG GTTGCCGCGG ACGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGCG CCGCCGCGTC Query 251 GCGCACGGCG CGCAGCTCGC CGCTCTCGAA
+        GGCCGACAGC GGCAGCACCT G ||| | ||| ||||| |||| ||| |||||| |||||| | | |||||||||| | Sbjct 1616860 GCGGAGCGCG CGCAGTTCGC CGCCCTCGAA GGCCGAGAAC GGCAGCACCT G'
+      rank: 8
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Luteimonas
+      - - Species
+        - Luteimonas granuli
+    - accession: CP117873
+      alignment: 'HSP 1/1 Alignment length: 322 Identity: 88.8% E-value: 7.42175e-95 Bitscore: 353.335 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||||||||| |||||||||| |||||||| | |||| || || |||||||||| |||||||||| Sbjct 8454 GTCGGCGGCG ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTTT CCGGATTGAC CGTGGTGTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | || ||||| ||||||||| |||||||||| |||||| ||| |||||||||| |||||||| | ||| |||||| |||||||||| Sbjct 8534 CGGGATTCAT CTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCGT CCATCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC |||||||||| || || || ||| |||| |||||||||| ||||||||| ||| ||||| ||||| |||| ||||| | || Sbjct 8614 TGGGCGAAGC TGGAGACCGA TTGGGCGCGG TTGCCGCGCA CGATCTGCGC GCCGTCGCGG ACCAGCCCGT GCAGCTGCGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG GCCGACAGCG
+        GCAGCACCTG GGTCAGCTCC TCGCCCATGT || ||||| |||| |||| |||||||||| ||| ||||| | | ||||| |||||||||| |||||| ||| | |||||||| Sbjct 8694 CGCCGCCTCG CGCAGCGCGC GCAGCTCGCC GCTTTCGAAC GAGGCCAGCG GCAGCACCTG GGTCAGTTCC TGGCCCATGT Query 321 GG || Sbjct 8774 GG'
+      rank: 16
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Lysobacter
+      - - Species
+        - Lysobacter enzymogenes
+    - accession: CP064002
+      alignment: 'HSP 1/2 Alignment length: 330 Identity: 87.6% E-value: 6.62698e-86 Bitscore: 323.601 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||| ||||| |||||||||| ||||| |||| |||||||||| |||||| ||| |||||||||| Sbjct 509551 GTCGGCGGCC ACCGCGTCCT CGATGCGCAC CTGCAGCAGG CGGCGCGTGT CCGGGTTCAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||||| ||| ||||||||| |||||||| | | | |||||| ||| || ||| Sbjct 509631 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG CCGGCCCTTC TTGGCCTCGT CGAACAGCCA GGCATGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCA--GCAGG |||||||||| ||| ||||| |||| | | |||||||||| ||||||||| |||| |||| |||| |||| || || | Sbjct 509711 TGGGCGAAGC TGCTGATCGA CTGGGTCTTG TTGCCGCGCA CGATCTGCGC GCCTGCGCGG ACCAACCCGT TCAACGCCAG Query 241 GCGGCGACCT CGCGCA-CGG CGCGCAGCTC GCCGCTCTCG
+        AAGGCCGACA GCGGCAGCAC CTGGGTCAGC TCCTCGCCCA | ||||| | |||||| ||| |||||| || |||||||||| || ||| || ||||||||| ||||||||| || ||||||| Sbjct 509791 -C-GCGACTT CGCGCAGCGG -GCGCAGTTC GCCGCTCTCG AACACCGCCA TCGGCAGCAC CTGGGTCAGT TCTTCGCCCA Query 321 TGTGGCGGCG |||||||||| Sbjct 509871 TGTGGCGGCG HSP 2/2 Alignment length: 39 Identity: 97.39999999999999% E-value: 1.59058e-9 Bitscore: 69.8713 Query 73 CAGCTGCTCC GGGTTCATTT CGCCCAGGCC CTTGAAGCG |||||||| | |||||||||| |||||||||| ||||||||| Sbjct 2523424 CAGCTGCTGC GGGTTCATTT CGCCCAGGCC CTTGAAGCG'
+      rank: 17
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Xanthomonas
+      - - Species
+        - Xanthomonas translucens
+    - accession: CP061714
+      alignment: 'HSP 1/3 Alignment length: 301 Identity: 89% E-value: 6.88196e-89 Bitscore: 333.512 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||| ||||| ||||||||| |||||||| | ||||||| || |||||| ||| |||||||||| Sbjct 6532 GTCGGCGGCG ACCGCGTCCT CGATGCGCAC CTGCAGCAGC CGGCGGGTCT CCGGGTTGAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC |||||||||| ||||| ||| |||||||||| |||||| ||| |||||||||| |||||||| | | |||||||| |||||| ||| Sbjct 6612 CCGGGTTCAT CTCGCCGAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCGT CGAGCAGCCA GGCCTGCGCC Query 161 TGGGCGAAGC TGCG-GATCG GCTGGCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG ||||| |||| | || | || |||| |||| |||||| || | |||||||| |||||||||| |||||||||| | ||||| | Sbjct 6692 TGGGCAAAGC T-CGACACCG CCTGGGTGCG GTTGCCACGG ACGATCTGCG CGCCTTCGCG CACCAGGCCG TTGAGCAGCG Query 241 CGGCGACCTC GCGCACGGCG CGCAGCTCGC CGCTCTCGAA GGCCGACAGC
+        GGCAGCACCT G | ||| | || ||||| |||| |||||||||| ||| |||||| |||||| | | |||||||||| | Sbjct 6772 CCGCGGCGTC GCGCAGGGCG CGCAGCTCGC CGCCCTCGAA GGCCGAGAAC GGCAGCACCT G HSP 2/3 Alignment length: 97 Identity: 86.6% E-value: 6.77749e-15 Bitscore: 87.7116 Query 604 CGGC-GGCTC GCCGGCGGCC GGGACCAGGG AGGCACCTTC CACTGCGCTA TTGGCCAGGT AGGCGTTGAG CGCCGCATCG |||| ||||| ||||| ||| || ||||| | |||| ||||| ||| ||| | ||| |||| |||||| ||| |||||||||| Sbjct 5933 CGGCGGGCTC GCCGGTGGCG GGCACCAGCG AGGCGCCTTC CACGGCGTTG CCGGCGAGGT AGGCGTCGAG CGCCGCATCG Query 684 TCCTTCAGGT ACAGCTC |||||||||| ||||||| Sbjct 6013 TCCTTCAGGT ACAGCTC HSP 3/3 Alignment length: 81 Identity: 85.2% E-value: 2.48311e-8 Bitscore: 65.9068 Query 31 CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC ||||| |||| || ||||||| |||||| ||| |||| || | ||| || ||||||||| |||||||||| |||||||||| Sbjct 871751 CTGCACCAGG CGCCGGGTGT CCGGGTGCAC GGTGGATTCG CGCAGTTGTG ACGGGTTCAT TTCGCCCAGG CCCTTGAAGC Query 111 G | Sbjct 871831 G'
+      rank: 57
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Luteimonas
+      - - Species
+        - Luteimonas sp. MC1825
+    - accession: CP076250
+      alignment: 'HSP 1/2 Alignment length: 330 Identity: 86.7% E-value: 9.59318e-79 Bitscore: 299.814 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||| ||||| |||||||||| ||||| |||| |||||||||| |||||| ||| || ||||||| Sbjct 6696 GTCGGCAGCC ACCGCGTCCT CGATGCGCAC CTGCAGCAGG CGGCGCGTGT CCGGGTTCAC CGTGGTTTCC CAGAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||||| ||| ||||||||| || ||||| | | | |||||| ||| || ||| Sbjct 6776 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG CCGGCCCTTC TTCGCCTCGT CGAACAGCCA GGCATGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCA--GCAGG |||||||||| || ||||| |||| | | |||||||||| ||||||||| |||| |||| ||||| |||| || || | Sbjct 6856 TGGGCGAAGC TGTTGATCGA CTGGGTCTTG TTGCCGCGCA CGATCTGCGC GCCTGCGCGG ACCAGCCCGT TCAACGCCAG Query 241 GCGGCGACCT CGCGCA-CGG CGCGCAGCTC GCCGCTCTCG AAGGCCGACA
+        GCGGCAGCAC CTGGGTCAGC TCCTCGCCCA | |||| | |||||| ||| |||||| || |||||||||| || ||| || ||||||||| ||||||||| || ||||||| Sbjct 6936 -C-GCGATTT CGCGCAGCGG -GCGCAGTTC GCCGCTCTCG AACACCGCCA TCGGCAGCAC CTGGGTCAGT TCTTCGCCCA Query 321 TGTGGCGGCG |||||||||| Sbjct 7016 TGTGGCGGCG HSP 2/2 Alignment length: 36 Identity: 97.2% E-value: 9.81107e-8 Bitscore: 63.9245 Query 76 CTGCTCCGGG TTCATTTCGC CCAGGCCCTT GAAGCG ||||| |||| |||||||||| |||||||||| |||||| Sbjct 2319836 CTGCTGCGGG TTCATTTCGC CCAGGCCCTT GAAGCG'
+      rank: 60
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Xanthomonas
+      - - Species
+        - Xanthomonas graminis
+    - accession: CP170548
+      alignment: 'HSP 1/1 Alignment length: 699 Identity: 87.6% E-value: 0 Bitscore: 692.302 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||||||||| |||||||| | ||||| |||| |||||||||| |||||| ||| |||||||||| Sbjct 93260 GTCGGCGGCC ACCGCGTCCT CGATCCGCAC CTGCAGCATG CGGCGCGTGT CCGGGTTCAC CGTGGTATCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||| |||| |||||||||| |||| ||||| Sbjct 93340 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCTTCCT CCAGCAGCCA GGCC-GGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC |||||||||| || || |||||||||| |||||||| |||||||||| |||||||||| |||||||||| |||| |||| Sbjct 93420 TGGGCGAAGC TGGAGACTTC CTGGCTGCGG GTGCCGCGCT GGATCTGCGC GCCTTCGCGC ACCAGGCCGT ACAGCTGGGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG GCCGACAGCG
+        GCAGCACCTG GGTCAGCTCC TCGCCCATGT |||||| ||| ||||| |||| |||| || || | ||||||| | |||| || |||||||||| ||||||||| |||||||||| Sbjct 93500 GGCGACATCG CGCACCGCGC GCAGTTCACC GGTCTCGAAC GAGGACAACG GCAGCACCTG GGTCAGCTCT TCGCCCATGT Query 321 GGCGGCGATG GGAGAGCAGG GCGGCCGGGC GCTGCTCGGT GGCCGGCTGC AGCTCCAGCG CGTAGCGCGG ACTGCCGATG |||||||||| ||||||||| || ||||| | |||| ||| | |||||||||| |||||||| | ||| || || ||| |||||| Sbjct 93580 GGCGGCGATG CGAGAGCAGG GCCGCCGGAC GCTGGTCGTT GGCCGGCTGC AGCTCCAGAG TGTAACGAGG ACTACCGATG Query 401 CTGCCGCTGT TGAGCGTCGC TTCCAGCTTG GCCAGCTCGG CTGCTCGTCG GTCTTCGCCG GACAGGCCAA CCAAGGCATC |||| ||||| |||| | ||| |||||||||| |||| ||| |||| | | | | ||| || | |||||| | | | ||||| Sbjct 93660 CTGCTGCTGT TGAGGGCCGC TTCCAGCTTG CCCAGTTCG- CTGCGCAG-G G-CATCGTCG GCCAGGCCGA CTAGCGCATC Query 481 GACCGGGGCG GCATCGATCA GCGCCTCCAG CAGCGCCGGA TCGAAGCGGT GGGCATTGCG GCCGATCGAT TCGCGCGCAT |||||| ||| || ||||||| ||||||| || ||||| | |||||||| | |||| ||||| |||||||| |||||||| | Sbjct 93740 GACCGGCGCG GCGTCGATCA
+        GCGCCTCAAG CAGCGTGGTG TCGAAGCGAT GGGCGTTGCG GCCGATCGCC TCGCGCGCGT Query 561 TGGCGTACAG GATCAGCAGC TTTTCCAGGA CCTCGCCGGC AATCGGCGGC TCGCCGGCGG CCGGGACCAG GGAGGCACCT |||| || || |||||||||| ||||||| | | ||||||| |||| |||| ||||||| || |||| | || ||||| ||| Sbjct 93820 TGGCATAGAG GATCAGCAGC CTTTCCAGCA CTTCGCCGGA GATCGACGGC TCGCCGGTGG CCGGAATCAA CGAGGCGCCT Query 641 TCCACTGCGC TATTGGCCAG GTAGGCGTTG AGCGCCGCAT CGTCCTTCAG GTACAGCTC || || |||| | |||||||| ||| |||||| |||||||| | |||||||||| ||||||||| Sbjct 93900 TCGACGGCGC TGTTGGCCAG GTACGCGTTG AGCGCCGCGT CGTCCTTCAG GTACAGCTC'
+      rank: 61
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Pseudoxanthomonas
+      - - Species
+        - Pseudoxanthomonas sp. UC29_72
+    - accession: LC919038
+      alignment: 'HSP 1/1 Alignment length: 326 Identity: 87.4% E-value: 4.08768e-84 Bitscore: 317.654 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||| ||||| ||||| |||| ||||| |||| |||||||||| |||||| ||| |||||||||| Sbjct 862 GTCGGCGGCG ACCGCGTCCT CGATGCGCAC CTGCAACAGG CGGCGCGTGT CCGGGTTCAC CGTGGTCTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| | | |||||| ||| || ||| Sbjct 942 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCCT CGAACAGCCA GGCATGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGG-G |||||||||| ||| ||| | |||| | | |||||||||| ||||||||| ||| |||||| ||||| |||| ||||| | Sbjct 1022 TGGGCGAAGC TGCTGATGGC CTGGGTCTTG TTGCCGCGCA CGATCTGCGC GCCCTCGCGC ACCAGCCCGT GCAGCGCCAG Query 241 CGGCGACCTC GCGCACGGCG CGCAGCTCGC CGCTCTCGAA GGCCGACAGC
+        GGCAGC-ACC TGGGTCAGCT CCTCGCCCAT | |||||||| ||||| ||| ||||| |||| |||||||||| || | || | |||| | | | | ||| |||| | |||||||| Sbjct 1102 C-GCGACCTC GCGCAAGGCC CGCAGTTCGC CGCTCTCGAA CGCGGCCATC GGCACCCAAC T-GGTGAGCT CTTCGCCCAT Query 321 GTGGCG |||||| Sbjct 1182 GTGGCG'
+      rank: 67
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Xanthomonas
+      - - Species
+        - Xanthomonas sp.
+    - accession: CP060820
+      alignment: 'HSP 1/1 Alignment length: 303 Identity: 87.1% E-value: 2.338e-76 Bitscore: 291.885 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||||||||| |||||||||| || || |||| ||||||| || |||||||||| |||||||||| Sbjct 1545177 GTCGGCGGCG ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGCCGCGTGT CCGGGTTGAC CGTGGTGTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| ||||||||| ||||| || | ||| |||||| |||||| || Sbjct 1545257 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG CCGGCCCTTC TTGGCTTCTT CCATCAGCCA GGCCTGTGCG Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC | |||||||| | | | ||| ||| |||| |||||||||| |||||| ||| ||| ||||| |||| ||||| |||||| || Sbjct 1545337 TCGGCGAAGC GGTGCACCGG CTGTTCGCGG TTGCCGCGCA GGATCTTCGC GCCGTCGCGG ACCAAGCCGT GCAGCAACGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG
+        GCCGACAGCG GCAGCACCTG GGT || | ||| ||||| |||| |||| ||||| || ||||| || | || || |||||||||| ||| Sbjct 1545417 CGCCGCTTCG CGCACCGCGC GCAGTTCGCC GCCTTCGAAC GCGGCCATCG GCAGCACCTG GGT'
+      rank: 74
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Agrilutibacter
+      - - Species
+        - Agrilutibacter terrestris
+    - accession: CP022263
+      alignment: 'HSP 1/1 Alignment length: 335 Identity: 86.6% E-value: 9.59318e-79 Bitscore: 299.814 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||| ||||| ||||| |||| || || |||| | ||||| || |||||| ||| |||||||||| Sbjct 7323 GTCGGCGGCC ACCGCGTCCT CGATGCGCAC CTGCAACAGG CGACGCGTGT CGGGGTTGAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||| ||||| ||||||||| ||||| || | |||||| ||| ||| || ||| Sbjct 7403 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGCACCTG ACGGCCCTTC TTGGCTTCGT CCAGCAACCA GGCGTGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC || ||||||| || |||||| ||||| | |||||||||| ||||||||| ||||||||| |||||| ||| |||| || | Sbjct 7483 TGCGCGAAGC TGGTGATCGG GTGGCTCTTG TTGCCGCGCA CGATCTGCGC ACCTTCGCGC ACCAGGTCGT GCAG--GGCC Query 241 GGCGAC-C-T CGCGCA-CGG CGCGCAGCTC GCCGCTCTCG AAGGCCGACA
+        GCGGCAGCAC CTGGGTCAGC TCCTCGCCCA ||||| | | |||||| ||| |||||| || |||||| ||| ||||| || ||||||||| |||||| | | || ||||||| Sbjct 7563 AGCGACACCT CGCGCAGCGG -GCGCAGTTC GCCGCTTTCG AAGGCACCCA TCGGCAGCAC CTGGGTGAAC TCTTCGCCCA Query 321 TGTGGCGGCG -ATGG |||||||||| |||| Sbjct 7643 TGTGGCGGCG GATGG'
+      rank: 234
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Xanthomonas
+      - - Species
+        - Xanthomonas citri
+    - accession: AY055110
+      alignment: 'HSP 1/1 Alignment length: 306 Identity: 86.6% E-value: 1.38871e-71 Bitscore: 276.027 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| ||||| |||| |||||||||| ||||| |||| || ||||||| | ||||| || ||||| ||| |||||||||| Sbjct 94291 GTCGGCGGCC ACCGCATCCT CGATCCGCAC CTGCAACAGG CGACGGGTGT CGGGGTTGAC GGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| ||| || ||| Sbjct 94371 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCGT CCAGCAGCCA GGCGTGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC || ||||||| || |||||| ||||| | |||||||||| ||||||||| ||| || ||| ||||| | | |||| || | Sbjct 94451 TGCGCGAAGC TGGTGATCGG GTGGCTCTTG TTGCCGCGCA CGATCTGCGC GCCCTCACGC ACCAGATCAT GCAG--GGCC Query 241 GGCGA--CCT CGCGCA-CGG CGCGCAGCTC GCCGCTCTCG
+        AAGGCCGACA GCGGCAGCAC CTGGGT |||| ||| | |||| ||| |||||||| |||||| ||| || ||| || ||||||||| |||||| Sbjct 94531 AGCGATACCT CACGCAGCGG A-CGCAGCTC GCCGCTTTCG AACGCCCCCA TCGGCAGCAC CTGGGT'
+      rank: 239
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Xanthomonas
+      - - Species
+        - Xanthomonas oryzae
+    - accession: CP083376
+      alignment: 'HSP 1/1 Alignment length: 699 Identity: 86.4% E-value: 8.43996e-178 Bitscore: 628.869 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||||||||| |||||||| | ||||| |||| |||||||||| |||||| ||| |||||||||| Sbjct 4391697 GTCGGCGGCC ACCGCGTCCT CGATCCGCAC CTGCAGCATG CGGCGCGTGT CCGGGTTCAC CGTGGTATCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| ||| |||||| |||||||||| |||||||||| ||||||||| Sbjct 4391777 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGACCCTTC TTGGCCTCCT CCAGCAGCCA AGCCTGGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC |||||||||| || || ||| ||||| |||||| |||||||||| |||||||||| ||||| |||| ||||| |||| Sbjct 4391857 TGGGCGAAGC TGGAGACTTC CTGACTGCGA GCCCCGCGCT GGATCTGCGC GCCTTCGCGC ACCAGACCGT GCAGCTGGGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG
+        GCCGACAGCG GCAGCACCTG GGTCAGCTCC TCGCCCATGT ||||| ||| |||||||||| |||| || || | ||||||| | |||||||| |||||||||| ||| || || |||||||||| Sbjct 4391937 TGCGACATCG CGCACGGCGC GCAGTTCACC GGTCTCGAAC GACGACAGCG GCAGCACCTG GGTTAGTTCT TCGCCCATGT Query 321 GGCGGCGATG GGAGAGCAGG GCGGCCGGGC GCTGCTCGGT GGCCGGCTGC AGCTCCAGCG CGTAGCGCGG ACTGCCGATG |||| ||||| ||||||||| ||||| || | |||| ||| | ||| |||||| || ||||| | ||| || || ||| |||| | Sbjct 4392017 GGCGACGATG CGAGAGCAGG GCGGCAGGAC GCTGGTCGTT GGCAGGCTGC AGTTCCAGAG TGTAACGAGG ACTACCGACG Query 401 CTGCCGCTGT TGAGCGTCGC TTCCAGCTTG GCCAGCTCGG CTGCTCGTCG GTCTTCGCCG GACAGGCCAA CCAAGGCATC |||||||||| |||| | ||| ||||||||| ||||| ||| | || | | | | ||| || || ||||| | ||||||| || Sbjct 4392097 CTGCCGCTGT TGAGGGACGC CTCCAGCTTG GCCAGTTCGC C-GCGCAG-G G-CATCGTCG GAGAGGCCGA CCAAGGCGTC Query 481 GACCGGGGCG GCATCGATCA GCGCCTCCAG CAGCGCCGGA TCGAAGCGGT GGGCATTGCG GCCGATCGAT TCGCGCGCAT |||||| ||| || ||||||| |||| ||||| ||||| | ||||| || | |||| ||||| ||||||| || ||||| | Sbjct 4392177
+        GACCGGCGCG GCGTCGATCA GCGCTTCCAG CAGCGTGGTG TCGAAACGAT GGGCGTTGCG GCCGATCACC TCACGCGCGT Query 561 TGGCGTACAG GATCAGCAGC TTTTCCAGGA CCTCGCCGGC AATCGGCGGC TCGCCGGCGG CCGGGACCAG GGAGGCACCT |||| || || |||||||||| ||||||| | | ||||||| ||||||||| ||||||| | |||||| || ||||| ||| Sbjct 4392257 TGGCATAAAG GATCAGCAGC CTTTCCAGCA CTTCGCCGGA GATCGGCGGC TCGCCGGTTG CCGGGATGAG CGAGGCGCCT Query 641 TCCACTGCGC TATTGGCCAG GTAGGCGTTG AGCGCCGCAT CGTCCTTCAG GTACAGCTC || || |||| | |||||||| ||||||||| |||||||| | |||||||||| ||||||||| Sbjct 4392337 TCGACCGCGC TGTTGGCCAG ATAGGCGTTG AGCGCCGCGT CGTCCTTCAG GTACAGCTC'
+      rank: 245
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Pseudoxanthomonas
+      - - Species
+        - Pseudoxanthomonas sp. X-1
+    - accession: KY432568
+      alignment: 'HSP 1/1 Alignment length: 371 Identity: 85.7% E-value: 2.52138e-82 Bitscore: 311.707 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||| ||||| |||||||||| ||||| || | | || ||||| |||||| ||| |||||||||| Sbjct 2370 GTCGGCGGCA ACCGCGTCCT CGATGCGCAC CTGCAGCAGG CGGCGCGTAT CGGGATTCAC CGTGGTCTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| | | |||||| ||| | |||| Sbjct 2450 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCCT CGAACAGCCA GGCGTAGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGG-G |||||||||| || ||||| |||| | | |||||||||| ||||||||| ||| |||||| ||||| |||| |||| | Sbjct 2530 TGGGCGAAGC TGGTGATCGC CTGGGTCTTG TTGCCGCGCA CGATCTGCGC GCCCTCGCGC ACCAGCCCGT TCAGCGCCAG Query 241 CGGCGACCTC GCGCA-CGGC GCGCAGCTCG CCGCTCTCGA AGGCCGACAG
+        CGGCAGCACC TGGGTCAGCT CCTCGCCCAT | |||||||| ||||| |||| ||||||||| |||||||||| | ||| || ||||| ||| | ||| | |||||||||| Sbjct 2610 C-GCGACCTC GCGCAGCGGC -CGCAGCTCG CCGCTCTCGA ACACCGCCAT CGGCAACACG TAGGTGGTTT CCTCGCCCAT Query 321 GTGGCGGCGA TGGGAGAGCA GGGCGGCCGG GCGCTGCTCG GTGGCCGGCT G ||| ||||| | | |||| ||| |||||| ||||||| || ||||||||| | Sbjct 2690 GTGCCGGCGC TCGACCAGCA GGGTGGCCGG GCGCTGCGCG TTGGCCGGCT G'
+      rank: 437
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Xanthomonas
+      - - Species
+        - Xanthomonas sacchari
+    - accession: CP071517
+      alignment: 'HSP 1/1 Alignment length: 322 Identity: 85.7% E-value: 2.16796e-70 Bitscore: 272.062 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||||||||| |||||||||| || ||||| | ||||||| || |||||| ||| |||||||||| Sbjct 3030959 GTCGGCCGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGACGGGTCT CCGGGTTGAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | || ||||| ||| |||||| |||||||||| |||||| ||| |||||||||| |||||||||| | |||| ||| ||||||| || Sbjct 3031039 CGGGATTCAT TTCACCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCCT CGAGCAACCA GGCCTGGACC Query 161 TGGGCGAAGC TGCGGATCGG CTG-GCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG || |||||| || |||||| || || ||| |||||||| | |||||||| |||||||||| | ||| || | |||| | | Sbjct 3031119 TGAGCGAAGG TGGTGATCGG TTGCGC-GCG ACTGCCGCGC ACGATCTGCG CGCCTTCGCG GATCAGACCA TACAGCTGCG Query 241 CGGCGACCTC GCGCACGGCG CGCAGCTCGC CGCTCTCGAA
+        GGCCGACAGC GGCAGCACCT GGGTCAGCTC CTCGCCCATG || | || |||||||| || ||||||| ||| ||||| || | || | |||| ||||| |||||| || |||||||||| Sbjct 3031199 TTGCTGCTTC ACGCACGGCA CGAAGCTCGC CGCCTTCGAA TGCGGCCAAC GGCAACACCT GGGTCATTTC CTCGCCCATG Query 321 TG || Sbjct 3031279 TG'
+      rank: 449
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Lysobacter
+      - - Species
+        - Lysobacter arenosi
+    - accession: CP134270
+      alignment: 'HSP 1/1 Alignment length: 392 Identity: 85.5% E-value: 2.6184e-85 Bitscore: 321.619 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| || ||||||| |||| ||||| ||||||||| ||||| || | | || || || |||||||||| |||||||||| Sbjct 7848 GTCGGCCGCC ACGGCGTCCT CGATGCGCAC CTGCAGCAGA CGGCGCGTTT CGGGATTGAC CGTGGTGTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| | |||||||||| ||||| |||| | |||| ||| |||||| ||| Sbjct 7928 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCGC GCGGCCCTTC TTGGCTTCCT CGAGCAACCA GGCCTGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTG-GCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG |||||||||| || |||||| ||| || ||| |||||||| | |||||||| |||||||||| |||||||||| ||||||| | Sbjct 8008 TGGGCGAAGC TGTTGATCGG CTGCGC-GCG ATTGCCGCGG ATGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCATCG Query 241 CGGCGACCTC GCGCACGGCG CGCAGCTCGC CGCTCTCGAA GGCCGACAGC
+        GGCAGCACCT GGGTCAGCTC CTCGCCCATG |||| |||| ||||| | ||||| |||| ||| ||||| ||||||| | |||||||||| || |||| | || ||||||| Sbjct 8088 AGGCGGCCTC GCGCAGCGAA CGCAGTTCGC CGCCTTCGAA CGCCGACAAC GGCAGCACCT GGATCAGTTG CTGGCCCATG Query 321 TGGCGGCGAT GGGAG-AGCA GGGCGGCCGG GCGCTGCTCG GTGGCCGGCT GCAGCTCCAG CGCGTAGCGC GG ||| ||| | || |||| | || || | |||| |||| ||||||| | |||||| ||| |||||||||| || Sbjct 8168 TGGGTGCG-G GTGACCAGCA GCGCCGCTTG GCGCGTCTCG TTGGCCGGAT GCAGCTGCAG CGCGTAGCGC GG'
+      rank: 450
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Lysobacter
+      - - Species
+        - Lysobacter capsici
+    - accession: EU498974
+      alignment: 'HSP 1/1 Alignment length: 329 Identity: 85.39999999999999% E-value: 3.38449e-69 Bitscore: 268.098 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| |||||||| | ||||| |||| || ||||||| | ||||| || |||||| ||| |||||||| | Sbjct 862 GTCGGCGGCC ACCGCGTCCT CGATCCGCCC CTGCAACAGG CGACGGGTGT CGGGGTTGAC CGTGGTTTCC CACAGCTGTT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | | |||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||| | |||||| ||| ||| || ||| Sbjct 942 CGGCGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGCACCTG GCGGCCCTTC TTGGCCTCAT CCAGCAACCA GGCGTGCGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC || |||||| || |||||| ||||| | |||||||||| ||||||||| |||||| ||| |||||| ||| |||| || | Sbjct 1022 TGCGCGAAGT TGGTGATCGG GTGGCTCTTG TTGCCGCGCA CGATCTGCGC GCCTTCACGC ACCAGGTCGT GCAG--GGCC Query 241 GGCGAC-C-T CGCGCACGGC GCGCAGCTCG
+        CCGCTCTCGA AGGCCGACAG CGGCAGCACC TGGGTCAGCT CCTCGCCCAT ||||| | | | |||| | ||||| ||| ||||| |||| | || || |||||||||| ||||| | || | |||||||| Sbjct 1102 AGCGACACCT CACGCAGTGG ACGCAGTTCG CCGCTTTCGA ATGCACCCAT CGGCAGCACC TGGGTGAACT CTTCGCCCAT Query 321 GTGGCGGCG |||||||| Sbjct 1182 ATGGCGGCG'
+      rank: 492
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Xanthomonas
+      - - Species
+        - Xanthomonas vasicola
+    - accession: CP019797
+      alignment: 'HSP 1/1 Alignment length: 365 Identity: 85.2% E-value: 1.44214e-74 Bitscore: 285.938 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| ||||| |||| |||||||||| |||||||||| |||||||| | | |||||||| ||||||||| |||| ||| | Sbjct 6914 GTCGGCGGCC ACCGCATCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTAT CGGGGTTCAC GGTGGTGTCC CACAACTGTT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||| |||| ||| |||||| |||||||||| Sbjct 6994 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCTTCCT CCATCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCGGA--TC GGCTGGCTGC GGTTGCCGCG CAGGATCTGC GCGCCTTCGC GCACCAGGCC GTGCAGCAGG |||||||||| | || || || | | || ||||||| || ||| | |||||||||| | | |||||| |||||||| Sbjct 7074 TGGGCGAAGC CGGTGACCTC GG-TCGA-GC GGTTGCCACG GTTGATGGTC GCGCCTTCGC GGATCAGGCC ATGCAGCAGC Query 241 -GCGGCGACC TCGCGCA-CG GCGCGCAGCT CGCCGCTCTC GAAGGCCGAC
+        AGCGGCAGCA CCTGGGTCAG CTCCTCGCCC ||| | || | | ||| || | |||||| | ||||| || |||||||| | |||||||||| ||||| | | |||||||||| Sbjct 7154 TGCGAGG-CC TGGTGCAGCG G-GCGCAGGT CGCCGGATTC GAAGGCCGCC AGCGGCAGCA CCTGGATGTG CTCCTCGCCC Query 321 ATGTGGCGGC GATGGGAG-A GCAGGGCGGC CGGGCGCTGC TCGGT |||||||||| | | || | ||| ||||| ||||||||| ||||| Sbjct 7234 ATGTGGCGGC G-GGTGACCA GCACCGCGGC CGGGCGCTGT TCGGT'
+      rank: 497
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Stenotrophomonas
+      - - Species
+        - Stenotrophomonas acidaminiphila
+    - accession: CP003093
+      alignment: 'HSP 1/2 Alignment length: 704 Identity: 83.8% E-value: 1.89281e-132 Bitscore: 478.217 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| ||| |||||||||| ||||||| || ||| |||| | || ||||| | | || || || |||||| ||| |||||||||| Sbjct 6397 GTCGGCGGCC ACCGCGTCCT CGATCCGGAC CTGGAGCATG CGCCGGGTAT CGGGATTGAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 6477 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCCTCTT CCAGCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC |||||||||| || |||| |||||||||| ||| ||| ||||| | || ||| ||||| |||||||||| ||||| | || Sbjct 6557 TGGGCGAAGC TGGTGATCTC CTGGCTGCGG GCGCCACGCT GGATCCGGGC GCCGTCGCGG ACCAGGCCGT GCAGCTGCGC Query 241 GGCGACCTCG CGCA-CGGCG CGCAGCTCGC CGCTCTCGAA
+        GGCCGACAGC GGCAGCACCT GGGTCAGCTC CTCGCCCATG ||| | || |||| ||| | ||||| |||| || | ||||| |||||||||| | |||||||| ||||||| || |||||||||| Sbjct 6637 GGCCGCTTCA CGCAGCGG-G CGCAGTTCGC CGGTTTCGAA GGCCGACAGC GACAGCACCT GGGTCAGTTC CTCGCCCATG Query 321 TGGCGGCGAT GGGAGAGCAG GGCGGCCGGG CGC-TGCTCG GTGGCCGGCT GCAGCTCCAG CGCGTAGCGC GGACTGCCGA ||| |||| || ||||| ||||||||| || || ||| ||||| | || |||| ||||| | |||||| || ||||||| Sbjct 6717 TGGTGGCGGG TGGCCAGCAG CGCGGCCGGG CGTGTG-TCG GTGGCAGTCT GCAGTTCCAG GGTATAGCGC GGGCTGCCGA Query 401 TGCTGCCGCT GTTGAGCGTC G-CTTCCAGC TTGGCCAGCT CGGCTGCTCG TCGGTCTTCG CCGGA-C-AG GCCAACCAAG ||||| ||| |||||| | | | |||||||| | |||||| | ||| | || | || | || | || || || | Sbjct 6797 TGCTGGGGCT GTTGAGTG-C GCCTTCCAGC GTATCCAGCT C-CTTGCGCA G-GG-C--CG CAGGGTCCAG GCTGGGCAGG Query 481 GCATCGACCG GGGCGGCATC GATCAGCGCC TCCAGCAGCG CCGGATCGAA GCGGTGGGCA TTGCGGCCGA TCGATTCGCG ||||| || |||||||||| ||||| |||| || ||||| | |||||| | | ||| || | ||||| ||| ||| ||||| Sbjct 6877 ACATCGGTCG GGGCGGCATC GATCATCGCC
+        TCGAGCAGGG CCGGATTGTA GCGATGTGTG TTGCGCGCGA TCGTATCGCG Query 561 CGCATTGGCG TACAGGATCA GCAGCTTTTC CAGGACCTCG CCGGCAATCG GCGGCTCGCC GGCGGCCGGG ACCAGGGAGG |||| |||| ||||||||| |||| ||||| |||||||||| |||| ||||| |||||||||| |||||||||| | ||| | || Sbjct 6957 TGCATCGGCG AACAGGATCA GCAGTTTTTC CAGGACCTCG CCGGAAATCG GCGGCTCGCC GGCGGCCGGG ATCAGCGCGG Query 641 CACCTTCCAC TGCGCTATTG GCCAGGTAGG CGTTGAGCGC CGCATCGTCC TTCAGGTACA GCTC || ||||| ||||| ||| |||| |||| |||||||||| ||| |||||| |||||||||| |||| Sbjct 7037 CATTCTCCAC CGCGCTGTTG GCCAAGTAGA CGTTGAGCGC CGCGTCGTCC TTCAGGTACA GCTC HSP 2/2 Alignment length: 29 Identity: 100% E-value: 0.00000605171 Bitscore: 57.9777 Query 83 GGGTTCATTT CGCCCAGGCC CTTGAAGCG |||||||||| |||||||||| ||||||||| Sbjct 2119371 GGGTTCATTT CGCCCAGGCC CTTGAAGCG'
+      rank: 499
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Pseudoxanthomonas
+      - - Species
+        - Pseudoxanthomonas spadix
+    - accession: CP002446
+      alignment: 'HSP 1/1 Alignment length: 433 Identity: 84.3% E-value: 3.93623e-81 Bitscore: 307.743 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || || ||||||| |||||||||| |||||||| |||||||| | ||||||| || |||||| ||| |||||||||| Sbjct 6543 GTCGGCGGCG ACGGCGTCCT CGATCCGCAC GCGCAGCAGG CGGCGGGTAT CCGGGTTGAC CGTGGTTTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| ||| |||||| |||||||| | ||| |||||| |||||||||| Sbjct 6623 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGACCCTTC TTGGCCTCGT CCATCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCG-GATCG GCTGGCTGCG GTTGCCGCGC AGGATCTGCG CGCCTTCGCG CACCAGGCCG TGCAGCAGGG | |||||||| | || || || ||||||||| ||||||||| | || ||| | |||||||||| ||||||||| |||||||| Sbjct 6703 TCGGCGAAGC T-CGTGACCG CCTGGCTGCG GTTGCCGCGG ATGACCTGGG CGCCTTCGCG GACCAGGCCG TGCAGCAGCA Query 241 CGGCGACCTC GCGCA-CGGC GCGCAGCTCG CCGCTCTCGA AGGCCGACAG
+        CGGCAGCACC TGGGTCAGCT CCTCGCCCAT | || | || | ||| ||| ||||||||| ||||| |||| || || || |||||||||| || | || ||||||||| Sbjct 6783 CCGCCGCGTC GTGCAGCGG- GCGCAGCTCT CCGCTTTCGA AGATCGTCAA CGGCAGCACC TGCTGGACCT GCTCGCCCAT Query 321 GTGGCGGCGA TGGGAGA-GC AGGGCGGCCG GGCGCTGCTC GGTGGCCGGC TGCAGCTCCA GCGC-GTAGC GCGGACTGCC ||||||||| | || || || ||||||| | || | ||| | | |||||| ||||||| | | || | ||| |||| ||||| Sbjct 6863 GTGGCGGCG- GGTCAGGCGC AGCGCGGCCG GACGGTCCTC GATCGCCGGC AGCAGCTCGA G-GCTGAAGC GCGGGCTGCC Query 401 GATGC-TGCC GCTGTTGAG- CGTCGCTTCC AGC || || |||| || |||||| || |||||| ||| Sbjct 6943 GA-GCTTGCC GCGGTTGAGG CGG-GCTTCC AGC'
+      rank: 500
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Pseudoxanthomonas
+      - - Species
+        - Pseudoxanthomonas suwonensis
 - id: tree_modal
   assertions:
   - id: title
@@ -256,6 +5369,11 @@ components:
   - id: min_node
     type: min
     value: null
+  - id: tree
+    type: exact
+    value:
+      present: false
+      leaves: []
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -294,3 +5412,7 @@ components:
   - id: match_identity
     type: list
     value: []
+  - id: row_order
+    type: exact
+    value:
+    - Xanthomonas gyrase B
