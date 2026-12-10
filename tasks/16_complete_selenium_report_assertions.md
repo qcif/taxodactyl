@@ -8,41 +8,23 @@
 
 ## Overview
 
-The 2026-12-10 promotion follow-up adds section 12. Six reported differences
-are new chart keys, not individual added species. Read-only inspection of the
-task branch confirms each key is absent from both baseline maps. Promotion
-currently refuses these keys as requiring reviewed ingest, then excludes chart
-assertions from generic promotion. Add an explicit reviewed path to accept a
-new chart's membership and sampled counts together. No real fixture promotion
-is authorised by this planning request. Implementation authorization: explicitly granted on 2026-12-10. The agent
-writes/runs tests on temporary copies; the user approves real fixture changes.
+Task 16 adds complete Selenium checks for values displayed in the 20 core
+workflow reports. Core nf-test retains workflow rules and raw-file integrity
+checks. Selenium covers report tables, flags, source records, coverage charts
+and tree labels, with readable HTML/CSV differences and an Actions summary.
+Coverage charts compare complete species membership and up to three fixed
+species counts. Reviewed promotion supports changed selections and new charts.
 
-The 2026-12-10 addition requests a short Selenium result summary on the GitHub
-Actions run page, appended to `$GITHUB_STEP_SUMMARY` by
-`.github/workflows/nf-test.yml`, alongside the existing core assertion summary.
-Section 11 defines this scope. Implementation authorization: explicitly granted
-on 2026-12-10 through speckit-implement. The agent will write and run focused tests;
-the user will review the summary and any unexpected drift.
+Sections 1–12 have been implemented. The latest recorded local validation
+passed 127 assertion tests and 3 workflow tests. Temporary copies of the five
+reported samples accepted all six new chart pairs, and repeat runs found no
+drift. Real-fixture acceptance, manual review and close-out after code review
+remain pending. Historical browser failures and their classifications remain
+in Outcomes; these checks do not establish a new full-suite or remote CI pass.
 
-The 2026-12-08 revision adds reviewed replacement of vanished chart selections,
-species and column labels in differences, a 10% margin for verified live database
-record counts in tables, and a CSV alongside the Selenium review HTML. Sections
-7–10 define these additions and supersede earlier blanket preservation rules
-only for their explicitly named comparison changes. Existing expected numeric
-values remain unchanged. Testing ownership for the added scope is recorded below;
-issue #380 and close-out after code review remain unchanged.
-
-The implementation in sections 1–12 is complete in the pre-rebase task branch.
-Latest local validation: 127 assertion tests and 3 workflow tests passed. The
-five reported samples were promoted on temporary copies; all six new chart
-pairs persisted, and repeat runs found no drift. Real-fixture acceptance,
-manual review and close-out after code review remain pending. Historical
-browser failures and their classifications remain in Outcomes; these local
-checks do not establish a new full-suite or remote CI pass.
-
-This brief is authoritative on the task branch. During the current paused
-rebase it describes the completed branch-tip work, including commits still
-waiting to be replayed. Resolving this document does not complete the rebase.
+This brief is authoritative on the task branch. The rebase onto main is now
+complete. Recorded validation predates that rebase; this planning cleanup
+changes no implementation or expectations and does not rerun those suites.
 
 ## Source material
 
@@ -479,23 +461,8 @@ No new suite, workflow or parallel agents are needed.
 
 ## Testing decision
 
-**2026-12-10 section 12: agreed.** The user explicitly chose agent-written/run
-regression tests and browser validation on temporary copies of the five samples.
-The user reviews drift and approves real fixture/reference changes. No actual
-fixture promotion, snapshot acceptance or flag-baseline replacement is
-included. Implementation is explicitly authorised through speckit-implement.
-
-**2026-12-10 section 11: agreed.** The user chose “Agent writes/runs focused
-tests; I review the summary and any unexpected drift.” After implementation
-is authorised, the agent extends summary-rendering checks in
-`test/selenium/test_assertions.py` and workflow regression checks in
-`scripts/tests/test_nf_test_workflow.py`, and runs those checks. The user owns
-manual review of the displayed Actions summary and unexpected output drift.
-No snapshot, flag baseline or Selenium fixture updates are authorised by this
-addition; unexpected expected-result changes require user review and approval.
-This decision covers section 11; sections 7–10 retain their separately recorded
-agreed testing allocation. Implementation authorization: explicitly granted
-on 2026-12-10 through speckit-implement.
+The agreed allocation below is unchanged. This cleanup adds no scope or test
+requirements. Implementation authorization is separate from fixture acceptance.
 
 | Scope / decision date | Agent responsibility | User responsibility / baseline limits |
 | --- | --- | --- |
@@ -652,33 +619,7 @@ The handoff to the user includes source report paths/digests, available historic
 
 ## Close-out
 
-- [ ] `spec/tests.md` TST-031/TST-033: document explicitly reviewed new chart
-  pairs, initial sampled-count confirmation, current provenance resolution and
-  unresolved-chart reporting; retain exact membership and 10% count tolerance.
-- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain how to accept a
-  newly observed chart and verify it on a repeat run. `README.md`: None — no
-  top-level invocation changes.
-- [ ] `spec/defects.md`: None for section 12 — no matching defect ID identified;
-  the promotion gap is tracked by this task and #380.
-- [ ] `tasks/changelog.md`: “Allow reviewed promotion of new Selenium coverage
-  charts with paired membership and sampled counts (#380).”
-
-- [ ] `spec/tests.md` TST-040: document Selenium's appended Actions summary,
-  report-test outcome counts, pytest-status authority and unavailable-result
-  fallback; TST-024: add retained `selenium-summary.md` to run evidence.
-- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain where to find
-  the Selenium summary on the Actions run page and the detailed review artifacts.
-- [ ] `tasks/changelog.md`: add “Show a short Selenium result summary on the
-  GitHub Actions run page alongside core assertions (#380).”
-- [ ] `spec/tests.md` TST-031: document reviewed chart reselection, named row/column diagnostics and CSV schema/default paths; TST-033: add explicitly mapped table DB-record leaf tolerance and strict promotion behavior; TST-040: document CSV artifact retention without changing Selenium's CI gate.
-- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain accepting legitimate disappearance, reviewing new first/middle/last selections, reading named tolerant differences, and locating/downloading `review.csv` beside HTML. No README change is needed for these test-tool additions.
-- [ ] `tasks/changelog.md`: include “Add reviewed coverage species reselection, named table differences, tolerant database record counts and a Selenium review CSV (#380)” in this task's release note.
-
-- [ ] `spec/tests.md` TST-030/TST-031: document report-value assertions in existing components, the fixed diverse 20-hit-per-sample detail limit (all if fewer), exact collection semantics, explicit empty/missing handling and per-field provenance. TST-033: document the same rounded ±10% tolerance for species-keyed sampled related/country counts. TST-030/TST-031: document fixed baseline first/middle/last selection, full unordered species membership, duplicate detection and grouped missing/unexpected diagnostics; preserve exact semantics elsewhere. TST-036: confirm the existing core/Selenium responsibility split. Remove TST-G-011 only when the coverage inventory and accepted validation evidence establish it is resolved; otherwise narrow it accurately.
-- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain how to run the report checks, inspect grouped missing/unexpected species and named tolerant counts, and review the scoped chart migration without replacing unrelated expected values. `README.md`: None — no workflow invocation or user-facing output contract change.
-- [ ] `spec/defects.md`: None — TST-G-011 is tracked in `spec/tests.md`, with no corresponding defect row found. Do not remove unrelated defects such as P3-D-008.
-- [ ] `tasks/changelog.md`: “Expand Selenium checks for complete report values across all core samples while preserving existing assertion baselines (#380).”
-- [ ] Task status: after accepted code review and close-out, mark done and move to `tasks/completed/16_complete_selenium_report_assertions.md`; remove its entry from `tasks/active.md` if activated. Before close-out, completed code remains `awaiting-close-out` in the active index.
+Close-out remains **after-code-review**. These items are planned, not completed.
 
 - [ ] `spec/tests.md` TST-030/TST-031: document report-value coverage in existing
   components, fixed diverse 20-hit detail selections (all when fewer), strict
@@ -1334,6 +1275,9 @@ this cleanup.
 
 ### Consolidation and report coverage, 2026-12-06
 
+Initial implementation was authorised and performed on 2026-12-04 in the
+task branch and worktree. The following consolidation retains that work.
+
 The revised brief was authorised on 2026-12-06 and implemented in the existing
 `task-16-complete-selenium-report-assertions` branch and worktree. It builds on
 implementation commit `c683fab` and retains the two pre-existing local fixes
@@ -1420,7 +1364,7 @@ skill's handoff text as destination/push authorization. No push or PR
 creation occurred. The user has been asked to approve this concrete branch.
 
 
-### coverage-chart revision, 2026-12-07
+### Coverage-chart revision, 2026-12-07
 
 The user authorised implementation of the newest brief on 2026-12-07. The
 planning brief was committed on main as `1b8fe12` and merged into the existing
@@ -1480,7 +1424,7 @@ created and the branch has not been merged into main.
 Coverage-chart implementation commit: `892a497`. Status: awaiting close-out
 after code review.
 
-## Outcomes — review and promotion revision, 2026-12-08
+### Review and promotion revision, 2026-12-08
 
 The user authorised implementation of sections 7–10 and chose implementer-run
 and implementer-written automated checks, with user review of drift and
@@ -1569,7 +1513,7 @@ and no PR was created for this revision. The close-out check will fail until
 close-out is done after code review.
 
 
-## Outcomes — Actions summary, 2026-12-10
+### Actions summary, 2026-12-10
 
 Section 11 was explicitly authorised and implemented in the existing task
 worktree. Sections 7–10 were already implemented. The renderer accepts
@@ -1609,7 +1553,7 @@ remain unresolved. The earlier recorded push rejection remains in force;
 no push was retried. Explicit permission to push is still needed.
 
 
-## Outcomes — new chart promotion, 2026-12-10
+### New chart promotion, 2026-12-10
 
 Section 12 was authorised through speckit-implement. The user explicitly
 approved agent-written/run tests and browser validation on temporary copies,
@@ -1667,80 +1611,3 @@ these show baseline additions, not a pytest result. Actual browser repeat-run
 outcomes are in `results.json` and the transcript. Real fixture acceptance and
 remote CI remain pending; implementation and available local validation are
 complete.
-
-
-### Initial implementation evidence, 2026-12-04
-
-Implementation authorized and performed on 2026-12-04 in
-`.worktrees/task-16-complete-selenium-report-assertions`, branch
-`task-16-complete-selenium-report-assertions`.
-
-- Removed the aggregate component from fixtures, collector orchestration,
-  observations, schema and provenance. New fields now belong to the original
-  input, overview, candidate, BLAST, publication, coverage, tree and TOI
-  components. The field mapping and excluded overlaps are in
-  `test/selenium/coverage.md`.
-- Preserved every pre-task assertion value, type, tolerance, date and row.
-  Additions were inserted into the original YAML text; original assertions
-  were not regenerated. `test/selenium/consolidation.json` records the
-  authoritative legacy assertions and discarded overlapping values,
-  including differences within legacy tolerances and blank values.
-- Recorded the brief's fixed selections in `test/selenium/hit_selection.json`.
-  All 20 samples have exactly 20 selected hits except the two-hit sample.
-  Every source missing-rank pattern is represented. Browser selection uses
-  accession identity; expected detail records also verify original rank.
-  Complete accession membership/order and later row values remain checked.
-  Legacy first-hit cell and taxonomy assertions remain authoritative.
-- Kept new source associations, flag 4, coverage membership and unavailable
-  states, flag 5.3, chart series, displayed percentages, map outcomes and tree
-  leaves in their established components. Added named publication rows for
-  five samples with empty legacy groups, covering their empty source lists.
-  New observations are associated with candidate or coverage target names.
-- Verified all 20 source SHA-256 digests and compared new source values with
-  the independent HTML audit. The audit treats equivalent decimal/scientific
-  E-value notation numerically; literal browser expectations are unchanged.
-  No core fixtures, flag files, snapshots, reference HTMLs or nested Selenium
-  test fixtures changed. No production report code changed.
-- Added grouped-field serialization/missing-field tests and selection guards.
-  Browser mutations cover selected non-first alignment and taxonomy, an
-  unselected hit accession, source accession, flags 4/5.3, a later country
-  chart bar, a tree leaf, a missing section and an extra target.
-
-Validation results are recorded below. Manual
-user review of the new expectations and preserved drift remains pending.
-Every close-out checklist item above is deferred under the brief's
-`after-code-review` decision; no spec, public documentation, defect or
-changelog close-out edits were made.
-
-Final focused validation: 26 assertion/selection tests and all 10 browser
-mutation tests passed. Both CI-gate regression tests passed. Python syntax,
-new helper docstrings and `git diff --check` passed. The source suite completed
-all 20 samples: 7 passed and 13 failed, with no collector errors. Its failures
-are 102 preserved legacy differences and 31 selected-hit taxonomy differences
-across four samples. No other new field differs from its audited source.
-The known null-taxonomy rendering defect remains a failing regression by the
-prior user decision; no sample, rank or check is skipped or marked xfail.
-
-Full core nf-test remains unavailable locally: `nf-test.config` and
-`test/core/nextflow.config` still contain `CUSTOMISE` paths, and
-`test/core/refdata` is absent. Core validation needs the configured CI route.
-No Nextflow files were edited. No extension hooks are configured.
-
-Source evidence is in `/tmp/task16-final-source-validation/`; reference
-evidence is retained separately in `/tmp/task16-final-reference-validation/`.
-Each contains per-part pytest logs and merged JSON/HTML review artifacts.
-`test/selenium/test-report.json` and `test/selenium/review.html` contain the
-final source results, rendered with `python testkit.py render`.
-Mutation evidence is in `/tmp/task16-final-mutations/`.
-Earlier `/tmp/task16-revision-*` results are intermediate validation, not the
-final evidence. New expectations and unresolved legacy drift still require
-manual acceptance.
-
-Final reference compatibility: all 20 samples completed, 1 passed and 19
-failed, with no collector errors. Every legacy assertion passed against its
-reference HTML. All 26,937 leaf differences belong to new fields derived from
-the designated November reports; reference files were not refreshed. Each
-validation directory also contains `summary.json` and
-`classified-differences.json`, separating legacy, selected-taxonomy and other
-new-field differences. Implementation and required available local validation
-are complete; manual acceptance and close-out remain pending.
