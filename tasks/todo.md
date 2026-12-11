@@ -51,3 +51,10 @@ One bullet per item: what needs doing and why, its origin
   (P3-D-008). Task 12's core check `C.pmi` deliberately fails until this is
   fixed (user decision). Add a Python unit test. Origin: task
   12_core_nf_test_assertions, 2026-11-23.
+- Handle partial species-ID drift in country coverage (5.3): when some, but
+  not all, GBIF occurrence species facets fail to match a relative's v1 COL
+  `taxonID` (`RelatedTaxaGBIF.for_country`), those in-country species are
+  dropped. Task 17 only logs a warning for this (it raises only when none
+  match). Consider re-matching unmatched facet IDs by name via
+  `/v2/species/match`, or reporting the shortfall in the report. Origin: task
+  17_gbif_occurrence_taxon_ids, #388, 2026-12-10.
