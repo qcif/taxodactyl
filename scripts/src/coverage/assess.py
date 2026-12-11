@@ -348,13 +348,14 @@ def _draw_occurrence_maps(
                 message=img_msg,
             )
         else:
-            logger.info(
-                f"Writing occurrence map for"
-                f" '{target}' (taxon key: {gbif_target.key}) to file"
-                f" '{path}'..."
-            )
             try:
-                draw_occurrence_map(gbif_target.record.taxon_id, path)
+                occurrence_id = gbif_target.occurrence_taxon_id
+                logger.info(
+                    f"Writing occurrence map for"
+                    f" '{target}' (taxon key: {gbif_target.key}, occurrence"
+                    f" COL ID: {occurrence_id}) to file '{path}'..."
+                )
+                draw_occurrence_map(occurrence_id, path)
             except Exception as e:
                 msg = ("Taxon distribution map could not be generated due to"
                        " an error in the GBIF occurrence.")

@@ -4,7 +4,7 @@ import logging
 import urllib.error
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-from src.gbif.relatives import RelatedTaxaGBIF
+from src.gbif.relatives import OccurrenceTaxonNotFound, RelatedTaxaGBIF
 from src.utils import errors
 from src.utils.config import Config
 from src.utils.flags import TARGETS
@@ -97,6 +97,14 @@ def parallel_process_tasks(
         try:
             country_results[gbif_taxon] = get_related_country_coverage(
                 gbif_taxon, country, related_result,
+            )
+        except OccurrenceTaxonNotFound as exc:
+            logger.warning(str(exc))
+            errors.write(
+                errors.LOCATIONS.DB_COVERAGE_RELATED_COUNTRY,
+                str(exc),
+                query_dir=query_dir,
+                context={'target': target},
             )
         except Exception as exc:
             msg = (
