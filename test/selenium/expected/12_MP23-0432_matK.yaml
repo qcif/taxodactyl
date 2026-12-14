@@ -1307,30 +1307,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Viridiplantae
-  - id: phylum
-    type: contains
-    value: Streptophyta
-  - id: class
-    type: contains
-    value: Magnoliopsida
-  - id: order
-    type: contains
-    value: Alismatales
-  - id: family
-    type: contains
-    value: Araceae
-  - id: genus
-    type: contains
-    value: Xanthosoma
-  - id: species
-    type: contains
-    value: Xanthosoma sagittifolium
   - id: selected_rows
     type: exact
     value:
@@ -1502,6 +1478,23 @@ components:
         CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2835 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2915 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2995 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 3075 TTTCATGGAA
         ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 3155 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 3235 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 3315 CATCTTGTAT CCAGCATT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Viridiplantae
+      - - Phylum
+        - Streptophyta
+      - - Class
+        - Magnoliopsida
+      - - Order
+        - Alismatales
+      - - Family
+        - Araceae
+      - - Genus
+        - Xanthosoma
+      - - Species
+        - Xanthosoma sagittifolium
     - accession: DQ401357
       alignment: 'HSP 1/1 Alignment length: 738 Identity: 100% E-value: 0 Bitscore: 1463.4 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1206 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1286 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1366 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1446 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1526 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1606 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1686 TTTCATGGAA

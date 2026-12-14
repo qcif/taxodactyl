@@ -4,7 +4,8 @@
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Pull request:** [#396](https://github.com/qcif/taxodactyl/pull/396) (draft)
 **Close-out:** after-code-review
-**New scope (2026-12-14):** Section 17 checks the BLAST hit count and existing selected hits.
+**New scope (2026-12-14):** Section 18 checks first-hit taxonomy exactly.
+**Implementation authorization:** Section 18 requested via speckit-implement. Leave changes uncommitted.
 **Implementation authorization:** Section 17 requested through speckit-implement. Do not commit.
 **Implementation authorization:** Section 16 implementation requested via speckit-implement. Leave changes uncommitted.
 **Implementation authorization:** section 14 authorised on 2026-12-14 through speckit-implement. The user accepted the proposed fixture migration and requested the repeated-target change.
@@ -708,7 +709,32 @@ hits stay unchanged. Publication source accession lists remain exhaustive.
    semantic diff and run git diff --check. No reference HTML, nf-test
    snapshot, flag or publication baseline changes. No drift promotion.
 
+### 18. Check first-hit taxonomy like every selected hit (2026-12-14)
+
+This supersedes the separate first-hit taxonomy checks. Keep the first
+row's other fields and alignment checks. Follow AGENTS.md.
+
+1. Verify rank 1 and the accession against each of the 20 fixtures in
+   `test/selenium/expected/*.yaml`. Move all eight original taxonomy values
+   in displayed order into the rank-one `blast_modal.selected_details`
+   record. Keep literal `No data`, fixed selections and all other values.
+2. Remove the standalone taxonomy fields from `test/selenium/lib/schema.py`
+   and their collector in `test/selenium/lib/candidate.py`. In
+   `test/selenium/lib/additions.py` retain the complete details provided by
+   `test/selenium/lib/complete.py` for every selection.
+3. Validation in `test/selenium/test_assertions.py` and
+   `test/selenium/test_report_mutations.py` checks all fixtures and proves
+   that appending text to a rank-one value fails exact comparison using
+   a temporary Scenario_01 copy. Review semantic diffs and run
+   `python -m flake8 --isolated test/selenium` before and after and
+   `git diff --check`. Preserve reference HTML and `expected/test/`.
+   No changes to production rendering, nf-test snapshots or flags.
+
 ## Testing decision
+
+Section 18 (2026-12-14) — The renewed implementation request covers the
+specified migration of existing values and local assertion and browser
+checks. The user retains review of drift and any new expected values.
 
 Section 17 (2026-12-14) — The user authorised the implementer to remove
 only the full BLAST lists and their field references from the 20 fixtures,
@@ -965,6 +991,11 @@ changes under the section 12 testing decision. Baseline promotion is not part
 of this planning change.
 
 ## Close-out
+
+- [ ] Section 18. Document uniform exact taxonomy checks in
+  `spec/tests.md` TST-030/031 and `docs/automated_testing.md`.
+  Include in `tasks/changelog.md` (#380). No root README or tracked defect
+  change applies. Keep the existing after-code-review handoff.
 
 - [ ] Section 17. Update `spec/tests.md` TST-030/031 and
   `docs/automated_testing.md` to describe exact hit totals and existing
@@ -1799,3 +1830,33 @@ The full browser suite was not rerun. Prior drift remains for user review.
 Reviewed the diff. Post-edit python -m flake8 --isolated test/selenium
 and git diff --check passed. No hooks applied. No drift promotion, staging,
 commit or close-out. Task 16 stays active pending review.
+
+
+### Section 18 preflight, 2026-12-14
+
+All 20 fixtures at 14ab83a select rank 1 with the same accession as the
+original first row. All eight values are available in each fixture. The
+three examples under expected/test remain outside the migration. Pre-edit
+isolated flake8 passed. No extension hooks or feature checklists apply.
+
+### Section 18 implementation and validation, 2026-12-14
+
+Moved 160 original taxonomy values into the first selected detail in
+20 fixtures. All selected hits now use the exact comparison for taxonomy.
+Removed the separate substring fields, collector helper and rank-one
+exception. The first row's other checks and fixed selections are unchanged.
+Compared the parsed fixtures against 14ab83a and verified all moved values
+and all remaining data. Total size fell from 2,128,221 to 2,125,661 bytes.
+
+Both new regression checks failed before implementation. All 152 assertion
+tests and five focused Chrome tests then passed, including the Scenario_01
+mutation appending text to the first species. A separate browser audit
+matched the rank, accession and eight taxonomy values for the first hit in
+each of the 20 checked-in reference reports. Evidence is in
+/tmp/task16-review-taxonomy/ (assertions.log, pytest.log, first-hits.log
+and rendered review artifacts). The full report suite was not repeated.
+
+Reviewed the diff. python -m flake8 --isolated test/selenium and
+git diff --check passed. No hooks applied. No drift promotion, reference
+HTML or example changes. Task 16 remains active for manual review and
+after-code-review close-out. Changes are uncommitted.

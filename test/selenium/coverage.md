@@ -41,7 +41,7 @@ the literal displayed notation.
 | Overview | `overview_tab.summary_rows`, `target_rows`, `explanations` | Flag codes, conclusion label and the first TOI match icon; species membership/order is retained |
 | Candidates | `candidate_tab.analysis_settings`, `explanations`, `plot`; `candidate_tab_table.row_order` | Legacy table cell values, threshold/count cells, and flag code |
 | TOIs | `toi_table.row_order` | Existing outcome/reasoning, flag, and table cell values |
-| Hits/details | `blast_modal.row_count`, `selected_rows`, `selected_details` | First-row cell values and first-hit taxonomy remain in legacy fields; alignment detail is new |
+| Hits/details | `blast_modal.row_count`, `selected_rows`, `selected_details` | First-row cells retain their original checks. Every selected hit has exact alignment and taxonomy checks. |
 | Publications | `publication_modal.subjects` and `candidates[].details`, keyed by candidate name | Existing modal title/source count; flag 4 occurs once, outside explanatory text |
 | Coverage | `database_coverage.targets`, each role's `details`, `chart_species` and `chart_counts`, keyed by target and chart | Titles, target/related totals, flags 5.1/5.2 and legacy country message remain; positional chart checks are replaced |
 | Tree | `tree_modal.tree` | Legacy title/minimum node checks remain; exact leaf mapping and explicit absence are new |

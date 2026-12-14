@@ -1025,30 +1025,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Insecta
-  - id: order
-    type: contains
-    value: Hymenoptera
-  - id: family
-    type: contains
-    value: Eurytomidae
-  - id: genus
-    type: contains
-    value: Bruchophagus
-  - id: species
-    type: contains
-    value: Bruchophagus muli
   - id: selected_rows
     type: exact
     value:
@@ -1220,6 +1196,23 @@ components:
         TATTTGTTGG TAGTGGTACA |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 254 GGATAAATAA CATAAGTTTT TGATTGTTAA TTCCAAGAAT TATATTATTA ATTTCTAGGA TATTTGTTGG TAGTGGTACA Query 321 GGTACTGGGT GGACTATTTA TCCTCCTTTA TCTGGAAATT TATTTCATAG AAGATCTTCA GTCGATTTAT CAATTTTTAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 334 GGTACTGGGT GGACTATTTA TCCTCCTTTA TCTGGAAATT TATTTCATAG AAGATCTTCA GTCGATTTAT CAATTTTTAG Query 401 ACTTCATATT GCTGGTATAA GATCTATTAT AGGTTCAATT AATTTTATTT CTACTGTTTT AAATATAAAA ATTTATAGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 414 ACTTCATATT GCTGGTATAA GATCTATTAT AGGTTCAATT AATTTTATTT CTACTGTTTT AAATATAAAA ATTTATAGGT Query 481 TTGAATTAAT TCCTTTATTT GCTTGATCTG TTTTATTGAC TGCTATTTTA TTATTATTAG CTTTACCTGT ATTAGCAGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 494 TTGAATTAAT TCCTTTATTT GCTTGATCTG
         TTTTATTGAC TGCTATTTTA TTATTATTAG CTTTACCTGT ATTAGCAGGG Query 561 GCTATTACAA TATTATTGTT TGACCGAAAT TTGAATACAT CATTTTTTGA TCCTGCCGGG GGTGGGGATC CAATTTTGTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| ||||| |||| |||||||||| Sbjct 574 GCTATTACAA TATTATTGTT TGACCGAAAT TTGAATACAT CATTTTTTGA TCCTGCTGGG GGTGGAGATC CAATTTTGTT Query 641 TCAACATTTA TTT |||||||||| ||| Sbjct 654 TCAACATTTA TTT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Hymenoptera
+      - - Family
+        - Eurytomidae
+      - - Genus
+        - Bruchophagus
+      - - Species
+        - Bruchophagus muli
     - accession: HM573979
       alignment: 'HSP 1/1 Alignment length: 433 Identity: 85.9% E-value: 1.87932e-101 Bitscore: 375.14 Query 218 TCCTGATATA GCATTTCCTC GGATAAATAA TATAAGTTTT TGATTGTTAA TTCCAAGAAT TATATTATTA ATTTCTAGAA |||||||||| || ||||||| | |||||||| |||||||||| ||||| ||| ||||||||| |||||||||| |||||||||| Sbjct 028 TCCTGATATA GCTTTTCCTC GAATAAATAA TATAAGTTTT TGATTATTAC CTCCAAGAAT TATATTATTA ATTTCTAGAA Query 298 TATTTGTTGG TAGTGGTACA GGTACTGGGT GGACTATTTA TCCTCCTTTA TCTGGAAATT TATTTCATAG AAGATCTTCA ||||| |||| ||| || || || || |||| | ||| |||| |||||||||| || ||||| | | |||||| || ||||| Sbjct 108 TATTTATTGG TAGGGGGACT GGGACGGGGT GAACTGTTTA TCCTCCTTTA TCCTCAAATT TGTCTCATAG TAGGCCTTCA Query 378 GTCGATTTAT CAATTTTTAG ACTTCATATT GCTGGTATAA GATCTATTAT AGGTTCAATT AATTTTATTT CTACTGTTTT || ||||||| | |||||| |||||| | ||||| |||| |||| ||||| |||||||||| ||||||||| |||| |||| Sbjct 188 GTTGATTTAT CGATTTTTTC TCTTCATTTA GCTGGGATAA GATCAATTAT AGGTTCAATT AATTTTATTA CTACAATTTT Query 458 AAATATAAAA ATTTATAGGT TTGAATTAAT TCCTTTATTT GCTTGATCTG
         TTTTATTGAC TGCTATTTTA TTATTATTAG |||||||||| ||||||| ||||| | || ||| |||||| |||||||| | ||||| || |||||||||| ||||||||| Sbjct 268 AAATATAAAA ATTTATAAAA TTGAAATTAT TCCATTATTT GCTTGATCAA TATTATTAAC TGCTATTTTA TTATTATTAT Query 538 CTTTACCTGT ATTAGCAGGG GCTATTACAA TATTATTGTT TGACCGAAAT TTGAATACAT CATTTTTTGA TCCTGCCGGG ||||||| || ||||| ||| || ||||| | ||||||| || ||| |||||| || ||||| | |||||||||| ||| | || Sbjct 348 CTTTACCAGT TTTAGCGGGG GCAATTACTA TATTATTATT TGATCGAAAT TTAAATACTT CATTTTTTGA CCCTTCAGGA Query 618 GGTGGGGATC CAATTTTGTT TCAACATTTA TTT || ||||||| | ||||| | |||||||||| ||| Sbjct 428 GGAGGGGATC CTATTTTATA TCAACATTTA TTT'

@@ -5554,30 +5554,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Insecta
-  - id: order
-    type: contains
-    value: Lepidoptera
-  - id: family
-    type: contains
-    value: Noctuidae
-  - id: genus
-    type: contains
-    value: Spodoptera
-  - id: species
-    type: contains
-    value: Spodoptera frugiperda
   - id: selected_rows
     type: exact
     value:
@@ -5749,6 +5725,23 @@ components:
         TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1739 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1819 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1899 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1979 TATCATTTGA
         TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA Query 561 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2059 GCTGGAGCTA TTACTATATT ACTTACTGAT CGAAATCTAA ATACATCATT TTTCGATCCT GCAGGAGGAG GTGATCCTAT Query 641 TCTTTATCAA CATTTATTT |||||||||| ||||||||| Sbjct 2139 TCTTTATCAA CATTTATTT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Noctuidae
+      - - Genus
+        - Spodoptera
+      - - Species
+        - Spodoptera frugiperda
     - accession: OL539304
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 99.8% E-value: 0 Bitscore: 1296.89 Query 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1 AACATTATAT TTTATTTTTG GAATTTGAGC AGGAATAGTA GGTACTTCTT TAAGTTTATT AATTCGAGCT GAATTAGGAA Query 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 CTCCAGGATC TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTAACA GCCCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGACTTG TACCTTTAAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA
         TTTCTAGTAG CATTGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TATAAATAAT ATAAGTTTTT GACTTTTACC CCCATCTTTA ACTTTATTAA TTTCTAGTAG CATTGTAGAA AATGGAGCAG Query 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GAACTGGATG AACAGTTTAC CCCCCCCTCT CCTCTAATAT TGCTCATGGT GGTAGTTCAG TAGATTTAGC TATTTTCTCA Query 401 CTTCATTTAG CTGGAATTTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CTTCATTTAG CTGGAA-TTT CATCTATTTT AGGAGCTATT AACTTTATTA CCACTATTAT TAATATACGA TTAAATAATT Query 481 TATCATTTGA TCAAATACCT TTATTTATTT GAGCTGTAGG TATTACCGCA TTTTTATTAT TATTATCTTT ACCTGTTTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TATCATTTGA

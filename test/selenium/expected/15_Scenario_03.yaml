@@ -635,30 +635,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Insecta
-  - id: order
-    type: contains
-    value: Lepidoptera
-  - id: family
-    type: contains
-    value: Pieridae
-  - id: genus
-    type: contains
-    value: Leptidea
-  - id: species
-    type: contains
-    value: Leptidea sinapis
   - id: selected_rows
     type: exact
     value:
@@ -830,6 +806,23 @@ components:
         CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 ATTTGATCAA
         ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea sinapis
     - accession: GU669777
       alignment: 'HSP 1/1 Alignment length: 649 Identity: 99.8% E-value: 0 Bitscore: 1279.05 Query 4 ATATTTTATC TTTGGAATTT GAGCTGGTAT AGTAGGAACT TCATTAAGTT TATTAATTCG AACAGAGTTA GGAAATCCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 1 ATATTTTATC TTTGGAATTT GAGCTGGTAT AGTAGGAACT TCATTAAGTT TATTAATTCG AACAGAATTA GGAAATCCTG Query 84 GATCTTTAAT TGGAGATGAT CAAGTTTATA ATACTATTGT TACTGCTCAT GCTTTTATCA TAATTTTTTT TATAGTAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 GATCTTTAAT TGGAGATGAT CAAGTTTATA ATACTATTGT TACTGCTCAT GCTTTTATCA TAATTTTTTT TATAGTAATA Query 164 CCAATCATAA TTGGAGGATT CGGAAATTGA TTAATTCCTT TAATACTTGG AGCTCCAGAT ATAGCTTTCC CCCGTATAAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 CCAATCATAA TTGGAGGATT CGGAAATTGA TTAATTCCTT TAATACTTGG AGCTCCAGAT ATAGCTTTCC CCCGTATAAA Query 244 TAATATAAGT TTCTGAATAC TCCCCCCCTC TCTTTTAATT TTAATTACAA
         GAAGTGTAGT AGAAAATGGA GCAGGTACTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TAATATAAGT TTCTGAATAC TCCCCCCCTC TCTTTTAATT TTAATTACAA GAAGTGTAGT AGAAAATGGA GCAGGTACTG Query 324 GATGAACAGT TTATCCCCCG CTTTCATCTA ATATTGCTCA TAGAGGATCA TCAGTTGATT TAGCTATTTT TTCCCTTCAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GATGAACAGT TTATCCCCCG CTTTCATCTA ATATTGCTCA TAGAGGATCA TCAGTTGATT TAGCTATTTT TTCCCTTCAT Query 404 TTAGCTGGAA TTTCCTCTAT TCTTGGGGCA ATTAATTTTA TTACAACCAT TATTAATATA CGAATTAATA ATTTATCATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TTAGCTGGAA TTTCCTCTAT TCTTGGGGCA ATTAATTTTA TTACAACCAT TATTAATATA CGAATTAATA ATTTATCATT Query 484 TGATCAAATA CCTTTATTTG TATGAGCCGT AGGAATTACA GCTTTATTAC TTTTATTATC TCTTCCTGTT TTAGCTGGAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TGATCAAATA

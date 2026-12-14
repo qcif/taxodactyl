@@ -36,6 +36,15 @@ MUTATIONS = [
         ),
     ),
     (
+        "hit_details",
+        (
+            "const original = showBlastHit; showBlastHit = function(i) {"
+            " original(i); if (i === 0)"
+            " document.querySelector('#selectedHitTaxonomy tr:last-child td')"
+            " .textContent += ' WRONG_TAXONOMY'; };"
+        ),
+    ),
+    (
         "hits",
         (
             "document.querySelectorAll('#blastHitsModal"
@@ -93,6 +102,7 @@ MUTATIONS = [
     ids=[
         "selected-alignment",
         "selected-taxonomy",
+        "first-hit-taxonomy",
         "missing-hit-row",
         "source-accession",
         "flag-4",

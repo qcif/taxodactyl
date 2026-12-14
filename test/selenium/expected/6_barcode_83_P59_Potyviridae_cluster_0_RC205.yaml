@@ -1003,30 +1003,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: No data
-  - id: kingdom
-    type: contains
-    value: Orthornavirae
-  - id: phylum
-    type: contains
-    value: Pisuviricota
-  - id: class
-    type: contains
-    value: Stelpaviricetes
-  - id: order
-    type: contains
-    value: Patatavirales
-  - id: family
-    type: contains
-    value: Potyviridae
-  - id: genus
-    type: contains
-    value: Potyvirus
-  - id: species
-    type: contains
-    value: Potyvirus batataplumei
   - id: selected_rows
     type: exact
     value:
@@ -1189,6 +1165,23 @@ components:
       alignment: 'HSP 1/1 Alignment length: 327 Identity: 100% E-value: 0 Bitscore: 648.692 Query 1042 CTCAAGAACA GTTTCAAGCA TGGTATGAAG GAGTGAAAGG GGACTATGGT GTTGACGATA CAGGAATGGG GATCTTATTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0001 CTCAAGAACA GTTTCAAGCA TGGTATGAAG GAGTGAAAGG GGACTATGGT GTTGACGATA CAGGAATGGG GATCTTATTG Query 1122 AATGGATTAA TGGTTTGGTG CATTGAAAAT GGCACATCCC CAAATATAAA TGGTGTGTGG ACAATGATGG ATGGTGATGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0081 AATGGATTAA TGGTTTGGTG CATTGAAAAT GGCACATCCC CAAATATAAA TGGTGTGTGG ACAATGATGG ATGGTGATGA Query 1202 GCAAGTGACA TATCCAATTA AACCATTGTT GGACCATGCA GTGCCTACTT TTAGGCAGAT TATGACGCAC TTCAGTGACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0161 GCAAGTGACA TATCCAATTA AACCATTGTT GGACCATGCA GTGCCTACTT TTAGGCAGAT TATGACGCAC TTCAGTGACG Query 1282 TTGCTGAAGC TTACATAGAG ATGCGAAACC GTACAAAGGC
         ATACATGCCA AGGTATGGTC TACAACGTAA TTTGACTGAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 0241 TTGCTGAAGC TTACATAGAG ATGCGAAACC GTACAAAGGC ATACATGCCA AGGTATGGTC TACAACGTAA TTTGACTGAT Query 1362 ATGAGTC ||||||| Sbjct 0321 ATGAGTC'
       rank: 1
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Pisuviricota
+      - - Class
+        - Stelpaviricetes
+      - - Order
+        - Patatavirales
+      - - Family
+        - Potyviridae
+      - - Genus
+        - Potyvirus
+      - - Species
+        - Potyvirus batataplumei
     - accession: AJ781776
       alignment: 'HSP 1/1 Alignment length: 1813 Identity: 98.8% E-value: 0 Bitscore: 3427.82 Query 1 GGAATAATAG CGGACAGCCA TCCACTGTGG TTGATAACAC ACTTATGGTT GTGTTAGCAG TACACTACAC ACTGCTGAAA |||| ||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2 GGAACAATAG TGGGCAGCCA TCCACTGTGG TTGATAACAC ACTTATGGTT GTGTTAGCAG TACACTACAC ACTGCTGAAA Query 81 CTAGGTGTTC AGGAGAGCGA GTTTGATGAA TGCTGCATCT TTTTCGCGAA TGGAGATGAT CTATTACTGG CAATGAGGCC |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 82 CTAGGTGTTC AGGAGAGCGA GTTTGATGAA TGCTGCGTCT TTTTCGCGAA TGGAGATGAT CTATTACTGG CAATGAGGCC Query 161 AGACACAGCT CATTTACTGG ATAAGTTTAG TGAGTGCTTT TCAGAGTTGG GACTCAATTA TGATTTTTCG TCGCGAACCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| ||||||||| |||||||||| Sbjct 162 AGACACAGCT CATTTACTGG ATAAGTTTAG TGAGTGCTTT TCAGAGTTAG GACTCAATTA TGATTTTTCA TCGCGAACCA Query 241 GTAAGAAAGA AGAGCTATGG TTTATGTCAC ACTGCGGAGT GAAACGTGAT
         GGAATATTCA TACCGAAGCT GGAGCCTGAG |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 242 GTAATAAAGA AGAGCTATGG TTTATGTCAC ACTGCGGAGT GAAACGTGAT GGAATATTCA TACCGAAGCT GGAGCCTGAG Query 321 AGAATTGTCT CCATTCTTGA ATGGGATCGC TCACACGAAC CGATTCATCG ATTGGAAGCA ATATGTGCTG CGATGGTAGA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 322 AGAATTGTCT CCATTCTTGA ATGGGATCGC TCACACGAAC CGATCCATCG ATTGGAAGCA ATATGTGCTG CGATGGTAGA Query 401 ATCATGGGGT TATGATGAAC TTCTTCATCA TATCAGAAAA TTCTATGCAT GGGTATTGGG CCAAGCCCCA TACAATGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 402 ATCATGGGGT TATGATGAAC TTCTTCATCA TATCAGAAAA TTCTATGCAT GGGTATTGGA CCAAGCCCCA TACAATGAAT Query 481 TAGCACGAAG TGGGAAGGCA CCATACATAG CTGAAACTGC ACTTAAAGCA CTCTATACTG GAGTCCAACC TAGTGCTTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 482 TAGCACGAAG TGGGAAGGCA

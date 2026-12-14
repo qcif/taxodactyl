@@ -202,6 +202,8 @@ the two-hit sample. [Selection notes](hit_selection.md) explain each choice.
 The tests check the exact row count and cell values for the first row,
 last row and all selected hits. Replacing or reordering accessions on other
 rows can go undetected if the count and checked hits stay the same.
+Every selected hit, including the first, must match all eight taxonomy
+ranks exactly. A missing rank must display `No data`.
 All publication groups retain their complete accession lists.
 
 Lists retain their order and duplicates. Empty lists and false values are

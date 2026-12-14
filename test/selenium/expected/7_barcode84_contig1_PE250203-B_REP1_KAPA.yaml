@@ -1079,30 +1079,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Insecta
-  - id: order
-    type: contains
-    value: Lepidoptera
-  - id: family
-    type: contains
-    value: Lycaenidae
-  - id: genus
-    type: contains
-    value: Euchrysops
-  - id: species
-    type: contains
-    value: Euchrysops cnejus
   - id: selected_rows
     type: exact
     value:
@@ -1274,6 +1250,23 @@ components:
         TTCAAGAAGA ATTGTAGAAA ATGGAGCAGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 242 ATAAATAATA TAAGATTTTG ATTATTACCC CCATCACTAA TATTACTAAT TTCAAGAAGA ATTGTAGAAA ATGGAGCAGG Query 321 AACTGGATGA ACAGTGTACC CCCCTCTGTC ATCTAATATT GCTCATAGTG GATCTTCCGT TGATCTAGCA ATCTTCTCTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 322 AACTGGATGA ACAGTGTACC CCCCTCTGTC ATCTAATATT GCTCATAGTG GATCTTCCGT TGATCTAGCA ATCTTCTCTC Query 401 TTCATTTAGC AGGAATTTCA TCAATTTTAG GAGCCATTAA CTTTATCACA ACTATTATTA ATATAAAAGT AAATAATTTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 402 TTCATTTAGC AGGAATTTCA TCAATTTTAG GAGCCATTAA CTTTATCACA ACTATTATTA ATATAAAAGT AAATAATTTA Query 481 TCTTTTGATC AAATATCATT ATTTATTTGA GCTGTTGGTA TTACTGCATT ATTATTATTA TTATCTTTAC CAGTATTAGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 482 TCTTTTGATC
         AAATATCATT ATTTATTTGA GCTGTTGGTA TTACTGCATT ATTATTATTA TTATCTTTAC CAGTATTAGC Query 561 TGGAGCTATT ACAATATTAT TAACAGATCG TAATTTAAAC ACATCATTTT TTGACCCCGC TGGAGGAGGA GACCCAATTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 562 TGGAGCTATT ACAATATTAT TAACAGATCG TAATTTAAAC ACATCATTTT TTGACCCCGC TGGAGGAGGA GACCCAATTC Query 641 TTTATCAACA TTTATTTTGA TTTTT |||||||||| |||||||||| ||||| Sbjct 642 TTTATCAACA TTTATTTTGA TTTTT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Lycaenidae
+      - - Genus
+        - Euchrysops
+      - - Species
+        - Euchrysops cnejus
     - accession: KJ402179
       alignment: 'HSP 1/1 Alignment length: 597 Identity: 99.8% E-value: 0 Bitscore: 1175.97 Query 34 ATATTAGGAA CATCATTAAG TATTTTAATT CGTATAGAAT TGGGAACTCC TGGATCTTTA ATCGGGGATG ATCAAATCTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 01 ATATTAGGAA CATCATTAAG TATTTTAATT CGTATAGAAT TGGGAACTCC TGGATCTTTA ATCGGGGATG ATCAAATCTA Query 114 TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTAA TACCTATTAT AATTGGAGGG TTTGGAAATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTAA TACCTATTAT AATTGGAGGG TTTGGAAATT Query 194 GATTAATTCC TCTAATATTA GGAGCACCTG ACATAGCTTT CCCACGAATA AATAATATAA GATTTTGATT ATTACCCCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| Sbjct 161 GATTAATTCC TCTAATATTA GGAGCACCTG ACATAGCTTT CCCACGAATA AATAATATAA GATTTTGATT ACTACCCCCA Query 274 TCACTAATAT TACTAATTTC AAGAAGAATT GTAGAAAATG GAGCAGGAAC
         TGGATGAACA GTGTACCCCC CTCTGTCATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TCACTAATAT TACTAATTTC AAGAAGAATT GTAGAAAATG GAGCAGGAAC TGGATGAACA GTGTACCCCC CTCTGTCATC Query 354 TAATATTGCT CATAGTGGAT CTTCCGTTGA TCTAGCAATC TTCTCTCTTC ATTTAGCAGG AATTTCATCA ATTTTAGGAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TAATATTGCT CATAGTGGAT CTTCCGTTGA TCTAGCAATC TTCTCTCTTC ATTTAGCAGG AATTTCATCA ATTTTAGGAG Query 434 CCATTAACTT TATCACAACT ATTATTAATA TAAAAGTAAA TAATTTATCT TTTGATCAAA TATCATTATT TATTTGAGCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CCATTAACTT TATCACAACT ATTATTAATA TAAAAGTAAA TAATTTATCT TTTGATCAAA TATCATTATT TATTTGAGCT Query 514 GTTGGTATTA CTGCATTATT ATTATTATTA TCTTTACCAG TATTAGCTGG AGCTATTACA ATATTATTAA CAGATCGTAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 GTTGGTATTA

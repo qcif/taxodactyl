@@ -1269,30 +1269,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: No data
-  - id: kingdom
-    type: contains
-    value: Orthornavirae
-  - id: phylum
-    type: contains
-    value: Kitrinoviricota
-  - id: class
-    type: contains
-    value: Alsuviricetes
-  - id: order
-    type: contains
-    value: Tymovirales
-  - id: family
-    type: contains
-    value: Betaflexiviridae
-  - id: genus
-    type: contains
-    value: Vitivirus
-  - id: species
-    type: contains
-    value: Vitivirus epsilonvitis
   - id: selected_rows
     type: exact
     value:
@@ -1454,6 +1430,23 @@ components:
     - accession: LC746750
       alignment: 'HSP 1/1 Alignment length: 195 Identity: 100% E-value: 1.37425e-105 Bitscore: 387.033 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 7046 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT Query 81 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 7126 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG Query 161 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC |||||||||| |||||||||| |||||||||| ||||| Sbjct 7206 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC'
       rank: 1
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - Orthornavirae
+      - - Phylum
+        - Kitrinoviricota
+      - - Class
+        - Alsuviricetes
+      - - Order
+        - Tymovirales
+      - - Family
+        - Betaflexiviridae
+      - - Genus
+        - Vitivirus
+      - - Species
+        - Vitivirus epsilonvitis
     - accession: JX570675
       alignment: 'HSP 1/1 Alignment length: 195 Identity: 100% E-value: 1.37425e-105 Bitscore: 387.033 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT Query 81 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 644 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG Query 161 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC |||||||||| |||||||||| |||||||||| ||||| Sbjct 724 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC'
       taxonomy:

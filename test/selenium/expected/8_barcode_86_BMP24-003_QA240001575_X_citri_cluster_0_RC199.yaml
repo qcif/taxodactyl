@@ -2351,30 +2351,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Bacteria
-  - id: kingdom
-    type: contains
-    value: Pseudomonadati
-  - id: phylum
-    type: contains
-    value: Pseudomonadota
-  - id: class
-    type: contains
-    value: Gammaproteobacteria
-  - id: order
-    type: contains
-    value: Lysobacterales
-  - id: family
-    type: contains
-    value: Lysobacteraceae
-  - id: genus
-    type: contains
-    value: Xanthomonas
-  - id: species
-    type: contains
-    value: Xanthomonas citri
   - id: selected_rows
     type: exact
     value:
@@ -2545,6 +2521,23 @@ components:
       alignment: 'HSP 1/1 Alignment length: 491 Identity: 100% E-value: 0 Bitscore: 973.783 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4761051 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4761131 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4761211 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4761291 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4761371 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4761451 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 4761531 ATCGAAGGCT T'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Xanthomonas
+      - - Species
+        - Xanthomonas citri
     - accession: CP062255
       alignment: 'HSP 1/1 Alignment length: 491 Identity: 100% E-value: 0 Bitscore: 973.783 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763131 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763211 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763291 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763371 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763451 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4763531 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 4763611 ATCGAAGGCT T'

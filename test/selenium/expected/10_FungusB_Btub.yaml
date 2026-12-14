@@ -603,30 +603,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Fungi
-  - id: phylum
-    type: contains
-    value: Ascomycota
-  - id: class
-    type: contains
-    value: Dothideomycetes
-  - id: order
-    type: contains
-    value: Botryosphaeriales
-  - id: family
-    type: contains
-    value: Botryosphaeriaceae
-  - id: genus
-    type: contains
-    value: Neofusicoccum
-  - id: species
-    type: contains
-    value: Neofusicoccum australe
   - id: selected_rows
     type: exact
     value:
@@ -789,6 +765,23 @@ components:
       alignment: 'HSP 1/1 Alignment length: 489 Identity: 100% E-value: 0 Bitscore: 969.819 Query 154 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC Query 234 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC Query 314 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG Query 394 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA
         CTCTCTCACT AATCGCACAA ACACGTAAAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCACT AATCGCACAA ACACGTAAAG Query 474 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG Query 554 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG Query 634 GTAACAACT ||||||||| Sbjct 481 GTAACAACT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum australe
     - accession: MT592740
       alignment: 'HSP 1/1 Alignment length: 650 Identity: 99.5% E-value: 0 Bitscore: 1265.18 Query 1 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 5 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA Query 81 CGGGGTCAAC ACCGCTGCGC ACTCGTGCTA ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 85 CGGGGTCAAC ACCGCTGCGC ACTCCTGCTA ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA Query 161 AGTCTCCTCA CATCCGCTGG AATCGCTGCA TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 165 AGTCTCCTCA CATCCGCTGG AATCGCTGCA TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG Query 241 TTGCCAAAAC ACCGCCGCTC CCGCGCTCCC GCTGACGCGA ATCGACACCG
         CAGGCAGACC ATTTCTGGCG AGCACGGCCT |||||||||| || ||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 245 TTGCCAAAAC ACTGCCGCTC CCGCGCCCCC GCTGACGCGA ATCGACACCG CAGGCAGACC ATTTCTGGCG AGCACGGCCT Query 321 GGACGGCTCT GGCGTGTAAG TCTGCGCCGT TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 325 GGACGGCTCT GGCGTGTAAG TCTGCGCCGT TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC Query 401 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 405 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA Query 481 ATCTTCTGAA CGCGCAGCAG GCGTCGAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 485 ATCTTCTGAA

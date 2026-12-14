@@ -741,30 +741,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: No data
-  - id: kingdom
-    type: contains
-    value: No data
-  - id: phylum
-    type: contains
-    value: No data
-  - id: class
-    type: contains
-    value: No data
-  - id: order
-    type: contains
-    value: No data
-  - id: family
-    type: contains
-    value: Avsunviroidae
-  - id: genus
-    type: contains
-    value: Pelamoviroid
-  - id: species
-    type: contains
-    value: Pelamoviroid malleusmali
   - id: selected_rows
     type: exact
     value:
@@ -926,6 +902,23 @@ components:
     - accession: OR889801
       alignment: 'HSP 1/1 Alignment length: 130 Identity: 96.2% E-value: 6.69568e-55 Bitscore: 218.541 Query 53 TCCAACCTCT TTTTCGGAAG AGGATACCGT ACTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC |||||||||| |||||| || |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 240 TCCAACCTCT GTTTCGGCAG AGGATACCGT GCTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC Query 133 CTATACATCC TCTCAGGCAT AGAGATGACC ATTTGCCTAG GGTGAGTCTT || | ||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 320 CTGTCCATCC TCTCAGGCAT AGAGATGACC ATTTGCCTAG GGTGAGTCTT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - No data
+      - - Kingdom
+        - No data
+      - - Phylum
+        - No data
+      - - Class
+        - No data
+      - - Order
+        - No data
+      - - Family
+        - Avsunviroidae
+      - - Genus
+        - Pelamoviroid
+      - - Species
+        - Pelamoviroid malleusmali
     - accession: PP915795
       alignment: 'HSP 1/1 Alignment length: 130 Identity: 96.2% E-value: 6.69568e-55 Bitscore: 218.541 Query 53 TCCAACCTCT TTTTCGGAAG AGGATACCGT ACTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC |||||||||| |||||| || |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 284 TCCAACCTCT GTTTCGGCAG AGGATACCGT GCTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC Query 133 CTATACATCC TCTCAGGCAT AGAGATGACC ATTTGCCTAG GGTGAGTCTT || | ||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 364 CTGTCCATCC TCTCAGGCAT AGAGATGACC ATTTGCCTAG GGTGAGTCTT'
       taxonomy:

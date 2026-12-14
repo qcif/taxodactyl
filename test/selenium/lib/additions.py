@@ -1,7 +1,6 @@
 """Project newly covered values without reasserting legacy cells or flags."""
 
 import re
-from copy import deepcopy
 
 from lib.report_helpers import coverage_subject
 from lib.table_layout import COVERAGE_LAYOUTS, TARGET_CELL_OFFSET
@@ -60,17 +59,13 @@ def membership(value):
 def hit_additions(rows, details):
     """Count all hits and retain selected rows, the last row and details."""
     fixed = {detail["accession"] for detail in details}
-    selected = deepcopy(details)
-    for detail in selected:
-        if detail.get("rank") == 1:
-            detail.pop("taxonomy", None)
     return {
         "row_count": len(rows),
         "selected_rows": [
             row for rank, row in enumerate(rows[1:], 2)
             if rank == len(rows) or row[1] in fixed
         ],
-        "selected_details": selected,
+        "selected_details": details,
     }
 
 

@@ -183,8 +183,14 @@ def test_all_sample_selections_match_fixture_membership():
         fixed = {entry["rank"]: entry["accession"] for entry in selection}
         assert len(fixed) == len(selection) == min(20, count)
         assert all(1 <= rank <= count for rank in fixed)
-        if 1 in fixed:
-            assert modal.accession.expected == fixed[1]
+        assert modal.accession.expected == fixed[1]
+        labels = [
+            "Domain", "Kingdom", "Phylum", "Class",
+            "Order", "Family", "Genus", "Species",
+        ]
+        assert all(not hasattr(modal, name.lower()) for name in labels)
+        for detail in modal.selected_details.expected:
+            assert [name for name, value in detail["taxonomy"]] == labels
         rows = modal.selected_rows.expected
         assert [int(row[0]) for row in rows] == sorted(
             (set(fixed) | {count}) - {1}
@@ -1359,6 +1365,18 @@ def test_repeated_related_chart():
         counts = chart_assertion("species_counts", {key: {"A": 100}},
                                  {key: rows})
         assert counts.is_drifted()
+
+
+def test_first_hit_taxonomy_is_exact():
+    """Extra text on a first-hit rank must appear in the differences."""
+    first = {"rank": 1, "accession": "A", "taxonomy": [["Genus", "Test"]]}
+    changed = {**first, "taxonomy": [["Genus", "Test extra"]]}
+    observed = hit_additions([["1", "A"]], [changed])["selected_details"]
+    assertion = exact([first], observed)
+    assert assertion.is_drifted()
+    assert [(old, new) for _, old, new in assertion.differences()] == [
+        ("Test", "Test extra")
+    ]
 
 
 def test_compact_hit_coverage():

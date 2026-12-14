@@ -62,17 +62,6 @@ def text_of(parent, selector):
     return parent.find_element(By.CSS_SELECTOR, selector).text.strip()
 
 
-def extract_taxonomy_value(modal, label):
-    for row in modal.find_elements(
-        By.CSS_SELECTOR, "#selectedHitTaxonomy tbody tr"
-    ):
-        header = row.find_element(By.CSS_SELECTOR, "th").text.strip()
-        value = row.find_element(By.CSS_SELECTOR, "td").text.strip()
-        if header == label:
-            return value if value else "No data"
-    return "No data"
-
-
 def _classification_counts(candidate_pane):
     counts = {"strong_hits": None, "moderate_hits": None, "weak_hits": None}
     table = candidate_pane.find_element(
@@ -282,14 +271,6 @@ class BlastModalCollector(Collector):
                 "coverage": float(strip_percent(cells[7].text)),
                 "alignment_text": alignment_rendered,
                 "char_more_than_10": len(cells[2].text.strip()) > 10,
-                "domain": extract_taxonomy_value(modal, "Domain"),
-                "kingdom": extract_taxonomy_value(modal, "Kingdom"),
-                "phylum": extract_taxonomy_value(modal, "Phylum"),
-                "class": extract_taxonomy_value(modal, "Class"),
-                "order": extract_taxonomy_value(modal, "Order"),
-                "family": extract_taxonomy_value(modal, "Family"),
-                "genus": extract_taxonomy_value(modal, "Genus"),
-                "species": extract_taxonomy_value(modal, "Species"),
             },
         )
         close_modal(modal, driver)

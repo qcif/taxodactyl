@@ -343,30 +343,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Arachnida
-  - id: order
-    type: contains
-    value: Trombidiformes
-  - id: family
-    type: contains
-    value: Eupodidae
-  - id: genus
-    type: contains
-    value: No data
-  - id: species
-    type: contains
-    value: Eupodidae sp. BIOUG24235-D06
   - id: selected_rows
     type: exact
     value:
@@ -538,6 +514,23 @@ components:
         GATGAACTGT TTATCCTCCT TTATCTAATC |||| |||| ||| | |||| | || | || ||| || || || |||| |||| || || ||||||||| || |||||| Sbjct 278 CATTTCTATA TTAATTTTAT CATCTTTTGC AGAAAGAGGA GCTGGGACAG GATGGACAGT TTATCCTCCA TTGTCTAATT Query 372 AAATATTTCA TGAAGGTATA G--CTGTTGA TTTAACTATT TTTTCTCTCC ACATAGCAGG TATTTCTTCA ATTTTAGGAG | |||||||| | ||| | | | |||| || ||| |||||| |||||| | | | |||||||| |||||||| |||||||||| Sbjct 358 ATATATTTCA TAGAGG-A-A GCTCTGTAGA TTTTACTATT TTTTCTTTAC ATATAGCAGG AATTTCTTCT ATTTTAGGAG Query 452 CTATTAATTT TATTACAACT ATTATAAATA TACGTTCTCC T-ATAATGGA TTTTGAACGG ATTCCTTTAT TTGTTTGATC | |||||||| |||| ||||| |||||||||| |||||||||| | || || ||||||||| || ||||| | |||| ||||| Sbjct 438 CAATTAATTT TATTTCAACT ATTATAAATA TACGTTCTCC TTAT-ATAAG TTTTGAACGA ATACCTTTGT TTGTATGATC Query 532 TGTATTAATT ACAGCAGTTT TATTATTATT ATCTTTACCA GTTTTAGCTG GAGCAATTAC AATATTATTA ACAGATCGAA |||||| ||| || ||| ||| |||||||||| ||||||||| |||||||| | |||||||||| ||||||||| || ||||||| Sbjct 518 TGTATTTATT ACTGCAATTT TATTATTATT
         ATCTTTACCT GTTTTAGCAG GAGCAATTAC TATATTATTA ACTGATCGAA Query 612 ATTTTAATAC TTCATTTTTT GATCCAGCCG GAGGTGGAGA TCCAATTTTA TATCAACATT TATTT |||||||||| |||||||||| |||||||| | |||| ||||| |||||||||| |||||||||| ||||| Sbjct 598 ATTTTAATAC TTCATTTTTT GATCCAGCTG GAGGAGGAGA TCCAATTTTA TATCAACATT TATTT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Arachnida
+      - - Order
+        - Trombidiformes
+      - - Family
+        - Eupodidae
+      - - Genus
+        - No data
+      - - Species
+        - Eupodidae sp. BIOUG24235-D06
     - accession: JX836859
       alignment: 'HSP 1/1 Alignment length: 652 Identity: 86% E-value: 2.59602e-159 Bitscore: 567.419 Query 19 TTATATTTTC TTTTTGGGTT TTGGTCTGGT ATTTTAGGGG CTTCTATAAG AATTATTATT CGATTAAAAC TTAG-AAATC ||||||||| ||||||| || ||| ||||| |||||||| | |||| || || |||||||||| ||| ||||| |||| |||| Sbjct 05 TTATATTTTA TTTTTGGCTT TTGATCTGGA ATTTTAGGAG CTTCAATGAG AATTATTATT CGAATAAAA- TTAGCTAATC Query 99 CAGGTTTTAT AGGTAATAAT GATCAAATTT ATAACGTTAT AGTAACTGCT CATGCTTTTG TAATAATTTT TTTTATAGTT | || ||||| ||| | ||| |||||||||| |||| ||||| ||| |||||| |||||||||| | |||||||| |||||||||| Sbjct 85 CTGGATTTAT AGGACAAAAT GATCAAATTT ATAATGTTAT AGTTACTGCT CATGCTTTTG TTATAATTTT TTTTATAGTT Query 179 ATACCTATTA TAATTGGTGG TTTTGGAAAC TGATTAGTAC CTATCATAAT TGGTGCTCCT GATATAGCTT TCCCACGAAT |||||||||| ||||||| || |||||||| || ||||||| || | ||||| |||||||||| |||||||||| |||| || || Sbjct 165 ATACCTATTA TAATTGGAGG ATTTGGAAAT TGGTTAGTAC CTTTAATAAT TGGTGCTCCT GATATAGCTT TCCCTCGGAT Query 259 GAATAATATA AGATTTTGAT TATTACCACC ATCAATT-TG TATATTATTA
         TTATCTCCTA TAGCAGATTC TGGTGCCGGA ||||| ||| |||||||||| ||||||| || || || || ||||||||| |||||| || | || || ||||| ||| Sbjct 245 AAATAACATA AGATTTTGAT TATTACCTCC TTCTCTTATG -ATATTATTA TTATCTTCTT TTGCTGAAAG AGGTGCAGGA Query 339 ACAGGATGAA CTGTTTATCC TCCTTTATCT AATCAAATAT TTCATGAAGG TATAGCTGTT GATTTAACTA TTTTTTCTCT || ||||||| |||||||||| |||||||||| ||| | ||| |||||| || || |||| |||||||||| |||||||| | Sbjct 325 ACTGGATGAA CTGTTTATCC TCCTTTATCT AATAATTTAT TTCATGGTGG AATTTCTGTA GATTTAACTA TTTTTTCTTT Query 419 CCACATAGCA GGTATTTCTT CAATTTTAGG AGCTATTAAT TTTATTACAA CTATTATAAA TATACGTTCT CCTATAATGG || |||||| || ||||||| | |||||||| ||||||||| |||||||||| | |||||||| ||||||| | |||| Sbjct 405 ACATATAGCA GGAATTTCTT CTATTTTAGG GGCTATTAAT TTTATTACAA CAATTATAAA TATACGTATA AGTTTAATAA Query 499 ATTTTGAACG GATTCCTTTA TTTGTTTGAT CTGTATTAAT TACAGCAGTT TTATTATTAT TATCTTTACC AGTTTTAGCT ||||||| || | |||||| |||||||||| |||||||||| ||| || ||| ||||||||| | |||||||| || |||||| Sbjct 485 ATTTTGAGCG TTTACCTTTA TTTGTTTGAT CTGTATTAAT

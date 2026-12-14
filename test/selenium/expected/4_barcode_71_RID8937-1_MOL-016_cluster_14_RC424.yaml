@@ -479,30 +479,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Viridiplantae
-  - id: phylum
-    type: contains
-    value: Streptophyta
-  - id: class
-    type: contains
-    value: Magnoliopsida
-  - id: order
-    type: contains
-    value: Solanales
-  - id: family
-    type: contains
-    value: Solanaceae
-  - id: genus
-    type: contains
-    value: Nicotiana
-  - id: species
-    type: contains
-    value: Nicotiana sylvestris
   - id: selected_rows
     type: exact
     value:
@@ -520,6 +496,23 @@ components:
     - accession: XM_070154973
       alignment: 'HSP 1/1 Alignment length: 38 Identity: 100% E-value: 9.39423e-12 Bitscore: 75.8181 Query 225 TCCCTTTTCT TGGACGTGCC ACCAGACTGT AGAGCCTT |||||||||| |||||||||| |||||||||| |||||||| Sbjct 749 TCCCTTTTCT TGGACGTGCC ACCAGACTGT AGAGCCTT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Viridiplantae
+      - - Phylum
+        - Streptophyta
+      - - Class
+        - Magnoliopsida
+      - - Order
+        - Solanales
+      - - Family
+        - Solanaceae
+      - - Genus
+        - Nicotiana
+      - - Species
+        - Nicotiana sylvestris
     - accession: XM_070160998
       alignment: 'HSP 1/1 Alignment length: 159 Identity: 83.6% E-value: 6.73924e-22 Bitscore: 109.517 Query 1 GTTGGGTGTT GTAGGCTTGG TAGACGTGTG CGGGTTGGGA GTATCTGGGT GAAGTAGGTT GATATGTGGG TGGTGGAGGT |||||| ||| || |||||| || || |||| || ||||| ||||| ||| ||||| | || |||||||||| |||||||||| Sbjct 1216 GTTGGGAGTT ATATGCTTGG TACACATGTG CGTCATGGGA ATATCTTGGT GAAGTGGATT GATATGTGGG TGGTGGAGGT Query 81 GATTGGTAAG TAGGTGGTGG AGCTTGGTAA GAGGGCGAGG GTGCTTGGTA ATTTGGGGTA GGTTGATATG TGAGTGGAG |||||||| | |||||||| | |||||| ||| |||| |||||||||| | |||||| |||||||||| | ||| ||| Sbjct 1296 GATTGGTAGG CGGGTGGTGG AATTTGGTAT ATGGGTGAGG GTGCTTGGTA ACTTGGGGAG GGTTGATATG TTAGTAGAG'
       taxonomy:

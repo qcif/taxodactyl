@@ -3138,30 +3138,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Insecta
-  - id: order
-    type: contains
-    value: Diptera
-  - id: family
-    type: contains
-    value: Drosophilidae
-  - id: genus
-    type: contains
-    value: Drosophila
-  - id: species
-    type: contains
-    value: Drosophila simulans
   - id: selected_rows
     type: exact
     value:
@@ -3333,6 +3309,23 @@ components:
         TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2425 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2505 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2585 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT Query 481 CCAAATCCAC CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2665 CCAAATCCAC
         CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT Query 561 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2745 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG Query 641 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT AT |||||||||| |||||||||| |||||||||| |||||||||| || Sbjct 2825 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT AT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila simulans
     - accession: HM630761
       alignment: 'HSP 1/1 Alignment length: 509 Identity: 100% E-value: 0 Bitscore: 1009.46 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 509 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 589 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC Query 161 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 669 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT Query 241 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC
         TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 749 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 829 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 909 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT Query 481 CCAAATCCAC CAATTATAAT AGGTATAAC |||||||||| |||||||||| ||||||||| Sbjct 989 CCAAATCCAC CAATTATAAT AGGTATAAC'

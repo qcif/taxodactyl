@@ -666,30 +666,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Mollusca
-  - id: class
-    type: contains
-    value: Gastropoda
-  - id: order
-    type: contains
-    value: Stylommatophora
-  - id: family
-    type: contains
-    value: Bulimulidae
-  - id: genus
-    type: contains
-    value: Bulimulus
-  - id: species
-    type: contains
-    value: Bulimulus aff. sporadicus ASHB-2015
   - id: selected_rows
     type: exact
     value:
@@ -861,6 +837,23 @@ components:
         TTCAAGAATG GTTGAAGGAG GGGCCGGCAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 AACAATATAA GCTTTTGATT ACTCCCTCCT GCATTTATTT TATTAATTGT TTCAAGAATG GTTGAAGGAG GGGCCGGCAC Query 321 GGGGTGGACA GTGTATCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 AGGGTGGACA GTGTACCCCC CCCTGAGAAG ATTAGTAGGT CATAGGGGGG CATCAGTTGA TTTAGCTATT TTCTCATTAC Query 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACGTGCCGG AGGGATAACC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| Sbjct 401 ACTTAGCAGG AATATCTTCA ATTTTAGGGG CTATTAACTT CATTACAACC ATCTATAATA TACGAGCCGG AGGGATAACC Query 481 ATGGAACGAG TGAGATTATT TGTATGATCT ATTTTAGTGA CTGTGTTTTT ACTGTTACTA TCTTTACCGG TATTGGCAGG |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| Sbjct 481 ATGGAACGAG TGAGCTTATT
         TGTATGATCT ATTTTAGTGA CTGTGTTTTT ACTATTACTA TCTTTACCGG TATTGGCAGG Query 561 AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT ACCTTTTTTG ACCCCGCCGG AGGAGGGGAT CCTATTTTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 561 AGCTATTACT ATATTATTAA CAGATCGCAA TTTTAATACT ACCTTTTTTG ACCCCGCCGG AGGAGGCGAT CCTATTTTAT Query 641 ATCAACATTT GTT |||||||||| ||| Sbjct 641 ATCAACATTT GTT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Mollusca
+      - - Class
+        - Gastropoda
+      - - Order
+        - Stylommatophora
+      - - Family
+        - Bulimulidae
+      - - Genus
+        - Bulimulus
+      - - Species
+        - Bulimulus aff. sporadicus ASHB-2015
     - accession: OP459706
       alignment: 'HSP 1/1 Alignment length: 116 Identity: 92.2% E-value: 2.08264e-36 Bitscore: 159.073 Query 535 TTACTATCTT TACCGGTATT GGCAGGAGCT ATTACTATAT TATTAACAGA TCGCAATTTT AATACTACCT TTTTTGACCC ||| |||||| |||| ||||| ||||||||| |||||||||| |||||||||| ||| ||||| |||||| ||| |||||||||| Sbjct 197 TTATTATCTT TACCCGTATT AGCAGGAGCT ATTACTATAT TATTAACAGA TCGAAATTTG AATACTTCCT TTTTTGACCC Query 615 CGCCGGAGGA GGGGATCCTA TTTTATATCA ACATTT ||||||||| || || |||| |||||||||| |||||| Sbjct 277 AGCCGGAGGA GGAGACCCTA TTTTATATCA ACATTT'
       taxonomy:

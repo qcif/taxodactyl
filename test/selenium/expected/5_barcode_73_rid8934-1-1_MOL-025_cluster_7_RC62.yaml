@@ -423,30 +423,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Bacteria
-  - id: kingdom
-    type: contains
-    value: Pseudomonadati
-  - id: phylum
-    type: contains
-    value: Pseudomonadota
-  - id: class
-    type: contains
-    value: Gammaproteobacteria
-  - id: order
-    type: contains
-    value: Lysobacterales
-  - id: family
-    type: contains
-    value: Lysobacteraceae
-  - id: genus
-    type: contains
-    value: Lysobacter
-  - id: species
-    type: contains
-    value: Lysobacter sp. 5GHs7-4
   - id: selected_rows
     type: exact
     value:
@@ -609,6 +585,23 @@ components:
       alignment: 'HSP 1/1 Alignment length: 326 Identity: 91.4% E-value: 2.4466e-116 Bitscore: 424.696 Query 2 TCGGCTGCCA CCGCGTCCTC GATCCGCACC TGCAGCAGGC GGCGGGTGTC CGGGTTCACC GTGGTGTCCC ACAGCTGCTC ||||| |||| |||||||||| ||| |||||| |||||||||| |||| || || ||| || ||| |||||||||| |||||||||| Sbjct 351975 TCGGCGGCCA CCGCGTCCTC GATGCGCACC TGCAGCAGGC GGCGCGTCTC CGGATTGACC GTGGTGTCCC ACAGCTGCTC Query 82 CGGGTTCATT TCGCCCAGGC CCTTGAAGCG CTGGACCTGG CGGCCCTTCT TGGCCTCCTC CAGCAGCCAG GCCTGGGCCT ||||||||| |||||||||| |||||||||| |||| |||| |||||||||| |||| ||||| ||||||||| ||||| |||| Sbjct 352055 GGGGTTCATT TCGCCCAGGC CCTTGAAGCG TTGGATCTGG CGGCCCTTCT TGGCTTCCTC GAGCAGCCAG GCCTGCGCCT Query 162 GGGCGAAGCT GCGGATCGGC TGGCTGCGGT TGCCGCGCAG GATCTGCGCG CCTTCGCGCA CCAGGCCGTG CAGCAGGGCG |||||||||| | || |||| ||| ||||| ||||||||| |||||||||| |||||||| | |||||||||| |||||| | | Sbjct 352135 GGGCGAAGCT GTCGACCGGC TGGGCGCGGT TGCCGCGCAC GATCTGCGCG CCTTCGCGGA CCAGGCCGTG CAGCAGCGAG Query 242 GCGACCTCGC GCACGGCGCG CAGCTCGCCG CTCTCGAAGG
         CCGACAGCGG CAGCACCTGG GTCAGCTCCT CGCCCATGTG ||| |||||| ||| |||||| |||||||||| | |||||| | |||||||||| |||||||||| ||||| |||| ||||||||| Sbjct 352215 GCGGCCTCGC GCAGGGCGCG CAGCTCGCCG CCCTCGAATG CCGACAGCGG CAGCACCTGG GTCAGTTCCT GGCCCATGTG Query 322 GCGGCG || ||| Sbjct 352295 GCTGCG'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Bacteria
+      - - Kingdom
+        - Pseudomonadati
+      - - Phylum
+        - Pseudomonadota
+      - - Class
+        - Gammaproteobacteria
+      - - Order
+        - Lysobacterales
+      - - Family
+        - Lysobacteraceae
+      - - Genus
+        - Lysobacter
+      - - Species
+        - Lysobacter sp. 5GHs7-4
     - accession: CP072597
       alignment: 'HSP 1/1 Alignment length: 322 Identity: 90.7% E-value: 3.5417e-109 Bitscore: 400.909 Query 1 GTCGGCTGCC ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTGT CCGGGTTCAC CGTGGTGTCC CACAGCTGCT |||||| || |||||||||| |||||||||| |||||||||| |||||||| | |||| ||||| |||||||||| |||||||||| Sbjct 1066838 GTCGGCGGCG ACCGCGTCCT CGATCCGCAC CTGCAGCAGG CGGCGGGTTT CCGGATTCAC CGTGGTGTCC CACAGCTGCT Query 81 CCGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGACCTG GCGGCCCTTC TTGGCCTCCT CCAGCAGCCA GGCCTGGGCC | |||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||| |||| ||| |||||| |||||||||| Sbjct 1066918 CGGGGTTCAT TTCGCCCAGG CCCTTGAAGC GCTGGATCTG GCGGCCCTTC TTGGCTTCCT CCATCAGCCA GGCCTGGGCC Query 161 TGGGCGAAGC TGCGGATCGG CTGGCTGCGG TTGCCGCGCA GGATCTGCGC GCCTTCGCGC ACCAGGCCGT GCAGCAGGGC || |||||| || | || |||| ||||| |||||||||| ||||||||| ||| |||||| ||||| |||| ||||||| || Sbjct 1066998 TGACCGAAGC TGGACACCGC CTGGGTGCGG TTGCCGCGCA CGATCTGCGC GCCGTCGCGC ACCAGCCCGT GCAGCAGCGC Query 241 GGCGACCTCG CGCACGGCGC GCAGCTCGCC GCTCTCGAAG
         GCCGACAGCG GCAGCACCTG GGTCAGCTCC TCGCCCATGT ||| | ||| |||| |||| |||||||||| ||| |||||| | || ||||| |||||||||| |||||| ||| | |||||||| Sbjct 1067078 CGCGGCTTCG CGCAGCGCGC GCAGCTCGCC GCTGTCGAAG GACGCCAGCG GCAGCACCTG GGTCAGTTCC TGGCCCATGT Query 321 GG || Sbjct 1067158 GG'

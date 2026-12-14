@@ -2064,30 +2064,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Insecta
-  - id: order
-    type: contains
-    value: Diptera
-  - id: family
-    type: contains
-    value: Culicidae
-  - id: genus
-    type: contains
-    value: Aedes
-  - id: species
-    type: contains
-    value: Aedes malayensis
   - id: selected_rows
     type: exact
     value:
@@ -2259,6 +2235,23 @@ components:
         TAGAAAATGG AGCAGGGACA GGTTGAACTG TATATCCTCC ||||| || | |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||| ||||| Sbjct 241 CTTCCTCCCT CTTTAACCCT TTTACTTTCT AGATCTATAG TAGAAAATGG AGCAGGAACA GGTTGAACTG TATACCCTCC Query 361 TCTTTCTTCT GGAACTGCTC ATGCAGGAGC TTCTGTAGAT TTAGCTATTT TTTCTCTTCA TTTAGCAGGA ATTTCTTCTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TCTTTCTTCT GGAACTGCTC ATGCAGGAGC TTCTGTAGAT TTAGCTATTT TTTCTCTTCA TTTAGCAGGA ATTTCTTCTA Query 441 TTTTAGGAGC AGTAAATTTT ATTACAACTG TAATTAATAT ACGATCAGCT GGAATTACAC TTGATCGTTT ACCTTTATTT |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 401 TTTTAGGAGC AGTAAATTTT ATTACAACTG TAATTAATAT ACGATCAACT GGAATTACAC TTGATCGTTT ACCTTTATTT Query 521 GTTTGATCAG TAATTATTAC AGCTATTTTA TTACTTCTTT CATTACCAGT TTTAGCAGGA GCTATTACTA TATTATTAAC || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481
         GTCTGATCAG TAATTATTAC AGCTATTTTA TTACTTCTTT CATTACCAGT TTTAGCAGGA GCTATTACTA TATTATTAAC Query 601 TGATCGAAAT TTTAATACAT CATTTTTTGA CCCTATTGGA GGTGGTGATC CTATTCTT |||||||||| |||||||||| |||||||||| ||| |||||| || ||||| | |||||||| Sbjct 561 TGATCGAAAT TTTAATACAT CATTTTTTGA CCCAATTGGA GGAGGTGACC CTATTCTT'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Culicidae
+      - - Genus
+        - Aedes
+      - - Species
+        - Aedes malayensis
     - accession: AB738126
       alignment: 'HSP 1/1 Alignment length: 651 Identity: 97.5% E-value: 0 Bitscore: 1164.08 Query 16 AACACTATAT TTTATTTTTG GAGTATGATC TGGAATAGTT GGAACTTCAT TAAGAGTTTT AATTCGAACT GAACTTAGTC |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 01 AACATTATAT TTTATTTTTG GAGTATGATC TGGAATAGTT GGAACTTCAT TAAGAGTTTT AATTCGAACT GAACTTAGTC Query 96 ACCCTGGAAT ATTTATTGGG AATGATCAAA TTTATAATGT AATTGTTACT GCTCATGCAT TTATTATAAT TTTTTTTATA | |||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 ATCCTGGAAT ATTTATTGGA AATGATCAAA TTTATAATGT AATTGTTACT GCTCATGCAT TTATTATAAT TTTTTTTATA Query 176 GTAATACCTA TTATAATTGG AGGATTTGGA AATTGATTAG TTCCATTAAT ATTAGGTGCT CCTGATATAG CTTTCCCTCG |||||||||| |||||||||| |||||||||| |||||||||| | ||| |||| ||||||||| ||||| |||| | || ||||| Sbjct 161 GTAATACCTA TTATAATTGG AGGATTTGGA AATTGATTAG TCCCACTAAT ATTAGGTGCC CCTGACATAG CCTTTCCTCG Query 256 AATAAATAAT ATAAGTTTTT GAATACTTCC CCCTTCTTTA ACCCTTTTAC
         TTTCTAGATC TATAGTAGAA AATGGAGCAG |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 241 AATAAATAAT ATAAGTTTTT GAATACTTCC TCCTTCTTTA ACCCTTTTAC TTTCTAGATC TATAGTAGAA AATGGGGCAG Query 336 GGACAGGTTG AACTGTATAT CCTCCTCTTT CTTCTGGAAC TGCTCATGCA GGAGCTTCTG TAGATTTAGC TATTTTTTCT | |||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GAACAGGTTG GACTGTATAT CCTCCTCTTT CTTCTGGAAC TGCTCATGCA GGAGCTTCTG TAGATTTAGC TATTTTTTCT Query 416 CTTCATTTAG CAGGAATTTC TTCTATTTTA GGAGCAGTAA ATTTTATTAC AACTGTAATT AATATACGAT CAGCTGGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CTTCATTTAG CAGGAATTTC TTCTATTTTA GGAGCAGTAA ATTTTATTAC AACTGTAATT AATATACGAT CAGCTGGAAT Query 496 TACACTTGAT CGTTTACCTT TATTTGTTTG ATCAGTAATT ATTACAGCTA TTTTATTACT TCTTTCATTA CCAGTTTTAG |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TACACTTGAT CGTTTACCTT

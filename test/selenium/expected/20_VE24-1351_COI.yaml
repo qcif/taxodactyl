@@ -1882,30 +1882,6 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Insecta
-  - id: order
-    type: contains
-    value: Diptera
-  - id: family
-    type: contains
-    value: Sciaridae
-  - id: genus
-    type: contains
-    value: Lycoriella
-  - id: species
-    type: contains
-    value: Lycoriella ingenua
   - id: selected_rows
     type: exact
     value:
@@ -2077,6 +2053,23 @@ components:
         TAACCAGAAG ATTAGTAGAA AGAGGTGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT TAACCAGAAG ATTAGTAGAA AGAGGTGCAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 AACCTTTGAT
         AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT Query 641 CTGTACCAAC ACTTATTTTG |||||||||| |||||||||| Sbjct 644 CTGTACCAAC ACTTATTTTG'
       rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella ingenua
     - accession: AF319784
       alignment: 'HSP 1/1 Alignment length: 406 Identity: 100% E-value: 0 Bitscore: 805.291 Query 238 ACGACTTAAT AATATAAGAT TTTGATTATT ACCTCCCTCC ATAACCCTTC TATTAACCAG AAGATTAGTA GAAAGAGGTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ACGACTTAAT AATATAAGAT TTTGATTATT ACCTCCCTCC ATAACCCTTC TATTAACCAG AAGATTAGTA GAAAGAGGTG Query 318 CAGGAACTGG ATGAACAGTT TATCCCCCTT TATCTTCTAC TGTATCCCAC TCAGGGGCTT CTGTAGACTT ATCTATTTTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 CAGGAACTGG ATGAACAGTT TATCCCCCTT TATCTTCTAC TGTATCCCAC TCAGGGGCTT CTGTAGACTT ATCTATTTTT Query 398 TCTTTACATT TAGCCGGAAT TTCATCAATT TTAGGTGCTG TAAATTTCAT TTCTACTATT ATTAATATAC GAGCCCCTGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 TCTTTACATT TAGCCGGAAT TTCATCAATT TTAGGTGCTG TAAATTTCAT TTCTACTATT ATTAATATAC GAGCCCCTGG Query 478 AATAACCTTT GATAAAATAC CCTTATTTAT TTGATCTGTA GGAATTACTG
         CTACTTTACT TCTATTATCT CTACCTGTTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 AATAACCTTT GATAAAATAC CCTTATTTAT TTGATCTGTA GGAATTACTG CTACTTTACT TCTATTATCT CTACCTGTTC Query 558 TAGCAGGTGC TCTTACTATA TTATTAACAG ACCGAAACTT AAATACCTCA TTTTTTGATC CAGCAGGAGG GGGAGACCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TAGCAGGTGC TCTTACTATA TTATTAACAG ACCGAAACTT AAATACCTCA TTTTTTGATC CAGCAGGAGG GGGAGACCCA Query 638 ATTCTG |||||| Sbjct 401 ATTCTG'
