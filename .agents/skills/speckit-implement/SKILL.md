@@ -142,6 +142,11 @@ when the repository has a top-level `tasks/` directory.
    require `.specify/feature.json`, `plan.md`, or feature-local `tasks.md`
    when the task is a repository-style brief under `tasks/`.
 
+   Establish the lint baseline before implementation edits, following
+   "Lint and review the diff" below. Read the brief's testing allocation and
+   baseline-review limits; implementation does not authorize unapproved
+   fixture promotion or reduced assertion coverage.
+
 6. **Check checklists status** (if a relevant feature directory/checklists/
    exists):
    - Treat checklist markers as a read-only gate: scan checkbox state, report status, and ask before proceeding when needed; do NOT modify checklist files or markers
@@ -275,6 +280,7 @@ when the repository has a top-level `tasks/` directory.
    - Check that implemented features match the original specification
    - Validate that tests pass and coverage meets requirements
    - Confirm the implementation follows the technical plan
+   - Complete "Lint and review the diff" below before handoff
    - If a change in the workflow report is expected, you should render a new
      workflow report for the user to view, and tell them the path to it. You
      should do this by running the changed code to create the required outputs,
@@ -286,6 +292,47 @@ when the repository has a top-level `tasks/` directory.
 Note: If the numbered task brief is missing or materially underspecified,
 stop and report the missing information. Suggest `$speckit-tasks` only when a
 new task brief is actually needed.
+
+## Lint and review the diff
+
+Apply this gate to the task's changed code and evidence before committing or
+reporting implementation complete. Follow `AGENTS.md` and the brief's explicit
+validation scope; avoid unrelated cleanup.
+
+- **Lint before and after edits.** Use the repository's explicit lint policy
+  and environment setup. If no Python policy exists, install flake8 in the
+  task environment as needed and run `python -m flake8 --isolated <paths>`
+  with default rules, including 79-character lines. Scope paths to affected
+  files/modules, including changed tests. Run applicable language checks
+  (including `nextflow lint <file>` for changed Nextflow files). Fix introduced
+  findings; distinguish pre-existing findings without silently claiming a
+  clean run. Do not relax configuration, add blanket suppressions or weaken
+  assertions to pass. Report unavailable tools/checks explicitly. Do not run
+  Python lint for a documentation-only change.
+- **Review maintainability.** Inspect the complete task diff for import cycles
+  hidden by local imports, unnecessary function-local standard-library imports,
+  duplicated logic/constants, unexplained structural indexes or exceptions,
+  and avoidable post-definition mutation of declarative configuration. Prefer
+  existing helpers and clear dependency boundaries. Use named layout constants
+  or a concise reason where needed. Local imports and mutation remain valid
+  when justified; do not extract abstractions merely to satisfy a checklist.
+- **Review fixtures and artifacts.** For substantial fixture growth, report
+  before/after sizes and explain the coverage requiring the added data. Remove
+  redundant storage only while preserving agreed semantics and provenance.
+  Keep temporary audit output outside Git unless it has a defined consumer or
+  lasting purpose. Sampling or truncating expected results is a coverage change
+  requiring agreement, even if tests still pass. Honor the brief's separate
+  approval requirements for real fixture/baseline changes.
+- **Verify failure reporting where changed.** Missing configuration should name
+  the affected input and a useful next action. CI summaries must account for
+  every contributing suite and identify failures/errors, including unavailable
+  or incomplete evidence, while retaining authoritative process exit status.
+  Exercise relevant failure paths using the agreed test allocation.
+- **Record evidence.** Include lint commands, scope, outcomes, pre-existing
+  findings, review fixes and unresolved limitations in the brief's `Outcomes`.
+  Run `git diff --check`. Passing tests alone does not satisfy this gate;
+  unresolved required checks keep the task active. Manual acceptance remains
+  separate from automated validation.
 
 ## Mandatory Post-Execution Hooks
 
@@ -389,6 +436,8 @@ the task active and report the blocker rather than moving it to completed.
 - [ ] The pull request has, or the user received, a reviewer description
       written from the brief's Outcomes
 - [ ] The user received the brief path and a merge handoff
+- [ ] Applicable lint and final diff review are complete, with results and
+      unresolved findings recorded in Outcomes
 - [ ] Implementation validated against specification, plan, and test coverage
 - [ ] Extension hooks dispatched or skipped according to the rules in Mandatory Post-Execution Hooks above
 - [ ] Completion reported to user with summary of completed work
