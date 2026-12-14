@@ -1,32 +1,23 @@
-import math
 import json
-from copy import deepcopy
 import re
-from types import SimpleNamespace
+from copy import deepcopy
 from pathlib import Path
+from types import SimpleNamespace
 from typing import Any, Iterator, Optional
 
 import yaml
-
-from lib.table_assertions import table_differences
-
-from lib.chart_assertions import (CHART_TYPES, COUNT_FLEX, membership_differences,
-                                  count_differences, selected_counts_for_yaml)
-from yaml import safe_dump
-
+from lib.chart_assertions import (CHART_TYPES, SELECTIONS_ONLY,
+                                  count_differences,
+                                  membership_differences,
+                                  selected_counts_for_yaml)
+from lib.comparison import COUNT_FLEX, count_bounds, normalize_whitespace
+from lib.report_helpers import coverage_subject, open_tab
+from lib.schema import (COMPONENT_ORDER, GROUPED_COMPONENTS, REQUIRED_FIELDS,
+                        SIMPLE_COMPONENTS)
+from lib.table_assertions import (leaves, lookup, row_identity,
+                                  table_differences)
 from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
-from selenium.webdriver.remote.webdriver import WebDriver
-from selenium.webdriver.remote.webelement import WebElement
-
-from lib.schema import (
-    SIMPLE_COMPONENTS,
-    REQUIRED_FIELDS,
-    GROUPED_COMPONENTS,
-    COMPONENT_ORDER,
-)
-
+from yaml import safe_dump
 
 _SENTINEL = object()
 
@@ -38,24 +29,13 @@ FLAG_BADGE_PREFIX = "Flag "
 COVERAGE_COMPONENT_ID = "database_coverage"
 PUBLICATION_COMPONENT_ID = "publication_modal"
 PUBLICATION_GROUP = "candidates"
-COVERAGE_TITLE_PREFIX = "Database coverage of "
-COVERAGE_ROLE_PREFIXES = (
-    "Preliminary Morphology ID ",
-    "Taxon of Interest ",
-    "Candidate ",
-)
-
 # Workflow output: `[<prefix>_]report_<sample_id>_<YYYY-MM-DD>_...`.
 # Reference HTMLs (expected/reports/): shorter `<prefix>_<sample_id>.html`.
 # The sample_id may itself contain underscores (e.g. VE24-1351_COI), so we
 # anchor on the date component (for workflow output) or end-of-string (for
 # reference files) to know where the sample_id ends.
-_SAMPLE_ID_RE = re.compile(
-    r"^(?:\d+_)?report_(.+?)_\d{4}-\d{2}-\d{2}_"
-)
-_SAMPLE_ID_SHORT_RE = re.compile(
-    r"^\d+_(.+?)\.html?$"
-)
+_SAMPLE_ID_RE = re.compile(r"^(?:\d+_)?report_(.+?)_\d{4}-\d{2}-\d{2}_")
+_SAMPLE_ID_SHORT_RE = re.compile(r"^\d+_(.+?)\.html?$")
 _DATE_RE = re.compile(
     r"_(\d{4}-\d{2}-\d{2})_(\d{2})_(\d{2})_(\d{2})(?=\.html?$|_|$)"
 )
@@ -93,17 +73,6 @@ def find_report_html(sample_id: str, reports_dir: Path) -> Optional[Path]:
     return None
 
 
-_WHITESPACE_RE = re.compile(r"\s+")
-
-
-def normalize_whitespace(value):
-    """Collapse consecutive whitespace (including newlines) into single
-    spaces and strip. Non-string values pass through unchanged."""
-    if not isinstance(value, str):
-        return value
-    return _WHITESPACE_RE.sub(" ", value).strip()
-
-
 def extract_flag_badge(container) -> str:
     """Return the first 'Flag X' badge text found within the container."""
     for badge in container.find_elements(By.CSS_SELECTOR, "span.badge"):
@@ -134,30 +103,6 @@ def first_h_text(container, tag: str = "h2") -> str:
     return elements[0].text.strip() if elements else ""
 
 
-def open_tab(
-    driver: WebDriver,
-    tab_id: str,
-    pane_id: str,
-    expected_header: str = None,
-    timeout: int = 10
-) -> WebElement:
-    wait = WebDriverWait(driver, timeout)
-
-    tab_element = wait.until(EC.element_to_be_clickable((By.ID, tab_id)))
-    driver.execute_script("arguments[0].scrollIntoView(true);", tab_element)
-    driver.execute_script("arguments[0].click();", tab_element)
-
-    pane = wait.until(EC.presence_of_element_located((By.ID, pane_id)))
-    wait.until(lambda d: "show" in pane.get_attribute("class"))
-
-    if expected_header:
-        assert expected_header.lower() in pane.text.lower(), (
-            f"Expected header '{expected_header}'"
-        )
-
-    return pane
-
-
 class Collector:
     """Base collector for a single component.
 
@@ -167,6 +112,7 @@ class Collector:
     method are silently skipped — their `.observed` stays None, so
     `report.assert_all()` won't raise on them.
     """
+
     component_id: str = ""
 
     def collect(self, driver, report) -> None:
@@ -193,31 +139,12 @@ class Collector:
 
 class TabCollector(Collector):
     """Collector whose container is a Bootstrap tab pane opened by id."""
+
     tab_id: str = ""
     pane_id: str = ""
 
     def _open(self, driver):
         return open_tab(driver, self.tab_id, self.pane_id)
-
-
-def coverage_subject(title) -> Optional[str]:
-    """Return the target taxon from a database coverage modal title, e.g.
-    "Database coverage of Taxon of Interest Nicotiana tabacum" ->
-    "Nicotiana tabacum". Unrecognised titles are returned unchanged."""
-    if isinstance(title, (list, tuple)):
-        title = title[0] if title else None
-    if title is None:
-        return None
-    text = normalize_whitespace(str(title))
-    if not text:
-        return None
-    if text.startswith(COVERAGE_TITLE_PREFIX):
-        text = text[len(COVERAGE_TITLE_PREFIX):]
-    for prefix in COVERAGE_ROLE_PREFIXES:
-        if text.startswith(prefix):
-            text = text[len(prefix):]
-            break
-    return text.strip() or None
 
 
 def _coverage_row_subject(ns) -> Optional[str]:
@@ -226,8 +153,7 @@ def _coverage_row_subject(ns) -> Optional[str]:
     title = getattr(ns, "title", None)
     if not isinstance(title, Assertion):
         return None
-    return coverage_subject(title.expected) or coverage_subject(
-        title.observed)
+    return coverage_subject(title.expected) or coverage_subject(title.observed)
 
 
 def _fallback_subject(group: str, index: int) -> str:
@@ -241,36 +167,25 @@ def _set_row_subject(ns, subject: str) -> None:
 
 
 def exact_differences(expected, observed, path=""):
-    """Yield changed leaves with row identity for review and failure messages."""
-    if type(expected) is not type(observed):
-        yield path, expected, observed
-    elif isinstance(expected, dict):
-        for key in sorted(expected.keys() | observed.keys()):
-            child = f"{path}.{key}" if path else key
-            if key not in expected or key not in observed:
-                yield child, expected.get(key, "<missing>"), observed.get(key, "<missing>")
+    """Yield changed leaves with shared traversal and semantic row
+    identities."""
+    for tokens, left, right in leaves(expected, observed):
+        if type(left) is type(right) and left == right:
+            continue
+        label = path
+        for index, token in enumerate(tokens):
+            if isinstance(token, int):
+                old = row_identity(lookup(expected, tokens[: index + 1]))
+                new = row_identity(lookup(observed, tokens[: index + 1]))
+                identity = (
+                    f"{old} → {new}"
+                    if old and new and old != new
+                    else old or new
+                )
+                label += f"[{token}]" + (f" ({identity})" if identity else "")
             else:
-                yield from exact_differences(expected[key], observed[key], child)
-    elif isinstance(expected, list):
-        for index in range(max(len(expected), len(observed))):
-            left = expected[index] if index < len(expected) else "<missing>"
-            right = observed[index] if index < len(observed) else "<missing>"
-            identity = left if isinstance(left, dict) else right
-            label = ""
-            if isinstance(identity, dict):
-                label = identity.get("title") or identity.get("accession") or identity.get("taxon") or ""
-                other = right if isinstance(right, dict) else {}
-                new_label = other.get("title") or other.get("accession") or other.get("taxon") or ""
-                if label and new_label and label != new_label:
-                    label = f"{label} → {new_label}"
-            if isinstance(left, list) and left and isinstance(left[0], str):
-                label = left[0]
-                if isinstance(right, list) and right and right[0] != left[0]:
-                    label = f"{left[0]} → {right[0]}"
-            child = f"{path}[{index}]" + (f" ({label})" if label else "")
-            yield from exact_differences(left, right, child)
-    elif expected != observed:
-        yield path, expected, observed
+                label += ("." if label else "") + token
+        yield label, left, right
 
 
 class Assertion:
@@ -312,18 +227,18 @@ class Assertion:
             self.assertion_type = assertion_type
             self.raw_value = None
         else:
-            self.assertion_id = assertion_data['id']
-            raw_type = str(assertion_data.get('type') or '').strip().lower()
-            self.assertion_type = raw_type if raw_type else 'contains'
-            self.raw_value = assertion_data.get('value')
-            raw_flex = assertion_data.get('flex')
+            self.assertion_id = assertion_data["id"]
+            raw_type = str(assertion_data.get("type") or "").strip().lower()
+            self.assertion_type = raw_type if raw_type else "contains"
+            self.raw_value = assertion_data.get("value")
+            raw_flex = assertion_data.get("flex")
             if raw_flex is not None:
                 self.fixture_flex = float(raw_flex)
                 self.flex = self.fixture_flex
 
-        if self.assertion_type == 'species_counts':
+        if self.assertion_type == "species_counts":
             if self.fixture_flex not in (None, COUNT_FLEX):
-                raise ValueError('species_counts must use flex 0.1')
+                raise ValueError("species_counts must use flex 0.1")
             self.flex = COUNT_FLEX
 
         self.label = self.assertion_id.replace("_", " ").strip()
@@ -345,7 +260,7 @@ class Assertion:
         if self.raw_value is None:
             return None
 
-        if self.assertion_type == 'list':
+        if self.assertion_type == "list":
             if isinstance(self.raw_value, list):
                 items = [
                     str(item).strip()
@@ -364,15 +279,15 @@ class Assertion:
         return self._parse_scalar(str(self.raw_value).strip())
 
     def _parse_scalar(self, raw_str: str) -> Any:
-        if raw_str == '':
+        if raw_str == "":
             return None
-        if self.assertion_type == 'int':
+        if self.assertion_type == "int":
             return int(raw_str)
-        if self.assertion_type == 'min':
-            return float(raw_str) if '.' in raw_str else int(raw_str)
-        if self.assertion_type == 'bool':
-            return raw_str.upper() == 'TRUE'
-        if self.assertion_type == 'float':
+        if self.assertion_type == "min":
+            return float(raw_str) if "." in raw_str else int(raw_str)
+        if self.assertion_type == "bool":
+            return raw_str.upper() == "TRUE"
+        if self.assertion_type == "float":
             return float(raw_str)
         return raw_str
 
@@ -391,8 +306,8 @@ class Assertion:
             e = float(str(expected).replace(",", ""))
         except (TypeError, ValueError):
             return False
-        delta = self.flex * abs(e)
-        return math.floor(e - delta) <= a <= math.ceil(e + delta)
+        low, high = count_bounds(e, flex=self.flex)
+        return low <= a <= high
 
     def _flex_label(self) -> str:
         return f" ±{self.flex:.0%}" if self.flex is not None else ""
@@ -444,9 +359,9 @@ class Assertion:
         if self.expected is None:
             return
 
-        assert actual >= self.expected, (
-            f"{context} Expected value >= {self.expected} but got {actual}"
-        )
+        assert (
+            actual >= self.expected
+        ), f"{context} Expected value >= {self.expected} but got {actual}"
 
     def assert_contains(self, actual=_SENTINEL, context: str = ""):
         actual = self._resolve_actual(actual)
@@ -456,9 +371,9 @@ class Assertion:
         actual_cmp = normalize_whitespace(str(actual)).lower()
         expected_cmp = normalize_whitespace(str(self.expected)).lower()
 
-        assert expected_cmp in actual_cmp, (
-            f"{context} Expected '{expected_cmp}' to be in '{actual_cmp}'"
-        )
+        assert (
+            expected_cmp in actual_cmp
+        ), f"{context} Expected '{expected_cmp}' to be in '{actual_cmp}'"
 
     def assert_list_contains(
         self,
@@ -498,8 +413,7 @@ class Assertion:
         if cls._is_number(needle):
             value = float(needle.replace(",", ""))
             return any(
-                cls._is_number(item)
-                and float(item.replace(",", "")) == value
+                cls._is_number(item) and float(item.replace(",", "")) == value
                 for item in items
             )
         return any(needle in item for item in items)
@@ -517,33 +431,53 @@ class Assertion:
         if self.expected is None:
             return
 
-        assert bool(actual) == bool(self.expected), (
-            f"{context} Expected {self.expected} but got {actual}"
-        )
+        assert bool(actual) == bool(
+            self.expected
+        ), f"{context} Expected {self.expected} but got {actual}"
 
     def assert_value(self, actual=_SENTINEL, strict: bool = False, **kwargs):
         """Assert observed against expected. `strict=True` ignores flex
         (used by promote, which should offer every changed value)."""
         if self.assertion_type in CHART_TYPES:
             actual = self._resolve_actual(actual)
-            differences = (membership_differences(self.expected, actual)
-                           if self.assertion_type == 'species_membership'
-                           else count_differences(self.expected, actual, self._within_flex, strict))
-            assert not differences, f"{self.report_sample_id} {self.display_id}: {differences}"
+            differences = (
+                membership_differences(self.expected, actual)
+                if self.assertion_type == "species_membership"
+                else count_differences(
+                    self.expected, actual, self._within_flex, strict
+                )
+            )
+            assert (
+                not differences
+            ), f"{self.report_sample_id} {self.display_id}: {differences}"
             return
-        if self.assertion_type == 'target_rows':
+        if self.assertion_type == "target_rows":
             actual = self._resolve_actual(actual)
-            assert self.expected is not None and actual is not None, f'{self.display_id}: missing table'
-            differences = list(table_differences(self.expected, actual, self.assertion_id, self.table_metadata, strict))
-            assert not differences, f'{self.display_id}: {differences}'
+            assert (
+                self.expected is not None and actual is not None
+            ), f"{self.display_id}: missing table"
+            differences = list(
+                table_differences(
+                    self.expected,
+                    actual,
+                    self.assertion_id,
+                    self.table_metadata,
+                    strict,
+                )
+            )
+            assert not differences, f"{self.display_id}: {differences}"
             return
         if self.assertion_type == "exact":
             actual = self._resolve_actual(actual)
-            assert self.expected is not None, f"{self.display_id}: missing expectation"
-            assert actual is not None, f"{self.display_id}: missing observation"
-            assert json.dumps(actual, sort_keys=True) == json.dumps(self.expected, sort_keys=True), (
-                f"{self.display_id}: exact value differs"
-            )
+            assert (
+                self.expected is not None
+            ), f"{self.display_id}: missing expectation"
+            assert (
+                actual is not None
+            ), f"{self.display_id}: missing observation"
+            assert json.dumps(actual, sort_keys=True) == json.dumps(
+                self.expected, sort_keys=True
+            ), f"{self.display_id}: exact value differs"
             return
         if self.expected is None:
             return
@@ -563,9 +497,7 @@ class Assertion:
         elif self.assertion_type == "min":
             self.assert_min(actual, **kwargs)
         else:
-            raise ValueError(
-                f"Unknown assertion type: {self.assertion_type}"
-            )
+            raise ValueError(f"Unknown assertion type: {self.assertion_type}")
 
     def is_drifted(self, strict: bool = False) -> bool:
         """True when the observed value violates the expected value under
@@ -592,22 +524,49 @@ class Assertion:
 
     def differences(self, strict=False):
         """Return compact typed differences for CLI, JSON and HTML review."""
-        if self.assertion_type == 'species_membership':
+        if self.assertion_type == "species_membership":
             return membership_differences(self.expected, self.observed)
-        if self.assertion_type == 'species_counts':
-            return count_differences(self.expected, self.observed, self._within_flex, strict)
-        if self.assertion_type == 'target_rows' or (self.component == 'overview_tab' and self.assertion_id == 'summary_rows'):
-            return list(table_differences(self.expected, self.observed, self.assertion_id, self.table_metadata, strict)) or [('', self.expected, self.observed)]
-        if self.assertion_type == 'exact':
-            return list(exact_differences(self.expected, self.observed)) or [('', self.expected, self.observed)]
-        return [('', self.expected, self.observed)]
+        if self.assertion_type == "species_counts":
+            return count_differences(
+                self.expected, self.observed, self._within_flex, strict
+            )
+        if self.assertion_type == "target_rows" or (
+            self.component == "overview_tab"
+            and self.assertion_id == "summary_rows"
+        ):
+            return list(
+                table_differences(
+                    self.expected,
+                    self.observed,
+                    self.assertion_id,
+                    self.table_metadata,
+                    strict,
+                )
+            ) or [("", self.expected, self.observed)]
+        if self.assertion_type == "exact":
+            return list(exact_differences(self.expected, self.observed)) or [
+                ("", self.expected, self.observed)
+            ]
+        return [("", self.expected, self.observed)]
 
     def observed_for_yaml(self) -> Any:
         """Return the observed value shaped for YAML serialisation."""
         val = self.observed
-        if self.assertion_type == 'species_counts':
+        if (self.assertion_type == "species_membership"
+                and isinstance(val, dict)):
+            return {
+                key: SELECTIONS_ONLY
+                if (self.expected or {}).get(key) == SELECTIONS_ONLY
+                else deepcopy(value)
+                for key, value in val.items()
+            }
+        if self.assertion_type == "species_counts":
             return selected_counts_for_yaml(self.expected, val)
-        if self.assertion_type in ('exact', 'target_rows', 'species_membership'):
+        if self.assertion_type in (
+            "exact",
+            "target_rows",
+            "species_membership",
+        ):
             return deepcopy(val)
         if val is None:
             return None
@@ -656,8 +615,7 @@ class Report:
     def __getattr__(self, name):
         if name.startswith("_"):
             raise AttributeError(
-                f"{self.__class__.__name__!r} object has no attribute "
-                f"{name!r}"
+                f"{self.__class__.__name__!r} object has no attribute {name!r}"
             )
         raise AttributeError(
             f"Component '{name}' is missing in report: {self.sample_id}"
@@ -734,9 +692,8 @@ class Report:
         if coverage is not None:
             for group in GROUPED_COMPONENTS[COVERAGE_COMPONENT_ID]["groups"]:
                 for index, ns in enumerate(getattr(coverage, group, [])):
-                    subject = (
-                        _coverage_row_subject(ns)
-                        or _fallback_subject(group, index)
+                    subject = _coverage_row_subject(ns) or _fallback_subject(
+                        group, index
                     )
                     _set_row_subject(ns, subject)
 
@@ -744,10 +701,9 @@ class Report:
         if publications is not None:
             rows = getattr(publications, PUBLICATION_GROUP, [])
             for index, ns in enumerate(rows):
-                subject = (
-                    normalize_whitespace(getattr(ns, "_name", None))
-                    or _fallback_subject(PUBLICATION_GROUP, index)
-                )
+                subject = normalize_whitespace(
+                    getattr(ns, "_name", None)
+                ) or _fallback_subject(PUBLICATION_GROUP, index)
                 _set_row_subject(ns, subject)
 
     def assert_all(self) -> None:
@@ -762,7 +718,8 @@ class Report:
                     differences = [("", a.expected, a.observed)]
                 for path, expected, observed in differences:
                     lines.append(
-                        f"  [{a.display_id}.{path}] expected {expected!r}, observed {observed!r}"
+                        f"  [{a.display_id}.{path}] expected {expected!r},"
+                        f" observed {observed!r}"
                     )
             else:
                 lines.append(
@@ -774,8 +731,7 @@ class Report:
     def drifted(self, strict: bool = False) -> list:
         self.annotate_subjects()
         return [
-            a for a in self.iter_assertions()
-            if a.is_drifted(strict=strict)
+            a for a in self.iter_assertions() if a.is_drifted(strict=strict)
         ]
 
     def flex_changed(self) -> list:
@@ -783,7 +739,8 @@ class Report:
         stored in the fixture. Rows added by the collector (no fixture
         value) are excluded - they aren't a flex change."""
         return [
-            a for a in self.iter_assertions()
+            a
+            for a in self.iter_assertions()
             if a.raw_value is not None and a.flex != a.fixture_flex
         ]
 
@@ -809,7 +766,12 @@ class Report:
 
             if component_id in GROUPED_COMPONENTS:
                 spec = GROUPED_COMPONENTS[component_id]
-                block = {"id": component_id, "assertions": self._assertions_for_ns(comp, SIMPLE_COMPONENTS.get(component_id, {}), source)}
+                block = {
+                    "id": component_id,
+                    "assertions": self._assertions_for_ns(
+                        comp, SIMPLE_COMPONENTS.get(component_id, {}), source
+                    ),
+                }
                 for group_key in spec["groups"]:
                     items = getattr(comp, group_key, [])
                     block[group_key] = []
@@ -823,6 +785,8 @@ class Report:
                         if name:
                             row = {"name": name, "assertions": assertions_out}
                         block[group_key].append(row)
+                if component_id == COVERAGE_COMPONENT_ID:
+                    _related_membership_policy(block, self.sample_id)
                 components.append(block)
             else:
                 field_types = SIMPLE_COMPONENTS.get(component_id, {})
@@ -842,7 +806,8 @@ class Report:
         data["components"] = components
         with open(path, "w") as f:
             safe_dump(
-                data, f,
+                data,
+                f,
                 sort_keys=False,
                 default_flow_style=False,
                 width=1000,
@@ -864,7 +829,7 @@ class Report:
             if source == "observed":
                 value = a.observed_for_yaml()
             else:
-                value = a.raw_value
+                value = deepcopy(a.raw_value)
 
             entry = {"id": field_id, "type": field_type}
             if a.flex is not None:
@@ -891,13 +856,17 @@ class Report:
         for component_id, field_types in SIMPLE_COMPONENTS.items():
             ns = SimpleNamespace()
             for field_id, field_type in field_types.items():
-                setattr(ns, field_id, Assertion(
-                    assertion_data=None,
-                    component_id=component_id,
-                    sample_id=sample_id,
-                    assertion_id=field_id,
-                    assertion_type=field_type,
-                ))
+                setattr(
+                    ns,
+                    field_id,
+                    Assertion(
+                        assertion_data=None,
+                        component_id=component_id,
+                        sample_id=sample_id,
+                        assertion_id=field_id,
+                        assertion_type=field_type,
+                    ),
+                )
             setattr(report, component_id, ns)
 
         for component_id, spec in GROUPED_COMPONENTS.items():
@@ -935,13 +904,17 @@ class Report:
         if name:
             ns._name = name
         for field_id, field_type in spec["fields"].items():
-            setattr(ns, field_id, Assertion(
-                assertion_data=None,
-                component_id=component_id,
-                sample_id=self.sample_id,
-                assertion_id=field_id,
-                assertion_type=field_type,
-            ))
+            setattr(
+                ns,
+                field_id,
+                Assertion(
+                    assertion_data=None,
+                    component_id=component_id,
+                    sample_id=self.sample_id,
+                    assertion_id=field_id,
+                    assertion_type=field_type,
+                ),
+            )
         getattr(getattr(self, component_id), group).append(ns)
         return ns
 
@@ -961,24 +934,54 @@ def _build_ns_from_yaml_assertions(
     return ns
 
 
+def _related_membership_policy(component, sample_id):
+    """Keep one full related list per report target in fixture role order."""
+    seen = set()
+    for role in GROUPED_COMPONENTS[COVERAGE_COMPONENT_ID]["groups"]:
+        for row in component.get(role, []):
+            fields = {
+                a["id"]: a.get("value") for a in row.get("assertions", [])
+            }
+            target = coverage_subject(fields.get("title"))
+            charts = fields.get("chart_species")
+            if not isinstance(charts, dict):
+                continue
+            for chart, species in charts.items():
+                if not isinstance(chart, str) or not chart.startswith(
+                    "related/dbcov-plot"
+                ):
+                    continue
+                key = target.casefold() if target else None
+                if key in seen:
+                    if isinstance(species, list):
+                        charts[chart] = SELECTIONS_ONLY
+                elif species == SELECTIONS_ONLY:
+                    raise ValueError(
+                        f"{sample_id} {role} {target} {chart} needs a full "
+                        "species list on its first occurrence"
+                    )
+                elif key and isinstance(species, list):
+                    seen.add(key)
+
+
 def parse_yaml(path: Path):
     with open(path, "r") as f:
-        data = yaml.load(f, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
-
-    sample_id = data.get('sample_id')
-    if not sample_id:
-        raise ValueError(
-            f"{path} is missing a top-level 'sample_id' field"
+        data = yaml.load(
+            f, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)
         )
-    date = str(data.get('date') or '').strip()
+
+    sample_id = data.get("sample_id")
+    if not sample_id:
+        raise ValueError(f"{path} is missing a top-level 'sample_id' field")
+    date = str(data.get("date") or "").strip()
 
     assertions = []
     special_components = []
 
     for component in data.get("components", []):
-        component_id = component['id']
+        component_id = component["id"]
 
-        if component_id == 'database_coverage' or 'candidates' in component:
+        if component_id == "database_coverage" or "candidates" in component:
             special_components.append(component)
             continue
 
@@ -990,33 +993,42 @@ def parse_yaml(path: Path):
     report = Report(sample_id, assertions, date=date)
     report.provenance = data.get("provenance")
     for component in special_components:
-        component_id = component['id']
+        component_id = component["id"]
 
-        if component_id == 'database_coverage':
-            db_ns = _build_ns_from_yaml_assertions(component.get('assertions', []), component_id, sample_id)
-            for group_key in ('pmi', 'toi', 'candidate'):
+        if component_id == "database_coverage":
+            _related_membership_policy(component, sample_id)
+            db_ns = _build_ns_from_yaml_assertions(
+                component.get("assertions", []), component_id, sample_id
+            )
+            for group_key in ("pmi", "toi", "candidate"):
                 items = component.get(group_key, [])
-                setattr(db_ns, group_key, [
-                    _build_ns_from_yaml_assertions(
-                        item.get('assertions', []),
-                        component_id,
-                        sample_id,
-                        name=item.get('name'),
-                    )
-                    for item in items
-                ])
-            setattr(report, 'database_coverage', db_ns)
+                setattr(
+                    db_ns,
+                    group_key,
+                    [
+                        _build_ns_from_yaml_assertions(
+                            item.get("assertions", []),
+                            component_id,
+                            sample_id,
+                            name=item.get("name"),
+                        )
+                        for item in items
+                    ],
+                )
+            setattr(report, "database_coverage", db_ns)
 
-        elif 'candidates' in component:
-            comp_ns = _build_ns_from_yaml_assertions(component.get('assertions', []), component_id, sample_id)
+        elif "candidates" in component:
+            comp_ns = _build_ns_from_yaml_assertions(
+                component.get("assertions", []), component_id, sample_id
+            )
             comp_ns.candidates = [
                 _build_ns_from_yaml_assertions(
-                    item.get('assertions', []),
+                    item.get("assertions", []),
                     component_id,
                     sample_id,
-                    name=item.get('name'),
+                    name=item.get("name"),
                 )
-                for item in component.get('candidates', [])
+                for item in component.get("candidates", [])
             ]
             setattr(report, component_id, comp_ns)
 
@@ -1026,17 +1038,29 @@ def parse_yaml(path: Path):
             ns = SimpleNamespace()
             setattr(report, component_id, ns)
         for field in fields:
-            _require_exact(ns, component_id, field, sample_id, path, SIMPLE_COMPONENTS[component_id][field])
+            _require_exact(
+                ns,
+                component_id,
+                field,
+                sample_id,
+                path,
+                SIMPLE_COMPONENTS[component_id][field],
+            )
     for component_id, spec in GROUPED_COMPONENTS.items():
         ns = getattr(report, component_id)
-        for group in spec['groups']:
+        for group in spec["groups"]:
             if not hasattr(ns, group):
                 setattr(ns, group, [])
             for row in getattr(ns, group):
-                _require_exact(row, component_id, 'details', sample_id, path)
-                if component_id == 'database_coverage':
-                    for field, kind in (('chart_species', 'species_membership'), ('chart_counts', 'species_counts')):
-                        _require_exact(row, component_id, field, sample_id, path, kind)
+                _require_exact(row, component_id, "details", sample_id, path)
+                if component_id == "database_coverage":
+                    for field, kind in (
+                        ("chart_species", "species_membership"),
+                        ("chart_counts", "species_counts"),
+                    ):
+                        _require_exact(
+                            row, component_id, field, sample_id, path, kind
+                        )
 
     return report
 
@@ -1047,5 +1071,14 @@ def _require_exact(ns, component, field, sample_id, path, kind="exact"):
     if existing is not None and existing.assertion_type != kind:
         raise ValueError(f"{path}: {component}.{field} must use {kind}")
     if existing is None:
-        setattr(ns, field, Assertion(None, component, sample_id,
-                                    assertion_id=field, assertion_type=kind))
+        setattr(
+            ns,
+            field,
+            Assertion(
+                None,
+                component,
+                sample_id,
+                assertion_id=field,
+                assertion_type=kind,
+            ),
+        )

@@ -20,20 +20,18 @@ Run from `test/selenium/` with the venv activated:
 """
 
 import argparse
+import json
 import re
 import shutil
 import sys
-from pathlib import Path
-
-import json
 import webbrowser
+from pathlib import Path
 
 from lib.collect import collect_all
 from lib.driver import make_driver
 from lib.promote import promote_yaml
-from lib.render import render_html, render_csv, render_summary
+from lib.render import render_csv, render_html, render_summary
 from lib.report import Report, extract_report_date, extract_sample_id
-
 
 EXPECTED_DIR = Path("expected")
 REPORTS_DIR = EXPECTED_DIR / "reports"
@@ -101,8 +99,9 @@ def cmd_ingest(args) -> int:
 
         html_files = sorted(html_path.glob("*.html"))
         if not html_files:
-            print(f"error: no *.html files found in {html_path}",
-                  file=sys.stderr)
+            print(
+                f"error: no *.html files found in {html_path}", file=sys.stderr
+            )
             return 1
 
         failures = 0
@@ -118,7 +117,8 @@ def cmd_ingest(args) -> int:
         return 1 if failures else 0
 
     return _ingest_one(
-        html_path, prefix=args.prefix, out=args.out, force=args.force)
+        html_path, prefix=args.prefix, out=args.out, force=args.force
+    )
 
 
 def _ingest_one(html_path: Path, prefix, out, force) -> int:
@@ -132,10 +132,7 @@ def _ingest_one(html_path: Path, prefix, out, force) -> int:
         return 3
     date = extract_report_date(html_path.name)
 
-    target = (
-        Path(out) if out
-        else _target_yaml_path(sample_id, prefix=prefix)
-    )
+    target = Path(out) if out else _target_yaml_path(sample_id, prefix=prefix)
 
     if target.exists() and not force:
         print(
@@ -221,7 +218,8 @@ def cmd_promote(args) -> int:
 
 
 def cmd_render(args) -> int:
-    """Write review artifacts and an optional Actions summary from saved results."""
+    """Write review artifacts and an optional Actions summary from saved
+    results."""
     src = Path(args.json) if args.json else DEFAULT_JSON_REPORT
     if not src.exists():
         print(
@@ -231,18 +229,24 @@ def cmd_render(args) -> int:
         return 1
 
     out = Path(args.out) if args.out else DEFAULT_HTML_REVIEW
-    csv_out = Path(args.csv_out) if args.csv_out else out.with_suffix('.csv')
-    summary_out = Path(args.summary_out) if getattr(args, "summary_out", None) else None
+    csv_out = Path(args.csv_out) if args.csv_out else out.with_suffix(".csv")
+    summary_out = (
+        Path(args.summary_out) if getattr(args, "summary_out", None) else None
+    )
     paths = [src, out, csv_out] + ([summary_out] if summary_out else [])
     if len({path.resolve() for path in paths}) != len(paths):
-        print('error: input and output paths must be distinct', file=sys.stderr)
+        print(
+            "error: input and output paths must be distinct", file=sys.stderr
+        )
         return 1
     try:
         data = json.loads(src.read_text())
         html, csv_text = render_html(data), render_csv(data)
-        summary = render_summary(data, args.pytest_status) if summary_out else None
+        summary = (
+            render_summary(data, args.pytest_status) if summary_out else None
+        )
     except (OSError, ValueError, TypeError, KeyError) as error:
-        print(f'error: invalid review input: {error}', file=sys.stderr)
+        print(f"error: invalid review input: {error}", file=sys.stderr)
         return 1
     failed = False
     outputs = [(out, html), (csv_out, csv_text)]
@@ -250,10 +254,10 @@ def cmd_render(args) -> int:
         outputs.append((summary_out, summary))
     for destination, content in outputs:
         try:
-            destination.write_text(content, encoding='utf-8')
+            destination.write_text(content, encoding="utf-8")
             print(f"Wrote {destination}")
         except OSError as error:
-            print(f'error: {destination}: {error}', file=sys.stderr)
+            print(f"error: {destination}: {error}", file=sys.stderr)
             failed = True
     if failed:
         return 1
@@ -279,15 +283,19 @@ def build_parser() -> argparse.ArgumentParser:
         ),
     )
     ingest.add_argument(
-        "--prefix", type=int, default=None,
+        "--prefix",
+        type=int,
+        default=None,
         help="Numeric prefix for the new YAML filename (default: next free)",
     )
     ingest.add_argument(
-        "--out", default=None,
+        "--out",
+        default=None,
         help="Explicit path for the YAML output (overrides --prefix)",
     )
     ingest.add_argument(
-        "--force", action="store_true",
+        "--force",
+        action="store_true",
         help="Overwrite an existing expected/*.yaml at the target path",
     )
     ingest.set_defaults(func=cmd_ingest)
@@ -300,19 +308,24 @@ def build_parser() -> argparse.ArgumentParser:
         ),
     )
     promote.add_argument(
-        "target", nargs="?",
+        "target",
+        nargs="?",
         help="YAML name, path, or stem (unused with --all)",
     )
     promote.add_argument(
-        "--all", action="store_true",
+        "--all",
+        action="store_true",
         help="Promote every YAML in expected/",
     )
     promote.add_argument(
-        "--yes", action="store_true",
+        "--yes",
+        action="store_true",
         help="Skip prompts and accept every drift (dangerous)",
     )
     promote.add_argument(
-        "-d", "--reports", default=None,
+        "-d",
+        "--reports",
+        default=None,
         help=(
             "Directory to search for the HTML report "
             "(default: expected/reports/). Reports are matched by "
@@ -329,18 +342,32 @@ def build_parser() -> argparse.ArgumentParser:
         ),
     )
     render.add_argument(
-        "json", nargs="?", default=None,
+        "json",
+        nargs="?",
+        default=None,
         help=f"JSON report path (default: {DEFAULT_JSON_REPORT})",
     )
     render.add_argument(
-        "--out", default=None,
+        "--out",
+        default=None,
         help=f"HTML output path (default: {DEFAULT_HTML_REVIEW})",
     )
-    render.add_argument('--summary-out', help='Optional Markdown Actions summary path')
-    render.add_argument('--pytest-status', type=int, help='Captured pytest exit status for the summary')
-    render.add_argument('--csv-out', default=None, help='CSV output path (default: HTML path with .csv suffix)')
     render.add_argument(
-        "--open", action="store_true",
+        "--summary-out", help="Optional Markdown Actions summary path"
+    )
+    render.add_argument(
+        "--pytest-status",
+        type=int,
+        help="Captured pytest exit status for the summary",
+    )
+    render.add_argument(
+        "--csv-out",
+        default=None,
+        help="CSV output path (default: HTML path with .csv suffix)",
+    )
+    render.add_argument(
+        "--open",
+        action="store_true",
         help="Open the rendered HTML page in the default browser",
     )
     render.set_defaults(func=cmd_render)

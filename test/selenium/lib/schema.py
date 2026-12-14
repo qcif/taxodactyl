@@ -7,11 +7,11 @@ lives here in code. Consumed by:
 - collect_all() to know which components exist
 """
 
-
 SIMPLE_COMPONENTS = {
     "input_sequence_modal": {
         "sample_id": "contains",
         "dna_sequence": "contains",
+        "metadata": "exact",
     },
     "overview_tab": {
         "conclusion_text": "contains",
@@ -24,6 +24,9 @@ SIMPLE_COMPONENTS = {
         "matching_species_strong": "int",
         "matching_species_moderate": "int",
         "matching_species_weak": "int",
+        "summary_rows": "exact",
+        "target_rows": "target_rows",
+        "explanations": "exact",
     },
     "candidate_tab": {
         "tab_title": "contains",
@@ -35,6 +38,9 @@ SIMPLE_COMPONENTS = {
         "moderate_hits": "int",
         "weak_hits": "int",
         "lowest_hit": "float",
+        "analysis_settings": "exact",
+        "explanations": "exact",
+        "plot": "exact",
     },
     "candidate_tab_table": {
         "species": "list",
@@ -44,6 +50,7 @@ SIMPLE_COMPONENTS = {
         "min_identity": "list",
         "top_e_value": "list",
         "publication": "list",
+        "row_order": "exact",
     },
     "blast_modal": {
         "title": "contains",
@@ -65,11 +72,12 @@ SIMPLE_COMPONENTS = {
         "family": "contains",
         "genus": "contains",
         "species": "contains",
+        "accessions": "exact",
+        "selected_rows": "exact",
+        "row_count": "exact",
+        "selected_details": "exact",
     },
-    "tree_modal": {
-        "title": "contains",
-        "min_node": "min",
-    },
+    "tree_modal": {"title": "contains", "min_node": "min", "tree": "exact"},
     "toi_tab": {
         "toi_flag_text": "contains",
         "toi_outcome": "contains",
@@ -84,7 +92,10 @@ SIMPLE_COMPONENTS = {
         "match_species": "list",
         "match_accession": "list",
         "match_identity": "list",
+        "row_order": "exact",
     },
+    "database_coverage": {"targets": "exact"},
+    "publication_modal": {"subjects": "exact"},
 }
 
 
@@ -99,6 +110,9 @@ GROUPED_COMPONENTS = {
             "species_count": "list",
             "species_total": "list",
             "country_message": "list",
+            "details": "exact",
+            "chart_species": "species_membership",
+            "chart_counts": "species_counts",
         },
     },
     "publication_modal": {
@@ -107,10 +121,10 @@ GROUPED_COMPONENTS = {
             "title": "list",
             "source": "list",
             "count": "list",
+            "details": "exact",
         },
     },
 }
-
 
 COMPONENT_ORDER = (
     "input_sequence_modal",
@@ -131,21 +145,11 @@ REQUIRED_FIELDS = {
     "overview_tab": ("summary_rows", "target_rows", "explanations"),
     "candidate_tab": ("analysis_settings", "explanations", "plot"),
     "candidate_tab_table": ("row_order",),
-    "blast_modal": ("accessions", "later_rows", "selected_details"),
+    "blast_modal": (
+        "accessions", "selected_rows", "row_count", "selected_details",
+    ),
     "tree_modal": ("tree",),
     "toi_table": ("row_order",),
     "database_coverage": ("targets",),
     "publication_modal": ("subjects",),
 }
-
-for component, fields in REQUIRED_FIELDS.items():
-    SIMPLE_COMPONENTS.setdefault(component, {}).update({field: "exact" for field in fields})
-GROUPED_COMPONENTS["database_coverage"]["fields"]["details"] = "exact"
-GROUPED_COMPONENTS["publication_modal"]["fields"]["details"] = "exact"
-
-GROUPED_COMPONENTS["database_coverage"]["fields"].update({
-    "chart_species": "species_membership",
-    "chart_counts": "species_counts",
-})
-
-SIMPLE_COMPONENTS["overview_tab"]["target_rows"] = "target_rows"

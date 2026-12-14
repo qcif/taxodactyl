@@ -188,7 +188,7 @@ Fields that reflect a live, non-static resource (e.g. GenBank record counts unde
   - '495'
 ```
 
-`flex` is **not** something to hand-edit in a fixture. It's declared once, in code, next to the collector that extracts the field (see `GENBANK_FLEX_FIELDS` in [lib/database_coverage.py](lib/database_coverage.py) and `COUNT_FLEX` in [lib/chart_assertions.py](lib/chart_assertions.py)), and is stamped onto the fixture by `testkit ingest`/`testkit promote` purely so reviewers can see the tolerance in effect. `testkit promote` always offers every value that differs from the observed report — including ones within tolerance — so a fixture never silently drifts out of sync with the real report; `flex` only relaxes pass/fail for `pytest`.
+`flex` is **not** something to hand-edit in a fixture. It's declared once, in code, next to the collector that extracts the field (see `GENBANK_FLEX_FIELDS` in [lib/database_coverage.py](lib/database_coverage.py) and `COUNT_FLEX` in [lib/comparison.py](lib/comparison.py)), and is stamped onto the fixture by `testkit ingest`/`testkit promote` purely so reviewers can see the tolerance in effect. `testkit promote` always offers every value that differs from the observed report — including ones within tolerance — so a fixture never silently drifts out of sync with the real report; `flex` only relaxes pass/fail for `pytest`.
 
 ## Complete report values
 
@@ -198,7 +198,11 @@ New checks live in the existing report sections. They cover full BLAST
 hit membership and order, source groups, coverage states and charts, map
 captions, and tree labels. Hit details use the fixed selection in
 [hit_selection.json](hit_selection.json): 20 hits per sample, or all hits for
-the two-hit sample. The task brief records why each hit was selected.
+the two-hit sample. [Selection notes](hit_selection.md) explain each choice.
+The tests check the total number of rows and every accession in order.
+They check cell values for the first and last rows and all selected hits.
+A change confined to another row’s non-accession cells can go undetected.
+All publication groups retain their complete accession lists.
 
 Lists retain their order and duplicates. Empty lists and false values are
 checked; a missing expectation or observation fails. Exact fields have no count
@@ -264,8 +268,15 @@ historical display need review, not automatic promotion.
 
 ## Coverage chart comparisons
 
-Related-species and country-species charts compare all species names without
-using row order. Each chart reports one set of missing and unexpected names.
+The first related-species chart for each target in a report checks every
+species name, in any order. The tests read preliminary ID, taxa of interest
+and candidates in that order. They ignore case and extra spaces when matching
+targets. Later related charts for that target use `selections_only`. They
+must still exist and show their own selected species and counts. A change
+to another species on those charts can go undetected. Every country chart
+still checks all species names.
+
+Full checks report one set of missing and unexpected names per chart.
 Duplicate names are a separate failure. For example, replacing species A with
 species B reports `missing: [A], unexpected: [B]` instead of shifting every row.
 
@@ -288,7 +299,7 @@ automatically, and serializing observed counts retains the same selected names.
 These fields replace ordered chart-species arrays, exhaustive per-species count
 arrays, and the legacy `first_bar_species`, `first_bar_count`, `min_bar_count`
 checks. Unrelated assertions and reference HTMLs remain unchanged. See
-[coverage.md](coverage.md) and [consolidation.json](consolidation.json) for the
+[coverage.md](coverage.md) and [the historical audit archive](coverage.md#historical-audit-archive) for the
 migration evidence. The existing review renderer shows grouped membership
 differences and named count failures with their allowed intervals.
 

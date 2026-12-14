@@ -1,7 +1,7 @@
 # Report-value coverage inventory
 
 Task 16 / issue #380. All rows use the historical report source recorded in
-the fixture provenance. Assertions outside the scoped chart migration remain unchanged.
+the fixture provenance. The tables record historical coverage. Current checks follow the rules below.
 
 | Sample | Hit rows | Source groups | Coverage targets | Tree leaves |
 |---|---:|---:|---:|---:|
@@ -27,7 +27,7 @@ the fixture provenance. Assertions outside the scoped chart migration remain unc
 | VE24-1351_COI | 500 | 15 | 5 | 22 |
 
 Every sample keeps its original assertions and adds missing checks in the
-same sections. [consolidation.json](consolidation.json) records source hashes,
+same sections. [the historical audit](#historical-audit-archive) records source hashes,
 legacy preservation, independently audited values, selected counts, every
 available missing-rank pattern and preserved legacy differences. The fixed
 selection is in [hit_selection.json](hit_selection.json). All 20 sources were
@@ -41,19 +41,27 @@ the literal displayed notation.
 | Overview | `overview_tab.summary_rows`, `target_rows`, `explanations` | Flag codes, conclusion label and the first TOI match icon; species membership/order is retained |
 | Candidates | `candidate_tab.analysis_settings`, `explanations`, `plot`; `candidate_tab_table.row_order` | Legacy table cell values, threshold/count cells, and flag code |
 | TOIs | `toi_table.row_order` | Existing outcome/reasoning, flag, and table cell values |
-| Hits/details | `blast_modal.accessions`, `later_rows`, `selected_details` | First-row cell values and first-hit taxonomy remain in legacy fields; alignment detail is new |
+| Hits/details | `blast_modal.accessions`, `row_count`, `selected_rows`, `selected_details` | First-row cell values and first-hit taxonomy remain in legacy fields; alignment detail is new |
 | Publications | `publication_modal.subjects` and `candidates[].details`, keyed by candidate name | Existing modal title/source count; flag 4 occurs once, outside explanatory text |
 | Coverage | `database_coverage.targets`, each role's `details`, `chart_species` and `chart_counts`, keyed by target and chart | Titles, target/related totals, flags 5.1/5.2 and legacy country message remain; positional chart checks are replaced |
 | Tree | `tree_modal.tree` | Legacy title/minimum node checks remain; exact leaf mapping and explicit absence are new |
 
-The related section retains its displayed percentage. Each related and country
-chart has full unordered species membership and up to three fixed species count
-expectations. Count assertions use the same rounded ±10% margin as existing
+Hit rows retain all ordered accessions and an exact row count. The first
+row uses the original fields. Selected rows and the last row keep all cell
+values. Other rows can change non-accession cells without failing this check.
+Only the fixed selections open detail panes. Publication associations stay
+complete.
+
+The related section retains its displayed percentage. The first related chart per target and all country charts check full
+unordered membership. Repeated related charts check only fixed selections.
+The scope resets for each report. Preliminary ID comes first, followed by
+taxa of interest and candidates. Case and extra spaces do not distinguish
+targets. Each chart has up to three fixed species count expectations. Count assertions use the same rounded ±10% margin as existing
 counts. Section messages omit separately checked flag codes. Other membership
 checks retain their existing order and duplicate semantics.
 
 The 2026-12-07 chart revision supersedes the earlier exact chart arrays and
-first/max-bar checks. `consolidation.json` retains historical evidence and adds
+first/max-bar checks. the historical audit retains historical evidence and adds
 `coverage_chart_revision`, with every source digest, chart identity and fixed
 selection. Existing assertions outside that migration remain authoritative.
 
@@ -122,7 +130,7 @@ uses rendered axis coordinates; browser mutation tests verify this order.
 | barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263 | 0 | 0 |
 
 Full species names, selected positions and counts are recorded per sample, role,
-target and chart in fixture provenance and `consolidation.json`. Empty chart
+target and chart in fixture provenance and the historical audit. Empty chart
 collections are explicit expectations, separate from absent sections.
 
 ## December 8 table and review audit
@@ -152,3 +160,47 @@ also recognise `taxon` alongside `title` and `accession`.
 Review CSV and HTML are rendered from the same JSON difference records.
 CSV publication changes only `.github/workflows/nf-test.yml` artifact handling;
 core checks, expected files, flags and scenario snapshots are unchanged.
+
+## Historical audit archive
+
+The full consolidation audit is historical evidence, not a runtime fixture.
+It can be recovered without checking out an older branch:
+
+```sh
+git show 98a41021f27f062352e9d9dfe97375a9914bf3a7:test/selenium/consolidation.json > /tmp/task16-consolidation.json
+```
+
+The archive compares legacy commit `d7c418d` with independently read
+November 23 reports. Every sample passed legacy-preservation and
+independent-source checks. The tables above retain its coverage decisions;
+fixture provenance retains source paths and chart selections. The archive
+also retains discarded aggregate values and then-unresolved drift, which
+are historical observations rather than current accepted baselines.
+
+| Sample | Original source SHA-256 | Selected hits | Missing-rank patterns |
+| --- | --- | ---: | --- |
+| FungusB_Btub | `1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e` | 20 | [[]] |
+| MG220521_3 | `39e39addc250fab58c3b00cf995296d1bd7185467d6391926c9ce84bf5246dcf` | 20 | [[], ["family", "genus"], ["genus"]] |
+| MP23-0432_matK | `f8b18460e1463baae31261d32cc0e934e74d736c2e82d95bc494cfe20f862cc3` | 20 | [[], ["domain", "kingdom", "phylum", "class", "order", "family", "genus", "species"]] |
+| Scenario_01 | `ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca` | 20 | [[]] |
+| Scenario_02 | `22eea50784f897253e4ce5e3272ad2914384c486a424f1615910046ea62b112d` | 20 | [[], ["family", "genus"], ["genus"]] |
+| Scenario_03 | `8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289` | 20 | [[], ["family", "genus"], ["genus"]] |
+| Scenario_04 | `a407e98c6c5aeba360f0d21dba56b1f75c37499686fa3edeff721c48ca43008b` | 20 | [[], ["domain", "kingdom", "phylum", "class", "order", "family", "genus", "species"], ["family", "genus"], ["genus"]] |
+| Scenario_05 | `28e8945aa14c36495f5045fa5c7affadec3aeb4b90e5ef187fa38ea3cdea5b10` | 20 | [[], ["genus"]] |
+| SME25-218 | `7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a` | 20 | [[]] |
+| SME25-221 | `ef5b7c6d425d2b1b29eb766990698228470e46decf7aa5f78eed12e5e6f146ae` | 20 | [[], ["family", "genus"], ["genus"], ["order", "family", "genus"]] |
+| 512503_1_Andrew | `66a3e748e36373609ec39e40354e5cfcdab0a21d001783f660151a72c4065461` | 20 | [[], ["domain", "kingdom", "phylum", "class", "order", "family", "genus", "species"], ["family", "genus"], ["genus"], ["order"]] |
+| VE24-1351_COI | `a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1` | 20 | [[], ["genus"]] |
+| barcode_57_1916-01_Grapevine_virus_E_cluster_0_RC2300 | `282bd6cd90fd25ad995f860715c71d7e406e99ef92726236d2940e01a49ee5e5` | 20 | [["domain"]] |
+| barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653 | `7dabe0a63d08ce91b9c7c958658e5a8ac07238cd98ecb9bab8a1b8a09d61ff34` | 20 | [["domain", "kingdom", "phylum", "class", "order"], ["domain", "kingdom", "phylum", "class", "order", "family", "genus"]] |
+| barcode_71_RID8937-1_MOL-016_cluster_14_RC424 | `db12d232844dbd70a5a19ed4bcd6aa542f60a66d9380bb3c7c3c49f8bc18640d` | 2 | [[]] |
+| barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62 | `369ba1970e9b82f205908bd45a467234b43bb196a525237c3ffa80a355e01c32` | 20 | [[]] |
+| barcode_83_P59_Potyviridae_cluster_0_RC205 | `ebc39c354c346282e026be6aa528501a0d628f055a5acef0bd833218b36942e7` | 20 | [["domain"]] |
+| barcode84_contig1_PE250203-B_REP1_KAPA | `f19b987cf0b8770133d054a998c887bc7d2d8b3dc532bb169c72087a33e0ecc5` | 20 | [[], ["domain", "kingdom", "phylum", "class", "order", "family", "genus", "species"], ["genus"]] |
+| barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199 | `5f14e9b74ccc65476045897551a94e8252108c77285b39a9255909a35947f876` | 20 | [[]] |
+| barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263 | `7aefc79f7dbf354a67db4010e49a1ec5a20dba0ef734d70736067461b4c69b7f` | 20 | [["domain"]] |
+
+Chart migration on December 7 replaced positional first/max-bar checks
+with full species membership and fixed named counts. December 8 changed
+only the PMI/TOI DB-record comparison policy; no expected number changed.
+Those decisions and their retained coverage are detailed above.

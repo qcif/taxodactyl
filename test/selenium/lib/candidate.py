@@ -1,14 +1,13 @@
+from lib.additions import (candidate_additions, hit_additions, membership,
+                           observe_group_details)
+from lib.complete import (collect_hits, collect_publications, collect_tree,
+                          evaluate, hit_selection, pane_values)
+from lib.report import (Collector, TabCollector, extract_flag_badge,
+                        first_h_text)
+from lib.report_helpers import close_modal
 from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
-
-from lib.report import (
-    Collector,
-    TabCollector,
-    extract_flag_badge,
-    first_h_text,
-)
-
+from selenium.webdriver.support.ui import WebDriverWait
 
 WAIT_TIMEOUT = 10
 
@@ -47,7 +46,8 @@ def find_modal_button(cell):
 def open_modal_from_button(driver, button, attr):
     wait = WebDriverWait(driver, WAIT_TIMEOUT)
     driver.execute_script(
-        "arguments[0].scrollIntoView({block:'center'});", button)
+        "arguments[0].scrollIntoView({block:'center'});", button
+    )
     wait.until(EC.element_to_be_clickable(button))
     driver.execute_script("arguments[0].click();", button)
 
@@ -56,13 +56,6 @@ def open_modal_from_button(driver, button, attr):
         target.split("'")[1] if attr == "onclick" else target.replace("#", "")
     )
     return wait.until(EC.visibility_of_element_located((By.ID, modal_id)))
-
-
-def close_modal(modal, driver):
-    modal.find_element(By.CSS_SELECTOR, "button.btn-close").click()
-    WebDriverWait(driver, WAIT_TIMEOUT).until(
-        EC.invisibility_of_element(modal)
-    )
 
 
 def text_of(parent, selector):
@@ -81,11 +74,10 @@ def extract_taxonomy_value(modal, label):
 
 
 def _classification_counts(candidate_pane):
-    counts = {"strong_hits": None,
-              "moderate_hits": None,
-              "weak_hits": None}
+    counts = {"strong_hits": None, "moderate_hits": None, "weak_hits": None}
     table = candidate_pane.find_element(
-        By.CSS_SELECTOR, "table.table.tight.font-small")
+        By.CSS_SELECTOR, "table.table.tight.font-small"
+    )
     for row in table.find_elements(By.TAG_NAME, "tr"):
         cells = row.find_elements(By.TAG_NAME, "td")
         if len(cells) < 4:
@@ -108,19 +100,35 @@ class CandidateTabCollector(TabCollector):
         CandidateTableCollector().collect_from(pane, driver, report)
         BlastModalCollector().collect_from(pane, driver, report)
         TreeModalCollector().collect_from(pane, driver, report)
-        from lib.complete import pane_values, evaluate, collect_publications
-        from lib.additions import candidate_additions, membership, observe_group_details
         values = pane_values(driver, self.tab_id, self.pane_id)
         report.set_observed(self.component_id, candidate_additions(values))
-        report.set_observed('candidate_tab_table', {'row_order': membership(values['tables'][2])})
-        report.set_observed(self.component_id, {'plot': evaluate(driver, """
-            return Array.from(document.querySelectorAll('img[alt^="Boxplot of BLAST"]')).map(img => ({
-                alt: img.alt, loaded: img.complete && img.naturalWidth > 0,
-            }));
-        """)})
+        report.set_observed(
+            "candidate_tab_table",
+            {"row_order": membership(values["tables"][2])},
+        )
+        report.set_observed(
+            self.component_id,
+            {
+                "plot": evaluate(
+                    driver,
+                    r"""
+return Array.from(document.querySelectorAll(
+  'img[alt^="Boxplot of BLAST"]')).map(img => ({
+  alt: img.alt,
+  loaded: img.complete && img.naturalWidth > 0,
+}));
+""",
+                )
+            },
+        )
         publications = collect_publications(driver)
-        report.set_observed('publication_modal', {'subjects': [item['title'] for item in publications]})
-        observe_group_details(report, 'publication_modal', 'candidates', publications)
+        report.set_observed(
+            "publication_modal",
+            {"subjects": [item["title"] for item in publications]},
+        )
+        observe_group_details(
+            report, "publication_modal", "candidates", publications
+        )
 
     def _extract_tab_title(self, pane):
         return first_h_text(pane, "h2")
@@ -148,7 +156,8 @@ class CandidateTabCollector(TabCollector):
 
     def _extract_lowest_hit(self, pane):
         badges = pane.find_elements(
-            By.CSS_SELECTOR, "span.badge.bg-secondary.text-light")
+            By.CSS_SELECTOR, "span.badge.bg-secondary.text-light"
+        )
         if not badges:
             return None
         return float(badges[0].text.strip().replace("%", ""))
@@ -160,6 +169,7 @@ class CandidateTableCollector(Collector):
     Not opened directly — invoked with the candidate pane by
     CandidateTabCollector.collect().
     """
+
     component_id = "candidate_tab_table"
 
     def collect_from(self, pane, driver, report):
@@ -170,8 +180,12 @@ class CandidateTableCollector(Collector):
         rows = species_table.find_elements(By.CSS_SELECTOR, "tbody tr")
 
         cols = {
-            "species": [], "no_of_hits": [], "top_identity": [],
-            "median_identity": [], "min_identity": [], "top_e_value": [],
+            "species": [],
+            "no_of_hits": [],
+            "top_identity": [],
+            "median_identity": [],
+            "min_identity": [],
+            "top_e_value": [],
             "publication": [],
         }
 
@@ -200,7 +214,10 @@ class CandidateTableCollector(Collector):
             cols["publication"].append(pub_row["count"])
 
             report.get_or_extend_group_row(
-                "publication_modal", "candidates", pub_i, name=species_name,
+                "publication_modal",
+                "candidates",
+                pub_i,
+                name=species_name,
             )
             report.set_observed(
                 "publication_modal",
@@ -209,7 +226,8 @@ class CandidateTableCollector(Collector):
                     "source": [pub_row["source"]],
                     "count": [pub_row["count"]],
                 },
-                index=pub_i, group="candidates",
+                index=pub_i,
+                group="candidates",
             )
             pub_i += 1
             i += 1
@@ -243,36 +261,38 @@ class BlastModalCollector(Collector):
         # Render the alignment + taxonomy panes for the first hit
         driver.execute_script("showBlastHit(0);")
         alignment_pre = modal.find_elements(
-            By.CSS_SELECTOR, "#selectedHitAlignment")
+            By.CSS_SELECTOR, "#selectedHitAlignment"
+        )
         alignment_rendered = bool(
             alignment_pre
             and alignment_pre[0].get_attribute("innerText").strip()
         )
 
-        report.set_observed(self.component_id, {
-            "title": text_of(modal, "h5.modal-title"),
-            "rank": int(cells[0].text.strip()),
-            "accession": cells[1].text.strip(),
-            "subject": cells[2].text.strip(),
-            "length": int(cells[3].text.strip()),
-            "identity": float(strip_percent(cells[4].text)),
-            "bitscore": float(cells[5].text.strip()),
-            "evalue": cells[6].text.strip(),
-            "coverage": float(strip_percent(cells[7].text)),
-            "alignment_text": alignment_rendered,
-            "char_more_than_10": len(cells[2].text.strip()) > 10,
-            "domain": extract_taxonomy_value(modal, "Domain"),
-            "kingdom": extract_taxonomy_value(modal, "Kingdom"),
-            "phylum": extract_taxonomy_value(modal, "Phylum"),
-            "class": extract_taxonomy_value(modal, "Class"),
-            "order": extract_taxonomy_value(modal, "Order"),
-            "family": extract_taxonomy_value(modal, "Family"),
-            "genus": extract_taxonomy_value(modal, "Genus"),
-            "species": extract_taxonomy_value(modal, "Species"),
-        })
+        report.set_observed(
+            self.component_id,
+            {
+                "title": text_of(modal, "h5.modal-title"),
+                "rank": int(cells[0].text.strip()),
+                "accession": cells[1].text.strip(),
+                "subject": cells[2].text.strip(),
+                "length": int(cells[3].text.strip()),
+                "identity": float(strip_percent(cells[4].text)),
+                "bitscore": float(cells[5].text.strip()),
+                "evalue": cells[6].text.strip(),
+                "coverage": float(strip_percent(cells[7].text)),
+                "alignment_text": alignment_rendered,
+                "char_more_than_10": len(cells[2].text.strip()) > 10,
+                "domain": extract_taxonomy_value(modal, "Domain"),
+                "kingdom": extract_taxonomy_value(modal, "Kingdom"),
+                "phylum": extract_taxonomy_value(modal, "Phylum"),
+                "class": extract_taxonomy_value(modal, "Class"),
+                "order": extract_taxonomy_value(modal, "Order"),
+                "family": extract_taxonomy_value(modal, "Family"),
+                "genus": extract_taxonomy_value(modal, "Genus"),
+                "species": extract_taxonomy_value(modal, "Species"),
+            },
+        )
         close_modal(modal, driver)
-        from lib.complete import collect_hits, hit_selection
-        from lib.additions import hit_additions
         hits, details = collect_hits(driver, hit_selection(report.sample_id))
         report.set_observed(self.component_id, hit_additions(hits, details))
 
@@ -281,8 +301,7 @@ class TreeModalCollector(Collector):
     component_id = "tree_modal"
 
     def collect_from(self, candidate_pane, driver, report):
-        from lib.complete import collect_tree
-        report.set_observed(self.component_id, {'tree': collect_tree(driver)})
+        report.set_observed(self.component_id, {"tree": collect_tree(driver)})
         buttons = candidate_pane.find_elements(
             By.CSS_SELECTOR,
             'button[data-bs-target="#distanceTreeModal"]',
@@ -293,9 +312,13 @@ class TreeModalCollector(Collector):
         modal = open_modal_from_button(
             driver, buttons[0], attr="data-bs-target"
         )
-        report.set_observed(self.component_id, {
-            "title": text_of(modal, "h5.modal-title"),
-            "min_node": driver.execute_script(
-                "return Object.keys(leafNames).length;"),
-        })
+        report.set_observed(
+            self.component_id,
+            {
+                "title": text_of(modal, "h5.modal-title"),
+                "min_node": driver.execute_script(
+                    "return Object.keys(leafNames).length;"
+                ),
+            },
+        )
         close_modal(modal, driver)

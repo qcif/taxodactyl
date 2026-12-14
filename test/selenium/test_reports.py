@@ -1,20 +1,21 @@
 from pathlib import Path
 
 import pytest
-
 from lib.collect import collect_all
 from lib.report import find_report_html, parse_yaml
-
 
 EXPECTED_DIR = Path(__file__).resolve().parent / "expected"
 REFERENCE_REPORTS_DIR = EXPECTED_DIR / "reports"
 
 
 def _load_reports():
-    """Load fixtures beside the suite regardless of the invocation directory."""
+    """Load fixtures beside the suite regardless of the invocation
+    directory."""
     paths = sorted(EXPECTED_DIR.glob("*.yaml"))
     if not paths:
-        raise pytest.UsageError(f"No Selenium fixtures found in {EXPECTED_DIR}")
+        raise pytest.UsageError(
+            f"No Selenium fixtures found in {EXPECTED_DIR}"
+        )
     out = []
     for yaml_path in paths:
         report = parse_yaml(yaml_path)

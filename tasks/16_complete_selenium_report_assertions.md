@@ -1,10 +1,11 @@
 # Task 16 — Complete Selenium report-value assertions
 
-**Status:** awaiting-close-out
+**Status:** active
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Pull request:** [#396](https://github.com/qcif/taxodactyl/pull/396) (draft)
 **Close-out:** after-code-review
-**New scope (2026-12-10):** section 13 implemented following the user’s renewed instruction to implement the failure summary; focused automated validation completed. Manual summary review remains pending.
+**New scope (2026-12-14):** section 14 includes the approved compact hit fixtures and repeated related-chart checks.
+**Implementation authorization:** section 14 authorised on 2026-12-14 through speckit-implement. The user accepted the proposed fixture migration and requested the repeated-target change.
 **Implementation authorization:** sections 1–4 authorised on 2026-12-04; section 5 on 2026-12-06; section 6 on 2026-12-07; sections 7–10 on 2026-12-08; sections 11 and 12 on 2026-12-10 through speckit-implement.
 **Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve existing Selenium assertion values, including blanks, except the explicitly superseded related/country chart assertions in section 6. For those charts, check complete unordered species membership and up to three fixed species counts with the existing ±10% integer tolerance.
 
@@ -25,10 +26,11 @@ differing field, plus a short summary in GitHub Actions. A promotion tool lets
 the user accept reviewed changes into the expected values. Core nf-test keeps
 its workflow-rule and raw-file checks.
 
-**Where it stands.** Sections 1–12 are implemented and the code is on draft
+**Where it stands.** Sections 1–13 are implemented and the code is on draft
 PR #396. The user has reviewed and promoted drift from the November 27 reports
 into the expected values. Remaining: code review, a CI run of the Selenium
-suite, and close-out (spec, docs and changelog) after code review.
+suite, review of browser differences and close-out after code review.
+Sections 14–15 are recorded in Outcomes.
 
 This brief is the authoritative copy on the task branch.
 
@@ -38,6 +40,14 @@ recognise a familiar difference or identify something needing investigation.
 Section 13 implements this addition; validation evidence is recorded in Outcomes.
 
 ## Source material
+
+- User-supplied review, 2026-12-14: imports, declarative schema, shared
+  comparisons, unexplained positions, default flake8, incomplete CI summary,
+  missing hit-selection diagnostics, and oversized audit/fixture files.
+- Testing and fixture-size decisions, 2026-12-14: implementer writes/runs
+  automated checks; user reviews drift and approves fixture changes. Plan
+  selected-hit detail plus full membership/order and counts, subject to
+  review of the exact coverage tradeoff.
 
 - Issue #380, read through the GitHub REST API on 2026-12-04 (`gh` unavailable). Its proposed removal of core ownership logic and CI failure propagation have already been implemented; do not repeat that work.
 - `spec/tests.md`: TST-005, TST-024, TST-030–033, TST-035–040 and gap TST-G-011.
@@ -53,7 +63,7 @@ Section 13 implements this addition; validation evidence is recorded in Outcomes
 
 ## Preconditions
 
-- Implementation of sections 1–12 has been authorised. Obtain a new instruction
+- Implementation of sections 1–15 has been authorised. Obtain a new instruction
   for additional scope; real fixture/reference promotion remains user-reviewed.
 - Check the current branch and follow the isolated-worktree process when implementing. Follow `AGENTS.md`, including its writing standards and docstrings for new Python functions.
 - Before Python commands, run `source scripts/venv/bin/activate`. This environment is absent in the planning checkout; prepare the documented environment before validation and record any unavailable checks. Selenium also needs the dependencies in `test/selenium/requirements.txt` and Chrome/driver support described in `test/selenium/README.md`.
@@ -211,7 +221,7 @@ scoped user-requested expectation change, not permission to refresh unrelated
 baselines. Preserve `record_count`, `species_count`, `species_total`, flags,
 messages, percentages, map results, target membership and non-coverage fields.
 Record every removed/replaced field and its replacement in
-`test/selenium/coverage.md` and `test/selenium/consolidation.json`; update
+`test/selenium/coverage.md` and its historical audit archive; update
 `test/selenium/README.md` and per-field fixture provenance. Keep reference HTMLs,
 core expectations, flag baselines and snapshots unchanged.
 
@@ -327,7 +337,7 @@ only the comparison policy and necessary typed metadata may migrate in
 `test/selenium/expected/*.yaml`. Remove any overlapping exact comparison of
 the same count leaf that would defeat its tolerance, while retaining exact
 checks on the other cells. Record each scoped contract change and mapping in
-`test/selenium/consolidation.json`. Strict review/promotion continues to show
+the historical audit linked in `test/selenium/coverage.md`. Strict review/promotion continues to show
 differences within tolerance; normal pytest uses the tolerance. Display the
 allowed interval and tolerance in diagnostics.
 
@@ -508,6 +518,128 @@ Extend `render_summary` in `test/selenium/lib/render.py`, using the saved
 Dependency: existing saved diagnostics → concise renderer reasons → focused
 verification → user review. No parallel work or new browser scenario is needed.
 
+### 14. Address code review and reduce fixture duplication (2026-12-14)
+
+The following scope was authorised on 2026-12-14. Follow `AGENTS.md`
+writing standards and give every new Python function a docstring. Preserve
+scientific values, legacy assertion behavior and existing tolerance bounds.
+The fixture proposal below is the only proposed reduction in coverage;
+its exact tradeoff and real fixture edits require user review.
+
+1. **Break import cycles.** Move `open_tab`, `close_modal` and
+   `coverage_subject` into a small dependency-light shared module, proposed
+   `test/selenium/lib/report_helpers.py`. Update top-level imports in
+   `test/selenium/lib/report.py`, `complete.py`, `candidate.py`, `additions.py`,
+   `database_coverage.py`, `overview.py` and `toi.py` (all under
+   `test/selenium/lib/`). The shared module must not import the report model
+   or collectors. Move standard-library imports (`json`, `Path`, `hashlib`,
+   `csv`, `io`) to module level wherever used in the scoped Python files.
+   Retain a local import only with a concrete dependency reason.
+2. **Declare schema policies directly.** In `test/selenium/lib/schema.py`,
+   put added fields and their types directly in the component dictionaries.
+   Declare `overview_tab.target_rows` as `target_rows` from the outset;
+   remove the post-definition `setdefault` loop and reassignment. Verify
+   the resulting schema has exactly the same keys and policies.
+3. **Share comparison primitives.** Extract or reuse leaf traversal and
+   row identity from `test/selenium/lib/table_assertions.py` in
+   `test/selenium/lib/report.py:exact_differences`. Put `COUNT_FLEX`, the
+   integer floor/ceil bounds and whitespace normalization in a shared,
+   dependency-light module, proposed `test/selenium/lib/comparison.py`.
+   Use it in `report.py`, `table_assertions.py`, `chart_assertions.py` and
+   `test/selenium/conftest.py:_drift_records`. Replace repeated inline
+   whitespace joins with a scalar helper; retain `names()` collection
+   behavior. Preserve strict mode, missing/type/duplicate handling, row
+   identities and the existing subtraction/addition rounding calculation.
+4. **Explain table structure.** In `test/selenium/lib/additions.py`, name
+   role-specific state columns and minimum row lengths in `coverage_targets`;
+   relate them to actual report headers/templates and retain NA-row behavior.
+   Explain that `overview_additions` omits the first TOI match because the
+   legacy assertion already owns it, verifying that ownership before keeping
+   the exception. In `test/selenium/lib/table_assertions.py:field_label`,
+   replace the unexplained `+ 2` with a named offset for the taxon and match
+   columns omitted from `cells`. Prefer shared layout constants where the
+   projection and diagnostic label must stay aligned.
+5. **Fix default lint findings.** Install and run flake8 with default rules:
+   after root-level activation, run `python -m flake8 --isolated
+   test/selenium scripts/tests/test_nf_test_workflow.py`. `--isolated` prevents
+   repository/user configuration from relaxing the defaults. Fix long lines
+   to 79 characters, unused imports (`SIMPLE_COMPONENTS` in
+   `test/selenium/test_assertions.py`, `exact_differences` in
+   `test/selenium/test_report_mutations.py`) and indentation/spacing findings.
+   Do not add ignores, blanket `noqa`, or change assertions to satisfy lint.
+6. **Account for every test in the Actions summary.** The existing command
+   in `.github/workflows/nf-test.yml` runs `test_reports.py`,
+   `test_assertions.py` and `test_report_mutations.py`, but
+   `test/selenium/conftest.py` only saves results with a report fixture.
+   Extend saved evidence and `test/selenium/lib/render.py` so the summary
+   distinguishes report outcomes from assertion-tool and mutation outcomes,
+   with node IDs and bounded reasons for non-report failures/errors. Avoid
+   counting setup/call/teardown phases as separate tests; preserve teardown
+   errors, collection errors, skips and incomplete-run visibility. A 20/20
+   report table must never imply the entire pytest run passed when another
+   test failed. Keep pytest status authoritative, old evidence readable,
+   unavailable details explicit, Markdown escaped, and existing append,
+   artifact retention and renderer-failure behavior. Adjust
+   `test/selenium/testkit.py` and workflow artifact wiring only if needed.
+7. **Explain missing hit selections.** In
+   `test/selenium/lib/complete.py:hit_selection`, replace the bare `KeyError`
+   with an actionable error naming the sample, the resolved
+   `test/selenium/hit_selection.json` path and the documented procedure in
+   `test/selenium/hit_selection.md` for adding a reviewed fixed selection.
+   Do not silently sample hits or return an empty selection. Distinguish
+   a missing sample entry from malformed JSON or an unreadable file.
+8. **Retire bulky historical audit storage.** Repository search finds
+   `test/selenium/consolidation.json` referenced by documentation and this
+   brief, not runtime code. Plan its removal after preserving any unique
+   source hashes, migration decisions and coverage evidence in fixture
+   provenance or a concise `test/selenium/coverage.md` inventory. Explain
+   where historical evidence can be recovered from Git. Update live links
+   in `test/selenium/README.md`, `test/selenium/coverage.md` and this brief;
+   historical Outcomes may explicitly describe the former artifact. Verify
+   all consumers before deletion. There is no runtime need established for
+   committing the full 23k-line audit as a maintained fixture.
+9. **Propose compact fixtures without silently weakening coverage.** For
+   `test/selenium/expected/*.yaml`, preserve full ordered hit accession
+   membership (including duplicate detection), total row count, the existing
+   first-hit assertions, and detailed rows/modal bodies for the reviewed
+   fixed selections in `test/selenium/hit_selection.json`. Include first and
+   last boundaries explicitly if they are not already selected; never
+   silently reseed existing selections. Replace exhaustive `later_rows`
+   values with selected rows only after the user reviews the proposal.
+   State the lost detection precisely: changes to non-selected row cells
+   would no longer fail unless another assertion covers them. Full membership,
+   ordering, counts and selected-row values still fail on changes.
+   For publication accession lists, retain complete source-to-accession
+   associations; first-five or first/last sampling alone would lose that
+   contract. Remove redundant representations or use compact serialization
+   only where the same membership/association coverage survives. Any further
+   accession sampling is a separate decision, not implied by this approval.
+   Coordinate `test/selenium/lib/additions.py`, `complete.py`, `schema.py`,
+   `promote.py`, `test/selenium/coverage.md` and serialization in `report.py`.
+   Prepare temporary fixture proposals with per-sample size/line counts,
+   retained selection IDs, coverage before/after and semantic diffs. Do not
+   promote observed drift while changing representation. The user approved these edits on 2026-12-14. Preserve `expected/test/*.yaml` and reference
+   HTMLs. This proposal supersedes sections 1/3/4's all-row-value requirement
+   only after coverage-tradeoff acceptance, not merely a passing test run.
+
+Dependency order: shared helpers/schema → collector/comparison cleanup →
+focused regression validation; full-suite summary and missing-selection
+messages can be developed independently. Fixture audit/proposal → user
+coverage review → approved migration → browser and mutation validation.
+These are implementation opportunities, not instructions to spawn agents.
+
+### 15. Repeated related charts (2026-12-14)
+
+The user accepted section 14’s proposal and asked for full species checks
+only on the first related chart for the same target. Within each report use
+PMI, TOI, candidate order and match target names ignoring case and whitespace
+differences. Later `related/dbcov-plot` charts keep their own selections,
+count tolerances and required presence. Keep all country memberships.
+This supersedes earlier exhaustive hit-cell and related-chart requirements.
+Test missing, duplicate and changed selected values, ignored unselected
+changes, distinct targets, first occurrence and promotion round trips.
+Close-out should reflect these limits in TST-030/031/033 and testing docs.
+
 ## Testing decision
 
 The agreed allocation for sections 1–12 below is unchanged. The renewed
@@ -521,6 +653,7 @@ Manual review and fixture acceptance remain with the user.
 | Sections 7–10, 2026-12-08 | Write/run promotion, named-difference, tolerance, CSV, browser-mutation and CI-artifact checks. | Review drift and approve real promotions. Section 9 changes comparison policy only, preserving expected numbers. |
 | Actions summary, section 11, 2026-12-10 | Write/run renderer and workflow regression tests. | Review the summary and unexpected drift; no fixture changes are part of this scope. |
 | New chart pairs, section 12, 2026-12-10 | Write/run regression tests and real-browser validation on temporary copies of the five reported samples. | Approve real fixture/reference changes and review drift. Temporary test acceptance is not real-baseline approval. |
+| Review fixes, section 14, 2026-12-14 | Implementer writes/modifies and runs assertion, mutation, summary and CI regression checks; default flake8 audit explicitly requested now. | User reviews drift, exact fixture coverage tradeoff and proposed fixture changes; no automatic baseline promotion. Implementation authorised; fixture acceptance remains separate. |
 | Brief failure reasons, section 13, 2026-12-10 | Write/run focused renderer and existing workflow checks with implementation. | Review summaries and drift. No fixture or expected-result updates are required or authorised. |
 
 The user's reviewed promotions on 2026-12-09/10 (`02e22bd`, `d1c9b84`,
@@ -609,7 +742,44 @@ section 6's prior chart migration. Actual drift promotion remains a separate
 user-reviewed action. Report implementation status and manual acceptance
 separately; unresolved drift must remain visible.
 
+### Review-fix validation for section 14
+
+After implementation authorization, run from `test/selenium/` after activating
+`scripts/venv/bin/activate` at the root:
+`pytest test_assertions.py test_report_mutations.py -v --dir expected/reports`.
+Run the workflow unit command in Validation above and the default flake8
+command in section 14. Extend existing suites for shared tolerance boundaries
+(0/1/5/100, bounds and one outside), strict/exact comparisons, type/missing
+values, schema equivalence, row labels and missing-selection diagnostics.
+Use independently specified expectations, not helpers under test.
+
+Exercise actual pytest evidence collection with controlled passing report
+cases plus a failing assertion test, a failing mutation test, setup/teardown
+errors, collection failure, skipped tests and interrupted/missing evidence.
+Verify totals, failing node IDs/reasons and authoritative nonzero status in
+saved JSON and rendered Markdown. Retain workflow regression coverage for
+append preservation, stale evidence cleanup, artifacts and render failure.
+Save controlled previews under `/tmp/task16-review-summary/` for user review.
+
+For approved compact-fixture proposals, use disposable copies to prove
+extra/missing/duplicate/reordered accessions, wrong source associations,
+changed selected/boundary row values and row-count changes are detected.
+Explicitly demonstrate and document the non-selected-cell coverage loss.
+Run all 20 source reports against the November 27 directory and checked-in
+references separately, using the existing browser commands above. Record
+browser/reference versions and unavailable runs. Retain semantic fixture
+before/after comparisons and JSON/HTML/CSV evidence under
+`/tmp/task16-review-fixtures/`; manual acceptance remains separate from passes.
+
 ## Test impact and manual review
+
+Section 14 affects the existing assertion-tool, browser-mutation and workflow
+regression suites named above. Fixture proposals affect hit-row representation
+in `test/selenium/expected/*.yaml` only after review; membership, provenance
+and scientific expected values must remain accounted for. No changes are
+planned to `test/selenium/expected/reports/*.html`, `test/core/expected/*.yaml`,
+`test/core/flags/*.flag` or scenario nf-test snapshots. Unexpected drift in
+any of these remains for manual user review, not automatic acceptance.
 
 Section 13 affects summary output from `test/selenium/lib/render.py` and
 focused tests in `test/selenium/test_assertions.py`; existing publication and
@@ -701,6 +871,13 @@ of this planning change.
 
 Close-out remains **after-code-review**. These items are planned, not completed.
 
+- [ ] Section 14: update `spec/tests.md` TST-030/TST-031 with the accepted
+  membership/selected-row coverage contract and its non-selected-cell limit;
+  update TST-024/TST-040 with all-suite outcomes and failure diagnostics.
+  Update `docs/automated_testing.md` with reading suite-specific failures and
+  reviewing compact fixtures. Include review fixes in `tasks/changelog.md`
+  (#380). `spec/defects.md`: None — no separate tracked defect identified.
+
 - [ ] Section 13: extend `spec/tests.md` TST-024/TST-040 with bounded,
   named per-sample failure/error reasons and full-artifact pointers; explain
   how to read them in `docs/automated_testing.md`. Add concise failure reasons
@@ -734,14 +911,21 @@ Close-out remains **after-code-review**. These items are planned, not completed.
   tolerant differences, CSV review and an Actions summary (#380).”
 - [ ] Task status: after code review and close-out, mark done, move the brief
   to `tasks/completed/16_complete_selenium_report_assertions.md`, and remove
-  its entry from the task worktree's `tasks/active.md`. Until then the status
-  is `awaiting-close-out` (set 2026-12-10, after the user's reviewed drift
-  promotions).
+  its entry from the task worktree's `tasks/active.md`. Section 14 returns
+  the task to `active`; set `awaiting-close-out` again only after review fixes
+  and their required validation are complete.
 
 Close-out never commits or pushes. The user reviews, commits and pushes those
 edits, then adds the `closed-out` PR label.
 
 ## Completion criteria
+
+- Section 14: no import-cycle workarounds without a documented reason;
+  declarative schema and shared comparisons preserve behavior; default lint
+  passes; all-suite CI failures have actionable reasons; missing selections
+  have actionable errors. The compact fixture coverage tradeoff and any real
+  migration have explicit user acceptance. Historical audit evidence has a
+  documented home. Record automated results and pending manual checks separately.
 
 - Section 13 shows concise, meaningful reasons for failed/errored samples
   without dumping full comparisons; limits, escaping, missing-detail behavior
@@ -779,7 +963,7 @@ edits, then adds the `closed-out` PR label.
   Test results are dated in Outcomes.
 - Evidence directories cited in Outcomes (`/tmp/task16-*`) are temporary and
   may not survive a reboot. The checked-in record is the Outcomes text,
-  `test/selenium/coverage.md`, `test/selenium/consolidation.json` and fixture
+  `test/selenium/coverage.md` (including its Git archive recovery command) and fixture
   provenance.
 
 ## Selected hit details (2026-12-04 revision)
@@ -1219,3 +1403,110 @@ No fixture/reference promotion or production report change was needed.
 Manual summary review and the previously recorded browser/CI validation remain
 pending. No extension hooks apply. Close-out remains after code review; the
 task stays awaiting-close-out and the close-out check will fail until then.
+
+### Review planning and lint audit, 2026-12-14
+
+Section 14 added from the user's review. Testing allocation: implementer
+writes/runs automated checks; user reviews drift and approves fixture changes.
+User approved planning a selected-hit detail reduction with full membership,
+order, associations and counts, subject to reviewing the exact coverage
+tradeoff. Implementation authorization remains pending explicit instruction.
+Only this task brief changed; no code, workflow, fixture or baseline was edited.
+Task is active and already listed in `tasks/active.md`; no index change or
+new out-of-scope item is needed. Close-out remains after code review.
+
+Installed flake8 7.5.0 into the activated repository environment using
+`uv pip install --python scripts/venv/bin/python flake8`; `python -m pip`
+was unavailable. Ran default rules with
+`python -m flake8 --isolated test/selenium scripts/tests/test_nf_test_workflow.py`.
+Exit 1: 415 findings (407 E501, 2 F401, 2 E128, 2 E306, 1 E127, 1 E303).
+These are whole-scope findings, not a count of newly introduced violations.
+Full log: `/tmp/task16-review-flake8.log`. No automated tests/browser suite
+was run for this planning-only revision. `.specify/extensions.yml` remains
+absent, so no pre/post hooks apply. No commit or push was made.
+
+
+### Review fixes and repeated targets, 2026-12-14
+
+The user accepted the temporary compact fixture proposal and requested
+selection-only checks for repeated related targets. The earlier full-row
+requirement now applies to first, last and selected rows. Of 8,190 rows,
+20 keep first-row checks and 374 keep full later-row values. Changes only to
+non-accession cells on the other 7,796 rows may pass. All ordered accessions,
+row counts, 382 fixed modal selections and source associations are retained.
+No boundary-only modal selections were added.
+
+Full related membership is checked on 32 first occurrences. The remaining
+13 related charts use their own selections only. Non-selected species
+changes in these charts can pass. The 21 country charts retain full
+membership. Targets are local to each report, matched case-insensitively
+after collapsing whitespace in PMI, TOI and candidate order. Both collection
+and promotion retain fixed species and the original rounded count bounds.
+No actual observed differences were promoted.
+
+The 20 YAMLs went from 4,567,359 bytes and 133,932 lines to 2,774,221 bytes
+and 68,204 lines. An independent comparison with HEAD confirmed only the
+approved projections, hit field provenance and 13 membership markers changed.
+All source and reference files matched uniquely by sample ID. Nineteen pairs
+are byte-identical. SME25-221 differs. File sizes, paths and SHA-256 digests
+are in /tmp/task16-review-fixtures/migration.csv. The proposal and exact
+removed accessions remain in proposal.json there. No core, reference HTML,
+test-only YAML or snapshot changes. The historical audit (23,235 lines)
+is recoverable using the Git command in test/selenium/coverage.md. That
+inventory retains the source digests, missing ranks and migration decisions.
+
+Shared helpers remove collector import cycles. Shared traversal, row
+identities, layout constants, scalar normalization and count bounds replace
+duplicate logic. Verified first TOI match ownership in OverviewCollector.
+The declarative schema matched all original keys and policies before the
+approved hit-field changes. Missing selections identify the sample, file
+and documented repair. The run summary keeps per-node phase evidence,
+suite outcomes, collection errors and incomplete tests, with pytest status
+authoritative. Older JSON still renders. No production report change or
+Nextflow edit was required.
+
+Validation after activating scripts/venv/bin/activate:
+
+- Default lint with python -m flake8 --isolated test/selenium
+  scripts/tests/test_nf_test_workflow.py went from 415 findings to zero.
+  git diff --check passed. No lint exceptions were added.
+- 146 assertion tests and 22 real browser mutation tests passed. The
+  combined run included 145 assertion tests and 21 mutations. The final
+  assertion run includes an additional promotion round trip, and a separate
+  browser test changed selected, last and unselected cells together.
+- Three test_nf_test_workflow.py unittest checks passed. Real subprocess
+  tests verified mixed outcomes, setup/teardown, collection failure,
+  skips, interruption and fail-fast. Controlled JSON, Markdown, CSV and
+  HTML are under /tmp/task16-review-summary/test_all_suite_evidence0/.
+- The approved reduction and repeat policy each failed focused tests before
+  implementation. The policy applies on parsing and serialization, and a
+  first chart incorrectly marked selections_only fails with context.
+- Chrome and ChromeDriver 158.0.8127.107 from /tmp/task16-browser/ were used
+  with explicit binary overrides and SELENIUM_NO_SANDBOX=1. External data
+  versions for November 27 were not inferred. Remote CI and manual review
+  remain separate. No feature checklist or extension hooks apply.
+
+Full browser results against the November 27 source directory and checked-in
+references separately were identical. Each run returned pytest status 1
+with 15 passes, 5 failures and no collector errors. The source run also
+reported two pytest cache write warnings. Evidence is in
+/tmp/task16-review-source/ and /tmp/task16-review-reference/ (test-report.json,
+review.html, review.csv, summary.md and pytest.log).
+
+For all five failures, the original code and fixtures from 98a4102 reproduced
+every retained difference against reference HTML identical to the source.
+Compared individual JSON difference records with the controls under
+/tmp/task16-review-original/ (first-two.json and test-report.json). Each run
+has 48 differences, all previously present. Only the repeated TOI Pseudococcus
+membership difference disappeared. MG220521_3 has 13 coverage differences
+including absent country charts. Scenario_04 has 4 coverage and 7 selected
+detail differences. MP23-0432_matK, 512503_1_Andrew and
+barcode84_contig1_PE250203-B_REP1_KAPA each have 8 selected detail differences.
+No selected row, accession, count-of-hit-rows or publication regression.
+
+Full comparisons ran with the migrated fixtures. Subsequent changes shared
+existing collector layout constants and added parse/save policy enforcement.
+The final focused tests exercised parsing all 20 fixtures and the extra
+browser boundary mutation used the final hit projection. The full runs were
+not repeated after those changes. Task remains active pending drift review.
+No automatic promotion, push, merge or close-out. PR #396 remains a draft.

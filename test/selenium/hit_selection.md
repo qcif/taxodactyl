@@ -8,6 +8,12 @@ Source reports: the November 23 run
 Identity and coverage are percentages.
 
 
+To add a sample, review its source report and record its path and SHA-256
+below. Apply the selection rules above. Record the reason for each choice
+and add the sample ID to `hit_selection.json` with a list of objects such
+as `{"rank": 1, "accession": "EXAMPLE"}`. Verify each one-based rank against
+the displayed accession order before ingesting the reviewed fixture.
+
 #### Scenario_01
 
 Source: `query_001_Scenario_01/report_Scenario_01_2026-11-23_04_32_25.html`. SHA-256: `ce0390d99eab5f758bd2fa631c39690047c65a6e248659f7cd317d1f2e3cf9ca`.

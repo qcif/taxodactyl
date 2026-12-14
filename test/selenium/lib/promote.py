@@ -14,15 +14,19 @@ Flow:
        one.
 """
 
+import hashlib
 import shutil
 import sys
+from copy import deepcopy
 from datetime import datetime
 from pathlib import Path
 
+from lib.chart_assertions import (SELECTIONS_ONLY, membership_differences,
+                                  names, valid_count)
 from lib.collect import collect_all
+from lib.comparison import normalize_whitespace
 from lib.driver import make_driver
 from lib.report import extract_report_date, find_report_html, parse_yaml
-
 
 DEFAULT_REPORTS_DIR = Path("expected/reports")
 BACKUP_DIR = Path("expected/.backups")
@@ -82,7 +86,9 @@ def _backup(yaml_path: Path) -> Path:
 
 
 def _update_reference_html(
-    yaml_path: Path, sample_id: str, observed_html: Path,
+    yaml_path: Path,
+    sample_id: str,
+    observed_html: Path,
 ) -> Path:
     """Replace the reference HTML for `sample_id` with `observed_html`.
 
@@ -109,102 +115,171 @@ def _update_reference_html(
 
 
 def _chart_rows(rows):
-    """Validate collected chart evidence before proposing any baseline change."""
-    from lib.chart_assertions import names, valid_count
+    """Validate collected chart evidence before proposing any baseline
+    change."""
     if not isinstance(rows, list) or any(
-        not isinstance(row, list) or len(row) != 2 or
-        not isinstance(row[0], str) or not row[0].strip() or not valid_count(row[1])
+        not isinstance(row, list)
+        or len(row) != 2
+        or not isinstance(row[0], str)
+        or not row[0].strip()
+        or not valid_count(row[1])
         for row in rows
     ):
-        raise ValueError('missing chart or malformed count rows')
+        raise ValueError("missing chart or malformed count rows")
     normalized = names([row[0] for row in rows])
     if len(normalized) != len(set(normalized)):
-        raise ValueError('duplicate species')
+        raise ValueError("duplicate species")
     return dict(zip(normalized, [row[1] for row in rows]))
 
 
 def _reselect(state):
-    """Require a separate explicit choice, even after accept-all was selected."""
-    while not state['quit']:
-        choice = _prompt('    reselect first/middle/last? [y]es / [n]o / [q]uit: ').strip().lower()
-        if choice in ('', 'n'):
+    """Require a separate explicit choice, even after accept-all was
+    selected."""
+    while not state["quit"]:
+        choice = (
+            _prompt("    reselect first/middle/last? [y]es / [n]o / [q]uit: ")
+            .strip()
+            .lower()
+        )
+        if choice in ("", "n"):
             return False
-        if choice == 'y':
+        if choice == "y":
             return True
-        if choice == 'q':
-            state['quit'] = True
+        if choice == "q":
+            state["quit"] = True
     return False
 
 
 def promote_charts(report, state, html_path):
-    """Review chart membership and count selections as consistent chart-level edits."""
-    import hashlib
-    from copy import deepcopy
-    from lib.chart_assertions import names, membership_differences
-    coverage = getattr(report, 'database_coverage', None)
+    """Review chart membership and count selections as consistent chart-level
+    edits."""
+    coverage = getattr(report, "database_coverage", None)
     accepted = 0
-    for group in ('pmi', 'toi', 'candidate'):
+    for group in ("pmi", "toi", "candidate"):
         for index, row in enumerate(getattr(coverage, group, [])):
-            membership = getattr(row, 'chart_species', None)
-            counts = getattr(row, 'chart_counts', None)
+            membership = getattr(row, "chart_species", None)
+            counts = getattr(row, "chart_counts", None)
             if membership is None or counts is None:
                 continue
-            maps = (membership.expected, membership.observed, counts.expected, counts.observed)
-            if not all(isinstance(value, dict) and all(isinstance(key, str) and key for key in value) for value in maps):
-                print(f'  {group}[{index}]: unresolved chart drift: missing chart evidence')
+            maps = (
+                membership.expected,
+                membership.observed,
+                counts.expected,
+                counts.observed,
+            )
+            if not all(
+                isinstance(value, dict)
+                and all(isinstance(key, str) and key for key in value)
+                for value in maps
+            ):
+                print(
+                    f"  {group}[{index}]: unresolved chart drift: missing"
+                    " chart evidence"
+                )
                 continue
-            for chart in sorted(set().union(*(value.keys() for value in maps))):
-                if state['quit']:
+            for chart in sorted(
+                set().union(*(value.keys() for value in maps))
+            ):
+                if state["quit"]:
                     return accepted
-                context = f'{report.sample_id} {membership.display_id} {group}[{index}] {membership.subject} {chart}'
+                context = (
+                    f"{report.sample_id} {membership.display_id}"
+                    f" {group}[{index}] {membership.subject} {chart}"
+                )
                 try:
                     rows = counts.observed.get(chart)
                     observed_counts = _chart_rows(rows)
                     observed_names = membership.observed.get(chart)
-                    if not isinstance(observed_names, list) or names(observed_names) != list(observed_counts):
-                        raise ValueError('membership does not match collected count rows')
+                    if not isinstance(observed_names, list) or names(
+                        observed_names
+                    ) != list(observed_counts):
+                        raise ValueError(
+                            "membership does not match collected count rows"
+                        )
                     has_membership = chart in membership.expected
                     has_counts = chart in counts.expected
                     if has_membership != has_counts:
-                        raise ValueError('chart has an incomplete baseline pair; requires review')
+                        raise ValueError(
+                            "chart has an incomplete baseline pair; requires"
+                            " review"
+                        )
                     new_chart = not has_membership
                     selected = counts.expected.get(chart, {})
                     if not isinstance(selected, dict):
-                        raise ValueError('malformed count baseline')
-                    retained = {name: observed_counts[' '.join(name.split())] for name in selected
-                                if ' '.join(name.split()) in observed_counts}
+                        raise ValueError("malformed count baseline")
+                    retained = {
+                        name: observed_counts[normalize_whitespace(name)]
+                        for name in selected
+                        if normalize_whitespace(name) in observed_counts
+                    }
                     missing = len(retained) != len(selected)
-                    membership_changed = new_chart or bool(membership_differences(
-                        {chart: membership.expected[chart]}, {chart: observed_names}))
+                    repeated = (
+                        membership.expected.get(chart) == SELECTIONS_ONLY
+                    )
+                    needs_selection = repeated and missing
+                    membership_changed = new_chart or needs_selection or bool(
+                        membership_differences(
+                            {chart: membership.expected[chart]},
+                            {chart: observed_names},
+                        )
+                    )
                     new_selection = None
                     if membership_changed:
-                        print(f"\n  [{context}]\n    membership: {membership.expected.get(chart, 'absent')!r} → {observed_names!r}")
-                        print(f'    fixed counts: {selected!r} → {retained!r}')
+                        print(
+                            f"\n  [{context}]\n    membership:"
+                            f" {membership.expected.get(chart, 'absent')!r} →"
+                            f" {observed_names!r}"
+                        )
+                        print(f"    fixed counts: {selected!r} → {retained!r}")
                         if not _decide(state):
-                            print('    unresolved chart drift: baseline unchanged')
+                            print(
+                                "    unresolved chart drift: baseline"
+                                " unchanged"
+                            )
                             continue
-                        positions = sorted({0, (len(rows) - 1) // 2, len(rows) - 1}) if rows else []
-                        proposal = {rows[position][0]: rows[position][1] for position in positions}
-                        print(f'    proposed first/middle/last: {proposal!r}')
+                        positions = (
+                            sorted({0, (len(rows) - 1) // 2, len(rows) - 1})
+                            if rows
+                            else []
+                        )
+                        proposal = {
+                            rows[position][0]: rows[position][1]
+                            for position in positions
+                        }
+                        print(f"    proposed first/middle/last: {proposal!r}")
                         if _reselect(state):
                             new_selection = proposal
-                        elif new_chart or missing or state['quit']:
-                            print('    unresolved chart drift: baseline unchanged; count selection not accepted')
+                        elif new_chart or missing or state["quit"]:
+                            print(
+                                "    unresolved chart drift: baseline"
+                                " unchanged; count selection not accepted"
+                            )
                             continue
                     elif retained != selected or missing:
                         if missing:
-                            raise ValueError('selected species missing without accepted membership change')
-                        print(f'\n  [{context}]\n    counts: {selected!r} → {retained!r}')
+                            raise ValueError(
+                                "selected species missing without accepted"
+                                " membership change"
+                            )
+                        print(
+                            f"\n  [{context}]\n    counts: {selected!r} →"
+                            f" {retained!r}"
+                        )
                         if not _decide(state):
-                            print('    unresolved chart drift: baseline unchanged')
+                            print(
+                                "    unresolved chart drift: baseline"
+                                " unchanged"
+                            )
                             continue
                         new_selection = retained
                     else:
                         continue
-                    if state['quit']:
+                    if state["quit"]:
                         continue
-                    source_digest = hashlib.sha256(html_path.read_bytes()).hexdigest()
-                    if membership_changed:
+                    source_digest = hashlib.sha256(
+                        html_path.read_bytes()
+                    ).hexdigest()
+                    if membership_changed and not repeated:
                         membership.raw_value = deepcopy(membership.raw_value)
                         membership.raw_value[chart] = list(observed_names)
                         accepted += 1
@@ -212,21 +287,39 @@ def promote_charts(report, state, html_path):
                         counts.raw_value = deepcopy(counts.raw_value)
                         counts.raw_value[chart] = new_selection
                         accepted += 1
-                    final_selection = new_selection if new_selection is not None else selected
-                    provenance = getattr(report, 'provenance', None) or {}
+                    final_selection = (
+                        new_selection
+                        if new_selection is not None
+                        else selected
+                    )
+                    provenance = getattr(report, "provenance", None) or {}
                     report.provenance = provenance
-                    provenance.setdefault('chart_promotions', []).append({
-                        'group': group, 'row': index, 'subject': membership.subject,
-                        'chart': chart, 'source_html': str(html_path.resolve()),
-                        'sha256': source_digest, 'membership': list(observed_names),
-                        'counts_updated': new_selection is not None,
-                        'selections': [{'position': position, 'species': name, 'count': final_selection[name],
-                                        'observed_count': observed_counts[' '.join(name.split())]}
-                                       for position, (observed_name, _) in enumerate(rows)
-                                       for name in final_selection if ' '.join(name.split()) == ' '.join(observed_name.split())],
+                    provenance.setdefault("chart_promotions", []).append({
+                        "group": group,
+                        "row": index,
+                        "subject": membership.subject,
+                        "chart": chart,
+                        "source_html": str(html_path.resolve()),
+                        "sha256": source_digest,
+                        "membership": list(observed_names),
+                        "counts_updated": new_selection is not None,
+                        "selections": [
+                            {
+                                "position": position,
+                                "species": name,
+                                "count": final_selection[name],
+                                "observed_count": observed_counts[
+                                    normalize_whitespace(name)
+                                ],
+                            }
+                            for position, (observed_name, _) in enumerate(rows)
+                            for name in final_selection
+                            if normalize_whitespace(name)
+                            == normalize_whitespace(observed_name)
+                        ],
                     })
                 except (ValueError, TypeError, AttributeError) as error:
-                    print(f'  {context}: unresolved chart drift: {error}')
+                    print(f"  {context}: unresolved chart drift: {error}")
     return accepted
 
 
@@ -274,16 +367,13 @@ def promote_yaml(
     accepted = promote_charts(report, state, html_path)
 
     for a in drifted:
-        if state['quit']:
+        if state["quit"]:
             break
-        if a.assertion_type in ('species_counts', 'species_membership'):
+        if a.assertion_type in ("species_counts", "species_membership"):
             continue
         new_value = a.observed_for_yaml()
         flex_label = f" ±{a.flex:.0%}" if a.flex is not None else ""
-        print(
-            f"\n  [{a.display_id}] "
-            f"({a.assertion_type}{flex_label})"
-        )
+        print(f"\n  [{a.display_id}] ({a.assertion_type}{flex_label})")
         print(f"    expected: {a.expected!r}")
         print(f"    observed: {new_value!r}")
         for field, expected, observed in a.differences(strict=True):
@@ -296,8 +386,10 @@ def promote_yaml(
             break
 
     if flex_changed:
-        print(f"\n{yaml_path.name}: {len(flex_changed)} flex update(s) "
-              "from collector code (applied automatically).")
+        print(
+            f"\n{yaml_path.name}: {len(flex_changed)} flex update(s) "
+            "from collector code (applied automatically)."
+        )
 
     if accepted or flex_changed:
         backup = _backup(yaml_path)

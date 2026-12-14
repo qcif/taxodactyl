@@ -1,18 +1,15 @@
 from typing import List
 
+from lib.additions import coverage_targets, observe_group_details
+from lib.candidate import (CANDIDATE_PANE_ID, CANDIDATE_TAB_ID,
+                           find_modal_button, open_modal_from_button)
+from lib.comparison import COUNT_FLEX
+from lib.table_layout import COVERAGE_LAYOUTS
+from lib.complete import collect_coverage, pane_values
+from lib.report_helpers import open_tab, close_modal
+from lib.schema import GROUPED_COMPONENTS
 from selenium.webdriver.common.by import By
 from selenium.webdriver.remote.webelement import WebElement
-
-from lib.report import open_tab
-from lib.candidate import (
-    CANDIDATE_TAB_ID,
-    CANDIDATE_PANE_ID,
-    close_modal,
-    find_modal_button,
-    open_modal_from_button,
-)
-from lib.schema import GROUPED_COMPONENTS
-
 
 SUMMARY_TAB_ID = "results-summary-tab"
 SUMMARY_PANE_ID = "results-summary"
@@ -21,11 +18,10 @@ FLAG_LABEL_PREFIX = "Flag "
 # These fields are counts pulled from GenBank, which is not a static
 # resource - records are added/removed between workflow runs. Allow +/-10%
 # drift before flagging a test failure.
-GENBANK_FLEX = 0.1
 GENBANK_FLEX_FIELDS = {
-    "record_count": GENBANK_FLEX,
-    "species_count": GENBANK_FLEX,
-    "species_total": GENBANK_FLEX,
+    "record_count": COUNT_FLEX,
+    "species_count": COUNT_FLEX,
+    "species_total": COUNT_FLEX,
 }
 
 
@@ -51,8 +47,10 @@ def _flag_text(scope, *css_selectors):
 
 
 def _big_number(modal):
-    for selector in ("div.big-number.alert-success",
-                     "div.big-number.alert-secondary"):
+    for selector in (
+        "div.big-number.alert-success",
+        "div.big-number.alert-secondary",
+    ):
         elements = modal.find_elements(By.CSS_SELECTOR, selector)
         if elements:
             raw = elements[0].text.strip().split()[0]
@@ -65,6 +63,7 @@ class CoverageRowCollector:
 
     Fields correspond to GROUPED_COMPONENTS['database_coverage']['fields'].
     """
+
     component_id = "database_coverage"
     flex = GENBANK_FLEX_FIELDS
 
@@ -84,13 +83,13 @@ class CoverageRowCollector:
         }
 
     def _target_scope(self, modal):
-        target = modal.find_elements(
-            By.CSS_SELECTOR, "div[id^='dbCovTarget']")
+        target = modal.find_elements(By.CSS_SELECTOR, "div[id^='dbCovTarget']")
         return target[0] if target else None
 
     def _related_scope(self, modal):
         related = modal.find_elements(
-            By.CSS_SELECTOR, "div[id^='dbCovRelated']")
+            By.CSS_SELECTOR, "div[id^='dbCovRelated']"
+        )
         return related[0] if related else None
 
     def _extract_title(self, modal):
@@ -114,17 +113,21 @@ class CoverageRowCollector:
         return [_flag_text(related, "p.alert")]
 
     def _extract_species_count(self, modal):
-        return [_find_text(
-            modal,
-            "span.small-number span[class^='relatedHasReference']")]
+        return [
+            _find_text(
+                modal, "span.small-number span[class^='relatedHasReference']"
+            )
+        ]
 
     def _extract_species_total(self, modal):
-        return [_find_text(
-            modal, "span.small-number span[class^='relatedCount']")]
+        return [
+            _find_text(modal, "span.small-number span[class^='relatedCount']")
+        ]
 
     def _extract_country_message(self, modal):
-        return [_find_text(
-            modal, "div[id^='dbCovCountry'] p.alert.alert-info")]
+        return [
+            _find_text(modal, "div[id^='dbCovCountry'] p.alert.alert-info")
+        ]
 
 
 def _collect_rows_into_group(
@@ -132,10 +135,9 @@ def _collect_rows_into_group(
     group: str,
     table_rows: List[WebElement],
     driver,
-    button_cell_index: int,
     button_attr: str,
-    min_cells: int,
 ):
+    button_cell_index, min_cells = COVERAGE_LAYOUTS[group]
     row_collector = CoverageRowCollector(driver)
     idx = 0
     for row_element in table_rows:
@@ -149,11 +151,14 @@ def _collect_rows_into_group(
         row_dict = row_collector.collect_row(modal)
         close_modal(modal, driver)
 
-        report.get_or_extend_group_row(
-            "database_coverage", group, idx)
+        report.get_or_extend_group_row("database_coverage", group, idx)
         report.set_observed(
-            "database_coverage", row_dict, index=idx, group=group,
-            flex=row_collector.flex)
+            "database_coverage",
+            row_dict,
+            index=idx,
+            group=group,
+            flex=row_collector.flex,
+        )
         idx += 1
 
 
@@ -172,47 +177,47 @@ class DatabaseCoverageCollector:
 
         if len(tables) >= 1 and db_coverage.pmi is not None:
             _collect_rows_into_group(
-                report, "pmi",
+                report,
+                "pmi",
                 tables[0].find_elements(By.CSS_SELECTOR, "tbody tr"),
                 driver,
-                button_cell_index=4,
                 button_attr="data-bs-target",
-                min_cells=6,
             )
 
         if len(tables) >= 2 and db_coverage.toi is not None:
             _collect_rows_into_group(
-                report, "toi",
+                report,
+                "toi",
                 tables[1].find_elements(By.CSS_SELECTOR, "tbody tr"),
                 driver,
-                button_cell_index=4,
                 button_attr="data-bs-target",
-                min_cells=6,
             )
 
-        candidate_pane = open_tab(
-            driver, CANDIDATE_TAB_ID, CANDIDATE_PANE_ID)
+        candidate_pane = open_tab(driver, CANDIDATE_TAB_ID, CANDIDATE_PANE_ID)
         species_tables = candidate_pane.find_elements(
             By.CSS_SELECTOR,
             "table.table.table-striped.freeze-header.sortable",
         )
         if species_tables:
             _collect_rows_into_group(
-                report, "candidate",
-                species_tables[0].find_elements(
-                    By.CSS_SELECTOR, "tbody tr"),
+                report,
+                "candidate",
+                species_tables[0].find_elements(By.CSS_SELECTOR, "tbody tr"),
                 driver,
-                button_cell_index=6,
                 button_attr="onclick",
-                min_cells=8,
             )
 
-        from lib.complete import pane_values, collect_coverage
-        from lib.additions import coverage_targets, observe_group_details
         summary = pane_values(driver, SUMMARY_TAB_ID, SUMMARY_PANE_ID)
         candidates = pane_values(driver, CANDIDATE_TAB_ID, CANDIDATE_PANE_ID)
-        report.set_observed('database_coverage', {'targets': coverage_targets(summary, candidates)})
+        report.set_observed(
+            "database_coverage",
+            {"targets": coverage_targets(summary, candidates)},
+        )
         coverage = collect_coverage(driver)
-        for group in ('pmi', 'toi', 'candidate'):
-            observe_group_details(report, 'database_coverage', group,
-                                  [item for item in coverage if item['role'] == group])
+        for group in ("pmi", "toi", "candidate"):
+            observe_group_details(
+                report,
+                "database_coverage",
+                group,
+                [item for item in coverage if item["role"] == group],
+            )

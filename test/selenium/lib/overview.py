@@ -1,8 +1,9 @@
 import re
 
-from selenium.webdriver.common.by import By
-
+from lib.additions import overview_additions
+from lib.complete import pane_values
 from lib.report import TabCollector
+from selenium.webdriver.common.by import By
 
 
 def get_badge_count(container, label):
@@ -33,12 +34,10 @@ class OverviewCollector(TabCollector):
 
     def collect(self, driver, report):
         """Collect legacy summary fields and the previously uncovered cells."""
-        from lib.complete import pane_values
-        from lib.additions import overview_additions
         super().collect(driver, report)
         values = pane_values(driver, self.tab_id, self.pane_id)
         report.set_observed(self.component_id, overview_additions(values))
-        metadata = values.get('table_metadata', [])
+        metadata = values.get("table_metadata", [])
         report.overview_tab.summary_rows.table_metadata = metadata[:1]
         report.overview_tab.target_rows.table_metadata = metadata[1:]
 
@@ -81,9 +80,11 @@ class OverviewCollector(TabCollector):
         cells = rows[0].find_elements(By.TAG_NAME, "td")
         if len(cells) < 2:
             return False
-        return bool(cells[1].find_elements(
-            By.CSS_SELECTOR, ".text-success svg.bi-check-circle-fill"
-        ))
+        return bool(
+            cells[1].find_elements(
+                By.CSS_SELECTOR, ".text-success svg.bi-check-circle-fill"
+            )
+        )
 
     def _extract_conclusion_flag(self, pane):
         flags = _flag_badges(pane)
