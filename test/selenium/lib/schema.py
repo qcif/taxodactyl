@@ -72,7 +72,6 @@ SIMPLE_COMPONENTS = {
         "family": "contains",
         "genus": "contains",
         "species": "contains",
-        "accessions": "exact",
         "selected_rows": "exact",
         "row_count": "exact",
         "selected_details": "exact",
@@ -146,7 +145,7 @@ REQUIRED_FIELDS = {
     "candidate_tab": ("analysis_settings", "explanations", "plot"),
     "candidate_tab_table": ("row_order",),
     "blast_modal": (
-        "accessions", "selected_rows", "row_count", "selected_details",
+        "selected_rows", "row_count", "selected_details",
     ),
     "tree_modal": ("tree",),
     "toi_table": ("row_order",),

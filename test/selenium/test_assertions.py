@@ -77,7 +77,7 @@ def test_exact_rejects_incomplete_or_changed_values(expected, observed):
 
 def test_exact_round_trip(tmp_path):
     """Structured values retain their types through fixture serialization."""
-    field = "accessions"
+    field = "selected_rows"
     assertion = exact({"species": [["a", 0]], "empty": []}, None)
     assertion.assertion_id = field
     report = Report("sample", [assertion])
@@ -112,7 +112,7 @@ def test_missing_complete_field_fails(tmp_path):
         "sample_id: sample\ncomponents:\n- id: blast_modal\n  assertions: []\n"
     )
     report = parse_yaml(path)
-    assert report.blast_modal.accessions.is_drifted()
+    assert report.blast_modal.row_count.is_drifted()
 
 
 def test_exact_type_cannot_be_weakened(tmp_path):
@@ -120,7 +120,7 @@ def test_exact_type_cannot_be_weakened(tmp_path):
     path = tmp_path / "weak.yaml"
     path.write_text(
         "sample_id: sample\ncomponents:\n- id: blast_modal\n  assertions:\n  -"
-        " id: accessions\n    type: contains\n    value: x\n"
+        " id: row_count\n    type: contains\n    value: x\n"
     )
     with pytest.raises(ValueError, match="must use exact"):
         parse_yaml(path)
@@ -177,23 +177,27 @@ def test_all_sample_selections_match_fixture_membership():
     for path in paths:
         report = parse_yaml(path)
         selection = hit_selection(report.sample_id)
-        accessions = report.blast_modal.accessions.expected
-        assert report.blast_modal.row_count.expected == len(accessions)
-        ranks = {entry["rank"] for entry in selection} | {len(accessions)}
-        selected_rows = report.blast_modal.selected_rows.expected
-        assert [row[1] for row in selected_rows] == [
-            accessions[i - 1] for i in sorted(ranks) if i > 1
-        ]
-        assert len(selection) == min(20, len(accessions))
+        modal = report.blast_modal
+        assert not hasattr(modal, "accessions")
+        count = modal.row_count.expected
+        fixed = {entry["rank"]: entry["accession"] for entry in selection}
+        assert len(fixed) == len(selection) == min(20, count)
+        assert all(1 <= rank <= count for rank in fixed)
+        if 1 in fixed:
+            assert modal.accession.expected == fixed[1]
+        rows = modal.selected_rows.expected
+        assert [int(row[0]) for row in rows] == sorted(
+            (set(fixed) | {count}) - {1}
+        )
+        for row in rows:
+            rank = int(row[0])
+            if rank in fixed:
+                assert row[1] == fixed[rank]
         assert len({row["accession"] for row in selection}) == len(selection)
         assert [
             {"rank": row["rank"], "accession": row["accession"]}
             for row in report.blast_modal.selected_details.expected
         ] == selection
-        assert all(
-            accessions[row["rank"] - 1] == row["accession"]
-            for row in selection
-        )
 
 
 def test_later_chart_maximum_is_not_treated_as_legacy():
@@ -1358,20 +1362,23 @@ def test_repeated_related_chart():
 
 
 def test_compact_hit_coverage():
-    """Check membership, boundaries and the agreed unselected-cell limit."""
+    """Check exact size and selected and boundary cells only."""
     rows = [[str(i), name, "text"] for i, name in enumerate("ABCD", 1)]
     details = [{"rank": 3, "accession": "C"}]
     baseline = hit_additions(rows, details)
-    assert baseline["selected_rows"] == [rows[2], rows[3]]
-    assert baseline["row_count"] == 4
-    for changed in (rows[:-1], rows + [["5", "E"]], rows + [rows[1]],
-                    [rows[0], rows[2], rows[1], rows[3]]):
+    assert baseline == {
+        "row_count": 4,
+        "selected_rows": [rows[2], rows[3]],
+        "selected_details": details,
+    }
+    for changed in (rows[:1] + rows[2:], rows + [rows[1]]):
         observed = hit_additions(changed, details)
-        assert observed["accessions"] != baseline["accessions"]
+        assert observed["row_count"] != baseline["row_count"]
     for i in (1, 2, 3):
-        changed = [row.copy() for row in rows]
-        changed[i][2] = "changed"
-        assert (hit_additions(changed, details) == baseline) == (i == 1)
+        for column in (1, 2):
+            changed = [row.copy() for row in rows]
+            changed[i][column] = "changed"
+            assert (hit_additions(changed, details) == baseline) == (i == 1)
 
 
 def test_repeat_total_without_provenance(tmp_path):

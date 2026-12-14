@@ -194,14 +194,14 @@ Fields that reflect a live, non-static resource (e.g. GenBank record counts unde
 
 The [coverage inventory](coverage.md) maps fields to all 20 samples.
 
-New checks live in the existing report sections. They cover full BLAST
-hit membership and order, source groups, coverage states and charts, map
+New checks live in the existing report sections. They cover BLAST hit
+counts and selected hits, source groups, coverage states and charts, map
 captions, and tree labels. Hit details use the fixed selection in
 [hit_selection.json](hit_selection.json): 20 hits per sample, or all hits for
 the two-hit sample. [Selection notes](hit_selection.md) explain each choice.
-The tests check the total number of rows and every accession in order.
-They check cell values for the first and last rows and all selected hits.
-A change confined to another row’s non-accession cells can go undetected.
+The tests check the exact row count and cell values for the first row,
+last row and all selected hits. Replacing or reordering accessions on other
+rows can go undetected if the count and checked hits stay the same.
 All publication groups retain their complete accession lists.
 
 Lists retain their order and duplicates. Empty lists and false values are
@@ -239,8 +239,9 @@ pytest test_report_mutations.py -v --dir /path/to/reports
 ```
 
 The mutation checks need the Scenario_01 report. They change disposable copies
-in pytest's temporary directory and verify that changes to selected hit details, an unselected hit
-or chart bar, wrong flags, missing sections and extra rows are detected. Each
+in pytest's temporary directory. They detect a removed hit row, changed
+selected hit details or chart bars, wrong flags, missing sections and extra
+rows. Each
 case saves `differences.txt` and `review.html` next to its temporary report.
 The source report stays unchanged.
 

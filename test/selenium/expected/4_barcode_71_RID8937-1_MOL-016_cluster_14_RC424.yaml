@@ -54,7 +54,6 @@ provenance:
     api_cache: unknown; historical run predates current pin
     null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
     fields:
-    - accessions
     - selected_rows
     - row_count
     - selected_details
@@ -504,11 +503,6 @@ components:
   - id: species
     type: contains
     value: Nicotiana sylvestris
-  - id: accessions
-    type: exact
-    value:
-    - XM_070154973
-    - XM_070160998
   - id: selected_rows
     type: exact
     value:

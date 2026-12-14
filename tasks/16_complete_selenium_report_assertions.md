@@ -4,7 +4,8 @@
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Pull request:** [#396](https://github.com/qcif/taxodactyl/pull/396) (draft)
 **Close-out:** after-code-review
-**New scope (2026-12-14):** Section 16 reviews repeated-chart totals and source history.
+**New scope (2026-12-14):** Section 17 checks the BLAST hit count and existing selected hits.
+**Implementation authorization:** Section 17 requested through speckit-implement. Do not commit.
 **Implementation authorization:** Section 16 implementation requested via speckit-implement. Leave changes uncommitted.
 **Implementation authorization:** section 14 authorised on 2026-12-14 through speckit-implement. The user accepted the proposed fixture migration and requested the repeated-target change.
 **Implementation authorization:** sections 1–4 authorised on 2026-12-04; section 5 on 2026-12-06; section 6 on 2026-12-07; sections 7–10 on 2026-12-08; sections 11 and 12 on 2026-12-10 through speckit-implement.
@@ -682,7 +683,37 @@ for history.
    Verify their interaction before migration. Follow AGENTS.md and the
    existing validation and manual review boundaries.
 
+### 17. Check hit count and existing selections (2026-12-14)
+
+The user requested removal of the full ordered BLAST accession comparison.
+This supersedes earlier hit membership and ordering requirements throughout
+the brief, including section 14 and the historical selection notes. A change
+confined to unselected interior accessions can pass if the count and checked
+hits stay unchanged. Publication source accession lists remain exhaustive.
+
+1. Follow AGENTS.md. Verify each existing row count, selected rank and
+   accession against the fixture before removing the list. Preserve
+   `test/selenium/hit_selection.json`, legacy first-hit checks, last row,
+   selected cells, rank, alignment and taxonomy. Never reselect hits.
+2. In `test/selenium/lib/additions.py` and `test/selenium/lib/schema.py`
+   remove only `blast_modal.accessions`. Keep exact `row_count` based on all
+   unfiltered rows. Remove that assertion and its provenance field from
+   `test/selenium/expected/*.yaml`. Verify all other values are unchanged.
+3. Validation in `test/selenium/test_assertions.py` and
+   `test/selenium/test_report_mutations.py` covers count drift, selected
+   and boundary changes, and same-size unselected replacements. Use
+   disposable copies of Scenario_01 from `test/selenium/expected/reports/`.
+   Update `test/selenium/README.md` and `test/selenium/coverage.md`.
+   Run isolated flake8 on test/selenium before and after, review the
+   semantic diff and run git diff --check. No reference HTML, nf-test
+   snapshot, flag or publication baseline changes. No drift promotion.
+
 ## Testing decision
+
+Section 17 (2026-12-14) — The user authorised the implementer to remove
+only the full BLAST lists and their field references from the 20 fixtures,
+update the Selenium tests and run assertion and browser checks. The user
+owns drift review and approval of any other expected-result changes.
 
 For section 16 (2026-12-14), the implementation request covers local
 assertion and mutation checks and verification of the equivalent fixture
@@ -934,6 +965,11 @@ changes under the section 12 testing decision. Baseline promotion is not part
 of this planning change.
 
 ## Close-out
+
+- [ ] Section 17. Update `spec/tests.md` TST-030/031 and
+  `docs/automated_testing.md` to describe exact hit totals and existing
+  selected and boundary checks. Record the coverage change in
+  `tasks/changelog.md` (#380). No defect or root README change applies.
 
 - [ ] Section 16. Document removal of the promotion log, total checks and provenance in
   `spec/tests.md` TST-030/031/033, `docs/automated_testing.md` and
@@ -1732,3 +1768,34 @@ first-related, country and repeated-related charts. Logs are in
 /tmp/task16-flat/tests.log and /tmp/task16-review-flat/browser/pytest.log.
 Isolated flake8 and git diff --check passed. No drift was accepted and
 nothing was staged or committed.
+
+
+### Section 17 preflight, 2026-12-14
+
+On fdf8012 all 20 BLAST row counts matched the full lists, covering 8,190
+rows. Every selected row and detail matched its recorded rank and accession.
+The 382 existing detail selections and separately checked boundaries can
+stay fixed. Pre-edit `python -m flake8 --isolated test/selenium` passed.
+No extension hooks or feature checklist apply.
+
+### Section 17 implementation and validation, 2026-12-14
+
+Removed the BLAST accession array from the projection, schema, 20 report
+fixtures and their field inventories. Compared parsed fixtures after dropping
+only those two entries from each original. All other values matched. Size
+fell from 2,252,370 to 2,128,221 bytes. The exact count, first and last hits,
+382 fixed detail selections and publication source associations remain.
+Unselected interior accessions can change without detection if the count and
+checked values stay unchanged.
+
+The new compact-hit test first failed on the extra accession array. All
+151 assertion tests then passed. Six focused Chrome checks passed against
+the checked-in Scenario_01 report and disposable mutations covering row
+removal, selected alignment and taxonomy, source accession, and selected,
+unselected and last-row edits. Evidence is under /tmp/task16-review-hits/
+in assertions.log, pytest.log, review.html, review.csv and summary.md.
+The full browser suite was not rerun. Prior drift remains for user review.
+
+Reviewed the diff. Post-edit python -m flake8 --isolated test/selenium
+and git diff --check passed. No hooks applied. No drift promotion, staging,
+commit or close-out. Task 16 stays active pending review.

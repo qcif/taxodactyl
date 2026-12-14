@@ -39,7 +39,7 @@ MUTATIONS = [
         "hits",
         (
             "document.querySelectorAll('#blastHitsModal"
-            " tr.interactive')[1].children[1].textContent = 'WRONG_ACCESSION';"
+            " tr.interactive')[1].remove();"
         ),
     ),
     (
@@ -93,7 +93,7 @@ MUTATIONS = [
     ids=[
         "selected-alignment",
         "selected-taxonomy",
-        "unselected-hit",
+        "missing-hit-row",
         "source-accession",
         "flag-4",
         "flag-5-3",
@@ -127,7 +127,7 @@ def test_changed_report_value_fails(
     elif field == "hits":
         observed = hit_additions(
             *collect_hits(driver, hit_selection("Scenario_01"))
-        )["accessions"]
+        )["row_count"]
     elif field == "publications":
         observed = publication_additions(collect_publications(driver)[0])
     elif field == "coverage":
@@ -156,7 +156,7 @@ def test_changed_report_value_fails(
         )
     else:
         component, name = {
-            "hits": ("blast_modal", "accessions"),
+            "hits": ("blast_modal", "row_count"),
             "tree": ("tree_modal", "tree"),
             "overview": ("overview_tab", "target_rows"),
             "hit_details": ("blast_modal", "selected_details"),
@@ -166,8 +166,9 @@ def test_changed_report_value_fails(
     assertion.set_observed(observed)
     assert assertion.is_drifted(), f"Mutation escaped {field}"
     differences = assertion.differences()
+    if field == "hits":
+        assert observed == assertion.expected - 1
     markers = {
-        "hits": "WRONG_ACCESSION",
         "tree": "Wrong leaf",
         "overview": "Unexpected target",
     }
@@ -450,12 +451,14 @@ def test_selected_and_boundary_hit_cells(driver, reports_dir, tmp_path):
     driver.execute_script("""
         const rows = document.querySelectorAll(
             '#blastHitsModal tr.interactive');
-        rows[arguments[0] - 1].children[2].textContent = 'UNSELECTED';
+        rows[arguments[0] - 1].children[1].textContent = 'UNSELECTED';
         rows[arguments[1] - 1].children[2].textContent = 'SELECTED_CELL';
         rows[rows.length - 1].children[2].textContent = 'LAST_CELL';
     """, other, selected)
     observed = hit_additions(*collect_hits(driver, selection))
-    assert observed["accessions"] == report.blast_modal.accessions.expected
+    assert observed["selected_details"] == (
+        report.blast_modal.selected_details.expected
+    )
     assert observed["row_count"] == report.blast_modal.row_count.expected
     assertion = report.blast_modal.selected_rows
     assertion.set_observed(observed["selected_rows"])

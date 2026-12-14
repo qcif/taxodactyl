@@ -58,14 +58,13 @@ def membership(value):
 
 
 def hit_additions(rows, details):
-    """Keep full membership, selected rows, and selected detail bodies."""
+    """Count all hits and retain selected rows, the last row and details."""
     fixed = {detail["accession"] for detail in details}
     selected = deepcopy(details)
     for detail in selected:
         if detail.get("rank") == 1:
             detail.pop("taxonomy", None)
     return {
-        "accessions": [row[1] for row in rows],
         "row_count": len(rows),
         "selected_rows": [
             row for rank, row in enumerate(rows[1:], 2)
