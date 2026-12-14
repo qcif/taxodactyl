@@ -223,12 +223,15 @@ class RelatedTaxaGBIF:
         Each item is ``(record, from_synonym)``, in suggest order. The first
         item is the first accepted suggestion (after synonym replacement).
         Later items are other accepted, non-synonym suggestions with the same
-        lower-cased canonical name and rank. Synonyms after the first accepted
-        record are not resolved, so a response without ties makes exactly the
-        same requests as before tie-breaking was added.
+        lower-cased canonical name and rank and a different key. A key seen
+        before (e.g. the accepted record a leading synonym resolved to) is
+        not a tie. Synonyms after the first accepted record are not
+        resolved, so a response without ties makes exactly the same
+        requests as before tie-breaking was added.
         """
         first = None
         ties = []
+        seen_keys = set()
         for raw_record in res_name:
             if not raw_record:
                 continue
@@ -237,10 +240,13 @@ class RelatedTaxaGBIF:
                 if is_synonym:
                     continue
                 record = GBIFRecord(raw_record)
-                if self._is_accepted(record) and _same_name_and_rank(
-                    first[0], record,
+                if (
+                    record.key not in seen_keys
+                    and self._is_accepted(record)
+                    and _same_name_and_rank(first[0], record)
                 ):
                     ties.append((record, False))
+                    seen_keys.add(record.key)
                 continue
 
             record = GBIFRecord(raw_record)
@@ -270,6 +276,7 @@ class RelatedTaxaGBIF:
 
             if self._is_accepted(record):
                 first = (record, from_synonym)
+                seen_keys.add(record.key)
 
         if first is None:
             return []

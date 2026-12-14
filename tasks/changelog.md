@@ -17,3 +17,4 @@ notes; clear the list below after each release.
 - Pipeline tasks no longer have `HOME` forced to `/tmp/taxodactyl/config` on every run; only the nf-test CI workflow sets it, so normal runs keep their own home directory (335-mpl-home-config, #387)
 - The Cloudgene usage report (jobs and samples per user over a period) can now be generated with the new `cloudgene-report` skill and `deployment/reporting/cloudgene_reporting.py` (cloudgene-report)
 - The `nf-azure` plugin is now pinned to version 1.16.0 instead of "latest", so Azure runs no longer change when a new plugin version is released (pin-nf-azure)
+- The database coverage section no longer warns that GBIF returned several records when the same record was listed twice, once under an alternative name (e.g. *Bruchophagus abnormis*) (task 18_tie_break_duplicate_key, #389)
