@@ -1,9 +1,9 @@
 # Task 17 — Match GBIF occurrence records to the current COL taxon ID
 
-**Status:** awaiting-close-out
+**Status:** done
 **Priority:** high (the report gives a misleading biosecurity conclusion)
 **Issue:** [#388 — Country coverage incorrectly says no Pseudococcus species are recorded in Australia](https://github.com/qcif/taxodactyl/issues/388)
-**Close-out:** after-code-review (user, 2026-12-10)
+**Close-out:** after-code-review (user, 2026-12-10); applied 2026-12-15 after PR #393 was approved
 **Implementation authorization:** given by the user on 2026-12-10 (`/speckit-implement 17`).
 **Scope:** Python database-coverage code only: `scripts/src/gbif/api.py`,
 `scripts/src/gbif/relatives.py`, `scripts/src/coverage/threads.py`,
@@ -48,8 +48,7 @@ occurrence records" too.
    assessed", explaining that GBIF's records could not be matched to the
    genus.
 
-**Still open.** Close-out runs after code review (user, 2026-12-10).
-Task 16 (Selenium assertions) is
+**Still open.** Manual checks 4–5 (user). Task 16 (Selenium assertions) is
 recording 5.3 expectations for core samples at the same time; see `## Risks`.
 
 ## Root cause (verified 2026-12-10, live GBIF API)
@@ -238,28 +237,34 @@ and call sites and can be done in either order.
 Applied by the `close-out` skill (spec/docs/tasks only), at the time
 `speckit-implement` records:
 
-- [ ] `spec/python/p5-db-coverage.md` P5-051: genus ID for the occurrence
+- [x] `spec/python/p5-db-coverage.md` P5-051: genus ID for the occurrence
       query = `/v2/species/match` result (EXACT, same name and rank, hints
       `kingdom`/`phylum`/`family`), falling back to the v1 `taxonID`. Add the
       zero-worldwide and no-facet-match guards ⇒ `OccurrenceTaxonNotFound` ⇒
       `DB_COVERAGE_RELATED_COUNTRY` error, `country` `null`, 5.3 `ERR`.
-- [ ] P5-061: map `taxonKey` = v2 match for the target, falling back to the
+      (Written as new requirements P5-053, the ID lookup, and P5-054, the
+      guards; P5-051 and P5-052 refer to them.)
+- [x] P5-061: map `taxonKey` = v2 match for the target, falling back to the
       record's `taxonID`.
-- [ ] §5.3 table: `null` from an unmatched occurrence ID ⇒ `ERR`; `{}` only
+- [x] §5.3 table: `null` from an unmatched occurrence ID ⇒ `ERR`; `{}` only
       when the genus has occurrences somewhere but none in the country.
-- [ ] §8: add P5-D-015 for the release mismatch (GBIF v1 species index vs
+- [ ] **Not done, by rule:** §8: add P5-D-015 for the release mismatch (GBIF v1 species index vs
       occurrence index COL releases, issue #388) marked fixed by this task,
-      and add it to `spec/defects.md`.
-- [ ] §9 test mapping: list the new tests.
-- [ ] `docs/src/understanding-the-analysis.md` ("Obtaining related species"):
+      and add it to `spec/defects.md`. (The register lists open defects
+      only, and fixed ones are deleted, not marked. P5-053 and P5-054
+      describe the current behaviour instead.)
+- [x] §9 test mapping: list the new tests.
+- [x] `docs/src/understanding-the-analysis.md` ("Obtaining related species"):
       one sentence saying the genus is re-matched against GBIF's occurrence
       records before the country search. Re-render with
       `scripts/dev/render_docs.py` ("Render docs" in `.vscode/launch.json`).
-- [ ] `tasks/changelog.md`: one line, e.g. "Country coverage (flag 5.3) and
+- [x] `tasks/changelog.md`: one line, e.g. "Country coverage (flag 5.3) and
       occurrence maps no longer report a genus as absent when GBIF's name
       and occurrence indexes use different Catalogue of Life IDs; if the
       records can't be matched, the report says country coverage could not
       be assessed (task 17_gbif_occurrence_taxon_ids, #388)".
+- [x] Also updated, not in the original list: `spec/reference-data.md` §2.2
+      (the v2 endpoint and the release mismatch).
 
 ## Testing decision
 
@@ -508,7 +513,12 @@ Manual (user), recorded as pending until the user provides evidence:
 
 - Partial species-ID drift (unmatched facets dropped with a warning):
   already in `tasks/todo.md` (origin task 17).
-- Possible existing issue, not changed here: `for_country()` pages with
-  `offset` (occurrence offset), not a facet offset, so with
-  `facetLimit`-many species facets every page returns the same facets and
-  the loop may not end. Worth a todo item at close-out if confirmed.
+- The `for_country()` paging loop advances the occurrence `offset`, not a
+  facet offset, so it never ends for a genus with at least
+  `gbif_limit_records` species in one country. This is the existing defect
+  P5-D-004, so it needs no new to-do item.
+- Synonyms in the newer COL release: the v2 match returns the synonym's own
+  key, so the map can show too few points. Flag 5.3 becomes `ERR`, not a
+  false `C`: three synonym genera checked live on 2026-12-15 (Lycopersicon,
+  Quadraspidiotus, Phenacaspis) each found 0 records with `genusKey`. Added
+  to `tasks/todo.md`.

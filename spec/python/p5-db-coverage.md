@@ -12,8 +12,11 @@
 > (`COL_CHECKLIST_KEY = 7ddf754f-d193-4cc9-b351-99906754a03b`,
 > `src/gbif/api.py`) rather than GBIF's legacy backbone. COL records carry
 > two IDs: the v1 integer **usage key** (used by `/v1/species/*` and
-> `higherTaxonKey`) and the stable string **COL taxonID** (used by the
-> occurrence API). §4 below says which is used where.
+> `higherTaxonKey`) and the string **COL taxonID** (used by the
+> occurrence API). §4 below says which is used where. A taxon's COL taxonID
+> can change between COL releases, and GBIF's species index and occurrence
+> index can be built from different releases, so occurrence queries look up
+> their ID separately (P5-053).
 
 ## 1. Purpose
 
@@ -49,7 +52,8 @@ classification, locus) via config.
 `errors/*` (§7).
 **External services:** GBIF species + occurrence APIs against the COL
 checklist — `/v1/species/suggest` called directly (`src/gbif/api.py`,
-because `pygbif.species.name_suggest` drops `datasetKey`), everything else
+because `pygbif.species.name_suggest` drops `datasetKey`) and
+`/v2/species/match` (also direct; P5-053), everything else
 through `pygbif` — plus NCBI Entrez esearch, BOLD stats API (BOLD mode),
 `taxonkit name2taxid`.
 **Exit:** 0 even when some targets failed; a summary line is written to
@@ -118,15 +122,17 @@ stderr when any lower-rank target has a missing result.
 | ID | Requirement |
 |---|---|
 | P5-050 | If the query has no `country`, the value is the string `"NA"`. |
-| P5-051 | Otherwise query GBIF occurrences (`genusKey=<genus COL taxonID>` — resolved from the genus usage key by one cached `name_usage` lookup — `checklistKey=<COL>`, `country=<alpha-2>`, `facet=speciesKey`, `facetLimit=gbif_limit_records`, `limit=1`), paging until the facet list is shorter than `gbif_limit_records` (P5-D-004). In-country species = relatives whose COL `taxonID` is among the facet names (compared as strings). |
-| P5-052 | Value = `{species: count from §4.4 (0 if absent)}` for in-country species; `{}` if none. No extra database requests. |
+| P5-051 | Otherwise query GBIF occurrences (`genusKey=<genus occurrence ID>` from P5-053, `checklistKey=<COL>`, `country=<alpha-2>`, `facet=speciesKey`, `facetLimit=gbif_limit_records`, `limit=1`), paging until the facet list is shorter than `gbif_limit_records` (P5-D-004). In-country species = relatives whose COL `taxonID` is among the facet names (compared as strings). |
+| P5-052 | Value = `{species: count from §4.4 (0 if absent)}` for in-country species; `{}` if the genus has occurrence records somewhere in the world but none with a species in this country (P5-054). No extra database requests. |
+| P5-053 | **Occurrence ID.** The COL taxonID used in an occurrence query MUST come from GBIF's `/v2/species/match` (`api.match_occurrence_taxon_id`, cached), which uses the same COL release as the occurrence index: `checklistKey=<COL>`, `scientificName`, `taxonRank`, plus the record's `kingdom`, `phylum` and `family` when present, to tell homonyms apart. `usage.key` is accepted only if `diagnostics.matchType` is `EXACT` and `usage` has the same rank and canonical name (both case-insensitive). Otherwise the v1 `taxonID` is used and a warning is logged. Used for the genus (P5-051, `occurrence_genus_id`) and the mapped target (P5-061, `occurrence_taxon_id`). Example: genus *Pseudococcus* is `6ZP5` in the species index but `SCPSQ` in the occurrence index; a search with `6ZP5` finds nothing (task 17_gbif_occurrence_taxon_ids, #388). |
+| P5-054 | **Unmatched occurrence records are not absence.** `for_country` MUST raise `OccurrenceTaxonNotFound` when (a) the country query returns no species facets and one more cached request (`genusKey`, `checklistKey`, `limit=0`, no country) counts 0 records worldwide, or (b) it returns species facets but none matches a relative's COL `taxonID`. The value is then `null` (5.3 `ERR`), and exactly one `DB_COVERAGE_RELATED_COUNTRY` error is written with the exception message: "Country coverage could not be assessed for genus '*<genus>*': *<reason>* (COL ID '*<id>*'). This is a problem with the GBIF lookup, not evidence that no species of this genus occur in *<country>*." When only some facets match, the matched relatives are used and the unmatched IDs are logged as a warning. |
 
 ### 4.6 Occurrence maps
 
 | ID | Requirement |
 |---|---|
 | P5-060 | For every target with a GBIF record, except root targets (P5-015), and every not-in-COL target with an NCBI taxid (P5-016), write `map_<path_safe(original target)>.png`. |
-| P5-061 | Lower targets: fetch GBIF occurrences (`taxonKey=<target COL taxonID>`, `checklistKey=<COL>`) page by page until `endOfRecords` or `gbif_max_occurrence_records`; plot a log-scaled hexbin of coordinates on a Natural Earth 110m base map (bundled zip), 16×12 in at 300 dpi, with `n=<count> occurrences`, or a "No occurrence records" message. |
+| P5-061 | Lower targets: fetch GBIF occurrences (`taxonKey=<target occurrence ID>` from P5-053, `checklistKey=<COL>`) page by page until `endOfRecords` or `gbif_max_occurrence_records`; plot a log-scaled hexbin of coordinates on a Natural Earth 110m base map (bundled zip), 16×12 in at 300 dpi, with `n=<count> occurrences`, or a "No occurrence records" message. |
 | P5-062 | Higher or unknown-rank targets: placeholder map with "Occurrence maps are only generated for taxa at rank genus or species". Not-in-COL targets (P5-016) have no COL taxon ID to map: placeholder map with "Occurrence maps are unavailable for taxa not in the Catalogue of Life." |
 | P5-063 | Map errors MUST be written as `DB_COVERAGE` errors and not stop the analysis. |
 
@@ -173,8 +179,8 @@ With the defaults a count of exactly 1 is graded `C` (P5-D-001).
 | Condition | Value |
 |---|---|
 | higher or root target, or no country (`"NA"`) | `NA` |
-| `null` | `ERR` |
-| `{}` (no relatives observed in country) | `C` (level 0 in `flags.csv`: "unlikely to be another species in this genus") |
+| `null` (including occurrence records that could not be matched to the genus, P5-054) | `ERR` |
+| `{}` (the genus has occurrence records, but none in this country) | `C` (level 0 in `flags.csv`: "unlikely to be another species in this genus") |
 | every in-country species has count > 0 | `A` |
 | otherwise | `B` |
 
@@ -250,6 +256,10 @@ failures), `DB_COVERAGE_NO_GBIF_RECORD`, `DB_COVERAGE_TAXONKIT_ERROR`,
 - `tests/test_coverage_targets.py::ColMissingTargetTestCase`: a not-in-COL target is resolved by NCBI taxid, rank and genus and is absent from the COL fields; one reworded `DB_COVERAGE_NO_GBIF_RECORD` error (P5-012); without genus fallback 5.1 is graded from the count, 5.2/5.3 are `ERR` without the "No related species found" error, the NCBI taxonomy link and placeholder map are written; no taxid ⇒ no Entrez or lineage request, all `ERR`, one taxonkit error; BOLD skips an unsupported NCBI rank (P5-016); the genus fallback fills `related`, `country` and `genus` under the original name with one informational error, and a COL record that is not the same genus is rejected (P5-017).
 - `tests/test_coverage_targets.py::NearMissColMatchTestCase`: a near-miss COL match with an exact NCBI name goes to `col_missing_taxa` with the taxid and closest COL name/genus, without the P5-013 warning; without an NCBI name the COL name is analysed with the warning; the closest match's genus fills `related` and `genus` with one informational error (P5-018, P5-017).
 - `tests/test_gbif.py::TestBreakTie` / `TestDuplicateNameTieBreak`: most descendants wins a same-name tie ahead of the other signals; enrichment copies `numDescendants`; the tie-break message gives descendant counts (P5-011, P5-013).
+- `tests/test_gbif.py::TestMatchOccurrenceTaxonId`: the v2 match request sends only the hints given; only an exact match with the same name and rank is accepted (P5-053).
+- `tests/test_gbif.py::TestOccurrenceTaxonId`: the country search and the map use the v2 ID and fall back to the v1 `taxonID` (P5-053); no records worldwide, or no facet matching a relative, raises `OccurrenceTaxonNotFound`; none in the country but some elsewhere gives an empty result; a partial match keeps the matched relatives (P5-054).
+- `tests/test_coverage_targets.py::OccurrenceMapTestCase`: the map is drawn with the occurrence ID (P5-061).
+- `tests/test_coverage_targets.py::ColMissingTargetTestCase::test_unmatched_occurrences_make_country_err`: unmatched occurrence records give `country = null`, 5.3 `ERR` and one `DB_COVERAGE_RELATED_COUNTRY` error (P5-054).
 - `tests/test_gbif.py::test_not_found_message_mentions_col`: the `GBIFRecordNotFound` wording (P5-012).
 - `tests/test_flags_coverage.py`: summary Flag 5 roll-up, including all-`NA` targets staying `NA` without a locus (§5.4).
 - `tests/test_coverage_failure.py`: an unexpected failure is logged with ERR outputs and shown in the report, and a task killed before any output still gets a report row (P5-082, P6-050).
@@ -257,7 +267,7 @@ failures), `DB_COVERAGE_NO_GBIF_RECORD`, `DB_COVERAGE_TAXONKIT_ERROR`,
 - `tests/test_report_coverage.py::ReportRootTaxonTestCase`: the coverage-mode report shows the `not_assessed` message and an NA badge, without the generic error text (P5-015).
 - `tests/test_genbank.py`: `fetch_gb_records` count/ids (P5-030).
 - `tests/integration/` + `testkit.py`: live end-to-end comparison of `db_coverage.json` against reviewed fixtures (manual).
-- **Not covered:** flag thresholds §5 (including P5-D-001), taxid-less targets, higher-rank targets, TOI limit, country paging, maps.
+- **Not covered:** flag thresholds §5 (including P5-D-001), taxid-less targets, higher-rank targets, TOI limit, country paging, map drawing.
 
 ## 10. Open questions
 
