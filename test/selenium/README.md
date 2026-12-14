@@ -271,10 +271,12 @@ historical display need review, not automatic promotion.
 The first related-species chart for each target in a report checks every
 species name, in any order. The tests read preliminary ID, taxa of interest
 and candidates in that order. They ignore case and extra spaces when matching
-targets. Later related charts for that target use `selections_only`. They
-must still exist and show their own selected species and counts. A change
-to another species on those charts can go undetected. Every country chart
-still checks all species names.
+targets. Later related charts store just the row count in `chart_species`
+(for example, `{rows: 72}`). They must show exactly the reviewed number of
+plotted rows and their own selected species and counts. Replacing an unselected species can go undetected if the
+row count stays the same. The displayed species total has its own tolerance.
+Every country chart still checks all species names. Identical lists can share
+a YAML anchor within one fixture. Each chart is checked independently.
 
 Full checks report one set of missing and unexpected names per chart.
 Duplicate names are a separate failure. For example, replacing species A with
@@ -283,8 +285,8 @@ species B reports `missing: [A], unexpected: [B]` instead of shifting every row.
 Counts are checked for up to three fixed species in each chart. They were
 selected once from the November 23 baseline's displayed first, middle and last
 rows. For an even number of rows, the earlier middle row is used. Charts with
-fewer than three species use all of them. Fixture provenance records each
-selected name, count and position. Later reports find those species by name;
+fewer than three species use all of them. The `chart_counts` assertion stores
+each selected name and count. Later reports find those species by name, so
 adding a species at the top does not change which counts are tested.
 
 The `chart_species` assertion uses `species_membership`. The `chart_counts`
@@ -356,8 +358,8 @@ species and invalid counts cannot be promoted. Accept-all does not answer the
 reselection question. Count-only drift keeps the same species names. Later
 test runs keep tracking the accepted names, even if chart order changes.
 
-Accepted chart updates record their source HTML path, SHA-256 digest and
-selected positions in fixture provenance. As before, a successful promotion
+Accepted chart updates record their source HTML path and SHA-256 digest
+in fixture provenance. As before, a successful promotion
 backs up the YAML and replaces its reference HTML. Reviewing one chart does
 not refresh other chart expectations; the replacement HTML can therefore
 still differ from expectations that you declined. These commands are manual
@@ -406,7 +408,12 @@ duplicate species, invalid counts and half-written baseline pairs remain
 explicitly unresolved; they are not accepted automatically. A valid empty
 chart is different from unavailable chart data.
 
-Promotion records the source report hash, membership and selected counts in
-`provenance.chart_promotions`. The newest matching record describes the current
-selection; the original `database_coverage.chart_selection` remains as history.
-The consistency check uses that history only for charts without a promotion.
+Review a changed row total separately. Accepting a new total keeps the
+selected species. If a selected species disappears, confirm a new selection
+to save that chart. Declining leaves the chart unchanged.
+
+Charts inherit the database coverage source. When you accept a change,
+`provenance.database_coverage.chart_sources` records the source file and
+hash for the updated field. A row count update changes the source for
+`chart_species`. The source for `chart_counts` stays the same until you
+accept new counts. Use Git to inspect earlier versions.

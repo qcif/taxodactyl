@@ -21,8 +21,7 @@ from copy import deepcopy
 from datetime import datetime
 from pathlib import Path
 
-from lib.chart_assertions import (SELECTIONS_ONLY, membership_differences,
-                                  names, valid_count)
+from lib.chart_assertions import membership_differences, names, valid_count
 from lib.collect import collect_all
 from lib.comparison import normalize_whitespace
 from lib.driver import make_driver
@@ -154,6 +153,7 @@ def promote_charts(report, state, html_path):
     """Review chart membership and count selections as consistent chart-level
     edits."""
     coverage = getattr(report, "database_coverage", None)
+    source = None
     accepted = 0
     for group in ("pmi", "toi", "candidate"):
         for index, row in enumerate(getattr(coverage, group, [])):
@@ -213,17 +213,29 @@ def promote_charts(report, state, html_path):
                         if normalize_whitespace(name) in observed_counts
                     }
                     missing = len(retained) != len(selected)
+                    baseline = membership.expected.get(chart)
                     repeated = (
-                        membership.expected.get(chart) == SELECTIONS_ONLY
+                        chart.startswith("related/dbcov-plot")
+                        and isinstance(baseline, dict)
                     )
-                    needs_selection = repeated and missing
-                    membership_changed = new_chart or needs_selection or bool(
-                        membership_differences(
-                            {chart: membership.expected[chart]},
-                            {chart: observed_names},
+                    total = baseline.get("rows") if repeated else None
+                    if repeated and (type(total) is not int or total < 0):
+                        raise ValueError("missing reviewed row total")
+                    resize = repeated and len(rows) != total
+                    if repeated:
+                        membership_changed = missing
+                    else:
+                        membership_changed = new_chart or bool(
+                            membership_differences(
+                                {chart: membership.expected[chart]},
+                                {chart: observed_names},
+                            )
                         )
-                    )
                     new_selection = None
+                    if resize:
+                        print(f"\n  [{context}] rows: {total} → {len(rows)}")
+                        if not _decide(state):
+                            continue
                     if membership_changed:
                         print(
                             f"\n  [{context}]\n    membership:"
@@ -272,52 +284,35 @@ def promote_charts(report, state, html_path):
                             )
                             continue
                         new_selection = retained
-                    else:
+                    elif not resize:
                         continue
                     if state["quit"]:
                         continue
-                    source_digest = hashlib.sha256(
-                        html_path.read_bytes()
-                    ).hexdigest()
-                    if membership_changed and not repeated:
+                    if source is None:
+                        source = {
+                            "source_html": str(html_path.resolve()),
+                            "sha256": hashlib.sha256(
+                                html_path.read_bytes()
+                            ).hexdigest(),
+                        }
+                    provenance = getattr(report, "provenance", None) or {}
+                    report.provenance = provenance
+                    db = provenance.setdefault("database_coverage", {})
+                    sources = db.setdefault("chart_sources", {})
+                    overrides = sources.setdefault(chart, {})
+                    if resize or (membership_changed and not repeated):
                         membership.raw_value = deepcopy(membership.raw_value)
-                        membership.raw_value[chart] = list(observed_names)
+                        membership.raw_value[chart] = (
+                            {"rows": len(rows)} if repeated
+                            else list(observed_names)
+                        )
+                        overrides["chart_species"] = source
                         accepted += 1
                     if new_selection is not None:
                         counts.raw_value = deepcopy(counts.raw_value)
                         counts.raw_value[chart] = new_selection
+                        overrides["chart_counts"] = source
                         accepted += 1
-                    final_selection = (
-                        new_selection
-                        if new_selection is not None
-                        else selected
-                    )
-                    provenance = getattr(report, "provenance", None) or {}
-                    report.provenance = provenance
-                    provenance.setdefault("chart_promotions", []).append({
-                        "group": group,
-                        "row": index,
-                        "subject": membership.subject,
-                        "chart": chart,
-                        "source_html": str(html_path.resolve()),
-                        "sha256": source_digest,
-                        "membership": list(observed_names),
-                        "counts_updated": new_selection is not None,
-                        "selections": [
-                            {
-                                "position": position,
-                                "species": name,
-                                "count": final_selection[name],
-                                "observed_count": observed_counts[
-                                    normalize_whitespace(name)
-                                ],
-                            }
-                            for position, (observed_name, _) in enumerate(rows)
-                            for name in final_selection
-                            if normalize_whitespace(name)
-                            == normalize_whitespace(observed_name)
-                        ],
-                    })
                 except (ValueError, TypeError, AttributeError) as error:
                     print(f"  {context}: unresolved chart drift: {error}")
     return accepted

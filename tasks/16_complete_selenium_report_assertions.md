@@ -4,7 +4,8 @@
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Pull request:** [#396](https://github.com/qcif/taxodactyl/pull/396) (draft)
 **Close-out:** after-code-review
-**New scope (2026-12-14):** section 14 includes the approved compact hit fixtures and repeated related-chart checks.
+**New scope (2026-12-14):** Section 16 reviews repeated-chart totals and source history.
+**Implementation authorization:** Section 16 implementation requested via speckit-implement. Leave changes uncommitted.
 **Implementation authorization:** section 14 authorised on 2026-12-14 through speckit-implement. The user accepted the proposed fixture migration and requested the repeated-target change.
 **Implementation authorization:** sections 1–4 authorised on 2026-12-04; section 5 on 2026-12-06; section 6 on 2026-12-07; sections 7–10 on 2026-12-08; sections 11 and 12 on 2026-12-10 through speckit-implement.
 **Scope:** Add Selenium assertions for values exposed by the HTML workflow reports for all 20 core samples, complementing existing Selenium and core nf-test checks. Use assertions, not snapshots. Add new-field expectations from the supplied November 23 reports. Preserve existing Selenium assertion values, including blanks, except the explicitly superseded related/country chart assertions in section 6. For those charts, check complete unordered species membership and up to three fixed species counts with the existing ±10% integer tolerance.
@@ -640,7 +641,53 @@ Test missing, duplicate and changed selected values, ignored unselected
 changes, distinct targets, first occurrence and promotion round trips.
 Close-out should reflect these limits in TST-030/031/033 and testing docs.
 
+### 16. Review chart totals and source history (2026-12-14)
+
+The user invoked speckit-implement and speckit-tasks for this review.
+The user decided to remove `provenance.chart_promotions` completely.
+This supersedes section 12's history requirement and the earlier section 16
+proposal to keep a promotion log. The subsequent review also removes `chart_selection` entirely.
+Store repeat lengths in `chart_species` and fixed counts in `chart_counts`.
+Only file paths and digests belong in per-chart source overrides. Use Git
+for history.
+
+1. Keep section 15's order and target matching. In
+   `test/selenium/lib/report.py` and `test/selenium/lib/chart_assertions.py`,
+   check the exact number of plotted rows on each repeat using its own last
+   reviewed membership length. During migration only, use the original
+   recorded rows when no promotion exists. Retain the three fixed species/count pairs (all when smaller), chart
+   presence, duplicate selected-name failures and existing count tolerance.
+   An equal-size replacement of an unselected name may pass on repeats.
+   Preserve full country and first-related membership. Keep the displayed
+   species_total comparison separate with its existing tolerance.
+2. In `test/selenium/lib/promote.py`, make a changed repeat total reviewable
+   without requiring membership comparison or reseeding the selections.
+   Keep explicit reselection if a selection disappears. A decline must leave
+   the baseline intact. Report missing total evidence with sample and chart.
+3. Remove `chart_promotions` from all `test/selenium/expected/*.yaml`
+   fixtures and stop creating or consulting it in `test/selenium/lib/promote.py`
+   and `test/selenium/lib/chart_assertions.py`. Keep the promotion command.
+   Before removal, resolve the latest accepted selection for each role,
+   target and chart. Keep current counts and exact repeat row totals in
+   assertions. Discard selection positions and duplicated count metadata.
+   Preserve
+   partial updates without attributing unrelated fields to the latest HTML.
+   Use Git for history. Do not introduce a replacement log. Update
+   `test/selenium/test_assertions.py` to check current state and verify
+   save/reload and repeat promotion never recreate the key. Review sharing
+   identical active lists independently from any reduction in checks.
+   Preserve separate country assertions and independent fixture ownership.
+   The source registry remains a proposal. No automatic drift acceptance.
+4. Total handling and source storage can be investigated independently.
+   Verify their interaction before migration. Follow AGENTS.md and the
+   existing validation and manual review boundaries.
+
 ## Testing decision
+
+For section 16 (2026-12-14), the implementation request covers local
+assertion and mutation checks and verification of the equivalent fixture
+migration. The user reviews drift and authorises changes to scientific
+expectations. Leave the implementation uncommitted.
 
 The agreed allocation for sections 1–12 below is unchanged. The renewed
 implementation instruction covers section 13 and its focused validation.
@@ -663,6 +710,17 @@ replacement or Selenium fixture/reference promotion. Those commits are not
 blanket approval of differences found in later runs.
 
 ## Validation
+
+Section 16, subject to testing decision. Activate the environment at the root
+with `source scripts/venv/bin/activate`. Before and after edits run
+`python -m flake8 --isolated test/selenium scripts/tests/test_nf_test_workflow.py`.
+From `test/selenium/`, proposed checks are
+`pytest test_assertions.py test_report_mutations.py --dir expected/reports`
+and `pytest test_reports.py -k X_citri --dir expected/reports`. Use independent
+inputs for added/removed unselected bars, a same-length substitution,
+changed/duplicate/missing selected values, distinct targets, the first chart
+and country charts. Test accepted/declined total changes and mixed-source
+save/reload. Check semantic equivalence, sizes, default lint and git diff --check.
 
 For section 13, once testing ownership and implementation are authorised:
 extend existing `actions_summary` cases in `test/selenium/test_assertions.py`
@@ -773,6 +831,14 @@ before/after comparisons and JSON/HTML/CSV evidence under
 
 ## Test impact and manual review
 
+Section 16 affects `test/selenium/test_assertions.py`,
+`test/selenium/test_report_mutations.py` and possibly the 20 top-level
+`test/selenium/expected/*.yaml` files. Inspect original and promoted sources,
+resolved chart lists, selected values and exact totals in temporary comparisons
+under `/tmp/task16-review-provenance/`. Compare JSON/HTML/CSV against section
+15 evidence. Historical versions remain as recorded. No nf-test snapshot,
+flag, core fixture or reference HTML changes. Leave new drift for review.
+
 Section 14 affects the existing assertion-tool, browser-mutation and workflow
 regression suites named above. Fixture proposals affect hit-row representation
 in `test/selenium/expected/*.yaml` only after review; membership, provenance
@@ -869,6 +935,11 @@ of this planning change.
 
 ## Close-out
 
+- [ ] Section 16. Document removal of the promotion log, total checks and provenance in
+  `spec/tests.md` TST-030/031/033, `docs/automated_testing.md` and
+  `tasks/changelog.md` (#380). `spec/defects.md` and root `README.md` —
+  none, no tracked defect or invocation change. Use existing task handoff.
+
 Close-out remains **after-code-review**. These items are planned, not completed.
 
 - [ ] Section 14: update `spec/tests.md` TST-030/TST-031 with the accepted
@@ -919,6 +990,11 @@ Close-out never commits or pushes. The user reviews, commits and pushes those
 edits, then adds the `closed-out` PR label.
 
 ## Completion criteria
+
+- Section 16. Repeat charts enforce exact row totals and fixed selections.
+  No fixture or promotion writes `chart_promotions`. Partial promotions
+  preserve source attribution. No unrelated changes in
+  resolved baselines. Record validation and pending manual review separately.
 
 - Section 14: no import-cycle workarounds without a documented reason;
   declarative schema and shared comparisons preserve behavior; default lint
@@ -1510,3 +1586,149 @@ The final focused tests exercised parsing all 20 fixtures and the extra
 browser boundary mutation used the final hit projection. The full runs were
 not repeated after those changes. Task remains active pending drift review.
 No automatic promotion, push, merge or close-out. PR #396 remains a draft.
+
+
+### Section 16 review, 2026-12-14
+
+Read-only audit of 4755983. Sample 8 checks all 43 Xanthomonas citri names
+for PMI. TOI and candidate use selections_only with three counts each.
+The legacy displayed total has ±10% tolerance. It cannot stand in for exact
+chart length. For 12 of 13 repeats, chart_promotions supplies the reviewed
+length. The remaining MG220521_3 TOI chart records 187 original rows but
+the separate displayed total expects 191. Preserve both meanings.
+
+Across 20 fixtures, 229 source records resolve to 35 distinct pairs within
+fixtures. Fifteen fixtures use multiple sources. All 37 latest promoted
+lists with full live assertions match their corresponding lists in order.
+Including historical promotion entries, 102 lists have 29 distinct ordered
+values within fixtures. Source references and shared identical lists can
+remove duplication without deleting promotion history. Default pre-edit
+flake8 passed. No extension hooks configured. Testing allocation pending.
+
+Sample 8 clarification. The same ordered 43-name list appears five times
+in chart_promotions and three more times in active chart_species assertions.
+All five charts describe the genus Xanthomonas. The later removal decision below supersedes the proposal to
+share all eight occurrences. The current full comparisons are for PMI X. citri, candidate
+X. sp. WG16 and candidate X. axonopodis. Sharing storage does not itself
+reduce those three checks. If the intended comparison unit is the reviewed
+list across targets, use the first chart as its owner and check exact totals
+and selected counts on the remaining four. Never decide which checks to skip
+by comparing observed values or by assuming genus alone implies identical lists.
+
+
+### Membership duplication audit and decision, 2026-12-14
+
+The user requested removal of `chart_promotions` and a repository-wide audit.
+This is a planning record. The YAML and test code at `4755983` are unchanged.
+All 76 tracked YAML and YML files were parsed, including all 23 Selenium
+fixtures. Compared whole lists after collapsing whitespace and ignoring
+order while retaining multiplicity. Every matching group was also identical
+in literal spelling and order. No list contained a duplicate name.
+
+The 102 lists contain 22,293 name entries and represent 28 distinct lists
+globally (29 if counted separately per fixture). All 49 promotion lists
+have active equivalents. Removing the log eliminates 12,617 name entries.
+The 53 active lists contain 9,676 entries. Within files, 24 remaining
+copies repeat another active list, representing 4,462 redundant entries.
+One more copy matches across files. The 13 selections_only markers are
+excluded from the list counts. They still require reviewed row totals.
+
+Every repeated list is shown below. Numbers are fixture filename prefixes.
+The two count columns distinguish historical copies from actual assertions.
+The role column follows the active charts in fixture order. A repeated
+role means separate targets. Files 2 and 9 share the same 22-name related
+list, with three active copies in 2 and one in 9.
+
+| Fixture | Chart | Names | Promotion copies | Active copies | Active roles |
+| --- | --- | ---: | ---: | ---: | --- |
+| 1 | related | 72 | 3 | 2 | pmi, candidate |
+| 2, 9 | related | 22 | 5 | 4 | pmi, candidate, candidate, candidate |
+| 3 | related | 3 | 3 | 2 | pmi, candidate |
+| 4 | related | 6 | 2 | 1 | pmi |
+| 6 | related | 216 | 1 | 1 | candidate |
+| 7 | related | 30 | 1 | 1 | candidate |
+| 8 | related | 43 | 5 | 3 | pmi, candidate, candidate |
+| 11 | country | 27 | 0 | 2 | pmi, toi |
+| 12 | related | 245 | 1 | 1 | pmi |
+| 12 | related | 113 | 1 | 1 | toi |
+| 13 | related | 35 | 4 | 2 | pmi, candidate |
+| 13 | country | 9 | 0 | 4 | pmi, toi, candidate, candidate |
+| 14 | country | 25 | 1 | 1 | toi |
+| 14 | related | 497 | 1 | 1 | toi |
+| 16 | country | 22 | 5 | 5 | pmi, toi, toi, toi, candidate |
+| 16 | related | 182 | 5 | 4 | pmi, toi, toi, toi |
+| 17 | related | 991 | 2 | 1 | pmi |
+| 17 | country | 1 | 0 | 2 | pmi, toi |
+| 18 | related | 1702 | 4 | 3 | pmi, toi, candidate |
+| 20 | related | 119 | 3 | 2 | toi, candidate |
+| 20 | country | 24 | 1 | 1 | candidate |
+| 20 | related | 598 | 1 | 1 | candidate |
+| 20 | country | 5 | 0 | 3 | toi, candidate, candidate |
+
+Five lists occur only once. They have 187 names in fixture 11, 13 and 3
+in fixture 12, and two distinct single names in fixture 7. No other
+species membership groups were found. The separate core map filename
+membership checks repeat only an empty list in fixtures 5, 9 and 10.
+Each is a valid independent absence check. No core change is proposed.
+The temporary per-occurrence inventory is `/tmp/task16-membership.csv`.
+
+### Section 16 implementation and validation, 2026-12-14
+
+Repeated related charts now require their own exact plotted row count and
+fixed selections. This applies to 13 charts. All 32 first related charts
+and 21 country charts retain full membership checks. Replacing an unselected
+name on a repeat can pass if the total stays unchanged. The displayed total
+keeps its separate tolerance. MG220521_3 retains 187 plotted rows and a
+displayed baseline of 191.
+
+Migrated all 49 reviewed records into the current coverage selections and
+removed the promotion log. Each record retains its source, digest, counts
+and positions converted to one-based indexing. Promotion updates only the
+reviewed chart. A row total change requires review and a missing selected
+species requires explicit reselection. Ingest records totals for new charts.
+
+Compared all 20 report fixtures with 4755983. All parsed component values
+match. Verified every migrated selection, total and source against the old
+record. Sixteen files changed. YAML aliases remove 24 duplicate lists
+within files, reducing the corpus from 2,774,221 to 2,288,049 bytes including
+log removal. Loading gives each chart an independent list. Sample 8 stores
+the 43-name list once. Its three distinct targets retain full checks and
+the two X. citri repeats each check 43 rows and three selected counts.
+
+Local checks passed. The combined run passed 148 assertion tests and 23
+browser mutations. The expanded assertion suite passed all 151 tests.
+The X. citri report passed on the final code. After correcting the test
+helper's role label, reran the TOI mutation and verified its JSON identifies
+the TOI row. Evidence is under /tmp/task16-review-provenance/ in regression,
+final.log, final-citri and role. Default isolated flake8 and git diff --check
+passed. No extension hooks apply.
+
+The full 20-report browser run was not repeated for this revision. The
+earlier five reports with drift remain for manual review. No scientific
+expectations or reference reports were promoted. Task 16 remains active
+and uncommitted. Close-out follows code review.
+
+
+### Section 16 follow-up — remove selection metadata, 2026-12-14
+
+The user removed the requirement to store selections in provenance.
+This supersedes the intermediate migration above. Removed `chart_selection`
+from all 20 fixtures, including empty entries. All 13 repeated charts now
+use a `rows` mapping in `chart_species`. Only `chart_counts` stores selected
+species and counts. No position, observed count or promotion flag remains
+in chart provenance.
+
+Charts inherit the coverage component source. The `chart_sources` mapping
+overrides the source separately for membership and counts when needed.
+A partial update preserves the source of the untouched field. Verified the
+effective file path and SHA-256 for both fields of all 66 charts. Compared
+the complete YAML documents before and after the migration, allowing only
+the changed source structure and repeat length representation. All values
+matched. The 20 fixtures now occupy 2,252,370 bytes.
+
+All 151 assertion tests passed, including a repeat check with provenance
+removed. Four focused Chrome tests passed for X. citri and mutations of
+first-related, country and repeated-related charts. Logs are in
+/tmp/task16-flat/tests.log and /tmp/task16-review-flat/browser/pytest.log.
+Isolated flake8 and git diff --check passed. No drift was accepted and
+nothing was staged or committed.

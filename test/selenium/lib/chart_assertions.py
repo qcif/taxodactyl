@@ -5,7 +5,6 @@ from collections import Counter
 
 from lib.comparison import count_bounds, normalize_whitespace
 
-SELECTIONS_ONLY = "selections_only"
 CHART_TYPES = ("species_membership", "species_counts")
 
 
@@ -46,7 +45,12 @@ def membership_differences(expected, observed):
             continue
         left, right = expected[chart], observed[chart]
         if (chart.startswith("related/dbcov-plot")
-                and left == SELECTIONS_ONLY and isinstance(right, list)):
+                and isinstance(left, dict) and isinstance(right, list)):
+            total = left.get("rows")
+            if type(total) is not int or total < 0:
+                result.append((chart, "reviewed row total", "missing total"))
+            elif len(right) != total:
+                result.append((chart + ".rows", total, len(right)))
             continue
         if not all(
             isinstance(value, list)
@@ -192,38 +196,3 @@ def selected_counts_for_yaml(expected, observed):
         for chart in expected.keys() - observed.keys():
             result[chart] = {species: None for species in expected[chart]}
     return result
-
-
-def current_chart_selection(
-    provenance, group, row_index, subject, target, chart
-):
-    """Resolve the latest reviewed selection, retaining original provenance."""
-    for record in reversed(provenance.get("chart_promotions", [])):
-        if (
-            record.get("group") == group
-            and record.get("row") == row_index
-            and record.get("subject") == (subject or target)
-            and record.get("chart") == chart
-        ):
-            return {
-                "membership": record["membership"],
-                "selected": record["selections"],
-            }
-    records = provenance.get("database_coverage", {}).get(
-        "chart_selection", []
-    )
-    for record in records:
-        if record["role"] == group and record["taxon"] == target:
-            for entry in record["charts"]:
-                if entry["chart"] == chart:
-                    return {
-                        "membership": None,
-                        "selected": [
-                            {
-                                **selection,
-                                "position": selection["position"] - 1,
-                            }
-                            for selection in entry["selected"]
-                        ],
-                    }
-    raise ValueError(f"No reviewed selection for {group}/{target}/{chart}")

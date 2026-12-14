@@ -53,7 +53,7 @@ Only the fixed selections open detail panes. Publication associations stay
 complete.
 
 The related section retains its displayed percentage. The first related chart per target and all country charts check full
-unordered membership. Repeated related charts check only fixed selections.
+unordered membership. Repeated related charts check the exact plotted row count and fixed selections.
 The scope resets for each report. Preliminary ID comes first, followed by
 taxa of interest and candidates. Case and extra spaces do not distinguish
 targets. Each chart has up to three fixed species count expectations. Count assertions use the same rounded ±10% margin as existing
@@ -129,8 +129,8 @@ uses rendered axis coordinates; browser mutation tests verify this order.
 | barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199 | 4 | 12 |
 | barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263 | 0 | 0 |
 
-Full species names, selected positions and counts are recorded per sample, role,
-target and chart in fixture provenance and the historical audit. Empty chart
+The assertions store full species lists or repeat row totals in `chart_species`
+and the fixed species and counts in `chart_counts`. Empty chart
 collections are explicit expectations, separate from absent sections.
 
 ## December 8 table and review audit

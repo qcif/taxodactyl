@@ -6,8 +6,7 @@ from types import SimpleNamespace
 from typing import Any, Iterator, Optional
 
 import yaml
-from lib.chart_assertions import (CHART_TYPES, SELECTIONS_ONLY,
-                                  count_differences,
+from lib.chart_assertions import (CHART_TYPES, count_differences,
                                   membership_differences,
                                   selected_counts_for_yaml)
 from lib.comparison import COUNT_FLEX, count_bounds, normalize_whitespace
@@ -555,8 +554,9 @@ class Assertion:
         if (self.assertion_type == "species_membership"
                 and isinstance(val, dict)):
             return {
-                key: SELECTIONS_ONLY
-                if (self.expected or {}).get(key) == SELECTIONS_ONLY
+                key: {"rows": len(value)}
+                if isinstance((self.expected or {}).get(key), dict)
+                and isinstance(value, list)
                 else deepcopy(value)
                 for key, value in val.items()
             }
@@ -787,6 +787,7 @@ class Report:
                         block[group_key].append(row)
                 if component_id == COVERAGE_COMPONENT_ID:
                     _related_membership_policy(block, self.sample_id)
+                    share_memberships(block)
                 components.append(block)
             else:
                 field_types = SIMPLE_COMPONENTS.get(component_id, {})
@@ -934,6 +935,20 @@ def _build_ns_from_yaml_assertions(
     return ns
 
 
+def share_memberships(component):
+    """Let YAML alias identical ordered lists within this one fixture."""
+    lists = {}
+    for role in GROUPED_COMPONENTS[COVERAGE_COMPONENT_ID]["groups"]:
+        for row in component.get(role, []):
+            for field in row["assertions"]:
+                if field["id"] != "chart_species":
+                    continue
+                charts = field["value"] or {}
+                for key, species in charts.items():
+                    if isinstance(species, list):
+                        charts[key] = lists.setdefault(tuple(species), species)
+
+
 def _related_membership_policy(component, sample_id):
     """Keep one full related list per report target in fixture role order."""
     seen = set()
@@ -947,6 +962,8 @@ def _related_membership_policy(component, sample_id):
             if not isinstance(charts, dict):
                 continue
             for chart, species in charts.items():
+                if isinstance(species, list):
+                    charts[chart] = species.copy()
                 if not isinstance(chart, str) or not chart.startswith(
                     "related/dbcov-plot"
                 ):
@@ -954,8 +971,16 @@ def _related_membership_policy(component, sample_id):
                 key = target.casefold() if target else None
                 if key in seen:
                     if isinstance(species, list):
-                        charts[chart] = SELECTIONS_ONLY
-                elif species == SELECTIONS_ONLY:
+                        charts[chart] = {"rows": len(species)}
+                    elif (not isinstance(species, dict)
+                          or set(species) != {"rows"}
+                          or type(species["rows"]) is not int
+                          or species["rows"] < 0):
+                        raise ValueError(
+                            f"{sample_id} {role} {target} {chart}: "
+                            "restore the reviewed chart_species rows total"
+                        )
+                elif isinstance(species, dict):
                     raise ValueError(
                         f"{sample_id} {role} {target} {chart} needs a full "
                         "species list on its first occurrence"

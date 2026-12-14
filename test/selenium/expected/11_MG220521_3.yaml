@@ -92,65 +92,6 @@ provenance:
     - chart_species
     - chart_counts
     chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Pseudococcus
-      charts:
-      - chart: related/dbcov-plot-related-pmi-550c46a9c2
-        display_order: top to bottom
-        rows: 187
-        selected:
-        - position: 1
-          species: Pseudococcus comstocki
-          count: 86
-        - position: 94
-          species: Pseudococcus markharveyi
-          count: 0
-        - position: 187
-          species: Pseudococcus aberrans
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-pmi-550c46a9c2
-        display_order: top to bottom
-        rows: 27
-        selected:
-        - position: 1
-          species: Pseudococcus viburni
-          count: 83
-        - position: 14
-          species: Pseudococcus eucalypticus
-          count: 0
-        - position: 27
-          species: Pseudococcus anestios
-          count: 0
-    - role: toi
-      taxon: Pseudococcus
-      charts:
-      - chart: related/dbcov-plot-related-toi-550c46a9c2
-        display_order: top to bottom
-        rows: 187
-        selected:
-        - position: 1
-          species: Pseudococcus comstocki
-          count: 86
-        - position: 94
-          species: Pseudococcus markharveyi
-          count: 0
-        - position: 187
-          species: Pseudococcus aberrans
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-toi-550c46a9c2
-        display_order: top to bottom
-        rows: 27
-        selected:
-        - position: 1
-          species: Pseudococcus viburni
-          count: 83
-        - position: 14
-          species: Pseudococcus eucalypticus
-          count: 0
-        - position: 27
-          species: Pseudococcus anestios
-          count: 0
   publication_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MG220521_3_2026-11-23_04_32_25.html
     sha256: 39e39addc250fab58c3b00cf995296d1bd7185467d6391926c9ce84bf5246dcf
@@ -692,7 +633,7 @@ components:
         - Pseudococcus acirculus
         - Pseudococcus acaena
         - Pseudococcus aberrans
-        country/dbcov-plot-relatedCountry-pmi-550c46a9c2:
+        country/dbcov-plot-relatedCountry-pmi-550c46a9c2: &id001
         - Pseudococcus viburni
         - Pseudococcus longispinus
         - Pseudococcus calceolariae
@@ -798,35 +739,9 @@ components:
     - id: chart_species
       type: species_membership
       value:
-        related/dbcov-plot-related-toi-550c46a9c2: selections_only
-        country/dbcov-plot-relatedCountry-toi-550c46a9c2:
-        - Pseudococcus viburni
-        - Pseudococcus longispinus
-        - Pseudococcus calceolariae
-        - Pseudococcus zamiae
-        - Pseudococcus xanthorrhoeae
-        - Pseudococcus symoni
-        - Pseudococcus quinyambiensis
-        - Pseudococcus queenslandicus
-        - Pseudococcus onustus
-        - Pseudococcus mintaroicus
-        - Pseudococcus markharveyi
-        - Pseudococcus hypergaeus
-        - Pseudococcus goodeniae
-        - Pseudococcus eucalypticus
-        - Pseudococcus eremophilae
-        - Pseudococcus epidendrus
-        - Pseudococcus dendrobiorum
-        - Pseudococcus darwiniensis
-        - Pseudococcus cunninghamii
-        - Pseudococcus chenopodii
-        - Pseudococcus casuarinae
-        - Pseudococcus carrietoniensis
-        - Pseudococcus callitris
-        - Pseudococcus atalestus
-        - Pseudococcus araucariarum
-        - Pseudococcus aneurae
-        - Pseudococcus anestios
+        related/dbcov-plot-related-toi-550c46a9c2:
+          rows: 187
+        country/dbcov-plot-relatedCountry-toi-550c46a9c2: *id001
     - id: chart_counts
       type: species_counts
       flex: 0.1

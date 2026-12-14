@@ -16,7 +16,6 @@ import testkit
 from conftest import _drift_records, pytest_runtest_makereport
 from lib import complete as complete_module
 from lib.additions import hit_additions
-from lib.chart_assertions import current_chart_selection
 from lib.comparison import count_bounds
 from lib.complete import hit_selection
 from lib.promote import promote_charts
@@ -376,9 +375,7 @@ def test_coverage_fixture_selections_are_complete_and_fixed():
         report = parse_yaml(path)
         seen = set()
         for role in ("pmi", "toi", "candidate"):
-            for index, row in enumerate(
-                getattr(report.database_coverage, role)
-            ):
+            for row in getattr(report.database_coverage, role):
                 target = coverage_subject(row.title.expected)
                 assert row.chart_counts.flex == 0.1
                 assert (
@@ -393,35 +390,14 @@ def test_coverage_fixture_selections_are_complete_and_fixed():
                     if related:
                         seen.add(key)
                     if repeated:
-                        assert species == "selections_only"
+                        assert set(species) == {"rows"}
+                        assert len(counts) == min(3, species["rows"])
                     else:
                         assert isinstance(species, list)
                         assert len(counts) == min(3, len(species))
                         assert set(counts) <= set(species)
-                    record = current_chart_selection(
-                        report.provenance,
-                        role,
-                        index,
-                        row.chart_species.subject,
-                        target,
-                        chart,
-                    )
-                    assert counts == {
-                        entry["species"]: entry["count"]
-                        for entry in record["selected"]
-                    }
-                    if repeated:
-                        continue
-                    membership = (
-                        record["membership"]
-                        if record["membership"] is not None
-                        else species
-                    )
-                    assert set(membership) == set(species)
-                    assert [
-                        membership[entry["position"]]
-                        for entry in record["selected"]
-                    ] == list(counts)
+        assert "chart_promotions" not in report.provenance
+        assert "chart_selection" not in report.provenance["database_coverage"]
 
 
 def target_assertion(expected, observed):
@@ -589,10 +565,10 @@ def test_chart_promotion_reselects_atomically(tmp_path, monkeypatch):
     assert row.chart_counts.raw_value == {
         "related/chart": {"B": 20, "D": 40, "F": 60}
     }
-    assert (
-        report.provenance["chart_promotions"][0]["selections"][1]["position"]
-        == 1
-    )
+    db = report.provenance["database_coverage"]
+    source = db["chart_sources"]["related/chart"]
+    assert source["chart_species"] == source["chart_counts"]
+    assert source["chart_species"]["source_html"] == str(html.resolve())
 
 
 @pytest.mark.parametrize("answers", [("y", "n"), ("y", "q"), ("n",)])
@@ -765,8 +741,11 @@ def test_chart_promotion_round_trip_keeps_other_chart(tmp_path, monkeypatch):
         "related/chart": {"B": 20, "D": 40, "F": 60},
         "country/other": {"Keep": 7},
     }
+    db = restored.provenance["database_coverage"]
+    assert "chart_selection" not in db
+    assert set(db["chart_sources"]) == {"related/chart"}
     assert (
-        restored.provenance["chart_promotions"][0]["sha256"]
+        db["chart_sources"]["related/chart"]["chart_counts"]["sha256"]
         == "41cf6794ba4200b839c53531555f0f3998df4cbb01a4d5cb0b94e3ca5e23947d"
     )
 
@@ -1018,50 +997,6 @@ def test_chart_half_baseline_refused(tmp_path, monkeypatch, missing):
         )
         == 0
     )
-
-
-def test_current_chart_provenance_latest_review():
-    """Reviewed selections supersede original provenance only for their
-    chart."""
-    original = {
-        "role": "pmi",
-        "taxon": "Target",
-        "charts": [{
-            "chart": "old",
-            "selected": [{"species": "A", "count": 1, "position": 1}],
-        }],
-    }
-    first = {
-        "group": "pmi",
-        "row": 0,
-        "subject": "Target",
-        "chart": "new",
-        "membership": ["B"],
-        "selections": [{"species": "B", "count": 2, "position": 0}],
-    }
-    latest = {
-        **first,
-        "selections": [{"species": "B", "count": 3, "position": 0}],
-    }
-    provenance = {
-        "database_coverage": {"chart_selection": [original]},
-        "chart_promotions": [first, latest],
-    }
-    assert (
-        current_chart_selection(provenance, "pmi", 0, None, "Target", "new")[
-            "selected"
-        ][0]["count"]
-        == 3
-    )
-    assert (
-        current_chart_selection(provenance, "pmi", 0, None, "Target", "old")[
-            "selected"
-        ][0]["position"]
-        == 0
-    )
-    assert original["charts"][0]["selected"][0]["position"] == 1
-    with pytest.raises(ValueError):
-        current_chart_selection(provenance, "toi", 0, None, "Target", "new")
 
 
 @pytest.mark.parametrize(
@@ -1404,8 +1339,14 @@ def test_missing_run_completion():
 def test_repeated_related_chart():
     """Retain chart presence and fixed counts, ignoring other names."""
     key = "related/dbcov-plot-related-toi-x"
-    expected = {key: "selections_only"}
+    expected = {key: {"rows": 2}}
     check = chart_assertion("species_membership", expected, {key: ["A", "Z"]})
+    assert not check.is_drifted()
+    for changed in (["A"], ["A", "Z", "Extra"]):
+        check.set_observed({key: changed})
+        assert check.is_drifted()
+        assert check.differences() == [(key + ".rows", 2, len(changed))]
+    check.set_observed({key: ["A", "Other"]})
     assert not check.is_drifted()
     assert check.observed_for_yaml() == expected
     check.set_observed({})
@@ -1433,6 +1374,20 @@ def test_compact_hit_coverage():
         assert (hit_additions(changed, details) == baseline) == (i == 1)
 
 
+def test_repeat_total_without_provenance(tmp_path):
+    """Removing source metadata must leave all repeat checks intact."""
+    path = Path(__file__).parent / "expected/13_Scenario_01.yaml"
+    report = parse_yaml(path)
+    report.provenance = None
+    saved = tmp_path / "no-sources.yaml"
+    report.to_yaml(saved, source="expected")
+    repeat = parse_yaml(saved).database_coverage.toi[0]
+    assertion = repeat.chart_species
+    key = next(k for k in assertion.expected if k.startswith("related/"))
+    assertion.set_observed({key: ["Species"] * 34})
+    assert (key + ".rows", 35, 34) in assertion.differences()
+
+
 def test_related_policy_round_trip(tmp_path):
     """A later chart keeps its own selections when saved and promoted."""
     path = Path(__file__).parent / "expected/13_Scenario_01.yaml"
@@ -1444,24 +1399,122 @@ def test_related_policy_round_trip(tmp_path):
     first_key = next(key for key in first.chart_species.expected
                      if key.startswith("related/"))
     assert isinstance(first.chart_species.expected[first_key], list)
-    assert repeat.chart_species.expected[key] == "selections_only"
+    assert repeat.chart_species.expected[key] == {"rows": 35}
     values = repeat.chart_counts.expected[key].copy()
     values[next(iter(values))] += 1
-    repeat.chart_counts.set_observed({key: [list(v) for v in values.items()]})
-    repeat.chart_species.set_observed({key: list(values)})
+    names = first.chart_species.expected[first_key]
+    rows = [[name, values.get(name, 0)] for name in names]
+    repeat.chart_counts.set_observed({key: rows})
+    repeat.chart_species.set_observed({key: names})
     state = {"accept_all": True, "quit": False}
     assert promote_charts(report, state, path) == 1
     saved = tmp_path / "fixture.yaml"
     report.to_yaml(saved, source="expected")
     restored = parse_yaml(saved).database_coverage.toi[0]
     assert restored.chart_counts.expected[key] == values
-    assert restored.chart_species.expected[key] == "selections_only"
+    assert restored.chart_species.expected[key] == {"rows": 35}
     data = yaml.safe_load(saved.read_text())
     coverage = next(c for c in data["components"]
                     if c["id"] == "database_coverage")
     assertions = coverage["pmi"][0]["assertions"]
     field = next(a for a in assertions if a["id"] == "chart_species")
-    field["value"][first_key] = "selections_only"
+    field["value"][first_key] = {"rows": 35}
     saved.write_text(yaml.safe_dump(data))
     with pytest.raises(ValueError, match="first occurrence"):
         parse_yaml(saved)
+
+
+@pytest.mark.parametrize("accept", [True, False])
+def test_repeat_total_review(tmp_path, monkeypatch, accept):
+    """A size-only review keeps selections and other charts intact."""
+    path = Path(__file__).parent / "expected/13_Scenario_01.yaml"
+    report = parse_yaml(path)
+    coverage = report.database_coverage
+    repeat = coverage.toi[0]
+    key = next(k for k in repeat.chart_counts.expected if k.startswith(
+        "related/"))
+    counts = repeat.chart_counts.expected[key]
+    first = coverage.pmi[0].chart_species.expected
+    names = next(v for k, v in first.items() if k.startswith("related/"))
+    changed = ["Extra", *names]
+    repeat.chart_species.set_observed({key: changed})
+    repeat.chart_counts.set_observed({
+        key: [[name, counts.get(name, 0)] for name in changed]
+    })
+    answers = iter(["y" if accept else "n"])
+    monkeypatch.setattr("lib.promote._prompt", lambda _: next(answers))
+    state = {"accept_all": False, "quit": False}
+    assert promote_charts(report, state, path) == int(accept)
+    saved = tmp_path / "review.yaml"
+    report.to_yaml(saved, source="expected")
+    restored = parse_yaml(saved)
+    assert "chart_promotions" not in restored.provenance
+    assert restored.database_coverage.pmi[0].chart_species.expected == first
+    row = restored.database_coverage.toi[0]
+    assert row.chart_counts.expected[key] == counts
+    assert row.chart_species.expected[key]["rows"] == (36 if accept else 35)
+    row.chart_species.set_observed(repeat.chart_species.observed)
+    row.chart_counts.set_observed(repeat.chart_counts.observed)
+    if accept:
+        db = restored.provenance["database_coverage"]
+        assert "chart_selection" not in db
+        sources = db["chart_sources"][key]
+        assert sources["chart_species"]["source_html"] == str(path.resolve())
+        assert sources["chart_counts"]["source_html"] != str(path.resolve())
+        assert promote_charts(restored, state, path) == 0
+    data = yaml.safe_load(saved.read_text())
+    coverage = next(c for c in data["components"]
+                    if c["id"] == "database_coverage")
+    field = next(a for a in coverage["toi"][0]["assertions"]
+                 if a["id"] == "chart_species")
+    del field["value"][key]["rows"]
+    saved.write_text(yaml.safe_dump(data))
+    with pytest.raises(ValueError, match=f"Scenario_01.*{key}"):
+        parse_yaml(saved)
+
+
+@pytest.mark.parametrize("accept", [True, False])
+def test_ingested_repeat_reselection(tmp_path, monkeypatch, accept):
+    """Ingest records chart sizes and a lost selection requires approval."""
+    report = Report.from_schema("sample")
+    key = "related/dbcov-plot"
+    for role in ("pmi", "toi"):
+        row = report.extend_group("database_coverage", role, name="Target")
+        row.title.set_observed("Target")
+        row.chart_species.set_observed({key: list("ABCD")})
+        row.chart_counts.set_observed({key: [[n, 1] for n in "ABCD"]})
+    path = tmp_path / "sample.yaml"
+    report.to_yaml(path)
+    restored = parse_yaml(path)
+    assert not restored.provenance
+    repeat = restored.database_coverage.toi[0]
+    assert repeat.chart_species.expected == {key: {"rows": 4}}
+    repeat.chart_species.set_observed({key: list("ABCE")})
+    repeat.chart_counts.set_observed({key: [[n, 2] for n in "ABCE"]})
+    answers = iter(["y", "y" if accept else "n"])
+    monkeypatch.setattr("lib.promote._prompt", lambda _: next(answers))
+    state = {"accept_all": False, "quit": False}
+    assert promote_charts(restored, state, path) == int(accept)
+    restored.to_yaml(path, source="expected")
+    result = parse_yaml(path).database_coverage.toi[0]
+    expected = {"A": 2, "B": 2, "E": 2} if accept else {
+        "A": 1, "B": 1, "D": 1
+    }
+    assert result.chart_counts.expected[key] == expected
+
+
+def test_shared_chart_lists_are_independent(tmp_path):
+    """Shared YAML lists can be edited independently after loading."""
+    report = Report.from_schema("sample")
+    key = "related/dbcov-plot"
+    for target in ("One", "Two"):
+        row = report.extend_group("database_coverage", "pmi", name=target)
+        row.title.set_observed(target)
+        row.chart_species.set_observed({key: ["Shared species"]})
+        row.chart_counts.set_observed({key: [["Shared species", 1]]})
+    path = tmp_path / "sample.yaml"
+    report.to_yaml(path)
+    assert path.read_text().count("- Shared species") == 1
+    first, second = parse_yaml(path).database_coverage.pmi
+    first.chart_species.raw_value[key].append("New")
+    assert second.chart_species.raw_value[key] == ["Shared species"]

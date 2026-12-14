@@ -207,14 +207,16 @@ def test_changed_report_value_fails(
     (tmp_path / "review.html").write_text(render_html(review))
 
 
-def save_chart_review(tmp_path, report, assertions, observed_html, label):
+def save_chart_review(
+    tmp_path, report, assertions, observed_html, label, role="pmi"
+):
     """Save only the chart assertions exercised by a disposable mutation."""
     isolated = Report(report.sample_id, [])
     isolated.database_coverage = SimpleNamespace(
-        pmi=[SimpleNamespace(**{a.assertion_id: a for a in assertions})],
-        toi=[],
-        candidate=[],
+        pmi=[], toi=[], candidate=[]
     )
+    row = SimpleNamespace(**{a.assertion_id: a for a in assertions})
+    getattr(isolated.database_coverage, role).append(row)
     payload = {
         "results": [{
             "sample_id": report.sample_id,
@@ -287,9 +289,11 @@ return Plotly.restyle(p, {
     )
 
 
-@pytest.mark.parametrize("section", ["related", "country"])
+@pytest.mark.parametrize("section,role", [
+    ("related", "pmi"), ("country", "pmi"), ("related", "toi"),
+])
 def test_chart_membership_and_unselected_counts(
-    driver, reports_dir, tmp_path, section
+    driver, reports_dir, tmp_path, section, role
 ):
     """Exercise order, extra/missing/duplicate species and unselected
     counts."""
@@ -301,8 +305,16 @@ def test_chart_membership_and_unselected_counts(
     report = parse_yaml(
         Path(__file__).resolve().parent / "expected/13_Scenario_01.yaml"
     )
-    row = report.database_coverage.pmi[0]
-    initial = coverage_charts(collect_coverage(driver)[0])
+    row = getattr(report.database_coverage, role)[0]
+    repeated = role == "toi"
+
+    def read_charts():
+        """Read the tested role from the disposable browser report."""
+        target = next(item for item in collect_coverage(driver)
+                      if item["role"] == role)
+        return coverage_charts(target)
+
+    initial = read_charts()
     chart = next(
         key
         for key in row.chart_counts.expected
@@ -315,6 +327,7 @@ def test_chart_membership_and_unselected_counts(
     for change in (
         "reorder",
         "insert",
+        "remove",
         "replace",
         "duplicate",
         "unselected-count",
@@ -323,6 +336,8 @@ def test_chart_membership_and_unselected_counts(
         pairs = deepcopy(rows)[::-1]
         if change == "insert":
             pairs.insert(0, ["Unexpected species", 123])
+        elif change == "remove":
+            pairs = [pair for pair in pairs if pair[0] != unselected]
         elif change == "replace":
             pairs = (
                 [pair for pair in pairs if pair[0] != unselected]
@@ -346,16 +361,17 @@ return Plotly.restyle(document.getElementById(arguments[0]), {
             chart.split("/", 1)[1],
             pairs,
         )
-        observed = coverage_charts(collect_coverage(driver)[0])
+        observed = read_charts()
         row.chart_species.set_observed(observed["chart_species"])
         row.chart_counts.set_observed(observed["chart_counts"])
         assert row.chart_species.is_drifted() == (
             change not in ("reorder", "unselected-count")
+            and not (repeated and change == "replace")
         )
         assert row.chart_counts.is_drifted() == (
             change in ("duplicate", "missing-selected")
         )
-        if change == "replace":
+        if change == "replace" and not repeated:
             assert row.chart_species.differences()[0][2] == {
                 "missing": [unselected],
                 "unexpected": ["Unexpected species"],
@@ -367,6 +383,7 @@ return Plotly.restyle(document.getElementById(arguments[0]), {
             [row.chart_species, row.chart_counts],
             copied,
             change,
+            role=role,
         )
 
 

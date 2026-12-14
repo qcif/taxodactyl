@@ -92,46 +92,12 @@ provenance:
     - chart_species
     - chart_counts
     chart_count_flex: 0.1
-    chart_selection:
-    - role: pmi
-      taxon: Lycaenidae
-      charts: []
-    - role: toi
-      taxon: Chilades pandava
-      charts:
-      - chart: related/dbcov-plot-related-toi-80d0574491
-        display_order: top to bottom
-        rows: 1
-        selected:
-        - position: 1
-          species: Edales pandava
-          count: 198
-    - role: candidate
-      taxon: Euchrysops cnejus
-      charts:
-      - chart: related/dbcov-plot-related-candidate-2662fdf99c
-        display_order: top to bottom
-        rows: 33
-        selected:
-        - position: 1
-          species: Euchrysops cnejus
-          count: 43
-        - position: 17
-          species: Euchrysops lois
-          count: 0
-        - position: 33
-          species: Euchrysops abyssinica
-          count: 0
-      - chart: country/dbcov-plot-relatedCountry-candidate-2662fdf99c
-        display_order: top to bottom
-        rows: 1
-        selected:
-        - position: 1
-          species: Euchrysops cnejus
-          count: 43
-    - role: candidate
-      taxon: Lycaenidae sp. SSG-2014a
-      charts: []
+    chart_sources:
+      related/dbcov-plot-related-candidate-2662fdf99c:
+        chart_species: &id001
+          source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode84_contig1_PE250203-B_REP1_KAPA_2026-11-27_01_07_08.html
+          sha256: f7fc2afa51003274a3c58b5a76a37f1ff2eebea60afec9d047a886b4d00e8645
+        chart_counts: *id001
   publication_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode84_contig1_PE250203-B_REP1_KAPA_2026-11-23_04_32_25.html
     sha256: f19b987cf0b8770133d054a998c887bc7d2d8b3dc532bb169c72087a33e0ecc5
@@ -143,58 +109,6 @@ provenance:
     fields:
     - subjects
     - details (per group/taxon)
-  chart_promotions:
-  - group: candidate
-    row: 0
-    subject: Euchrysops cnejus
-    chart: related/dbcov-plot-related-candidate-2662fdf99c
-    source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_barcode84_contig1_PE250203-B_REP1_KAPA_2026-11-27_01_07_08.html
-    sha256: f7fc2afa51003274a3c58b5a76a37f1ff2eebea60afec9d047a886b4d00e8645
-    membership:
-    - Euchrysops cnejus
-    - Euchrysops malathana
-    - Euchrysops subpallida
-    - Euchrysops osiris
-    - Euchrysops unigemmata
-    - Euchrysops trifracta
-    - Euchrysops suffusus
-    - Euchrysops reducta
-    - Euchrysops philbyi
-    - Euchrysops osoris
-    - Euchrysops niobe
-    - Euchrysops nandensis
-    - Euchrysops migiurtiniensis
-    - Euchrysops mauensis
-    - Euchrysops lois
-    - Euchrysops katangae
-    - Euchrysops kabrosae
-    - Euchrysops jacksoni
-    - Euchrysops horus
-    - Euchrysops enejus
-    - Euchrysops ella
-    - Euchrysops dolorosa
-    - Euchrysops decaryi
-    - Euchrysops cyclopteris
-    - Euchrysops crawshayi
-    - Euchrysops brunneus
-    - Euchrysops barkeri
-    - Euchrysops arcana
-    - Euchrysops albistriata
-    - Euchrysops abyssinica
-    counts_updated: true
-    selections:
-    - position: 0
-      species: Euchrysops cnejus
-      count: 43
-      observed_count: 43
-    - position: 14
-      species: Euchrysops lois
-      count: 0
-      observed_count: 0
-    - position: 29
-      species: Euchrysops abyssinica
-      count: 0
-      observed_count: 0
 components:
 - id: input_sequence_modal
   assertions:
