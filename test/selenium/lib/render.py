@@ -3,6 +3,7 @@
 import csv
 import io
 import json
+import re
 from html import escape
 from pathlib import Path
 
@@ -68,6 +69,36 @@ def _promote_cmd(result: dict, reports_dir: str) -> str:
     return cmd
 
 
+def _review_error(result):
+    """Hide only the drift assertion already represented by the table."""
+    message = result.get("error_message") or ""
+    lines = message.splitlines()
+    headers = (
+        f"Drifted assertions for {result.get('sample_id')}:",
+        f"call: Drifted assertions for {result.get('sample_id')}:",
+    )
+    if (
+        result["outcome"] == "failed"
+        and result.get("drifted")
+        and len(lines) > 1
+        and lines[0] in headers
+        and all(
+            line.startswith("  [")
+            and "] expected " in line and ", observed " in line
+            for line in lines[1:]
+        )
+    ):
+        return ""
+    return message
+
+
+def _wrap_field(value):
+    """Escape field text and allow wrapping after path separators."""
+    return "<wbr>".join(
+        escape(part) for part in re.split(r"(?<=[./_-])", str(value))
+    )
+
+
 def _build_env() -> Environment:
     env = Environment(
         loader=FileSystemLoader(str(_TEMPLATE_DIR)),
@@ -79,6 +110,7 @@ def _build_env() -> Environment:
         return _pretty(value)
 
     env.filters["pretty"] = pretty_filter
+    env.filters["wrap_field"] = _wrap_field
     return env
 
 
@@ -91,6 +123,7 @@ def render_html(data: dict) -> str:
         enriched.append({
             **r,
             "fixture_label": _fixture_label(r),
+            "error_message": _review_error(r),
             "drift_count": len(r.get("drifted") or []),
             "observed_link": _link("observed", r.get("observed_html")),
             "reference_link": _link("reference", r.get("reference_html")),
@@ -258,9 +291,11 @@ def _sample_reasons(result):
     reasons = sorted({_difference_reason(row) for row in result["drifted"]})
     if not reasons:
         return unavailable
-    summary = "; ".join(_summary_escape(reason) for reason in reasons[:3])
+    summary = "<br>".join(
+        _summary_escape(reason) for reason in reasons[:3]
+    )
     if len(reasons) > 3:
-        summary += f"; +{len(reasons) - 3} more"
+        summary += f"<br>+{len(reasons) - 3} more"
     return summary
 
 
@@ -276,7 +311,9 @@ def render_summary(data, pytest_status):
         outcome: sum(row["outcome"] == outcome for row in results)
         for outcome in ("passed", "failed", "error", "skipped")
     }
-    run_lines, unhealthy = _run_summary(data.get("run"), pytest_status)
+    run_lines, unhealthy, extra_lines = _run_summary(
+        data.get("run"), pytest_status, results
+    )
     if pytest_status is None:
         verdict = "Run status unavailable; recorded results only."
     elif (
@@ -294,32 +331,29 @@ def render_summary(data, pytest_status):
             f" {pytest_status if pytest_status is not None else 'unavailable'}"
         ),
         "",
-        "Recorded report-test counts (not individual assertions):",
-        "",
-        "| Total | Passed | Failed | Errored | Skipped |",
-        "| --- | --- | --- | --- | --- |",
-        (
-            f"| {len(results)} | {counts['passed']} | {counts['failed']} |"
-            f" {counts['error']} | {counts['skipped']} |"
-        ),
-        "",
     ]
+    lines.extend(run_lines)
     failures = [
         row for row in results if row["outcome"] in ("failed", "error")
     ]
     if failures:
-        lines.extend(["Failed or errored samples:", ""])
+        lines.extend([
+            "### Failed or errored sample reports", "",
+            "| Sample | Outcome | Reasons |",
+            "| --- | --- | --- |",
+        ])
         for row in failures[:20]:
             name = _summary_escape(row["sample_id"])
             lines.append(
-                f"- {name}: {row['outcome']} — {_sample_reasons(row)}"
+                f"| {name} | {row['outcome']} | {_sample_reasons(row)} |"
             )
         if len(failures) > 20:
             lines.append(
                 f"- {len(failures) - 20} more; see the detailed artifacts."
             )
         lines.append("")
-    lines.extend(run_lines)
+    lines.extend(extra_lines)
+    lines.extend(["### Review artifacts", ""])
     lines.append(
         "See run artifacts `review.html`, `review.csv` and `test-report.json`"
         " for details."
@@ -327,14 +361,46 @@ def render_summary(data, pytest_status):
     return "\n".join(lines) + "\n"
 
 
-def _run_summary(run, pytest_status):
+def _suite_counts(tests, title):
+    """Count each recorded test once in a single table, omitting empty data."""
+    if not tests:
+        return []
+    lines = [
+        title, "",
+        "| Suite | Total | Passed | Failed | Errored | Skipped | Incomplete |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
+    ]
+    for suite in sorted({row["suite"] for row in tests}):
+        rows = [row for row in tests if row["suite"] == suite]
+        counts = [
+            sum(row["outcome"] == outcome for row in rows)
+            for outcome in ("passed", "failed", "error", "skipped",
+                            "incomplete")
+        ]
+        cells = [_summary_escape(suite), str(len(rows)), *map(str, counts)]
+        lines.append("| " + " | ".join(cells) + " |")
+    lines.append("")
+    return lines
+
+
+def _recorded_sample_counts(results):
+    """Label legacy sample counts without implying full run evidence."""
+    return _suite_counts(
+        [{**row, "suite": "reports"} for row in results],
+        "### Available counts\n\n"
+        "Recorded samples only; run totals unavailable.",
+    )
+
+
+def _run_summary(run, pytest_status, results):
     """Show all contributing suites and unavailable or unfinished evidence."""
     if run is None:
         return [
-            "",
-            "Other-suite evidence unavailable (older report format).",
-            "",
-        ], False
+            "### Run evidence", "",
+            "Run evidence unavailable: no run record in test-report.json. "
+            "Rerun the suite to capture complete test outcomes.", "",
+            *_recorded_sample_counts(results),
+        ], True, []
     if not isinstance(run, dict) or not isinstance(run.get("tests"), list):
         raise ValueError("Malformed run evidence")
     tests = run["tests"]
@@ -365,49 +431,73 @@ def _run_summary(run, pytest_status):
             for row in tests
         )
     )
-    lines = [
-        "",
-        "All collected tests (one outcome per node ID):",
-        "",
-        "| Suite | Total | Passed | Failed | Errored | Skipped | Incomplete |",
-        "| --- | --- | --- | --- | --- | --- | --- |",
-    ]
-    for suite in sorted({row["suite"] for row in tests}):
-        rows = [row for row in tests if row["suite"] == suite]
-        counts = [
-            sum(row["outcome"] == outcome for row in rows)
-            for outcome in outcomes
-        ]
-        cells = [_summary_escape(suite), str(len(rows)), *map(str, counts)]
-        lines.append("| " + " | ".join(cells) + " |")
-    if not tests:
-        lines.append("No collected-test evidence available.")
+    lines = _suite_counts(
+        tests, "### Test counts\n\nEach test case is counted once."
+    )
+    explanations = {
+        "assertion tools": "Assertion tools: checks of comparison, "
+        "collection and review helpers.",
+        "mutations": "Mutations: deliberately altered reports "
+        "that must be detected.",
+        "reports": "Reports: browser checks of each sample report.",
+    }
+    suites = {row["suite"] for row in tests}
+    if tests:
+        lines.extend([
+            " ".join(text for suite, text in explanations.items()
+                     if suite in suites),
+            "Counts are test cases, not individual field checks.", "",
+        ])
+    else:
+        lines.extend([
+            "### Run evidence", "",
+            "Run evidence unavailable: no collected-test outcomes in "
+            "test-report.json. Rerun the suite to capture test outcomes.", "",
+            *_recorded_sample_counts(results),
+        ])
     if not run.get("finished"):
         lines.append("Run did not finish; evidence is incomplete.")
     if run.get("exitstatus") != pytest_status:
         lines.append(
             "Saved and captured pytest statuses differ or are unavailable."
         )
+    displayed_samples = {
+        (row.get("nodeid"), row["outcome"])
+        for row in [
+            result for result in results
+            if result["outcome"] in ("failed", "error")
+        ][:20]
+        if row.get("nodeid")
+    }
     failures = [
         row
         for row in tests
         if row["outcome"] in ("failed", "error", "incomplete")
+        and not (
+            row["suite"] == "reports"
+            and (row["nodeid"], row["outcome"]) in displayed_samples
+        )
     ]
     if errors:
         lines.append(f"Collection errors: {len(errors)}")
+    extra_lines = []
     if failures or errors:
-        lines.extend(["", "Failed, errored or incomplete node IDs:", ""])
+        extra_lines.extend([
+            "### Additional failures, errors or incomplete tests", "",
+            "| Test | Outcome | Reason |", "| --- | --- | --- |",
+        ])
         for row in (failures + errors)[:20]:
             reason = _sample_reasons(
                 {"outcome": "error", "error_message": row.get("error_message")}
             )
-            lines.append(
-                f"- {_summary_escape(row['nodeid'])}: "
-                f"{row['outcome']} — {reason}"
+            extra_lines.append(
+                f"| {_summary_escape(row['nodeid'])} | "
+                f"{row.get('outcome', 'error')} | {reason} |"
             )
         if len(failures) + len(errors) > 20:
-            lines.append(
-                f"- {len(failures) + len(errors) - 20} more; see JSON."
-            )
+            extra_lines.extend([
+                "", f"{len(failures) + len(errors) - 20} more; see JSON.",
+            ])
+        extra_lines.append("")
     lines.append("")
-    return lines, unhealthy
+    return lines, unhealthy, extra_lines

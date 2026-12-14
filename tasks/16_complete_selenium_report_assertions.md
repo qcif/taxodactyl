@@ -730,7 +730,68 @@ row's other fields and alignment checks. Follow AGENTS.md.
    `git diff --check`. Preserve reference HTML and `expected/test/`.
    No changes to production rendering, nf-test snapshots or flags.
 
+### 19. Make review failures readable (2026-12-14)
+
+Implementation authorised through speckit-implement. Preserve the existing
+leave-uncommitted instruction and after-code-review close-out decision.
+
+- In `test/selenium/lib/render.py` and
+  `test/selenium/lib/templates/review.html.j2`, omit the duplicate pytest
+  call message only when it represents the displayed structured drift.
+  Keep genuine setup, call and teardown errors visible and JSON unchanged.
+- Display durations to three decimal places. Wrap field identities over
+  multiple lines in `test/selenium/lib/static/review.css` and the template,
+  reserving readable widths for expected and observed values.
+- Render failed samples in a Markdown table with separate sample, outcome
+  and reasons columns; separate individual reasons with line breaks.
+- Explain assertion-tool, mutation and report suite counts beside the
+  complete-run table, retaining every suite and authoritative exit status.
+- Extend `test/selenium/test_assertions.py` for duplicate suppression,
+  retained real errors, duration formatting, escaped field wrapping and
+  summary layout. Run the assertion-tool suite and before/after
+  `python -m flake8 --isolated test/selenium/lib/render.py
+  test/selenium/test_assertions.py`, after activating the repository venv.
+  Run `git diff --check` and inspect the complete change.
+- Render saved `/tmp/task16-review-source/test-report.json` to
+  `/tmp/task16-review-readability/review.html`, `review.csv` and `summary.md`
+  using `test/selenium/testkit.py render`. No workflow report changes or
+  browser collection changes; no p6 report regeneration is needed.
+- Acceptance: one structured drift display, genuine errors retained,
+  millisecond precision, readable field/value columns and summary rows.
+  User reviews output and scientific drift; manual acceptance remains pending.
+  No fixtures, reference HTMLs, flags or nf-test snapshots change.
+
+### 20. Consolidate summary counts and failures (2026-12-14)
+
+Implementation authorised through speckit-implement. This refines section 19
+using the same approved renderer/summary automated-test allocation; user
+reviews output and drift. Leave changes uncommitted. Issue #380 and
+close-out after code review remain unchanged.
+
+In `test/selenium/lib/render.py`, show one suite-count table and one failed
+sample table. Suppress a repeated report failure only when its node ID and
+outcome match a sample actually displayed in the sample table. Preserve
+unmatched report failures, incomplete cases, helper/mutation failures and
+collection errors in an additional-failures table. Omit empty sections.
+When run evidence is absent/empty, explain that evidence is unavailable;
+show recorded sample counts only as an explicitly labelled fallback, never
+claim complete-run success or fabricate passing/zero-count suites.
+
+Extend `test/selenium/test_assertions.py` for report-only and mixed-suite
+runs, matching/unmatched failures, the 20-sample display limit, empty/missing
+run evidence and retained nonzero status. Use section 19 lint/test commands
+and regenerate `/tmp/task16-review-readability/summary.md` from the saved
+20-sample source JSON. No fixture or scientific expected-value changes.
+Close-out: extend section 19's `spec/tests.md` TST-040 and
+`tasks/changelog.md` wording to cover consolidated counts and failures;
+no new docs or defect edits required. Manual acceptance remains pending.
+
 ## Testing decision
+
+Section 19: on 2026-12-14 the user chose agent-written/running automated
+renderer and summary tests, with user review of rendered output and drift.
+No scientific expected-value changes or baseline promotions are authorised.
+
 
 Section 18 (2026-12-14) — The renewed implementation request covers the
 specified migration of existing values and local assertion and browser
@@ -991,6 +1052,13 @@ changes under the section 12 testing decision. Baseline promotion is not part
 of this planning change.
 
 ## Close-out
+
+- [ ] Section 19: update `spec/tests.md` TST-040 with readable failure
+  summaries, suite explanations and retained error evidence; describe review
+  layout in `test/selenium/README.md`. No `docs/` or root README change is
+  needed for test-tool-only presentation. No tracked defect is resolved.
+  Add a `tasks/changelog.md` entry for readable Selenium reviews (#380).
+  Task lifecycle remains subject to existing review/close-out criteria.
 
 - [ ] Section 18. Document uniform exact taxonomy checks in
   `spec/tests.md` TST-030/031 and `docs/automated_testing.md`.
@@ -1860,3 +1928,143 @@ Reviewed the diff. python -m flake8 --isolated test/selenium and
 git diff --check passed. No hooks applied. No drift promotion, reference
 HTML or example changes. Task 16 remains active for manual review and
 after-code-review close-out. Changes are uncommitted.
+
+
+### Section 19 implementation and validation, 2026-12-14
+
+Implemented the presentation changes in `lib/render.py`, the review template
+and CSS. Duplicate drift messages are suppressed only for failed outcomes
+with structured differences and the recognised drift message format. Genuine
+errors, including teardown failures alongside drift, remain visible. JSON
+and CSV evidence are unchanged. Durations display three decimal places;
+field paths wrap at separators and component/subject boundaries. Field,
+expected and observed columns each receive 30% of the table width.
+Failed samples now use a table with line breaks between reasons. The full-run
+summary explains assertion tools, mutations and reports as test-case counts.
+
+Validation:
+- Before/after `python -m flake8 --isolated test/selenium/lib/render.py
+  test/selenium/test_assertions.py`: clean final result; introduced line-length
+  finding corrected. Repository venv activated for Python commands.
+- `pytest test_assertions.py -q --dir expected/reports` from `test/selenium`:
+  **158 passed**. Log: `/tmp/task16-readability-tests.log`. Six new cases
+  cover duplicate suppression, real errors, escaping, wrapping, duration and
+  summary explanations/layout. Existing summary expectations changed only
+  for the requested table layout. Initial test invocation used an unsupported
+  JSON option; rerun with supported arguments. A table-cell extraction mistake
+  in a test was corrected before the passing run.
+- Rendered `/tmp/task16-review-source/test-report.json` using
+  `python test/selenium/testkit.py render` with `--pytest-status 1`,
+  `--out /tmp/task16-review-readability/review.html` and
+  `--summary-out /tmp/task16-review-readability/summary.md`.
+  Outputs: `review.html`, `review.csv`, `summary.md` in that directory.
+  Saved evidence records 20 samples, 15 passing and 5 failing. This is a
+  presentation rerender, not a new scientific/browser collection run.
+  The initially selected taxonomy JSON contained a later one-sample run;
+  used the full source-run evidence instead. Created the output directory
+  after the first render reported it missing.
+- Viewed the preview in local Chrome 158.0.8127.107 with explicit browser and
+  driver overrides under `/tmp/task16-browser/` and no-sandbox mode. Default
+  Chrome discovery was unavailable. Screenshot: `review.png` beside the
+  preview. First drift row column widths: 331/110/331/331 pixels at a
+  1280-pixel viewport, with no cell overflow. Zero duplicate error boxes.
+- Reviewed the full diff for escaping, genuine-error retention and unchanged
+  comparison/fixture semantics. `git diff --check` passed. No hooks configured.
+
+No scientific expectations, reference reports, snapshots or flags changed.
+Manual output/drift acceptance remains pending. Task stays active for the
+existing review and after-code-review close-out requirements. Changes remain
+uncommitted as instructed; no push, PR update or merge performed.
+
+Reviewer description for this follow-up to draft PR #396:
+
+**What changed and why**: Make Selenium failure reviews readable by removing
+repeated drift messages, formatting durations, wrapping long field names and
+putting failed samples in a table. Explain the full-run suite counts.
+
+**Main files**: `test/selenium/lib/render.py` (summary and duplicate handling),
+`test/selenium/lib/templates/review.html.j2` and `lib/static/review.css`
+(layout), `test/selenium/test_assertions.py` (regression coverage).
+
+**How it was tested**: 158 assertion-tool cases pass; scoped default flake8
+and diff checks pass. Rendered saved full-run evidence and inspected in Chrome.
+
+**Review focus**: Check preview readability and retained genuine errors.
+Scientific drift remains for user review; no expected values changed.
+
+Closes #380
+
+
+### Section 20 implementation and validation, 2026-12-14
+
+The summary now has one suite-count table, followed by one failed-sample
+table. Additional failures use a separate table only when needed. A report
+failure is omitted there only when the exact node ID and outcome already
+appear among the displayed sample rows. Unmatched/different report outcomes,
+incomplete tests, helper/mutation failures and collection errors stay visible.
+Only suites actually present receive explanatory text. Empty sections are
+omitted. Missing/empty run evidence gets an explicit diagnostic naming
+`test-report.json` and asking for a rerun. Available legacy sample counts
+are labelled as recorded samples only; they cannot imply a complete-run pass.
+The captured pytest status is retained unchanged.
+
+Validation after activating `scripts/venv/bin/activate`:
+- Added five cases in `test/selenium/test_assertions.py`; all five failed
+  against the prior implementation, demonstrating duplicate/missing-evidence
+  defects. Updated two legacy-summary assertions for the agreed unavailable
+  evidence contract, retaining the CLI success check for valid rendering.
+- From `test/selenium`, `pytest test_assertions.py -q --dir expected/reports`:
+  **163 passed**. Log: `/tmp/task16-clean-summary-tests.log`.
+- `PYTHONPATH=scripts python -m unittest discover -s scripts/tests
+  -p 'test_nf_test_workflow.py' -b`: **3 passed**. Log:
+  `/tmp/task16-clean-summary-workflow.log`.
+- Before/after `python -m flake8 --isolated test/selenium/lib/render.py
+  test/selenium/test_assertions.py`: clean. `git diff --check`: clean.
+- Regenerated `/tmp/task16-review-readability/summary.md` (plus HTML/CSV)
+  through `test/selenium/testkit.py render`, using saved
+  `/tmp/task16-review-source/test-report.json` with captured status 1.
+  Inspected output: one reports count row (20 total, 15 passed, 5 failed),
+  five sample rows, no redundant node-ID list or empty additional section.
+  This is saved-run presentation evidence, not a new browser/scientific run.
+- Reviewed the diff: common table rendering avoids duplicated count layout;
+  identity-based suppression preserves unrelated failure diagnostics;
+  escaping, incomplete evidence and exit-status handling remain covered.
+  No extension hooks configured. No snapshots, scientific fixture values,
+  flags or reference reports changed.
+
+Implementation is complete for this refinement. User review of output/drift
+and task-wide code review remain pending; task 16 stays active with close-out
+after review. Leave changes uncommitted under the existing instruction.
+No main tracking update needed; the existing entry is correct.
+
+Updated PR #396 follow-up description (not published):
+
+**What changed and why**: Consolidate Selenium summaries into one suite-count
+table and one failed-sample table. Show additional errors only when they
+are not already represented, and explain unavailable run evidence.
+
+**Main files**: `test/selenium/lib/render.py` controls summary presentation;
+`test/selenium/test_assertions.py` covers deduplication and missing evidence.
+
+**How it was tested**: 163 assertion-tool and 3 CI workflow checks pass;
+scoped default flake8 and diff checks pass. Saved 20-sample summary rendered
+at `/tmp/task16-review-readability/summary.md`.
+
+**Review focus**: Readability and preservation of incomplete/extra failures.
+Scientific expectations remain unchanged; manual output/drift review pending.
+
+Closes #380
+
+
+### Section 20 follow-up — summary headings, 2026-12-14
+
+At the user's request, added level-three Markdown headings beneath the main
+summary heading: Test counts, Failed or errored sample reports, Additional
+failures/errors/incomplete tests (when present), and Review artifacts.
+Missing-evidence cases have Run evidence and Available counts headings.
+Counts and failure handling are unchanged. Extended existing summary tests
+for the headings; all **163 assertion-tool tests passed** (log:
+`/tmp/task16-summary-headings-tests.log`). Scoped default flake8 passed after
+wrapping one introduced long line; `git diff --check` passed. Regenerated
+`/tmp/task16-review-readability/summary.md` from the same saved source run.
+Manual review remains pending; changes remain uncommitted.

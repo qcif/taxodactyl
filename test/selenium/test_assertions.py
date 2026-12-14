@@ -848,7 +848,7 @@ def test_actions_summary_rejects_unavailable_results(data):
 def test_actions_summary_partial_results():
     """Passing call results cannot override a collection or setup failure."""
     data = {"results": [{"sample_id": "good", "outcome": "passed"}]}
-    assert "Passed." in render_summary(data, 0)
+    assert "Failed or incomplete" in render_summary(data, 0)
     assert "Failed or incomplete" in render_summary(data, 2)
     assert "unavailable" in render_summary(data, None)
 
@@ -895,7 +895,7 @@ def test_actions_summary_cli(tmp_path):
         ])
         == 0
     )
-    assert "Passed." in summary.read_text()
+    assert "Run evidence unavailable" in summary.read_text()
 
 
 @pytest.mark.parametrize(
@@ -1134,7 +1134,7 @@ def test_actions_summary_error_reasons(message, reason):
         },
         1,
     )
-    assert reason in summary and "- bad name: error" in summary
+    assert reason in summary and "| bad name | error |" in summary
     assert "SECRET_FRAME" not in summary and "secret_code" not in summary
     assert "Traceback" not in summary
 
@@ -1160,13 +1160,13 @@ def test_actions_summary_bounded_changed_value_and_missing_details():
     }
     summary = render_summary(data, 1)
     reason = next(
-        line for line in summary.splitlines() if line.startswith("- long")
-    ).split(" — ")[1]
+        line for line in summary.splitlines() if line.startswith("| long |")
+    ).split(" | ")[2].removesuffix(" |")
     assert len(unescape(reason)) <= 180
     assert "value changed" in reason and "&#91;x&#93;" in reason
     assert "SECRET" not in summary
     assert (
-        "unknown: failed — reason unavailable; see detailed artifacts"
+        "| unknown | failed | reason unavailable; see detailed artifacts |"
         in summary
     )
 
@@ -1543,3 +1543,156 @@ def test_shared_chart_lists_are_independent(tmp_path):
     first, second = parse_yaml(path).database_coverage.pmi
     first.chart_species.raw_value[key].append("New")
     assert second.chart_species.raw_value[key] == ["Shared species"]
+
+
+@pytest.mark.parametrize(
+    "message,outcome,visible",
+    [
+        ("call: Drifted assertions for sample:\n"
+         "  [coverage.chart] expected 'old', observed 'new'",
+         "failed", False),
+        ("Drifted assertions for sample:\n"
+         "  [coverage.chart] expected 'old', observed 'new'",
+         "failed", False),
+        ("call: AssertionError: unrelated failure", "failed", True),
+        ("setup: Browser unavailable", "error", True),
+        ("call: Drifted assertions for sample:\n"
+         "  [coverage.chart] expected 'old', observed 'new'\n"
+         "teardown: Browser failed", "error", True),
+    ],
+)
+def test_review_readable_drift_and_real_errors(message, outcome, visible):
+    """Only duplicate drift disappears; values and genuine errors survive."""
+    data = {"results": [{
+        "sample_id": "sample", "outcome": outcome,
+        "duration_s": 41.971000000000004, "error_message": message,
+        "drifted": [{
+            "component": "database_coverage",
+            "assertion_id": "chart_species.related/dbcov-plot-pmi-550c",
+            "subject": "<Pseudococcus>", "type": "exact",
+            "expected": "old", "observed": "new",
+        }],
+    }]}
+    page = render_html(data)
+    assert ('<div class="error-message">' in page) is visible
+    assert "41.971s" in page and "41.971000000000004" not in page
+    assert "chart_<wbr>species.<wbr>related/<wbr>dbcov-<wbr>" in page
+    assert "<br>(&lt;Pseudococcus&gt;)" in page
+    assert "&#39;old&#39;" in page and "&#39;new&#39;" in page
+    assert "table-layout: fixed" in page
+    assert data["results"][0]["error_message"] == message
+    data["results"][0]["drifted"] = []
+    assert '<div class="error-message">' in render_html(data)
+
+
+def test_summary_failure_table_and_suite_explanation():
+    """Summary rows separate reasons and explain each contributing suite."""
+    data = {
+        "results": [{
+            "sample_id": "sample|<x>", "outcome": "failed",
+            "drifted": [
+                {"component": "coverage", "assertion_id": name,
+                 "type": "exact", "expected": "old", "observed": "new"}
+                for name in ("a", "b")
+            ],
+        }],
+        "run": {
+            "finished": True, "exitstatus": 1, "collection_errors": [],
+            "tests": [
+                {"nodeid": suite, "suite": suite, "outcome": "passed"}
+                for suite in ("assertion tools", "mutations", "reports")
+            ],
+        },
+    }
+    summary = render_summary(data, 1)
+    assert "| Sample | Outcome | Reasons |" in summary
+    assert "| sample&#124;&lt;x&gt; | failed |" in summary
+    assert "value changed<br>coverage" in summary
+    assert "Assertion tools: checks of comparison" in summary
+    assert "Mutations: deliberately altered reports" in summary
+    assert "Reports: browser checks of each sample report" in summary
+    assert "Failed or incomplete" in summary
+
+
+@pytest.mark.parametrize("extra_suite", [False, True])
+def test_summary_counts_and_report_failures_appear_once(extra_suite):
+    """One suite table and one sample row cover a recorded report failure."""
+    report = {
+        "sample_id": "sample", "nodeid": "report-node",
+        "outcome": "failed", "drifted": [],
+    }
+    tests = [{"nodeid": "report-node", "suite": "reports",
+              "outcome": "failed"}]
+    if extra_suite:
+        tests.append({"nodeid": "helper-node", "suite": "assertion tools",
+                      "outcome": "error", "error_message": "helper broke"})
+    summary = render_summary({
+        "results": [report],
+        "run": {"tests": tests, "finished": True, "exitstatus": 1,
+                "collection_errors": []},
+    }, 1)
+    assert "### Test counts" in summary
+    assert "### Failed or errored sample reports" in summary
+    assert "### Review artifacts" in summary
+    assert summary.count("| Suite | Total |") == 1
+    assert summary.count("| reports | 1 | 0 | 1 | 0 | 0 | 0 |") == 1
+    assert summary.count("| sample | failed |") == 1
+    assert "Recorded report-test counts" not in summary
+    assert "report&#45;node" not in summary
+    assert ("### Additional failures" in summary) is extra_suite
+    assert ("helper broke" in summary) is extra_suite
+
+
+@pytest.mark.parametrize("run", [None, {
+    "tests": [], "collection_errors": [], "exitstatus": 0,
+    "finished": True,
+}])
+def test_summary_missing_evidence_has_labelled_fallback(run):
+    """Missing run evidence produces a warning, not an empty suite section."""
+    summary = render_summary({
+        "results": [{"sample_id": "good", "outcome": "passed"}],
+        "run": run,
+    }, 0)
+    assert "Run evidence unavailable" in summary
+    assert "Recorded samples only" in summary
+    assert "### Available counts" in summary
+    assert "### Run evidence" in summary
+    assert summary.count("| Suite | Total |") == 1
+    assert "| reports | 1 | 1 | 0 | 0 | 0 | 0 |" in summary
+    assert "Passed." not in summary
+    assert "Additional failures" not in summary
+    empty = {"results": [], "run": run}
+    summary = render_summary(empty, 0)
+    assert "| Suite |" not in summary
+    assert "Run evidence unavailable" in summary
+
+
+def test_summary_keeps_unmatched_and_incomplete_report_failures():
+    """Deduplication never hides errors absent from the displayed samples."""
+    results = [
+        {"sample_id": f"sample{i:02}", "nodeid": f"node{i:02}",
+         "outcome": "failed", "drifted": []}
+        for i in range(21)
+    ]
+    tests = [
+        {"nodeid": row["nodeid"], "suite": "reports", "outcome": "failed"}
+        for row in results
+    ] + [
+        {"nodeid": "unmatched", "suite": "reports", "outcome": "error"},
+        {"nodeid": "unfinished", "suite": "reports",
+         "outcome": "incomplete"},
+    ]
+    tests[0]["outcome"] = "error"
+    summary = render_summary({
+        "results": results,
+        "run": {"tests": tests, "finished": True, "exitstatus": 1,
+                "collection_errors": [{"nodeid": "collection",
+                                       "outcome": "error",
+                                       "error_message": "cannot import"}]},
+    }, 1)
+    assert "| node00 | error |" in summary
+    assert "| node20 | failed |" in summary
+    assert "| node01 |" not in summary
+    assert "| unmatched | error |" in summary
+    assert "| unfinished | incomplete |" in summary
+    assert "cannot import" in summary
