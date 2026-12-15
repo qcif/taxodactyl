@@ -1,5 +1,107 @@
 sample_id: Scenario_03
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - selected_rows
+    - row_count
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
+    sha256: 8ea9b108bbcc74898ba9965b54bf33e7d613944a85a3b80a3fa2a702b2312289
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -9,6 +111,25 @@ components:
   - id: dna_sequence
     type: contains
     value: TTTATATTTTATCTTTGGAA
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - CO1
+    - - Preliminary ID
+      - Lepidoptera
+    - - Taxa of interest
+      - Lepidoptera
+    - - Country
+      - Australia
+    - - Host
+      - Lotus pedunculatus
+    - - Classification
+      - animalia
+    - - Sequencing platform
+      - P2_whole_mtDNA
+    - - Sequencing read coverage
+      - 50x
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -47,6 +168,66 @@ components:
   - id: matching_species_weak
     type: int
     value: '32'
+  - id: summary_rows
+    type: exact
+    value:
+    - - Leptidea sinapis
+      - '226'
+      - NA
+      - 100.0%
+      - 98.7%
+      - '-'
+      - NCBI BLAST
+    - - Ophiuroglypha carinifera
+      - '1'
+      - NA
+      - 100.0%
+      - 100.0%
+      - '-'
+      - NCBI BLAST
+    - - Erebia pandrose
+      - '1'
+      - NA
+      - 99.8%
+      - 99.8%
+      - '-'
+      - NCBI BLAST
+    - - Leptidea reali
+      - '38'
+      - NA
+      - 98.9%
+      - 96.8%
+      - '-'
+      - NCBI BLAST
+    - - Lepidoptera sp. BOLD:AAA6298
+      - '2'
+      - NA
+      - 98.5%
+      - 98.5%
+      - '-'
+      - NCBI BLAST
+  - id: target_rows
+    type: target_rows
+    value:
+    - - taxon: Lepidoptera
+        cells:
+        - '641736'
+        - '-'
+        - '[unavailable]'
+        - NCBI BLAST
+        match: NA
+    - - taxon: Lepidoptera
+        cells:
+        - '641736'
+        - '-'
+        - '[unavailable]'
+        - NCBI BLAST
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: >3 candidate species matched with high stringency (identity \u2265 98.5%)."
+    - 'Outcome: Cannot confirm or reject the preliminary ID. Reasoning: Insufficient evidence due to inconclusive taxonomy of the sample.'
+    - 'Outcome: At least one of the taxa of interest matched the candidates species. Reasoning: Taxon of interest detected in candidate species.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -76,6 +257,22 @@ components:
   - id: lowest_hit
     type: float
     value: '88.4'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: >3 candidate species matched with high stringency (identity \u2265 98.5%)."
+  - id: plot
+    type: exact
+    value:
+    - alt: Boxplot of BLAST hit identity percent grouped by genus
+      loaded: true
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -134,7 +331,40 @@ components:
     - NA
     - NA
     - NA
+  - id: row_order
+    type: exact
+    value:
+    - Leptidea sinapis
+    - Ophiuroglypha carinifera
+    - Erebia pandrose
+    - Leptidea reali
+    - Lepidoptera sp. BOLD:AAA6298
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Lepidoptera
+      state: '[unavailable]'
+    - role: toi
+      taxon: Lepidoptera
+      state: '[unavailable]'
+    - role: candidate
+      taxon: Leptidea sinapis
+      state: NA
+    - role: candidate
+      taxon: Ophiuroglypha carinifera
+      state: NA
+    - role: candidate
+      taxon: Erebia pandrose
+      state: NA
+    - role: candidate
+      taxon: Leptidea reali
+      state: NA
+    - role: candidate
+      taxon: Lepidoptera sp. BOLD:AAA6298
+      state: NA
   pmi:
   - assertions:
     - id: title
@@ -149,7 +379,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '641603'
+      - '641736'
     - id: flag_text2
       type: list
       value:
@@ -164,22 +394,46 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Lepidoptera. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Classification provided for this sample: "animalia". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        target:
+          present: true
+          heading: Database coverage of Lepidoptera
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        related:
+          present: true
+          heading: Database coverage of species in genus
+          coverage_percent: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        country:
+          present: true
+          heading: Database coverage of species in genus that occur in country of origin Australia
+          flag3:
+          - Flag 5.3NA
+          numbers: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   toi:
   - assertions:
     - id: title
@@ -194,7 +448,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '641603'
+      - '641736'
     - id: flag_text2
       type: list
       value:
@@ -209,25 +463,148 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Lepidoptera. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Classification provided for this sample: "animalia". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        target:
+          present: true
+          heading: Database coverage of Lepidoptera
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        related:
+          present: true
+          heading: Database coverage of species in genus
+          coverage_percent: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        country:
+          present: true
+          heading: Database coverage of species in genus that occur in country of origin Australia
+          flag3:
+          - Flag 5.3NA
+          numbers: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   candidate: []
 - id: publication_modal
-  candidates: []
+  assertions:
+  - id: subjects
+    type: exact
+    value:
+    - Publications supporting taxonomic association - Leptidea sinapis
+    - Publications supporting taxonomic association - Ophiuroglypha carinifera
+    - Publications supporting taxonomic association - Erebia pandrose
+    - Publications supporting taxonomic association - Leptidea reali
+    - Publications supporting taxonomic association - Lepidoptera sp. BOLD:AAA6298
+  candidates:
+  - name: Leptidea sinapis
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Leptidea sinapis.
+  - name: Ophiuroglypha carinifera
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Ophiuroglypha carinifera.
+  - name: Erebia pandrose
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Erebia pandrose.
+  - name: Leptidea reali
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Leptidea reali.
+  - name: Lepidoptera sp. BOLD:AAA6298
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Lepidoptera sp. BOLD:AAA6298.
 - id: blast_modal
   assertions:
   - id: title
@@ -263,30 +640,615 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Insecta
-  - id: order
-    type: contains
-    value: Lepidoptera
-  - id: family
-    type: contains
-    value: Pieridae
-  - id: genus
-    type: contains
-    value: Leptidea
-  - id: species
-    type: contains
-    value: Leptidea sinapis
+  - id: selected_rows
+    type: exact
+    value:
+    - - '106'
+      - GU669777
+      - Erebia pandrose voucher RVcoll.08-J393 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '649'
+      - 99.8%
+      - '1279.05'
+      - '0.00e+00'
+      - 99.5%
+    - - '250'
+      - GU676968
+      - Lepidoptera sp. BOLD:AAA6298 voucher RVcoll.07-W154 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 98.5%
+      - '1215.62'
+      - '0.00e+00'
+      - 100.0%
+    - - '260'
+      - EF599642
+      - Leptidea reali isolate BA05 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '615'
+      - 97.4%
+      - '1092.72'
+      - '0.00e+00'
+      - 94.3%
+    - - '288'
+      - PX875799
+      - Leptidea darvazensis voucher VL1159 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '566'
+      - 97.2%
+      - '995.588'
+      - '0.00e+00'
+      - 86.8%
+    - - '346'
+      - MZ627290
+      - Leptidea juvernica voucher AAT-2013004 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '592'
+      - 97.0%
+      - '1031.27'
+      - '0.00e+00'
+      - 90.8%
+    - - '407'
+      - JF512719
+      - Leptidea lactea voucher RVcoll.10-C194 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 95.9%
+      - '1090.74'
+      - '0.00e+00'
+      - 100.0%
+    - - '436'
+      - NC_022686
+      - Leptidea morsei mitochondrion, complete genome
+      - '652'
+      - 94.6%
+      - '1015.41'
+      - '0.00e+00'
+      - 100.0%
+    - - '441'
+      - FJ663711
+      - Leptidea amurensis voucher 2005-LOWA-547 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '553'
+      - 94.6%
+      - '858.812'
+      - '0.00e+00'
+      - 84.8%
+    - - '445'
+      - HM390547
+      - Noctuidae sp. BOLD:AAG6136 voucher TDGAB-0337 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 89.1%
+      - '727.983'
+      - '0.00e+00'
+      - 99.8%
+    - - '447'
+      - OQ518947
+      - Ticherra acte voucher BFBSV311 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '652'
+      - 89.0%
+      - '722.036'
+      - '0.00e+00'
+      - 100.0%
+    - - '448'
+      - NC_080336
+      - Graphium eurous mitochondrion, complete genome
+      - '651'
+      - 89.0%
+      - '720.054'
+      - '0.00e+00'
+      - 99.8%
+    - - '460'
+      - HQ949729
+      - Crioa hades voucher 10ANIC-06437 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.8%
+      - '706.178'
+      - '0.00e+00'
+      - 100.0%
+    - - '462'
+      - KM540173
+      - Chionodes occlusa voucher 08BBLEP-03139 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '633'
+      - 88.8%
+      - '692.302'
+      - '0.00e+00'
+      - 97.1%
+    - - '480'
+      - OQ064103
+      - Lophoptera huma voucher CFIA-LEP4352 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '636'
+      - 88.7%
+      - '690.32'
+      - '0.00e+00'
+      - 97.5%
+    - - '483'
+      - OQ199890
+      - Lophoptera sp. voucher BIOUG12316-G09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.6%
+      - '698.249'
+      - '0.00e+00'
+      - 100.0%
+    - - '484'
+      - KX843668
+      - Echeta rhodoptera voucher MILA 1466 mitochondrion, complete genome
+      - '647'
+      - 88.6%
+      - '696.266'
+      - '0.00e+00'
+      - 99.2%
+    - - '493'
+      - MF102892
+      - Datana angusii voucher 11-NCCC-877 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '651'
+      - 88.5%
+      - '696.266'
+      - '0.00e+00'
+      - 99.8%
+    - - '497'
+      - MW549197
+      - Graphium mullah chungianus mitochondrion, complete genome
+      - '651'
+      - 88.5%
+      - '696.266'
+      - '0.00e+00'
+      - 99.8%
+    - - '499'
+      - JN271143
+      - Lepidoptera sp. BOLD:AAV7794 voucher TLMF Lep 03321 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.4%
+      - '690.32'
+      - '0.00e+00'
+      - 100.0%
+    - - '500'
+      - JF778295
+      - Panthiades sp. bitiasDHJ02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '652'
+      - 88.4%
+      - '690.32'
+      - '0.00e+00'
+      - 100.0%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: MW499644
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 100% E-value: 0 Bitscore: 1292.93 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA
+        CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 ATTTGATCAA
+        ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
+      rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea sinapis
+    - accession: GU669777
+      alignment: 'HSP 1/1 Alignment length: 649 Identity: 99.8% E-value: 0 Bitscore: 1279.05 Query 4 ATATTTTATC TTTGGAATTT GAGCTGGTAT AGTAGGAACT TCATTAAGTT TATTAATTCG AACAGAGTTA GGAAATCCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 1 ATATTTTATC TTTGGAATTT GAGCTGGTAT AGTAGGAACT TCATTAAGTT TATTAATTCG AACAGAATTA GGAAATCCTG Query 84 GATCTTTAAT TGGAGATGAT CAAGTTTATA ATACTATTGT TACTGCTCAT GCTTTTATCA TAATTTTTTT TATAGTAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 GATCTTTAAT TGGAGATGAT CAAGTTTATA ATACTATTGT TACTGCTCAT GCTTTTATCA TAATTTTTTT TATAGTAATA Query 164 CCAATCATAA TTGGAGGATT CGGAAATTGA TTAATTCCTT TAATACTTGG AGCTCCAGAT ATAGCTTTCC CCCGTATAAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 CCAATCATAA TTGGAGGATT CGGAAATTGA TTAATTCCTT TAATACTTGG AGCTCCAGAT ATAGCTTTCC CCCGTATAAA Query 244 TAATATAAGT TTCTGAATAC TCCCCCCCTC TCTTTTAATT TTAATTACAA
+        GAAGTGTAGT AGAAAATGGA GCAGGTACTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TAATATAAGT TTCTGAATAC TCCCCCCCTC TCTTTTAATT TTAATTACAA GAAGTGTAGT AGAAAATGGA GCAGGTACTG Query 324 GATGAACAGT TTATCCCCCG CTTTCATCTA ATATTGCTCA TAGAGGATCA TCAGTTGATT TAGCTATTTT TTCCCTTCAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GATGAACAGT TTATCCCCCG CTTTCATCTA ATATTGCTCA TAGAGGATCA TCAGTTGATT TAGCTATTTT TTCCCTTCAT Query 404 TTAGCTGGAA TTTCCTCTAT TCTTGGGGCA ATTAATTTTA TTACAACCAT TATTAATATA CGAATTAATA ATTTATCATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TTAGCTGGAA TTTCCTCTAT TCTTGGGGCA ATTAATTTTA TTACAACCAT TATTAATATA CGAATTAATA ATTTATCATT Query 484 TGATCAAATA CCTTTATTTG TATGAGCCGT AGGAATTACA GCTTTATTAC TTTTATTATC TCTTCCTGTT TTAGCTGGAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TGATCAAATA
+        CCTTTATTTG TATGAGCCGT AGGAATTACA GCTTTATTAC TTTTATTATC TCTTCCTGTT TTAGCTGGAG Query 564 CTATTACTAT ATTACTCACT GATCGAAATT TAAATACATC ATTTTTTGAT CCAGCAGGAG GAGGGGATCC AATTCTTTAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 561 CTATTACTAT ATTACTCACT GATCGAAATT TAAATACATC ATTTTTTGAT CCAGCAGGAG GAGGGGATCC AATTCTTTAT Query 644 CAACATTTA ||||||||| Sbjct 641 CAACATTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Nymphalidae
+      - - Genus
+        - Erebia
+      - - Species
+        - Erebia pandrose
+      rank: 106
+    - accession: GU676968
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 98.5% E-value: 0 Bitscore: 1215.62 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 CTGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTCTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA
+        CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTATCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 CATTTAGCTG GAATTTCCTC TATTCTTGGA GCAATTAATT TCATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 ATTTGATCAA ATACCTTTAT
+        TTGTATGAGC TGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| || || ||||||||| Sbjct 564 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGGGGAGA NCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - No data
+      - - Genus
+        - No data
+      - - Species
+        - Lepidoptera sp. BOLD:AAA6298
+      rank: 250
+    - accession: EF599642
+      alignment: 'HSP 1/1 Alignment length: 615 Identity: 97.39999999999999% E-value: 0 Bitscore: 1092.72 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 615 TTTATATTTT ATTTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA | |||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| | |||||||| |||||| ||| Sbjct 695 CCGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TTATAATTTT TTTTATGGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 775 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTCTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA
+        ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 855 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||| ||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 935 CTGGATGAAC AGTTTACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCTCTC Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||| | |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 1015 CATTTAGCCG GAATTTCCTC TATTCTTGGA GCAATTAATT TCATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1095
+        ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCC |||||||||| |||||||||| ||||| |||| |||||||||| ||| |||||| ||||| Sbjct 1175 GAGCTATTAC TATATTACTC ACTGACCGAA ATTTAAATAC ATCTTTTTTT GATCC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea reali
+      rank: 260
+    - accession: PX875799
+      alignment: 'HSP 1/1 Alignment length: 566 Identity: 97.2% E-value: 0 Bitscore: 995.588 Query 87 CTTTAATTGG AGATGATCAA GTTTATAATA CTATTGTTAC TGCTCATGCT TTTATCATAA TTTTTTTTAT AGTAATACCA |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 01 CTTTAATTGG AGATGATCAA ATTTATAATA CTATTGTTAC TGCTCATGCT TTTATTATAA TTTTTTTTAT AGTAATACCA Query 167 ATCATAATTG GAGGATTCGG AAATTGATTA ATTCCTTTAA TACTTGGAGC TCCAGATATA GCTTTCCCCC GTATAAATAA |||||||||| |||||||||| |||||||||| |||||| ||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 081 ATCATAATTG GAGGATTCGG AAATTGATTA ATTCCTCTAA TACTCGGAGC TCCAGATATA GCTTTCCCCC GTATAAATAA Query 247 TATAAGTTTC TGAATACTCC CCCCCTCTCT TTTAATTTTA ATTACAAGAA GTGTAGTAGA AAATGGAGCA GGTACTGGAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 TATAAGTTTC TGAATACTCC CCCCCTCTCT TTTAATTTTA ATTACAAGAA GTGTAGTAGA AAATGGAGCA GGTACTGGAT Query 327 GAACAGTTTA TCCCCCGCTT TCATCTAATA TTGCTCATAG AGGATCATCA
+        GTTGATTTAG CTATTTTTTC CCTTCATTTA |||||||||| ||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || |||||| Sbjct 241 GAACAGTTTA CCCCCCACTT TCATCTAATA TTGCTCATAG AGGATCATCA GTTGATTTAG CTATTTTTTC TCTCCATTTA Query 407 GCTGGAATTT CCTCTATTCT TGGGGCAATT AATTTTATTA CAACCATTAT TAATATACGA ATTAATAATT TATCATTTGA |||||||||| |||||||||| |||||||||| ||||| |||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GCTGGAATTT CCTCTATTCT TGGGGCAATT AATTTCATTA CAACTATTAT TAATATACGA ATTAATAATT TATCATTTGA Query 487 TCAAATACCT TTATTTGTAT GAGCCGTAGG AATTACAGCT TTATTACTTT TATTATCTCT TCCTGTTTTA GCTGGAGCTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TCAAATACCT TTATTTGTAT GAGCCGTAGG AATTACAGCT TTATTACTTT TATTATCTCT TCCTGTTTTA GCTGGAGCTA Query 567 TTACTATATT ACTCACTGAT CGAAATTTAA ATACATCATT TTTTGATCCA GCAGGAGGAG GGGATCCAAT TCTTTATCAA |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| |||||||| | | || ||||| ||| |||||| Sbjct 481 TTACTATATT ACTCACTGAC
+        CGAAATTTAA ATACATCTTT TTTTGATCCA GCAGGAGGGG GAGACCCAAT TCTCTATCAA Query 647 CATTTA |||||| Sbjct 561 CATTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea darvazensis
+      rank: 288
+    - accession: MZ627290
+      alignment: 'HSP 1/1 Alignment length: 592 Identity: 97% E-value: 0 Bitscore: 1031.27 Query 61 TCGAACAGAG TTAGGAAATC CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA ||||||||| |||||||||| | |||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 01 TCGAACAGAA TTAGGAAATC CCGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA Query 141 TCATAATTTT TTTTATAGTA ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA | |||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| Sbjct 081 TTATAATTTT TTTTATGGTA ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTCTAATACT TGGAGCTCCA Query 221 GATATAGCTT TCCCCCGTAT AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 GATATAGCTT TCCCCCGTAT AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT Query 301 AGTAGAAAAT GGAGCAGGTA CTGGATGAAC AGTTTATCCC CCGCTTTCAT
+        CTAATATTGC TCATAGAGGA TCATCAGTTG |||||||||| |||||||||| |||||||||| |||||| ||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 AGTAGAAAAT GGAGCAGGTA CTGGATGAAC AGTTTACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG Query 381 ATTTAGCTAT TTTTTCCCTT CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT |||||||||| |||||| || |||||||| | |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| Sbjct 321 ATTTAGCTAT TTTTTCTCTC CATTTAGCCG GAATTTCCTC TATTCTTGGA GCAATTAATT TCATTACAAC CATTATTAAT Query 461 ATACGAATTA ATAATTTATC ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 ATACGAATTA ATAATTTATC ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT Query 541 ATCTCTTCCT GTTTTAGCTG GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||| |||||| ||||| |||| Sbjct 481 ATCTCTTCCT GTTTTAGCTG
+        GAGCTATTAC TATATTACTC ACTGACCGAA ATTTAAATAC ATCTTTTTTT GATCCGGCAG Query 621 GAGGAGGGGA TCCAATTCTT TATCAACATT TA |||||||||| |||||||| |||||||||| || Sbjct 561 GAGGAGGGGA CCCAATTCTC TATCAACATT TA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea juvernica
+      rank: 346
+    - accession: JF512719
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 95.89999999999999% E-value: 0 Bitscore: 1090.74 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| |||||||| | Sbjct 4 TTTATATTTT ATCTTTGGAA TTTGAGCTGG AATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAAYC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||| ||| |||||| ||| |||||||||| |||||||||| |||||||||| | |||||||| |||||| ||| Sbjct 84 CTGGATCTTT AATTGGGGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TTATAATTTT TTTTATGGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| ||||||| || |||||||||| |||||||||| || ||||||| ||||||||| |||||||||| |||||||||| Sbjct 164 ATACCAATCA TAATTGGGGG ATTCGGAAAT TGATTAATTC CTCTAATACT AGGAGCTCCA GATATAGCTT TCCCCCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA
+        ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA ||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 AAATAATATG AGTTTCTGAA TACTCCCCCC CTCTCTTATA ATTTTAATTA CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||| ||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 324 CTGGATGAAC AGTTTACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCTCTC Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||||| |||| ||||| ||||||||| |||||||||| |||||||||| |||||||| ||||| |||| |||||||||| Sbjct 404 CATTTAGCTG GAATCTCCTC TATTCTTGGA GCAATTAATT TTATTACAAC TATTATTAAC ATACGRATTA ATAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 484 ATTTGATCAA
+        ATACCCTTAT TTGTATGAGC TGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTYCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 564 GAGCTATTAC TATATTACTT ACTGACCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGAGA TCCAATTCTT Query 641 TATCAACATT TA |||||||||| || Sbjct 644 TATCAACATT TA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea lactea
+      rank: 407
+    - accession: NC_022686
+      alignment: 'HSP 1/1 Alignment length: 652 Identity: 94.6% E-value: 0 Bitscore: 1015.41 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| ||||||||| |||||||| | Sbjct 1480 TTTATATTTT ATCTTTGGAA TTTGAGCTGG AATAGTAGGG ACTTCATTAA GTTTATTAAT TCGAACAGAA TTAGGAAACC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||| ||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 1560 CTGGTTCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACTGCT CATGCTTTTA TTATAATTTT TTTTATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||||| |||||||||| ||| |||||| |||||||||| || | ||||| ||| || ||| |||||||||| | || ||||| Sbjct 1640 ATACCAATCA TAATTGGAGG ATTTGGAAAT TGATTAATTC CTCTTATACT TGGGGCCCCA GATATAGCTT TTCCTCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA
+        CAAGAAGTGT AGTAGAAAAT GGAGCAGGTA |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| Sbjct 1720 AAATAATATA AGTTTCTGAA TACTTCCCCC CTCTCTTTTA ATTTTAATTA CAAGTAGTGT AGTAGAAAAT GGAGCAGGTA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| ||| || ||| || ||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 1800 CTGGATGAAC AGTATACCCC CCACTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ACTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATAATTTATC |||||||| | |||||||||| |||| | ||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1880 CATTTAGCAG GAATTTCCTC TATTTTAGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA GTAATTTATC Query 481 ATTTGATCAA ATACCTTTAT TTGTATGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTTCCT GTTTTAGCTG |||||||||| |||||| ||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 1960 ATTTGATCAA
+        ATACCTCTAT TTGTGTGAGC CGTAGGAATT ACAGCTTTAT TACTTTTATT ATCTCTCCCT GTTTTAGCTG Query 561 GAGCTATTAC TATATTACTC ACTGATCGAA ATTTAAATAC ATCATTTTTT GATCCAGCAG GAGGAGGGGA TCCAATTCTT |||||||||| |||| |||| ||||| |||| || ||||||| |||||||||| ||||| |||| ||||||| || ||||||||| Sbjct 2040 GAGCTATTAC TATACTACTT ACTGACCGAA ATCTAAATAC ATCATTTTTT GATCCGGCAG GAGGAGGAGA CCCAATTCTT Query 641 TATCAACATT TA || ||||||| || Sbjct 2120 TACCAACATT TA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea morsei
+      rank: 436
+    - accession: FJ663711
+      alignment: 'HSP 1/1 Alignment length: 553 Identity: 94.6% E-value: 0 Bitscore: 858.812 Query 32 ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC TGGATCTTTA ATTGGAGATG ATCAAGTTTA ||| |||| | |||||||||| |||||||||| |||||||| | ||||||| || | | |||||| |||||||||| ||||| |||| Sbjct 04 ATAATAGGGA CTTCATTAAG TTTATTAATT CGAACAGAAT TAGGAAACCC TAGTTCTTTA ATTGGAGATG ATCAAATTTA Query 112 TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA TACCAATCAT AATTGGAGGA TTCGGAAATT |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| || ||||||| Sbjct 084 TAATACTATT GTTACTGCTC ATGCTTTTAT TATAATTTTT TTTATAGTAA TACCAATCAT AATTGGAGGA TTTGGAAATT Query 192 GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA AATAATATAA GTTTCTGAAT ACTCCCCCCC |||||||||| | | |||||| || || |||| |||||||||| || |||||| |||||||||| |||||||||| ||| |||||| Sbjct 164 GATTAATTCC TCTTATACTT GGGGCCCCAG ATATAGCTTT TCCTCGTATA AATAATATAA GTTTCTGAAT ACTTCCCCCC Query 272 TCTCTTTTAA TTTTAATTAC AAGAAGTGTA GTAGAAAATG GAGCAGGTAC
+        TGGATGAACA GTTTATCCCC CGCTTTCATC |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| || || |||| | |||||||| Sbjct 244 TCTCTTTTAA TTTTAATTAC AAGTAGTGTA GTAGAAAATG GAGCAGGTAC TGGATGAACA GTATACCCCC CACTTTCATC Query 352 TAATATTGCT CATAGAGGAT CATCAGTTGA TTTAGCTATT TTTTCCCTTC ATTTAGCTGG AATTTCCTCT ATTCTTGGGG |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| ||| | |||| Sbjct 324 TAATATTGCT CATAGAGGAT CATCAGTTGA CTTAGCTATT TTTTCCCTTC ATTTAGCAGG AATTTCCTCT ATTTTAGGGG Query 432 CAATTAATTT TATTACAACC ATTATTAATA TACGAATTAA TAATTTATCA TTTGATCAAA TACCTTTATT TGTATGAGCC |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||| |||| ||| |||||| Sbjct 404 CAATTAATTT TATTACAACC ATTATTAATA TACGAATTAG TAATTTATCA TTTGATCAAA TACCTCTATT TGTGTGAGCC Query 512 GTAGGAATTA CAGCTTTATT ACTTTTATTA TCTCTTCCTG TTTTAGCTGG AGCTATTACT ATATTACTCA CTG |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| ||| |||| | ||| Sbjct 484 GTAGGAATTA CAGCTTTATT ACTTTTATTA
+        TCTCTCCCTG TTTTAGCTGG AGCTATTACT ATACTACTTA CTG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Pieridae
+      - - Genus
+        - Leptidea
+      - - Species
+        - Leptidea amurensis
+      rank: 441
+    - accession: HM390547
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 89.1% E-value: 0 Bitscore: 727.983 Query 2 TTATATTTTA TCTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC |||||||| | | |||||||| |||||||||| |||||||||| |||||||||| ||| ||||| ||| |||| | |||| | || Sbjct 5 TTATATTTCA TTTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG ATTACTAATT CGAGCAGAAT TAGGTACCCC Query 82 TGGATCTTTA ATTGGAGATG ATCAAGTTTA TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA ||||||||| |||||||||| ||||| |||| |||||| ||| ||||| || | |||||||||| ||||||||| |||||||||| Sbjct 85 CGGATCTTTA ATTGGAGATG ATCAAATTTA TAATACCATT GTTACAGCCC ATGCTTTTAT TATAATTTTT TTTATAGTAA Query 162 TACCAATCAT AATTGGAGGA TTCGGAAATT GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA |||| || || |||||||||| || || |||| ||||| | || ||||||| | || ||||| | |||||||||| || || ||| Sbjct 165 TACCTATTAT AATTGGAGGA TTTGGTAATT GATTAGTACC TTTAATATTA GGGGCTCCTG ATATAGCTTT TCCTCGAATA Query 242 AATAATATAA GTTTCTGAAT ACTCCCCCCC TCTCTTTTAA --TTTTAATT ACAAGAAGTG
+        TAGTAGAAAA TGGAGCAGGT |||||||||| |||||||| | |||||||| | ||||| | |||||||| ||||||| | |||||||| ||||||||| Sbjct 245 AATAATATAA GTTTCTGACT CCTCCCCCC- T-TCTTTAAC TCTTTTAATT TCAAGAAGAA TTGTAGAAAA TGGAGCAGGA Query 322 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| | ||||||| |||||||||| ||||||| || Sbjct 325 ACTGGATGAA CAGTTTATCC CCCACTTTCA TCTAATATTG CTCATAGAGG AAGATCAGTT GATTTAGCTA TTTTTTCTCT Query 402 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT |||||||||| |||||||| | | ||| | || ||||||||| |||||||| | | |||||||| ||||||| | ||||| ||| Sbjct 405 TCATTTAGCT GGAATTTCAT CAATTTTAGG AGCAATTAAT TTTATTACTA CAATTATTAA TATACGATTA AATAACCTAT Query 482 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT |||||||||| |||||||||| ||| | |||| | |||||||| ||||||||| |||||||||| |||| | || |||||||||| Sbjct 485 CATTTGATCA AATACCTTTA TTTATTTGAG CTGTAGGAAT
+        TACAGCTTTC TTACTTTTAT TATCATTGCC TGTTTTAGCT Query 562 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCCAATTCT |||||||||| |||||||| | || |||||| |||||||||| |||| ||||| ||||||||| |||||||| | |||| ||||| Sbjct 565 GGAGCTATTA CTATATTATT AACAGATCGA AATTTAAATA CATCTTTTTT TGATCCAGCT GGAGGAGGAG ATCCTATTCT Query 642 TTATCAACAT TTA ||| |||||| ||| Sbjct 645 TTACCAACAT TTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Noctuidae
+      - - Genus
+        - No data
+      - - Species
+        - Noctuidae sp. BOLD:AAG6136
+      rank: 445
+    - accession: OQ518947
+      alignment: 'HSP 1/1 Alignment length: 654 Identity: 89% E-value: 0 Bitscore: 722.036 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||| |||| || || |||| | | ||||| |||| ||| |||||| || Sbjct 3 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATATTAGGT ACATCTTTAA GAATTTTAAT TCGATTAGAA CTAGGAACTC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||| ||| |||||||||| | |||||||| ||||||||| Sbjct 83 CTGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTTATAGTT Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||| | |||||||||| ||| |||||| |||||| ||| |||||||| | ||||| || |||||||||| |||| || || Sbjct 163 ATACCAATTA TAATTGGAGG ATTTGGAAAT TGATTAGTTC CTTTAATATT AGGAGCCCCT GATATAGCTT TCCCTCGAAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTT-T AATTTTAATT ACAAGAAGTG
+        TAGTAGAAAA TGGAGCAGGT |||||||||| ||||| ||| |||| ||||| || ||| | | |||||||| ||||||| | || ||||| ||||||||| Sbjct 243 AAATAATATA AGTTTTTGAT TACTACCCCC ATC-CTTAAT ACTTTTAATT TCAAGAAGAA TTGTTGAAAA TGGAGCAGGA Query 321 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT |||||||||| |||||||||| || | ||| |||||||||| |||||||||| |||||| ||| ||| |||||| |||||||||| Sbjct 323 ACTGGATGAA CAGTTTATCC TCCTTTATCA TCTAATATTG CTCATAGAGG ATCATCTGTT GATCTAGCTA TTTTTTCCCT Query 401 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| |||||||||| | ||| | || ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 403 TCATTTAGCC GGAATTTCCT CAATTTTAGG AGCAATTAAT TTTATTACAA CTATTATTAA TATACGAATT AATAATTTAT Query 481 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTT-C CTGTTTTAGC | |||||||| |||| | ||| ||| | |||| | |||||||| |||||| ||| ||| | |||| |||| ||| | | |||||||| Sbjct 483 CCTTTGATCA AATATCCTTA TTTATTTGAG
+        CTGTAGGAAT TACAGCATTA TTATTATTAT TATC-CTTAC CAGTTTTAGC Query 561 TGGAGCTATT ACTATATTAC TCACTGATCG AAATTTAAAT ACATCATTTT TTGATCCAGC AGGAGGAGGG GATCCAATTC |||||||||| ||||||||| | |||||||| |||||||||| ||||| |||| ||||||| || |||||||| |||||||||| Sbjct 563 TGGAGCTATT ACTATATTAT TAACTGATCG AAATTTAAAT ACATCTTTTT TTGATCCTGC TGGAGGAGGA GATCCAATTC Query 641 TTTATCAACA TTTA |||||||||| |||| Sbjct 643 TTTATCAACA TTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Lycaenidae
+      - - Genus
+        - Ticherra
+      - - Species
+        - Ticherra acte
+      rank: 447
+    - accession: NC_080336
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 89% E-value: 0 Bitscore: 720.054 Query 2 TTATATTTTA TCTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC |||||||| | | ||||| || |||||||||| |||||||||| |||| ||||| ||||||||| || || || | |||||||||| Sbjct 1482 TTATATTTCA TTTTTGGTAT TTGAGCTGGT ATAGTAGGAA CTTCTTTAAG ATTATTAATT CGTACTGAAT TAGGAAATCC Query 82 TGGATCTTTA ATTGGAGATG ATCAAGTTTA TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA ||| || ||| |||||||||| | ||| |||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||| | Sbjct 1562 TGGCTCATTA ATTGGAGATG ACCAAATTTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTTA Query 162 TACCAATCAT AATTGGAGGA TTCGGAAATT GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA ||||||| || |||||||||| || || |||| ||||| |||| |||||||| ||||| |||| |||||||||| ||| || ||| Sbjct 1642 TACCAATTAT AATTGGAGGA TTTGGTAATT GATTAGTTCC CTTAATACTA GGAGCCCCAG ATATAGCTTT CCCACGAATA Query 242 AATAATATAA GTTTCTGAAT ACTCCCCCCC TCTCTTTTAA T-T-TTAATT
+        ACAAGAAGTG TAGTAGAAAA TGGAGCAGGT |||||||||| | || ||| | ||| |||||| |||||| | | | |||||| ||||||| | || ||||| ||||||||| Sbjct 1722 AATAATATAA GATTTTGATT ACT-CCCCCC -CTCTTTAAT TCTCTTAATT TCAAGAAGAA TTGTCGAAAA TGGAGCAGGA Query 322 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT || ||||||| |||||||||| ||| |||||| |||||||||| ||||| |||| | ||||||| |||||||||| |||||||||| Sbjct 1802 ACAGGATGAA CAGTTTATCC CCCACTTTCA TCTAATATTG CTCATGGAGG AAGATCAGTT GATTTAGCTA TTTTTTCCCT Query 402 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| |||||||| | | ||||| || || |||||| |||||||| | | |||||||| ||||||| || |||||| ||| Sbjct 1882 TCATTTAGCA GGAATTTCTT CAATTCTAGG AGCTATTAAT TTTATTACCA CTATTATTAA TATACGAGTT AATAATATAT Query 482 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT |||||||||| |||||||||| ||||| |||| | ||||| || ||| || ||| ||| | |||| ||||| | || ||| ||||| Sbjct 1962 CATTTGATCA AATACCTTTA
+        TTTGTTTGAG CTGTAGGTAT TACTGCATTA TTATTATTAT TATCTTTACC TGTATTAGCA Query 562 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCCAATTCT |||||||||| |||||||| | || |||||| |||||||||| | |||||||| |||||| ||| |||||||| | |||| ||||| Sbjct 2042 GGAGCTATTA CTATATTATT AACAGATCGA AATTTAAATA CCTCATTTTT TGATCCTGCA GGAGGAGGTG ATCCTATTCT Query 642 TTATCAACAT TTA |||||||||| ||| Sbjct 2122 TTATCAACAT TTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Papilionidae
+      - - Genus
+        - Graphium
+      - - Species
+        - Graphium eurous
+      rank: 448
+    - accession: HQ949729
+      alignment: 'HSP 1/1 Alignment length: 658 Identity: 88.8% E-value: 0 Bitscore: 706.178 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||||||||| || || |||| |||||||||| |||| |||| |||||||||| Sbjct 4 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATAGTAGGA ACATCTTTAA GTTTATTAAT TCGAGCAGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||| || || |||||||||| |||||| ||| |||||||||| |||||| ||| |||||||||| | |||||||| ||| |||||| Sbjct 84 CTGGCTCATT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTCATAGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||| | |||||||||| ||| |||||| |||||||||| |||||||| | || ||||| |||||||||| ||||||| || Sbjct 164 ATACCAATTA TAATTGGAGG ATTTGGAAAT TGATTAATTC CTTTAATATT AGGTGCTCCT GATATAGCTT TCCCCCGGAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA AT-TT-TAAT TACAAGAAGT
+        GTAGTAGAAA ATGGAGCAGG |||||||||| ||||||||| | || |||| || ||||| | | || |||| | ||||||| | ||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTCTGAC TTCT-TCCCC CT-TCTTTAA CTCTTCTAAT TTCAAGAAGA ATTGTAGAAA ATGGAGCAGG Query 321 TACTGGATGA ACAGTTTATC CCCCGCTT-T CATCTAATAT TGCTCATAGA GGATCATCAG TTGATTTAGC TATTTTTTCC ||||||||| |||||||| | |||| ||| | | |||||||| ||| |||||| ||| ||||| | |||||||| ||||||||| Sbjct 324 AACTGGATGA ACAGTTTA-C CCCCCCTTAT CTTCTAATAT TGCCCATAGA GGAAGATCAG TAGATTTAGC AATTTTTTCC Query 401 CTTCATTTAG CTGGAATTTC CTCTATTCTT GGGGCAATTA ATTTTATTAC AACCATTATT AATATACGAA TTAATAATTT ||||| |||| | |||||||| |||||||| || || |||| |||||||||| || |||||| ||||||||| | |||||||| Sbjct 404 CTTCACTTAG CAGGAATTTC ATCTATTCTA GGAGCTATTA ATTTTATTAC TACAATTATT AATATACGAT TAAATAATTT Query 481 ATCATTTGAT CAAATACCTT TATTTGTATG AGCCGTAGGA ATTACAGCTT TATTACTTTT ATTA-TCTC- TT-CCTGTTT | ||||||| |||||||||| ||||||| || ||| || || |||||||||| | | ||||| |||| | || || ||||||| Sbjct 484 AATATTTGAT CAAATACCTT TATTTGTTTG AGCTGTTGGT
+        ATTACAGCTT T-T--CTTTT ATTACTTTCC TTACCTGTTT Query 561 TAGCTGGAGC TATTACTATA TTACTCACTG ATCGAAATTT AAATACATCA TTTTTTGATC CAGCAGGAGG AGGGGATCCA |||| ||||| |||||||||| ||| | |||| |||||||||| |||||||||| |||||||| | |||| ||||| ||| || || Sbjct 564 TAGCAGGAGC TATTACTATA TTATTAACTG ATCGAAATTT AAATACATCA TTTTTTGACC CAGCTGGAGG AGGAGACCCT Query 641 ATTCTTTATC AACATTTA |||||||||| |||||||| Sbjct 644 ATTCTTTATC AACATTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Erebidae
+      - - Genus
+        - Crioa
+      - - Species
+        - Crioa hades
+      rank: 460
+    - accession: KM540173
+      alignment: 'HSP 1/1 Alignment length: 634 Identity: 88.8% E-value: 0 Bitscore: 692.302 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||||||||| || ||||||| |||||||||| |||| | || |||||||||| Sbjct 4 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATAGTAGGA ACATCATTAA GTTTATTAAT TCGAGCTGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA ||||||| || |||||||||| |||||| ||| |||||||||| ||| || ||| |||||||||| | |||||||| ||| ||||| Sbjct 84 CTGGATCATT AATTGGAGAT GATCAAATTT ATAATACTAT TGTAACAGCT CATGCTTTTA TTATAATTTT TTTCATAGTT Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT ||||| || | |||||||||| ||| |||||| |||||| | | |||||||| | |||||||| |||||||||| ||||||| || Sbjct 164 ATACCTATTA TAATTGGAGG ATTTGGAAAT TGATTAGTAC CTTTAATATT AGGAGCTCCC GATATAGCTT TCCCCCGAAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT
+        AGTAGAAAAT GGAGCAGGTA |||||||||| ||||| ||| | |||||||| ||||||| |||||||| ||||||| | ||||||||| |||||||| | Sbjct 244 AAATAATATA AGTTTTTGAC TTCTCCCCCC CTCTCTTACT CTTTTAATTT CAAGAAGAAT TGTAGAAAAT GGAGCAGGAA Query 321 CTGGATGAAC AGTTTATCCC CCGCTT-TCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT | |||||||| ||||| ||| || || || |||||||||| | |||||||| | ||| || |||||||| | |||||||||| Sbjct 324 CAGGATGAAC TGTTTA-CCC CCCTTTATCT TCTAATATTG CCCATAGAGG AAGATCCGTA GATTTAGCAA TTTTTTCCCT Query 401 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| |||||||||| | ||| | || |||||||| |||||||| | | |||||||| |||||||||| |||| |||| Sbjct 404 TCATTTAGCA GGAATTTCCT CAATTTTAGG AGCAATTAAC TTTATTACTA CAATTATTAA TATACGAATT AATAGCTTAT Query 481 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT | |||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||| | ||| | || ||||| |||||||||| Sbjct 484 CTTTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT
+        TACTGCTTTA TTATTATTAC TTTCCCTTCC TGTTTTAGCT Query 561 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCC |||||||||| |||||||| | || ||||| |||||||||| | |||||||| |||||| ||| |||||||||| |||| Sbjct 564 GGAGCTATTA CTATATTATT AACAGATCGT AATTTAAATA CTTCATTTTT TGATCCTGCA GGAGGAGGGG ATCC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Gelechiidae
+      - - Genus
+        - Chionodes
+      - - Species
+        - Chionodes occlusa
+      rank: 462
+    - accession: OQ064103
+      alignment: 'HSP 1/1 Alignment length: 638 Identity: 88.7% E-value: 0 Bitscore: 690.32 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || |||||||||| ||||| |||| | |||||||| |||| | || |||||||||| Sbjct 5 TTTATATTTT ATTTTTGGAA TTTGAGCAGG TATAGTAGGA ACTTCTTTAA GATTATTAAT TCGAGCTGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA | |||||||| |||||||||| |||||| ||| |||||||||| |||||| ||| |||||||||| | |||||||| ||||||||| Sbjct 85 CAGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTTATAGTT Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT |||||||| | |||||||||| |||||| ||| ||| | | | |||||||||| ||||| ||| |||||||||| ||||||| || Sbjct 165 ATACCAATTA TAATTGGAGG ATTCGGTAAT TGACTTGTAC CTTTAATACT AGGAGCCCCA GATATAGCTT TCCCCCGAAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA -ATT-TTAAT TACAAGAAGT
+        GTAGTAGAAA ATGGAGCAGG |||||||||| ||||| ||| ||||||| | | ||| || | ||| ||||| | ||||||| | ||||||| |||||||||| Sbjct 245 AAATAATATA AGTTTTTGAT TACTCCC-AC C-CTCATTAA CATTATTAAT TTCAAGAAGA ATTGTAGAAA ATGGAGCAGG Query 321 TACTGGATGA ACAGTTTATC CCCCGCTTTC ATCTAATATT GCTCATAGAG GATCATCAGT TGATTTAGCT ATTTTTTCCC ||| |||||| |||||||| | |||| ||||| |||||||||| || ||| ||| || |||||| |||||||||| |||||||| Sbjct 325 TACAGGATGA ACAGTTTACC CCCCACTTTC ATCTAATATT GCCCATGGAG GAAGATCAGT TGATTTAGCT ATTTTTTCAT Query 401 TTCATTTAGC TGGAATTTCC TCTATTCTTG GGGCAATTAA TTTTATTACA ACCATTATTA ATATACGAAT TAATAATTTA | |||||||| ||| ||||| |||||||| | | |||||||| ||||||||| || ||||||| |||||||| | ||||||||| Sbjct 405 TACATTTAGC TGGTATTTCT TCTATTCTAG GTGCAATTAA TTTTATTACT ACAATTATTA ATATACGATT AAATAATTTA Query 481 TCATTTGATC AAATACCTTT ATTTGTATGA GCCGTAGGAA TTACAGCTTT ATTACTTTTA TTATCTCTTC CTGTTTTAGC || || |||| |||||||||| |||| | ||| || ||||| | |||| ||||| ||| | ||| ||||| | | |||||||||| Sbjct 485 TCTTTCGATC AAATACCTTT ATTTATTTGA GCAGTAGGTA
+        TTACTGCTTT TTTATTATTA TTATCATTAC CTGTTTTAGC Query 561 TGGAGCTATT ACTATATTAC TCACTGATCG AAATTTAAAT ACATCATTTT TTGATCCAGC AGGAGGAGGG GATCCAAT |||||||||| ||||||||| | |||||||| ||||||||| |||||||| | |||||||||| ||||| || |||||||| Sbjct 565 TGGAGCTATT ACTATATTAT TAACTGATCG TAATTTAAAT ACATCATTCT TTGATCCAGC TGGAGGTGGA GATCCAAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Euteliidae
+      - - Genus
+        - Lophoptera
+      - - Species
+        - Lophoptera huma
+      rank: 480
+    - accession: OQ199890
+      alignment: 'HSP 1/1 Alignment length: 657 Identity: 88.6% E-value: 0 Bitscore: 698.249 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||||||||| ||||| |||| | |||||||| ||| | || |||||||||| Sbjct 4 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATAGTAGGA ACTTCTTTAA GATTATTAAT TCGGGCTGAA TTAGGAAATC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||| ||| |||||||||| | |||||||| ||||||||| Sbjct 84 CTGGATCTTT AATTGGAGAT GATCAAATTT ATAATACTAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTTATAGTT Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT ||||| || | |||||||||| ||| || ||| ||| | ||| | |||||| | |||||||| |||||||||| |||| ||||| Sbjct 164 ATACCTATTA TAATTGGAGG ATTTGGTAAT TGACTTGTTC CCTTAATATT AGGAGCTCCT GATATAGCTT TCCCTCGTAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA A-TT-TTAAT TACAAGAAGT
+        GTAGTAGAAA ATGGAGCAGG |||||||||| ||||| ||| |||| |||| | |||||| | || ||||| | ||||||| | ||||||| |||||||||| Sbjct 244 AAATAATATA AGTTTTTGAT TACT-TCCCC C-CTCTTTAA CTTTATTAAT TTCAAGAAGA ATTGTAGAAA ATGGAGCAGG Query 321 TACTGGATGA ACAGTTTATC CCCCGCTTTC ATCTAATATT GCTCATAGAG GATCATCAGT TGATTTAGCT ATTTTTTCCC ||| |||||| |||||||| | |||| ||||| |||||||||| |||||| ||| || || || ||||||||| |||||||||| Sbjct 324 TACAGGATGA ACAGTTTACC CCCCACTTTC ATCTAATATT GCTCATGGAG GAAGTTCTGT AGATTTAGCT ATTTTTTCCC Query 401 TTCATTTAGC TGGAATTTCC TCTATTCTTG GGGCAATTAA TTTTATTACA ACCATTATTA ATATACGAAT TAATAATTTA |||||||||| ||||||||| |||||||| | | || ||||| ||||||||| || ||||||| |||||||| | ||||||||| Sbjct 404 TTCATTTAGC TGGAATTTCA TCTATTCTAG GAGCTATTAA TTTTATTACC ACAATTATTA ATATACGATT AAATAATTTA Query 481 TCATTTGATC AAATACCTTT ATTTGTATGA GCCGTAGGAA TTACAGCTTT ATTACTTTTA TTATC-TC-T T-CCTGTTTT || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||| |||| || | | ||||| || Sbjct 484 TCTTTTGATC AAATACCTTT ATTTGTATGA GCCGTAGGAA
+        TTACAGCTTT -T--CTTTTA TTATTATCAT TACCTGTATT Query 561 AGCTGGAGCT ATTACTATAT TACTCACTGA TCGAAATTTA AATACATCAT TTTTTGATCC AGCAGGAGGA GGGGATCCAA |||||||||| |||||||||| || | ||||| || |||||| |||||||||| |||||||||| || |||||| || ||||| | Sbjct 564 AGCTGGAGCT ATTACTATAT TATTAACTGA CCGTAATTTA AATACATCAT TTTTTGATCC TGCTGGAGGA GGAGATCCTA Query 641 TTCTTTATCA ACATTTA || | || || ||||||| Sbjct 644 TTTTATACCA ACATTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Euteliidae
+      - - Genus
+        - Lophoptera
+      - - Species
+        - Lophoptera sp.
+      rank: 483
+    - accession: KX843668
+      alignment: 'HSP 1/1 Alignment length: 649 Identity: 88.6% E-value: 0 Bitscore: 696.266 Query 2 TTATATTTTA TCTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC |||||||||| | ||||| || |||||| || |||||||||| |||||||||| ||||||||| ||| | || | ||||||| || Sbjct 5 TTATATTTTA TTTTTGGTAT TTGAGCAGGA ATAGTAGGAA CTTCATTAAG ATTATTAATT CGAGCTGAAT TAGGAAACCC Query 82 TGGATCTTTA ATTGGAGATG ATCAAGTTTA TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA ||||| ||| |||||||||| ||||| |||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||| | Sbjct 85 AGGATCATTA ATTGGAGATG ATCAAATTTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTTA Query 162 TACCAATCAT AATTGGAGGA TTCGGAAATT GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA ||||||| || |||||||||| || ||||||| ||||| |||| ||||||| | |||||||||| |||||||||| ||| || ||| Sbjct 165 TACCAATTAT AATTGGAGGA TTTGGAAATT GATTAGTTCC TTTAATATTA GGAGCTCCAG ATATAGCTTT CCCTCGAATA Query 242 AATAATATAA GTTTCTGAAT ACTCCCCCCC TCTCTTTTAA -TT-TTAATT ACAAGAAGTG
+        TAGTAGAAAA TGGAGCAGGT |||||||||| |||| ||| | || ||||| |||||| | || |||||| ||||||| | |||||||| ||||||||| Sbjct 245 AATAATATAA GTTTTTGACT TCT-TCCCCC -CTCTTTAAC TTTATTAATT TCAAGAAGAA TTGTAGAAAA TGGAGCAGGA Query 322 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT || ||||||| |||||||||| ||| | ||| |||||||||| ||||| |||| | ||||||| |||||||||| ||||||| | Sbjct 325 ACAGGATGAA CAGTTTATCC CCCATTATCA TCTAATATTG CTCATGGAGG AAGATCAGTT GATTTAGCTA TTTTTTCTTT Query 402 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| || ||||||| | |||||||| ||||||||| |||||||| | | |||||||| |||||| | |||||||||| Sbjct 405 ACATTTAGCT GGGATTTCCT CAATTCTTGG AGCAATTAAT TTTATTACTA CAATTATTAA CATACGATTA AATAATTTAT Query 482 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT |||||||||| |||||||||| ||||| |||| | ||||| || |||||| || ||||| |||| ||||| | || |||||||||| Sbjct 485 CATTTGATCA AATACCTTTA TTTGTGTGAG CAGTAGGTAT
+        TACAGCATTT TTACTATTAT TATCTTTACC TGTTTTAGCT Query 562 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCCAATTCT ||||| |||| ||||| || | || |||||| |||||||| | | |||||||| |||||| || |||||||| | | |||||||| Sbjct 565 GGAGCCATTA CTATACTATT AACAGATCGA AATTTAAACA CCTCATTTTT TGATCCTGCT GGAGGAGGAG ACCCAATTCT Query 642 TTATCAACA ||||||||| Sbjct 645 TTATCAACA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Erebidae
+      - - Genus
+        - Echeta
+      - - Species
+        - Echeta rhodoptera
+      rank: 484
+    - accession: MF102892
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 88.5% E-value: 0 Bitscore: 696.266 Query 2 TTATATTTTA TCTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC |||||||||| | |||||||| |||||| || |||||||||| |||||||||| ||||||||| ||| |||| | |||| ||||| Sbjct 5 TTATATTTTA TTTTTGGAAT TTGAGCAGGA ATAGTAGGAA CTTCATTAAG ATTATTAATT CGAGCAGAAT TAGGTAATCC Query 82 TGGATCTTTA ATTGGAGATG ATCAAGTTTA TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA |||||||||| |||||||||| ||||| |||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| Sbjct 85 TGGATCTTTA ATTGGAGATG ATCAAATTTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTAA Query 162 TACCAATCAT AATTGGAGGA TTCGGAAATT GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA |||| || || |||||||||| || ||||||| ||||| |||| ||||||| | ||||| |||| ||||||| || || |||||| Sbjct 165 TACCTATTAT AATTGGAGGA TTTGGAAATT GATTAGTTCC TTTAATATTA GGAGCCCCAG ATATAGCATT TCCTCGTATA Query 242 AATAATATAA GTTTCTGAAT ACTCCCCCCC TCTCTTTTAA --TTTTAATT ACAAGAAGTG
+        TAGTAGAAAA TGGAGCAGGT |||||||||| |||| ||| | | | ||||| | ||||| | |||||||| ||||||| | |||||||| ||||||||| Sbjct 245 AATAATATAA GTTTTTGACT ATTACCCCC- T-TCTTTAAC TCTTTTAATT TCAAGAAGAA TTGTAGAAAA TGGAGCAGGA Query 322 ACTGGATGAA CAGTTTATCC CCCGCTTTCA TCTAATATTG CTCATAGAGG ATCATCAGTT GATTTAGCTA TTTTTTCCCT |||||||||| ||||||| || ||| |||||| |||||||||| | ||| |||| | ||||||| |||||||||| ||||||| | Sbjct 325 ACTGGATGAA CAGTTTACCC CCCACTTTCA TCTAATATTG CCCATGGAGG AAGATCAGTT GATTTAGCTA TTTTTTCTTT Query 402 TCATTTAGCT GGAATTTCCT CTATTCTTGG GGCAATTAAT TTTATTACAA CCATTATTAA TATACGAATT AATAATTTAT ||||||||| ||||| || | ||||||| || ||||||||| |||||||||| | |||||||| ||||||| || |||||| ||| Sbjct 405 ACATTTAGCT GGAATCTCTT CTATTCTAGG AGCAATTAAT TTTATTACAA CAATTATTAA TATACGACTT AATAATATAT Query 482 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT | |||||||| |||||||||| ||||| |||| | || ||||| ||||||||| ||| | | | ||||| | || ||||||||| Sbjct 485 CTTTTGATCA AATACCTTTA TTTGTTTGAG CTGTTGGAAT
+        TACAGCTTTC TTATTACTTT TATCTTTACC AGTTTTAGCT Query 562 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCCAATTCT ||||| |||| |||||||| | ||||||||| |||||||||| | || ||||| ||| || || |||||||| | |||||||| | Sbjct 565 GGAGCAATTA CTATATTATT AACTGATCGA AATTTAAATA CTTCTTTTTT TGACCCTGCT GGAGGAGGAG ATCCAATTTT Query 642 TTATCAACAT TTA || |||||| ||| Sbjct 645 ATACCAACAT TTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Notodontidae
+      - - Genus
+        - Datana
+      - - Species
+        - Datana angusii
+      rank: 493
+    - accession: MW549197
+      alignment: 'HSP 1/1 Alignment length: 654 Identity: 88.5% E-value: 0 Bitscore: 696.266 Query 2 TTATATTTTA TCTTTGGAAT TTGAGCTGGT ATAGTAGGAA CTTCATTAAG TTTATTAATT CGAACAGAGT TAGGAAATCC |||||||| | | ||||| || |||||||||| |||||||||| |||| ||||| ||||||||| || || || | |||||||||| Sbjct 1483 TTATATTTCA TTTTTGGTAT TTGAGCTGGT ATAGTAGGAA CTTCTTTAAG ATTATTAATT CGTACTGAAT TAGGAAATCC Query 82 TGGATCTTTA ATTGGAGATG ATCAAGTTTA TAATACTATT GTTACTGCTC ATGCTTTTAT CATAATTTTT TTTATAGTAA ||| || ||| |||||||||| ||||| |||| |||||||||| ||||| |||| |||||||||| ||||||||| || ||||| | Sbjct 1563 TGGTTCATTA ATTGGAGATG ATCAAATTTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTCATAGTTA Query 162 TACCAATCAT AATTGGAGGA TTCGGAAATT GATTAATTCC TTTAATACTT GGAGCTCCAG ATATAGCTTT CCCCCGTATA ||||||| || |||||||||| || || |||| ||||| |||| |||||| | ||||| |||| |||||||||| || || ||| Sbjct 1643 TACCAATTAT AATTGGAGGA TTTGGTAATT GATTAGTTCC CTTAATATTA GGAGCCCCAG ATATAGCTTT TCCACGAATA Query 242 AATAATATAA GTTTCTGAAT ACTCCCCCCC TCTCTTTTAA TT-T--TAAT
+        TACAAGAAGT GTAGTAGAAA ATGGAGCAGG |||||||||| | || ||| | ||| |||||| ||| ||||| || | |||| | ||||||| | || |||| |||||||||| Sbjct 1723 AATAATATAA GATTTTGATT ACT-CCCCCC -CTC-TTTAA TTCTCCTAAT TTCAAGAAGA ATTGTCGAAA ATGGAGCAGG Query 322 TACTGGATGA ACAGTTTATC CCCCGCTTTC ATCTAATATT GCTCATAGAG GATCATCAGT TGATTTAGCT ATTTTTTCCC || |||||| |||||||||| |||| ||||| |||||||||| |||||| ||| || |||||| ||| |||||| |||||||||| Sbjct 1803 AACAGGATGA ACAGTTTATC CCCCACTTTC ATCTAATATT GCTCATGGAG GAAGATCAGT TGACTTAGCT ATTTTTTCCC Query 402 TTCATTTAGC TGGAATTTCC TCTATTCTTG GGGCAATTAA TTTTATTACA ACCATTATTA ATATACGAAT TAATAATTTA |||||||||| |||||||| || ||||| | | || ||||| ||||||||| || ||||||| | |||||| | ||||||| || Sbjct 1883 TTCATTTAGC AGGAATTTCT TCAATTCTAG GAGCTATTAA TTTTATTACT ACTATTATTA ACATACGAGT TAATAATATA Query 482 TCATTTGATC AAATACCTTT ATTTGTATGA GCCGTAGGAA TTACAGCTTT ATTACTTTTA TTATCTCTTC CTGTTTTAGC |||||||||| |||||||||| |||||| ||| || ||||| | |||| || || |||| | ||| |||||| | | |||||||||| Sbjct 1963 TCATTTGATC AAATACCTTT
+        ATTTGTTTGA GCTGTAGGTA TTACTGCATT ATTATTATTA TTATCTTTAC CTGTTTTAGC Query 562 TGGAGCTATT ACTATATTAC TCACTGATCG AAATTTAAAT ACATCATTTT TTGATCCAGC AGGAGGAGGG GATCCAATTC ||||||||| ||||||||| | || ||||| |||||||||| || ||||||| ||||||| || ||||||||| ||||| |||| Sbjct 2043 AGGAGCTATT ACTATATTAT TAACAGATCG AAATTTAAAT ACCTCATTTT TTGATCCTGC AGGAGGAGGT GATCCTATTC Query 642 TTTATCAACA TTTA |||||||||| |||| Sbjct 2123 TTTATCAACA TTTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Papilionidae
+      - - Genus
+        - Graphium
+      - - Species
+        - Graphium mullah
+      rank: 497
+    - accession: JN271143
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 88.4% E-value: 0 Bitscore: 690.32 Query 1 TTTATATTTT ATCTTTGGAA TTTGAGCTGG TATAGTAGGA ACTTCATTAA GTTTATTAAT TCGAACAGAG TTAGGAAATC |||||||||| || ||||||| ||||||| || ||||||||| || || |||| | |||||||| |||| | || |||||||| | Sbjct 4 TTTATATTTT ATTTTTGGAA TTTGAGCAGG AATAGTAGGA ACATCTTTAA GATTATTAAT TCGAGCTGAA TTAGGAAACC Query 81 CTGGATCTTT AATTGGAGAT GATCAAGTTT ATAATACTAT TGTTACTGCT CATGCTTTTA TCATAATTTT TTTTATAGTA |||| || || |||||| ||| |||||| ||| ||||||| || |||||| ||| |||||||||| | |||||||| |||||| ||| Sbjct 84 CTGGTTCATT AATTGGTGAT GATCAAATTT ATAATACAAT TGTTACAGCT CATGCTTTTA TTATAATTTT TTTTATGGTA Query 161 ATACCAATCA TAATTGGAGG ATTCGGAAAT TGATTAATTC CTTTAATACT TGGAGCTCCA GATATAGCTT TCCCCCGTAT ||||| || | |||||||||| ||| |||||| |||||| ||| || ||||| | |||||||| |||||||||| ||||||| || Sbjct 164 ATACCTATTA TAATTGGAGG ATTTGGAAAT TGATTAGTTC CTCTAATATT AGGAGCTCCT GATATAGCTT TCCCCCGAAT Query 241 AAATAATATA AGTTTCTGAA TACTCCCCCC CTCTCTTTTA ATTTTAATTA CAAGAAGTGT
+        AGTAGAAAAT GGAGCAGGTA |||||||||| || || ||| || | ||||| ||||||| |||||||| ||||||| || |||||||| | ||||| || | Sbjct 244 AAATAATATA AGATTTTGAT TATTACCCCC CTCTCTTACT CTTTTAATTT CAAGAAGAGT AGTAGAAACT GGAGCTGGAA Query 321 CTGGATGAAC AGTTTATCCC CCGCTTTCAT CTAATATTGC TCATAGAGGA TCATCAGTTG ATTTAGCTAT TTTTTCCCTT |||||||||| |||||| || || ||||||| ||||||| || |||||||||| |||||||| |||||||||| |||||||||| Sbjct 324 CTGGATGAAC AGTTTACCCA CCACTTTCAT CTAATATCGC TCATAGAGGA AGATCAGTTG ATTTAGCTAT TTTTTCCCTT Query 401 CATTTAGCTG GAATTTCCTC TATTCTTGGG GCAATTAATT TTATTACAAC CATTATTAAT ATACGAATTA ATA-ATTTAT |||||||||| ||||||| || ||| | || || ||||||| ||||||| || ||||||||| |||||||| | || | || | Sbjct 404 CATTTAGCTG GAATTTCTTC AATTTTAGGA GCTATTAATT TTATTACTAC TATTATTAAT ATACGAATAA ATGGACTT-T Query 481 CATTTGATCA AATACCTTTA TTTGTATGAG CCGTAGGAAT TACAGCTTTA TTACTTTTAT TATCTCTTCC TGTTTTAGCT | |||||||| |||||||||| ||||| |||| | ||||| || |||||||||| |||||| | | |||||||||| |||||||||| Sbjct 484 CTTTTGATCA AATACCTTTA TTTGTTTGAG CTGTAGGTAT
+        TACAGCTTTA TTACTTCTTT TATCTCTTCC TGTTTTAGCT Query 561 GGAGCTATTA CTATATTACT CACTGATCGA AATTTAAATA CATCATTTTT TGATCCAGCA GGAGGAGGGG ATCCAATTCT |||||||||| |||| ||| | || ||||| |||||||||| |||||||||| |||||| || |||||||| | |||||||| | Sbjct 564 GGAGCTATTA CTATGTTATT AACAGATCGT AATTTAAATA CATCATTTTT TGATCCTGCT GGAGGAGGAG ATCCAATTTT Query 641 TTATCAACAT TTA ||||||||| ||| Sbjct 644 ATATCAACAT TTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Lepidoptera
+      - - Family
+        - Gelechiidae
+      - - Genus
+        - Scrobipalpa
+      - - Species
+        - Scrobipalpa vasconiella
+      rank: 499
+  - id: row_count
+    type: exact
+    value: 500
 - id: tree_modal
   assertions:
   - id: title
@@ -295,6 +1257,71 @@ components:
   - id: min_node
     type: min
     value: '29'
+  - id: tree
+    type: exact
+    value:
+      present: true
+      leaves:
+      - - EF599644
+        - Leptidea reali EF599644
+      - - GU669641
+        - Ophiuroglypha carinifera GU669641
+      - - GU669777
+        - Erebia pandrose GU669777
+      - - GU675656
+        - Leptidea reali GU675656
+      - - GU676645
+        - Lepidoptera sp. BOLD:AAA6298 GU676645
+      - - GU676793
+        - Leptidea sinapis GU676793
+      - - GU676968
+        - Lepidoptera sp. BOLD:AAA6298 GU676968
+      - - HQ004596
+        - Leptidea reali HQ004596
+      - - JF512603
+        - Leptidea reali JF512603
+      - - JF512618
+        - Leptidea morsei JF512618
+      - - JF512620
+        - Leptidea amurensis JF512620
+      - - JF512622
+        - Leptidea amurensis JF512622
+      - - JF512717
+        - Leptidea lactea JF512717
+      - - JF512718
+        - Leptidea lactea JF512718
+      - - JF512719
+        - Leptidea lactea JF512719
+      - - KC866129
+        - Leptidea sinapis KC866129
+      - - KR363157
+        - Leptidea amurensis KR363157
+      - - MG491390
+        - Leptidea morsei MG491390
+      - - MN142330
+        - Leptidea reali MN142330
+      - - MN144389
+        - Leptidea juvernica MN144389
+      - - MW499644
+        - Leptidea sinapis MW499644
+      - - MW499739
+        - Leptidea juvernica MW499739
+      - - MW501268
+        - Leptidea sinapis MW501268
+      - - MW750610
+        - Leptidea darvazensis MW750610
+      - - MZ626727
+        - Leptidea juvernica MZ626727
+      - - NC_022686
+        - Leptidea morsei NC_022686
+      - - OQ359862
+        - Leptidea sinapis OQ359862
+      - - PX875796
+        - Leptidea darvazensis PX875796
+      - - PX875797
+        - Leptidea darvazensis PX875797
+      query: true
+      canvas: true
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -338,3 +1365,7 @@ components:
     type: list
     value:
     - '100.0'
+  - id: row_order
+    type: exact
+    value:
+    - Lepidoptera

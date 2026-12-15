@@ -117,20 +117,25 @@ amount of local storage planning mitigates.
   (`COL_CHECKLIST_KEY = 7ddf754f-d193-4cc9-b351-99906754a03b`, in
   `src/gbif/api.py`) instead of GBIF's legacy backbone. COL publishes
   releases, so GBIF's view of a genus — and therefore Flag 5.2/5.3
-  denominators — can change when GBIF loads a new one. Like Core Nt, no
+  denominators — can change when GBIF loads a new one. GBIF's species and
+  occurrence indexes can use different releases at the same time, so
+  occurrence queries look up their taxon ID separately (`P5-053`). Like Core Nt, no
   backbone version is recorded in the report (`D-33`). The COL taxonIDs
   used for classification filtering are hard-coded in
   `Config.HIGHER_CLASSIFICATIONS` (`gbif_col`). A live integration test
   checks that they still resolve.
-- **Access:** mostly through the `pygbif` client library. The exception is
-  `/v1/species/suggest`, which is called directly
+- **Access:** mostly through the `pygbif` client library. Two endpoints are
+  called directly: `/v1/species/suggest`
   (`GBIF_SUGGEST_URL = https://api.gbif.org/v1/species/suggest`), because
-  `pygbif.species.name_suggest` silently drops `datasetKey`. Endpoints
+  `pygbif.species.name_suggest` silently drops `datasetKey`, and
+  `/v2/species/match`
+  (`GBIF_MATCH_V2_URL = https://api.gbif.org/v2/species/match`). Endpoints
   called: `species/suggest` (fuzzy name lookup, `P5-010`), `species/search`
   (`name_lookup`, paged, `P5-040`), `species/{key}` and
   `species?datasetKey=…&sourceId=…` (`name_usage` — converting between
-  v1 usage keys and COL taxonIDs, cached), and `occurrence/search`
-  (`P5-051`, `P5-061`).
+  v1 usage keys and COL taxonIDs, cached), `v2/species/match` (the COL
+  taxonID used by occurrence records, cached, `P5-053`), and
+  `occurrence/search` (`P5-051`, `P5-054`, `P5-061`).
 - **Rate:** two separate endpoint buckets — `GBIF_SLOW` (1 req/s) and
   `GBIF_FAST` (5 req/s) — both **global**, i.e. shared across every
   concurrent query and every node in a run, not per-user like Entrez/BOLD

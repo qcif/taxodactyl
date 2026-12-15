@@ -564,6 +564,7 @@ For each target, three analyses may be performed:</p>
 <li>If a <code>classification</code> has been provided in the Metadata CSV input, results will be filtered to only those matching the provided classification (e.g. "animalia") to reduce issues with clashing taxonomies, i.e. "Diptera" is both an order of flying insects and a genus of magnolia plants.</li>
 <li>The genus key from the target record is then used to fetch all matching records at rank "species" from the <a href="https://techdocs.gbif.org/en/openapi/v1/species#/Searching%20names">/species/match</a> API endpoint.</li>
 <li>Returned speces records are filtered to exclude extinct species, and include only those where status is one of <code>['ACCEPTED', 'DOUBTFUL']</code>.</li>
+<li>For analysis <code>5.3</code>, the genus is looked up again by name before searching for species recorded in the country of origin. This is because GBIF's list of names and its occurrence records (sightings and specimens) can use different IDs for the same genus. If the occurrence records can't be matched to the genus, <code>5.3</code> is shown as an error (<code>ERR</code>) and the report says "Country coverage could not be assessed". This does not mean that the genus is absent from the country.</li>
 </ol>
 
 <h3 id="enumerating-genbank-records">Enumerating GenBank records</h3>

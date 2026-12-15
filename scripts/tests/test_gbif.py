@@ -8,6 +8,7 @@ from src.gbif import api
 from src.gbif.relatives import (
     GBIFRecord,
     GBIFRecordNotFound,
+    OccurrenceTaxonNotFound,
     RelatedTaxaGBIF,
     _break_tie,
     is_root_taxon,
@@ -24,6 +25,33 @@ logging.disable(logging.CRITICAL)
 # scripts/tasks/01-gbif-api-refactor.md).
 GENUS_KEY = 291531514       # v1 usage key
 GENUS_TAXON_ID = 'MT4JJ'    # COL taxonID
+
+# Pseudococcus (issue #388): the v1 species index and the occurrence index
+# use different COL releases, so the genus has a different taxonID in each.
+PSEUDOCOCCUS_KEY = 304123662
+PSEUDOCOCCUS_V1_ID = '6ZP5'
+PSEUDOCOCCUS_OCCURRENCE_ID = 'SCPSQ'
+PSEUDOCOCCUS_SUGGEST = {
+    'key': PSEUDOCOCCUS_KEY,
+    'canonicalName': 'Pseudococcus',
+    'genus': 'Pseudococcus',
+    'genusKey': PSEUDOCOCCUS_KEY,
+    'kingdom': 'Animalia',
+    'phylum': 'Arthropoda',
+    'family': 'Pseudococcidae',
+    'kingdomKey': 296374190,
+    'rank': 'GENUS',
+    'status': 'ACCEPTED',
+}
+PSEUDOCOCCUS_V2_MATCH = {
+    'usage': {
+        'key': PSEUDOCOCCUS_OCCURRENCE_ID,
+        'canonicalName': 'Pseudococcus',
+        'rank': 'GENUS',
+        'authorship': 'Westwood, 1840',
+    },
+    'diagnostics': {'matchType': 'EXACT'},
+}
 
 
 class TestFetchRelatedSpecies(unittest.TestCase):
@@ -63,7 +91,11 @@ class TestFetchRelatedSpecies(unittest.TestCase):
             GBIF_OCCURRENCE_RESPONSE.read_text())
         mock_occurence_search.__name__ = 'search'
         relatives = RelatedTaxaGBIF('Cheiloxena aitori')
-        species_for_country = relatives.for_country('AU')
+        with patch(
+            'src.gbif.relatives.api.match_occurrence_taxon_id',
+            return_value=GENUS_TAXON_ID,
+        ):
+            species_for_country = relatives.for_country('AU')
 
         mock_search.assert_called_once_with(
             rank='species',
@@ -286,6 +318,216 @@ class TestFetchRelatedSpecies(unittest.TestCase):
         self.assertEqual(result[0].taxon_id, 'MT4KV')
 
 
+def _pseudococcus_relative(taxon_id, name):
+    return GBIFRecord({
+        'key': taxon_id,
+        'canonicalName': name,
+        'taxonID': taxon_id,
+        'rank': 'SPECIES',
+        'status': 'ACCEPTED',
+    })
+
+
+def _occurrence_response(species_ids=(), count=0):
+    return {
+        'results': [],
+        'endOfRecords': True,
+        'count': count,
+        'facets': [
+            {
+                'field': 'SPECIES_KEY',
+                'counts': [{'name': i, 'count': 1} for i in species_ids],
+            },
+        ] if species_ids else [],
+    }
+
+
+@patch('src.utils.cache.get', return_value=None)
+@patch('src.gbif.relatives.api.match_occurrence_taxon_id')
+@patch('pygbif.occurrences.search')
+@patch('pygbif.species.name_usage')
+@patch('src.gbif.api.name_suggest')
+class TestOccurrenceTaxonId(unittest.TestCase):
+    """Occurrence searches use the occurrence index's COL taxonID (#388)."""
+
+    def _setup(
+        self,
+        mock_suggest,
+        mock_name_usage,
+        mock_occurrence_search,
+        mock_match,
+        mock_cache_get,
+        country_ids=(),
+        worldwide_count=0,
+        matched_id=PSEUDOCOCCUS_OCCURRENCE_ID,
+    ):
+        mock_suggest.__name__ = 'name_suggest'
+        mock_suggest.return_value = [PSEUDOCOCCUS_SUGGEST]
+        mock_name_usage.__name__ = 'name_usage'
+        mock_name_usage.return_value = {'taxonID': PSEUDOCOCCUS_V1_ID}
+        mock_match.return_value = matched_id
+
+        def search(**kwargs):
+            if 'country' in kwargs:
+                return _occurrence_response(country_ids)
+            return _occurrence_response(count=worldwide_count)
+
+        mock_occurrence_search.__name__ = 'search'
+        mock_occurrence_search.side_effect = search
+        taxon = RelatedTaxaGBIF('Pseudococcus')
+        taxon.__dict__['relatives'] = [
+            _pseudococcus_relative('78DG8', 'Pseudococcus longispinus'),
+            _pseudococcus_relative('78DGB', 'Pseudococcus viburni'),
+        ]
+        return taxon
+
+    def _country_call_kwargs(self, mock_occurrence_search):
+        return next(
+            c.kwargs for c in mock_occurrence_search.call_args_list
+            if 'country' in c.kwargs
+        )
+
+    def test_country_search_uses_v2_genus_id(self, *mocks):
+        taxon = self._setup(*mocks, country_ids=['78DG8'])
+        mock_suggest, _, mock_occurrence_search, mock_match, _ = mocks
+        result = taxon.for_country('AU')
+        self.assertEqual(
+            self._country_call_kwargs(mock_occurrence_search)['genusKey'],
+            PSEUDOCOCCUS_OCCURRENCE_ID,
+        )
+        mock_match.assert_called_once_with(
+            'Pseudococcus',
+            'GENUS',
+            kingdom='Animalia',
+            phylum='Arthropoda',
+            family='Pseudococcidae',
+        )
+        self.assertEqual(
+            [r.taxon_id for r in result], ['78DG8'])
+
+    def test_country_search_falls_back_to_v1_genus_id(self, *mocks):
+        taxon = self._setup(*mocks, country_ids=['78DG8'], matched_id=None)
+        mock_occurrence_search = mocks[2]
+        taxon.for_country('AU')
+        self.assertEqual(
+            self._country_call_kwargs(mock_occurrence_search)['genusKey'],
+            PSEUDOCOCCUS_V1_ID,
+        )
+
+    def test_no_occurrences_worldwide_raises(self, *mocks):
+        taxon = self._setup(*mocks, worldwide_count=0)
+        mock_occurrence_search = mocks[2]
+        with self.assertRaises(OccurrenceTaxonNotFound) as ctx:
+            taxon.for_country('AU')
+        self.assertEqual(
+            str(ctx.exception),
+            "Country coverage could not be assessed for genus 'Pseudococcus':"
+            " GBIF's occurrence records could not be matched to this genus"
+            " (COL ID 'SCPSQ'). This is a problem with the GBIF lookup, not"
+            " evidence that no species of this genus occur in AU.",
+        )
+        worldwide_kwargs = mock_occurrence_search.call_args_list[-1].kwargs
+        self.assertEqual(worldwide_kwargs, {
+            'genusKey': PSEUDOCOCCUS_OCCURRENCE_ID,
+            'checklistKey': api.COL_CHECKLIST_KEY,
+            'limit': 0,
+        })
+
+    def test_none_in_country_with_occurrences_elsewhere(self, *mocks):
+        taxon = self._setup(*mocks, worldwide_count=7669)
+        self.assertEqual(taxon.for_country('AU'), [])
+
+    def test_no_facet_matching_a_relative_raises(self, *mocks):
+        taxon = self._setup(*mocks, country_ids=['AAAAA', 'BBBBB'])
+        with self.assertRaises(OccurrenceTaxonNotFound) as ctx:
+            taxon.for_country('AU')
+        self.assertIn(
+            "none of the 2 species GBIF reports in AU match the species"
+            " list for this genus (COL ID 'SCPSQ')",
+            str(ctx.exception),
+        )
+
+    def test_partial_facet_match_returns_matched_relatives(self, *mocks):
+        taxon = self._setup(*mocks, country_ids=['78DGB', 'AAAAA'])
+        result = taxon.for_country('AU')
+        self.assertEqual([r.taxon_id for r in result], ['78DGB'])
+
+    def test_map_id_uses_v2_match(self, *mocks):
+        taxon = self._setup(*mocks)
+        mock_match = mocks[3]
+        mock_match.reset_mock()
+        self.assertEqual(
+            taxon.occurrence_taxon_id, PSEUDOCOCCUS_OCCURRENCE_ID)
+        mock_match.assert_called_once_with(
+            'Pseudococcus',
+            'GENUS',
+            kingdom='Animalia',
+            phylum='Arthropoda',
+            family='Pseudococcidae',
+        )
+
+    def test_map_id_falls_back_to_record_taxon_id(self, *mocks):
+        taxon = self._setup(*mocks, matched_id=None)
+        self.assertEqual(taxon.occurrence_taxon_id, PSEUDOCOCCUS_V1_ID)
+
+
+@patch('src.utils.cache.get', return_value=None)
+@patch('src.gbif.api.gbif_GET')
+class TestMatchOccurrenceTaxonId(unittest.TestCase):
+    """api.match_occurrence_taxon_id accepts only exact same-name matches."""
+
+    def _match(self, mock_gbif_get, response, **hints):
+        mock_gbif_get.__name__ = 'gbif_GET'
+        mock_gbif_get.return_value = response
+        return api.match_occurrence_taxon_id('Pseudococcus', 'genus', **hints)
+
+    def _response(self, match_type='EXACT', **usage):
+        return {
+            'usage': {**PSEUDOCOCCUS_V2_MATCH['usage'], **usage},
+            'diagnostics': {'matchType': match_type},
+        }
+
+    def test_request_sends_only_given_hints(self, mock_gbif_get, _):
+        self._match(
+            mock_gbif_get,
+            PSEUDOCOCCUS_V2_MATCH,
+            kingdom='Animalia',
+            family='Pseudococcidae',
+        )
+        mock_gbif_get.assert_called_once_with(
+            api.GBIF_MATCH_V2_URL,
+            {
+                'checklistKey': api.COL_CHECKLIST_KEY,
+                'scientificName': 'Pseudococcus',
+                'taxonRank': 'GENUS',
+                'kingdom': 'Animalia',
+                'family': 'Pseudococcidae',
+            },
+        )
+
+    def test_exact_same_name_and_rank_returns_key(self, mock_gbif_get, _):
+        self.assertEqual(
+            self._match(mock_gbif_get, PSEUDOCOCCUS_V2_MATCH),
+            PSEUDOCOCCUS_OCCURRENCE_ID,
+        )
+
+    def test_rejected_matches_return_none(self, mock_gbif_get, _):
+        cases = {
+            'higher rank': self._response(
+                'HIGHERRANK',
+                key='CRRY6',
+                canonicalName='Bacteria',
+                rank='DOMAIN',
+            ),
+            'no match': {'diagnostics': {'matchType': 'NONE'}},
+            'different rank': self._response(rank='SUBGENUS'),
+            'different name': self._response(canonicalName='Planococcus'),
+        }
+        for case, response in cases.items():
+            with self.subTest(case=case):
+                self.assertIsNone(self._match(mock_gbif_get, response))
+
+
 class TestIsRootTaxon(unittest.TestCase):
 
     def test_kingdom_domain_and_root_names(self):
@@ -361,6 +603,49 @@ DROSOPHILA_USAGE = {
         'taxonID': '87FQG',
         'numDescendants': 0,
     },
+}
+
+# A COL species listed twice by suggest: accepted, and a subgenus-form
+# synonym that resolves to the same key (issue #389).
+BRUCHOPHAGUS_KEY = 296496790
+BRUCHOPHAGUS_SYNONYM_KEY = 296496792
+BRUCHOPHAGUS_SUGGEST = {
+    BRUCHOPHAGUS_KEY: {
+        'key': BRUCHOPHAGUS_KEY,
+        'scientificName': 'Bruchophagus abnormis Zerova, 1984',
+        'canonicalName': 'Bruchophagus abnormis',
+        'rank': 'SPECIES',
+        'status': 'ACCEPTED',
+        'acceptedKey': None,
+        'speciesKey': BRUCHOPHAGUS_KEY,
+        'genusKey': 296495891,
+        'kingdomKey': 296374190,
+    },
+    BRUCHOPHAGUS_SYNONYM_KEY: {
+        'key': BRUCHOPHAGUS_SYNONYM_KEY,
+        'scientificName': (
+            'Bruchophagus (Bruchophagus) abnormis Zerova, 1984'),
+        'canonicalName': 'Bruchophagus abnormis',
+        'rank': 'SPECIES',
+        'status': 'SYNONYM',
+        'acceptedKey': None,
+        'speciesKey': BRUCHOPHAGUS_KEY,
+        'genusKey': 296495891,
+        'kingdomKey': 296374190,
+    },
+}
+BRUCHOPHAGUS_USAGE = {
+    'key': BRUCHOPHAGUS_KEY,
+    'scientificName': 'Bruchophagus abnormis Zerova, 1984',
+    'canonicalName': 'Bruchophagus abnormis',
+    'authorship': 'Zerova, 1984',
+    'rank': 'SPECIES',
+    'taxonomicStatus': 'ACCEPTED',
+    'taxonID': '5WSPP',
+    'speciesKey': BRUCHOPHAGUS_KEY,
+    'genusKey': 296495891,
+    'kingdomKey': 296374190,
+    'numDescendants': 0,
 }
 
 
@@ -458,6 +743,62 @@ class TestDuplicateNameTieBreak(unittest.TestCase):
                 self.assertEqual(taxon.key, DROSOPHILA_EMPTY_KEY)
                 self.assertIsNone(taxon.tie_break)
                 mock_name_usage.assert_not_called()
+
+    def _setup_bruchophagus(
+        self, mock_suggest, mock_name_usage, suggest_keys,
+    ):
+        """Mock suggest in the given key order; usage returns the accepted."""
+        mock_suggest.__name__ = 'name_suggest'
+        mock_suggest.return_value = [
+            dict(BRUCHOPHAGUS_SUGGEST[key]) for key in suggest_keys
+        ]
+        mock_name_usage.__name__ = 'name_usage'
+        mock_name_usage.side_effect = (
+            lambda key, **kw: dict(BRUCHOPHAGUS_USAGE))
+
+    def test_synonym_then_its_accepted_record_is_not_a_tie(
+        self, mock_suggest, mock_name_usage, mock_cache_get,
+    ):
+        self._setup_bruchophagus(
+            mock_suggest, mock_name_usage,
+            [BRUCHOPHAGUS_SYNONYM_KEY, BRUCHOPHAGUS_KEY])
+        taxon = RelatedTaxaGBIF('Bruchophagus abnormis')
+        self.assertEqual(taxon.key, BRUCHOPHAGUS_KEY)
+        self.assertIsNone(taxon.tie_break)
+        self.assertEqual(taxon.from_synonym, 'Bruchophagus abnormis')
+        mock_name_usage.assert_called_once()
+
+    def test_accepted_then_its_synonym_is_not_a_tie(
+        self, mock_suggest, mock_name_usage, mock_cache_get,
+    ):
+        self._setup_bruchophagus(
+            mock_suggest, mock_name_usage,
+            [BRUCHOPHAGUS_KEY, BRUCHOPHAGUS_SYNONYM_KEY])
+        with patch(
+            'src.gbif.relatives.api.get_col_taxon_id',
+            return_value='5WSPP',
+        ):
+            taxon = RelatedTaxaGBIF('Bruchophagus abnormis')
+        self.assertEqual(taxon.key, BRUCHOPHAGUS_KEY)
+        self.assertIsNone(taxon.tie_break)
+        self.assertIsNone(taxon.from_synonym)
+        mock_name_usage.assert_not_called()
+
+    def test_repeated_key_with_a_real_tie_is_listed_once(
+        self, mock_suggest, mock_name_usage, mock_cache_get,
+    ):
+        self._setup(
+            mock_suggest, mock_name_usage,
+            [DROSOPHILA_EMPTY_KEY, DROSOPHILA_KEY, DROSOPHILA_KEY])
+        taxon = RelatedTaxaGBIF('Drosophila')
+        self.assertEqual(taxon.key, DROSOPHILA_KEY)
+        self.assertEqual(
+            taxon.tie_break['rejected'],
+            [(DROSOPHILA_EMPTY_KEY, 'Drosophila Fallen-Nominotypical')])
+        self.assertEqual(mock_name_usage.call_count, 2)
+        self.assertTrue(
+            tie_break_message(taxon.tie_break).startswith(
+                "GBIF returned 2 accepted records named 'Drosophila'"))
 
 
 class TestBreakTie(unittest.TestCase):

@@ -345,6 +345,33 @@ These constraints do not authorize test implementation or expected-result
 updates. Preserve the explicit testing allocation and manual baseline-review
 requirements below.
 
+### Plan lint, maintainability and reviewable evidence
+
+Include applicable checks in the brief's `## Validation` and completion
+criteria; do not turn planning into implementation or dependency installation.
+
+- Inspect `AGENTS.md`, repository lint configuration and CI commands. Record
+  the linter, environment setup, exact command and scoped paths. For Python,
+  follow explicit repository policy; otherwise use default flake8 rules
+  (`python -m flake8 --isolated <paths>`, including the default 79-character
+  limit). Plan a before/after comparison to distinguish existing findings
+  from introduced ones. Include language-specific checks such as Nextflow
+  lint when relevant. A documentation-only task needs no Python lint run.
+- Identify existing helpers and shared policies before proposing new ones.
+  Where relevant, name dependency boundaries and shared owners for comparison
+  rules, normalization and constants. Require a final diff review against
+  `AGENTS.md`; do not prescribe speculative abstractions or unrelated cleanup.
+- For large fixtures or generated evidence, state what needs exhaustive
+  membership/order/association checks and what may use selected detail.
+  Explain detection lost through sampling and obtain agreement before
+  reducing coverage. Plan size comparisons and semantic diffs for substantial
+  fixture growth. Keep temporary audit output outside Git unless it has a
+  defined consumer or lasting purpose; preserve required provenance.
+- For tooling or CI changes, include failure diagnostics in acceptance
+  criteria: errors identify the affected input and a useful next action;
+  summaries account for every suite contributing to job status. Plan
+  relevant failure-path checks, not only successful output examples.
+
 ### Test impact and manual review
 
 Inspect the checked-in CI workflows (including the requested runner), actual
@@ -451,6 +478,8 @@ Every generated brief MUST:
       `## Close-out` lists the planned spec, docs, defect, changelog and
       task-status changes
 
+- [ ] Applicable lint commands, diff-review criteria and fixture/evidence
+      review requirements are recorded in the brief
 - [ ] Numbered task brief generated under `tasks/`
 - [ ] `tasks/active.md` is updated if the task is active (planned briefs are
       not indexed)

@@ -11,7 +11,11 @@ from unittest.mock import MagicMock, patch
 
 from src.coverage import assess
 from src.coverage.targets import fetch_target_taxa
-from src.gbif.relatives import RANK, GBIFRecordNotFound
+from src.gbif.relatives import (
+    RANK,
+    GBIFRecordNotFound,
+    OccurrenceTaxonNotFound,
+)
 from src.taxonomy.extract import TaxonLineage
 from src.utils import errors
 from src.utils.config import Config
@@ -53,6 +57,13 @@ RELATED_SPECIES = {
 IN_COUNTRY_SPECIES = ['Vitivirus alphavitis', 'Vitivirus gammavitis']
 TARGET_COUNT = 230
 GENUS_COL_KEY = 338017750
+UNMATCHED_OCCURRENCE_MESSAGE = (
+    f"Country coverage could not be assessed for genus '{NCBI_GENUS}':"
+    " GBIF's occurrence records could not be matched to this genus"
+    " (COL ID 'ABCDE'). This is a problem with the GBIF lookup, not"
+    " evidence that no species of this genus occur in AU."
+)
+OCCURRENCE_COL_ID = 'SCPSQ'
 
 
 def _fake_gbif_target(name, canonical_name, rank):
@@ -217,6 +228,22 @@ class SetFlagsTestCase(CoverageModeTestCase):
                 (ROOT_TAXON, 'pmi', 'NA'),
                 ('Drosophila', 'toi', 'ERR'),
             })
+
+
+class OccurrenceMapTestCase(CoverageModeTestCase):
+
+    @patch('src.coverage.assess.draw_occurrence_map')
+    def test_map_uses_occurrence_taxon_id(self, mock_draw):
+        target = _fake_gbif_target(
+            'Pseudococcus', 'Pseudococcus', RANK.GENUS)
+        target.occurrence_taxon_id = OCCURRENCE_COL_ID
+        assess._draw_occurrence_maps(
+            {'Pseudococcus': target}, {}, self.query_dir)
+        mock_draw.assert_called_once_with(
+            OCCURRENCE_COL_ID,
+            self.query_dir / config.get_map_filename_for_target(
+                'Pseudococcus'),
+        )
 
 
 class TieBreakErrorTestCase(CoverageModeTestCase):
@@ -429,6 +456,24 @@ class ColMissingTargetTestCase(CoverageModeTestCase):
             f" use its NCBI genus '{NCBI_GENUS}' (COL key {GENUS_COL_KEY}).",
         )
 
+    def test_unmatched_occurrences_make_country_err(self, mock_cls, *mocks):
+        genus_record = _fake_col_genus(NCBI_GENUS)
+        genus_record.for_country.side_effect = OccurrenceTaxonNotFound(
+            UNMATCHED_OCCURRENCE_MESSAGE)
+        self._set_col(mock_cls, genus_record)
+        results = self._assess()
+        coverage = results['coverage']['pmi'][COL_MISSING_TARGET]
+        self.assertIsNone(coverage['country'])
+        self.assertEqual(
+            self._flag_values('5.3'),
+            [(COL_MISSING_TARGET, 'pmi', 'ERR')],
+        )
+        [error] = self._errors(
+            errors.LOCATIONS.DB_COVERAGE_RELATED_COUNTRY)
+        self.assertEqual(error['message'], UNMATCHED_OCCURRENCE_MESSAGE)
+        self.assertIsNone(error['exception'])
+        self.assertEqual(error['context'], {'target': COL_MISSING_TARGET})
+
     def test_phase_b_rejects_non_genus_col_record(self, mock_cls, *mocks):
         self._set_col(
             mock_cls, _fake_col_genus(NCBI_GENUS, rank=RANK.SPECIES))
@@ -592,6 +637,7 @@ class NearMissColMatchTestCase(ColMissingTargetTestCase):
     test_phase_b_uses_ncbi_genus_in_col = None
     test_phase_b_rejects_non_genus_col_record = None
     test_bold_skips_count_at_unsupported_rank = None
+    test_unmatched_occurrences_make_country_err = None
 
 
 if __name__ == '__main__':

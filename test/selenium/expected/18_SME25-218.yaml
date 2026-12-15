@@ -1,5 +1,122 @@
 sample_id: SME25-218
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-218_2026-11-23_04_32_25.html
+    sha256: 7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-218_2026-11-23_04_32_25.html
+    sha256: 7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-218_2026-11-23_04_32_25.html
+    sha256: 7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-218_2026-11-23_04_32_25.html
+    sha256: 7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-218_2026-11-23_04_32_25.html
+    sha256: 7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - selected_rows
+    - row_count
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-218_2026-11-23_04_32_25.html
+    sha256: 7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-218_2026-11-23_04_32_25.html
+    sha256: 7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-218_2026-11-23_04_32_25.html
+    sha256: 7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_sources:
+      related/dbcov-plot-related-pmi-300192dc36:
+        chart_species: &id001
+          source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_SME25-218_2026-11-27_01_07_08.html
+          sha256: 0e39ff1034149fd4a09a74fddc28407ab8d1ba848044f566f939b9dfc41f9334
+        chart_counts: *id001
+      related/dbcov-plot-related-toi-b5d2671bb0:
+        chart_species: *id001
+        chart_counts: *id001
+      related/dbcov-plot-related-candidate-b5d2671bb0:
+        chart_species: *id001
+        chart_counts: *id001
+      related/dbcov-plot-related-candidate-033f2a4b13:
+        chart_species: *id001
+        chart_counts: *id001
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_SME25-218_2026-11-23_04_32_25.html
+    sha256: 7b1bd0b36069ea4471b5cba28c415fed6e8847c71e5fc69ad2ebf8025b18fe1a
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -9,6 +126,25 @@ components:
   - id: dna_sequence
     type: contains
     value: CCAAAAAATCAAAATAAATG
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - COI
+    - - Preliminary ID
+      - Drosophila
+    - - Taxa of interest
+      - Drosophila simulans
+    - - Country
+      - ''
+    - - Host
+      - Grapes
+    - - Classification
+      - animalia
+    - - Sequencing platform
+      - ''
+    - - Sequencing read coverage
+      - ''
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -44,6 +180,45 @@ components:
   - id: matching_species_weak
     type: int
     value: '21'
+  - id: summary_rows
+    type: exact
+    value:
+    - - Drosophila simulans
+      - '92'
+      - '40'
+      - 100.0%
+      - 96.3%
+      - 35%
+      - NCBI BLAST
+    - - Drosophila mauritiana
+      - '8'
+      - '1'
+      - 100.0%
+      - 95.5%
+      - 35%
+      - NCBI BLAST
+  - id: target_rows
+    type: target_rows
+    value:
+    - - taxon: Drosophila
+        cells:
+        - '12255'
+        - 35%
+        - '[unavailable]'
+        - NCBI BLAST
+        match: NA
+    - - taxon: Drosophila simulans
+        cells:
+        - '144'
+        - 35%
+        - '[unavailable]'
+        - NCBI BLAST
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: 2-3 candidate species matched with high stringency (identity \u2265 98.5%)."
+    - 'Outcome: Cannot confirm or reject the preliminary ID. Reasoning: Insufficient evidence due to inconclusive taxonomy of the sample.'
+    - 'Outcome: At least one of the taxa of interest matched the candidates species. Reasoning: Taxon of interest detected in candidate species.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -73,6 +248,20 @@ components:
   - id: lowest_hit
     type: float
     value: '90.6'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: 2-3 candidate species matched with high stringency (identity \u2265 98.5%)."
+  - id: plot
+    type: exact
+    value: []
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -110,7 +299,28 @@ components:
     value:
     - '40'
     - '1'
+  - id: row_order
+    type: exact
+    value:
+    - Drosophila simulans
+    - Drosophila mauritiana
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Drosophila
+      state: '[unavailable]'
+    - role: toi
+      taxon: Drosophila simulans
+      state: '[unavailable]'
+    - role: candidate
+      taxon: Drosophila simulans
+      state: '[unavailable]'
+    - role: candidate
+      taxon: Drosophila mauritiana
+      state: '[unavailable]'
   pmi:
   - assertions:
     - id: title
@@ -140,22 +350,1753 @@ components:
       flex: 0.1
       value:
       - '1702'
-    - id: min_bar_count
-      type: min
-      value: '1680'
-    - id: first_bar_species
-      type: list
-      value:
-      - Drosophila affinis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '1162'
     - id: country_message
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Drosophila. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Classification provided for this sample: "animalia". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        - "Issues encountered: GBIF returned 2 accepted records named 'Drosophila' (genus). Using key 298353264 'Drosophila Fall\xE9n, 1823' (2427 descendants); ignoring 314480147 'Drosophila Fallen-Nominotypical' (0 descendants). Duplicate taxid(s) 7215, 32281 found for taxon \"Drosophila\" in taxonkit name2taxid output. The first taxid returned (7215) has been used to retrieve Genbank sequence record counts for this species. You can better understand this issue by checking these taxonomy records."
+        target:
+          present: true
+          heading: Database coverage of Drosophila
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The given locus for this taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Drosophila
+          coverage_percent:
+          - 35%
+          messages:
+          - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
+        country:
+          present: true
+          heading: Database coverage of species in genus Drosophila that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-pmi-300192dc36: &id002
+        - Drosophila affinis
+        - Drosophila melanogaster
+        - Drosophila neotestacea
+        - Drosophila suzukii
+        - Drosophila falleni
+        - Drosophila paulistorum
+        - Drosophila subquinaria
+        - Drosophila antonietae
+        - Drosophila buzzatii
+        - Drosophila sturtevanti
+        - Drosophila recens
+        - Drosophila meridionalis
+        - Drosophila malerkotliana
+        - Drosophila willistoni
+        - Drosophila serido
+        - Drosophila simulans
+        - Drosophila mojavensis
+        - Drosophila albomicans
+        - Drosophila bipectinata
+        - Drosophila immigrans
+        - Drosophila takahashii
+        - Drosophila ananassae
+        - Drosophila quinaria
+        - Drosophila arizonae
+        - Drosophila pachea
+        - Drosophila aldrichi
+        - Drosophila sechellia
+        - Drosophila gouveai
+        - Drosophila denieri
+        - Drosophila borborema
+        - Drosophila hydei
+        - Drosophila putrida
+        - Drosophila munda
+        - Drosophila tripunctata
+        - Drosophila busckii
+        - Drosophila montana
+        - Drosophila mettleri
+        - Drosophila pseudoobscura
+        - Drosophila lutzii
+        - Drosophila mainlandi
+        - Drosophila littoralis
+        - Drosophila mercatorum
+        - Drosophila hamatofila
+        - Drosophila subobscura
+        - Drosophila yakuba
+        - Drosophila seriema
+        - Drosophila innubila
+        - Drosophila spenceri
+        - Drosophila kikkawai
+        - Drosophila robusta
+        - Drosophila nappae
+        - Drosophila americana
+        - Drosophila testacea
+        - Drosophila pandora
+        - Drosophila huichole
+        - Drosophila virilis
+        - Drosophila triauraria
+        - Drosophila santomea
+        - Drosophila bifasciata
+        - Drosophila transversa
+        - Drosophila persimilis
+        - Drosophila neoguaramunu
+        - Drosophila repleta
+        - Drosophila nigrospiracula
+        - Drosophila punjabiensis
+        - Drosophila melanica
+        - Drosophila jambulina
+        - Drosophila nasuta
+        - Drosophila trapezifrons
+        - Drosophila suboccidentalis
+        - Drosophila prosaltans
+        - Drosophila lini
+        - Drosophila lacertosa
+        - Drosophila cardini
+        - Drosophila leonis
+        - Drosophila hubeiensis
+        - Drosophila angor
+        - Drosophila subpulchrella
+        - Drosophila pseudotakahashii
+        - Drosophila primaeva
+        - Drosophila paramelanica
+        - Drosophila parabipectinata
+        - Drosophila nigromelanica
+        - Drosophila incompta
+        - Drosophila qiongzhouensis
+        - Drosophila nepalensis
+        - Drosophila nebulosa
+        - Drosophila guttifera
+        - Drosophila navojoa
+        - Drosophila mediostriata
+        - Drosophila mediopunctata
+        - Drosophila maculifrons
+        - Drosophila funebris
+        - Drosophila euronotus
+        - Drosophila tropicalis
+        - Drosophila paraguayensis
+        - Drosophila palustris
+        - Drosophila ohnishii
+        - Drosophila erecta
+        - Drosophila equinoxialis
+        - Drosophila borealis
+        - Drosophila biarmipes
+        - Drosophila pseudoananassae
+        - Drosophila orientacea
+        - Drosophila miranda
+        - Drosophila lutescens
+        - Drosophila longicornis
+        - Drosophila huckinsi
+        - Drosophila eugracilis
+        - Drosophila cordeiroi
+        - Drosophila alei
+        - Drosophila teissieri
+        - Drosophila serrata
+        - Drosophila seguyi
+        - Drosophila puberula
+        - Drosophila polychaeta
+        - Drosophila orphnopeza
+        - Drosophila obscura
+        - Drosophila novamexicana
+        - Drosophila limbata
+        - Drosophila leontia
+        - Drosophila lacteicornis
+        - Drosophila histrio
+        - Drosophila gunungcola
+        - Drosophila waddingtoni
+        - Drosophila sulfurigaster
+        - Drosophila sucinea
+        - Drosophila silvestris
+        - Drosophila rufa
+        - Drosophila propachuca
+        - Drosophila phalerata
+        - Drosophila pachuca
+        - Drosophila ogumai
+        - Drosophila neocordata
+        - Drosophila mauritiana
+        - Drosophila hexastigma
+        - Drosophila grimshawi
+        - Drosophila ficusphila
+        - Drosophila ezoana
+        - Drosophila eremophila
+        - Drosophila emarginata
+        - Drosophila elegans
+        - Drosophila cestri
+        - Drosophila burlai
+        - Drosophila bocqueti
+        - Drosophila barutani
+        - Drosophila barbarae
+        - Drosophila acutilabella
+        - Drosophila wheeleri
+        - Drosophila sordidapex
+        - Drosophila saltans
+        - Drosophila pallidosa
+        - Drosophila ornatifrons
+        - Drosophila odontophallus
+        - Drosophila neutralis
+        - Drosophila neohypocausta
+        - Drosophila mulleri
+        - Drosophila macrospina
+        - Drosophila lummei
+        - Drosophila lucipennis
+        - Drosophila lacicola
+        - Drosophila koepferae
+        - Drosophila insularis
+        - Drosophila ciliaticrus
+        - Drosophila brachynephros
+        - Drosophila bocki
+        - Drosophila biauraria
+        - Drosophila baimaii
+        - Drosophila auraria
+        - Drosophila watanabei
+        - Drosophila unispina
+        - Drosophila trilutea
+        - Drosophila trichaetosa
+        - Drosophila tani
+        - Drosophila subauraria
+        - Drosophila rubida
+        - Drosophila rellima
+        - Drosophila polymorpha
+        - Drosophila planitibia
+        - Drosophila petalopeza
+        - Drosophila percnosoma
+        - Drosophila nigromaculata
+        - Drosophila neopicta
+        - Drosophila neonasuta
+        - Drosophila murphyi
+        - Drosophila mimetica
+        - Drosophila milleri
+        - Drosophila micromyia
+        - Drosophila mayri
+        - Drosophila martensis
+        - Drosophila mariaehelenae
+        - Drosophila malagassya
+        - Drosophila macroptera
+        - Drosophila kanekoi
+        - Drosophila imparisetae
+        - Drosophila heteroneura
+        - Drosophila guanche
+        - Drosophila greeni
+        - Drosophila deflecta
+        - Drosophila dasycnemia
+        - Drosophila daruma
+        - Drosophila cyrtoloma
+        - Drosophila curvispina
+        - Drosophila conformis
+        - Drosophila capricorni
+        - Drosophila bizonata
+        - Drosophila birchii
+        - Drosophila bifurca
+        - Drosophila austrosaltans
+        - Drosophila acanthoptera
+        - Drosophila venezolana
+        - Drosophila unipunctata
+        - Drosophila tsukubaensis
+        - Drosophila tsigana
+        - Drosophila tristis
+        - Drosophila trifilum
+        - Drosophila tenebrosa
+        - Drosophila subpalustris
+        - Drosophila stalkeri
+        - Drosophila sodomae
+        - Drosophila septentriosaltans
+        - Drosophila quasiexpansa
+        - Drosophila prostipennis
+        - Drosophila prolaticilia
+        - Drosophila pilimana
+        - Drosophila phaeopleura
+        - Drosophila parvula
+        - Drosophila parisiena
+        - Drosophila paralutea
+        - Drosophila ochropleura
+        - Drosophila occidentalis
+        - Drosophila nikananu
+        - Drosophila nigrocirrus
+        - Drosophila nannoptera
+        - Drosophila mukteshwarensis
+        - Drosophila micromelanica
+        - Drosophila meridiana
+        - Drosophila melanocephala
+        - Drosophila lineosetae
+        - Drosophila limitata
+        - Drosophila lehrmanae
+        - Drosophila lanaiensis
+        - Drosophila kuntzei
+        - Drosophila inedita
+        - Drosophila hypocausta
+        - Drosophila fuyamai
+        - Drosophila fulvimacula
+        - Drosophila formosana
+        - Drosophila flavopilosa
+        - Drosophila flavomontana
+        - Drosophila eurypeza
+        - Drosophila eohydei
+        - Drosophila ellisoni
+        - Drosophila dunni
+        - Drosophila discreta
+        - Drosophila diamphidiopoda
+        - Drosophila cuaso
+        - Drosophila constricta
+        - Drosophila cardinoides
+        - Drosophila canalinea
+        - Drosophila biseriata
+        - Drosophila beppui
+        - Drosophila atripex
+        - Drosophila arawakana
+        - Drosophila alpina
+        - Drosophila adunca
+        - Drosophila yunnanensis
+        - Drosophila wassermani
+        - Drosophila vulcana
+        - Drosophila villosipedis
+        - Drosophila tsacasi
+        - Drosophila truncata
+        - Drosophila torula
+        - Drosophila tanythrix
+        - Drosophila substenoptera
+        - Drosophila subsilvestris
+        - Drosophila straubae
+        - Drosophila starmeri
+        - Drosophila sordidula
+        - Drosophila seclusa
+        - Drosophila roehrae
+        - Drosophila ritae
+        - Drosophila richardsoni
+        - Drosophila rhopaloa
+        - Drosophila redunca
+        - Drosophila pullipes
+        - Drosophila prodita
+        - Drosophila potamophila
+        - Drosophila picticornis
+        - Drosophila peninsularis
+        - Drosophila pectinitarsus
+        - Drosophila pectinifera
+        - Drosophila pavani
+        - Drosophila paucitarsus
+        - Drosophila parthenogenetica
+        - Drosophila papaalai
+        - Drosophila pallidipennis
+        - Drosophila orthophallata
+        - Drosophila ornatipennis
+        - Drosophila orena
+        - Drosophila oreas
+        - Drosophila ochracea
+        - Drosophila oahuensis
+        - Drosophila nigrodunni
+        - Drosophila nigribasis
+        - Drosophila neorepleta
+        - Drosophila neoperkinsi
+        - Drosophila neocardini
+        - Drosophila neoasahinai
+        - Drosophila nanella
+        - Drosophila mylenae
+        - Drosophila moju
+        - Drosophila mimica
+        - Drosophila microralis
+        - Drosophila micromettleri
+        - Drosophila melanoloma
+        - Drosophila mediopicta
+        - Drosophila medialis
+        - Drosophila mayaguana
+        - Drosophila malayana
+        - Drosophila magnaquinaria
+        - Drosophila madikerii
+        - Drosophila machalilla
+        - Drosophila lusaltans
+        - Drosophila liui
+        - Drosophila limensis
+        - Drosophila lamottei
+        - Drosophila kuhao
+        - Drosophila kohkoa
+        - Drosophila kepulauana
+        - Drosophila kambysellisi
+        - Drosophila insignita
+        - Drosophila incognita
+        - Drosophila inca
+        - Drosophila iki
+        - Drosophila hirtitibia
+        - Drosophila hirtipes
+        - Drosophila hexachaetae
+        - Drosophila hegdii
+        - Drosophila hanaulae
+        - Drosophila hamifera
+        - Drosophila guayllabambae
+        - Drosophila griseolineata
+        - Drosophila gradata
+        - Drosophila glabriapex
+        - Drosophila glabra
+        - Drosophila fumipennis
+        - Drosophila frotapessoai
+        - Drosophila fraburu
+        - Drosophila flavibasis
+        - Drosophila fascioloides
+        - Drosophila fasciculisetae
+        - Drosophila expansa
+        - Drosophila dyaramankana
+        - Drosophila divaricata
+        - Drosophila dacunhai
+        - Drosophila curta
+        - Drosophila crucigera
+        - Drosophila cracens
+        - Drosophila conspicua
+        - Drosophila comatifemora
+        - Drosophila colorata
+        - Drosophila cnecopleura
+        - Drosophila chocolata
+        - Drosophila caribiana
+        - Drosophila camargoi
+        - Drosophila brunneifrons
+        - Drosophila bostrycha
+        - Drosophila bicornuta
+        - Drosophila basimacula
+        - Drosophila bakoue
+        - Drosophila bai
+        - Drosophila atroscutellata
+        - Drosophila asahinai
+        - Drosophila aracataca
+        - Drosophila apodasta
+        - Drosophila anomalipes
+        - Drosophila angularis
+        - Drosophila ancyla
+        - Drosophila anceps
+        - Drosophila ambochila
+        - Drosophila ambigua
+        - Drosophila allochroa
+        - Drosophila algonquin
+        - Drosophila adamsi
+        - Drosophila acanthomera
+        - Drosophila zottii
+        - Drosophila yooni
+        - Drosophila yangana
+        - Drosophila xenophaga
+        - Drosophila williamsi
+        - Drosophila vesciseta
+        - Drosophila velox
+        - Drosophila varians
+        - Drosophila variabilis
+        - Drosophila vallismaia
+        - Drosophila uniseta
+        - Drosophila unicula
+        - Drosophila turbata
+        - Drosophila truncipenna
+        - Drosophila texana
+        - Drosophila tetravittata
+        - Drosophila systenopeza
+        - Drosophila subsaltans
+        - Drosophila stigma
+        - Drosophila sticta
+        - Drosophila sternopleuralis
+        - Drosophila sproati
+        - Drosophila soonae
+        - Drosophila sobrina
+        - Drosophila sinobscura
+        - Drosophila similis
+        - Drosophila silvarentis
+        - Drosophila signata
+        - Drosophila siamana
+        - Drosophila setula
+        - Drosophila setosimentum
+        - Drosophila setosifrons
+        - Drosophila senei
+        - Drosophila sejuncta
+        - Drosophila schildi
+        - Drosophila ruberrima
+        - Drosophila rosinae
+        - Drosophila reschae
+        - Drosophila recticilia
+        - Drosophila quasianomalipes
+        - Drosophila quadrisetata
+        - Drosophila quadrilineata
+        - Drosophila pychnochaetae
+        - Drosophila punctatonervosa
+        - Drosophila punalua
+        - Drosophila pulaua
+        - Drosophila pseudotalamancana
+        - Drosophila pseudosaltans
+        - Drosophila pseudobaimaii
+        - Drosophila prostopalpis
+        - Drosophila propiofacies
+        - Drosophila prolongata
+        - Drosophila proceriseta
+        - Drosophila procardinoides
+        - Drosophila preapicula
+        - Drosophila poonia
+        - Drosophila polliciforma
+        - Drosophila polita
+        - Drosophila pohaka
+        - Drosophila pinicola
+        - Drosophila pilosa
+        - Drosophila pilipa
+        - Drosophila pihulu
+        - Drosophila perlucida
+        - Drosophila perissopoda
+        - Drosophila pegasa
+        - Drosophila pavlovskiana
+        - Drosophila paucula
+        - Drosophila paucipuncta
+        - Drosophila parasaltans
+        - Drosophila paranaensis
+        - Drosophila paramediostriata
+        - Drosophila paracracens
+        - Drosophila papala
+        - Drosophila panoanoa
+        - Drosophila pallidifrons
+        - Drosophila orthoptera
+        - Drosophila orthofascia
+        - Drosophila orosa
+        - Drosophila onca
+        - Drosophila ochrogaster
+        - Drosophila ochrobasis
+        - Drosophila obatai
+        - Drosophila novemaristata
+        - Drosophila nigrosparsa
+        - Drosophila nigrosaltans
+        - Drosophila nigrohydei
+        - Drosophila nigrodumosa
+        - Drosophila nigritarsus
+        - Drosophila nigricruria
+        - Drosophila nigricincta
+        - Drosophila nigra
+        - Drosophila nigella
+        - Drosophila neosaltans
+        - Drosophila neomorpha
+        - Drosophila neokadai
+        - Drosophila neoelliptica
+        - Drosophila musaphilia
+        - Drosophila multispina
+        - Drosophila multidentata
+        - Drosophila multiciliata
+        - Drosophila montgomeryi
+        - Drosophila monieri
+        - Drosophila moli
+        - Drosophila mitchelli
+        - Drosophila microlabis
+        - Drosophila metzii
+        - Drosophila merina
+        - Drosophila mediopictoides
+        - Drosophila medioimpressa
+        - Drosophila mediodiffusa
+        - Drosophila medioconstricta
+        - Drosophila malele
+        - Drosophila madeirensis
+        - Drosophila macrothrix
+        - Drosophila luguensis
+        - Drosophila lowei
+        - Drosophila longiseta
+        - Drosophila longiserrata
+        - Drosophila longipedis
+        - Drosophila limingi
+        - Drosophila lauoho
+        - Drosophila latigena
+        - Drosophila larifuga
+        - Drosophila kualapa
+        - Drosophila kraussi
+        - Drosophila konaensis
+        - Drosophila kokeensis
+        - Drosophila kikiko
+        - Drosophila kikalaeleele
+        - Drosophila kauluai
+        - Drosophila karakasa
+        - Drosophila kanapiae
+        - Drosophila ivai
+        - Drosophila involuta
+        - Drosophila ingens
+        - Drosophila infuscata
+        - Drosophila inciliata
+        - Drosophila imaii
+        - Drosophila hystricosa
+        - Drosophila hypercephala
+        - Drosophila huancavilcae
+        - Drosophila hirtitarsus
+        - Drosophila hemipeza
+        - Drosophila helvetica
+        - Drosophila hei
+        - Drosophila hawaiiensis
+        - Drosophila haleakalae
+        - Drosophila gymnobasis
+        - Drosophila guaru
+        - Drosophila guaraja
+        - Drosophila guangdongensis
+        - Drosophila gaucha
+        - Drosophila gani
+        - Drosophila furcatarsus
+        - Drosophila fundita
+        - Drosophila fulvimaculoides
+        - Drosophila formella
+        - Drosophila forficata
+        - Drosophila fluvialis
+        - Drosophila flexipes
+        - Drosophila fastigata
+        - Drosophila eximia
+        - Drosophila ercepeae
+        - Drosophila engyochracea
+        - Drosophila dolomata
+        - Drosophila distinguenda
+        - Drosophila dissita
+        - Drosophila dissimilis
+        - Drosophila disjuncta
+        - Drosophila diplacantha
+        - Drosophila digressa
+        - Drosophila differens
+        - Drosophila dianensis
+        - Drosophila desallei
+        - Drosophila craddockae
+        - Drosophila coroica
+        - Drosophila contorta
+        - Drosophila claytonae
+        - Drosophila clavitibia
+        - Drosophila clavisetae
+        - Drosophila cilifera
+        - Drosophila chaetocephala
+        - Drosophila cauverii
+        - Drosophila carolinae
+        - Drosophila capitata
+        - Drosophila canadiana
+        - Drosophila bunnanda
+        - Drosophila brunneisetae
+        - Drosophila bromeliae
+        - Drosophila brevitarsus
+        - Drosophila bocainensis
+        - Drosophila bifilum
+        - Drosophila basisetosa
+        - Drosophila basisetae
+        - Drosophila bandeirantorum
+        - Drosophila balioptera
+        - Drosophila azteca
+        - Drosophila attenuata
+        - Drosophila atrata
+        - Drosophila athabasca
+        - Drosophila aquila
+        - Drosophila apicipuncta
+        - Drosophila antecedens
+        - Drosophila anomalata
+        - Drosophila amplipennis
+        - Drosophila albipalpis
+        - Drosophila affinidisjuncta
+        - Drosophila adventitia
+        - Drosophila adiastola
+        - Drosophila zophea
+        - Drosophila zonata
+        - Drosophila zamorana
+        - Drosophila z-notata
+        - Drosophila yuwanensis
+        - Drosophila yuragsyacum
+        - Drosophila yuragshina
+        - Drosophila yurag
+        - Drosophila yanayuyu
+        - Drosophila yanaurcus
+        - Drosophila yanacocha
+        - Drosophila yambe
+        - Drosophila xuthoptera
+        - Drosophila xitouensis
+        - Drosophila xiphiphora
+        - Drosophila xerophila
+        - Drosophila xanthosoma
+        - Drosophila xanthopallescens
+        - Drosophila xanthognoma
+        - Drosophila xanthogaster
+        - Drosophila xanthochroa
+        - Drosophila xanthia
+        - Drosophila xalapa
+        - Drosophila wingei
+        - Drosophila wikstroemiae
+        - Drosophila wikani
+        - Drosophila whartonae
+        - Drosophila wayta
+        - Drosophila wawae
+        - Drosophila wauana
+        - Drosophila warmi
+        - Drosophila wangi
+        - Drosophila walkeri
+        - Drosophila waikamoi
+        - Drosophila wahihuna
+        - Drosophila vumbae
+        - Drosophila vouidibioi
+        - Drosophila virgata
+        - Drosophila vireni
+        - Drosophila viracochi
+        - Drosophila villosa
+        - Drosophila villitibia
+        - Drosophila vicentinae
+        - Drosophila verticis
+        - Drosophila verbesinae
+        - Drosophila venusta
+        - Drosophila velutinifrons
+        - Drosophila velata
+        - Drosophila velascoi
+        - Drosophila varipennis
+        - Drosophila varga
+        - Drosophila vara
+        - Drosophila valenteae
+        - Drosophila valenciai
+        - Drosophila ustulata
+        - Drosophila usambarensis
+        - Drosophila urubamba
+        - Drosophila upoluae
+        - Drosophila uniseriata
+        - Drosophila unipucntata
+        - Drosophila unipectinata
+        - Drosophila uninubes
+        - Drosophila unimaculata
+        - Drosophila unicolor
+        - Drosophila unguicula
+        - Drosophila ungarensis
+        - Drosophila uncinata
+        - Drosophila umiumi
+        - Drosophila tychaea
+        - Drosophila tucumana
+        - Drosophila tuchaua
+        - Drosophila tschirnhausi
+        - Drosophila trizonata
+        - Drosophila tristriata
+        - Drosophila tristipes
+        - Drosophila tristipennis
+        - Drosophila tristani
+        - Drosophila trispina
+        - Drosophila trisetosa
+        - Drosophila trilimbata
+        - Drosophila trifiloides
+        - Drosophila tricombata
+        - Drosophila trichiaspis
+        - Drosophila trichala
+        - Drosophila trichaeta
+        - Drosophila triantilia
+        - Drosophila triangulina
+        - Drosophila triangula
+        - Drosophila triaina
+        - Drosophila trapeza
+        - Drosophila tranquilla
+        - Drosophila toyohii
+        - Drosophila toxochaeta
+        - Drosophila toxacantha
+        - Drosophila touchardiae
+        - Drosophila torrei
+        - Drosophila torquata
+        - Drosophila tonpua
+        - Drosophila tongpua
+        - Drosophila tomasi
+        - Drosophila tolteca
+        - Drosophila tjibodas
+        - Drosophila tinalandia
+        - Drosophila tibudu
+        - Drosophila tibialis
+        - Drosophila thurstoni
+        - Drosophila thienemanni
+        - Drosophila tetraspilota
+        - Drosophila tetradentata
+        - Drosophila tetrachaeta
+        - Drosophila testacens
+        - Drosophila teresae
+        - Drosophila teratos
+        - Drosophila tenuipes
+        - Drosophila tendomentum
+        - Drosophila tenda
+        - Drosophila tarsata
+        - Drosophila tarsalis
+        - Drosophila tarphytrichia
+        - Drosophila tanytarsis
+        - Drosophila tanorum
+        - Drosophila tamashiroi
+        - Drosophila talasica
+        - Drosophila talamancana
+        - Drosophila taki
+        - Drosophila taipinsanensis
+        - Drosophila taiensis
+        - Drosophila taeniata
+        - Drosophila taekjuni
+        - Drosophila tachila
+        - Drosophila synpanishi
+        - Drosophila sycovora
+        - Drosophila sycophila
+        - Drosophila sycophaga
+        - Drosophila swezeyi
+        - Drosophila suturalis
+        - Drosophila surangensis
+        - Drosophila sungaicola
+        - Drosophila sui
+        - Drosophila suffusca
+        - Drosophila subviridis
+        - Drosophila suborosa
+        - Drosophila subopaca
+        - Drosophila submacroptera
+        - Drosophila subinfumata
+        - Drosophila subfunebris
+        - Drosophila subfasciata
+        - Drosophila subelegans
+        - Drosophila subbadia
+        - Drosophila subaquatica
+        - Drosophila stylipennis
+        - Drosophila strigiventris
+        - Drosophila stonei
+        - Drosophila stictoptera
+        - Drosophila stephanosi
+        - Drosophila stenotrichala
+        - Drosophila stenoptera
+        - Drosophila starki
+        - Drosophila sslossonae
+        - Drosophila spuricurviceps
+        - Drosophila spinula
+        - Drosophila spinatermina
+        - Drosophila spiethi
+        - Drosophila spicula
+        - Drosophila sphaerocera
+        - Drosophila spectabilis
+        - Drosophila speciosa
+        - Drosophila spaniothrix
+        - Drosophila spadicifrons
+        - Drosophila soror
+        - Drosophila sonorae
+        - Drosophila solstitialis
+        - Drosophila solennis
+        - Drosophila sogo
+        - Drosophila smithersi
+        - Drosophila sisapamba
+        - Drosophila sinuata
+        - Drosophila simulivora
+        - Drosophila silvata
+        - Drosophila sigmoides
+        - Drosophila sierrae
+        - Drosophila siangensis
+        - Drosophila shyri
+        - Drosophila shwezayana
+        - Drosophila shunkuku
+        - Drosophila shunku
+        - Drosophila sharpi
+        - Drosophila seyanii
+        - Drosophila sexlineata
+        - Drosophila sevensteri
+        - Drosophila setositibia
+        - Drosophila setitarsa
+        - Drosophila setipalpus
+        - Drosophila setigera
+        - Drosophila setapex
+        - Drosophila serrulata
+        - Drosophila serrula
+        - Drosophila serripaenula
+        - Drosophila serenensis
+        - Drosophila septacoila
+        - Drosophila seorsa
+        - Drosophila senticosa
+        - Drosophila senilis
+        - Drosophila semipruinosa
+        - Drosophila seminole
+        - Drosophila semifuscata
+        - Drosophila semiatra
+        - Drosophila semialba
+        - Drosophila seguyiana
+        - Drosophila secunda
+        - Drosophila scuhgi
+        - Drosophila scopata
+        - Drosophila scolostoma
+        - Drosophila scitula
+        - Drosophila scioptera
+        - Drosophila schugi
+        - Drosophila schmidti
+        - Drosophila schineri
+        - Drosophila schachti
+        - Drosophila scaptomyzoptera
+        - Drosophila sattalensis
+        - Drosophila sargakhetensis
+        - Drosophila saraswati
+        - Drosophila saraguru
+        - Drosophila sannio
+        - Drosophila sampagensis
+        - Drosophila sampa
+        - Drosophila salpina
+        - Drosophila sahyadrii
+        - Drosophila sagittifolii
+        - Drosophila sadleria
+        - Drosophila sachapuyu
+        - Drosophila sabroskyi
+        - Drosophila rustica
+        - Drosophila rusaryu
+        - Drosophila ruminahuii
+        - Drosophila ruizi
+        - Drosophila rucux
+        - Drosophila rubrifrons
+        - Drosophila rubra
+        - Drosophila rubidifrons
+        - Drosophila ruberrimoides
+        - Drosophila rostrata
+        - Drosophila rinjaniensis
+        - Drosophila rhombura
+        - Drosophila reynoldsiae
+        - Drosophila retrusa
+        - Drosophila retnasabapathyi
+        - Drosophila reticulata
+        - Drosophila residua
+        - Drosophila repletoides
+        - Drosophila rectangularis
+        - Drosophila reaumurii
+        - Drosophila rarotongae
+        - Drosophila raratongae
+        - Drosophila ranchograndensis
+        - Drosophila ramsdeni
+        - Drosophila ramamensis
+        - Drosophila racemova
+        - Drosophila quinquestriata
+        - Drosophila quinqueramosa
+        - Drosophila quinqueannulata
+        - Drosophila quinarensis
+        - Drosophila quijos
+        - Drosophila querubimae
+        - Drosophila quatrou
+        - Drosophila quadrum
+        - Drosophila quadrisetae
+        - Drosophila quadriserrata
+        - Drosophila quadriseriata
+        - Drosophila quadrangula
+        - Drosophila qionzhouensis
+        - Drosophila pyo
+        - Drosophila purpurea
+        - Drosophila punctatipennis
+        - Drosophila pulverea
+        - Drosophila pullata
+        - Drosophila pulchrella
+        - Drosophila pulchella
+        - Drosophila pterocelis
+        - Drosophila psilotarsalis
+        - Drosophila psilophallus
+        - Drosophila pseudotetrachaeta
+        - Drosophila pseudosordidula
+        - Drosophila pseudorepleta
+        - Drosophila pseudomorelia
+        - Drosophila pseudomayri
+        - Drosophila pseudokorefae
+        - Drosophila pseudodenticulata
+        - Drosophila pseudobocainensis
+        - Drosophila pseudoargentostriata
+        - Drosophila pruinosa
+        - Drosophila pruinifacies
+        - Drosophila prosimilis
+        - Drosophila prorepleta
+        - Drosophila prominens
+        - Drosophila promeridiana
+        - Drosophila progastor
+        - Drosophila prodispar
+        - Drosophila pretiosa
+        - Drosophila prashadi
+        - Drosophila praesutilis
+        - Drosophila populi
+        - Drosophila popayan
+        - Drosophila ponera
+        - Drosophila ponderosa
+        - Drosophila pollinospadix
+        - Drosophila poccilogastra
+        - Drosophila plumosa
+        - Drosophila platitarsus
+        - Drosophila plagiata
+        - Drosophila pittieri
+        - Drosophila pisonia
+        - Drosophila piratiningia
+        - Drosophila pinnitarsus
+        - Drosophila pilocornuta
+        - Drosophila pilatisetae
+        - Drosophila pilaresae
+        - Drosophila pilacrinis
+        - Drosophila pictura
+        - Drosophila pictilis
+        - Drosophila pictifrons
+        - Drosophila picta
+        - Drosophila pichka
+        - Drosophila picea
+        - Drosophila phyale
+        - Drosophila phalloserra
+        - Drosophila petitae
+        - Drosophila peruviana
+        - Drosophila peruensis
+        - Drosophila persicae
+        - Drosophila perrisi
+        - Drosophila periquito
+        - Drosophila pereirai
+        - Drosophila pentastriata
+        - Drosophila pentaspina
+        - Drosophila pentafuscata
+        - Drosophila penniclubata
+        - Drosophila pennae
+        - Drosophila penispina
+        - Drosophila penidentata
+        - Drosophila peniculipedis
+        - Drosophila penicillipennis
+        - Drosophila peloristoma
+        - Drosophila pellewae
+        - Drosophila peixotoi
+        - Drosophila pedroi
+        - Drosophila paunii
+        - Drosophila pauliceia
+        - Drosophila paucilineata
+        - Drosophila paucicilia
+        - Drosophila pattersoni
+        - Drosophila pasochoensis
+        - Drosophila parviprocessata
+        - Drosophila parazonata
+        - Drosophila paravibrissina
+        - Drosophila paraviaristata
+        - Drosophila paratarsata
+        - Drosophila parasignata
+        - Drosophila pararepleta
+        - Drosophila parannularis
+        - Drosophila paramarginata
+        - Drosophila paramanni
+        - Drosophila paralatinokogiri
+        - Drosophila parakuntzei
+        - Drosophila paraitacorubi
+        - Drosophila paraimmigrans
+        - Drosophila paraguttata
+        - Drosophila paragata
+        - Drosophila parachrogaster
+        - Drosophila paracanalinea
+        - Drosophila parabocainensis
+        - Drosophila parabicornuta
+        - Drosophila paraanthrax
+        - Drosophila pappobolusae
+        - Drosophila pappi
+        - Drosophila papilla
+        - Drosophila papei
+        - Drosophila papaver
+        - Drosophila papallacta
+        - Drosophila panina
+        - Drosophila panamensis
+        - Drosophila palniensis
+        - Drosophila palmata
+        - Drosophila pallipes
+        - Drosophila painii
+        - Drosophila paharpaniensis
+        - Drosophila pagoda
+        - Drosophila pagliolii
+        - Drosophila paenehamifera
+        - Drosophila padangensis
+        - Drosophila pacificae
+        - Drosophila pachneissa
+        - Drosophila othoni
+        - Drosophila oshimai
+        - Drosophila orphnaea
+        - Drosophila ornata
+        - Drosophila orkui
+        - Drosophila oritisa
+        - Drosophila oribatis
+        - Drosophila orestes
+        - Drosophila oreia
+        - Drosophila orascopa
+        - Drosophila opuhe
+        - Drosophila ophthalmitis
+        - Drosophila onychophora
+        - Drosophila omnivora
+        - Drosophila olaae
+        - Drosophila okala
+        - Drosophila okadai
+        - Drosophila ohiensis
+        - Drosophila ogradi
+        - Drosophila oenopota
+        - Drosophila ochrifrons
+        - Drosophila ocellata
+        - Drosophila ocampoae
+        - Drosophila obscuripes
+        - Drosophila obscurinervis
+        - Drosophila obscuricolor
+        - Drosophila obscurata
+        - Drosophila obscaricornis
+        - Drosophila nyinyii
+        - Drosophila nutrita
+        - Drosophila nullilineata
+        - Drosophila nukea
+        - Drosophila nubiluna
+        - Drosophila novitskii
+        - Drosophila novazonata
+        - Drosophila novaspinofera
+        - Drosophila notostriata
+        - Drosophila nodosa
+        - Drosophila nixifrons
+        - Drosophila niveifrons
+        - Drosophila nitidapex
+        - Drosophila nitida
+        - Drosophila nina
+        - Drosophila nigua
+        - Drosophila nigrovesca
+        - Drosophila nigrospinipes
+        - Drosophila nigropolita
+        - Drosophila nigropleuralis
+        - Drosophila nigrodigita
+        - Drosophila nigripalpus
+        - Drosophila nigrilineata
+        - Drosophila nigrifemur
+        - Drosophila nigridentata
+        - Drosophila nigriculter
+        - Drosophila nigriceps
+        - Drosophila nigricauda
+        - Drosophila nigrialata
+        - Drosophila nigrasplendens
+        - Drosophila ngemba
+        - Drosophila nesoetes
+        - Drosophila nesiota
+        - Drosophila neoyanayuyu
+        - Drosophila neotrapezifrons
+        - Drosophila neosignata
+        - Drosophila neoprosaltens
+        - Drosophila neomitra
+        - Drosophila neolutea
+        - Drosophila neolacteicornis
+        - Drosophila neokuntzei
+        - Drosophila neokhaoyana
+        - Drosophila neokhaoyama
+        - Drosophila neoimmigrans
+        - Drosophila neohydei
+        - Drosophila neogrimshawi
+        - Drosophila neogata
+        - Drosophila neoelegans
+        - Drosophila neoclavisetae
+        - Drosophila neochracea
+        - Drosophila neocapnoptera
+        - Drosophila neobusckii
+        - Drosophila neobaimai
+        - Drosophila neoasiri
+        - Drosophila neoamaguana
+        - Drosophila neoalagitans
+        - Drosophila natasha
+        - Drosophila nasutoides
+        - Drosophila narragansett
+        - Drosophila napoensis
+        - Drosophila nalomano
+        - Drosophila nakanoi
+        - Drosophila nainitalensis
+        - Drosophila nagarholensis
+        - Drosophila mysorensis
+        - Drosophila mycethophila
+        - Drosophila myamaungi
+        - Drosophila mutica
+        - Drosophila musae
+        - Drosophila mulli
+        - Drosophila mucunae
+        - Drosophila moriwakii
+        - Drosophila morena
+        - Drosophila morelia
+        - Drosophila montium
+        - Drosophila montevidensis
+        - Drosophila monsterae
+        - Drosophila monocolor
+        - Drosophila monochaeta
+        - Drosophila molokaiensis
+        - Drosophila mojuoides
+        - Drosophila mitis
+        - Drosophila misi
+        - Drosophila minuta
+        - Drosophila minangkabau
+        - Drosophila mimiconfutata
+        - Drosophila mimiconformis
+        - Drosophila milolii
+        - Drosophila millmasapa
+        - Drosophila micropectinata
+        - Drosophila microdenticulata
+        - Drosophila mexiflora
+        - Drosophila mexicana
+        - Drosophila metasetigerata
+        - Drosophila mesostigma
+        - Drosophila mesophragmatica
+        - Drosophila merzi
+        - Drosophila mellea
+        - Drosophila melina
+        - Drosophila melanura
+        - Drosophila melanosoma
+        - Drosophila melanoptera
+        - Drosophila melanopedis
+        - Drosophila melanissima
+        - Drosophila meitanensis
+        - Drosophila meigeni
+        - Drosophila megasticta
+        - Drosophila megaspis
+        - Drosophila megapyga
+        - Drosophila megalagitans
+        - Drosophila mediovittata
+        - Drosophila medioparva
+        - Drosophila medioobscurata
+        - Drosophila mediodelta
+        - Drosophila mediocris
+        - Drosophila mediobandes
+        - Drosophila mediana
+        - Drosophila mecocnemia
+        - Drosophila mcclintockae
+        - Drosophila maya
+        - Drosophila mawaena
+        - Drosophila matilei
+        - Drosophila matileana
+        - Drosophila mathisi
+        - Drosophila matae
+        - Drosophila maryensis
+        - Drosophila mariettae
+        - Drosophila margarita
+        - Drosophila maracaya
+        - Drosophila mapiriensis
+        - Drosophila manni
+        - Drosophila mangabeirai
+        - Drosophila mandibulata
+        - Drosophila mambilla
+        - Drosophila malekotliana
+        - Drosophila malagasy
+        - Drosophila malacatus
+        - Drosophila makawao
+        - Drosophila majtoi
+        - Drosophila mahui
+        - Drosophila mahican
+        - Drosophila magnipectinata
+        - Drosophila magnimacula
+        - Drosophila magnabadia
+        - Drosophila maggulae
+        - Drosophila magalhaesi
+        - Drosophila maemae
+        - Drosophila maculinotata
+        - Drosophila macropolia
+        - Drosophila macrochaetae
+        - Drosophila macquarti
+        - Drosophila machachensis
+        - Drosophila luteola
+        - Drosophila lutea
+        - Drosophila luisserrai
+        - Drosophila lugubripennis
+        - Drosophila longitarsis
+        - Drosophila longissima
+        - Drosophila longisetae
+        - Drosophila longiperdis
+        - Drosophila longipectinata
+        - Drosophila longipalpus
+        - Drosophila longifrons
+        - Drosophila longicrinis
+        - Drosophila loiciana
+        - Drosophila loewi
+        - Drosophila lobatopalpus
+        - Drosophila lividinervis
+        - Drosophila litorella
+        - Drosophila lissodora
+        - Drosophila liophallus
+        - Drosophila lineolata
+        - Drosophila lineata
+        - Drosophila linearidentata
+        - Drosophila linearepleta
+        - Drosophila lindae
+        - Drosophila limpiensis
+        - Drosophila limbiventris
+        - Drosophila limbinervis
+        - Drosophila lichuanensis
+        - Drosophila libellulosa
+        - Drosophila liae
+        - Drosophila levii
+        - Drosophila leukorrhyna
+        - Drosophila leticiae
+        - Drosophila lepidobregma
+        - Drosophila leoni
+        - Drosophila lemniscata
+        - Drosophila lelolua
+        - Drosophila lecythus
+        - Drosophila lauta
+        - Drosophila latipaenula
+        - Drosophila latifrons
+        - Drosophila latecarinata
+        - Drosophila latebuccata
+        - Drosophila lasiopoda
+        - Drosophila lamellitarsis
+        - Drosophila laciniosa
+        - Drosophila lachaisei
+        - Drosophila kweichowensis
+        - Drosophila kurseongensis
+        - Drosophila kurillakta
+        - Drosophila kuoni
+        - Drosophila kulouriensis
+        - Drosophila kulango
+        - Drosophila kualii
+        - Drosophila krugi
+        - Drosophila krimbasi
+        - Drosophila korefae
+        - Drosophila komohana
+        - Drosophila kivuensis
+        - Drosophila kitumensis
+        - Drosophila kitagawai
+        - Drosophila kinoole
+        - Drosophila kingmani
+        - Drosophila kinabaluana
+        - Drosophila kilimanjarica
+        - Drosophila khaoyana
+        - Drosophila khansuensis
+        - Drosophila kerteszina
+        - Drosophila kauaiensis
+        - Drosophila kashmirensis
+        - Drosophila kaneshiroi
+        - Drosophila kanaka
+        - Drosophila kallima
+        - Drosophila kahania
+        - Drosophila jumbilina
+        - Drosophila joycei
+        - Drosophila johnstonae
+        - Drosophila jesonica
+        - Drosophila jambiya
+        - Drosophila jagri
+        - Drosophila itacorubi
+        - Drosophila ischnotrix
+        - Drosophila ironensis
+        - Drosophila iroko
+        - Drosophila intillacta
+        - Drosophila inti
+        - Drosophila inopinata
+        - Drosophila ingrica
+        - Drosophila ingrata
+        - Drosophila inexspectata
+        - Drosophila inebria
+        - Drosophila incongruens
+        - Drosophila incompleta
+        - Drosophila impudica
+        - Drosophila immacularis
+        - Drosophila imitator
+        - Drosophila illusiopolita
+        - Drosophila illota
+        - Drosophila illata
+        - Drosophila ifestia
+        - Drosophila icteroscuta
+        - Drosophila ichinosei
+        - Drosophila hypomelana
+        - Drosophila hyperpolychaeta
+        - Drosophila hypandrilata
+        - Drosophila hydroessa
+        - Drosophila hyalipennis
+        - Drosophila humeralis
+        - Drosophila huilliche
+        - Drosophila huayla
+        - Drosophila huangshaenensis
+        - Drosophila hoozani
+        - Drosophila hollisae
+        - Drosophila hitam
+        - Drosophila hirtominuuta
+        - Drosophila hirtiscutellata
+        - Drosophila hirtipalpus
+        - Drosophila hirticoxa
+        - Drosophila hideakii
+        - Drosophila hexastriata
+        - Drosophila hexaspina
+        - Drosophila heterobristalis
+        - Drosophila hermioneae
+        - Drosophila hendeli
+        - Drosophila hemianthrax
+        - Drosophila heedi
+        - Drosophila hansonioides
+        - Drosophila hansoni
+        - Drosophila halapepe
+        - Drosophila gymnophallus
+        - Drosophila guptai
+        - Drosophila gundensis
+        - Drosophila gubleri
+        - Drosophila guajalito
+        - Drosophila guacamayos
+        - Drosophila guacamaya
+        - Drosophila griseicollis
+        - Drosophila greerae
+        - Drosophila gracilipalpus
+        - Drosophila goureaui
+        - Drosophila gorokaensis
+        - Drosophila gladius
+        - Drosophila giriensis
+        - Drosophila gilvilateralis
+        - Drosophila gigas
+        - Drosophila gibbinsi
+        - Drosophila gibberosa
+        - Drosophila gentica
+        - Drosophila gemmula
+        - Drosophila gata
+        - Drosophila gasici
+        - Drosophila gapudi
+        - Drosophila gangotrii
+        - Drosophila galloi
+        - Drosophila gagne
+        - Drosophila fusus
+        - Drosophila fustiformis
+        - Drosophila fusticula
+        - Drosophila fuscolineata
+        - Drosophila fuscoapex
+        - Drosophila fuscoamoeba
+        - Drosophila fuscipennis
+        - Drosophila fuscifrons
+        - Drosophila fuscicostata
+        - Drosophila fusca
+        - Drosophila furvifacies
+        - Drosophila furva
+        - Drosophila fungiperda
+        - Drosophila fungicola
+        - Drosophila fundomaculata
+        - Drosophila fumifera
+        - Drosophila fulvalineata
+        - Drosophila fulva
+        - Drosophila fulgida
+        - Drosophila fruhstorferi
+        - Drosophila frolovae
+        - Drosophila freycinetiae
+        - Drosophila freiremaiai
+        - Drosophila freilejoni
+        - Drosophila freidbergi
+        - Drosophila franii
+        - Drosophila fragilis
+        - Drosophila fontdevilai
+        - Drosophila fluminensis
+        - Drosophila flumenicola
+        - Drosophila florae
+        - Drosophila flexa
+        - Drosophila flavulata
+        - Drosophila flavorepleta
+        - Drosophila flavopleuralis
+        - Drosophila flavopinicola
+        - Drosophila flavolineata
+        - Drosophila flavohirta
+        - Drosophila flavitibiae
+        - Drosophila flavisternum
+        - Drosophila flavimedifemur
+        - Drosophila flaviceps
+        - Drosophila flavicauda
+        - Drosophila fima
+        - Drosophila ferruginea
+        - Drosophila fengkanienensis
+        - Drosophila felix
+        - Drosophila fasciola
+        - Drosophila fascigera
+        - Drosophila fairchildi
+        - Drosophila facialis
+        - Drosophila facialba
+        - Drosophila exiguitata
+        - Drosophila excita
+        - Drosophila eupyga
+        - Drosophila eumecothrix
+        - Drosophila eskoi
+        - Drosophila erebopis
+        - Drosophila eprocessata
+        - Drosophila epiobscura
+        - Drosophila eohydey
+        - Drosophila entrichocnema
+        - Drosophila enoplotarsus
+        - Drosophila eniwae
+        - Drosophila enhydrobia
+        - Drosophila endobranchia
+        - Drosophila eminentiula
+        - Drosophila elongata
+        - Drosophila elliptica
+        - Drosophila eleonorae
+        - Drosophila editinares
+        - Drosophila echinostoma
+        - Drosophila dyula
+        - Drosophila dumuya
+        - Drosophila dumalis
+        - Drosophila dreyfusi
+        - Drosophila dracaenae
+        - Drosophila dossoui
+        - Drosophila dorsociliata
+        - Drosophila dorsivitta
+        - Drosophila dorsigera
+        - Drosophila dorsalis
+        - Drosophila dominici
+        - Drosophila dominicana
+        - Drosophila dolichotarsis
+        - Drosophila dobzhanskii
+        - Drosophila divisa
+        - Drosophila dives
+        - Drosophila dispar
+        - Drosophila diplochaeta
+        - Drosophila dimitroides
+        - Drosophila dimitra
+        - Drosophila diminuens
+        - Drosophila dilacerata
+        - Drosophila diffusa
+        - Drosophila difficilis
+        - Drosophila dictena
+        - Drosophila dicropeza
+        - Drosophila diamphidia
+        - Drosophila diama
+        - Drosophila desertorum
+        - Drosophila desbaratabaile
+        - Drosophila desavrilia
+        - Drosophila dentissima
+        - Drosophila dentilabia
+        - Drosophila denticulata
+        - Drosophila denotata
+        - Drosophila demipolita
+        - Drosophila deltaneuron
+        - Drosophila deloscolorados
+        - Drosophila decolor
+        - Drosophila decemseriata
+        - Drosophila debruoi
+        - Drosophila debilis
+        - Drosophila davidi
+        - Drosophila davidgrimaldii
+        - Drosophila cuzcoica
+        - Drosophila cuyuja
+        - Drosophila curvitibia
+        - Drosophila curvinervis
+        - Drosophila curviceps
+        - Drosophila curvicapillata
+        - Drosophila curvata
+        - Drosophila curvapex
+        - Drosophila curtitarsis
+        - Drosophila curticilia
+        - Drosophila curiosa
+        - Drosophila cundinamarca
+        - Drosophila cumanda
+        - Drosophila cubicivittata
+        - Drosophila cuauhtemoci
+        - Drosophila cuasmali
+        - Drosophila cryptica
+        - Drosophila cruzloma
+        - Drosophila crucigeraur
+        - Drosophila crossoptera
+        - Drosophila crispipennis
+        - Drosophila crassa
+        - Drosophila couturieri
+        - Drosophila cosanga
+        - Drosophila cornutitarsus
+        - Drosophila cornixa
+        - Drosophila cordata
+        - Drosophila coonorensis
+        - Drosophila converga
+        - Drosophila conjectura
+        - Drosophila confutata
+        - Drosophila confertidentata
+        - Drosophila condorhuachana
+        - Drosophila comosa
+        - Drosophila comorensis
+        - Drosophila comoe
+        - Drosophila colobos
+        - Drosophila colmenares
+        - Drosophila cognata
+        - Drosophila cogani
+        - Drosophila coffeina
+        - Drosophila coffeata
+        - Drosophila clydonia
+        - Drosophila clavata
+        - Drosophila clarinervis
+        - Drosophila clara
+        - Drosophila circumdata
+        - Drosophila cilitarsis
+        - Drosophila ciliotarsa
+        - Drosophila cilifemorata
+        - Drosophila chorlavi
+        - Drosophila choachi
+        - Drosophila chisaca
+        - Drosophila chimera
+        - Drosophila chichu
+        - Drosophila chicae
+        - Drosophila cheongi
+        - Drosophila cheda
+        - Drosophila chauvacae
+        - Drosophila charmadensis
+        - Drosophila changuinolae
+        - Drosophila chamundiensis
+        - Drosophila chaetopeza
+        - Drosophila ceratostoma
+        - Drosophila cellarum
+        - Drosophila caxarumi
+        - Drosophila cathara
+        - Drosophila cashapamba
+        - Drosophila carvalhoi
+        - Drosophila cartucho
+        - Drosophila carsoni
+        - Drosophila carrolli
+        - Drosophila carnosa
+        - Drosophila carlosvilelai
+        - Drosophila caripe
+        - Drosophila cariouae
+        - Drosophila carioca
+        - Drosophila cardami
+        - Drosophila carcinophila
+        - Drosophila carchensis
+        - Drosophila carbonaria
+        - Drosophila carablanca
+        - Drosophila caponei
+        - Drosophila capnoptera
+        - Drosophila canipolita
+        - Drosophila canescens
+        - Drosophila canavalia
+        - Drosophila canalinioides
+        - Drosophila campylophalla
+        - Drosophila cameroonensis
+        - Drosophila camaronensis
+        - Drosophila calloptera
+        - Drosophila californica
+        - Drosophila calidata
+        - Drosophila calceolata
+        - Drosophila calatheae
+        - Drosophila caixuana
+        - Drosophila caccabata
+        - Drosophila butantan
+        - Drosophila burmae
+        - Drosophila brunneicrus
+        - Drosophila brunettii
+        - Drosophila bromelioides
+        - Drosophila brncici
+        - Drosophila briegeri
+        - Drosophila bridwelli
+        - Drosophila brevitabula
+        - Drosophila brevissima
+        - Drosophila brevis
+        - Drosophila brevipapilla
+        - Drosophila brevina
+        - Drosophila brevicilia
+        - Drosophila brevicarinata
+        - Drosophila breuerae
+        - Drosophila brahmagiriensis
+        - Drosophila brachytarsa
+        - Drosophila boraceia
+        - Drosophila bondarenkoi
+        - Drosophila bomarea
+        - Drosophila boliviensis
+        - Drosophila boliviana
+        - Drosophila boletina
+        - Drosophila bodemannae
+        - Drosophila bocainoides
+        - Drosophila blumelae
+        - Drosophila bivibrissae
+        - Drosophila bishtii
+        - Drosophila bisetata
+        - Drosophila bipunctata
+        - Drosophila bipolita
+        - Drosophila binocularis
+        - Drosophila bimorpha
+        - Drosophila billheedi
+        - Drosophila bifurcada
+        - Drosophila bifidiprocera
+        - Drosophila bifidaprocera
+        - Drosophila bicondyla
+        - Drosophila bhagamandalensis
+        - Drosophila belladunni
+        - Drosophila bella
+        - Drosophila bedicheki
+        - Drosophila beardsleyi
+        - Drosophila baucipyga
+        - Drosophila batmani
+        - Drosophila basiprojecta
+        - Drosophila barobusta
+        - Drosophila barbata
+        - Drosophila balteata
+        - Drosophila balneorum
+        - Drosophila baliensis
+        - Drosophila bakondjo
+        - Drosophila bahunde
+        - Drosophila bageshwarensis
+        - Drosophila badia
+        - Drosophila ayauma
+        - Drosophila avicennai
+        - Drosophila austroheptica
+        - Drosophila auriculata
+        - Drosophila aureopallescens
+        - Drosophila aureata
+        - Drosophila aurea
+        - Drosophila audientis
+        - Drosophila atrimentum
+        - Drosophila atrifacies
+        - Drosophila atra
+        - Drosophila atalaia
+        - Drosophila atacamensis
+        - Drosophila asymmetrica
+        - Drosophila asticta
+        - Drosophila assita
+        - Drosophila asketostoma
+        - Drosophila ashburneri
+        - Drosophila artigena
+        - Drosophila artecarina
+        - Drosophila argenteifrons
+        - Drosophila arcuata
+        - Drosophila arcosae
+        - Drosophila arboloco
+        - Drosophila arauna
+        - Drosophila araucana
+        - Drosophila arassari
+        - Drosophila ararama
+        - Drosophila arapuan
+        - Drosophila arane
+        - Drosophila araiotrichia
+        - Drosophila araicas
+        - Drosophila aragua
+        - Drosophila aracea
+        - Drosophila appendiculata
+        - Drosophila apoxyloma
+        - Drosophila apodemata
+        - Drosophila aplophallata
+        - Drosophila apiki
+        - Drosophila apicisetae
+        - Drosophila apicespinata
+        - Drosophila apicalis
+        - Drosophila apectinata
+        - Drosophila aotsukai
+        - Drosophila aotrukai
+        - Drosophila antioquia
+        - Drosophila antillea
+        - Drosophila anthurium
+        - Drosophila anthrax
+        - Drosophila anoplostoma
+        - Drosophila anomelani
+        - Drosophila annulosa
+        - Drosophila annulimana
+        - Drosophila annularis
+        - Drosophila anisoctena
+        - Drosophila angustibucca
+        - Drosophila andamanensis
+        - Drosophila anapuu
+        - Drosophila analspina
+        - Drosophila analis
+        - Drosophila amydrospilota
+        - Drosophila amphibolos
+        - Drosophila amita
+        - Drosophila amaguana
+        - Drosophila altukhovi
+        - Drosophila altissima
+        - Drosophila altiplanica
+        - Drosophila alternolineata
+        - Drosophila alsophila
+        - Drosophila aloma
+        - Drosophila alladian
+        - Drosophila alfari
+        - Drosophila alexandrei
+        - Drosophila alexanderae
+        - Drosophila albonotata
+        - Drosophila albomarginata
+        - Drosophila albirostris
+        - Drosophila albipes
+        - Drosophila albincisa
+        - Drosophila albifacies
+        - Drosophila albicans
+        - Drosophila albescens
+        - Drosophila alani
+        - Drosophila alagitans
+        - Drosophila alafumosa
+        - Drosophila akoko
+        - Drosophila akai
+        - Drosophila agumbensis
+        - Drosophila aguape
+        - Drosophila aglaia
+        - Drosophila agitona
+        - Drosophila afra
+        - Drosophila afoliolata
+        - Drosophila aenicta
+        - Drosophila addisoni
+        - Drosophila adamisa
+        - Drosophila acuminanus
+        - Drosophila acrostigma
+        - Drosophila acrostichalis
+        - Drosophila acroria
+        - Drosophila achlya
+        - Drosophila acelidota
+        - Drosophila acanthostoma
+        - Drosophila acanthos
+        - Drosophila abure
+        - Drosophila abron
+        - Drosophila abregolineata
+        - Drosophila abjuncta
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-pmi-300192dc36:
+          Drosophila affinis: 1162
+          Drosophila raratongae: 0
+          Drosophila abjuncta: 0
   toi:
   - assertions:
     - id: title
@@ -185,22 +2126,50 @@ components:
       flex: 0.1
       value:
       - '1702'
-    - id: min_bar_count
-      type: min
-      value: '1680'
-    - id: first_bar_species
-      type: list
-      value:
-      - Drosophila affinis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '1162'
     - id: country_message
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Drosophila simulans. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Classification provided for this sample: "animalia". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        target:
+          present: true
+          heading: Database coverage of Drosophila simulans
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The given locus for this taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Drosophila
+          coverage_percent:
+          - 35%
+          messages:
+          - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
+        country:
+          present: true
+          heading: Database coverage of species in genus Drosophila that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-b5d2671bb0: *id002
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-b5d2671bb0:
+          Drosophila affinis: 1162
+          Drosophila raratongae: 0
+          Drosophila abjuncta: 0
   candidate:
   - assertions:
     - id: title
@@ -230,22 +2199,51 @@ components:
       flex: 0.1
       value:
       - '1702'
-    - id: min_bar_count
-      type: min
-      value: '1680'
-    - id: first_bar_species
-      type: list
-      value:
-      - Drosophila affinis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '1162'
     - id: country_message
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Drosophila simulans. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Classification provided for this sample: "animalia". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        target:
+          present: true
+          heading: Database coverage of Drosophila simulans
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The given locus for this taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Drosophila
+          coverage_percent:
+          - 35%
+          messages:
+          - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
+        country:
+          present: true
+          heading: Database coverage of species in genus Drosophila that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-candidate-b5d2671bb0:
+          rows: 1702
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-candidate-b5d2671bb0:
+          Drosophila affinis: 1162
+          Drosophila raratongae: 0
+          Drosophila abjuncta: 0
   - assertions:
     - id: title
       type: list
@@ -274,23 +2272,57 @@ components:
       flex: 0.1
       value:
       - '1702'
-    - id: min_bar_count
-      type: min
-      value: '1680'
-    - id: first_bar_species
-      type: list
-      value:
-      - Drosophila affinis
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '1162'
     - id: country_message
       type: list
       value:
       - A country of origin was not provided in the sample metadata, so this analysis could not be performed.
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Drosophila mauritiana. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Classification provided for this sample: "animalia". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        target:
+          present: true
+          heading: Database coverage of Drosophila mauritiana
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The given locus for this taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Drosophila
+          coverage_percent:
+          - 35%
+          messages:
+          - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
+        country:
+          present: true
+          heading: Database coverage of species in genus Drosophila that occur in country of origin
+          flag3: []
+          numbers: []
+          messages: []
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-candidate-033f2a4b13: *id002
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-candidate-033f2a4b13:
+          Drosophila affinis: 1162
+          Drosophila raratongae: 0
+          Drosophila abjuncta: 0
 - id: publication_modal
+  assertions:
+  - id: subjects
+    type: exact
+    value:
+    - Publications supporting taxonomic association - Drosophila simulans
+    - Publications supporting taxonomic association - Drosophila mauritiana
   candidates:
   - name: Drosophila simulans
     assertions:
@@ -306,6 +2338,739 @@ components:
       type: list
       value:
       - '40'
+    - id: details
+      type: exact
+      value:
+        sources:
+        - - - AF200841
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (07-NOV-1999) Department of Zoology, The Field Museum, 1600 S. Lake Shore Dr., Chicago, IL 60605-2496, USA
+          - - AF200839
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (07-NOV-1999) Department of Zoology, The Field Museum, 1600 S. Lake Shore Dr., Chicago, IL 60605-2496, USA
+          - - AF200844
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (07-NOV-1999) Department of Zoology, The Field Museum, 1600 S. Lake Shore Dr., Chicago, IL 60605-2496, USA
+          - - AY518674
+            - 'False'
+            - Ballard,J.W.
+            - 'Sequential evolution of a symbiont inferred from the host: Wolbachia and Drosophila simulans'
+            - Mol. Biol. Evol. 21 (3), 428-442 (2004)
+          - - AY518674
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (06-JAN-2004) Biological Sciences, University of Iowa, 202 Biology Building, Iowa City, IA 52242, USA
+          - - AF200840
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (07-NOV-1999) Department of Zoology, The Field Museum, 1600 S. Lake Shore Dr., Chicago, IL 60605-2496, USA
+          - - AF200842
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (07-NOV-1999) Department of Zoology, The Field Museum, 1600 S. Lake Shore Dr., Chicago, IL 60605-2496, USA
+          - - AF200845
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (07-NOV-1999) Department of Zoology, The Field Museum, 1600 S. Lake Shore Dr., Chicago, IL 60605-2496, USA
+          - - AY518672
+            - 'False'
+            - Ballard,J.W.
+            - 'Sequential evolution of a symbiont inferred from the host: Wolbachia and Drosophila simulans'
+            - Mol. Biol. Evol. 21 (3), 428-442 (2004)
+          - - AY518672
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (06-JAN-2004) Biological Sciences, University of Iowa, 202 Biology Building, Iowa City, IA 52242, USA
+          - - AY518670
+            - 'False'
+            - Ballard,J.W.
+            - 'Sequential evolution of a symbiont inferred from the host: Wolbachia and Drosophila simulans'
+            - Mol. Biol. Evol. 21 (3), 428-442 (2004)
+          - - AY518670
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (06-JAN-2004) Biological Sciences, University of Iowa, 202 Biology Building, Iowa City, IA 52242, USA
+          - - AY518673
+            - 'False'
+            - Ballard,J.W.
+            - 'Sequential evolution of a symbiont inferred from the host: Wolbachia and Drosophila simulans'
+            - Mol. Biol. Evol. 21 (3), 428-442 (2004)
+          - - AY518673
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (06-JAN-2004) Biological Sciences, University of Iowa, 202 Biology Building, Iowa City, IA 52242, USA
+          - - AY518671
+            - 'False'
+            - Ballard,J.W.
+            - 'Sequential evolution of a symbiont inferred from the host: Wolbachia and Drosophila simulans'
+            - Mol. Biol. Evol. 21 (3), 428-442 (2004)
+          - - AY518671
+            - 'False'
+            - Ballard,J.W.O.
+            - Direct Submission
+            - Submitted (06-JAN-2004) Biological Sciences, University of Iowa, 202 Biology Building, Iowa City, IA 52242, USA
+        - - - MN046104
+            - 'False'
+            - Li,T.
+            - Direct Submission
+            - Submitted (07-JUN-2019) Institute of Plant Protection, Henan Academy of Agricultural Sciences, 116 Huayuan Road, Zhengzhou, Henan 450002, China
+        - - - KC244283
+            - 'False'
+            - Meiklejohn,C.D. Holmbeck,M.A. Siddiq,M.A. Abt,D.N. Rand,D.M. Montooth,K.L.
+            - An Incompatibility between a Mitochondrial tRNA and Its Nuclear-Encoded tRNA Synthetase Compromises Development and Fitness in Drosophila
+            - PLoS Genet. 9 (1), E1003238 (2013)
+          - - KC244283
+            - 'False'
+            - Montooth,K.L.
+            - Direct Submission
+            - Submitted (29-NOV-2012) Biology, Indiana University, 1001 E 3rd St, Bloomington, IN 47401, USA
+          - - KC244284
+            - 'False'
+            - Meiklejohn,C.D. Holmbeck,M.A. Siddiq,M.A. Abt,D.N. Rand,D.M. Montooth,K.L.
+            - An Incompatibility between a Mitochondrial tRNA and Its Nuclear-Encoded tRNA Synthetase Compromises Development and Fitness in Drosophila
+            - PLoS Genet. 9 (1), E1003238 (2013)
+          - - KC244284
+            - 'False'
+            - Montooth,K.L.
+            - Direct Submission
+            - Submitted (29-NOV-2012) Biology, Indiana University, 1001 E 3rd St, Bloomington, IN 47401, USA
+        - - - MK801758
+            - 'False'
+            - Kacar,G.
+            - Host use and dispersal ability of the native parasitoids and the spotted wing Drosophila
+            - Unpublished
+          - - MK801758
+            - 'False'
+            - Kacar,G.
+            - Direct Submission
+            - Submitted (17-APR-2019) Plant Protection, Bolu Abant Izzet Baysal University, Agriculture and Natural Sciences, Golkoy Campus, Center, Bolu 14280, Turkey
+        - - - KJ671606
+            - 'False'
+            - Dhami,M.K. Kumarasinghe,L.
+            - A HRM Real-Time PCR Assay for Rapid and Specific Identification of the Emerging Pest Spotted-Wing Drosophila (Drosophila suzukii)
+            - PLoS ONE 9 (6), E98934 (2014)
+          - - KJ671606
+            - 'False'
+            - Dhami,M.K.
+            - Direct Submission
+            - Submitted (07-APR-2014) School of Biological Sciences, University of Auckland, 3a Symonds St, Auckland, Auckland 1010, New Zealand
+        - - - MG605144
+            - 'False'
+            - Wolf,S. Zeisler,C. Sint,D. Romeis,J. Traugott,M. Collatz,J.
+            - A simple and cost-effective molecular method to track predation on Drosoph ila suzukii in the field
+            - J Pest Sci (2004) (2018) In press
+          - - MG605144
+            - 'False'
+            - Wolf,S. Zeisler,C. Sint,D. Romeis,J. Traugott,M. Collatz,J.
+            - Direct Submission
+            - Submitted (04-DEC-2017) Mountain Agriculture Research Unit, Institute of Ecology, University of Innsbruck, Technikerstrasse 25, Innsbruck 6020, Austria
+          - - MG605143
+            - 'False'
+            - Wolf,S. Zeisler,C. Sint,D. Romeis,J. Traugott,M. Collatz,J.
+            - A simple and cost-effective molecular method to track predation on Drosoph ila suzukii in the field
+            - J Pest Sci (2004) (2018) In press
+          - - MG605143
+            - 'False'
+            - Wolf,S. Zeisler,C. Sint,D. Romeis,J. Traugott,M. Collatz,J.
+            - Direct Submission
+            - Submitted (04-DEC-2017) Mountain Agriculture Research Unit, Institute of Ecology, University of Innsbruck, Technikerstrasse 25, Innsbruck 6020, Austria
+        - - - KX161438
+            - 'False'
+            - Fuentes-Lopez,A. Galian,J. Romera,E.
+            - Molecular identification of forensically important fly species in Spain using COI barcodes
+            - Unpublished
+          - - KX161438
+            - 'False'
+            - Fuentes-Lopez,A. Galian,J. Romera,E.
+            - Direct Submission
+            - Submitted (28-APR-2016) Zoologia y Antropologia Fisica, Area de Biologia Animal, Universidad de Murcia, Campus de Espinardo, Facultad de Veterinaria, Murcia 30100, Spain
+          - - KX161439
+            - 'False'
+            - Fuentes-Lopez,A. Galian,J. Romera,E.
+            - Molecular identification of forensically important fly species in Spain using COI barcodes
+            - Unpublished
+          - - KX161439
+            - 'False'
+            - Fuentes-Lopez,A. Galian,J. Romera,E.
+            - Direct Submission
+            - Submitted (28-APR-2016) Zoologia y Antropologia Fisica, Area de Biologia Animal, Universidad de Murcia, Campus de Espinardo, Facultad de Veterinaria, Murcia 30100, Spain
+        - - - MT886805
+            - 'False'
+            - Lu,W.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT886805
+            - 'False'
+            - Lu,W.
+            - Direct Submission
+            - Submitted (13-AUG-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT806954
+            - 'False'
+            - Cao,L.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806954
+            - 'False'
+            - Cao,L.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - PP145032
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - How frequently are insects wounded in the wild? A case study using Drosophila melanogaster
+            - Unpublished
+          - - PP145032
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - Direct Submission
+            - Submitted (17-JAN-2024) Zoology, Freie Universitaet Berlin, Konigin-Luise-Str.1-3, Berlin 14195, Germany
+          - - PP145021
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - How frequently are insects wounded in the wild? A case study using Drosophila melanogaster
+            - Unpublished
+          - - PP145021
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - Direct Submission
+            - Submitted (17-JAN-2024) Zoology, Freie Universitaet Berlin, Konigin-Luise-Str.1-3, Berlin 14195, Germany
+          - - PP145023
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - How frequently are insects wounded in the wild? A case study using Drosophila melanogaster
+            - Unpublished
+          - - PP145023
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - Direct Submission
+            - Submitted (17-JAN-2024) Zoology, Freie Universitaet Berlin, Konigin-Luise-Str.1-3, Berlin 14195, Germany
+          - - PP145062
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - How frequently are insects wounded in the wild? A case study using Drosophila melanogaster
+            - Unpublished
+          - - PP145062
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - Direct Submission
+            - Submitted (17-JAN-2024) Zoology, Freie Universitaet Berlin, Konigin-Luise-Str.1-3, Berlin 14195, Germany
+          - - PP145022
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - How frequently are insects wounded in the wild? A case study using Drosophila melanogaster
+            - Unpublished
+          - - PP145022
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - Direct Submission
+            - Submitted (17-JAN-2024) Zoology, Freie Universitaet Berlin, Konigin-Luise-Str.1-3, Berlin 14195, Germany
+          - - PP145063
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - How frequently are insects wounded in the wild? A case study using Drosophila melanogaster
+            - Unpublished
+          - - PP145063
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - Direct Submission
+            - Submitted (17-JAN-2024) Zoology, Freie Universitaet Berlin, Konigin-Luise-Str.1-3, Berlin 14195, Germany
+          - - PP145024
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - How frequently are insects wounded in the wild? A case study using Drosophila melanogaster
+            - Unpublished
+          - - PP145024
+            - 'False'
+            - Subasi,B.S. Grabe,V. Kaltenpoth,M. Rolff,J. Armitage,S.A.O.
+            - Direct Submission
+            - Submitted (17-JAN-2024) Zoology, Freie Universitaet Berlin, Konigin-Luise-Str.1-3, Berlin 14195, Germany
+        - - - MT807018
+            - 'False'
+            - Anderson,C.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT807018
+            - 'False'
+            - Anderson,C.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+          - - MT807017
+            - 'False'
+            - Anderson,C.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT807017
+            - 'False'
+            - Anderson,C.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT886800
+            - 'False'
+            - Pradhan,E.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT886800
+            - 'False'
+            - Pradhan,E.
+            - Direct Submission
+            - Submitted (13-AUG-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MN692808
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692808
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692801
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692801
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692803
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692803
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692805
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692805
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692840
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692840
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692807
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692807
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692849
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692849
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692839
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692839
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692804
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692804
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692841
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692841
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692806
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692806
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692844
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692844
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692802
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692802
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692853
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692853
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692842
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692842
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+          - - MN692843
+            - 'False'
+            - Hwang,E.J. Jeong,S.Y. Kim,M.J. Jeong,J.S. Lee,K.H. Jeong,N.R. Park,J.S. Choi,D.-S. Yim,K.-O. Kim,I.
+            - 'Year-round trap capture of the spotted-wing drosophila, Drosophila suzukii (Diptera: Drosophilidae), in Korean strawberry greenhouses'
+            - J Asia Pac Entomol 23 (1), 204-213 (2020)
+          - - MN692843
+            - 'False'
+            - Hwang,E.J. Kim,I.
+            - Direct Submission
+            - Submitted (10-NOV-2019) Department of Applied Biology, College of Agriculture & Life Sciences, Chonnam National University, 300 Yongbong-dong, Buk-gu, Gwangju 61186, Republic of Korea
+        - - - MT806945
+            - 'False'
+            - Murphy,C.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806945
+            - 'False'
+            - Murphy,C.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT807036
+            - 'False'
+            - Bullock,J.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT807036
+            - 'False'
+            - Bullock,J.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT806903
+            - 'False'
+            - Qian,L.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806903
+            - 'False'
+            - Qian,L.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT886724
+            - 'False'
+            - Chee,H.-y.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT886724
+            - 'False'
+            - Chee,H.-y.
+            - Direct Submission
+            - Submitted (13-AUG-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - HM417401
+            - 'False'
+            - ''
+            - iBOL Data Release
+            - Unpublished
+          - - HM417401
+            - 'False'
+            - ''
+            - Direct Submission
+            - Submitted (01-JUN-2010) Biodiversity Institute of Ontario, University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1, Canada
+          - - HQ979009
+            - 'False'
+            - ''
+            - iBOL Data Release
+            - Unpublished
+          - - HQ979009
+            - 'False'
+            - ''
+            - Direct Submission
+            - Submitted (24-JAN-2011) Biodiversity Institute of Ontario, University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1, Canada
+          - - JN291600
+            - 'False'
+            - ''
+            - iBOL Data Release
+            - Unpublished
+          - - JN291600
+            - 'False'
+            - ''
+            - Direct Submission
+            - Submitted (15-JUL-2011) Biodiversity Institute of Ontario, University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1, Canada
+        - - - MT807038
+            - 'False'
+            - Simon,B.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT807038
+            - 'False'
+            - Simon,B.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT806941
+            - 'False'
+            - Lu,X.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806941
+            - 'False'
+            - Lu,X.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT886737
+            - 'False'
+            - Guo,Q.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT886737
+            - 'False'
+            - Guo,Q.
+            - Direct Submission
+            - Submitted (13-AUG-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT806928
+            - 'False'
+            - Cheng,W.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806928
+            - 'False'
+            - Cheng,W.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT806890
+            - 'False'
+            - Mamo,M.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806890
+            - 'False'
+            - Mamo,M.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT807034
+            - 'False'
+            - Crouse,L.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT807034
+            - 'False'
+            - Crouse,L.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MN448025
+            - 'False'
+            - Andriessen,A.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MN448025
+            - 'False'
+            - Andriessen,A.
+            - Direct Submission
+            - Submitted (02-AUG-2019) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT886785
+            - 'False'
+            - Zheng,L.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT886785
+            - 'False'
+            - Zheng,L.
+            - Direct Submission
+            - Submitted (13-AUG-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT886736
+            - 'False'
+            - Tan,M.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT886736
+            - 'False'
+            - Tan,M.
+            - Direct Submission
+            - Submitted (13-AUG-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT806919
+            - 'False'
+            - Shaw,L.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806919
+            - 'False'
+            - Shaw,L.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT886761
+            - 'False'
+            - Ochoa,S.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT886761
+            - 'False'
+            - Ochoa,S.
+            - Direct Submission
+            - Submitted (13-AUG-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT806950
+            - 'False'
+            - Christensen,S.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806950
+            - 'False'
+            - Christensen,S.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MN448081
+            - 'False'
+            - Nicklow,E.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MN448081
+            - 'False'
+            - Nicklow,E.
+            - Direct Submission
+            - Submitted (02-AUG-2019) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - OK380938
+            - 'False'
+            - Copoiu,D.S. Purcarea,C.L.
+            - COI insect
+            - Unpublished
+          - - OK380938
+            - 'False'
+            - Copoiu,D.S. Purcarea,C.L.
+            - Direct Submission
+            - Submitted (02-OCT-2021) Microbiologie, Institutul de Biologie- Academia Romana, Splaiul Independentei 296, Bucuresti 060042, Romania
+        - - - MT806977
+            - 'False'
+            - Solecki,R.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806977
+            - 'False'
+            - Solecki,R.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT806974
+            - 'False'
+            - Boxberger,C.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806974
+            - 'False'
+            - Boxberger,C.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MT806951
+            - 'False'
+            - Nabors,S.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT806951
+            - 'False'
+            - Nabors,S.
+            - Direct Submission
+            - Submitted (28-JUL-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - M57911
+            - 'False'
+            - Satta,Y. Takahata,N.
+            - Evolution of Drosophila mitochondrial DNA and the history of the melanogaster subgroup
+            - Proc. Natl. Acad. Sci. U.S.A. 87 (24), 9558-9562 (1990)
+        - - - MT886749
+            - 'False'
+            - Bennett,M.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MT886749
+            - 'False'
+            - Bennett,M.
+            - Direct Submission
+            - Submitted (13-AUG-2020) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - MN448089
+            - 'False'
+            - Hugo,D.
+            - BOLD Student Data Portal Data Release
+            - Unpublished
+          - - MN448089
+            - 'False'
+            - Hugo,D.
+            - Direct Submission
+            - Submitted (02-AUG-2019) Biodiversity Institute of Ontario, University Of Guelph, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - KJ767247
+            - 'False'
+            - Yeh,S.D. von Grotthuss,M. Gandasetiawan,K.A. Jayasekera,S. Xia,X.Q. Chan,C. Jayaswal,V. Ranz,J.M.
+            - Functional Divergence of the miRNA Transcriptome at the Onset of Drosophila Metamorphosis
+            - Mol. Biol. Evol. 31 (10), 2557-2572 (2014)
+          - - KJ767247
+            - 'False'
+            - Yeh,S.-D. von Grotthuss,M. Gandasetiawan,K.A. Jayasekera,S. Xia,X.-Q. Chan,C. Jayaswal,V. Ranz,J.M.
+            - Direct Submission
+            - Submitted (30-APR-2014) Ecology and Evolutionary Biology, University of California, Irvine, 321 Steinhaus Hall, Irvine, CA 92697-2525, USA
+        - - - MK251433
+            - 'False'
+            - De Araujo,L.I.
+            - Direct Submission
+            - Submitted (04-DEC-2018) Conservation Ecology and Entomology, Stellenbosch University, Js Marais Building, Victoria Street, Cape Town, Western Cape 7602, South Africa
+        flag4:
+        - Flag 4A
+        explanations:
+        - 'Outcome: Reference sequences are from diverse sources and therefore likely to be reliable. Reasoning: Matching sequence records for this species are from >5 independent sources.'
   - name: Drosophila mauritiana
     assertions:
     - id: title
@@ -320,6 +3085,24 @@ components:
       type: list
       value:
       - '1'
+    - id: details
+      type: exact
+      value:
+        sources:
+        - - - HM630761
+            - 'False'
+            - Nunes,M.D. Orozco-Ter Wengel,P. Kreissl,M. Schlotterer,C.
+            - Multiple hybridization events between Drosophila simulans and Drosophila mauritiana are supported by mtDNA introgression
+            - Mol. Ecol. 19 (21), 4695-4707 (2010)
+          - - HM630761
+            - 'False'
+            - Nunes,M.D. Orozco-Ter Wengel,P. Kreissl,M. Schlotterer,C.
+            - Direct Submission
+            - Submitted (23-JUN-2010) Institut fuer Populationsgenetik, Veterinaermedizinische Universitaet Wien, Veterinaerplatz 1, Wien, Wien 1210, Austria
+        flag4:
+        - Flag 4B
+        explanations:
+        - 'Outcome: Reference sequence sources lack diversity and may therefore be unreliable. Reasoning: Matching sequence records for this species have only 1-5 independent sources.'
 - id: blast_modal
   assertions:
   - id: title
@@ -355,30 +3138,614 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Insecta
-  - id: order
-    type: contains
-    value: Diptera
-  - id: family
-    type: contains
-    value: Drosophilidae
-  - id: genus
-    type: contains
-    value: Drosophila
-  - id: species
-    type: contains
-    value: Drosophila simulans
+  - id: selected_rows
+    type: exact
+    value:
+    - - '65'
+      - HM630761
+      - Drosophila mauritiana isolate MAU17 cytochrome c oxidase subunit I gene, partial cds; mitochondrial
+      - '509'
+      - 100.0%
+      - '1009.46'
+      - '0.00e+00'
+      - 72.0%
+    - - '96'
+      - M57908
+      - Drosophila sechellia mitochondrial cytochrome c oxidase subunit I (COI) gene, Trp-, Cys-, and Tyr- tRNA genes, NADH dehydrogenase subunit 2 (ND2) gene, 3' end
+      - '682'
+      - 96.3%
+      - '1154.17'
+      - '0.00e+00'
+      - 96.5%
+    - - '187'
+      - PP145070
+      - Drosophila hydei isolate LS2021_L2.524F cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '646'
+      - 94.3%
+      - '987.659'
+      - '0.00e+00'
+      - 91.4%
+    - - '189'
+      - OK380915
+      - Drosophila melanogaster isolate C14 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '634'
+      - 94.3%
+      - '971.801'
+      - '0.00e+00'
+      - 89.7%
+    - - '195'
+      - OR732280
+      - Eucampsipoda madagascarensis voucher MIZ312-EM-M28 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '560'
+      - 94.3%
+      - '856.83'
+      - '0.00e+00'
+      - 79.2%
+    - - '274'
+      - NC_028518
+      - Drosophila formosana mitochondrion, complete genome
+      - '682'
+      - 94.1%
+      - '1035.23'
+      - '0.00e+00'
+      - 96.5%
+    - - '303'
+      - MT806963
+      - Drosophila sp. DKU Bio203L.S20.PC3C voucher Duke.Bio203L.S20.PC3C cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '623'
+      - 94.1%
+      - '942.067'
+      - '0.00e+00'
+      - 88.1%
+    - - '318'
+      - OR131588
+      - Drosophila ananassae isolate My1 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '567'
+      - 94.0%
+      - '854.847'
+      - '0.00e+00'
+      - 80.2%
+    - - '321'
+      - KM383863
+      - Hetaerina titia isolate 1 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 93.9%
+      - '987.659'
+      - '0.00e+00'
+      - 93.1%
+    - - '327'
+      - EU567206
+      - Rhopalosoma nearcticum cytochrome c oxidase subunit I (cox1) gene, partial cds; mitochondrial
+      - '648'
+      - 93.8%
+      - '967.836'
+      - '0.00e+00'
+      - 91.7%
+    - - '330'
+      - MG605150
+      - Drosophila biarmipes voucher drobia1 cytochrome c oxidase subunit 1 gene, partial cds; mitochondrial
+      - '680'
+      - 91.8%
+      - '904.404'
+      - '0.00e+00'
+      - 96.2%
+    - - '331'
+      - KF312635
+      - Drosophila suzukii haplotype Hap45 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '633'
+      - 91.8%
+      - '842.954'
+      - '0.00e+00'
+      - 89.5%
+    - - '368'
+      - MK659835
+      - Drosophila pandora voucher DPAND20180902 mitochondrion, complete genome
+      - '682'
+      - 91.3%
+      - '884.581'
+      - '0.00e+00'
+      - 96.5%
+    - - '370'
+      - LC194107
+      - 'Hirtodrosophila quadrivittata mitochondrial COX1 gene for cytochrome c oxidase subunit 1, partial cds, isolate: 369-79'
+      - '681'
+      - 91.3%
+      - '882.599'
+      - '0.00e+00'
+      - 96.3%
+    - - '375'
+      - KJ500313
+      - Drosophila subpulchrella isolate DD6 cytochrome oxidase subunit 1 gene, partial cds; mitochondrial
+      - '676'
+      - 91.3%
+      - '872.688'
+      - '0.00e+00'
+      - 95.6%
+    - - '462'
+      - JQ679121
+      - Drosophila erecta cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '682'
+      - 91.1%
+      - '868.723'
+      - '0.00e+00'
+      - 96.5%
+    - - '487'
+      - MK659841
+      - Drosophila serrata voucher DSERR20180902 mitochondrion, complete genome
+      - '682'
+      - 90.9%
+      - '860.794'
+      - '0.00e+00'
+      - 96.5%
+    - - '491'
+      - LC057191
+      - 'Drosophila pseudotakahashii mitochondrial COI gene for cytochrome oxidase subunit I, partial cds, strain: 14022-0301.00'
+      - '677'
+      - 90.8%
+      - '850.883'
+      - '0.00e+00'
+      - 95.8%
+    - - '494'
+      - JX887679
+      - Leucophenga sp. HWC-2012n voucher DIP121956 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '682'
+      - 90.6%
+      - '844.936'
+      - '0.00e+00'
+      - 96.5%
+    - - '500'
+      - OK037194
+      - Drosophila atripex isolate Malay_carrier_of_Spiroplasma cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '680'
+      - 90.6%
+      - '840.972'
+      - '0.00e+00'
+      - 96.2%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: AF200841
+      alignment: 'HSP 1/1 Alignment length: 682 Identity: 100% E-value: 0 Bitscore: 1352.4 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2185 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2265 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC Query 161 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2345 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT Query 241 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC
+        TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2425 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2505 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2585 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT Query 481 CCAAATCCAC CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2665 CCAAATCCAC
+        CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT Query 561 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2745 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG Query 641 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT AT |||||||||| |||||||||| |||||||||| |||||||||| || Sbjct 2825 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT AT'
+      rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila simulans
+    - accession: HM630761
+      alignment: 'HSP 1/1 Alignment length: 509 Identity: 100% E-value: 0 Bitscore: 1009.46 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 509 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 589 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC Query 161 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 669 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT Query 241 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC
+        TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 749 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 829 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 909 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT Query 481 CCAAATCCAC CAATTATAAT AGGTATAAC |||||||||| |||||||||| ||||||||| Sbjct 989 CCAAATCCAC CAATTATAAT AGGTATAAC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila mauritiana
+      rank: 65
+    - accession: M57908
+      alignment: 'HSP 1/1 Alignment length: 682 Identity: 96.3% E-value: 0 Bitscore: 1154.17 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| Sbjct 1744 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTAT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC |||||||||| |||||||||| ||||||| || ||||||||| |||||||| | |||||||||| |||||||| |||||||||| Sbjct 1824 ATCTGTTAAT AATATAGTAA TAGCTCCCGC TAATACTGGC AATGATAACA GTAATAATAA GGCAGTAATA ACTACTGATC Query 161 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT |||||||||| |||||| ||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1904 AAACAAATAA AGGTATACGA TCTAATGAAA TTCCTGTTGA TCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT Query 241 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC
+        TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA |||||||| | ||||||| || ||| |||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| Sbjct 1984 AGAATTGAAG AAATTCCAGC TAAATGTAAA GAAAAAATAG CTAAATCAAC TGAAGCTCCA CCATGGGCAA TTCCAGCAGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG ||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| Sbjct 2064 TAAAGGTGGA TAAACAGTTC ATCCTGTTCC AGCTCCGTTT TCAACTATTC TTCTTACTAA TAATAAAGAA AGAGCAGGGG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT |||||||||| |||||||||| |||||||||| | |||||||| ||||||||| |||||||||| ||||||| || |||||||||| Sbjct 2144 GTAGTAATCA AAATCTTATA TTATTTATTC GTGGGAATGC TATATCAGGA GCACCTAATA TTAAAGGTAC TAATCAATTT Query 481 CCAAATCCAC CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2224 CCGAATCCAC
+        CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT Query 561 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG ||| |||||| || ||||||| ||||||| || ||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 2304 TTGATCATCT CCAATTAATG CTCCAGGGTG ACCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATTCCAG Query 641 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT AT |||| ||||| |||||||||| |||||||||| |||||||||| || Sbjct 2384 CTCAGGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT AT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila sechellia
+      rank: 96
+    - accession: PP145070
+      alignment: 'HSP 1/1 Alignment length: 646 Identity: 94.3% E-value: 0 Bitscore: 987.659 Query 37 TCTCCTCCTC CAGCTGGGTC AAAAAATGAT GTGTTTAAAT TTCGATCTGT TAATAATATA GTAATAGCTC CAGCTAATAC |||||||||| | |||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| | |||| ||| Sbjct 650 TCTCCTCCTC CCGCTGGGTC AAAAAATGAT GTATTTAAAT TTCGATCTGT TAATAATATA GTAATAGCTC CTGCTAGTAC Query 117 TGGTAATGAT AAAAGTAATA ATAAAGCAGT AATTACTACT GATCAAACAA ATAAAGGTAT TCGATCTAAT GAAATTCCTG ||| | |||| || | ||||| |||||||||| ||| |||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 730 TGGAAGTGAT AATAATAATA ATAAAGCAGT AATAACTACT GATCAAACAA ATAAAGGTAT ACGATCTAAT GAAATTCCTG Query 197 TTGACCGTAT ATTAATTACA GTTGTAATAA AATTTACAGC TCCTAGAATT GAGGAAATTC CCGCTAAGTG TAAAGAAAAA |||| ||||| |||||||||| |||||||||| |||||||||| ||||| |||| || ||||||| | ||||| || || ||||||| Sbjct 810 TTGATCGTAT ATTAATTACA GTTGTAATAA AATTTACAGC TCCTAAAATT GAAGAAATTC CTGCTAAATG TAGAGAAAAA Query 277 ATAGCTAAAT CAACTGAAGC TCCACCGTGG GCAATTCCAG CAGATAAAGG
+        TGGGTAAACA GTTCATCCTG TCCCAGCTCC |||||||||| |||||||||| |||||| || |||||||||| | |||| ||| ||| |||||| |||||||||| |||||||||| Sbjct 890 ATAGCTAAAT CAACTGAAGC TCCACCATGA GCAATTCCAG CGGATAGAGG TGGATAAACA GTTCATCCTG TCCCAGCTCC Query 357 GTTTTCAACT ATTCTTCTCA CTAATAATAA AGAAAGAGCA GGGGGTAGTA ATCAAAATCT TATATTATTT ATTCGCGGGA ||||||||| ||||| || | |||||| ||| |||||||||| || ||||| | ||||||||| |||||||||| ||||| |||| Sbjct 970 ATTTTCAACT ATTCTACTTA CTAATAGTAA AGAAAGAGCA GGAGGTAGAA GTCAAAATCT TATATTATTT ATTCGTGGGA Query 437 ATGCTATATC AGGGGCACCT AATATTAAAG GCACTAATCA ATTTCCAAAT CCACCAATTA TAATAGGTAT AACTATAAAA |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1050 ATGCTATATC AGGAGCACCT AATATTAAAG GCACTAATCA ATTTCCAAAT CCACCAATTA TAATAGGTAT AACTATAAAA Query 517 AAAATTATAA TAAAAGCATG TGCAGTTACA ATTACATTAT AAATTTGGTC ATCTCCGATT AATGCTCCAG GATGTCCTAA |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||| ||| |||||||||| |||||||||| Sbjct 1130 AAAATTATAA TAAAAGCATG
+        TGCAGTTACA ATTACATTAT AAATTTGATC ATCTCCAATT AATGCTCCAG GATGTCCTAA Query 597 TTCGGCTCGA ATTAAAATTC TTAATGATGT TCCGACTATC CCAGCTCAAG CTCCAAAGAT AAAATATAAA GTTCCAATAT ||| |||||| |||||||||| |||| ||||| ||| ||||| |||||||||| ||||||| || |||||||||| |||||||||| Sbjct 1210 TTCAGCTCGA ATTAAAATTC TTAAAGATGT TCCAACTATT CCAGCTCAAG CTCCAAAAAT AAAATATAAA GTTCCAATAT Query 677 CTTTAT |||||| Sbjct 1290 CTTTAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila hydei
+      rank: 187
+    - accession: OK380915
+      alignment: 'HSP 1/1 Alignment length: 634 Identity: 94.3% E-value: 0 Bitscore: 971.801 Query 49 GCTGGGTCAA AAAATGATGT GTTTAAATTT CGATCTGTTA ATAATATAGT AATAGCTCCA GCTAATACTG GTAATGATAA |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| |||| ||||| | | |||||| Sbjct 634 GCTGGGTCAA AAAATGATGT ATTTAAATTT CGATCTGTTA ATAATATAGT AATAGCTCCT GCTAGTACTG GAAGTGATAA Query 129 AAGTAATAAT AAAGCAGTAA TTACTACTGA TCAAACAAAT AAAGGTATTC GATCTAATGA AATTCCTGTT GACCGTATAT | ||||||| |||||||||| | |||||||| |||||||||| |||||||| | |||||||||| |||||||||| || ||||||| Sbjct 714 TAATAATAAT AAAGCAGTAA TAACTACTGA TCAAACAAAT AAAGGTATAC GATCTAATGA AATTCCTGTT GATCGTATAT Query 209 TAATTACAGT TGTAATAAAA TTTACAGCTC CTAGAATTGA GGAAATTCCC GCTAAGTGTA AAGAAAAAAT AGCTAAATCA |||||||||| |||||||||| |||||||||| ||| |||||| |||||||| ||||| |||| ||||||||| |||||||||| Sbjct 794 TAATTACAGT TGTAATAAAA TTTACAGCTC CTAAAATTGA AGAAATTCCT GCTAAATGTA GAGAAAAAAT AGCTAAATCA Query 289 ACTGAAGCTC CACCGTGGGC AATTCCAGCA GATAAAGGTG GGTAAACAGT
+        TCATCCTGTC CCAGCTCCGT TTTCAACTAT |||||||||| |||| || || ||||||||| |||| ||||| | |||||||| |||||||||| |||||||| | |||||||||| Sbjct 874 ACTGAAGCTC CACCATGAGC AATTCCAGCG GATAGAGGTG GATAAACAGT TCATCCTGTC CCAGCTCCAT TTTCAACTAT Query 369 TCTTCTCACT AATAATAAAG AAAGAGCAGG GGGTAGTAAT CAAAATCTTA TATTATTTAT TCGCGGGAAT GCTATATCAG ||| || ||| |||| ||||| |||||||||| ||||| | | |||||||||| |||||||||| ||| |||||| |||||||||| Sbjct 954 TCTACTTACT AATAGTAAAG AAAGAGCAGG AGGTAGAAGT CAAAATCTTA TATTATTTAT TCGTGGGAAT GCTATATCAG Query 449 GGGCACCTAA TATTAAAGGC ACTAATCAAT TTCCAAATCC ACCAATTATA ATAGGTATAA CTATAAAAAA AATTATAATA | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1034 GAGCACCTAA TATTAAAGGC ACTAATCAAT TTCCAAATCC ACCAATTATA ATAGGTATAA CTATAAAAAA AATTATAATA Query 529 AAAGCATGTG CAGTTACAAT TACATTATAA ATTTGGTCAT CTCCGATTAA TGCTCCAGGA TGTCCTAATT CGGCTCGAAT |||||||||| |||||||||| |||||||||| ||||| |||| |||| ||||| |||||||||| |||||||||| | |||||||| Sbjct 1114 AAAGCATGTG
+        CAGTTACAAT TACATTATAA ATTTGATCAT CTCCAATTAA TGCTCCAGGA TGTCCTAATT CAGCTCGAAT Query 609 TAAAATTCTT AATGATGTTC CGACTATCCC AGCTCAAGCT CCAAAGATAA AATATAAAGT TCCAATATCT TTAT |||||||||| || ||||||| | ||||| || |||||||||| ||||| |||| |||||||||| |||||||||| |||| Sbjct 1194 TAAAATTCTT AAAGATGTTC CAACTATTCC AGCTCAAGCT CCAAAAATAA AATATAAAGT TCCAATATCT TTAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila melanogaster
+      rank: 189
+    - accession: OR732280
+      alignment: 'HSP 1/1 Alignment length: 560 Identity: 94.3% E-value: 0 Bitscore: 856.83 Query 123 TGATAAAAGT AATAATAAAG CAGTAATTAC TACTGATCAA ACAAATAAAG GTATTCGATC TAATGAAATT CCTGTTGACC |||||| | | |||||||||| ||||||| || |||||||||| |||||||||| |||| ||||| |||||||||| |||||||| | Sbjct 561 TGATAATAAT AATAATAAAG CAGTAATAAC TACTGATCAA ACAAATAAAG GTATACGATC TAATGAAATT CCTGTTGATC Query 203 GTATATTAAT TACAGTTGTA ATAAAATTTA CAGCTCCTAG AATTGAGGAA ATTCCCGCTA AGTGTAAAGA AAAAATAGCT |||||||||| |||||||||| |||||||||| ||||||||| |||||| ||| || || |||| | |||| ||| |||||||||| Sbjct 641 GTATATTAAT TACAGTTGTA ATAAAATTTA CAGCTCCTAA AATTGAAGAA ATCCCTGCTA AATGTAGAGA AAAAATAGCT Query 283 AAATCAACTG AAGCTCCACC GTGGGCAATT CCAGCAGATA AAGGTGGGTA AACAGTTCAT CCTGTCCCAG CTCCGTTTTC |||||||||| |||||||||| || |||||| ||||| |||| ||||||| || |||||||||| ||||| |||| |||| ||||| Sbjct 721 AAATCAACTG AAGCTCCACC ATGAGCAATT CCAGCGGATA AAGGTGGATA AACAGTTCAT CCTGTTCCAG CTCCATTTTC Query 363 AACTATTCTT CTCACTAATA ATAAAGAAAG AGCAGGGGGT AGTAATCAAA
+        ATCTTATATT ATTTATTCGC GGGAATGCTA ||||||||| || ||||||| ||||||||| |||||| ||| |||| ||||| |||||||||| ||||||||| |||||||||| Sbjct 801 AACTATTCTA CTTACTAATA GTAAAGAAAG AGCAGGAGGT AGTAGTCAAA ATCTTATATT ATTTATTCGT GGGAATGCTA Query 443 TATCAGGGGC ACCTAATATT AAAGGCACTA ATCAATTTCC AAATCCACCA ATTATAATAG GTATAACTAT AAAAAAAATT ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 881 TATCAGGAGC ACCTAATATT AAAGGCACTA ATCAATTTCC AAATCCACCA ATTATAATAG GTATAACCAT AAAAAAAATT Query 523 ATAATAAAAG CATGTGCAGT TACAATTACA TTATAAATTT GGTCATCTCC GATTAATGCT CCAGGATGTC CTAATTCGGC |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| ||||||||| |||||||||| ||||||| || Sbjct 961 ATAATAAAAG CATGTGCAGT TACAATTACA TTATAAATTT GATCATCTCC AATTAATGCT CCAGGATGTC CTAATTCAGC Query 603 TCGAATTAAA ATTCTTAATG ATGTTCCGAC TATCCCAGCT CAAGCTCCAA AGATAAAATA TAAAGTTCCA ATATCTTTAT |||||||||| |||||||| | ||||||| || ||| |||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 1041 TCGAATTAAA ATTCTTAAAG
+        ATGTTCCAAC TATTCCAGCT CAAGCTCCAA AAATAAAATA TAAAGTTCCA ATATCTTTAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Nycteribiidae
+      - - Genus
+        - Eucampsipoda
+      - - Species
+        - Eucampsipoda madagascarensis
+      rank: 195
+    - accession: NC_028518
+      alignment: 'HSP 1/1 Alignment length: 682 Identity: 94.1% E-value: 0 Bitscore: 1035.23 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| ||| |||||| ||||| |||| ||||||| || |||||||||| |||||||| | |||||||||| Sbjct 2200 CCAAAAAATC AAAATAAATG TTGATATAAA ATAGGATCTC CTCCTCCCGC TGGGTCAAAA AATGATGTAT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC |||||||||| |||||||||| ||||||| || || |||||| | |||||| | ||||||||| ||||||||| |||||||||| Sbjct 2280 ATCTGTTAAT AATATAGTAA TAGCTCCTGC TAGTACTGGA AGTGATAATA ATAATAATAA AGCAGTAATA ACTACTGATC Query 161 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT |||||||||| |||||| ||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2360 AAACAAATAA AGGTATACGA TCTAATGAAA TTCCTGTTGA TCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT Query 241 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC
+        TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA | |||||| | |||| || || ||| |||| | |||||||||| |||||||||| |||||||||| || || |||| ||||||| || Sbjct 2440 AAAATTGAAG AAATCCCTGC TAAATGTAGA GAAAAAATAG CTAAATCAAC TGAAGCTCCA CCATGAGCAA TTCCAGCGGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG ||||||||| |||||||||| ||||||| || |||||| ||| |||||||||| | || ||||| || ||||||| |||||||| | Sbjct 2520 TAAAGGTGGA TAAACAGTTC ATCCTGTTCC AGCTCCATTT TCAACTATTC TACTTACTAA TAGTAAAGAA AGAGCAGGAG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT |||||| ||| |||||||||| |||||||||| | |||||||| ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2600 GTAGTAGTCA AAATCTTATA TTATTTATTC GTGGGAATGC TATATCAGGA GCACCTAATA TTAAAGGCAC TAATCAATTT Query 481 CCAAATCCAC CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2680 CCAAATCCAC
+        CAATTATAAT AGGTATAACC ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT Query 561 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG ||| |||||| || ||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||| ||||| |||| Sbjct 2760 TTGATCATCT CCAATTAATG CTCCAGGATG TCCTAATTCA GCTCGAATTA AAATTCTTAA AGATGTTCCA ACTATTCCAG Query 641 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT AT |||||||||| ||| |||||| |||||||||| |||||||||| || Sbjct 2840 CTCAAGCTCC AAAAATAAAA TATAAAGTTC CAATATCTTT AT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila formosana
+      rank: 274
+    - accession: MT806963
+      alignment: 'HSP 1/1 Alignment length: 623 Identity: 94.1% E-value: 0 Bitscore: 942.067 Query 12 AAATAAATGT TGGTATAAAA TAGGGTCTCC TCCTCCAGCT GGGTCAAAAA ATGATGTGTT TAAATTTCGA TCTGTTAATA |||||||||| |||||||||| |||| ||||| |||||| ||| |||||||||| ||||||| || |||||||||| |||||||||| Sbjct 623 AAATAAATGT TGGTATAAAA TAGGATCTCC TCCTCCCGCT GGGTCAAAAA ATGATGTATT TAAATTTCGA TCTGTTAATA Query 92 ATATAGTAAT AGCTCCAGCT AATACTGGTA ATGATAAAAG TAATAATAAA GCAGTAATTA CTACTGATCA AACAAATAAA |||||||||| |||||| ||| | |||||| | |||||| | |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 703 ATATAGTAAT AGCTCCTGCT AGTACTGGAA GTGATAATAA TAATAATAAA GCAGTAATAA CTACTGATCA AACAAATAAA Query 172 GGTATTCGAT CTAATGAAAT TCCTGTTGAC CGTATATTAA TTACAGTTGT AATAAAATTT ACAGCTCCTA GAATTGAGGA ||||| |||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 783 GGTATACGAT CTAATGAAAT TCCTGTTGAT CGTATATTAA TTACAGTTGT AATAAAATTT ACAGCTCCTA AAATTGAAGA Query 252 AATTCCCGCT AAGTGTAAAG AAAAAATAGC TAAATCAACT GAAGCTCCAC
+        CGTGGGCAAT TCCAGCAGAT AAAGGTGGGT |||||| ||| || |||| || |||||||||| |||||||||| |||||||||| | || ||||| |||||| ||| | |||||| | Sbjct 863 AATTCCTGCT AAATGTAGAG AAAAAATAGC TAAATCAACT GAAGCTCCAC CATGAGCAAT TCCAGCGGAT AGAGGTGGAT Query 332 AAACAGTTCA TCCTGTCCCA GCTCCGTTTT CAACTATTCT TCTCACTAAT AATAAAGAAA GAGCAGGGGG TAGTAATCAA |||||||||| |||||||||| ||||| |||| |||||||||| || |||||| | |||||||| ||||||| || ||| | |||| Sbjct 943 AAACAGTTCA TCCTGTCCCA GCTCCATTTT CAACTATTCT ACTTACTAAT AGTAAAGAAA GAGCAGGAGG TAGAAGTCAA Query 412 AATCTTATAT TATTTATTCG CGGGAATGCT ATATCAGGGG CACCTAATAT TAAAGGCACT AATCAATTTC CAAATCCACC |||||||||| |||||||||| ||||||||| |||||||| | |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 1023 AATCTTATAT TATTTATTCG TGGGAATGCT ATATCAGGAG CACCTAATAT TAAAGGTACT AATCAATTTC CAAATCCACC Query 492 AATTATAATA GGTATAACTA TAAAAAAAAT TATAATAAAA GCATGTGCAG TTACAATTAC ATTATAAATT TGGTCATCTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| Sbjct 1103 AATTATAATA
+        GGTATAACTA TAAAAAAAAT TATAATAAAA GCATGTGCAG TTACAATTAC ATTATAAATT TGATCATCTC Query 572 CGATTAATGC TCCAGGATGT CCTAATTCGG CTCGAATTAA AATTCTTAAT GATGTTCCGA CTA | |||||||| |||||||||| |||||||| | |||||||||| ||||||||| |||||||| | ||| Sbjct 1183 CAATTAATGC TCCAGGATGT CCTAATTCAG CTCGAATTAA AATTCTTAAA GATGTTCCAA CTA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila sp. DKU Bio203L.S20.PC3C
+      rank: 303
+    - accession: OR131588
+      alignment: 'HSP 1/1 Alignment length: 567 Identity: 94% E-value: 0 Bitscore: 854.847 Query 10 CAAAATAAAT GTTGGTATAA AATAGGGTCT CCTCCTCCAG CTGGGTCAAA AAATGATGTG TTTAAATTTC GATCTGTTAA |||||||||| |||||||||| |||||| ||| |||||||| | |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 567 CAAAATAAAT GTTGGTATAA AATAGGATCT CCTCCTCCCG CTGGGTCAAA AAATGATGTA TTTAAATTTC GATCTGTTAA Query 90 TAATATAGTA ATAGCTCCAG CTAATACTGG TAATGATAAA AGTAATAATA AAGCAGTAAT TACTACTGAT CAAACAAATA |||||||||| |||||||| | ||| |||||| | |||||| | |||||||| |||||||||| ||||||||| |||||||||| Sbjct 647 TAATATAGTA ATAGCTCCTG CTAGTACTGG AAGTGATAAT AATAATAATA AAGCAGTAAT AACTACTGAT CAAACAAATA Query 170 AAGGTATTCG ATCTAATGAA ATTCCTGTTG ACCGTATATT AATTACAGTT GTAATAAAAT TTACAGCTCC TAGAATTGAG ||||||| || |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| || |||||| Sbjct 727 AAGGTATACG ATCTAATGAA ATTCCTGTTG ATCGTATATT AATTACAGTT GTAATAAAAT TTACAGCTCC TAAAATTGAA Query 250 GAAATTCCCG CTAAGTGTAA AGAAAAAATA GCTAAATCAA CTGAAGCTCC ACCGTGGGCA
+        ATTCCAGCAG ATAAAGGTGG |||||||| | |||| |||| |||||||||| |||||||||| |||||||||| || || ||| |||||||| | ||| |||||| Sbjct 807 GAAATTCCTG CTAAATGTAG AGAAAAAATA GCTAAATCAA CTGAAGCTCC CCCATGAGCA ATTCCAGCGG ATAGAGGTGG Query 330 GTAAACAGTT CATCCTGTCC CAGCTCCGTT TTCAACTATT CTTCTCACTA ATAATAAAGA AAGAGCAGGG GGTAGTAATC ||||||||| |||||||||| ||||||| || |||||||||| || || |||| ||| |||||| ||||||||| ||||| | || Sbjct 887 ATAAACAGTT CATCCTGTCC CAGCTCCATT TTCAACTATT CTACTTACTA ATAGTAAAGA AAGAGCAGGA GGTAGAAGTC Query 410 AAAATCTTAT ATTATTTATT CGCGGGAATG CTATATCAGG GGCACCTAAT ATTAAAGGCA CTAATCAATT TCCAAATCCA |||||||||| |||||||||| || ||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 967 AAAATCTTAT ATTATTTATT CGTGGGAATG CTATATCAGG AGCACCTAAT ATTAAAGGCA CTAATCAATT TCCAAATCCA Query 490 CCAATTATAA TAGGTATAAC TATAAAAAAA ATTATAATAA AAGCATGTGC AGTTACAATT ACATTATAAA TTTGGTCATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 1047 CCAATTATAA TAGGTATAAC TATAAAAAAA
+        ATTATAATAA AAGCATGTGC AGTTACAATT ACATTATAAA TTTGATCATC Query 570 TCCGATT ||| ||| Sbjct 1127 TCCAATT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila ananassae
+      rank: 318
+    - accession: KM383863
+      alignment: 'HSP 1/1 Alignment length: 658 Identity: 93.89999999999999% E-value: 0 Bitscore: 987.659 Query 12 AAATAAATGT TGGTATAAAA TAGGGTCTCC TCCTCCAGCT GGGTCAAAAA ATGATGTGTT TAAATTTCGA TCTGTTAATA |||||||||| || ||||||| |||| ||||| |||||| ||| |||||||||| ||||||| || |||||||||| |||||||||| Sbjct 658 AAATAAATGT TGATATAAAA TAGGATCTCC TCCTCCCGCT GGGTCAAAAA ATGATGTATT TAAATTTCGA TCTGTTAATA Query 92 ATATAGTAAT AGCTCCAGCT AATACTGGTA ATGATAAAAG TAATAATAAA GCAGTAATTA CTACTGATCA AACAAATAAA |||||||||| |||||| ||| | |||||| | |||||| | |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 738 ATATAGTAAT AGCTCCTGCT AGTACTGGAA GTGATAATAA TAATAATAAA GCAGTAATAA CTACTGATCA AACAAATAAA Query 172 GGTATTCGAT CTAATGAAAT TCCTGTTGAC CGTATATTAA TTACAGTTGT AATAAAATTT ACAGCTCCTA GAATTGAGGA ||||| |||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 818 GGTATACGAT CTAATGAAAT TCCTGTTGAT CGTATATTAA TTACAGTTGT AATAAAATTT ACAGCTCCTA AAATTGAAGA Query 252 AATTCCCGCT AAGTGTAAAG AAAAAATAGC TAAATCAACT
+        GAAGCTCCAC CGTGGGCAAT TCCAGCAGAT AAAGGTGGGT ||| || ||| || |||| || |||||||||| |||||||||| |||||||||| | || ||||| |||||| ||| |||||||| | Sbjct 898 AATCCCTGCT AAATGTAGAG AAAAAATAGC TAAATCAACT GAAGCTCCAC CATGAGCAAT TCCAGCGGAT AAAGGTGGAT Query 332 AAACAGTTCA TCCTGTCCCA GCTCCGTTTT CAACTATTCT TCTCACTAAT AATAAAGAAA GAGCAGGGGG TAGTAATCAA |||||||||| |||||| ||| ||||| |||| |||||||||| || |||||| | |||||||| ||||||| || ||||| |||| Sbjct 978 AAACAGTTCA TCCTGTTCCA GCTCCATTTT CAACTATTCT ACTTACTAAT AGTAAAGAAA GAGCAGGAGG TAGTAGTCAA Query 412 AATCTTATAT TATTTATTCG CGGGAATGCT ATATCAGGGG CACCTAATAT TAAAGGCACT AATCAATTTC CAAATCCACC |||||||||| |||||||||| ||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1058 AATCTTATAT TATTTATTCG TGGGAATGCT ATATCAGGAG CACCTAATAT TAAAGGCACT AATCAATTTC CAAATCCACC Query 492 AATTATAATA GGTATAACTA TAAAAAAAAT TATAATAAAA GCATGTGCAG TTACAATTAC ATTATAAATT TGGTCATCTC |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| Sbjct 1138
+        AATTATAATA GGTATAACCA TAAAAAAAAT TATAATAAAA GCATGTGCAG TTACAATTAC ATTATAAATT TGATCATCTC Query 572 CGATTAATGC TCCAGGATGT CCTAATTCGG CTCGAATTAA AATTCTTAAT GATGTTCCGA CTATCCCAGC TCAAGCTCCA | |||||||| |||||||||| |||||||| | |||||||||| ||||||||| |||||||| | |||| ||||| |||||||||| Sbjct 1218 CAATTAATGC TCCAGGATGT CCTAATTCAG CTCGAATTAA AATTCTTAAA GATGTTCCAA CTATTCCAGC TCAAGCTCCA Query 652 AAGATAAAAT ATAAAGTT || ||||||| |||||||| Sbjct 1298 AAAATAAAAT ATAAAGTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Odonata
+      - - Family
+        - Calopterygidae
+      - - Genus
+        - Hetaerina
+      - - Species
+        - Hetaerina titia
+      rank: 321
+    - accession: EU567206
+      alignment: 'HSP 1/1 Alignment length: 648 Identity: 93.8% E-value: 0 Bitscore: 967.836 Query 12 AAATAAATGT TGGTATAAAA TAGGGTCTCC TCCTCCAGCT GGGTCAAAAA ATGATGTGTT TAAATTTCGA TCTGTTAATA |||||||||| || ||||||| |||| ||||| |||||| ||| |||||||||| ||||||| || |||||||||| |||||||||| Sbjct 648 AAATAAATGT TGATATAAAA TAGGATCTCC TCCTCCCGCT GGGTCAAAAA ATGATGTATT TAAATTTCGA TCTGTTAATA Query 92 ATATAGTAAT AGCTCCAGCT AATACTGGTA ATGATAAAAG TAATAATAAA GCAGTAATTA CTACTGATCA AACAAATAAA |||||||||| |||||| ||| | |||||| | |||||| | |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 728 ATATAGTAAT AGCTCCTGCT AGTACTGGAA GTGATAATAA TAATAATAAA GCAGTAATAA CTACTGATCA AACAAATAAA Query 172 GGTATTCGAT CTAATGAAAT TCCTGTTGAC CGTATATTAA TTACAGTTGT AATAAAATTT ACAGCTCCTA GAATTGAGGA ||||| |||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 808 GGTATACGAT CTAATGAAAT TCCTGTTGAT CGTATATTAA TTACAGTTGT AATAAAATTT ACAGCTCCTA AAATTGAAGA Query 252 AATTCCCGCT AAGTGTAAAG AAAAAATAGC TAAATCAACT GAAGCTCCAC
+        CGTGGGCAAT TCCAGCAGAT AAAGGTGGGT ||| || ||| || |||| || |||||||||| |||||||||| |||||||||| | || ||||| |||||| ||| |||||||| | Sbjct 888 AATCCCTGCT AAATGTAGAG AAAAAATAGC TAAATCAACT GAAGCTCCAC CATGAGCAAT TCCAGCGGAT AAAGGTGGAT Query 332 AAACAGTTCA TCCTGTCCCA GCTCCGTTTT CAACTATTCT TCTCACTAAT AATAAAGAAA GAGCAGGGGG TAGTAATCAA |||||||||| |||||| ||| ||||| |||| |||||||||| || |||||| | |||||||| ||||||| || ||||| |||| Sbjct 968 AAACAGTTCA TCCTGTTCCA GCTCCATTTT CAACTATTCT ACTTACTAAT AGTAAAGAAA GAGCAGGAGG TAGTAGTCAA Query 412 AATCTTATAT TATTTATTCG CGGGAATGCT ATATCAGGGG CACCTAATAT TAAAGGCACT AATCAATTTC CAAATCCACC |||||||||| |||||||||| ||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1048 AATCTTATAT TATTTATTCG TGGGAATGCT ATATCAGGAG CACCTAATAT TAAAGGCACT AATCAATTTC CAAATCCACC Query 492 AATTATAATA GGTATAACTA TAAAAAAAAT TATAATAAAA GCATGTGCAG TTACAATTAC ATTATAAATT TGGTCATCTC |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| Sbjct 1128 AATTATAATA
+        GGTATAACCA TAAAAAAAAT TATAATAAAA GCATGTGCAG TTACAATTAC ATTATAAATT TGATCATCTC Query 572 CGATTAATGC TCCAGGATGT CCTAATTCGG CTCGAATTAA AATTCTTAAT GATGTTCCGA CTATCCCAGC TCAAGCTCCA | |||||||| |||||||||| |||||||| | |||||||||| ||||||||| |||||||| | |||| ||||| |||||||||| Sbjct 1208 CAATTAATGC TCCAGGATGT CCTAATTCAG CTCGAATTAA AATTCTTAAA GATGTTCCAA CTATTCCAGC TCAAGCTCCA Query 652 AAGATAAA || ||||| Sbjct 1288 AAAATAAA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Hymenoptera
+      - - Family
+        - Rhopalosomatidae
+      - - Genus
+        - Rhopalosoma
+      - - Species
+        - Rhopalosoma nearcticum
+      rank: 327
+    - accession: MG605150
+      alignment: 'HSP 1/1 Alignment length: 680 Identity: 91.8% E-value: 0 Bitscore: 904.404 Query 3 AAAAAATCAA AATAAATGTT GGTATAAAAT AGGGTCTCCT CCTCCAGCTG GGTCAAAAAA TGATGTGTTT AAATTTCGAT |||||||||| |||||||||| | |||||||| ||||||||| |||||||| | |||||||||| ||| || ||| |||||||||| Sbjct 680 AAAAAATCAA AATAAATGTT GATATAAAAT TGGGTCTCCT CCTCCAGCCG GGTCAAAAAA TGAAGTATTT AAATTTCGAT Query 83 CTGTTAATAA TATAGTAATA GCTCCAGCTA ATACTGGTAA TGATAAAAGT AATAATAAAG CAGTAATTAC TACTGATCAA |||||||||| ||||||||| |||||||||| | ||||| || |||||| | | |||||||| ||||||| || ||||||||| Sbjct 760 CTGTTAATAA CATAGTAATA GCTCCAGCTA ACACTGGCAA TGATAATAAA AGTAATAAAG CAGTAATAAC AACTGATCAA Query 163 ACAAATAAAG GTATTCGATC TAATGAAATT CCTGTTGACC GTATATTAAT TACAGTTGTA ATAAAATTTA CAGCTCCTAG |||||||||| ||||||| || ||||| ||| |||||||| | |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 840 ACAAATAAAG GTATTCGGTC TAATGTGATT CCTGTTGATC GTATATTAAT TACAGTTGTA ATAAAATTTA CAGCTCCTAA Query 243 AATTGAGGAA ATTCCCGCTA AGTGTAAAGA AAAAATAGCT AAATCAACTG AAGCTCCACC
+        GTGGGCAATT CCAGCAGATA |||||| ||| ||||| || | | |||||||| |||||| ||| |||||||||| |||||||||| || |||||| |||||||| | Sbjct 920 AATTGAAGAA ATTCCGGCCA AATGTAAAGA AAAAATTGCT AAATCAACTG AAGCTCCACC ATGAGCAATT CCAGCAGAGA Query 323 AAGGTGGGTA AACAGTTCAT CCTGTCCCAG CTCCGTTTTC AACTATTCTT CTCACTAATA ATAAAGAAAG AGCAGGGGGT ||||||||| ||| ||||| ||||| |||| |||| ||||| || |||||| |||||||||| |||||||||| |||||| ||| Sbjct 1000 GAGGTGGGTA AACCGTTCAC CCTGTTCCAG CTCCATTTTC TACCATTCTT CTCACTAATA ATAAAGAAAG AGCAGGAGGT Query 403 AGTAATCAAA ATCTTATATT ATTTATTCGC GGGAATGCTA TATCAGGGGC ACCTAATATT AAAGGCACTA ATCAATTTCC |||||||||| |||||||||| ||||||||| || ||||||| ||||||| || ||||||||| || || |||| |||||||||| Sbjct 1080 AGTAATCAAA ATCTTATATT ATTTATTCGT GGAAATGCTA TATCAGGAGC TCCTAATATT AATGGTACTA ATCAATTTCC Query 483 AAATCCACCA ATTATAATAG GTATAACTAT AAAAAAAATT ATAATAAAAG CATGTGCAGT TACAATTACA TTATAAATTT ||| || ||| |||||||||| |||| ||||| |||||||||| |||||||||| |||| ||||| ||||||||| |||||||||| Sbjct 1160 AAACCCTCCA ATTATAATAG GTATTACTAT
+        AAAAAAAATT ATAATAAAAG CATGGGCAGT AACAATTACA TTATAAATTT Query 563 GGTCATCTCC GATTAATGCT CCAGGATGTC CTAATTCGGC TCGAATTAAA ATTCTTAATG ATGTTCCGAC TATCCCAGCT | ||||| || ||||||||| || ||||||| ||||||| || |||||||||| |||||||| | ||||||| || ||| || ||| Sbjct 1240 GATCATCCCC AATTAATGCT CCTGGATGTC CTAATTCAGC TCGAATTAAA ATTCTTAAAG ATGTTCCTAC TATTCCGGCT Query 643 CAAGCTCCAA AGATAAAATA TAAAGTTCCA ATATCTTTAT |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 1320 CAAGCTCCAA AAATAAAATA TAAAGTTCCA ATATCTTTAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila biarmipes
+      rank: 330
+    - accession: KF312635
+      alignment: 'HSP 1/1 Alignment length: 633 Identity: 91.8% E-value: 0 Bitscore: 842.954 Query 3 AAAAAATCAA AATAAATGTT GGTATAAAAT AGGGTCTCCT CCTCCAGCTG GGTCAAAAAA TGATGTGTTT AAATTTCGAT |||||||||| |||||||||| |||||||||| ||| || ||| ||||| || | |||||||||| ||| || ||| |||||||||| Sbjct 633 AAAAAATCAA AATAAATGTT GGTATAAAAT AGGATCCCCT CCTCCTGCCG GGTCAAAAAA TGAGGTATTT AAATTTCGAT Query 83 CTGTTAATAA TATAGTAATA GCTCCAGCTA ATACTGGTAA TGATAAAAGT AATAATAAAG CAGTAATTAC TACTGATCAA |||||||||| |||||||||| |||||||||| ||||||||| |||||| | | |||||||| |||||||||| ||||||||| Sbjct 713 CTGTTAATAA TATAGTAATA GCTCCAGCTA GTACTGGTAA TGATAATAAA AGTAATAAAG CAGTAATTAC AACTGATCAA Query 163 ACAAATAAAG GTATTCGATC TAATGAAATT CCTGTTGACC GTATATTAAT TACAGTTGTA ATAAAATTTA CAGCTCCTAG |||||||||| ||||||| || ||||| ||| || ||||| | |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 793 ACAAATAAAG GTATTCGGTC TAATGTAATA CCAGTTGATC GTATATTAAT TACAGTTGTA ATAAAATTTA CAGCTCCTAA Query 243 AATTGAGGAA ATTCCCGCTA AGTGTAAAGA AAAAATAGCT AAATCAACTG AAGCTCCACC
+        GTGGGCAATT CCAGCAGATA |||||| ||| ||||| |||| ||||| || |||||| ||| ||||| |||| ||||||| || || |||||| |||||||| | Sbjct 873 AATTGAAGAA ATTCCGGCTA GATGTAATGA AAAAATTGCT AAATCTACTG AAGCTCCTCC ATGAGCAATT CCAGCAGAAA Query 323 AAGGTGGGTA AACAGTTCAT CCTGTCCCAG CTCCGTTTTC AACTATTCTT CTCACTAATA ATAAAGAAAG AGCAGGGGGT ||||||||| ||||||||| ||||| |||| |||||||||| ||| |||||| |||||||||| |||||||||| ||||||||| Sbjct 953 GAGGTGGGTA AACAGTTCAA CCTGTTCCAG CTCCGTTTTC AACCATTCTT CTCACTAATA ATAAAGAAAG AGCAGGGGGC Query 403 AGTAATCAAA ATCTTATATT ATTTATTCGC GGGAATGCTA TATCAGGGGC ACCTAATATT AAAGGCACTA ATCAATTTCC |||| ||||| |||||||||| ||||||||| |||||||||| |||| ||||| ||||||||| || || |||| |||||||||| Sbjct 1033 AGTAGTCAAA ATCTTATATT ATTTATTCGT GGGAATGCTA TATCTGGGGC CCCTAATATT AATGGAACTA ATCAATTTCC Query 483 AAATCCACCA ATTATAATAG GTATAACTAT AAAAAAAATT ATAATAAAAG CATGTGCAGT TACAATTACA TTATAAATTT |||||| ||| |||||||| | |||| ||||| |||||||||| |||||||||| ||||||| || ||||||||| |||||||||| Sbjct 1113 AAATCCTCCA ATTATAATTG GTATTACTAT
+        AAAAAAAATT ATAATAAAAG CATGTGCGGT AACAATTACA TTATAAATTT Query 563 GGTCATCTCC GATTAATGCT CCAGGATGTC CTAATTCGGC TCGAATTAAA ATTCTTAATG ATGTTCCGAC TAT |||||||||| ||||||||| || ||||| | ||||||| || |||||||||| ||||||| | ||||||| || ||| Sbjct 1193 GGTCATCTCC AATTAATGCT CCTGGATGAC CTAATTCAGC TCGAATTAAA ATTCTTAGAG ATGTTCCCAC TAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila suzukii
+      rank: 331
+    - accession: MK659835
+      alignment: 'HSP 1/1 Alignment length: 682 Identity: 91.3% E-value: 0 Bitscore: 884.581 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| |||||||||| || || |||| | |||||||| |||||||||| |||||||| | |||||||||| Sbjct 2198 CCAAAAAATC AAAATAAATG TTGGTATAAA ATTGGATCTC CCCCTCCAGC TGGGTCAAAA AATGATGTAT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC |||||||||| ||||| |||| |||||||||| ||||||||| || ||||||| |||||||||| ||| |||||| ||||| |||| Sbjct 2278 ATCTGTTAAT AATATGGTAA TAGCTCCAGC CAATACTGGT AAAGATAAAA GTAATAATAA AGCTGTAATT ACTACCGATC Query 161 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT |||||||||| |||||| ||| |||| | || |||| ||||| ||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 2358 AAACAAATAA AGGTATACGA TCTAGAGTAA TTCCAGTTGA TCGTATATTA ATTACTGTTG TAATAAAATT TACAGCTCCT Query 241 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC
+        TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA | |||||| | ||||||| || ||| ||||| |||||||||| ||| |||||| |||||| || || || |||| ||||||| || Sbjct 2438 AAAATTGAAG AAATTCCGGC TAAATGTAAT GAAAAAATAG CTAGATCAAC TGAAGCCCCT CCATGAGCAA TTCCAGCTGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG | ||||||| ||||| |||| | || || || |||||| ||| |||||||||| |||| ||||| ||||| |||| |||||||||| Sbjct 2518 AAGAGGTGGG TAAACTGTTC ACCCAGTACC AGCTCCATTT TCAACTATTC TTCTTACTAA TAATAGAGAA AGAGCAGGGG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT |||||||||| |||||||||| |||||||||| | |||||||| ||||||||| || ||||||| ||||||| || |||||||||| Sbjct 2598 GTAGTAATCA AAATCTTATA TTATTTATTC GTGGGAATGC TATATCAGGT GCTCCTAATA TTAAAGGAAC TAATCAATTT Query 481 CCAAATCCAC CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT |||||||| | |||||||||| |||||||| || ||||||| |||||||||| ||| ||||| |||||||| | | |||||||| Sbjct 2678 CCAAATCCTC CAATTATAAT
+        TGGTATAACC ATGAAAAAAA TTATAATAAA AGCGTGTGCT GTTACAATAA CGTTATAAAT Query 561 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG |||||||||| || ||||| | ||||||| || ||||||||| |||||||||| |||| |||| ||| ||||| ||||| |||| Sbjct 2758 TTGGTCATCT CCAATTAAAG CTCCAGGGTG TCCTAATTCA GCTCGAATTA AAATACTTAG TGAAGTTCCA ACTATTCCAG Query 641 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT AT |||||||||| ||| |||||| ||||| |||| |||||||||| || Sbjct 2838 CTCAAGCTCC AAAAATAAAA TATAATGTTC CAATATCTTT AT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila pandora
+      rank: 368
+    - accession: LC194107
+      alignment: 'HSP 1/1 Alignment length: 681 Identity: 91.3% E-value: 0 Bitscore: 882.599 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| ||| |||||| || || |||| |||||||||| ||||| ||| ||||| || | |||||||||| Sbjct 681 CCAAAAAATC AAAATAAATG TTGATATAAA ATTGGATCTC CTCCTCCAGC AGGGTCGAAA AATGAAGTAT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC |||||||||| ||||| |||| | |||||||| |||||||||| |||||||||| |||||||||| ||| |||||| || ||||||| Sbjct 761 ATCTGTTAAT AATATTGTAA TTGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCTGTAATT ACAACTGATC Query 161 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT | |||||||| |||||||||| ||||| | || |||||| || ||||||||| |||||||| | |||||||||| |||||||||| Sbjct 841 ATACAAATAA AGGTATTCGA TCTAAAGTAA TTCCTGAAGA TCGTATATTA ATTACAGTAG TAATAAAATT TACAGCTCCT Query 241 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC
+        TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA |||||||| | ||||||| || || |||||| |||||||||| |||||||||| ||| ||||| || || |||| |||||||||| Sbjct 921 AGAATTGATG AAATTCCAGC TAGATGTAAA GAAAAAATAG CTAAATCAAC TGATGCTCCT CCATGTGCAA TTCCAGCAGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG |||||||||| |||||||||| ||||||| || |||||||||| || ||||| | |||||||||| |||||| || | |||||| | Sbjct 1001 TAAAGGTGGG TAAACAGTTC ATCCTGTTCC AGCTCCGTTT TCTACTATAC TTCTCACTAA TAATAATGAT AAAGCAGGAG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT ||| |||||| |||||||||| |||||||||| | || || || ||||||||| || |||| || ||||||| || ||||||||| Sbjct 1081 GTAATAATCA AAATCTTATA TTATTTATTC GAGGAAAGGC TATATCAGGA GCTCCTAGTA TTAAAGGTAC TAATCAATTA Query 481 CCAAATCCAC CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT |||||||| | |||||||||| |||||| ||| |||||||||| |||||||||| ||| || ||| |||||||||| |||||||||| Sbjct 1161 CCAAATCCTC CAATTATAAT
+        AGGTATTACT ATAAAAAAAA TTATAATAAA AGCGTGGGCA GTTACAATTA CATTATAAAT Query 561 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG ||| |||||| || ||||| | | |||||||| |||||||| |||||||| | |||||||||| ||| ||||| ||||| |||| Sbjct 1241 TTGATCATCT CCAATTAAGG CACCAGGATG ACCTAATTCT GCTCGAATCA AAATTCTTAA TGAAGTTCCA ACTATTCCAG Query 641 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT A |||| ||||| ||| |||||| ||||| |||| |||||||||| | Sbjct 1321 CTCATGCTCC AAAAATAAAA TATAATGTTC CAATATCTTT A'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Hirtodrosophila
+      - - Species
+        - Hirtodrosophila quadrivittata
+      rank: 370
+    - accession: KJ500313
+      alignment: 'HSP 1/1 Alignment length: 676 Identity: 91.3% E-value: 0 Bitscore: 872.688 Query 4 AAAAATCAAA ATAAATGTTG GTATAAAATA GGGTCTCCTC CTCCAGCTGG GTCAAAAAAT GATGTGTTTA AATTTCGATC |||||||||| |||||||||| ||||||||| || || |||| |||| || || |||||||||| || || |||| |||||||||| Sbjct 1 AAAAATCAAA ATAAATGTTG ATATAAAATA GGATCCCCTC CTCCTGCCGG GTCAAAAAAT GAGGTATTTA AATTTCGATC Query 84 TGTTAATAAT ATAGTAATAG CTCCAGCTAA TACTGGTAAT GATAAAAGTA ATAATAAAGC AGTAATTACT ACTGATCAAA |||||||||| |||||||||| ||||||||| |||||||||| ||||| | | ||||||||| ||||||||| |||||||||| Sbjct 81 TGTTAATAAT ATAGTAATAG CTCCAGCTAG TACTGGTAAT GATAATAAAA GTAATAAAGC AGTAATTACA ACTGATCAAA Query 164 CAAATAAAGG TATTCGATCT AATGAAATTC CTGTTGACCG TATATTAATT ACAGTTGTAA TAAAATTTAC AGCTCCTAGA |||||||||| |||||| ||| |||| ||| | | ||||| || |||||||||| ||||| |||| |||||||||| |||||||| | Sbjct 161 CAAATAAAGG TATTCGGTCT AATGTAATAC CAGTTGATCG TATATTAATT ACAGTGGTAA TAAAATTTAC AGCTCCTAAA Query 244 ATTGAGGAAA TTCCCGCTAA GTGTAAAGAA AAAATAGCTA AATCAACTGA AGCTCCACCG
+        TGGGCAATTC CAGCAGATAA ||||| |||| |||| |||| ||||| ||| ||||| |||| |||| ||||| |||||| || || ||||||| ||||||| | Sbjct 241 ATTGAAGAAA TTCCGGCTAG ATGTAATGAA AAAATTGCTA AATCTACTGA AGCTCCTCCA TGAGCAATTC CAGCAGAAAG Query 324 AGGTGGGTAA ACAGTTCATC CTGTCCCAGC TCCGTTTTCA ACTATTCTTC TCACTAATAA TAAAGAAAGA GCAGGGGGTA |||||||||| |||||||| | |||| ||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||| | Sbjct 321 AGGTGGGTAA ACAGTTCAAC CTGTTCCAGC TCCGTTTTCA ACCATTCTTC TCACTAATAA TAAAGAAAGA GCAGGGGGCA Query 404 GTAATCAAAA TCTTATATTA TTTATTCGCG GGAATGCTAT ATCAGGGGCA CCTAATATTA AAGGCACTAA TCAATTTCCA ||| |||||| |||||||||| |||||||| | |||||||||| ||| ||||| |||||||||| | || ||||| |||||||||| Sbjct 401 GTAGTCAAAA TCTTATATTA TTTATTCGTG GGAATGCTAT ATCTGGGGCT CCTAATATTA ATGGAACTAA TCAATTTCCA Query 484 AATCCACCAA TTATAATAGG TATAACTATA AAAAAAATTA TAATAAAAGC ATGTGCAGTT ACAATTACAT TATAAATTTG ||||| |||| ||||||| || ||| |||||| |||||||||| |||||||||| |||||| || |||||||| | |||||||||| Sbjct 481 AATCCTCCAA TTATAATTGG TATTACTATA
+        AAAAAAATTA TAATAAAAGC ATGTGCGGTA ACAATTACGT TATAAATTTG Query 564 GTCATCTCCG ATTAATGCTC CAGGATGTCC TAATTCGGCT CGAATTAAAA TTCTTAATGA TGTTCCGACT ATCCCAGCTC ||||||||| |||||||||| | ||||| || |||||| ||| |||||||||| |||||| || |||||| ||| || || |||| Sbjct 561 GTCATCTCCA ATTAATGCTC CTGGATGACC TAATTCAGCT CGAATTAAAA TTCTTAGAGA TGTTCCCACT ATTCCGGCTC Query 644 AAGCTCCAAA GATAAAATAT AAAGTTCCAA TATCTT |||||||||| ||||||||| | |||||||| |||||| Sbjct 641 AAGCTCCAAA AATAAAATAT AGAGTTCCAA TATCTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila subpulchrella
+      rank: 375
+    - accession: JQ679121
+      alignment: 'HSP 1/1 Alignment length: 682 Identity: 91.10000000000001% E-value: 0 Bitscore: 868.723 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| ||| |||||| || ||||||| |||||||||| ||| |||||| |||||||| | |||||||||| Sbjct 684 CCAAAAAATC AAAATAAATG TTGATATAAA ATTGGGTCTC CTCCTCCAGC TGGATCAAAA AATGATGTAT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC ||||||||| ||||| || | ||||||| || ||| |||||| || ||||| | | |||||| ||||||||| |||||||||| Sbjct 764 GTCTGTTAAT AATATTGTGA TAGCTCCGGC TAAAACTGGT AAAGATAATA AAAGTAATAA AGCAGTAATA ACTACTGATC Query 161 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT |||||||||| |||||||||| ||||||| || |||| || || ||||||||| || ||||||| |||||||||| |||||||||| Sbjct 844 AAACAAATAA AGGTATTCGA TCTAATGTAA TTCCAGTAGA TCGTATATTA ATAACAGTTG TAATAAAATT TACAGCTCCT Query 241 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG
+        CTAAATCAAC TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA | ||| || | |||| || || || |||||| |||||||||| ||||||| || |||||||||| || || |||| | || | ||| Sbjct 924 AAAATCGAAG AAATCCCGGC TAGATGTAAA GAAAAAATAG CTAAATCTAC TGAAGCTCCA CCATGAGCAA TACCTGAAGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG |||||| ||| |||||||||| | ||||| || ||| |||||| |||||||||| | || ||||| ||||| ||| |||| |||| Sbjct 1004 TAAAGGAGGG TAAACAGTTC AACCTGTTCC AGCCCCGTTT TCAACTATTC TACTTACTAA CAATAATGAA CGAGCGGGGG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| || ||||||| ||||||| || |||||||||| Sbjct 1084 GTAGTAATCA AAATCTTATA TTATTTATTC GTGGGAATGC TATATCAGGG GCTCCTAATA TTAAAGGTAC TAATCAATTT Query 481 CCAAATCCAC CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT || ||||| | |||||||||| ||||| ||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| Sbjct 1164 CCGAATCCTC
+        CAATTATAAT TGGTATTACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTAACAATTA CATTATAAAT Query 561 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG ||| |||||| ||||| |||| |||| || || ||||||||| |||||||||| ||||||||| || |||||| ||||| |||| Sbjct 1244 TTGATCATCT CCGATCAATG CTCCTGGGTG TCCTAATTCT GCTCGAATTA AAATTCTTAG AGAAGTTCCG ACTATTCCAG Query 641 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT AT |||||||||| ||| |||||| |||||||||| |||||||||| || Sbjct 1324 CTCAAGCTCC AAAAATAAAA TATAAAGTTC CAATATCTTT AT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila erecta
+      rank: 462
+    - accession: MK659841
+      alignment: 'HSP 1/1 Alignment length: 685 Identity: 90.9% E-value: 0 Bitscore: 860.794 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| |||||||||| || || |||| ||||||| || |||||||||| ||||| || | |||||||||| Sbjct 3444 CCAAAAAATC AAAATAAATG TTGGTATAAA ATTGGATCTC CTCCTCCTGC TGGGTCAAAA AATGAAGTAT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGA---TA AAAGTAATAA TAAAGCAGTA ATTACTACTG |||||||||| |||||||||| |||||||||| |||||| ||| ||||| || |||| ||| |||||||||| ||||| |||| Sbjct 3524 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACAGGT AATGAAAGTA AAAG---TAA TAAAGCAGTA ATTACAACTG Query 161 ATCAAACAAA TAAAGGTATT CGATCTAATG AAATTCCTGT TGACCGTATA TTAATTACAG TTGTAATAAA ATTTACAGCT |||| ||||| |||||||||| |||||||||| ||||||||| ||||||||| |||||||| | | |||||||| |||||| ||| Sbjct 3604 ATCATACAAA TAAAGGTATT CGATCTAATG TAATTCCTGT AGACCGTATA TTAATTACTG TAGTAATAAA ATTTACTGCT Query 241 CCTAGAATTG AGGAAATTCC CGCTAAGTGT AAAGAAAAAA TAGCTAAATC
+        AACTGAAGCT CCACCGTGGG CAATTCCAGC |||| ||||| | |||||||| ||||| ||| || ||||||| | |||||||| ||| |||||| || || || | ||||||| | Sbjct 3684 CCTAAAATTG ATGAAATTCC AGCTAAATGT AATGAAAAAA TTGCTAAATC AACAGAAGCT CCTCCATGAG CAATTCCTGA Query 321 AGATAAAGGT GGGTAAACAG TTCATCCTGT CCCAGCTCCG TTTTCAACTA TTCTTCTCAC TAATAATAAA GAAAGAGCAG |||||| || |||||||| | |||| ||||| ||||||||| |||||||| | ||||||| || |||||| | ||||| |||| Sbjct 3764 AGATAACGGA GGGTAAACTG TTCACCCTGT ACCAGCTCCG TTTTCAACCA TTCTTCTTAC TAATAAAAGT GAAAGGGCAG Query 401 GGGGTAGTAA TCAAAATCTT ATATTATTTA TTCGCGGGAA TGCTATATCA GGGGCACCTA ATATTAAAGG CACTAATCAA | |||||||| |||||||||| |||||||||| |||| ||||| ||||||||| ||||| |||| |||||||||| ||||||||| Sbjct 3844 GTGGTAGTAA TCAAAATCTT ATATTATTTA TTCGAGGGAA TGCTATATCT GGGGCTCCTA ATATTAAAGG AACTAATCAA Query 481 TTTCCAAATC CACCAATTAT AATAGGTATA ACTATAAAAA AAATTATAAT AAAAGCATGT GCAGTTACAA TTACATTATA |||||||||| | |||||||| ||||||||| |||||||||| |||||||||| |||||||||| || ||||||| | |||||||| Sbjct 3924 TTTCCAAATC CTCCAATTAT
+        AATAGGTATT ACTATAAAAA AAATTATAAT AAAAGCATGT GCTGTTACAA TAACATTATA Query 561 AATTTGGTCA TCTCCGATTA ATGCTCCAGG ATGTCCTAAT TCGGCTCGAA TTAAAATTCT TAATGATGTT CCGACTATCC |||||| ||| ||||| |||| | |||||||| |||||||||| || ||||||| |||||||||| || ||||| || ||||| | Sbjct 4004 AATTTGATCA TCTCCAATTA AAGCTCCAGG ATGTCCTAAT TCAGCTCGAA TTAAAATTCT CAAAGATGTA CCCACTATTC Query 641 CAGCTCAAGC TCCAAAGATA AAATATAAAG TTCCAATATC TTTAT | |||||||| |||||| ||| |||||||||| |||||||||| ||||| Sbjct 4084 CTGCTCAAGC TCCAAAAATA AAATATAAAG TTCCAATATC TTTAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila serrata
+      rank: 487
+    - accession: LC057191
+      alignment: 'HSP 1/1 Alignment length: 677 Identity: 90.8% E-value: 0 Bitscore: 850.883 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| ||| |||||| || || |||| |||||||||| |||||||||| ||||| || | |||||||||| Sbjct 677 CCAAAAAATC AAAATAAATG TTGATATAAA ATTGGATCTC CTCCTCCAGC TGGGTCAAAA AATGAAGTAT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | | |||||| ||||||||| || || |||| Sbjct 757 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAATA AAAGTAATAA AGCAGTAATA ACAACAGATC Query 161 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT | |||||||| |||||| ||| ||||||| || |||| ||||| ||||||||| |||||||| | |||||||||| |||||||||| Sbjct 837 ATACAAATAA AGGTATCCGA TCTAATGTAA TTCCAGTTGA TCGTATATTA ATTACAGTAG TAATAAAATT TACAGCTCCT Query 241 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG CTAAATCAAC
+        TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA |||||||| | ||||||| || ||| |||||| |||||||| | ||||||| || |||||||||| || ||||||| |||||| ||| Sbjct 917 AGAATTGAAG AAATTCCAGC TAAATGTAAA GAAAAAATTG CTAAATCTAC TGAAGCTCCA CCATGGGCAA TTCCAGAAGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG | ||| ||| |||||||||| | ||||| || |||||| ||| ||||| |||| |||| ||||| |||||||||| || ||||| | Sbjct 997 AAGAGGAGGG TAAACAGTTC AACCTGTACC AGCTCCATTT TCAACCATTC TTCTTACTAA TAATAAAGAA AGGGCAGGAG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT |||||||||| |||||||||| |||||||| | | || ||||| |||||| || || || | || |||| || || ||||||||| Sbjct 1077 GTAGTAATCA AAATCTTATA TTATTTATAC GTGGAAATGC TATATCTGGT GCTCCAAGTA TTAATGGTAC TAATCAATTA Query 481 CCAAATCCAC CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT |||||||| | |||||||||| ||||| ||| |||||||||| |||||||||| |||||||||| || ||||||| | |||||||| Sbjct 1157 CCAAATCCTC CAATTATAAT
+        TGGTATTACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTAACAATTA CGTTATAAAT Query 561 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG |||||||||| || ||||||| |||| ||||| |||||||| |||||||||| ||||||||| ||||| || ||||| || | Sbjct 1237 TTGGTCATCT CCAATTAATG CTCCTGGATG ACCTAATTCA GCTCGAATTA GAATTCTTAA AGATGTACCT ACTATTCCGG Query 641 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATC |||||||||| ||| |||||| |||||||||| ||||||| Sbjct 1317 CTCAAGCTCC AAAAATAAAA TATAAAGTTC CAATATC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Drosophila
+      - - Species
+        - Drosophila pseudotakahashii
+      rank: 491
+    - accession: JX887679
+      alignment: 'HSP 1/1 Alignment length: 682 Identity: 90.60000000000001% E-value: 0 Bitscore: 844.936 Query 1 CCAAAAAATC AAAATAAATG TTGGTATAAA ATAGGGTCTC CTCCTCCAGC TGGGTCAAAA AATGATGTGT TTAAATTTCG |||||||||| |||||||||| ||| |||||| ||||| |||| ||||||| || |||||||||| || || || | |||||||||| Sbjct 710 CCAAAAAATC AAAATAAATG TTGATATAAA ATAGGATCTC CTCCTCCTGC TGGGTCAAAA AAAGAAGTAT TTAAATTTCG Query 81 ATCTGTTAAT AATATAGTAA TAGCTCCAGC TAATACTGGT AATGATAAAA GTAATAATAA AGCAGTAATT ACTACTGATC |||||||||| |||||||||| ||||||| || |||||||||| || ||||||| |||||||||| |||||||||| ||||| |||| Sbjct 790 ATCTGTTAAT AATATAGTAA TAGCTCCTGC TAATACTGGT AAAGATAAAA GTAATAATAA AGCAGTAATT ACTACAGATC Query 161 AAACAAATAA AGGTATTCGA TCTAATGAAA TTCCTGTTGA CCGTATATTA ATTACAGTTG TAATAAAATT TACAGCTCCT | |||||||| |||||| ||| ||||| | || |||| |||| ||||||||| ||||| |||| |||||||||| ||| |||||| Sbjct 870 ATACAAATAA AGGTATCCGA TCTAAAGTAA TTCCAGTTGT TCGTATATTA ATTACTGTTG TAATAAAATT TACTGCTCCT Query 241 AGAATTGAGG AAATTCCCGC TAAGTGTAAA GAAAAAATAG
+        CTAAATCAAC TGAAGCTCCA CCGTGGGCAA TTCCAGCAGA | |||||| | ||||||| || ||| |||||| |||||||||| |||||||||| ||||||||| || || |||| |||| | ||| Sbjct 950 AAAATTGAAG AAATTCCTGC TAAATGTAAA GAAAAAATAG CTAAATCAAC TGAAGCTCCT CCATGAGCAA TTCCTGAAGA Query 321 TAAAGGTGGG TAAACAGTTC ATCCTGTCCC AGCTCCGTTT TCAACTATTC TTCTCACTAA TAATAAAGAA AGAGCAGGGG ||||||||| || || |||| | ||||| || |||||| ||| || ||||||| |||| ||||| ||||| ||| || ||||||| Sbjct 1030 TAAAGGTGGA TATACTGTTC AACCTGTTCC AGCTCCATTT TCCACTATTC TTCTAACTAA TAATAGTGAA AGGGCAGGGG Query 401 GTAGTAATCA AAATCTTATA TTATTTATTC GCGGGAATGC TATATCAGGG GCACCTAATA TTAAAGGCAC TAATCAATTT |||||||||| |||||||||| |||||||||| | || ||||| |||||| || || ||||||| |||| || || ||||||||| Sbjct 1110 GTAGTAATCA AAATCTTATA TTATTTATTC GTGGAAATGC TATATCTGGT GCTCCTAATA TTAATGGTAC TAATCAATTA Query 481 CCAAATCCAC CAATTATAAT AGGTATAACT ATAAAAAAAA TTATAATAAA AGCATGTGCA GTTACAATTA CATTATAAAT |||||||| | |||||||||| |||||||||| |||||||||| |||| | ||| |||||| ||| || ||||||| |||||||||| Sbjct 1190 CCAAATCCTC
+        CAATTATAAT AGGTATAACT ATAAAAAAAA TTATCACAAA AGCATGAGCA GTAACAATTA CATTATAAAT Query 561 TTGGTCATCT CCGATTAATG CTCCAGGATG TCCTAATTCG GCTCGAATTA AAATTCTTAA TGATGTTCCG ACTATCCCAG ||| ||||| || ||||| | | |||||||| |||||||| |||||||||| |||||||||| || ||||| ||||| |||| Sbjct 1270 TTGATCATCA CCAATTAAAG CACCAGGATG ACCTAATTCT GCTCGAATTA AAATTCTTAA AGAAGTTCCA ACTATTCCAG Query 641 CTCAAGCTCC AAAGATAAAA TATAAAGTTC CAATATCTTT AT |||||||||| ||| |||||| ||||| |||| |||||||||| || Sbjct 1350 CTCAAGCTCC AAAAATAAAA TATAATGTTC CAATATCTTT AT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Drosophilidae
+      - - Genus
+        - Leucophenga
+      - - Species
+        - Leucophenga sp. HWC-2012n
+      rank: 494
+  - id: row_count
+    type: exact
+    value: 500
 - id: tree_modal
   assertions:
   - id: title
@@ -387,6 +3754,67 @@ components:
   - id: min_node
     type: min
     value: '27'
+  - id: tree
+    type: exact
+    value:
+      present: true
+      leaves:
+      - - AF200841
+        - Drosophila simulans AF200841
+      - - AY518670
+        - Drosophila simulans AY518670
+      - - BK006336
+        - Drosophila ananassae BK006336
+      - - EU567206
+        - Rhopalosoma nearcticum EU567206
+      - - HM630736
+        - Drosophila mauritiana HM630736
+      - - HM630756
+        - Drosophila mauritiana HM630756
+      - - HM630761
+        - Drosophila mauritiana HM630761
+      - - HM630829
+        - Drosophila mauritiana HM630829
+      - - HM631513
+        - Drosophila simulans HM631513
+      - - KJ463788
+        - Drosophila melanogaster KJ463788
+      - - KM244693
+        - Drosophila melanogaster KM244693
+      - - KM383863
+        - Hetaerina titia KM383863
+      - - M57907
+        - Drosophila mauritiana M57907
+      - - M57908
+        - Drosophila sechellia M57908
+      - - MF358800
+        - Hetaerina titia MF358800
+      - - MF358806
+        - Hetaerina titia MF358806
+      - - MK659805
+        - Drosophila ananassae MK659805
+      - - MK659840
+        - Drosophila sechellia MK659840
+      - - MN448158
+        - Drosophila melanogaster MN448158
+      - - MN692803
+        - Drosophila simulans MN692803
+      - - MN692842
+        - Drosophila simulans MN692842
+      - - MT806963
+        - Drosophila sp. DKU Bio203L.S20.PC3C MT806963
+      - - NC_005780
+        - Drosophila sechellia NC_005780
+      - - NC_028518
+        - Drosophila formosana NC_028518
+      - - OR133171
+        - Drosophila ananassae OR133171
+      - - OR732280
+        - Eucampsipoda madagascarensis OR732280
+      - - PP145070
+        - Drosophila hydei PP145070
+      query: true
+      canvas: true
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -430,3 +3858,7 @@ components:
     type: list
     value:
     - '100.0'
+  - id: row_order
+    type: exact
+    value:
+    - Drosophila simulans

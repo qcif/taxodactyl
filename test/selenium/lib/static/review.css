@@ -71,13 +71,17 @@ details summary {
 details .links { margin: 0.25rem 0 0.75rem 0; }
 table.drift {
     width: 100%; border-collapse: collapse; margin: 0.5rem 0 1rem 0;
-    font-size: 0.85rem;
+    font-size: 0.85rem; table-layout: fixed;
 }
 table.drift th, table.drift td {
     text-align: left; padding: 0.4rem 0.6rem;
     border-bottom: 1px solid #f3f4f6;
     vertical-align: top;
 }
+table.drift th:first-child { width: 30%; }
+table.drift th:nth-child(2) { width: 10%; }
+table.drift th:nth-child(3), table.drift th:nth-child(4) { width: 30%; }
+table.drift td { overflow-wrap: anywhere; }
 table.drift th { background: #f9fafb; font-weight: 600; }
 table.drift code {
     background: #f3f4f6; padding: 0.05rem 0.35rem;

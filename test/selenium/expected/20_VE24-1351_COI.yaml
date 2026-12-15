@@ -1,5 +1,125 @@
 sample_id: VE24-1351_COI
-date: '2026-11-17T01:27:54'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - selected_rows
+    - row_count
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+    chart_sources:
+      related/dbcov-plot-related-toi-2b0d526396:
+        chart_species: &id001
+          source_html: /mnt/data/tests-wf-2/tests/2026-11-27/reports/report_VE24-1351_COI_2026-11-27_01_07_08.html
+          sha256: 4b484616cf1c972eff6f069a56ef6a5a2e7d7cbff20a0c6e4c8b3d05252286cc
+        chart_counts: *id001
+      related/dbcov-plot-related-candidate-2b0d526396:
+        chart_species: *id001
+        chart_counts: *id001
+      related/dbcov-plot-related-candidate-ea08427ade:
+        chart_species: *id001
+        chart_counts: *id001
+      country/dbcov-plot-relatedCountry-candidate-ea08427ade:
+        chart_species: *id001
+        chart_counts: *id001
+      related/dbcov-plot-related-candidate-7404711adf:
+        chart_species: *id001
+        chart_counts: *id001
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_VE24-1351_COI_2026-11-23_04_32_25.html
+    sha256: a594af5ee65933f415ecc39c7e4eac8b8460259422abd60568ee88d0d2c206a1
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -9,6 +129,25 @@ components:
   - id: dna_sequence
     type: contains
     value: AACTTTATATTTTATCTTTG
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - COI
+    - - Preliminary ID
+      - Sciaridae
+    - - Taxa of interest
+      - Lycoriella ingenua
+    - - Country
+      - Netherlands
+    - - Host
+      - Lilium bulbs
+    - - Classification
+      - ''
+    - - Sequencing platform
+      - ''
+    - - Sequencing read coverage
+      - ''
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -45,6 +184,52 @@ components:
   - id: matching_species_weak
     type: int
     value: '95'
+  - id: summary_rows
+    type: exact
+    value:
+    - - Lycoriella ingenua
+      - '29'
+      - '13'
+      - 100.0%
+      - 99.5%
+      - 19%
+      - NCBI BLAST
+    - - Bradysia impatiens
+      - '3'
+      - '1'
+      - 100.0%
+      - 84.7%
+      - 13%
+      - NCBI BLAST
+    - - Lycoriella mali
+      - '2'
+      - '1'
+      - 100.0%
+      - 99.8%
+      - 19%
+      - NCBI BLAST
+  - id: target_rows
+    type: target_rows
+    value:
+    - - taxon: Sciaridae
+        cells:
+        - '120791'
+        - '-'
+        - '[unavailable]'
+        - NCBI BLAST
+        match: NA
+    - - taxon: Lycoriella ingenua
+        cells:
+        - '59'
+        - 19%
+        - '[warning]'
+        - NCBI BLAST
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: 2-3 candidate species matched with high stringency (identity \u2265 98.5%)."
+    - 'Outcome: Cannot confirm or reject the preliminary ID. Reasoning: Insufficient evidence due to inconclusive taxonomy of the sample.'
+    - 'Outcome: At least one of the taxa of interest matched the candidates species. Reasoning: Taxon of interest detected in candidate species.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -74,6 +259,20 @@ components:
   - id: lowest_hit
     type: float
     value: '84.5'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: 2-3 candidate species matched with high stringency (identity \u2265 98.5%)."
+  - id: plot
+    type: exact
+    value: []
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -118,7 +317,32 @@ components:
     - '13'
     - '1'
     - '1'
+  - id: row_order
+    type: exact
+    value:
+    - Lycoriella ingenua
+    - Bradysia impatiens
+    - Lycoriella mali
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Sciaridae
+      state: '[unavailable]'
+    - role: toi
+      taxon: Lycoriella ingenua
+      state: '[warning]'
+    - role: candidate
+      taxon: Lycoriella ingenua
+      state: '[warning]'
+    - role: candidate
+      taxon: Bradysia impatiens
+      state: '[warning]'
+    - role: candidate
+      taxon: Lycoriella mali
+      state: '[warning]'
   pmi:
   - assertions:
     - id: title
@@ -148,22 +372,45 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Sciaridae. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages: []
+        target:
+          present: true
+          heading: Database coverage of Sciaridae
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        related:
+          present: true
+          heading: Database coverage of species in genus
+          coverage_percent: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+        country:
+          present: true
+          heading: Database coverage of species in genus that occur in country of origin Netherlands
+          flag3:
+          - Flag 5.3NA
+          numbers: []
+          messages:
+          - 'This taxon could not be fully assessed Reasoning: Assessment of related species is only possible for taxa at rank genus/species'
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   toi:
   - assertions:
     - id: title
@@ -193,22 +440,181 @@ components:
       flex: 0.1
       value:
       - '119'
-    - id: min_bar_count
-      type: min
-      value: '119'
-    - id: first_bar_species
-      type: list
-      value:
-      - Lycoriella sativae
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '750'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Lycoriella ingenua. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages: []
+        target:
+          present: true
+          heading: Database coverage of Lycoriella ingenua
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The given locus for this taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Lycoriella
+          coverage_percent:
+          - 19%
+          messages:
+          - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
+        country:
+          present: true
+          heading: Database coverage of species in genus Lycoriella that occur in country of origin Netherlands
+          flag3:
+          - Flag 5.3B
+          numbers:
+          - 3/5 (60%)
+          messages:
+          - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-toi-2b0d526396: &id003
+        - Lycoriella sativae
+        - Lycoriella flavipeda
+        - Lycoriella secundaria
+        - Lycoriella castanescens
+        - Lycoriella abbrevinervis
+        - Lycoriella vitticollis
+        - Lycoriella ingenua
+        - Lycoriella agraria
+        - Lycoriella stylata
+        - Lycoriella riparia
+        - Lycoriella cochleata
+        - Lycoriella brevipila
+        - Lycoriella conspicua
+        - Lycoriella janetscheki
+        - Lycoriella ventrosa
+        - Lycoriella lundstromi
+        - Lycoriella acutostylia
+        - Lycoriella thuringiensis
+        - Lycoriella modesta
+        - Lycoriella micria
+        - Lycoriella inflata
+        - Lycoriella hiemalis
+        - Lycoriella flavicornis
+        - Lycoriella yunpleuroti
+        - Lycoriella wuhongi
+        - Lycoriella weberi
+        - Lycoriella venosa
+        - Lycoriella unispina
+        - Lycoriella tuomikoskii
+        - Lycoriella tundrae
+        - Lycoriella truncata
+        - Lycoriella trifolii
+        - Lycoriella tibetana
+        - Lycoriella tetramera
+        - Lycoriella tenera
+        - Lycoriella taimyrensis
+        - Lycoriella subterranea
+        - Lycoriella subpermutata
+        - Lycoriella suboptica
+        - Lycoriella strangulata
+        - Lycoriella speciosissima
+        - Lycoriella similis
+        - Lycoriella rubustispina
+        - Lycoriella quadriseta
+        - Lycoriella pseudolongihamata
+        - Lycoriella proconspicua
+        - Lycoriella polaris
+        - Lycoriella pleuroti
+        - Lycoriella piristylata
+        - Lycoriella pentamera
+        - Lycoriella pearyi
+        - Lycoriella parva
+        - Lycoriella orthacantha
+        - Lycoriella olschwangi
+        - Lycoriella nudata
+        - Lycoriella nivicola
+        - Lycoriella minutula
+        - Lycoriella maxima
+        - Lycoriella lycorielloides
+        - Lycoriella longwangshana
+        - Lycoriella longispina
+        - Lycoriella longisetae
+        - Lycoriella longirostris
+        - Lycoriella longihamata
+        - Lycoriella longa
+        - Lycoriella latistyla
+        - Lycoriella latilobata
+        - Lycoriella lagenaria
+        - Lycoriella laevigata
+        - Lycoriella kumasiensis
+        - Lycoriella kinbasketi
+        - Lycoriella johannseni
+        - Lycoriella jipleuroti
+        - Lycoriella jingpleuroti
+        - Lycoriella jakovlevi
+        - Lycoriella isoacantha
+        - Lycoriella inconspicua
+        - Lycoriella hypacantha
+        - Lycoriella huanggangshana
+        - Lycoriella honesta
+        - Lycoriella heydeni
+        - Lycoriella haipleuroti
+        - Lycoriella grandis
+        - Lycoriella globiceps
+        - Lycoriella glacialis
+        - Lycoriella gigastyla
+        - Lycoriella fuscorubroides
+        - Lycoriella felix
+        - Lycoriella farri
+        - Lycoriella fanjingana
+        - Lycoriella excavata
+        - Lycoriella eurystylata
+        - Lycoriella epleuroti
+        - Lycoriella dipetala
+        - Lycoriella dearmata
+        - Lycoriella curvispinosa
+        - Lycoriella crassisetosa
+        - Lycoriella chentejensis
+        - Lycoriella cellaris
+        - Lycoriella caudulla
+        - Lycoriella canningsi
+        - Lycoriella brevicubitalis
+        - Lycoriella brevicaudata
+        - Lycoriella bispinalis
+        - Lycoriella bifasciculata
+        - Lycoriella basalihamata
+        - Lycoriella barkalovi
+        - Lycoriella baishanzuna
+        - Lycoriella auripila
+        - Lycoriella attenuata
+        - Lycoriella approximatonervis
+        - Lycoriella antrocola
+        - Lycoriella anjiana
+        - Lycoriella ampla
+        - Lycoriella altaica
+        - Lycoriella aliena
+        - Lycoriella acerstyla
+        - Lycoriella aberrans
+        - Lycoriella abbreviata
+        country/dbcov-plot-relatedCountry-toi-2b0d526396: &id002
+        - Lycoriella castanescens
+        - Lycoriella conspicua
+        - Lycoriella modesta
+        - Lycoriella subterranea
+        - Lycoriella auripila
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-toi-2b0d526396:
+          Lycoriella sativae: 750
+          Lycoriella longwangshana: 0
+          Lycoriella abbreviata: 0
+        country/dbcov-plot-relatedCountry-toi-2b0d526396:
+          Lycoriella castanescens: 63
+          Lycoriella modesta: 3
+          Lycoriella auripila: 0
   candidate:
   - assertions:
     - id: title
@@ -238,22 +644,58 @@ components:
       flex: 0.1
       value:
       - '119'
-    - id: min_bar_count
-      type: min
-      value: '119'
-    - id: first_bar_species
-      type: list
-      value:
-      - Lycoriella sativae
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '750'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Lycoriella ingenua. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages: []
+        target:
+          present: true
+          heading: Database coverage of Lycoriella ingenua
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The given locus for this taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Lycoriella
+          coverage_percent:
+          - 19%
+          messages:
+          - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
+        country:
+          present: true
+          heading: Database coverage of species in genus Lycoriella that occur in country of origin Netherlands
+          flag3:
+          - Flag 5.3B
+          numbers:
+          - 3/5 (60%)
+          messages:
+          - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-candidate-2b0d526396:
+          rows: 119
+        country/dbcov-plot-relatedCountry-candidate-2b0d526396: *id002
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-candidate-2b0d526396:
+          Lycoriella sativae: 750
+          Lycoriella longwangshana: 0
+          Lycoriella abbreviata: 0
+        country/dbcov-plot-relatedCountry-candidate-2b0d526396:
+          Lycoriella castanescens: 63
+          Lycoriella modesta: 3
+          Lycoriella auripila: 0
   - assertions:
     - id: title
       type: list
@@ -282,22 +724,679 @@ components:
       flex: 0.1
       value:
       - '598'
-    - id: min_bar_count
-      type: min
-      value: '598'
-    - id: first_bar_species
-      type: list
-      value:
-      - Bradysia placida
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '938'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Bradysia impatiens. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages: []
+        target:
+          present: true
+          heading: Database coverage of Bradysia impatiens
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The given locus for this taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Bradysia
+          coverage_percent:
+          - 13%
+          messages:
+          - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
+        country:
+          present: true
+          heading: Database coverage of species in genus Bradysia that occur in country of origin Netherlands
+          flag3:
+          - Flag 5.3B
+          numbers:
+          - 20/24 (83%)
+          messages:
+          - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-candidate-ea08427ade:
+        - Bradysia placida
+        - Bradysia trivittata
+        - Bradysia impatiens
+        - Bradysia angustipennis
+        - Bradysia polonica
+        - Bradysia vagans
+        - Bradysia excelsa
+        - Bradysia browni
+        - Bradysia urticae
+        - Bradysia nitidicollis
+        - Bradysia flavipila
+        - Bradysia hilaris
+        - Bradysia tilicola
+        - Bradysia scabricornis
+        - Bradysia peraffinis
+        - Bradysia lembkei
+        - Bradysia odoriphaga
+        - Bradysia splendida
+        - Bradysia fenestralis
+        - Bradysia pallipes
+        - Bradysia inusitata
+        - Bradysia strenua
+        - Bradysia nomica
+        - Bradysia protohilaris
+        - Bradysia fungicola
+        - Bradysia strigata
+        - Bradysia ocellaris
+        - Bradysia vernalis
+        - Bradysia lapponica
+        - Bradysia iridipennis
+        - Bradysia procera
+        - Bradysia moesta
+        - Bradysia atracornea
+        - Bradysia subalpina
+        - Bradysia normalis
+        - Bradysia giraudii
+        - Bradysia longimentula
+        - Bradysia pilistriata
+        - Bradysia alpicola
+        - Bradysia angustoocularis
+        - Bradysia tianmuensis
+        - Bradysia subaprica
+        - Bradysia sachalinensis
+        - Bradysia praecox
+        - Bradysia hilariformis
+        - Bradysia aprica
+        - Bradysia quadrispinistylata
+        - Bradysia longicubitalis
+        - Bradysia bigeminata
+        - Bradysia affinis
+        - Bradysia zetterstedti
+        - Bradysia subrufescens
+        - Bradysia smithae
+        - Bradysia pauperata
+        - Bradysia nervosa
+        - Bradysia loriculata
+        - Bradysia lilienthalae
+        - Bradysia leucopeza
+        - Bradysia heydemanni
+        - Bradysia fugaca
+        - Bradysia curvula
+        - Bradysia confinis
+        - Bradysia subvernalis
+        - Bradysia reflexa
+        - Bradysia perfecta
+        - Bradysia pectoralis
+        - Bradysia cuneiforma
+        - Bradysia bispinifera
+        - Bradysia radicum
+        - Bradysia plusiospina
+        - Bradysia hygida
+        - Bradysia holsatica
+        - Bradysia globulifera
+        - Bradysia forficulata
+        - Bradysia distincta
+        - Bradysia cinerascens
+        - Bradysia chlorocornea
+        - Bradysia arcula
+        - Bradysia zonata
+        - Bradysia zizhongi
+        - Bradysia zingiberis
+        - Bradysia zhenzhongi
+        - Bradysia zheana
+        - Bradysia yungata
+        - Bradysia yuhuacavernaria
+        - Bradysia yucollectia
+        - Bradysia yangi
+        - Bradysia xizangana
+        - Bradysia xiaochengi
+        - Bradysia xianyingi
+        - Bradysia xenoreflexa
+        - Bradysia wui
+        - Bradysia willinki
+        - Bradysia weiningana
+        - Bradysia wanzhii
+        - Bradysia wangi
+        - Bradysia virgulata
+        - Bradysia violenta
+        - Bradysia verruca
+        - Bradysia vergens
+        - Bradysia venusta
+        - Bradysia ventricosa
+        - Bradysia venezuelensis
+        - Bradysia variopalpa
+        - Bradysia varianta
+        - Bradysia varians
+        - Bradysia vaneyi
+        - Bradysia validospina
+        - Bradysia validolobata
+        - Bradysia unica
+        - Bradysia unguispinata
+        - Bradysia uncipleuroti
+        - Bradysia una
+        - Bradysia umesaoi
+        - Bradysia turgida
+        - Bradysia tupinamba
+        - Bradysia tungmuguana
+        - Bradysia tumulta
+        - Bradysia tumidicauda
+        - Bradysia tuberosa
+        - Bradysia tuberculata
+        - Bradysia truncorum
+        - Bradysia tristans
+        - Bradysia trispinosa
+        - Bradysia trispinea
+        - Bradysia trisetosa
+        - Bradysia triseta
+        - Bradysia trinidadensis
+        - Bradysia trigonospina
+        - Bradysia tridonta
+        - Bradysia triaristata
+        - Bradysia triacanthifera
+        - Bradysia transitata
+        - Bradysia torosa
+        - Bradysia tongmaiana
+        - Bradysia tomentosa
+        - Bradysia tobiasi
+        - Bradysia tibiaspinosa
+        - Bradysia tianzei
+        - Bradysia thailandina
+        - Bradysia tenuitegmata
+        - Bradysia tenuicauda
+        - Bradysia tenuicalcar
+        - Bradysia tenebricosa
+        - Bradysia suspecta
+        - Bradysia surinamensis
+        - Bradysia subspinea
+        - Bradysia subscabricornis
+        - Bradysia subsantorina
+        - Bradysia subpallidipes
+        - Bradysia submorio
+        - Bradysia submonticola
+        - Bradysia submoesta
+        - Bradysia submarginata
+        - Bradysia subiridipennis
+        - Bradysia subhilaris
+        - Bradysia subgiraudi
+        - Bradysia subfungicola
+        - Bradysia subcuneostylata
+        - Bradysia subcristata
+        - Bradysia subconiferoterga
+        - Bradysia subconfinis
+        - Bradysia subbullata
+        - Bradysia subbispinifera
+        - Bradysia subbetuleti
+        - Bradysia subangustata
+        - Bradysia subamoena
+        - Bradysia subaffinis
+        - Bradysia stupenda
+        - Bradysia stricta
+        - Bradysia stonei
+        - Bradysia spissa
+        - Bradysia spinostyla
+        - Bradysia spinellosa
+        - Bradysia spinea
+        - Bradysia spicotegmata
+        - Bradysia spherostyla
+        - Bradysia sordida
+        - Bradysia songxiana
+        - Bradysia snyderi
+        - Bradysia simulatrix
+        - Bradysia simulans
+        - Bradysia similigibbosa
+        - Bradysia silvosa
+        - Bradysia silvestrii
+        - Bradysia siliquaris
+        - Bradysia signata
+        - Bradysia siegeli
+        - Bradysia siciliensis
+        - Bradysia sicelidis
+        - Bradysia siberica
+        - Bradysia sexdentata
+        - Bradysia serrata
+        - Bradysia senilis
+        - Bradysia semirufescens
+        - Bradysia semihilaris
+        - Bradysia semicristata
+        - Bradysia sauteri
+        - Bradysia sarcinispina
+        - Bradysia santorina
+        - Bradysia sandalimorpha
+        - Bradysia salina
+        - Bradysia saetibullata
+        - Bradysia ruginosa
+        - Bradysia rufescens
+        - Bradysia rubrascuta
+        - Bradysia rubra
+        - Bradysia rostrata
+        - Bradysia reticulata
+        - Bradysia regularis
+        - Bradysia regulariformis
+        - Bradysia regens
+        - Bradysia rectinervis
+        - Bradysia rata
+        - Bradysia radicicola
+        - Bradysia rabelloi
+        - Bradysia quinquespina
+        - Bradysia quercina
+        - Bradysia quasiradicum
+        - Bradysia quadrisetosa
+        - Bradysia quadridentata
+        - Bradysia quadrata
+        - Bradysia qinlingana
+        - Bradysia pustulispina
+        - Bradysia pugiata
+        - Bradysia pteropleurostigma
+        - Bradysia pseudopolonica
+        - Bradysia pseudohilaris
+        - Bradysia pseudocampestris
+        - Bradysia pruinosula
+        - Bradysia propinquans
+        - Bradysia promissa
+        - Bradysia profunda
+        - Bradysia pratincola
+        - Bradysia praepaupera
+        - Bradysia praemorio
+        - Bradysia praemonticola
+        - Bradysia praehilaris
+        - Bradysia praebullata
+        - Bradysia postrufescens
+        - Bradysia postlobata
+        - Bradysia posthilaris
+        - Bradysia portoricensis
+        - Bradysia ponticula
+        - Bradysia polydentata
+        - Bradysia polychaeta
+        - Bradysia plantistylata
+        - Bradysia pilularia
+        - Bradysia pictipes
+        - Bradysia phalerata
+        - Bradysia petaini
+        - Bradysia pernitida
+        - Bradysia perfrigida
+        - Bradysia pentadactyla
+        - Bradysia pellistyla
+        - Bradysia pectinata
+        - Bradysia pectibia
+        - Bradysia paulistana
+        - Bradysia paucidens
+        - Bradysia parvispina
+        - Bradysia parasita
+        - Bradysia pararufescens
+        - Bradysia parareflexa
+        - Bradysia paranocturna
+        - Bradysia paralobata
+        - Bradysia paradichaeta
+        - Bradysia paracantha
+        - Bradysia palpiclavata
+        - Bradysia pallidiventris
+        - Bradysia pallidipes
+        - Bradysia pallesipina
+        - Bradysia ornatula
+        - Bradysia optata
+        - Bradysia opaca
+        - Bradysia oelandica
+        - Bradysia oculosa
+        - Bradysia obtusa
+        - Bradysia obsolescens
+        - Bradysia obscuricostalis
+        - Bradysia obnoxia
+        - Bradysia obesa
+        - Bradysia nudilobata
+        - Bradysia nubilans
+        - Bradysia novalobata
+        - Bradysia novaeseelandiae
+        - Bradysia noduspina
+        - Bradysia nitida
+        - Bradysia ningshanana
+        - Bradysia ningshana
+        - Bradysia nigrochaeta
+        - Bradysia nigroantennata
+        - Bradysia nigrisensilla
+        - Bradysia nigripes
+        - Bradysia nigricans
+        - Bradysia nicolae
+        - Bradysia neotropica
+        - Bradysia neoreflexa
+        - Bradysia neocampestris
+        - Bradysia nemorum
+        - Bradysia nedongana
+        - Bradysia mutuata
+        - Bradysia monospina
+        - Bradysia monacantha
+        - Bradysia molokaiensis
+        - Bradysia moganica
+        - Bradysia moerens
+        - Bradysia minutissima
+        - Bradysia minuscula
+        - Bradysia minuens
+        - Bradysia minpleuroti
+        - Bradysia minorlobus
+        - Bradysia minitriacantha
+        - Bradysia minima
+        - Bradysia microspina
+        - Bradysia microdentata
+        - Bradysia mexicana
+        - Bradysia mellea
+        - Bradysia melina
+        - Bradysia melanura
+        - Bradysia melanota
+        - Bradysia melaina
+        - Bradysia meinacusi
+        - Bradysia meigeni
+        - Bradysia megamelanata
+        - Bradysia megahypopygialis
+        - Bradysia mediterranea
+        - Bradysia media
+        - Bradysia mecocteniuni
+        - Bradysia matogrossensis
+        - Bradysia mastersi
+        - Bradysia malitiosa
+        - Bradysia magnifica
+        - Bradysia maggiaensis
+        - Bradysia maesta
+        - Bradysia macrura
+        - Bradysia macrotrichata
+        - Bradysia macroptera
+        - Bradysia macfarlanei
+        - Bradysia mabiusi
+        - Bradysia luteolineata
+        - Bradysia luteicauda
+        - Bradysia lutaria
+        - Bradysia lurida
+        - Bradysia luodiana
+        - Bradysia luhi
+        - Bradysia luctifica
+        - Bradysia lucida
+        - Bradysia lucichaeta
+        - Bradysia loudoni
+        - Bradysia loricata
+        - Bradysia longyuwana
+        - Bradysia longqishana
+        - Bradysia longitoma
+        - Bradysia longitibalis
+        - Bradysia longistylia
+        - Bradysia longispina
+        - Bradysia longiseta
+        - Bradysia longiradiomedialis
+        - Bradysia longioculosa
+        - Bradysia longinquans
+        - Bradysia longimedia
+        - Bradysia longicolla
+        - Bradysia longicauda
+        - Bradysia longiaciculata
+        - Bradysia lobulifera
+        - Bradysia lobatula
+        - Bradysia lobata
+        - Bradysia liubana
+        - Bradysia lii
+        - Bradysia leptoptera
+        - Bradysia leptocera
+        - Bradysia latiterga
+        - Bradysia latispinosa
+        - Bradysia latiponsa
+        - Bradysia latipennis
+        - Bradysia latimedialis
+        - Bradysia latigera
+        - Bradysia latiflagellomera
+        - Bradysia latiala
+        - Bradysia lasiphlepia
+        - Bradysia laboriosa
+        - Bradysia kraussi
+        - Bradysia kopetdagica
+        - Bradysia kassebeeri
+        - Bradysia kairensis
+        - Bradysia kaingangi
+        - Bradysia kaihuana
+        - Bradysia jianglensis
+        - Bradysia janduisi
+        - Bradysia ismayi
+        - Bradysia irwini
+        - Bradysia inversa
+        - Bradysia inundata
+        - Bradysia introflexa
+        - Bradysia insularis
+        - Bradysia insolita
+        - Bradysia infuscatipennis
+        - Bradysia individua
+        - Bradysia incohata
+        - Bradysia incidera
+        - Bradysia inaequispina
+        - Bradysia iberica
+        - Bradysia iberiana
+        - Bradysia hyalichaeta
+        - Bradysia hyalescens
+        - Bradysia hupleuroti
+        - Bradysia huoditangana
+        - Bradysia humiliflagella
+        - Bradysia hortulana
+        - Bradysia hortensis
+        - Bradysia hirsutiseta
+        - Bradysia hildae
+        - Bradysia hexamera
+        - Bradysia hexamelanata
+        - Bradysia hexacantha
+        - Bradysia henana
+        - Bradysia helveolus
+        - Bradysia helleri
+        - Bradysia gutianshana
+        - Bradysia guizhouana
+        - Bradysia guayanensis
+        - Bradysia guadunana
+        - Bradysia gratiosa
+        - Bradysia grandicellaris
+        - Bradysia gonata
+        - Bradysia gibbosa
+        - Bradysia geninispina
+        - Bradysia gemellata
+        - Bradysia gabyae
+        - Bradysia fuscovirgata
+        - Bradysia fuscothorax
+        - Bradysia fuscipes
+        - Bradysia fuscescens
+        - Bradysia fusca
+        - Bradysia furcatina
+        - Bradysia furcata
+        - Bradysia funga
+        - Bradysia fumigans
+        - Bradysia fulvescens
+        - Bradysia fuliginosa
+        - Bradysia froggatti
+        - Bradysia frequens
+        - Bradysia fornicata
+        - Bradysia forcipulata
+        - Bradysia forattinii
+        - Bradysia fontinalis
+        - Bradysia fluminensis
+        - Bradysia florida
+        - Bradysia floribunda
+        - Bradysia flavocristata
+        - Bradysia flavida
+        - Bradysia flaveola
+        - Bradysia fimbriata
+        - Bradysia filigera
+        - Bradysia fantula
+        - Bradysia familiaris
+        - Bradysia fallaciosa
+        - Bradysia falciceps
+        - Bradysia falcata
+        - Bradysia exsequialis
+        - Bradysia exigua
+        - Bradysia evanescens
+        - Bradysia entraqueensis
+        - Bradysia elobata
+        - Bradysia elegans
+        - Bradysia dureti
+        - Bradysia dubia
+        - Bradysia drakenbergensis
+        - Bradysia dolosa
+        - Bradysia dolichoflagella
+        - Bradysia diversispina
+        - Bradysia dissinilis
+        - Bradysia diplostida
+        - Bradysia diplosticha
+        - Bradysia dimelanata
+        - Bradysia diluta
+        - Bradysia dilucida
+        - Bradysia dictyophorae
+        - Bradysia dichaeta
+        - Bradysia diabolica
+        - Bradysia desolata
+        - Bradysia delectabilis
+        - Bradysia defossa
+        - Bradysia dazhulana
+        - Bradysia dalmatina
+        - Bradysia dactylina
+        - Bradysia cuspidalis
+        - Bradysia curvipedicula
+        - Bradysia cubiticaudata
+        - Bradysia ctenoura
+        - Bradysia cryptocteniuni
+        - Bradysia cryptacantha
+        - Bradysia cristata
+        - Bradysia crinita
+        - Bradysia credula
+        - Bradysia crassicornis
+        - Bradysia crassicera
+        - Bradysia cornispina
+        - Bradysia consumpta
+        - Bradysia conspersa
+        - Bradysia conjuncta
+        - Bradysia conicopalpi
+        - Bradysia congata
+        - Bradysia conflexa
+        - Bradysia condensa
+        - Bradysia compacta
+        - Bradysia commixta
+        - Bradysia columbia
+        - Bradysia cohilaris
+        - Bradysia clavulata
+        - Bradysia clavistylis
+        - Bradysia clavigera
+        - Bradysia clara
+        - Bradysia circumfilata
+        - Bradysia ciliocera
+        - Bradysia chunmeiae
+        - Bradysia chunguii
+        - Bradysia choui
+        - Bradysia chloroantennata
+        - Bradysia chilensis
+        - Bradysia chikuni
+        - Bradysia chikunae
+        - Bradysia chenjinae
+        - Bradysia chamei
+        - Bradysia centidens
+        - Bradysia cauta
+        - Bradysia cardiocrivora
+        - Bradysia campylura
+        - Bradysia campbellensis
+        - Bradysia calicula
+        - Bradysia caldaria
+        - Bradysia bullata
+        - Bradysia bulbigera
+        - Bradysia bulbiformis
+        - Bradysia britannica
+        - Bradysia brevipalpis
+        - Bradysia brevifurcata
+        - Bradysia breviallata
+        - Bradysia brachytoma
+        - Bradysia brachystyla
+        - Bradysia brachyflagellata
+        - Bradysia bororoi
+        - Bradysia boninensis
+        - Bradysia boliviensis
+        - Bradysia bituberculata
+        - Bradysia bispina
+        - Bradysia bishopi
+        - Bradysia bilobata
+        - Bradysia bijca
+        - Bradysia bidentata
+        - Bradysia bicuspidata
+        - Bradysia bicolor
+        - Bradysia bellstedti
+        - Bradysia bellingeri
+        - Bradysia beata
+        - Bradysia basilatissima
+        - Bradysia basiangustata
+        - Bradysia basalimedia
+        - Bradysia barbarossae
+        - Bradysia baishanzuna
+        - Bradysia austera
+        - Bradysia auriculata
+        - Bradysia auriculariae
+        - Bradysia atrospina
+        - Bradysia atrorubens
+        - Bradysia aspercera
+        - Bradysia aspera
+        - Bradysia ascenda
+        - Bradysia arcuans
+        - Bradysia arcana
+        - Bradysia apicalba
+        - Bradysia antica
+        - Bradysia antemorio
+        - Bradysia antehilaris
+        - Bradysia angustostylus
+        - Bradysia angustostylata
+        - Bradysia angustopalpa
+        - Bradysia angustata
+        - Bradysia amurensis
+        - Bradysia amabilis
+        - Bradysia alutacea
+        - Bradysia altaica
+        - Bradysia aleica
+        - Bradysia albochaeta
+        - Bradysia albanensis
+        - Bradysia aktru
+        - Bradysia aitkeni
+        - Bradysia afghanica
+        - Bradysia aequispina
+        - Bradysia aequans
+        - Bradysia aequalis
+        - Bradysia acutiungula
+        - Bradysia acutimedialis
+        - Bradysia acinacauda
+        - Bradysia acerpontia
+        - Bradysia acerba
+        - Bradysia abrupta
+        - Bradysia abnormalis
+        country/dbcov-plot-relatedCountry-candidate-ea08427ade:
+        - Bradysia placida
+        - Bradysia trivittata
+        - Bradysia polonica
+        - Bradysia urticae
+        - Bradysia nitidicollis
+        - Bradysia flavipila
+        - Bradysia hilaris
+        - Bradysia scabricornis
+        - Bradysia fenestralis
+        - Bradysia pallipes
+        - Bradysia inusitata
+        - Bradysia strenua
+        - Bradysia lapponica
+        - Bradysia giraudii
+        - Bradysia praecox
+        - Bradysia pauperata
+        - Bradysia nervosa
+        - Bradysia pectoralis
+        - Bradysia holsatica
+        - Bradysia forficulata
+        - Bradysia sexdentata
+        - Bradysia rata
+        - Bradysia chilensis
+        - Bradysia bicolor
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-candidate-ea08427ade:
+          Bradysia placida: 938
+          Bradysia nemorum: 0
+          Bradysia abnormalis: 0
+        country/dbcov-plot-relatedCountry-candidate-ea08427ade:
+          Bradysia placida: 938
+          Bradysia strenua: 35
+          Bradysia bicolor: 0
   - assertions:
     - id: title
       type: list
@@ -326,23 +1425,66 @@ components:
       flex: 0.1
       value:
       - '119'
-    - id: min_bar_count
-      type: min
-      value: '119'
-    - id: first_bar_species
-      type: list
-      value:
-      - Lycoriella sativae
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '750'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps:
+        - caption: Global occurrence records for Lycoriella mali. Note that the occurrence data are not exhaustive, since the data fetched are limited to 5000 occurrence records. It is therefore possible for this species to occur in regions not shown on the map.
+          images:
+          - alt: Map of database coverage
+            loaded: true
+        messages:
+        - 'Issues encountered: Target taxon ''Lycoriella mali'' is listed as a synonym in GBIF. This taxon has been processed using the accepted name ''Lycoriella ingenua''.'
+        target:
+          present: true
+          heading: Database coverage of Lycoriella mali
+          messages:
+          - 'The reference data supports this taxon well Reasoning: The given locus for this taxon is well represented in reference database (>5 entries)'
+        related:
+          present: true
+          heading: Database coverage of species in genus Lycoriella
+          coverage_percent:
+          - 19%
+          messages:
+          - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
+        country:
+          present: true
+          heading: Database coverage of species in genus Lycoriella that occur in country of origin Netherlands
+          flag3:
+          - Flag 5.3B
+          numbers:
+          - 3/5 (60%)
+          messages:
+          - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
+    - id: chart_species
+      type: species_membership
+      value:
+        related/dbcov-plot-related-candidate-7404711adf: *id003
+        country/dbcov-plot-relatedCountry-candidate-7404711adf: *id002
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value:
+        related/dbcov-plot-related-candidate-7404711adf:
+          Lycoriella sativae: 750
+          Lycoriella longwangshana: 0
+          Lycoriella abbreviata: 0
+        country/dbcov-plot-relatedCountry-candidate-7404711adf:
+          Lycoriella castanescens: 63
+          Lycoriella modesta: 3
+          Lycoriella auripila: 0
 - id: publication_modal
+  assertions:
+  - id: subjects
+    type: exact
+    value:
+    - Publications supporting taxonomic association - Lycoriella ingenua
+    - Publications supporting taxonomic association - Bradysia impatiens
+    - Publications supporting taxonomic association - Lycoriella mali
   candidates:
   - name: Lycoriella ingenua
     assertions:
@@ -358,6 +1500,269 @@ components:
       type: list
       value:
       - '13'
+    - id: details
+      type: exact
+      value:
+        sources:
+        - - - PQ008449
+            - 'False'
+            - Ma,L. Lin,J.
+            - Direct Submission
+            - Submitted (11-JUL-2024) Institute of Vegetable Crops, Jiangsu Academy of Agricultural Sciences, No. 50 Zhongling, Nanjing 210014, China
+          - - PQ069699
+            - 'False'
+            - Ma,L. Lin,J.
+            - Direct Submission
+            - Submitted (24-JUL-2024) Institute of Vegetable Crops, Jiangsu Academy of Agricultural Sciences, No. 50 Zhongling, Nanjing 210014, China
+          - - PQ066142
+            - 'False'
+            - Ma,L. Lin,J.
+            - Direct Submission
+            - Submitted (24-JUL-2024) Institute of Vegetable Crops, Jiangsu Academy of Agricultural Sciences, No. 50 Zhongling, Nanjing 210014, China
+          - - PQ069630
+            - 'False'
+            - Ma,L. Lin,J.
+            - Direct Submission
+            - Submitted (24-JUL-2024) Institute of Vegetable Crops, Jiangsu Academy of Agricultural Sciences, No. 50 Zhongling, Nanjing 210014, China
+          - - PQ069628
+            - 'False'
+            - Ma,L. Lin,J.
+            - Direct Submission
+            - Submitted (24-JUL-2024) Institute of Vegetable Crops, Jiangsu Academy of Agricultural Sciences, No. 50 Zhongling, Nanjing 210014, China
+        - - - OZ247520
+            - 'False'
+            - ''
+            - Direct Submission
+            - Submitted (31-MAR-2025) WELLCOME SANGER INSTITUTE, Tree of Life, Wellcome Genome Campus, Hinxton CB10 1SA, United Kingdom
+        - - - JN378570
+            - 'False'
+            - Shin,S. Jung,S. Lee,H. Lee,S.
+            - 'Molecular identification of dipteran pests (Diptera: Sciaroidea) from shiitake mushroom'
+            - Mol Ecol Resour 13 (2), 200-209 (2013)
+          - - JN378570
+            - 'False'
+            - Shin,S. Lee,H. Jung,S. Lee,S.
+            - Direct Submission
+            - Submitted (20-JUL-2011) Department of Agricultural Biotechnology and Research Institute for Agriculture and Life Sciences, Seoul National University, Seoul 151-921, Republic of Korea
+        - - - KX360302
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Review of three greenhouse pest species of Black Fungus Gnats (Diptera:Sciaridae) from China
+            - Unpublished
+          - - KX360302
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Direct Submission
+            - Submitted (06-JUN-2016) Department of Forestry Protection, Zhejiang A & F University, Lin'an, Hangzhou, Zhejiang 311300, China
+          - - KX360295
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Review of three greenhouse pest species of Black Fungus Gnats (Diptera:Sciaridae) from China
+            - Unpublished
+          - - KX360295
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Direct Submission
+            - Submitted (06-JUN-2016) Department of Forestry Protection, Zhejiang A & F University, Lin'an, Hangzhou, Zhejiang 311300, China
+          - - KX360299
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Review of three greenhouse pest species of Black Fungus Gnats (Diptera:Sciaridae) from China
+            - Unpublished
+          - - KX360299
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Direct Submission
+            - Submitted (06-JUN-2016) Department of Forestry Protection, Zhejiang A & F University, Lin'an, Hangzhou, Zhejiang 311300, China
+          - - KX360301
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Review of three greenhouse pest species of Black Fungus Gnats (Diptera:Sciaridae) from China
+            - Unpublished
+          - - KX360301
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Direct Submission
+            - Submitted (06-JUN-2016) Department of Forestry Protection, Zhejiang A & F University, Lin'an, Hangzhou, Zhejiang 311300, China
+          - - KX360300
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Review of three greenhouse pest species of Black Fungus Gnats (Diptera:Sciaridae) from China
+            - Unpublished
+          - - KX360300
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Direct Submission
+            - Submitted (06-JUN-2016) Department of Forestry Protection, Zhejiang A & F University, Lin'an, Hangzhou, Zhejiang 311300, China
+          - - KX360292
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Review of three greenhouse pest species of Black Fungus Gnats (Diptera:Sciaridae) from China
+            - Unpublished
+          - - KX360292
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Direct Submission
+            - Submitted (06-JUN-2016) Department of Forestry Protection, Zhejiang A & F University, Lin'an, Hangzhou, Zhejiang 311300, China
+          - - KX360315
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Review of three greenhouse pest species of Black Fungus Gnats (Diptera:Sciaridae) from China
+            - Unpublished
+          - - KX360315
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Direct Submission
+            - Submitted (06-JUN-2016) Department of Forestry Protection, Zhejiang A & F University, Lin'an, Hangzhou, Zhejiang 311300, China
+          - - KX360291
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Review of three greenhouse pest species of Black Fungus Gnats (Diptera:Sciaridae) from China
+            - Unpublished
+          - - KX360291
+            - 'False'
+            - Ye,L. Leng,R. Huang,J.
+            - Direct Submission
+            - Submitted (06-JUN-2016) Department of Forestry Protection, Zhejiang A & F University, Lin'an, Hangzhou, Zhejiang 311300, China
+        - - - FN868635
+            - 'False'
+            - Andrew King,R. Moreno-Ripoll,R. Agusti,N. Shayler,S.P. Bell,J.R. Bohan,D.A. Symondson,W.O.
+            - Multiplex reactions for the molecular detection of predation on pest and nonpest invertebrates in agroecosystems
+            - Mol Ecol Resour 11 (2), 370-373 (2011)
+          - - FN868635
+            - 'False'
+            - King,A.
+            - Direct Submission
+            - Submitted (19-MAY-2010) King A., School of Biosciences, University of Exeter, Stocker Road, EX4 4QD, UNITED KINGDOM
+        - - - OR352396
+            - 'False'
+            - Yang,F. Liu,H.
+            - 'A rapid multiplex PCR assay for the identification of black fungus gnats (Diptera: Sciaridae) and its application to larvae in mushrooms'
+            - Unpublished
+          - - OR352396
+            - 'False'
+            - Yang,F. Liu,H.
+            - Direct Submission
+            - Submitted (26-JUL-2023) Youth Research Group, Institute of Plant Protection, Beijing Academy of Agriculture and Forestry Sciences, No. 9, Shuguang Garden Middle Road, Beijing 100097, China
+          - - OR690424
+            - 'False'
+            - Yang,F. Liu,H.
+            - Direct Submission
+            - Submitted (18-OCT-2023) Youth Research Group, Institute of Plant Protection, Beijing Academy of Agriculture and Forestry Sciences, No. 9, Shuguang Garden Middle Road, Beijing 100097, China
+        - - - MT252095
+            - 'False'
+            - Karademir,G.K. Yildirim,A. Inci,A. Tuncbilek,A.S.
+            - Molecular Characterization of Lycoriella ingenua Lineges in Central Anatolia Region of Turkey
+            - Unpublished
+          - - MT252095
+            - 'False'
+            - Karademir,G.K. Yildirim,A. Inci,A. Tuncbilek,A.S.
+            - Direct Submission
+            - Submitted (27-MAR-2020) Parasitology, Erciyes University Faculty of Veterinary Medicine, Talas, Kayseri 38039, Turkey
+        - - - LC278318
+            - 'False'
+            - Arimoto,M. Uesugi,R. Hinomoto,N. Sueyoshi,M. Yoshimatsu,S.
+            - 'Molecular marker to identify the fungus gnat, Bradysia sp. (Diptera: Sciaridae), a new pest of Welsh onion and carrot in Japan'
+            - Appl. Entomol. Zool. (Jpn.) 53, 419-424 (2018)
+          - - LC278318
+            - 'False'
+            - Arimoto,M. Uesugi,R. Hinomoto,H.
+            - Direct Submission
+            - Submitted (15-JUN-2017) Contact:Makoto Arimoto Central Region Agricultural Research Center, NARO, Division of Applied Entomology and Zoology; 2-1-18 Kannondai, Tsukuba, Ibaraki 305-8666, Japan URL :http://www.naro.affrc.go.jp/english/narc/index.html
+        - - - OR251912
+            - 'False'
+            - Ma,L. Qu,S. Lin,J.
+            - Investigation of main fungus pests on Auricularia and screening of insecticides
+            - Unpublished
+          - - OR251912
+            - 'False'
+            - Ma,L. Qu,S. Lin,J.
+            - Direct Submission
+            - Submitted (11-JUL-2023) Institute of Vegetable Crops, Jiangsu Academy of Agricultural Sciences, No. 50 Zhongling, Nanjing 210014, China
+          - - OR253027
+            - 'False'
+            - Ma,L. Qu,S. Lin,J.
+            - Investigation of main fungus pests on Auricularia and screening of insecticides
+            - Unpublished
+          - - OR253027
+            - 'False'
+            - Ma,L. Qu,S. Lin,J.
+            - Direct Submission
+            - Submitted (11-JUL-2023) Institute of Vegetable Crops, Jiangsu Academy of Agricultural Sciences, No. 50 Zhongling, Nanjing 210014, China
+        - - - MZ021517
+            - 'False'
+            - Hassan,A.A. Al-Qaissi,A.R.
+            - The first record of the mushroom flies Megaselia halterata and Lycoriella ingenua in Iraq and the production of environmentally friendly attractants for these insect traps
+            - Unpublished
+          - - MZ021517
+            - 'False'
+            - Hassan,A.A. Al-Qaissi,A.R.
+            - Direct Submission
+            - Submitted (24-APR-2021) Plant protection, Tikrit university, 73, Tikrit, Salah Aldin 00964, Iraq
+        - - - MG291873
+            - 'False'
+            - Dewaard,J.R.
+            - BIOUG Archive GGBN Data Release
+            - Unpublished
+          - - MG291873
+            - 'False'
+            - Dewaard,J.R.
+            - Direct Submission
+            - Submitted (30-OCT-2017) Collections, Centre for Biodiversity Genomics, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+          - - MG292424
+            - 'False'
+            - Dewaard,J.R.
+            - BIOUG Archive GGBN Data Release
+            - Unpublished
+          - - MG292424
+            - 'False'
+            - Dewaard,J.R.
+            - Direct Submission
+            - Submitted (30-OCT-2017) Collections, Centre for Biodiversity Genomics, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+          - - MG159463
+            - 'False'
+            - Dewaard,J.R.
+            - BIOUG Archive GGBN Data Release
+            - Unpublished
+          - - MG159463
+            - 'False'
+            - Dewaard,J.R.
+            - Direct Submission
+            - Submitted (11-OCT-2017) Collections, Centre for Biodiversity Genomics, 50 Stone Road East, Guelph, Ontario N1G 2W1, Canada
+        - - - KR746145
+            - 'False'
+            - Hebert,P.D. Ratnasingham,S. Zakharov,E.V. Telfer,A.C. Levesque-Beaudin,V. Milton,M.A. Pedersen,S. Jannetta,P. deWaard,J.R.
+            - 'Counting animal species with DNA barcodes: Canadian insects'
+            - Philos. Trans. R. Soc. Lond., B, Biol. Sci. 371 (1702) (2016) In press
+          - - KR746145
+            - 'False'
+            - Hebert,P.D.N. Ratnasingham,S. Zakharov,E.V. Dewaard,J.R.
+            - Direct Submission
+            - Submitted (15-MAY-2015) Biodiversity Institute of Ontario, University of Guelph, 50 Stone Road EAST, Guelph, Ontario N1G2W1, Canada
+          - - KR761633
+            - 'False'
+            - Hebert,P.D. Ratnasingham,S. Zakharov,E.V. Telfer,A.C. Levesque-Beaudin,V. Milton,M.A. Pedersen,S. Jannetta,P. deWaard,J.R.
+            - 'Counting animal species with DNA barcodes: Canadian insects'
+            - Philos. Trans. R. Soc. Lond., B, Biol. Sci. 371 (1702) (2016) In press
+          - - KR761633
+            - 'False'
+            - Hebert,P.D.N. Ratnasingham,S. Zakharov,E.V. Dewaard,J.R.
+            - Direct Submission
+            - Submitted (15-MAY-2015) Biodiversity Institute of Ontario, University of Guelph, 50 Stone Road EAST, Guelph, Ontario N1G2W1, Canada
+        - - - KP100538
+            - 'False'
+            - David-Cibrian,T. Marin-Cruz,V.H. Perez-Vera,O.A.
+            - 'Biologia de Lycoriella ingenua y Bradysia impatiens (Diptera: Sciaridae)'
+            - Unpublished
+          - - KP100538
+            - 'False'
+            - David-Cibrian,T. Marin-Cruz,V.H. Perez-Vera,O.A.
+            - Direct Submission
+            - Submitted (03-NOV-2014) Division de Ciencias Forestales, Universidad Autonoma Chapingo, Km. 38.5 Carretera Texcoco-Mexico, Texcoco, Estado de Mexico 56230, Mexico
+        flag4:
+        - Flag 4A
+        explanations:
+        - 'Outcome: Reference sequences are from diverse sources and therefore likely to be reliable. Reasoning: Matching sequence records for this species are from >5 independent sources.'
   - name: Bradysia impatiens
     assertions:
     - id: title
@@ -372,6 +1777,34 @@ components:
       type: list
       value:
       - '1'
+    - id: details
+      type: exact
+      value:
+        sources:
+        - - - MK861019
+            - 'False'
+            - Katumanyane,A. Kanzi,A.M. Malan,A.P.
+            - Fungus gnats in South Africa
+            - Unpublished
+          - - MK861019
+            - 'False'
+            - Katumanyane,A. Kanzi,A.M. Malan,A.P.
+            - Direct Submission
+            - Submitted (30-APR-2019) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute (FABI), University of Pretoria, Lunnon and Herold Street, Hatfiled, Pretoria 0002, South Africa
+          - - MK861018
+            - 'False'
+            - Katumanyane,A. Kanzi,A.M. Malan,A.P.
+            - Fungus gnats in South Africa
+            - Unpublished
+          - - MK861018
+            - 'False'
+            - Katumanyane,A. Kanzi,A.M. Malan,A.P.
+            - Direct Submission
+            - Submitted (30-APR-2019) Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute (FABI), University of Pretoria, Lunnon and Herold Street, Hatfiled, Pretoria 0002, South Africa
+        flag4:
+        - Flag 4B
+        explanations:
+        - 'Outcome: Reference sequence sources lack diversity and may therefore be unreliable. Reasoning: Matching sequence records for this species have only 1-5 independent sources.'
   - name: Lycoriella mali
     assertions:
     - id: title
@@ -386,6 +1819,34 @@ components:
       type: list
       value:
       - '1'
+    - id: details
+      type: exact
+      value:
+        sources:
+        - - - AF319784
+            - 'False'
+            - Bae,J.S. Kim,I. Kim,S.R. Jin,B.R. Sohn,H.D.
+            - 'Mitochondrial DNA sequence variation of the mushroom pest flies, Lycoriella mali (Diptera: Sciaridae) and Coboldia fuscipes (Diptera: Scatopsidae) in Korea'
+            - Appl. Entomol. Zool. (Jpn.) 36, 451-457 (2001)
+          - - AF319784
+            - 'False'
+            - Bae,J.-S.
+            - Direct Submission
+            - Submitted (08-NOV-2000) Dong-A University, 840 Hadan2-dong, Saha-gu, Busan, Korea
+          - - AF319811
+            - 'False'
+            - Bae,J.S. Kim,I. Kim,S.R. Jin,B.R. Sohn,H.D.
+            - 'Mitochondrial DNA sequence variation of the mushroom pest flies, Lycoriella mali (Diptera: Sciaridae) and Coboldia fuscipes (Diptera: Scatopsidae) in Korea'
+            - Appl. Entomol. Zool. (Jpn.) 36, 451-457 (2001)
+          - - AF319811
+            - 'False'
+            - Bae,J.-S.
+            - Direct Submission
+            - Submitted (08-NOV-2000) Dong-A University, 840 Hadan2-dong, Saha-gu, Busan, Korea
+        flag4:
+        - Flag 4B
+        explanations:
+        - 'Outcome: Reference sequence sources lack diversity and may therefore be unreliable. Reasoning: Matching sequence records for this species have only 1-5 independent sources.'
 - id: blast_modal
   assertions:
   - id: title
@@ -421,30 +1882,612 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Metazoa
-  - id: phylum
-    type: contains
-    value: Arthropoda
-  - id: class
-    type: contains
-    value: Insecta
-  - id: order
-    type: contains
-    value: Diptera
-  - id: family
-    type: contains
-    value: Sciaridae
-  - id: genus
-    type: contains
-    value: Lycoriella
-  - id: species
-    type: contains
-    value: Lycoriella ingenua
+  - id: selected_rows
+    type: exact
+    value:
+    - - '12'
+      - AF319784
+      - Lycoriella mali isolate JB2 cytochrome oxidase subunit I gene, partial cds; mitochondrial gene for mitochondrial product
+      - '406'
+      - 100.0%
+      - '805.291'
+      - '0.00e+00'
+      - 61.5%
+    - - '34'
+      - MG157231
+      - Lycoriella sp. BIOUG22033-E01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '510'
+      - 92.9%
+      - '726.0'
+      - '0.00e+00'
+      - 77.3%
+    - - '35'
+      - MG291853
+      - Lycoriella sp. BIOUG21999-A03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '545'
+      - 92.7%
+      - '763.663'
+      - '0.00e+00'
+      - 82.6%
+    - - '37'
+      - MG296988
+      - Lycoriella sp. BIOUG22055-D06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '570'
+      - 92.3%
+      - '781.504'
+      - '0.00e+00'
+      - 86.4%
+    - - '42'
+      - MT745825
+      - Lycoriella sp. F192 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '658'
+      - 91.2%
+      - '844.936'
+      - '0.00e+00'
+      - 99.7%
+    - - '43'
+      - KM972210
+      - Sciaridae sp. BOLD:ACC2269 voucher BIOUG05922-H03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '627'
+      - 90.1%
+      - '751.77'
+      - '0.00e+00'
+      - 95.0%
+    - - '51'
+      - KT623716
+      - Lycoriella sp. BOLD:ACG9235 voucher BIOUG21766-G02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '585'
+      - 89.7%
+      - '688.337'
+      - '0.00e+00'
+      - 88.6%
+    - - '64'
+      - MF847087
+      - Lycoriella sp. BIOUG20940-A02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '546'
+      - 89.4%
+      - '622.923'
+      - '4.91e-176'
+      - 82.7%
+    - - '71'
+      - KR238677
+      - Sciaridae sp. BOLD:ACL2692 voucher BIOUG09650-F05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '521'
+      - 87.3%
+      - '509.934'
+      - '5.06e-142'
+      - 78.9%
+    - - '72'
+      - KR254266
+      - Sciaridae sp. BOLD:AAH3915 voucher BIOUG11093-G10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '584'
+      - 87.2%
+      - '563.455'
+      - '3.91e-158'
+      - 88.5%
+    - - '89'
+      - KR770852
+      - Lycoriella sp. BOLD-2016 voucher BIOUG05591-F05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 86.9%
+      - '622.923'
+      - '4.91e-176'
+      - 99.7%
+    - - '102'
+      - KM910312
+      - Sciaridae sp. BOLD:ABA6454 voucher BIOUG06479-G04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '618'
+      - 86.6%
+      - '567.419'
+      - '2.51e-159'
+      - 93.6%
+    - - '126'
+      - MW807243
+      - Lycoriella sativae isolate Kb6_2018 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '560'
+      - 86.3%
+      - '500.022'
+      - '4.87e-139'
+      - 84.8%
+    - - '159'
+      - KP046975
+      - Sciaridae sp. BOLD:ACC3902 voucher BIOUG03327-B07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '636'
+      - 86.0%
+      - '555.526'
+      - '9.53e-156'
+      - 96.4%
+    - - '230'
+      - KR253424
+      - Sciaridae sp. BOLD:ACL3431 voucher BIOUG10096-H07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '578'
+      - 85.8%
+      - '496.058'
+      - '7.60e-138'
+      - 87.6%
+    - - '327'
+      - OM596857
+      - Sciaridae sp. voucher BIOUG13360-E04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 85.6%
+      - '553.543'
+      - '3.77e-155'
+      - 99.7%
+    - - '427'
+      - MG155008
+      - Sciaridae sp. BIOUG25595-F09 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '597'
+      - 85.4%
+      - '496.058'
+      - '7.60e-138'
+      - 90.5%
+    - - '455'
+      - KJ092370
+      - Sciaridae sp. BOLD:ABV1324 voucher BIOUG02979-F03 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '627'
+      - 85.2%
+      - '505.969'
+      - '7.89e-141'
+      - 95.0%
+    - - '493'
+      - MK861017
+      - Bradysia impatiens isolate sat1 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '653'
+      - 84.7%
+      - '502.005'
+      - '1.23e-139'
+      - 98.9%
+    - - '500'
+      - KR585456
+      - Sciaridae sp. BOLD-2016 voucher BIOUG07184-C12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 84.5%
+      - '496.058'
+      - '7.60e-138'
+      - 99.7%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: PQ008449
+      alignment: 'HSP 1/1 Alignment length: 660 Identity: 100% E-value: 0 Bitscore: 1308.79 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 84 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 164 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 244 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT TAACCAGAAG ATTAGTAGAA AGAGGTGCAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 324 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 484 AACCTTTGAT
+        AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT Query 641 CTGTACCAAC ACTTATTTTG |||||||||| |||||||||| Sbjct 644 CTGTACCAAC ACTTATTTTG'
+      rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella ingenua
+    - accession: AF319784
+      alignment: 'HSP 1/1 Alignment length: 406 Identity: 100% E-value: 0 Bitscore: 805.291 Query 238 ACGACTTAAT AATATAAGAT TTTGATTATT ACCTCCCTCC ATAACCCTTC TATTAACCAG AAGATTAGTA GAAAGAGGTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ACGACTTAAT AATATAAGAT TTTGATTATT ACCTCCCTCC ATAACCCTTC TATTAACCAG AAGATTAGTA GAAAGAGGTG Query 318 CAGGAACTGG ATGAACAGTT TATCCCCCTT TATCTTCTAC TGTATCCCAC TCAGGGGCTT CTGTAGACTT ATCTATTTTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 CAGGAACTGG ATGAACAGTT TATCCCCCTT TATCTTCTAC TGTATCCCAC TCAGGGGCTT CTGTAGACTT ATCTATTTTT Query 398 TCTTTACATT TAGCCGGAAT TTCATCAATT TTAGGTGCTG TAAATTTCAT TTCTACTATT ATTAATATAC GAGCCCCTGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 TCTTTACATT TAGCCGGAAT TTCATCAATT TTAGGTGCTG TAAATTTCAT TTCTACTATT ATTAATATAC GAGCCCCTGG Query 478 AATAACCTTT GATAAAATAC CCTTATTTAT TTGATCTGTA GGAATTACTG
+        CTACTTTACT TCTATTATCT CTACCTGTTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 AATAACCTTT GATAAAATAC CCTTATTTAT TTGATCTGTA GGAATTACTG CTACTTTACT TCTATTATCT CTACCTGTTC Query 558 TAGCAGGTGC TCTTACTATA TTATTAACAG ACCGAAACTT AAATACCTCA TTTTTTGATC CAGCAGGAGG GGGAGACCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TAGCAGGTGC TCTTACTATA TTATTAACAG ACCGAAACTT AAATACCTCA TTTTTTGATC CAGCAGGAGG GGGAGACCCA Query 638 ATTCTG |||||| Sbjct 401 ATTCTG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella mali
+      rank: 12
+    - accession: MG157231
+      alignment: 'HSP 1/1 Alignment length: 510 Identity: 92.9% E-value: 0 Bitscore: 726 Query 20 GGAGCTTGAT CTAGAATAGT CGGAACCTCT CTTAGAATCC TAATCCGAGC AGAATTAGGA TGCCCTGGTA CATTCATTGA |||||||||| |||||||||| ||| |||||| |||||||| |||| ||||| |||||||||| |||||| | |||| |||| Sbjct 07 GGAGCTTGAT CTAGAATAGT CGGGACCTCT CTTAGAATAT TAATTCGAGC AGAATTAGGA TGCCCTAATG CATTAATTGG Query 100 GGATGAACAA GTTTATAATG TAATTGTTAC AGCTCACGCT TTTGTTATAA TTTTTTTTAT AGTTATACCA ATTATAATTG ||| || ||| ||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 087 GGACGATCAA ATTTATAATG TAATTGTTAC AGCTCACGCT TTTATTATAA TTTTTTTTAT AGTTATACCA ATTATAATTG Query 180 GGGGATTTGG AAATTGATTA GTCCCATTAA TATTAAGAGC GCCTGATATA GCCTTCCCAC GACTTAATAA TATAAGATTT | || ||||| |||||||||| || ||||||| ||||||| || ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 167 GAGGTTTTGG AAATTGATTA GTTCCATTAA TATTAAGGGC ACCTGATATA GCCTTCCCAC GACTTAATAA TATAAGATTT Query 260 TGATTATTAC CTCCCTCCAT AACCCTTCTA TTAACCAGAA GATTAGTAGA AAGAGGTGCA
+        GGAACTGGAT GAACAGTTTA |||||||||| | |||||| | |||||||||| |||||||||| ||||||| || |||||| || |||||||||| |||||||||| Sbjct 247 TGATTATTAC CGCCCTCCCT AACCCTTCTA TTAACCAGAA GATTAGTTGA AAGAGGAACA GGAACTGGAT GAACAGTTTA Query 340 TCCCCCTTTA TCTTCTACTG TATCCCACTC AGGGGCTTCT GTAGACTTAT CTATTTTTTC TTTACATTTA GCCGGAATTT ||| ||| || |||||||| || ||||||| |||||||||| ||||| |||| | |||||||| |||||| ||| |||||||||| Sbjct 327 TCCTCCTCTA TCTTCTACCT TAGCCCACTC AGGGGCTTCT GTAGATTTAT CCATTTTTTC TTTACACTTA GCCGGAATTT Query 420 CATCAATTTT AGGTGCTGTA AATTTCATTT CTACTATTAT TAATATACGA GCCCCTGGAA TAACCTTTGA TAAAATACCC |||||||||| ||| || ||| |||||||||| | |||||||| |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 407 CATCAATTTT AGGGGCCGTA AATTTCATTT CAACTATTAT TAATATACGA GCCCCTGGTA TAACCTTTGA TAAAATACCC Query 500 TTATTTATTT GATCTGTAGG AATTACTGCT |||||||||| |||||||| | |||||||||| Sbjct 487 TTATTTATTT GATCTGTATG AATTACTGCT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella sp. BIOUG22033-E01
+      rank: 34
+    - accession: MG291853
+      alignment: 'HSP 1/1 Alignment length: 545 Identity: 92.7% E-value: 0 Bitscore: 763.663 Query 20 GGAGCTTGAT CTAGAATAGT CGGAACCTCT CTTAGAATCC TAATCCGAGC AGAATTAGGA TGCCCTGGTA CATTCATTGA |||||||||| |||||||||| ||| |||||| |||||||| |||| ||||| |||||||||| |||||| | |||| |||| Sbjct 07 GGAGCTTGAT CTAGAATAGT CGGGACCTCT CTTAGAATAT TAATTCGAGC AGAATTAGGA TGCCCTAATG CATTAATTGG Query 100 GGATGAACAA GTTTATAATG TAATTGTTAC AGCTCACGCT TTTGTTATAA TTTTTTTTAT AGTTATACCA ATTATAATTG |||||| ||| ||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 087 GGATGATCAA ATTTATAATG TAATTGTTAC AGCTCACGCT TTTATTATAA TTTTTTTTAT AGTTATACCA ATTATAATTG Query 180 GGGGATTTGG AAATTGATTA GTCCCATTAA TATTAAGAGC GCCTGATATA GCCTTCCCAC GACTTAATAA TATAAGATTT | || ||||| |||||||||| || ||||||| ||||||| || ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 167 GAGGTTTTGG AAATTGATTA GTTCCATTAA TATTAAGGGC ACCTGATATA GCCTTCCCAC GACTTAATAA TATAAGATTT Query 260 TGATTATTAC CTCCCTCCAT AACCCTTCTA TTAACCAGAA GATTAGTAGA AAGAGGTGCA
+        GGAACTGGAT GAACAGTTTA |||||||||| | |||||| | |||||||||| |||||||||| ||||||| || |||||| || |||||||||| |||||||||| Sbjct 247 TGATTATTAC CGCCCTCCCT AACCCTTCTA TTAACCAGAA GATTAGTTGA AAGAGGAACA GGAACTGGAT GAACAGTTTA Query 340 TCCCCCTTTA TCTTCTACTG TATCCCACTC AGGGGCTTCT GTAGACTTAT CTATTTTTTC TTTACATTTA GCCGGAATTT ||| ||| || |||||||| || ||||||| |||||||||| ||||| |||| | |||||||| |||||| ||| |||||||||| Sbjct 327 TCCTCCTCTA TCTTCTACCT TAGCCCACTC AGGGGCTTCT GTAGATTTAT CCATTTTTTC TTTACACTTA GCCGGAATTT Query 420 CATCAATTTT AGGTGCTGTA AATTTCATTT CTACTATTAT TAATATACGA GCCCCTGGAA TAACCTTTGA TAAAATACCC |||||||||| ||| || ||| |||||||||| | |||||||| |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 407 CATCAATTTT AGGGGCCGTA AATTTCATTT CAACTATTAT TAATATACGA GCCCCTGGTA TAACCTTTGA TAAAATACCC Query 500 TTATTTATTT GATCTGTAGG AATTACTGCT ACTTTACTTC TATTATCTCT ACCTGTTCTA GCAGG |||||||||| |||||||| | |||||||||| ||||||| ||||||| || ||||||| || ||||| Sbjct 487 TTATTTATTT GATCTGTATG AATTACTGCT GTTTTACTTT TATTATCCCT ACCTGTTTTA
+        GCAGG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella sp. BIOUG21999-A03
+      rank: 35
+    - accession: MG296988
+      alignment: 'HSP 1/1 Alignment length: 570 Identity: 92.30000000000001% E-value: 0 Bitscore: 781.504 Query 20 GGAGCTTGAT CTAGAATAGT CGGAACCTCT CTTAGAATCC TAATCCGAGC AGAATTAGGA TGCCCTGGTA CATTCATTGA |||||||||| |||||||||| ||| |||||| |||||||| |||| ||||| |||||||||| |||||| | |||| |||| Sbjct 07 GGAGCTTGAT CTAGAATAGT CGGGACCTCT CTTAGAATAT TAATTCGAGC AGAATTAGGA TGCCCTAATG CATTAATTGG Query 100 GGATGAACAA GTTTATAATG TAATTGTTAC AGCTCACGCT TTTGTTATAA TTTTTTTTAT AGTTATACCA ATTATAATTG ||| || ||| ||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 087 GGACGATCAA ATTTATAATG TAATTGTTAC AGCTCACGCT TTTATTATAA TTTTTTTTAT AGTTATACCA ATTATAATTG Query 180 GGGGATTTGG AAATTGATTA GTCCCATTAA TATTAAGAGC GCCTGATATA GCCTTCCCAC GACTTAATAA TATAAGATTT | || ||||| |||||||||| || ||||||| ||||||| || ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 167 GAGGTTTTGG AAATTGATTA GTTCCATTAA TATTAAGGGC ACCTGATATA GCCTTCCCAC GACTTAATAA TATAAGATTT Query 260 TGATTATTAC CTCCCTCCAT AACCCTTCTA TTAACCAGAA
+        GATTAGTAGA AAGAGGTGCA GGAACTGGAT GAACAGTTTA |||||||||| | |||||| | |||||||||| |||||||||| ||||||| || |||||| || |||||||||| |||||||||| Sbjct 247 TGATTATTAC CGCCCTCCCT AACCCTTCTA TTAACCAGAA GATTAGTTGA AAGAGGAACA GGAACTGGAT GAACAGTTTA Query 340 TCCCCCTTTA TCTTCTACTG TATCCCACTC AGGGGCTTCT GTAGACTTAT CTATTTTTTC TTTACATTTA GCCGGAATTT ||| ||| || |||||||| || ||||||| |||||||||| ||||| |||| | |||||||| |||||| ||| |||||||||| Sbjct 327 TCCTCCTCTA TCTTCTACCT TAGCCCACTC AGGGGCTTCT GTAGATTTAT CCATTTTTTC TTTACACTTA GCCGGAATTT Query 420 CATCAATTTT AGGTGCTGTA AATTTCATTT CTACTATTAT TAATATACGA GCCCCTGGAA TAACCTTTGA TAAAATACCC |||||||||| ||| || ||| |||||||||| | |||||||| |||||||||| |||||||| | |||||||||| |||||||||| Sbjct 407 CATCAATTTT AGGGGCCGTA AATTTCATTT CAACTATTAT TAATATACGA GCCCCTGGTA TAACCTTTGA TAAAATACCC Query 500 TTATTTATTT GATCTGTAGG AATTACTGCT ACTTTACTTC TATTATCTCT ACCTGTTCTA GCAGGTGCTC TTACTATATT |||||||||| |||||||| | |||||||||| ||||||| ||||||| || ||||||| || ||||| || |||||||||| Sbjct 487 TTATTTATTT
+        GATCTGTATG AATTACTGCT GTTTTACTTT TATTATCCCT ACCTGTTTTA GCAGGAGCCA TTACTATATT Query 580 ATTAACAGAC |||||||||| Sbjct 567 ATTAACAGAC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella sp. BIOUG22055-D06
+      rank: 37
+    - accession: MT745825
+      alignment: 'HSP 1/1 Alignment length: 658 Identity: 91.2% E-value: 0 Bitscore: 844.936 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT ||| |||||| ||||| || | |||||||||| |||||||||| || ||||||| ||||||| | ||| |||||| |||||||| | Sbjct 1 AACCTTATAT TTTATTTTCG GAGCTTGATC TAGAATAGTC GGGACCTCTC TTAGAATATT AATTCGAGCA GAATTAGGGT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA ||||| | | ||| |||| ||||| ||| |||||||||| |||||||||| || || |||| || ||||||| |||||||||| Sbjct 81 GCCCTAATGC ATTAATTGGA GATGATCAAA TTTATAATGT AATTGTTACA GCACATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||||| |||||||||| ||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||| ||||| Sbjct 161 GTTATACCAA TTATAATTGG GGGATTTGGG AATTGATTAG TTCCATTAAT ATTAAGAGCG CCTGATATAG CCTTTCCACG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT TAACCAGAAG
+        ATTAGTAGAA AGAGGTGCAG |||||||||| |||||||||| |||||||||| |||||| || |||||||||| |||||||||| |||| | ||| ||||| ||| Sbjct 241 ACTTAATAAT ATAAGATTTT GATTATTACC CCCCTCCCTA ACCCTTCTAT TAACCAGAAG ATTAATTGAA AGAGGGACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||||||||| |||||||||| || ||| ||| ||||||| | | |||||||| |||||||||| |||| ||||| ||||||||| Sbjct 321 GAACTGGATG AACAGTTTAT CCTCCTCTAT CTTCTACCTT AGCCCACTCA GGGGCTTCTG TAGATTTATC CATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| |||||||||| || || || | |||||||||| ||||||||| |||||||| | ||||||| || Sbjct 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGGGCCGTGA ATTTCATTTC AACTATTATT AATATACGGG CCCCTGGTAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG |||||||||| |||||||||| |||||||||| ||| ||| || ||||||||| ||||||| | |||||| ||| |||||| ||| Sbjct 481 AACCTTTGAT AAAATACCCT TATTTATTTG
+        ATCCGTATGA ATTACTGCTG TTTTACTTTT ATTATCCCTA CCTGTTTTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT |||| ||| | |||||||||| |||||||||| | |||||||| ||| |||||| ||||| || | | |||||||| ||| |||||| Sbjct 561 CAGGAGCTAT TACTATATTA TTAACAGACC GGAACTTAAA TACATCATTT TTTGACCCTG CGGGAGGGGG AGATCCAATT Query 641 CTGTACCAAC ACTTATTT | ||||||| |||||||| Sbjct 641 TTATACCAAC ACTTATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella sp. F192
+      rank: 42
+    - accession: KM972210
+      alignment: 'HSP 1/1 Alignment length: 627 Identity: 90.10000000000001% E-value: 0 Bitscore: 751.77 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT ||| |||||| ||||| |||| |||||||||| |||||||||| || ||||||| ||||||| | ||| |||||| |||||||||| Sbjct 1 AACCTTATAT TTTATTTTTG GAGCTTGATC TAGAATAGTC GGGACCTCTC TTAGAATATT AATTCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA |||| | | ||| |||| | ||||| ||| |||||||||| |||||||||| ||||| |||| || ||||||| |||||||||| Sbjct 81 ACCCTAATGC ATTAATTGGG GATGATCAAA TTTATAATGT AATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||||| |||||||||| ||||| ||| ||||||||| | || ||||| |||||| || |||||||||| |||| ||||| Sbjct 161 GTTATACCAA TTATAATTGG TGGATTCGGA AATTGATTAA TTCCTTTAAT ATTAAGGGCT CCTGATATAG CCTTTCCACG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG |||||||||| |||||||||| |||||||||| ||||| | |||||||||| |||| || || |||| ||||| ||||| || Sbjct 241 ACTTAATAAT ATAAGATTTT GATTATTACC CCCCTCTCTC ACCCTTCTAT TAACTAGGAG ATTATTAGAA AGAGGGATAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT | |||||||| |||||| || |||||| ||| |||||||| | | | || ||| || ||||||| |||| ||||| ||||||||| Sbjct 321 GGACTGGATG AACAGTATAC CCCCCTCTAT CTTCTACTTT AGCTCATTCA GGAGCTTCTG TAGATTTATC AATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| |||||||||| || || |||| | |||||||| ||||||||| |||||||||| | ||||| || Sbjct 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGGGCGGTAA ACTTCATTTC CACTATTATT AATATACGAG CTCCTGGTAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG | | |||||| |||||||||| |||||||||| ||| || || |||||||| | ||| ||| | |||||||||| |||||||||| Sbjct 481 ATCTTTTGAT AAAATACCCT
+        TATTTATTTG ATCCGTTTGA ATTACTGCCA TTTTGCTTTT ATTATCTCTA CCTGTTCTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGG |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| ||||||| Sbjct 561 CAGGTGCTAT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGACCCAG CAGGAGG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - No data
+      - - Species
+        - Sciaridae sp. BOLD:ACC2269
+      rank: 43
+    - accession: KT623716
+      alignment: 'HSP 1/1 Alignment length: 585 Identity: 89.7% E-value: 0 Bitscore: 688.337 Query 5 TTATATTTTA TCTTTGGAGC TTGATCTAGA ATAGTCGGAA CCTCTCTTAG AATCCTAATC CGAGCAGAAT TAGGATGCCC |||||||||| | |||||||| |||||||||| |||||||| | |||||||||| ||| |||| |||||||||| |||||||||| Sbjct 4 TTATATTTTA TTTTTGGAGC TTGATCTAGA ATAGTCGGGA CCTCTCTTAG AATNNTAATT CGAGCAGAAT TAGGATGCCC Query 85 TGGTACATTC ATTGAGGATG AACAAGTTTA TAATGTAATT GTTACAGCTC ACGCTTTTGT TATAATTTTT TTTATAGTTA |||||| |||| |||| | ||| |||| ||| |||||| |||||||||| | |||||| | |||||||||| |||||||||| Sbjct 84 AAATACATTA ATTGGAGATG ATCAAATTTA TAACGTAATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTTA Query 165 TACCAATTAT AATTGGGGGA TTTGGAAATT GATTAGTCCC ATTAATATTA AGAGCGCCTG ATATAGCCTT CCCACGACTT |||||||||| ||||||||| ||||| |||| ||||| |||| ||||||||| ||||| |||| ||||||| || ||||||||| Sbjct 164 TACCAATTAT AATTGGGGGT TTTGGGAATT GATTAATCCC TTTAATATTA AGAGCTCCTG ATATAGCATT TCCACGACTT Query 245 AATAATATAA GATTTTGATT ATTACCTCCC TCCATAACCC TTCTATTAAC CAGAAGATTA
+        GTAGAAAGAG GTGCAGGAAC |||||||||| |||||||||| ||||| ||| || | |||| | |||||||| ||||||||| |||||||||| | ||||||| Sbjct 244 AATAATATAA GATTTTGATT GTTACCCCCC TCTCTTACCC TACTATTAAC TAGAAGATTA GTAGAAAGAG GAACAGGAAC Query 325 TGGATGAACA GTTTATCCCC CTTTATCTTC TACTGTATCC CACTCAGGGG CTTCTGTAGA CTTATCTATT TTTTCTTTAC |||||||||| |||||||||| | ||||||| |||| || | || |||||| |||||||||| ||||| ||| ||||| |||| Sbjct 324 TGGATGAACA GTTTATCCCC CCCTATCTTC TACTTTAGCT CATTCAGGGT CTTCTGTAGA TTTATCAATT TTTTCCTTAC Query 405 ATTTAGCCGG AATTTCATCA ATTTTAGGTG CTGTAAATTT CATTTCTACT ATTATTAATA TACGAGCCCC TGGAATAACC ||||||| || |||||||||| |||||||| | | ||||| || ||||| ||| |||||||||| ||||||| || ||| ||| || Sbjct 404 ATTTAGCTGG AATTTCATCA ATTTTAGGAG CAGTAAACTT TATTTCAACT ATTATTAATA TACGAGCTCC TGGTATATCC Query 485 TTTGATAAAA TACCCTTATT TATTTGATCT GTAGGAATTA CTGCTACTTT ACTTCTATTA TCTCTACCTG TTCTAGCAGG |||||||||| ||||| |||| |||||||||| || |||||| |||| | ||| |||| ||||| |||||||||| ||||||| || Sbjct 484 TTTGATAAAA TACCCCTATT TATTTGATCT
+        GTCTGAATTA CTGCAATTTT ACTTTTATTA TCTCTACCTG TTCTAGCTGG Query 565 TGCTCTTACT ATATTATTAA CAGAC |||| ||||| |||||||||| |||| Sbjct 564 TGCTATTACT ATATTATTAA TAGAC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella sp. BOLD:ACG9235
+      rank: 51
+    - accession: MF847087
+      alignment: 'HSP 1/1 Alignment length: 546 Identity: 89.4% E-value: 4.90652e-176 Bitscore: 622.923 Query 32 AGAATAGTCG GAACCTCTCT TAGAATCCTA ATCCGAGCAG AATTAGGATG CCCTGGTACA TTCATTGAGG ATGAACAAGT |||||||||| | |||||||| |||||| || || ||||||| |||||||||| ||| |||| || |||| | |||| ||| | Sbjct 01 AGAATAGTCG GGACCTCTCT TAGAATATTA ATTCGAGCAG AATTAGGATG CCCAAATACA TTAATTGGAG ATGATCAAAT Query 112 TTATAATGTA ATTGTTACAG CTCACGCTTT TGTTATAATT TTTTTTATAG TTATACCAAT TATAATTGGG GGATTTGGAA |||||| ||| |||||||||| |||| ||||| | |||||||| |||||||||| |||||||||| |||||||||| || ||||| | Sbjct 081 TTATAACGTA ATTGTTACAG CTCATGCTTT TATTATAATT TTTTTTATAG TTATACCAAT TATAATTGGG GGTTTTGGGA Query 192 ATTGATTAGT CCCATTAATA TTAAGAGCGC CTGATATAGC CTTCCCACGA CTTAATAATA TAAGATTTTG ATTATTACCT |||||||| | ||| |||||| |||||||| | |||||||||| || |||||| |||||||||| |||||||||| ||| ||||| Sbjct 161 ATTGATTAAT CCCTTTAATA TTAAGAGCTC CTGATATAGC ATTTCCACGA CTTAATAATA TAAGATTTTG ATTGTTACCC Query 272 CCCTCCATAA CCCTTCTATT AACCAGAAGA TTAGTAGAAA
+        GAGGTGCAGG AACTGGATGA ACAGTTTATC CCCCTTTATC ||||| | | |||| ||||| ||| |||||| |||||||||| |||| |||| |||||||||| |||||||||| |||| |||| Sbjct 241 CCCTCTCTTA CCCTACTATT AACTAGAAGA TTAGTAGAAA GAGGGACAGG AACTGGATGA ACAGTTTATC CCCCCCTATC Query 352 TTCTACTGTA TCCCACTCAG GGGCTTCTGT AGACTTATCT ATTTTTTCTT TACATTTAGC CGGAATTTCA TCAATTTTAG ||||||| || | || |||| || ||||||| ||| ||||| |||||||| | |||||||||| ||||||||| |||||||||| Sbjct 321 TTCTACTTTA GCTCATTCAG GGTCTTCTGT AGATTTATCA ATTTTTTCCT TACATTTAGC TGGAATTTCA TCAATTTTAG Query 432 GTGCTGTAAA TTTCATTTCT ACTATTATTA ATATACGAGC CCCTGGAATA ACCTTTGATA AAATACCCTT ATTTATTTGA | || ||||| || ||||| |||||||||| |||||||||| ||||| ||| ||||||||| |||||||| | |||||||||| Sbjct 401 GAGCAGTAAA CTTTATTTCA ACTATTATTA ATATACGAGC TCCTGGTATA TCCTTTGATA AAATACCCCT ATTTATTTGA Query 512 TCTGTAGGAA TTACTGCTAC TTTACTTCTA TTATCTCTAC CTGTTCTAGC AGGTGCTCTT ACTATA ||||| ||| ||||||| | ||||||| || |||||||||| |||||||||| |||||| || |||||| Sbjct 481 TCTGTCTGAA TTACTGCAAT TTTACTTTTA TTATCTCTAC
+        CTGTTCTAGC TGGTGCTATT ACTATA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella sp. BIOUG20940-A02
+      rank: 64
+    - accession: KR238677
+      alignment: 'HSP 1/1 Alignment length: 521 Identity: 87.3% E-value: 5.05648e-142 Bitscore: 509.934 Query 65 CGAGCAGAAT TAGGATGCCC TGGTACATTC ATTGAGGATG AACAAGTTTA TAATGTAATT GTTACAGCTC ACGCTTTTGT |||||||||| |||||||||| | | |||| |||| |||| | ||| |||| |||||||||| || || || | | |||||||| Sbjct 01 CGAGCAGAAT TAGGATGCCC TAATGCATTA ATTGGAGATG ACCAAATTTA TAATGTAATT GTAACTGCAC ATGCTTTTGT Query 145 TATAATTTTT TTTATAGTTA TACCAATTAT AATTGGGGGA TTTGGAAATT GATTAGTCCC ATTAATATTA AGAGCGCCTG |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| ||||||| || | |||||||| |||||||| | Sbjct 081 TATAATTTTT TTTATAGTAA TACCAATTAT AATTGGGGGA TTTGGAAATT GATTAGTTCC ACTAATATTA AGAGCGCCAG Query 225 ATATAGCCTT CCCACGACTT AATAATATAA GATTTTGATT ATTACCTCCC TCCATAACCC TTCTATTAAC CAGAAGATTA ||||||| || ||| ||| | |||||||||| | |||||||| ||| |||||| || |||| | |||||||| || |||||| Sbjct 161 ATATAGCTTT CCCTCGATTA AATAATATAA GTTTTTGATT ATTGCCTCCC TCATTAACTT TACTATTAAC TAGTAGATTA Query 305 GTAGAAAGAG GTGCAGGAAC TGGATGAACA GTTTATCCCC CTTTATCTTC
+        TACTGTATCC CACTCAGGGG CTTCTGTAGA |||||||||| | ||||||| |||||||| ||||| |||| | ||||| || ||| ||||| || ||||| | | |||||||| Sbjct 241 GTAGAAAGAG GCACAGGAAC AGGATGAACT GTTTACCCCC CATTATCATC AACTCTATCC CATTCAGGAG CATCTGTAGA Query 385 CTTATCTATT TTTTCTTTAC ATTTAGCCGG AATTTCATCA ATTTTAGGTG CTGTAAATTT CATTTCTACT ATTATTAATA ||||||||| |||||||||| |||||||||| ||||| ||| |||||||| | | |||||||| ||||| || |||||||||| Sbjct 321 TTTATCTATT TTTTCTTTAC ATTTAGCCGG TATTTCTTCA ATTTTAGGAG CAGTAAATTT TATTTCAACA ATTATTAATA Query 465 TACGAGCCCC TGGAATAACC TTTGATAAAA TACCCTTATT TATTTGATCT GTAGGAATTA CTGCTACTTT ACTTCTATTA |||||||||| ||||||| |||||||||| |||| ||||| | |||||||| || ||||| | |||| ||| | | || ||| Sbjct 401 TACGAGCCCC AGGAATAAGA TTTGATAAAA TACCTTTATT TGTTTGATCT GTTTTAATTA CAGCTATTTT ATTACTTTTA Query 545 TCTCTACCTG TTCTAGCAGG TGCTCTTACT ATATTATTAA C ||||| |||| || ||||||| ||| ||||| |||||||||| | Sbjct 481 TCTCTTCCTG TTTTAGCAGG AGCTATTACT ATATTATTAA C'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - No data
+      - - Species
+        - Sciaridae sp. BOLD:ACL2692
+      rank: 71
+    - accession: KR254266
+      alignment: 'HSP 1/1 Alignment length: 584 Identity: 87.2% E-value: 3.91194e-158 Bitscore: 563.455 Query 5 TTATATTTTA TCTTTGGAGC TTGATCTAGA ATAGTCGGAA CCTCTCTTAG AATCCTAATC CGAGCAGAAT TAGGATGCCC |||||||||| | |||||||| |||||||||| ||||| |||| | || ||||| || |||| |||||||||| |||| ||||| Sbjct 4 TTATATTTTA TTTTTGGAGC TTGATCTAGA ATAGTAGGAA CATCACTTAG TATATTAATT CGAGCAGAAT TAGGGTGCCC Query 85 TGGTACATTC ATTGAGGATG AACAAGTTTA TAATGTAATT GTTACAGCTC ACGCTTTTGT TATAATTTTT TTTATAGTTA | | | || |||| |||| | ||| |||| |||||||||| |||||||||| | || || | |||||||||| |||||||| | Sbjct 84 TAATGCTTTA ATTGGAGATG ACCAAATTTA TAATGTAATT GTTACAGCTC ATGCCTTCAT TATAATTTTT TTTATAGTAA Query 165 TACCAATTAT AATTGGGGGA TTTGGAAATT GATTAGTCCC ATTAATATTA AGAGCGCCTG ATATAGCCTT CCCACGACTT |||||||||| |||||| ||| |||||||||| || |||| || ||||||| || ||||| |||| ||||||| || |||||| | Sbjct 164 TACCAATTAT AATTGGAGGA TTTGGAAATT GACTAGTACC ATTAATACTA AGAGCCCCTG ATATAGCTTT TCCACGATTA Query 245 AATAATATAA GATTTTGATT ATTACCTCCC TCCATAACCC TTCTATTAAC
+        CAGAAGATTA GTAGAAAGAG GTGCAGGAAC |||||||||| |||| ||||| ||||||||| || |||||| |||| ||||| || |||||| |||||||||| | ||||||| Sbjct 244 AATAATATAA GATTCTGATT ATTACCTCCT TCTTTAACCC TTCTTTTAAC TAGTAGATTA GTAGAAAGAG GAACAGGAAC Query 325 TGGATGAACA GTTTATCCCC CTTTATCTTC TACTGTATCC CACTCAGGGG CTTCTGTAGA CTTATCTATT TTTTCTTTAC ||||||||| || ||||| | |||||||||| |||| | || || ||||| | | |||||||| ||||||||| |||||| | | Sbjct 324 AGGATGAACA GTATATCCTC CTTTATCTTC TACTCTCTCT CATTCAGGAG CCTCTGTAGA TTTATCTATT TTTTCTCTTC Query 405 ATTTAGCCGG AATTTCATCA ATTTTAGGTG CTGTAAATTT CATTTCTACT ATTATTAATA TACGAGCCCC TGGAATAACC ||||||| || |||||||||| |||||||| | |||||||||| ||||||||| |||||||||| |||||||||| ||||||| Sbjct 404 ATTTAGCAGG AATTTCATCA ATTTTAGGAG CTGTAAATTT TATTTCTACT ATTATTAATA TACGAGCCCC CGGAATAAGT Query 485 TTTGATAAAA TACCCTTATT TATTTGATCT GTAGGAATTA CTGCTACTTT ACTTCTATTA TCTCTACCTG TTCTAGCAGG |||||||||| |||| ||||| |||||||||| ||| ||||| |||||| ||| | | ||||| ||||| || | | | ||||| Sbjct 484 TTTGATAAAA TACCATTATT TATTTGATCT
+        GTATTAATTA CTGCTATTTT ATTATTATTA TCTCTTCCAG TATTGGCAGG Query 565 TGCTCTTACT ATATTATTAA CAGA || | ||| |||||||||| |||| Sbjct 564 AGCAATCACT ATATTATTAA CAGA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - No data
+      - - Species
+        - Sciaridae sp. BOLD:AAH3915
+      rank: 72
+    - accession: KR770852
+      alignment: 'HSP 1/1 Alignment length: 659 Identity: 86.9% E-value: 4.90652e-176 Bitscore: 622.923 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT ||| |||||| ||||| |||| |||||||||| |||||||||| ||||| || | |||| || | ||| |||||| |||||||| | Sbjct 1 AACATTATAT TTTATTTTTG GAGCTTGATC TAGAATAGTC GGAACATCAC TTAGTATATT AATTCGAGCA GAATTAGGGT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA | ||| | | || |||| | ||||| ||| |||||||||| |||||||||| ||||| || | || ||||||| |||||||||| Sbjct 81 GTCCTAATGC TTTAATTGGG GATGACCAAA TTTATAATGT AATTGTTACA GCTCATGCCT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG || ||||||| |||||||||| ||||||||| |||||| ||| | |||||||| | ||||||| |||||||| | | |||||||| Sbjct 161 GTAATACCAA TTATAATTGG AGGATTTGGA AATTGACTAG TACCATTAAT ACTAAGAGCC CCTGATATGG CTTTCCCACG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG | || ||| |||||||| | |||||||||| ||| || || |||||||| | |||| || || |||||||||| ||||| ||| Sbjct 241 GTTAAACAAT ATAAGATTCT GATTATTACC TCCTTCTTTA ACCCTTCTTT TAACTAGTAG ATTAGTAGAA AGAGGAACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| |||||| ||| || ||||| | |||||||| | ||| || ||| || || |||| | || ||||| |||||||||| Sbjct 321 GAACAGGATG AACAGTATAT CCTCCTTTGT CTTCTACTCT ATCTCATTCA GGAGCCTCTG TCGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT | ||||||| | |||||||| |||||||||| || ||||||| |||| ||||| |||||||||| |||||||||| |||| ||||| Sbjct 401 CTTCATTTAG CAGGAATTTC ATCAATTTTA GGGGCTGTAA ATTTTATTTC TACTATTATT AATATACGAG CCCCCGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG || |||||| |||||||| | |||||||||| ||||||| | || ||||||| |||| | | ||||||||| || || | | Sbjct 481 AAGTTTTGAT AAAATACCAT
+        TATTTATTTG ATCTGTATTA ATCACTGCTA TTTTATTATT ATTATCTCTT CCAGTATTGG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAA-CTTAA ATACCTCATT TTTTGATCCA GCAGGAGGGG GAGACCCAAT |||| ||| | |||||||||| |||||||| | |||| ||| | |||| ||||| |||||| || || ||||||| |||| || || Sbjct 561 CAGGAGCTAT TACTATATTA TTAACAGATC GAAATCTT-A ATACTTCATT TTTTGACCCG GCTGGAGGGG GAGATCCTAT Query 641 TCTGTACCAA CACTTATTT ||| |||||| ||||||||| Sbjct 641 TCTATACCAA CACTTATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella sp. BOLD-2016
+      rank: 89
+    - accession: KM910312
+      alignment: 'HSP 1/1 Alignment length: 618 Identity: 86.6% E-value: 2.50582e-159 Bitscore: 567.419 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||||||||| ||||| |||| | || ||| | || ||||| ||||| || | ||||| | ||| |||||| |||||||||| Sbjct 1 AACTTTATAT TTTATTTTTG GGGCATGAGC AAGTATAGTA GGAACATCAT TAAGAATATT AATTCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA ||||| | | ||| |||| ||||| ||| |||||||||| |||||| || || || |||| | ||||||| |||||||||| Sbjct 81 GCCCTAATGC ATTAATTGGA GATGATCAAA TTTATAATGT AATTGTAACC GCACATGCTT TCATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG || ||||||| |||||||||| ||||||||| |||||||||| | |||||||| ||||||||| || ||||||| | ||||| || Sbjct 161 GTAATACCAA TTATAATTGG AGGATTTGGA AATTGATTAG TTCCATTAAT ATTAAGAGCC CCAGATATAG CTTTCCCTCG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG | | |||||| ||||| |||| |||||||||| |||||| || || | |||| |||| ||||| |||||||||| |||||| ||| Sbjct 241 ATTAAATAAT ATAAGTTTTT GATTATTACC TCCCTCTTTA ACTTTACTAT TAACTAGAAG ATTAGTAGAA AGAGGTACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| ||| |||||| ||||| |||| || ||||| | ||| || ||| ||||| || | |||| ||||| |||||||||| Sbjct 321 GAACAGGATG AACTGTTTAT CCCCCATTAT CTGCTACTTT ATCTCATTCA GGGGCATCAG TAGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| |||||||||| ||||||||| || || |||| |||| ||||| ||||||||| |||||||||| | || ||||| Sbjct 401 TTACATTTAG CCGGAATTTC TTCAATTTTA GGAGCAGTAA ATTTTATTTC AACTATTATT AATATACGAG CTCCAGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG || ||||||| |||||||| | |||| ||||| |||||| | ||||| |||| |||| | || ||||||||| |||||| ||| Sbjct 481 AAGCTTTGAT AAAATACCTT
+        TATTCATTTG ATCTGTTTTA ATTACAGCTA TTTTATTACT TTTATCTCTA CCTGTTTTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCC |||| ||| | |||||||||| |||| || | | |||||||| ||| || || |||||||| Sbjct 561 CAGGAGCTAT TACTATATTA CTAACTGATC GTAACTTAAA TACTTCTTTC TTTGATCC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - No data
+      - - Species
+        - Sciaridae sp. BOLD:ABA6454
+      rank: 102
+    - accession: MW807243
+      alignment: 'HSP 1/1 Alignment length: 561 Identity: 86.3% E-value: 4.86913e-139 Bitscore: 500.022 Query 101 GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA GTTATACCAA TTATAATTGG ||||| ||| ||||||| || |||||| || |||||||| | || ||||||| |||||||||| |||||||| | |||||||||| Sbjct 001 GATGATCAAA TTTATAACGT AATTGTCACT GCTCACGCCT TTATTATAAT TTTTTTTATA GTTATACCTA TTATAATTGG Query 181 GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG ACTTAATAAT ATAAGATTTT ||||| || |||||||||| |||||||||| ||||||||| || ||||||| | ||||| || | |||||| |||||||||| Sbjct 081 TGGATTCGGG AATTGATTAG TCCCATTAAT ATTAAGAGCC CCAGATATAG CATTCCCCCG TTTAAATAAT ATAAGATTTT Query 261 GATTATTACC TCCCTCCATA ACCCTTCTAT TAACCAGAAG ATTAGTAGAA AGAGGTGCAG GAACTGGATG AACAGTTTAT || | |||| ||| || | |||||| ||| |||| ||||| | |||||||| |||||| ||| |||| ||||| |||||||||| Sbjct 161 GACTTCTACC TCCGTCTCTT ACCCTTTTAT TAACTAGAAG AATAGTAGAA AGAGGTACAG GAACAGGATG AACAGTTTAT Query 341 CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC
+        TATTTTTTCT TTACATTTAG CCGGAATTTC || || ||| |||||||| | | | || ||| |||||||| | |||| ||||| |||||||||| |||||||||| | |||||||| Sbjct 241 CCTCCCCTAT CTTCTACTTT AGCTCATTCA GGGGCTTCCG TAGATTTATC TATTTTTTCT TTACATTTAG CGGGAATTTC Query 421 ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT AACCTTTGAT AAAATACCCT ||||| || || || |||| |||| ||||| ||||||||| |||||||||| |||||||||| | | |||||| |||||||| | Sbjct 321 CTCAATCTTG GGGGCAGTAA ATTTTATTTC CACTATTATT AATATACGAG CCCCTGGAAT ATCTTTTGAT AAAATACCAT Query 501 TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG CAGGTGCTCT TACTATATTA |||||||||| ||| || | |||||||| | | | ||||| |||| ||| || ||| ||| | || || | |||||||||| Sbjct 401 TATTTATTTG ATCAGTTTTA ATTACTGCAA TTCTTCTTCT TCTATCCCTA CCCGTTTTAG CCGGAGCAAT TACTATATTA Query 581 TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCA- GCAGGAGGGG GAGACCCAAT TCTGTACCAA CACTTATTTT |||||||||| ||||| | || |||||||||| |||||||| || || ||| |||||||||| || || ||| |||||||||| Sbjct 481 TTAACAGACC GAAACCTTAA TACCTCATTT
+        TTTGATCCCC GCGGGT-GGG GAGACCCAAT CCTATATCAA CACTTATTTT Query 661 G | Sbjct 561 G'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Lycoriella
+      - - Species
+        - Lycoriella sativae
+      rank: 126
+    - accession: KP046975
+      alignment: 'HSP 1/1 Alignment length: 637 Identity: 86% E-value: 9.53398e-156 Bitscore: 555.526 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||||||||| ||||| || | |||||||| | ||||||||| ||||| ||| | ||||| | ||| ||||| |||||||||| Sbjct 1 AACTTTATAT TTTATTTTCG GAGCTTGAGC TAGAATAGTG GGAACTTCTT TAAGAATATT AATTCGAGCT GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA | ||| | | ||| |||| | || || ||| |||||||||| ||||||||| || || || | || ||||||| |||||||||| Sbjct 81 GTCCTAATGC ATTAATTGGG GACGATCAAA TTTATAATGT AATTGTTACT GCCCATGCAT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG || ||||||| |||||||||| |||||||||| |||||||||| |||| ||||| ||||||||| || ||||||| | ||||| || Sbjct 161 GTAATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCTTTAAT ATTAAGAGCC CCAGATATAG CATTCCCTCG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG | | |||||| ||||| |||| |||||||||| ||||| || || | ||| || | ||||| |||||| ||| | ||| | | Sbjct 241 ATTAAATAAT ATAAGTTTTT GATTATTACC CCCCTCATTA ACTTTATTAT TATCAAGAAG ATTAGTGGAA AAAGGAACGG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT ||||||| || ||||||||| || ||| ||| |||||||| | ||| || ||| || ||||||| | || ||||| |||||||||| Sbjct 321 GAACTGGTTG AACAGTTTAC CCTCCTCTAT CTTCTACTTT ATCTCATTCA GGAGCTTCTG TTGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| | |||||||| ||||||||| || || |||| |||| ||||| || |||||| |||||||||| ||||||| || Sbjct 401 TTACATTTAG CTGGAATTTC TTCAATTTTA GGGGCAGTAA ATTTTATTTC AACAATTATT AATATACGAG CCCCTGGGAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG | |||||| ||||||||| ||||| |||| ||||||| | |||||||||| |||| | || |||||| || |||||| ||| Sbjct 481 ACTTTTTGAT AAAATACCCC TATTTGTTTG
+        ATCTGTATTA ATTACTGCTA TTTTATTACT TTTATCTTTA CCTGTTTTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAA-CTTAA ATACCTCATT TTTTGATCCA GCAGGAGGGG GAGACCC | || ||| | |||||||||| |||||||| | | || ||| | |||| ||||| ||||||||| || ||||||| ||||||| Sbjct 561 CGGGAGCTAT TACTATATTA TTAACAGATC GTAATCTT-A ATACATCATT TTTTGATCCG GCGGGAGGGG GAGACCC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - No data
+      - - Species
+        - Sciaridae sp. BOLD:ACC3902
+      rank: 159
+    - accession: KR253424
+      alignment: 'HSP 1/1 Alignment length: 578 Identity: 85.8% E-value: 7.60139e-138 Bitscore: 496.058 Query 8 TATTTTATCT TTGGAGCTTG ATCTAGAATA GTCGGAACCT CTCTTAGAAT CCTAATCCGA GCAGAATTAG GATGCCCTGG |||||||| | |||| ||||| | | |||||| || ||||||| | | ||||| |||| ||| |||||||||| |||||||| Sbjct 1 TATTTTATTT TTGGGGCTTG AGCAAGAATA GTAGGAACCT CATTAAGAAT ATTAATTCGA GCAGAATTAG GATGCCCTAA Query 88 TACATTCATT GAGGATGAAC AAGTTTATAA TGTAATTGTT ACAGCTCACG CTTTTGTTAT AATTTTTTTT ATAGTTATAC | |||| ||| | ||||| | || ||||||| ||||||||| || || || | |||||||||| |||||||||| ||||| || | Sbjct 81 TGCATTAATT GGAGATGATC AAATTTATAA TGTAATTGTA ACTGCACATG CTTTTGTTAT AATTTTTTTT ATAGTAATGC Query 168 CAATTATAAT TGGGGGATTT GGAAATTGAT TAGTCCCATT AATATTAAGA GCGCCTGATA TAGCCTTCCC ACGACTTAAT |||||||||| ||| |||||| |||||||||| |||| ||| | |||| ||||| || || |||| |||| ||||| ||| | ||| Sbjct 161 CAATTATAAT TGGAGGATTT GGAAATTGAT TAGTTCCACT AATACTAAGA GCCCCAGATA TAGCTTTCCC TCGATTAAAT Query 248 AATATAAGAT TTTGATTATT ACCTCCCTCC ATAACCCTTC TATTAACCAG
+        AAGATTAGTA GAAAGAGGTG CAGGAACTGG |||||||| | |||||||||| ||| ||||| |||| | | ||||||| || ||||||||| |||||||| ||||||| || Sbjct 241 AATATAAGTT TTTGATTATT ACCGCCCTCA TTAACTTTAC TATTAACTAG TAGATTAGTA GAAAGAGGCA CAGGAACAGG Query 328 ATGAACAGTT TATCCCCCTT TATCTTCTAC TGTATCCCAC TCAGGGGCTT CTGTAGACTT ATCTATTTTT TCTTTACATT |||||| ||| || ||||| | |||| || || | ||||||| ||||| || | ||||||| || |||||||||| |||||||||| Sbjct 321 ATGAACTGTT TACCCCCCAT TATCATCAAC TTTATCCCAT TCAGGAGCAT CTGTAGATTT ATCTATTTTT TCTTTACATT Query 408 TAGCCGGAAT TTCATCAATT TTAGGTGCTG TAAATTTCAT TTCTACTATT ATTAATATAC GAGCCCCTGG AATAACCTTT |||||||||| ||| |||||| ||||| || | ||||||| || ||| || || |||||||||| ||||||| || ||||| ||| Sbjct 401 TAGCCGGAAT TTCTTCAATT TTAGGAGCAG TAAATTTTAT TTCAACAATC ATTAATATAC GAGCCCCAGG AATAAGATTT Query 488 GATAAAATAC CCTTATTTAT TTGATCTGTA GGAATTACTG CTACTTTACT TCTATTATCT CTACCTGTTC TAGCAGGTGC |||||||||| | |||||| | ||||||||| |||||| | ||| |||| | || |||||| || |||||| ||||||| || Sbjct 481 GATAAAATAC CTTTATTTGT TTGATCTGTT
+        TTAATTACAG CTATTTTATT ACTTTTATCT CTTCCTGTTT TAGCAGGAGC Query 568 TCTTACTATA TTATTAAC | | |||||| |||||||| Sbjct 561 TATCACTATA TTATTAAC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - No data
+      - - Species
+        - Sciaridae sp. BOLD:ACL3431
+      rank: 230
+    - accession: OM596857
+      alignment: 'HSP 1/1 Alignment length: 658 Identity: 85.6% E-value: 3.76699e-155 Bitscore: 553.543 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||||| ||| ||||| |||| |||||||||| ||||||||| ||||||||| | ||||| | ||| ||||| |||||||| | Sbjct 1 AACTTTNTAT TTTATTTTTG GAGCTTGATC TAGAATAGTT GGAACCTCTT TAAGAATATT AATTCGAGCT GAATTAGGTT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA |||| | | | | |||| ||||| ||| |||||||||| |||||| ||| ||||| || | || ||||||| |||||||||| Sbjct 81 GCCCAAATGC ACTAATTGGA GATGATCAAA TTTATAATGT AATTGTAACA GCTCATGCAT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||| | |||||||||| ||||||||| |||||||||| | || |||| ||||||||| || ||||||| | ||||| || Sbjct 161 GTTATACCTA TTATAATTGG AGGATTTGGA AATTGATTAG TACCTCTAAT ATTAAGAGCC CCAGATATAG CTTTCCCCCG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG | || ||| |||||||||| |||||||||| |||||| || || || ||| |||| ||||| ||||||||| ||||| ||| Sbjct 241 TTTAAACAAT ATAAGATTTT GATTATTACC TCCCTCTTTA ACTCTCTTAT TAACAAGAAG TTTAGTAGAA AGAGGAACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| |||||| || || || |||| |||| ||| | | |||||| || ||||||| | || ||||| |||||||||| Sbjct 321 GAACAGGATG AACAGTATAC CCTCCATTAT CTTCAACTCT AAGCCACTCT GGAGCTTCTG TTGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| | |||||||| ||||||||| || || || | |||| ||||| ||||||||| |||||||||| |||||||||| Sbjct 401 TTACATTTAG CAGGAATTTC TTCAATTTTA GGAGCAGTTA ATTTTATTTC AACTATTATT AATATACGAG CCCCTGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG | | |||||| |||||||||| |||||||||| || ||| | |||||||| | | ||||||| | ||| || || || ||| Sbjct 481 ATCATTTGAT AAAATACCCT TATTTATTTG
+        GTCAGTATTA ATTACTGCAA TTCTACTTCT TCTGTCTTTA CCCGTATTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGGGGG AGACCCAATT | || ||| | ||| |||||| |||||||| | |||||||||| ||| |||||| ||||| || | |||||||||| ||| |||||| Sbjct 561 CTGGAGCTAT TACAATATTA TTAACAGATC GAAACTTAAA TACATCATTT TTTGACCCGG CAGGAGGGGG AGATCCAATT Query 641 CTGTACCAAC ACTTATTT | || |||| | |||||| Sbjct 641 TTATATCAAC ATTTATTT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - No data
+      - - Species
+        - Sciaridae sp.
+      rank: 327
+    - accession: MG155008
+      alignment: 'HSP 1/1 Alignment length: 597 Identity: 85.39999999999999% E-value: 7.60139e-138 Bitscore: 496.058 Query 5 TTATATTTTA TCTTTGGAGC TTGATCTAGA ATAGTCGGAA CCTCTCTTAG AATCCTAATC CGAGCAGAAT TAGGATGCCC |||||||||| ||||||| || |||||| ||| ||||| |||| ||||| | || ||| |||| |||||||||| |||||||||| Sbjct 1 TTATATTTTA TCTTTGGGGC TTGATCAAGA ATAGTAGGAA CCTCTTTAAG AATATTAATT CGAGCAGAAT TAGGATGCCC Query 85 TGGTACATTC ATTGAGGATG AACAAGTTTA TAATGTAATT GTTACAGCTC ACGCTTTTGT TATAATTTTT TTTATAGTTA | | | || |||| ||||| | ||| |||| |||||| ||| |||||||| | | |||||| | |||||||||| |||||||||| Sbjct 81 TAATGCTTTA ATTGGGGATG ACCAAATTTA TAATGTTATT GTTACAGCAC ATGCTTTTAT TATAATTTTT TTTATAGTTA Query 165 TACCAATTAT AATTGGGGGA TTTGGAAATT GATTAGTCCC ATTAATATTA AGAGCGCCTG ATATAGCCTT CCCACGACTT |||| ||||| ||| || ||| |||||||||| ||||||| || |||||||| ||| |||| ||||||| || || ||| | Sbjct 161 TACCTATTAT AATNGGAGGA TTTGGAAATT GATTAGTTCC TCTAATATTA TCAGCACCTG ATATAGCATT TCCCCGATTA Query 245 AATAATATAA GATTTTGATT ATTACCTCCC TCCATAACCC
+        TTCTATTAAC CAGAAGATTA GTAGAAAGAG GTGCAGGAAC |||||||||| |||||||||| |||||| || || | || | |||||||||| || |||||| |||||||||| | ||||||| Sbjct 241 AATAATATAA GATTTTGATT ATTACCCCCA TCTTTGACTC TTCTATTAAC TAGTAGATTA GTAGAAAGAG GAACAGGAAC Query 325 TGGATGAACA GTTTATCCCC CTTTATCTTC TACTGTATCC CACTCAGGGG CTTCTGTAGA CTTATCTATT TTTTCTTTAC ||||||||| || || || | |||||||||| || | || |||||||||| |||| || || ||||||||| ||||| ||| Sbjct 321 AGGATGAACA GTATACCCTC CTTTATCTTC AACCCTTTCA CACTCAGGGG CTTCAGTGGA TTTATCTATT TTTTCACTAC Query 405 ATTTAGCCGG AATTTCATCA ATTTTAGGTG CTGTAAATTT CATTTCTACT ATTATTAATA TACGAGCCCC TGGAATAACC ||||||| || |||||| ||| |||||||| | |||||||||| ||||||||| |||||||||| |||||||||| |||||| Sbjct 401 ATTTAGCTGG AATTTCCTCA ATTTTAGGGG CTGTAAATTT TATTTCTACT ATTATTAATA TACGAGCCCC AGGAATACTA Query 485 TTTGATAAAA TACCCTTATT TATTTGATCT GTAGGAATTA CTGCTACTTT ACTTCTATTA TCTCTACCTG TTCTAGCAGG |||||||||| |||||||||| | | ||||| ||| ||||| | |||| | | |||||| ||| || |||||| | ||||||| Sbjct 481 TTTGATAAAA TACCCTTATT
+        TGTGTGATCA GTATTAATTA CAGCTATTCT ACTTCTTTTA TCATTACCTG TATTAGCAGG Query 565 TGCTCTTACT ATATTATTAA CAGACCGAAA CTTAAAT || ||||| |||||| | | | || ||||| |||||| Sbjct 561 AGCAATTACT ATATTACTTA CTGATCGAAA TTTAAAT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - No data
+      - - Species
+        - Sciaridae sp. BIOUG25595-F09
+      rank: 427
+    - accession: KJ092370
+      alignment: 'HSP 1/1 Alignment length: 627 Identity: 85.2% E-value: 7.89386e-141 Bitscore: 505.969 Query 1 AACTTTATAT TTTATCTTTG GAGCTTGATC TAGAATAGTC GGAACCTCTC TTAGAATCCT AATCCGAGCA GAATTAGGAT |||| ||||| ||||| |||| |||| ||| | |||||||| ||||| || | ||||| | ||| |||||| |||||||||| Sbjct 1 AACTCTATAT TTTATATTTG GAGCATGAGC AAGAATAGTG GGAACATCAT TAAGAATATT AATTCGAGCA GAATTAGGAT Query 81 GCCCTGGTAC ATTCATTGAG GATGAACAAG TTTATAATGT AATTGTTACA GCTCACGCTT TTGTTATAAT TTTTTTTATA ||||| | | ||| |||| ||||| ||| |||||||||| |||||| || || || |||| | |||||||| |||||||||| Sbjct 81 GCCCTAATGC ATTAATTGGA GATGATCAAA TTTATAATGT AATTGTAACT GCACATGCTT TCGTTATAAT TTTTTTTATA Query 161 GTTATACCAA TTATAATTGG GGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCG CCTGATATAG CCTTCCCACG |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| || ||||||| | || || || Sbjct 161 GTTATACCAA TTATAATTGG AGGATTTGGA AATTGATTAG TCCCATTAAT ATTAAGAGCC CCAGATATAG CTTTTCCTCG Query 241 ACTTAATAAT ATAAGATTTT GATTATTACC TCCCTCCATA ACCCTTCTAT
+        TAACCAGAAG ATTAGTAGAA AGAGGTGCAG | | |||||| ||||| |||| |||||||||| ||||| || || | || | |||| || || |||||||||| ||||| ||| Sbjct 241 ATTAAATAAT ATAAGTTTTT GATTATTACC ACCCTCATTA ACTTTACTCT TAACTAGTAG ATTAGTAGAA AGAGGAACAG Query 321 GAACTGGATG AACAGTTTAT CCCCCTTTAT CTTCTACTGT ATCCCACTCA GGGGCTTCTG TAGACTTATC TATTTTTTCT |||| ||||| ||| ||||| ||||| |||| | || ||| | ||| || ||| || || |||| |||| ||||| |||||||||| Sbjct 321 GAACAGGATG AACTGTTTAC CCCCCATTAT CATCAACTTT ATCTCATTCA GGAGCATCTG TAGATTTATC TATTTTTTCT Query 401 TTACATTTAG CCGGAATTTC ATCAATTTTA GGTGCTGTAA ATTTCATTTC TACTATTATT AATATACGAG CCCCTGGAAT |||||||||| | |||||||| ||||||||| || || |||| |||| || || || |||||| ||||||||| |||| ||||| Sbjct 401 TTACATTTAG CAGGAATTTC TTCAATTTTA GGGGCAGTAA ATTTTATCTC AACAATTATT AATATACGAA CCCCAGGAAT Query 481 AACCTTTGAT AAAATACCCT TATTTATTTG ATCTGTAGGA ATTACTGCTA CTTTACTTCT ATTATCTCTA CCTGTTCTAG || |||||| |||||||| | |||| |||| |||||| | ||||| |||| |||| | || |||||| || |||||| ||| Sbjct 481 AAGATTTGAT AAAATACCTT TATTCGTTTG
+        ATCTGTTTTA ATTACAGCTA TTTTATTACT TTTATCTTTA CCTGTTTTAG Query 561 CAGGTGCTCT TACTATATTA TTAACAGACC GAAACTTAAA TACCTCATTT TTTGATCCAG CAGGAGG |||| ||| | |||||||||| ||||| || | | || ||||| ||| || ||| ||||| || | ||||||| Sbjct 561 CAGGAGCTAT TACTATATTA TTAACTGATC GTAATTTAAA TACTTCTTTT TTTGACCCTG CAGGAGG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - No data
+      - - Species
+        - Sciaridae sp. BOLD:ABV1324
+      rank: 455
+    - accession: MK861017
+      alignment: 'HSP 1/1 Alignment length: 653 Identity: 84.7% E-value: 1.23234e-139 Bitscore: 502.005 Query 8 TATTTTATCT TTGGAGCTTG ATCTAGAATA GTCGGAACCT CTCTTAGAAT CCTAATCCGA GCAGAATTAG GATGCCCTGG |||||||| | | || ||||| ||| |||||| || ||||| | || | || || |||| || || ||||| | | |||||| Sbjct 668 TATTTTATTT TCGGGGCTTG ATCCAGAATA GTGGGAACTT CTTTAAGTAT ATTAATTCGG GCTGAATTGG GCTGCCCTAA Query 88 TACATTCATT GAGGATGAAC AAGTTTATAA TGTAATTGTT ACAGCTCACG CTTTTGTTAT AATTTTTTTT ATAGTTATAC | | || ||| | ||||| | || ||||||| |||||||| || ||||||| | ||| |||| |||||||||| |||||||||| Sbjct 748 TGCCTTAATT GGTGATGATC AAATTTATAA CGTAATTGTC ACTGCTCACG CCTTTATTAT AATTTTTTTT ATAGTTATAC Query 168 CAATTATAAT TGGGGGATTT GGAAATTGAT TAGTCCCATT AATATTAAGA GCGCCTGATA TAGCCTTCCC ACGACTTAAT | |||||||| ||| ||||| || ||||||| |||||||||| |||||||||| || || |||| |||| ||||| || | ||| Sbjct 828 CTATTATAAT TGGTGGATTC GGGAATTGAT TAGTCCCATT AATATTAAGA GCCCCAGATA TAGCATTCCC CCGTTTAAAT Query 248 AATATAAGAT TTTGATTATT ACCTCCCTCC ATAACCCTTC TATTAACCAG
+        AAGATTAGTA GAAAGAGGTG CAGGAACTGG |||||||||| ||||| | | |||||| || | |||||| ||||||| || |||| ||||| ||||||||| ||||||| || Sbjct 908 AATATAAGAT TTTGACTTCT ACCTCCGTCT CTTACCCTTT TATTAACTAG AAGAATAGTA GAAAGAGGTA CAGGAACAGG Query 328 ATGAACAGTT TATCCCCCTT TATCTTCTAC TGTATCCCAC TCAGGGGCTT CTGTAGACTT ATCTATTTTT TCTTTACATT |||||||||| ||||| || |||||||||| | || | || |||||||||| | ||||| || |||||||||| |||||||||| Sbjct 988 ATGAACAGTT TATCCTCCCC TATCTTCTAC TTTAGCTCAT TCAGGGGCTT CCGTAGATTT ATCTATTTTT TCTTTACATT Query 408 TAGCCGGAAT TTCATCAATT TTAGGTGCTG TAAATTTCAT TTCTACTATT ATTAATATAC GAGCCCCTGG AATAACCTTT |||| || || ||| ||||| || || || | ||||||| || ||| |||||| |||||||||| |||||||||| |||| | ||| Sbjct 1068 TAGCGGGTAT TTCCTCAATC TTGGGGGCAG TAAATTTTAT TTCCACTATT ATTAATATAC GAGCCCCTGG AATATCTTTT Query 488 GATAAAATAC CCTTATTTAT TTGATCTGTA GGAATTACTG CTACTTTACT TCTATTATCT CTACCTGTTC TAGCAGGTGC |||||||||| | |||||||| |||||| || |||||||| | | | | || ||| |||| ||||| ||| |||| || || Sbjct 1148 GATAAAATAC CATTATTTAT TTGATCAGTT
+        TTAATTACTG CAATTCTTCT TCTTCTATCC CTACCCGTTT TAGCCGGAGC Query 568 TCTTACTATA TTATTAACAG ACCGAAACTT AAATACCTCA TTTTTTGATC CAGCAGGAGG GGGAGACCCA ATTCTGTACC |||||||| |||||||||| |||||||| | ||||||||| |||||||||| | || || || ||||||||| || || || | Sbjct 1228 AATTACTATA TTATTAACAG ACCGAAACCT TAATACCTCA TTTTTTGATC CCGCGGGTGG TGGAGACCCA ATCCTATATC Query 648 AACACTTATT TTG |||||||||| ||| Sbjct 1308 AACACTTATT TTG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Metazoa
+      - - Phylum
+        - Arthropoda
+      - - Class
+        - Insecta
+      - - Order
+        - Diptera
+      - - Family
+        - Sciaridae
+      - - Genus
+        - Bradysia
+      - - Species
+        - Bradysia impatiens
+      rank: 493
+  - id: row_count
+    type: exact
+    value: 500
 - id: tree_modal
   assertions:
   - id: title
@@ -453,6 +2496,57 @@ components:
   - id: min_node
     type: min
     value: '22'
+  - id: tree
+    type: exact
+    value:
+      present: true
+      leaves:
+      - - AF319784
+        - Lycoriella mali AF319784
+      - - AF319811
+        - Lycoriella mali AF319811
+      - - KM641114
+        - Sciaridae sp. BOLD:ACC2269 KM641114
+      - - KM954935
+        - Sciaridae sp. BOLD:ACC2269 KM954935
+      - - KM972210
+        - Sciaridae sp. BOLD:ACC2269 KM972210
+      - - KP100538
+        - Lycoriella ingenua KP100538
+      - - KX360300
+        - Lycoriella ingenua KX360300
+      - - KX360315
+        - Lycoriella ingenua KX360315
+      - - MG150710
+        - Lycoriella sp. BIOUG28461-C06 MG150710
+      - - MG155179
+        - Lycoriella sp. BIOUG21053-B02 MG155179
+      - - MG155924
+        - Lycoriella sp. BIOUG23129-C06 MG155924
+      - - MG156638
+        - Lycoriella sp. BIOUG22048-E11 MG156638
+      - - MG156729
+        - Lycoriella sp. BIOUG25584-G04 MG156729
+      - - MG157231
+        - Lycoriella sp. BIOUG22033-E01 MG157231
+      - - MG291853
+        - Lycoriella sp. BIOUG21999-A03 MG291853
+      - - MG296988
+        - Lycoriella sp. BIOUG22055-D06 MG296988
+      - - MK861017
+        - Bradysia impatiens MK861017
+      - - MK861018
+        - Bradysia impatiens MK861018
+      - - MK861019
+        - Bradysia impatiens MK861019
+      - - MT745825
+        - Lycoriella sp. F192 MT745825
+      - - OR690424
+        - Lycoriella ingenua OR690424
+      - - PQ008449
+        - Lycoriella ingenua PQ008449
+      query: true
+      canvas: true
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -496,3 +2590,7 @@ components:
     type: list
     value:
     - '100.0'
+  - id: row_order
+    type: exact
+    value:
+    - Lycoriella ingenua

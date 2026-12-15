@@ -22,10 +22,14 @@ implementation. This skill is customized to follow the repository task
 workflow used by `qcif/daff-mito-assembly`:
 
 - Read a numbered task brief from `tasks/<NN>_<short_name>.md`.
-- Create a dedicated Git worktree and branch before modifying code.
+- Create a dedicated Git worktree and branch before modifying code, or reuse
+  the task's existing branch and worktree when continuing it.
 - Record the task ID, branch, and worktree in `tasks/active.md` on the main
   worktree.
-- Write implementation outcomes into the task brief.
+- Once a task branch exists, keep its brief revisions, testing decisions,
+  implementation outcomes and lifecycle changes on that branch. Its brief is
+  the authoritative version until merge; do not maintain a second version on
+  `main`. Main retains only the branch/worktree tracking entry.
 - Write code to "Writing standards" in `AGENTS.md`.
 - Close out the task (spec, docs, fixed defects, changelog and task status)
   with the `close-out` skill, at the time the brief's `**Close-out:**` field
@@ -81,13 +85,38 @@ when the repository has a top-level `tasks/` directory.
    them and ask whether to proceed before creating a worktree.
 
 2. Resolve the requested task from `$ARGUMENTS`. Accept a task number or the
-   numbered task filename. Read exactly one matching brief from
-   `tasks/<NN>_*.md`. Check `tasks/todo.md` for spin-off items related to
-   this task; if the task will address one, say so in the brief. If the task
-   is planned, set its brief to `**Status:** active` and add it to
-   `tasks/active.md` before implementation. Commit active.md (your changes only) and the task file to `main` before proceeding.
+   numbered task filename. Check `tasks/active.md`, `git worktree list` and
+   existing branches before choosing which checkout's brief to read.
 
-3. Create an isolated worktree before modifying repository files. Use a branch
+   - **First implementation, no task branch yet:** read the matching
+     `tasks/<NN>_*.md` on main. Set a planned task to `**Status:** active`,
+     add its entry to `tasks/active.md`, and commit only the task brief and
+     your index changes on main before creating the task branch. This is a
+     one-time setup step, not a requirement for every implementation invocation.
+   - **Continuing an existing task:** read and update the brief in its task
+     worktree. Preserve its outcomes and previously agreed decisions. Do not
+     commit new scope, revised plans or status changes to the main copy, even
+     if the invocation starts from main or asks to implement recent changes.
+
+   Read `tasks/todo.md` in the chosen checkout. If the task takes on a spin-off,
+   record that in its brief and update the task branch's todo file.
+
+   If newer brief edits already exist on main, inspect both versions before
+   continuing. Integrate committed changes into the task branch with Git
+   history preserved (normally by merging main), resolving the brief so it
+   retains both new requirements and implementation evidence. Do not copy the
+   brief or replay a patch onto the task branch while leaving independent
+   edits to the same sections on main. For uncommitted edits on main, transfer
+   the intended revision to the task branch and remove only that duplicate
+   edit from main after verifying preservation; leave unrelated work intact.
+   Ask for clarification only when the intended content or ownership is unclear.
+
+3. Reuse the existing task worktree when continuing a task. If its branch exists
+   without a worktree, attach a worktree to that branch. Do not create a second
+   branch merely because the task's preferred name is already in use.
+
+   For a new task, create an isolated worktree before modifying implementation
+   files. Use a branch
    named `task-<NN>-<short_name>` and a worktree under
    `.worktrees/task-<NN>-<short_name>`, for example:
 
@@ -96,12 +125,13 @@ when the repository has a top-level `tasks/` directory.
      -b task-03-remove-obsolete-metadata-schema
    ```
 
-   Use an available sanitized branch/worktree name if the preferred name is
-   already taken. Do not work directly on the main worktree after the
-   worktree is created.
+   Use another sanitized name only if the preferred name belongs to unrelated
+   work. After setup, make task-content edits only in the task worktree; the
+   main tracking-entry update in step 4 is the exception.
 
-4. In the main worktree, replace the task’s plain `tasks/active.md` entry with
-   the branch/worktree record:
+4. In the main worktree, create or correct only this task's branch/worktree
+   tracking entry in `tasks/active.md`. Leave an already-correct entry alone.
+   Do not copy the updated task brief back to main:
 
    ```text
    - 03_remove_obsolete_metadata_schema branch:task-03-remove-obsolete-metadata-schema worktree:.worktrees/task-03-remove-obsolete-metadata-schema
@@ -111,6 +141,11 @@ when the repository has a top-level `tasks/` directory.
    implementation files, tests, and any task-specific preconditions. Do not
    require `.specify/feature.json`, `plan.md`, or feature-local `tasks.md`
    when the task is a repository-style brief under `tasks/`.
+
+   Establish the lint baseline before implementation edits, following
+   "Lint and review the diff" below. Read the brief's testing allocation and
+   baseline-review limits; implementation does not authorize unapproved
+   fixture promotion or reduced assertion coverage.
 
 6. **Check checklists status** (if a relevant feature directory/checklists/
    exists):
@@ -245,6 +280,7 @@ when the repository has a top-level `tasks/` directory.
    - Check that implemented features match the original specification
    - Validate that tests pass and coverage meets requirements
    - Confirm the implementation follows the technical plan
+   - Complete "Lint and review the diff" below before handoff
    - If a change in the workflow report is expected, you should render a new
      workflow report for the user to view, and tell them the path to it. You
      should do this by running the changed code to create the required outputs,
@@ -256,6 +292,47 @@ when the repository has a top-level `tasks/` directory.
 Note: If the numbered task brief is missing or materially underspecified,
 stop and report the missing information. Suggest `$speckit-tasks` only when a
 new task brief is actually needed.
+
+## Lint and review the diff
+
+Apply this gate to the task's changed code and evidence before committing or
+reporting implementation complete. Follow `AGENTS.md` and the brief's explicit
+validation scope; avoid unrelated cleanup.
+
+- **Lint before and after edits.** Use the repository's explicit lint policy
+  and environment setup. If no Python policy exists, install flake8 in the
+  task environment as needed and run `python -m flake8 --isolated <paths>`
+  with default rules, including 79-character lines. Scope paths to affected
+  files/modules, including changed tests. Run applicable language checks
+  (including `nextflow lint <file>` for changed Nextflow files). Fix introduced
+  findings; distinguish pre-existing findings without silently claiming a
+  clean run. Do not relax configuration, add blanket suppressions or weaken
+  assertions to pass. Report unavailable tools/checks explicitly. Do not run
+  Python lint for a documentation-only change.
+- **Review maintainability.** Inspect the complete task diff for import cycles
+  hidden by local imports, unnecessary function-local standard-library imports,
+  duplicated logic/constants, unexplained structural indexes or exceptions,
+  and avoidable post-definition mutation of declarative configuration. Prefer
+  existing helpers and clear dependency boundaries. Use named layout constants
+  or a concise reason where needed. Local imports and mutation remain valid
+  when justified; do not extract abstractions merely to satisfy a checklist.
+- **Review fixtures and artifacts.** For substantial fixture growth, report
+  before/after sizes and explain the coverage requiring the added data. Remove
+  redundant storage only while preserving agreed semantics and provenance.
+  Keep temporary audit output outside Git unless it has a defined consumer or
+  lasting purpose. Sampling or truncating expected results is a coverage change
+  requiring agreement, even if tests still pass. Honor the brief's separate
+  approval requirements for real fixture/baseline changes.
+- **Verify failure reporting where changed.** Missing configuration should name
+  the affected input and a useful next action. CI summaries must account for
+  every contributing suite and identify failures/errors, including unavailable
+  or incomplete evidence, while retaining authoritative process exit status.
+  Exercise relevant failure paths using the agreed test allocation.
+- **Record evidence.** Include lint commands, scope, outcomes, pre-existing
+  findings, review fixes and unresolved limitations in the brief's `Outcomes`.
+  Run `git diff --check`. Passing tests alone does not satisfy this gate;
+  unresolved required checks keep the task active. Manual acceptance remains
+  separate from automated validation.
 
 ## Mandatory Post-Execution Hooks
 
@@ -359,6 +436,8 @@ the task active and report the blocker rather than moving it to completed.
 - [ ] The pull request has, or the user received, a reviewer description
       written from the brief's Outcomes
 - [ ] The user received the brief path and a merge handoff
+- [ ] Applicable lint and final diff review are complete, with results and
+      unresolved findings recorded in Outcomes
 - [ ] Implementation validated against specification, plan, and test coverage
 - [ ] Extension hooks dispatched or skipped according to the rules in Mandatory Post-Execution Hooks above
 - [ ] Completion reported to user with summary of completed work

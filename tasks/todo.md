@@ -58,3 +58,25 @@ One bullet per item: what needs doing and why, its origin
   match). Consider re-matching unmatched facet IDs by name via
   `/v2/species/match`, or reporting the shortfall in the report. Origin: task
   17_gbif_occurrence_taxon_ids, #388, 2026-12-10.
+- Use the accepted name's ID when GBIF's v2 match returns a synonym
+  (`api.match_occurrence_taxon_id`): if a name is accepted in GBIF's species
+  index but a synonym in the newer COL release used by occurrence records, the
+  synonym's own key is returned and the occurrence map shows too few points
+  (checked live: *Felis leo* 115 records, accepted *Panthera leo* 21,146).
+  Flag 5.3 is ERR rather than wrong, because a synonym genus key finds no
+  records. `acceptedUsage.key` in the response has the accepted ID. Origin:
+  task 17_gbif_occurrence_taxon_ids, #388, 2026-12-15.
+- Clear or explicitly mark the selected-hit taxonomy unavailable when
+  `TAXONOMY[hit.accession]` is null in
+  `scripts/src/report/templates/components/results/1a-blast-hits-modal.html`.
+  Clicking such a hit throws and leaves the previous hit's taxonomy visible.
+  Observed in the supplied November 23 reports for `512503_1_Andrew` and
+  `MP23-0432_matK`; task 16 adds report assertions but does not change
+  production report rendering. Origin: task 16_complete_selenium_report_assertions,
+  #380, 2026-12-04.
+- Update the task path in `test/selenium/hit_selection.md` to
+  `tasks/completed/16_complete_selenium_report_assertions.md` so readers
+  can find the selection rationale. Align the mutation prerequisites in
+  `test/selenium/README.md` with Scenario_01 and Scenario_02. These files
+  are outside close-out scope (task 16_complete_selenium_report_assertions,
+  #380, 2026-12-15).
