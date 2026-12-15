@@ -18,3 +18,4 @@ notes; clear the list below after each release.
 - The Cloudgene usage report (jobs and samples per user over a period) can now be generated with the new `cloudgene-report` skill and `deployment/reporting/cloudgene_reporting.py` (cloudgene-report)
 - The `nf-azure` plugin is now pinned to version 1.16.0 instead of "latest", so Azure runs no longer change when a new plugin version is released (pin-nf-azure)
 - The database coverage section no longer warns that GBIF returned several records when the same record was listed twice, once under an alternative name (e.g. *Bruchophagus abnormis*) (task 18_tie_break_duplicate_key, #389)
+- Country coverage (flag 5.3) and occurrence maps no longer report a genus such as *Pseudococcus* as absent when GBIF's name list and occurrence records use different Catalogue of Life IDs. If the records can't be matched, flag 5.3 is ERR and the report says country coverage could not be assessed (task 17_gbif_occurrence_taxon_ids, #388)

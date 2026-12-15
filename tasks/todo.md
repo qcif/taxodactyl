@@ -58,3 +58,11 @@ One bullet per item: what needs doing and why, its origin
   match). Consider re-matching unmatched facet IDs by name via
   `/v2/species/match`, or reporting the shortfall in the report. Origin: task
   17_gbif_occurrence_taxon_ids, #388, 2026-12-10.
+- Use the accepted name's ID when GBIF's v2 match returns a synonym
+  (`api.match_occurrence_taxon_id`): if a name is accepted in GBIF's species
+  index but a synonym in the newer COL release used by occurrence records, the
+  synonym's own key is returned and the occurrence map shows too few points
+  (checked live: *Felis leo* 115 records, accepted *Panthera leo* 21,146).
+  Flag 5.3 is ERR rather than wrong, because a synonym genus key finds no
+  records. `acceptedUsage.key` in the response has the accepted ID. Origin:
+  task 17_gbif_occurrence_taxon_ids, #388, 2026-12-15.
