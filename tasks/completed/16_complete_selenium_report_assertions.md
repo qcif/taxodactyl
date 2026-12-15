@@ -1,6 +1,6 @@
 # Task 16 — Complete Selenium report-value assertions
 
-**Status:** active
+**Status:** done
 **Issue:** [#380 — Add selenium tests to replace nf-test assertions](https://github.com/qcif/taxodactyl/issues/380)
 **Pull request:** [#396](https://github.com/qcif/taxodactyl/pull/396) (draft)
 **Close-out:** after-code-review
@@ -1072,73 +1072,75 @@ of this planning change.
 
 ## Close-out
 
-- [ ] Section 19: update `spec/tests.md` TST-040 with readable failure
-  summaries, suite explanations and retained error evidence; describe review
-  layout in `test/selenium/README.md`. No `docs/` or root README change is
-  needed for test-tool-only presentation. No tracked defect is resolved.
+- [x] Sections 20–21. Document summary layout, parsed leaf membership,
+  named no-data alerts and distinct icon states in TST-040–042 and
+  `docs/automated_testing.md`. TST-043 covers chart promotion.
+
+- [x] Section 19: update `spec/tests.md` TST-040 with readable failure
+  summaries, suite explanations and retained error evidence; review layout documented
+  in `docs/automated_testing.md` because the close-out skill excludes
+  `test/selenium/README.md`. No tracked defect is resolved.
   Add a `tasks/changelog.md` entry for readable Selenium reviews (#380).
   Task lifecycle remains subject to existing review/close-out criteria.
 
-- [ ] Section 18. Document uniform exact taxonomy checks in
+- [x] Section 18. Document uniform exact taxonomy checks in
   `spec/tests.md` TST-030/031 and `docs/automated_testing.md`.
   Include in `tasks/changelog.md` (#380). No root README or tracked defect
   change applies. Keep the existing after-code-review handoff.
 
-- [ ] Section 17. Update `spec/tests.md` TST-030/031 and
+- [x] Section 17. Update `spec/tests.md` TST-030/031 and
   `docs/automated_testing.md` to describe exact hit totals and existing
   selected and boundary checks. Record the coverage change in
   `tasks/changelog.md` (#380). No defect or root README change applies.
 
-- [ ] Section 16. Document removal of the promotion log, total checks and provenance in
+- [x] Section 16. Document removal of the promotion log, total checks and provenance in
   `spec/tests.md` TST-030/031/033, `docs/automated_testing.md` and
   `tasks/changelog.md` (#380). `spec/defects.md` and root `README.md` —
   none, no tracked defect or invocation change. Use existing task handoff.
 
-Close-out remains **after-code-review**. These items are planned, not completed.
+Close-out requested on 2026-12-15 after code review.
 
-- [ ] Section 14: update `spec/tests.md` TST-030/TST-031 with the accepted
+- [x] Section 14: update `spec/tests.md` TST-030/TST-031 with the accepted
   membership/selected-row coverage contract and its non-selected-cell limit;
   update TST-024/TST-040 with all-suite outcomes and failure diagnostics.
   Update `docs/automated_testing.md` with reading suite-specific failures and
   reviewing compact fixtures. Include review fixes in `tasks/changelog.md`
   (#380). `spec/defects.md`: None — no separate tracked defect identified.
 
-- [ ] Section 13: extend `spec/tests.md` TST-024/TST-040 with bounded,
+- [x] Section 13: extend `spec/tests.md` TST-024/TST-040 with bounded,
   named per-sample failure/error reasons and full-artifact pointers; explain
   how to read them in `docs/automated_testing.md`. Add concise failure reasons
   to the task's `tasks/changelog.md` release note (#380). `spec/defects.md`:
   None — this addition does not establish a separately tracked defect fix.
 
-- [ ] `spec/tests.md` TST-030/TST-031: document report-value coverage in existing
+- [x] `spec/tests.md` TST-030/TST-031: document report-value coverage in existing
   components, fixed diverse 20-hit detail selections (all when fewer), strict
-  collection/empty/missing semantics, full unordered chart membership, named
+  collection/empty/missing semantics, full unordered membership for first related and all country charts, named
   diagnostics, reviewed chart reselection and new paired-chart promotion,
   provenance resolution, and HTML/CSV schema/default paths.
-- [ ] `spec/tests.md` TST-033: document fixed first/middle/last count selections,
+- [x] `spec/tests.md` TST-033: document fixed first/middle/last count selections,
   rounded ±10% chart and explicitly mapped table-count tolerance, and strict
   promotion review. Preserve exact comparisons elsewhere.
-- [ ] `spec/tests.md` TST-036: retain core/Selenium responsibilities. Remove
+- [x] `spec/tests.md` TST-036: retain core/Selenium responsibilities. Remove
   TST-G-011 only when the inventory and accepted evidence establish complete
   coverage; otherwise narrow it accurately.
-- [ ] `spec/tests.md` TST-024/TST-040: document CSV and
+- [x] `spec/tests.md` TST-024/TST-040: document CSV and
   `selenium-summary.md` retention, appended Actions summary counts, pytest-status
   authority and unavailable-results fallback, preserving CI failure propagation.
-- [ ] `docs/automated_testing.md` and `docs/nf-tests.md`: explain running checks,
+- [x] `docs/automated_testing.md` and `docs/nf-tests.md`: explain running checks,
   reading named differences and tolerant counts, locating HTML/CSV/JSON and the
   Actions summary, reviewing chart migrations/reselection/new pairs, and
   verifying accepted changes on repeat runs without replacing unrelated values.
   `README.md`: None — no top-level workflow invocation change.
-- [ ] `spec/defects.md`: None — TST-G-011 is tracked in `spec/tests.md`; no
+- [x] `spec/defects.md`: None — TST-G-011 is tracked in `spec/tests.md`; no
   matching promotion defect ID was identified. Preserve unrelated defects,
   including P3-D-008 and the selected-hit taxonomy spin-off in `tasks/todo.md`.
-- [ ] `tasks/changelog.md`: “Expand Selenium report checks across all core
+- [x] `tasks/changelog.md`: “Expand Selenium report checks across all core
   samples; add stable coverage comparisons, reviewed chart promotion, named
   tolerant differences, CSV review and an Actions summary (#380).”
-- [ ] Task status: after code review and close-out, mark done, move the brief
+- [x] Task status: after code review and close-out, mark done, move the brief
   to `tasks/completed/16_complete_selenium_report_assertions.md`, and remove
-  its entry from the task worktree's `tasks/active.md`. Section 14 returns
-  the task to `active`; set `awaiting-close-out` again only after review fixes
-  and their required validation are complete.
+  its entry from the task worktree's `tasks/active.md`.
 
 Close-out never commits or pushes. The user reviews, commits and pushes those
 edits, then adds the `closed-out` PR label.
@@ -2122,3 +2124,15 @@ Manual review remains pending; changes remain uncommitted.
   case passed separately, for 193 distinct checks. git diff --check passed.
   No extension hooks configured. Task remains active and uncommitted pending
   user drift review and code review on PR #396. Close-out follows review.
+
+
+### Close-out — 2026-12-15
+
+Closed at the user's request on the task branch. Updated spec/tests.md
+TST-024, TST-030, TST-031, TST-033, TST-036 and TST-040, added TST-041
+through TST-043 and narrowed TST-G-011 to the remaining sampling limits.
+Updated both testing guides and the release note for #380. No tracked
+defect was resolved. The selected-hit taxonomy follow-up remains in
+tasks/todo.md. The stale brief reference under test/ is recorded there too.
+The checks above remain the implementation evidence. Close-out did not
+rerun the workflow or establish independent manual acceptance of drift.

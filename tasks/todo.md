@@ -74,3 +74,9 @@ One bullet per item: what needs doing and why, its origin
   `MP23-0432_matK`; task 16 adds report assertions but does not change
   production report rendering. Origin: task 16_complete_selenium_report_assertions,
   #380, 2026-12-04.
+- Update the task path in `test/selenium/hit_selection.md` to
+  `tasks/completed/16_complete_selenium_report_assertions.md` so readers
+  can find the selection rationale. Align the mutation prerequisites in
+  `test/selenium/README.md` with Scenario_01 and Scenario_02. These files
+  are outside close-out scope (task 16_complete_selenium_report_assertions,
+  #380, 2026-12-15).
