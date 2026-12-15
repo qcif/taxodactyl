@@ -149,6 +149,8 @@ def observe_group_details(report, component, group, values):
     for index, row in enumerate(rows):
         title = getattr(row, "title", None)
         expected = title.expected if title is not None else None
+        if expected is None and title is not None:
+            expected = title.observed
         name = (
             coverage_subject(expected)
             if component == "database_coverage"
