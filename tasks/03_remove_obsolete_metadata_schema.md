@@ -8,7 +8,7 @@
 
 **Close-out:** with-code
 
-**Implementation authorization: pending explicit user instruction**
+**Implementation authorization: granted 2026-12-15**
 
 **Scope:** Remove the unused file and correct documentation. Preserve validation behavior.
 
@@ -57,7 +57,7 @@ lowercases nonblank input before checking these keys in
 
 **Confirmed 2026-12-15.** The agent runs existing checks only, with no new
 assertions or test edits. The user reviews drift and exclusively owns expected
-result changes. Implementation and manual review are pending.
+result changes. See Outcomes for validation results.
 
 ## Validation
 
@@ -110,3 +110,16 @@ checks separately. Never copy observed values into expectations to pass a test.
 The obsolete file and live references are gone. Both guides match P0,
 validation behavior is unchanged, agreed checks and manual link review have
 recorded outcomes, and every close-out item is checked or has a reason.
+
+## Outcomes
+
+- Started from main at `1fb47a0` on a fresh branch as requested. The old
+  implementation branch is unchanged. No runtime or test dependency on
+  `assets/schema_input.json` appeared in the tracked reference audit.
+- Removed the asset. Verified its absence and an unchanged parameter schema,
+  Python implementation and tests. Both input modes use the same validator.
+- Ran the two unittest modules in Validation using the main checkout's
+  environment (`source ../../scripts/venv/bin/activate`) from this worktree.
+  All 45 tests passed. No expected results changed.
+- Reviewed the diff and ran `git diff --check HEAD` successfully. Python
+  and Nextflow lint do not apply to the asset and Markdown changes.
