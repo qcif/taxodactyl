@@ -248,3 +248,60 @@ Close-out runs with the code (`**Close-out:** with-code`).
 - The checked-in reference reports and historical runs keep the old
   handler, so Selenium runs against them keep failing these checks. Only
   regenerated reports show the fix.
+
+## Outcomes
+
+Implemented 2026-12-16 on branch `task-20-blast-hit-missing-taxonomy`.
+
+### Completed work
+
+- `scripts/src/report/templates/components/results/1a-blast-hits-modal.html`:
+  `showBlastHit` now looks up the hit's record once as
+  `TAXONOMY[hit.accession] || {}` and fills each rank with
+  `taxonomy[rank] || 'No data'`. The lookup can no longer throw, so the
+  alignment, all eight taxonomy cells and the `active` highlight are all
+  updated on every click, including the first hit on page load. Table
+  markup, rank list and `No data` text are unchanged.
+- `test/selenium/README.md` § "Known selected-hit taxonomy regression"
+  reworded in plain language: current reports show `No data`; the
+  reference reports and 2026-11-23 run predate the fix and still fail the
+  strict check, which stays strict. The pointer to `tasks/todo.md` is gone.
+- `test/selenium/coverage.md`: the `tasks/todo.md` sentence now says
+  reports made after the fix (#386) show `No data` for these ranks.
+- Not changed, as agreed: `report.py`, `showCandidateTaxonomy`, Selenium
+  fixtures, `hit_selection.json`, reference HTML, core expectations and
+  flag baselines.
+
+### Validation
+
+1. **Unit tests** (`GENBANK_CONCURRENCY_TEST=0 PYTHONPATH=scripts python -m
+   unittest discover -s scripts/tests -p 'test*.py' -b`): 302 run, OK
+   (1 skipped). The worktree venv was created with `uv` from
+   `scripts/requirements.txt` and `test/selenium/requirements.txt`.
+2. **Lint:** no Python or Nextflow files changed, so flake8 and
+   `nextflow lint` were not needed. `git diff --check`: clean.
+3. **Patched-copy check.** Deviation from the brief: the brief named
+   `test_assertions.py`, but that suite only tests the framework's failure
+   semantics and passed (163) on both sets without opening the reports. The
+   selected-hit checks run in `test_reports.py`, so that suite was used:
+   `pytest test_reports.py -q --dir <scratch>/{unpatched,patched}`, on
+   scratch copies of the four reference reports outside Git. The patch
+   replaced only the inlined `showBlastHit` (two-line diff per report).
+   - Unpatched control: all four fail, with 31 differences in total, every
+     one a stale rank where `No data` is expected: `512503_1_Andrew`
+     PP920074 (8), `MP23-0432_matK` PZ226531 (8), `Scenario_04` PV944215
+     (7), `barcode84_contig1_PE250203-B_REP1_KAPA` PX804145 (8).
+   - Patched: all four **pass**, with no other legacy differences.
+   - The other 16 fixtures failed in both runs only with "No HTML report
+     for sample_id … found", since their reports were not in the scratch
+     directory.
+4. **Manual browser check** (optional): not done separately. The Selenium
+   run above clicks each selected hit in Chrome and reads every rank cell.
+5. **Diff review:** the diff touches only the template and the two Selenium
+   docs (plus close-out files). No comments added; no unrelated cleanup.
+
+### Pending
+
+- User: add the `nf-test` label to the PR and review the CI Selenium
+  results (selected-hit taxonomy failures for the four samples should be
+  gone). Only the user may promote fixtures.
