@@ -216,7 +216,7 @@ components:
         cells:
         - '-'
         - '-'
-        - ''
+        - '[unavailable]'
         - NA
         match: NA
     - []
@@ -359,7 +359,7 @@ components:
     value:
     - role: pmi
       taxon: Fungi
-      state: ''
+      state: '[unavailable]'
     - role: candidate
       taxon: Neofusicoccum australe
       state: NA
@@ -465,7 +465,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Neofusicoccum australe.
   - name: Neofusicoccum luteum
     assertions:
     - id: title
@@ -482,7 +483,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Neofusicoccum luteum.
   - name: Neofusicoccum stellenboschiana
     assertions:
     - id: title
@@ -499,7 +501,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Neofusicoccum stellenboschiana.
   - name: Neofusicoccum cryptoaustrale
     assertions:
     - id: title
@@ -516,7 +519,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Neofusicoccum cryptoaustrale.
   - name: Neofusicoccum laricinum
     assertions:
     - id: title
@@ -533,7 +537,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Neofusicoccum laricinum.
   - name: Neofusicoccum mangroviorum
     assertions:
     - id: title
@@ -550,7 +555,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Neofusicoccum mangroviorum.
   - name: Neofusicoccum lumnitzerae
     assertions:
     - id: title
@@ -567,7 +573,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Neofusicoccum lumnitzerae.
 - id: blast_modal
   assertions:
   - id: title

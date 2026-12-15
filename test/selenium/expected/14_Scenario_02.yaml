@@ -191,15 +191,16 @@ components:
         cells:
         - '1307256'
         - '-'
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
-        match: ''
+        match: '[no]'
     - - taxon: Liriomyza trifolii
         cells:
         - '745'
         - 6%
-        - ''
+        - '[danger]'
         - NCBI BLAST
+        match: '[no]'
   - id: explanations
     type: exact
     value:
@@ -290,13 +291,13 @@ components:
     value:
     - role: pmi
       taxon: Diptera
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Liriomyza trifolii
-      state: ''
+      state: '[danger]'
     - role: candidate
       taxon: Phyllocnistinae sp. BOLD:ABZ3983
-      state: ''
+      state: '[unavailable]'
   pmi:
   - assertions:
     - id: title

@@ -184,15 +184,16 @@ components:
         cells:
         - '10075'
         - 100%
-        - ''
+        - '[warning]'
         - NCBI BLAST
         match: NA
     - - taxon: Tospovirus
         cells:
         - '10075'
         - 100%
-        - ''
+        - '[warning]'
         - NCBI BLAST
+        match: '[no]'
   - id: explanations
     type: exact
     value:
@@ -276,10 +277,10 @@ components:
     value:
     - role: pmi
       taxon: Tospovirus
-      state: ''
+      state: '[warning]'
     - role: toi
       taxon: Tospovirus
-      state: ''
+      state: '[warning]'
   pmi:
   - assertions:
     - id: title

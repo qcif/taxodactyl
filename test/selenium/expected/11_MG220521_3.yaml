@@ -215,14 +215,14 @@ components:
         cells:
         - '496'
         - 10%
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
         match: NA
     - - taxon: Pseudococcus
         cells:
         - '496'
         - 10%
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
   - id: explanations
     type: exact
@@ -356,10 +356,10 @@ components:
     value:
     - role: pmi
       taxon: Pseudococcus
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Pseudococcus
-      state: ''
+      state: '[unavailable]'
     - role: candidate
       taxon: Pseudococcus longispinus
       state: NA
@@ -782,7 +782,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Pseudococcus longispinus.
   - name: Pseudococcus nr. longispinus DSPKJ168-09
     assertions:
     - id: title
@@ -799,7 +800,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Pseudococcus nr. longispinus DSPKJ168-09.
   - name: Pseudococcus sp. MJMB-00146
     assertions:
     - id: title
@@ -816,7 +818,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Pseudococcus sp. MJMB-00146.
   - name: Pseudococcus nr. longispinus DSPKJ169-09
     assertions:
     - id: title
@@ -833,7 +836,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Pseudococcus nr. longispinus DSPKJ169-09.
   - name: Pseudococcus nr. longispinus DSPKJ140-09
     assertions:
     - id: title
@@ -850,7 +854,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Pseudococcus nr. longispinus DSPKJ140-09.
   - name: Delottococcus aberiae
     assertions:
     - id: title
@@ -867,7 +872,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Delottococcus aberiae.
 - id: blast_modal
   assertions:
   - id: title

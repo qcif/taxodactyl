@@ -194,15 +194,16 @@ components:
         cells:
         - '0'
         - 10%
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
-        match: ''
+        match: '[no]'
     - - taxon: Bulimulus sporadicus
         cells:
         - '0'
         - 10%
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
+        match: '[no]'
   - id: explanations
     type: exact
     value:
@@ -293,13 +294,13 @@ components:
     value:
     - role: pmi
       taxon: Bulimulus Sporadicus
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Bulimulus sporadicus
-      state: ''
+      state: '[unavailable]'
     - role: candidate
       taxon: Bulimulus aff. sporadicus ASHB-2015
-      state: ''
+      state: '[unavailable]'
   pmi:
   - assertions:
     - id: title

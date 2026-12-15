@@ -187,15 +187,16 @@ components:
         cells:
         - '-'
         - '-'
-        - ''
+        - '[unavailable]'
         - NA
-        match: ''
+        match: '[no]'
     - - taxon: Grapevine vitivirus
         cells:
         - '-'
         - '-'
-        - ''
+        - '[unavailable]'
         - NA
+        match: '[no]'
   - id: explanations
     type: exact
     value:
@@ -286,13 +287,13 @@ components:
     value:
     - role: pmi
       taxon: Grapevine vitivirus
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Grapevine vitivirus
-      state: ''
+      state: '[unavailable]'
     - role: candidate
       taxon: Vitivirus etavitis
-      state: ''
+      state: '[warning]'
   pmi:
   - assertions:
     - id: title

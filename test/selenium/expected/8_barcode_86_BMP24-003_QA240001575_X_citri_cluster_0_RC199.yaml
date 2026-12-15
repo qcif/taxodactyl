@@ -214,14 +214,14 @@ components:
         cells:
         - '77237'
         - 95%
-        - ''
+        - '[warning]'
         - NCBI BLAST
         match: NA
     - - taxon: Xanthomonas citri
         cells:
         - '77237'
         - 95%
-        - ''
+        - '[warning]'
         - NCBI BLAST
   - id: explanations
     type: exact
@@ -329,19 +329,19 @@ components:
     value:
     - role: pmi
       taxon: Xanthomonas citri
-      state: ''
+      state: '[warning]'
     - role: toi
       taxon: Xanthomonas citri
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Xanthomonas citri
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Xanthomonas sp. WG16
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Xanthomonas axonopodis
-      state: ''
+      state: '[warning]'
   pmi:
   - assertions:
     - id: title

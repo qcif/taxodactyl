@@ -223,14 +223,14 @@ components:
         cells:
         - '38'
         - 31%
-        - ''
+        - '[warning]'
         - NCBI BLAST
         match: NA
     - - taxon: Aedes scutellaris
         cells:
         - '38'
         - 31%
-        - ''
+        - '[warning]'
         - NCBI BLAST
   - id: explanations
     type: exact
@@ -468,10 +468,10 @@ components:
     value:
     - role: pmi
       taxon: Aedes scutellaris
-      state: ''
+      state: '[warning]'
     - role: toi
       taxon: Aedes scutellaris
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Aedes malayensis
       state: NA
@@ -1722,7 +1722,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Aedes malayensis.
   - name: Aedes albopictus
     assertions:
     - id: title
@@ -1739,7 +1740,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Aedes albopictus.
   - name: Aedes scutellaris
     assertions:
     - id: title
@@ -1756,7 +1758,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Aedes scutellaris.
   - name: Aedes riversi
     assertions:
     - id: title
@@ -1773,7 +1776,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Aedes riversi.
   - name: Aedes daitensis
     assertions:
     - id: title
@@ -1790,7 +1794,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Aedes daitensis.
   - name: Aedes polynesiensis
     assertions:
     - id: title
@@ -1807,7 +1812,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Aedes polynesiensis.
   - name: Aedes pseudoscutellaris
     assertions:
     - id: title
@@ -1824,7 +1830,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Aedes pseudoscutellaris.
   - name: Culicidae sp. sc_05960
     assertions:
     - id: title
@@ -1841,7 +1848,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Culicidae sp. sc_05960.
   - name: Culicidae sp. sc_05400
     assertions:
     - id: title
@@ -1858,7 +1866,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Culicidae sp. sc_05400.
   - name: Culicidae sp. sc_02090
     assertions:
     - id: title
@@ -1875,7 +1884,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Culicidae sp. sc_02090.
   - name: Culicidae sp. sc_01327
     assertions:
     - id: title
@@ -1892,7 +1902,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Culicidae sp. sc_01327.
   - name: Culicidae sp. sc_05594
     assertions:
     - id: title
@@ -1909,7 +1920,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Culicidae sp. sc_05594.
   - name: Culicidae sp. sc_02856
     assertions:
     - id: title
@@ -1926,7 +1938,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Culicidae sp. sc_02856.
   - name: Culicidae sp. sc_05401
     assertions:
     - id: title
@@ -1943,7 +1956,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Culicidae sp. sc_05401.
   - name: Culicidae sp. sc_00010
     assertions:
     - id: title
@@ -1960,7 +1974,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Culicidae sp. sc_00010.
   - name: Culicidae sp. sc_06676
     assertions:
     - id: title
@@ -1977,7 +1992,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Culicidae sp. sc_06676.
   - name: Toxorhynchites amboinensis
     assertions:
     - id: title
@@ -1994,7 +2010,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Toxorhynchites amboinensis.
   - name: Aedes katherinensis
     assertions:
     - id: title
@@ -2011,7 +2028,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Aedes katherinensis.
   - name: Aedes futunae
     assertions:
     - id: title
@@ -2028,7 +2046,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Aedes futunae.
 - id: blast_modal
   assertions:
   - id: title

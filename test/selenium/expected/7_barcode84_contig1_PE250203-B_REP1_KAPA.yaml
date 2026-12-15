@@ -196,15 +196,16 @@ components:
         cells:
         - '23778'
         - '-'
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
         match: NA
     - - taxon: Chilades pandava
         cells:
         - '198'
         - 100%
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
+        match: '[no]'
   - id: explanations
     type: exact
     value:
@@ -303,16 +304,16 @@ components:
     value:
     - role: pmi
       taxon: Lycaenidae
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Chilades pandava
-      state: ''
+      state: '[unavailable]'
     - role: candidate
       taxon: Euchrysops cnejus
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Lycaenidae sp. SSG-2014a
-      state: ''
+      state: '[unavailable]'
   pmi:
   - assertions:
     - id: title

@@ -73,15 +73,16 @@ components:
         cells:
         - '4734'
         - '-'
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
         match: NA
     - - taxon: Eupodidae
         cells:
         - '4734'
         - '-'
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
+        match: '[no]'
   - id: explanations
     type: exact
     value:
@@ -298,10 +299,10 @@ components:
     value:
     - role: pmi
       taxon: Eupodidae
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Eupodidae
-      state: ''
+      state: '[unavailable]'
 - id: publication_modal
   candidates: []
   assertions:

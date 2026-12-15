@@ -9,16 +9,24 @@ from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
 
 DOM_HELPERS = r"""
+const statusIcons = {
+  'bi-check-circle-fill': '[yes]',
+  'bi-x-circle-fill': '[no]',
+  'bi-x': '[no]',
+  'bi-exclamation-circle-fill': '[warning]',
+  'bi-exclamation-triangle-fill': '[danger]',
+  'bi-dash-circle-fill': '[unavailable]',
+};
 const text = element => {
   if (!element) return '';
   const copy = element.cloneNode(true);
   copy.querySelectorAll('.modal, script, style, .info-badge').forEach(
     e => e.remove());
   copy.querySelectorAll('br').forEach(e => e.replaceWith(' '));
-  copy.querySelectorAll(
-    'svg.bi-check-circle-fill, svg.bi-x-circle-fill').forEach(
-    e => e.replaceWith(e.classList.contains(
-      'bi-check-circle-fill') ? '[yes]' : '[no]'));
+  copy.querySelectorAll('svg').forEach(icon => {
+    const key = Array.from(icon.classList).find(c => c in statusIcons);
+    if (key) icon.replaceWith(statusIcons[key]);
+  });
   return copy.textContent.replace(/\s+/g, ' ').trim();
 };
 const rows = table => Array.from(table.querySelectorAll('tr'))
@@ -281,12 +289,12 @@ def collect_tree(driver):
         )
     )
     result = driver.execute_script(r"""
+const leaves = phyloTreeModal.getGraphAfterLayout().leaves;
 return {
   present: true,
-  leaves: Object.entries(leafNames).map(([accession, value]) => [
-    accession, value.label
-  ]).sort(),
-  query: /(?:\(|,)QUERY(?=[:),;])/.test(newickString),
+  leaves: leaves.filter(node => node.id !== 'QUERY')
+    .map(node => [node.id, node.label]).sort(),
+  query: leaves.filter(node => node.id === 'QUERY').length === 1,
   canvas: !!document.querySelector('#phylotree-modal canvas'),
 };
 """)

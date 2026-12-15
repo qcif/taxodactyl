@@ -786,7 +786,26 @@ Close-out: extend section 19's `spec/tests.md` TST-040 and
 `tasks/changelog.md` wording to cover consolidated counts and failures;
 no new docs or defect edits required. Manual acceptance remains pending.
 
+### 21. PR #396 collector review (2026-12-15)
+
+Implementation authorised via speckit-implement. Extend the TST-036 plan in
+spec/tests.md at close-out to cover actual tree membership, no-source alerts
+and distinct match and coverage states. Follow AGENTS.md. First exercise
+Newick-only changes, missing or swapped icons and fresh publication ingestion
+in `test/selenium/test_report_mutations.py`. In `test/selenium/lib/complete.py`
+observe parsed leaves including QUERY and encode the status SVGs. In
+`test/selenium/lib/additions.py` append missing taxa without reordering
+legacy rows and retain the empty-source alert. Compare only verified icon
+and alert changes in `test/selenium/expected/*.yaml` against matching
+`test/selenium/expected/reports/*.html`. Preserve all other baselines.
+Run scoped default flake8 before and after, assertion and browser tests
+with --dir expected/reports, review semantic differences and git diff --check.
+
 ## Testing decision
+
+Section 21 (2026-12-15) — Agent writes and runs Selenium checks and updates
+only verified icon and no-data expectations. User reviews drift. No HTML,
+flag or nf-test snapshot updates.
 
 Section 19: on 2026-12-14 the user chose agent-written/running automated
 renderer and summary tests, with user review of rendered output and drift.
@@ -2068,3 +2087,38 @@ for the headings; all **163 assertion-tool tests passed** (log:
 wrapping one introduced long line; `git diff --check` passed. Regenerated
 `/tmp/task16-review-readability/summary.md` from the same saved source run.
 Manual review remains pending; changes remain uncommitted.
+
+### Section 21 outcomes — PR #396 collector review, 2026-12-15
+
+- Phylocanvas supplies the leaf IDs and display labels after layout. Keep
+  every non-query occurrence and require exactly one QUERY. Missing lookup
+  entries use the label actually rendered. No tree baselines changed.
+- Publication collection adds unrepresented taxa once, after legacy rows.
+  Fresh ingestion of the five affected reports matched all 51 named
+  no-source messages, including 19 in Scenario_05 (/tmp/t16pub.log).
+- Preserve crosses, warning circles, danger triangles and unavailable dashes
+  separately. The first TOI green-tick check only tests for a positive icon.
+  Keep that check and assert an explicit cross for negative cases too.
+- Verified role, taxon, cell and modal against reference HTML. For SME25-221
+  the numbered reference is absent and the August HTML is stale. Used the
+  November 23 provenance report and cross-checked the overview against
+  /mnt/data/tests-wf-2/tests/2026-11-27/reports/. Chrome 158 checks of
+  tree, targets and overview across all 20 samples showed no differences
+  (/tmp/t16audit.log and /tmp/t16matches.log). These focused checks do
+  not constitute a full test_reports.py run.
+- The 20 YAMLs grew from 2,125,661 to 2,130,349 bytes. Reversing just the
+  verified icon and no-data fields in memory restored the entire parsed
+  HEAD fixtures. HTML, flags, core snapshots and tolerances are unchanged.
+- Five new tests failed before implementation and passed after it. A sixth
+  browser regression verified that removing the first Scenario_02 TOI
+  cross produces drift. Logs are /tmp/t16{red,green,negative}.log.
+- After source scripts/venv/bin/activate, python -m flake8 --isolated
+  test/selenium/{lib/{complete,additions},test_report_mutations}.py was
+  clean before and after edits. Wrapped one new long call. Reviewed the
+  diff for legacy ordering, shared subject parsing and fixture scope.
+- From test/selenium with Chrome and driver overrides, python -m pytest
+  -q --dir expected/reports test_report_mutations.py test_assertions.py
+  passed 192 checks (/tmp/t16checks.log). The subsequent first-negative
+  case passed separately, for 193 distinct checks. git diff --check passed.
+  No extension hooks configured. Task remains active and uncommitted pending
+  user drift review and code review on PR #396. Close-out follows review.

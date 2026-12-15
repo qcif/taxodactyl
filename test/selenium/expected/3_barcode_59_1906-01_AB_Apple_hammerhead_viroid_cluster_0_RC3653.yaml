@@ -193,15 +193,16 @@ components:
         cells:
         - '230'
         - 100%
-        - ''
+        - '[warning]'
         - NCBI BLAST
         match: NA
     - - taxon: Apple hammerhead viroid
         cells:
         - '230'
         - 100%
-        - ''
+        - '[warning]'
         - NCBI BLAST
+        match: '[no]'
   - id: explanations
     type: exact
     value:
@@ -292,13 +293,13 @@ components:
     value:
     - role: pmi
       taxon: Apple hammerhead viroid
-      state: ''
+      state: '[warning]'
     - role: toi
       taxon: Apple hammerhead viroid
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Pelamoviroid malleusmali
-      state: ''
+      state: '[warning]'
   pmi:
   - assertions:
     - id: title

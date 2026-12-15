@@ -187,14 +187,14 @@ components:
         cells:
         - '36951'
         - '-'
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
         match: '[yes]'
     - - taxon: Potyviridae
         cells:
         - '36951'
         - '-'
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
   - id: explanations
     type: exact
@@ -286,13 +286,13 @@ components:
     value:
     - role: pmi
       taxon: Potyviridae
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Potyviridae
-      state: ''
+      state: '[unavailable]'
     - role: candidate
       taxon: Potyvirus batataplumei
-      state: ''
+      state: '[warning]'
   pmi:
   - assertions:
     - id: title

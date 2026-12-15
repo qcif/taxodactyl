@@ -10,9 +10,10 @@ from types import SimpleNamespace
 import pytest
 from conftest import _drift_records
 from lib.additions import (coverage_additions, coverage_charts, hit_additions,
-                           overview_additions, publication_additions)
+                           observe_group_details, overview_additions,
+                           publication_additions)
 from lib.complete import (collect_coverage, collect_hits, collect_publications,
-                          collect_tree, hit_selection, pane_values)
+                          collect_tree, evaluate, hit_selection, pane_values)
 from lib.render import render_html
 from lib.report import Assertion, Report, find_report_html, parse_yaml
 
@@ -475,3 +476,83 @@ def test_selected_and_boundary_hit_cells(driver, reports_dir, tmp_path):
     assert assertion.is_drifted()
     changes = [new for _, _, new in assertion.differences()]
     assert changes == ["SELECTED_CELL", "LAST_CELL"]
+
+
+@pytest.mark.parametrize("source,ids", [
+    ("(QUERY:1,A:1);", ["A"]),
+    ("(QUERY:1,A:1,B:1,C:1);", ["A", "B", "C"]),
+    ("(A:1,B:1);", ["A", "B"]),
+])
+def test_tree_membership(driver, reports_dir, tmp_path, source, ids):
+    """Vary only the tree source while keeping the same label lookup."""
+    original = find_report_html("Scenario_01", reports_dir)
+    copied = tmp_path / original.name
+    html = original.read_text().replace(
+        "source: newickString,", f"source: {json.dumps(source)},"
+    ).replace(
+        "const leafNames = {",
+        "const leafNames = {A: {label: 'Alpha'}, B: {label: 'Beta'},",
+    )
+    copied.write_text(html)
+    driver.get(copied.as_uri())
+    tree = collect_tree(driver)
+    assert tree["query"] == ("QUERY" in source)
+    labels = {"A": "Alpha", "B": "Beta", "C": "C"}
+    assert tree["leaves"] == [[key, labels[key]] for key in ids]
+
+
+def test_status_icons(driver):
+    """Removing a negative or swapping warning levels changes the cell."""
+    driver.get("data:text/html,<table><tr><td></td></tr></table>")
+    values = evaluate(driver, """
+const cell = document.querySelector('td');
+return ['x', '', 'exclamation-circle-fill', 'exclamation-triangle-fill',
+        'dash-circle-fill', 'check-circle-fill'].map(icon => {
+  cell.innerHTML = icon ? '<svg class="bi bi-' + icon + '"></svg>' : '';
+  return text(cell);
+});
+""")
+    assert values == [
+        "[no]", "", "[warning]", "[danger]", "[unavailable]", "[yes]"
+    ]
+
+
+def test_publication_ingestion():
+    """Add a buttonless taxon once and preserve existing source rows."""
+    report = Report.from_schema("sample")
+    report.extend_group("publication_modal", "candidates", name="B")
+    message = "No publication data available for A."
+    values = [
+        dict(title="Publications - A", sources=[], flags=[],
+             messages=[message]),
+        dict(title="Publications - B", sources=[["one"]], flags=[],
+             messages=[]),
+    ]
+    for _ in range(2):
+        observe_group_details(
+            report, "publication_modal", "candidates", values
+        )
+    rows = report.publication_modal.candidates
+    assert [row._name for row in rows] == ["B", "A"]
+    assert rows[0].details.observed["sources"] == [["one"]]
+    assert rows[1].details.observed == {
+        "sources": [], "flag4": [], "explanations": [message]
+    }
+
+
+def test_first_negative_match(driver, reports_dir):
+    """A missing cross must fail even when the green tick stays absent."""
+    original = find_report_html("Scenario_02", reports_dir)
+    driver.get(original.resolve().as_uri())
+    report = parse_yaml(Path(__file__).parent / "expected/14_Scenario_02.yaml")
+    assertion = report.overview_tab.target_rows
+    for removed in (False, True):
+        if removed:
+            driver.execute_script("""
+const tables = Array.from(document.querySelectorAll('#results-summary table'))
+  .filter(table => !table.closest('.modal'));
+tables[2].querySelector('tbody tr td:nth-child(2) svg.bi-x').remove();
+""")
+        pane = pane_values(driver, "results-summary-tab", "results-summary")
+        assertion.set_observed(overview_additions(pane)["target_rows"])
+        assert assertion.is_drifted() == removed

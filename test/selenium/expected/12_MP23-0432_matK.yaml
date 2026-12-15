@@ -225,15 +225,16 @@ components:
         cells:
         - '290'
         - 27%
-        - ''
+        - '[warning]'
         - NCBI BLAST
         match: NA
     - - taxon: Nicotiana tabacum
         cells:
         - '27'
         - 55%
-        - ''
+        - '[warning]'
         - NCBI BLAST
+        match: '[no]'
   - id: explanations
     type: exact
     value:
@@ -430,10 +431,10 @@ components:
     value:
     - role: pmi
       taxon: Planta
-      state: ''
+      state: '[warning]'
     - role: toi
       taxon: Nicotiana tabacum
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Xanthosoma sagittifolium
       state: NA
@@ -1050,7 +1051,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Xanthosoma sagittifolium.
   - name: Xanthosoma mafaffa
     assertions:
     - id: title
@@ -1067,7 +1069,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Xanthosoma mafaffa.
   - name: Caladium praetermissum
     assertions:
     - id: title
@@ -1084,7 +1087,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Caladium praetermissum.
   - name: Xanthosoma brasiliense
     assertions:
     - id: title
@@ -1101,7 +1105,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Xanthosoma brasiliense.
   - name: Colocasia esculenta
     assertions:
     - id: title
@@ -1118,7 +1123,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Colocasia esculenta.
   - name: Xanthosoma robustum
     assertions:
     - id: title
@@ -1135,7 +1141,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Xanthosoma robustum.
   - name: Alocasia cucullata
     assertions:
     - id: title
@@ -1152,7 +1159,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Alocasia cucullata.
   - name: Xanthosoma mexicanum
     assertions:
     - id: title
@@ -1169,7 +1177,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Xanthosoma mexicanum.
   - name: Chlorospatha sp. Chase 11912
     assertions:
     - id: title
@@ -1186,7 +1195,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Chlorospatha sp. Chase 11912.
   - name: Xanthosoma helleborifolium
     assertions:
     - id: title
@@ -1203,7 +1213,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Xanthosoma helleborifolium.
   - name: Zomicarpa steigeriana
     assertions:
     - id: title
@@ -1220,7 +1231,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Zomicarpa steigeriana.
   - name: Xanthosoma wendlandii
     assertions:
     - id: title
@@ -1237,7 +1249,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Xanthosoma wendlandii.
   - name: Chlorospatha atropurpurea
     assertions:
     - id: title
@@ -1254,7 +1267,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Chlorospatha atropurpurea.
   - name: Syngonium podophyllum
     assertions:
     - id: title
@@ -1271,7 +1285,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Syngonium podophyllum.
 - id: blast_modal
   assertions:
   - id: title

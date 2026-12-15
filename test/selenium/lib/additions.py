@@ -16,9 +16,10 @@ def explanations(messages):
 
 
 def overview_additions(value):
-    """Retain new cells without shadowing the first TOI match.
+    """Retain new cells without duplicating the first TOI green tick.
 
-    OverviewCollector._extract_toi_green_tick_first_row owns that match.
+    OverviewCollector._extract_toi_green_tick_first_row checks only the tick.
+    A negative match must still have an explicit cross.
     """
     tables = value["tables"]
     return {
@@ -28,7 +29,10 @@ def overview_additions(value):
                 {
                     "taxon": row[0],
                     "cells": row[TARGET_CELL_OFFSET:],
-                    **({"match": row[1]} if role != 1 or index != 0 else {}),
+                    **(
+                        {} if role == 1 and index == 0 and row[1] == "[yes]"
+                        else {"match": row[1]}
+                    ),
                 }
                 for index, row in enumerate(table)
                 if len(row) > 1
@@ -69,6 +73,11 @@ def hit_additions(rows, details):
     }
 
 
+def publication_subject(item):
+    """Extract the candidate name from a publication modal title."""
+    return item["title"].split(" - ", 1)[-1]
+
+
 def publication_additions(value):
     """Keep source associations and flag 4 without duplicating source
     counts."""
@@ -78,7 +87,7 @@ def publication_additions(value):
         "explanations": [
             re.sub(r" \(Found .*? sources?\)$", "", text)
             for text in explanations(value["messages"])
-        ],
+        ] if value["sources"] else value["messages"],
     }
 
 
@@ -146,6 +155,13 @@ def observe_group_details(report, component, group, values):
     """Associate new observations by taxon without changing legacy row
     order."""
     rows = getattr(getattr(report, component), group)
+    if component == "publication_modal":
+        names = {getattr(row, "_name", "") for row in rows}
+        for item in values:
+            name = publication_subject(item)
+            if name not in names:
+                report.extend_group(component, group, name=name)
+                names.add(name)
     for index, row in enumerate(rows):
         title = getattr(row, "title", None)
         expected = title.expected if title is not None else None
@@ -163,7 +179,7 @@ def observe_group_details(report, component, group, values):
                 if (
                     coverage_subject(item["title"])
                     if component == "database_coverage"
-                    else item["title"].split(" - ", 1)[-1]
+                    else publication_subject(item)
                 )
                 == name
             ),

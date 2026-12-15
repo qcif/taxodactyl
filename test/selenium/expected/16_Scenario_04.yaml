@@ -216,27 +216,28 @@ components:
         cells:
         - '56'
         - 9%
-        - ''
+        - '[danger]'
         - NCBI BLAST
         match: '[yes]'
     - - taxon: Bruchophagus abnormis
         cells:
         - '0'
         - 9%
-        - ''
+        - '[danger]'
         - NCBI BLAST
+        match: '[no]'
       - taxon: Bruchophagus abscedus
         cells:
         - '1'
         - 9%
-        - ''
+        - '[danger]'
         - NCBI BLAST
-        match: ''
+        match: '[no]'
       - taxon: Bruchophagus muli
         cells:
         - '1'
         - 9%
-        - ''
+        - '[danger]'
         - NCBI BLAST
         match: '[yes]'
   - id: explanations
@@ -329,19 +330,19 @@ components:
     value:
     - role: pmi
       taxon: Bruchophagus
-      state: ''
+      state: '[danger]'
     - role: toi
       taxon: Bruchophagus abnormis
-      state: ''
+      state: '[danger]'
     - role: toi
       taxon: Bruchophagus abscedus
-      state: ''
+      state: '[danger]'
     - role: toi
       taxon: Bruchophagus muli
-      state: ''
+      state: '[danger]'
     - role: candidate
       taxon: Bruchophagus muli
-      state: ''
+      state: '[danger]'
   pmi:
   - assertions:
     - id: title

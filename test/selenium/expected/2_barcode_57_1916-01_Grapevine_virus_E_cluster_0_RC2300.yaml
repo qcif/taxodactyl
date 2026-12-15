@@ -204,15 +204,16 @@ components:
         cells:
         - '0'
         - 77%
-        - ''
+        - '[warning]'
         - NCBI BLAST
         match: NA
     - - taxon: Grapevine virus
         cells:
         - '0'
         - 77%
-        - ''
+        - '[warning]'
         - NCBI BLAST
+        match: '[no]'
   - id: explanations
     type: exact
     value:
@@ -311,16 +312,16 @@ components:
     value:
     - role: pmi
       taxon: Grapevine virus
-      state: ''
+      state: '[warning]'
     - role: toi
       taxon: Grapevine virus
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Vitivirus epsilonvitis
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Vitivirus GVL
-      state: ''
+      state: '[warning]'
   pmi:
   - assertions:
     - id: title

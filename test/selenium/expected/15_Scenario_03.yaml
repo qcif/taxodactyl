@@ -213,14 +213,14 @@ components:
         cells:
         - '641736'
         - '-'
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
         match: NA
     - - taxon: Lepidoptera
         cells:
         - '641736'
         - '-'
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
   - id: explanations
     type: exact
@@ -346,10 +346,10 @@ components:
     value:
     - role: pmi
       taxon: Lepidoptera
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Lepidoptera
-      state: ''
+      state: '[unavailable]'
     - role: candidate
       taxon: Leptidea sinapis
       state: NA
@@ -531,7 +531,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Leptidea sinapis.
   - name: Ophiuroglypha carinifera
     assertions:
     - id: title
@@ -548,7 +549,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Ophiuroglypha carinifera.
   - name: Erebia pandrose
     assertions:
     - id: title
@@ -565,7 +567,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Erebia pandrose.
   - name: Leptidea reali
     assertions:
     - id: title
@@ -582,7 +585,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Leptidea reali.
   - name: Lepidoptera sp. BOLD:AAA6298
     assertions:
     - id: title
@@ -599,7 +603,8 @@ components:
       value:
         sources: []
         flag4: []
-        explanations: []
+        explanations:
+        - No publication data available for Lepidoptera sp. BOLD:AAA6298.
 - id: blast_modal
   assertions:
   - id: title

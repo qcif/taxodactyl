@@ -175,15 +175,16 @@ components:
         cells:
         - '-'
         - '-'
-        - ''
+        - '[unavailable]'
         - NA
         match: NA
     - - taxon: Xanthomonas gyrase B
         cells:
         - '-'
         - '-'
-        - ''
+        - '[unavailable]'
         - NA
+        match: '[no]'
   - id: explanations
     type: exact
     value:
@@ -267,10 +268,10 @@ components:
     value:
     - role: pmi
       taxon: Xanthomonas gyrase B
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Xanthomonas gyrase B
-      state: ''
+      state: '[unavailable]'
   pmi:
   - assertions:
     - id: title

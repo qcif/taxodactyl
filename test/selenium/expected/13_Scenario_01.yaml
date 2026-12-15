@@ -203,14 +203,14 @@ components:
         cells:
         - '4471'
         - 80%
-        - ''
+        - '[warning]'
         - NCBI BLAST
         match: NA
     - - taxon: Spodoptera frugiperda
         cells:
         - '4471'
         - 80%
-        - ''
+        - '[warning]'
         - NCBI BLAST
   - id: explanations
     type: exact
@@ -310,16 +310,16 @@ components:
     value:
     - role: pmi
       taxon: Spodoptera frugiperda
-      state: ''
+      state: '[warning]'
     - role: toi
       taxon: Spodoptera frugiperda
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Spodoptera frugiperda
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Spodoptera exigua
-      state: ''
+      state: '[warning]'
   pmi:
   - assertions:
     - id: title

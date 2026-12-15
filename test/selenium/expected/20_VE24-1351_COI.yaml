@@ -215,14 +215,14 @@ components:
         cells:
         - '120791'
         - '-'
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
         match: NA
     - - taxon: Lycoriella ingenua
         cells:
         - '59'
         - 19%
-        - ''
+        - '[warning]'
         - NCBI BLAST
   - id: explanations
     type: exact
@@ -330,19 +330,19 @@ components:
     value:
     - role: pmi
       taxon: Sciaridae
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Lycoriella ingenua
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Lycoriella ingenua
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Bradysia impatiens
-      state: ''
+      state: '[warning]'
     - role: candidate
       taxon: Lycoriella mali
-      state: ''
+      state: '[warning]'
   pmi:
   - assertions:
     - id: title

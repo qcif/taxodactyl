@@ -204,14 +204,14 @@ components:
         cells:
         - '12255'
         - 35%
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
         match: NA
     - - taxon: Drosophila simulans
         cells:
         - '144'
         - 35%
-        - ''
+        - '[unavailable]'
         - NCBI BLAST
   - id: explanations
     type: exact
@@ -311,16 +311,16 @@ components:
     value:
     - role: pmi
       taxon: Drosophila
-      state: ''
+      state: '[unavailable]'
     - role: toi
       taxon: Drosophila simulans
-      state: ''
+      state: '[unavailable]'
     - role: candidate
       taxon: Drosophila simulans
-      state: ''
+      state: '[unavailable]'
     - role: candidate
       taxon: Drosophila mauritiana
-      state: ''
+      state: '[unavailable]'
   pmi:
   - assertions:
     - id: title
