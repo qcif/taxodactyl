@@ -38,7 +38,7 @@
         <td>{{ r.fixture_label | e }}</td>
         <td><span class="badge {{ r.outcome }}">{{ r.outcome }}</span></td>
         <td>{{ r.drift_count }}</td>
-        <td>{{ r.duration_s }}s</td>
+        <td>{{ "%.3f" | format(r.duration_s | default(0)) }}s</td>
         <td>
           {{ r.observed_link }}
           {{ r.reference_link }}
@@ -67,7 +67,7 @@
       <tr><th>Field</th><th>Type</th><th>Expected</th><th>Observed</th></tr>
       {% for d in r.drifted %}
       <tr>
-        <td><code style="white-space: nowrap;">{{ d.component | e }}.{{ d.assertion_id | e }}{% if d.subject %} ({{ d.subject | e }}){% endif %}</code></td>
+        <td><code>{{ d.component | wrap_field }}.<br>{{ d.assertion_id | wrap_field }}{% if d.subject %}<br>({{ d.subject | wrap_field }}){% endif %}</code></td>
         <td>{{ d.type | e }}{% if d.flex %} ±{{ "%.0f"|format(d.flex * 100) }}%{% endif %}</td>
         <td><code>{{ d.expected | pretty | e }}</code></td>
         <td><code>{{ d.observed | pretty | e }}</code></td>

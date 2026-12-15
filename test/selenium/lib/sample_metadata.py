@@ -1,9 +1,8 @@
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
-
+from lib.complete import evaluate
 from lib.report import Collector
-
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support import expected_conditions as EC
+from selenium.webdriver.support.ui import WebDriverWait
 
 MODAL_ID = "inputFastaModal"
 SEQUENCE_PREVIEW_LEN = 20
@@ -11,14 +10,12 @@ SEQUENCE_PREVIEW_LEN = 20
 
 def _open_input_modal(driver, timeout=10):
     wait = WebDriverWait(driver, timeout)
-    button = wait.until(
-        EC.element_to_be_clickable((By.LINK_TEXT, "View"))
-    )
+    button = wait.until(EC.element_to_be_clickable((By.LINK_TEXT, "View")))
     button.click()
     modal = wait.until(EC.visibility_of_element_located((By.ID, MODAL_ID)))
-    assert modal.value_of_css_property("display") != "none", (
-        f"Modal {MODAL_ID} did not appear"
-    )
+    assert (
+        modal.value_of_css_property("display") != "none"
+    ), f"Modal {MODAL_ID} did not appear"
     return modal
 
 
@@ -54,6 +51,18 @@ class InputSequenceModalCollector(Collector):
         self._sequence = sequence
         report.set_observed(self.component_id, self._collect_dict(modal))
         _close_input_modal(modal, driver)
+        report.set_observed(
+            self.component_id,
+            {
+                "metadata": evaluate(
+                    driver,
+                    r"""
+return rows(document.querySelector('#overview table.table-striped'))
+  .filter(row => !['Sample ID', 'Query DNA sequence'].includes(row[0]));
+""",
+                )
+            },
+        )
 
     def _extract_sample_id(self, modal):
         return self._sample_id

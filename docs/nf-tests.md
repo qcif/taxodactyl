@@ -386,13 +386,11 @@ check (structure, routing, valid values) is labelled a rule failure and probably
 means a workflow bug; a stored value that differs from `test/core/expected/` is
 labelled possible drift and may be new reference data or a regression. The tool
 only knows which kind of check broke, so review every change before promoting it.
-Core compares only values the HTML report does not show: hit sequence
-fingerprints and coverage map filenames. Values the report shows (flags, coverage
-taxa, states and species, source accessions, tree sequences) are left to Selenium
-(user decision 2026-11-26). Core still checks that every flag value is valid and
-that the files agree with each other, in every sample. Until the Selenium
-fixtures cover every sample, some of these values are not compared by either
-suite; see `spec/tests.md` TST-G-011.
+Core compares hit sequence fingerprints and coverage map filenames. It
+also checks that flags are valid and files agree for every sample. Selenium
+checks displayed values across all 20 samples, including flags, source
+accessions, tree labels and coverage results. See the [report checks and
+their limits](automated_testing.md#3-check-html-reports-with-selenium).
 
 To add a sample: add its row to `test/core/metadata.csv`, run core, render, then
 `python test/core/testkit.py ingest --sample <sample_id> --assertions <run>/nf-test-assertions.json`
@@ -417,3 +415,32 @@ README for exact commands, what core compares, why `ingest`/`promote` may refuse
 (including after any edit to `CoreAssertions.groovy` or `schema.yaml`, which
 needs a new run) and the run history. Accept drift with `promote`; core has no
 snapshot.
+
+
+### Review Selenium chart changes
+
+Use the [Selenium review files](automated_testing.md#3-check-html-reports-with-selenium)
+to find the sample, chart and species that changed. Compare the HTML report
+with the expected values before accepting a change. A repeated related-species
+chart may show only a row total in the YAML. Check the full list in the first
+chart for that target and the selected counts in each chart.
+
+After activating the project environment, run this from `test/selenium/`
+for sample 18, replacing the path with your reviewed reports folder.
+
+```bash
+python testkit.py promote 18 -d /path/to/reviewed/reports
+```
+
+The tool also offers changes within the allowed range. Accept only the
+changes you verified. Keeping the same selected species lets you compare
+their counts across runs even when the order changes. If a selected species
+has disappeared, review the proposed replacement selection. For a new chart,
+review both the species list and the proposed counts. Declining a required
+selection leaves both parts unchanged, even with `--yes`.
+
+Check the YAML diff and the replacement reference HTML. The HTML can still
+contain changes you declined. The chart's source file and fingerprint
+identify which report supplied each accepted field. Earlier versions are in
+Git. Repeat the same command with the same reports. Accepted changes should
+no longer appear. Leave unrelated differences for separate review.

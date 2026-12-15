@@ -1,5 +1,107 @@
 sample_id: FungusB_Btub
-date: '2026-11-19T21:40:34'
+date: '2026-11-27T01:07:08'
+provenance:
+  input_sequence_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - metadata
+  overview_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - summary_rows
+    - target_rows
+    - explanations
+  candidate_tab:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - analysis_settings
+    - explanations
+    - plot
+  candidate_tab_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  blast_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - selected_rows
+    - row_count
+    - selected_details
+  tree_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - tree
+  toi_table:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - row_order
+  database_coverage:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - targets
+    - details (per group/taxon)
+    - chart_species
+    - chart_counts
+    chart_count_flex: 0.1
+  publication_modal:
+    source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
+    sha256: 1b72d3520256246ed2d27dfc9a6f44020c182dc48c1bedb5ec6a09bb75cc505e
+    source_run: 2026-11-23_052042/a6b58f1ab761dd04d3bfb3044ca4834
+    taxdump: '2026-05-08'
+    blastdb: 2026-07-29/subset_core_nt
+    api_cache: unknown; historical run predates current pin
+    null_taxonomy_contract: Require No data instead of stale taxonomy; user decision 2026-12-04
+    fields:
+    - subjects
+    - details (per group/taxon)
 components:
 - id: input_sequence_modal
   assertions:
@@ -9,6 +111,25 @@ components:
   - id: dna_sequence
     type: contains
     value: ATTGTAAGTACCTGCGCCTG
+  - id: metadata
+    type: exact
+    value:
+    - - Locus
+      - beta-tubulin
+    - - Preliminary ID
+      - Fungi
+    - - Taxa of interest
+      - ''
+    - - Country
+      - Australia
+    - - Host
+      - Vitis vinifera
+    - - Classification
+      - fungi
+    - - Sequencing platform
+      - nanopore
+    - - Sequencing read coverage
+      - 30x
 - id: overview_tab
   assertions:
   - id: conclusion_text
@@ -49,6 +170,61 @@ components:
   - id: matching_species_weak
     type: int
     value: '0'
+  - id: summary_rows
+    type: exact
+    value:
+    - - Neofusicoccum australe
+      - '108'
+      - NA
+      - 100.0%
+      - 98.8%
+      - '-'
+      - NCBI BLAST
+    - - Neofusicoccum luteum
+      - '176'
+      - NA
+      - 99.7%
+      - 97.7%
+      - '-'
+      - NCBI BLAST
+    - - Neofusicoccum stellenboschiana
+      - '47'
+      - NA
+      - 99.6%
+      - 98.9%
+      - '-'
+      - NCBI BLAST
+    - - Neofusicoccum cryptoaustrale
+      - '29'
+      - NA
+      - 99.5%
+      - 99.3%
+      - '-'
+      - NCBI BLAST
+    - - Neofusicoccum laricinum
+      - '2'
+      - NA
+      - 99.1%
+      - 99.1%
+      - '-'
+      - NCBI BLAST
+    - - + 2 more species...
+  - id: target_rows
+    type: target_rows
+    value:
+    - - taxon: Fungi
+        cells:
+        - '-'
+        - '-'
+        - '[unavailable]'
+        - NA
+        match: NA
+    - []
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: >3 candidate species matched with high stringency (identity \u2265 98.5%)."
+    - 'Outcome: Cannot confirm or reject the preliminary ID. Reasoning: Insufficient evidence due to inconclusive taxonomy of the sample.'
 - id: candidate_tab
   assertions:
   - id: tab_title
@@ -78,6 +254,22 @@ components:
   - id: lowest_hit
     type: float
     value: '95.2'
+  - id: analysis_settings
+    type: exact
+    value:
+    - - Minimum alignment length
+      - 300bp
+    - - Minimum query coverage
+      - 85.0%
+  - id: explanations
+    type: exact
+    value:
+    - "Outcome: The analyst should attempt subjective species identification at the genus level. Reasoning: >3 candidate species matched with high stringency (identity \u2265 98.5%)."
+  - id: plot
+    type: exact
+    value:
+    - alt: Boxplot of BLAST hit identity percent grouped by genus
+      loaded: true
 - id: candidate_tab_table
   assertions:
   - id: species
@@ -150,7 +342,45 @@ components:
     - NA
     - NA
     - NA
+  - id: row_order
+    type: exact
+    value:
+    - Neofusicoccum australe
+    - Neofusicoccum luteum
+    - Neofusicoccum stellenboschiana
+    - Neofusicoccum cryptoaustrale
+    - Neofusicoccum laricinum
+    - Neofusicoccum mangroviorum
+    - Neofusicoccum lumnitzerae
 - id: database_coverage
+  assertions:
+  - id: targets
+    type: exact
+    value:
+    - role: pmi
+      taxon: Fungi
+      state: '[unavailable]'
+    - role: candidate
+      taxon: Neofusicoccum australe
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum luteum
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum stellenboschiana
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum cryptoaustrale
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum laricinum
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum mangroviorum
+      state: NA
+    - role: candidate
+      taxon: Neofusicoccum lumnitzerae
+      state: NA
   pmi:
   - assertions:
     - id: title
@@ -180,26 +410,171 @@ components:
       flex: 0.1
       value:
       - ''
-    - id: min_bar_count
-      type: min
-      value: '0'
-    - id: first_bar_species
-      type: list
-      value:
-      - ''
-    - id: first_bar_count
-      type: list
-      flex: 0.1
-      value:
-      - '0'
     - id: country_message
       type: list
       value:
       - ''
+    - id: details
+      type: exact
+      value:
+        maps: []
+        messages:
+        - 'Classification provided for this sample: "fungi". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
+        - Database coverage is not assessed for taxa at kingdom or domain rank (Fungi), because they are too broad for this analysis to be meaningful.
+        target:
+          present: false
+        related:
+          present: false
+        country:
+          present: false
+    - id: chart_species
+      type: species_membership
+      value: {}
+    - id: chart_counts
+      type: species_counts
+      flex: 0.1
+      value: {}
   toi: []
   candidate: []
 - id: publication_modal
-  candidates: []
+  assertions:
+  - id: subjects
+    type: exact
+    value:
+    - Publications supporting taxonomic association - Neofusicoccum australe
+    - Publications supporting taxonomic association - Neofusicoccum luteum
+    - Publications supporting taxonomic association - Neofusicoccum stellenboschiana
+    - Publications supporting taxonomic association - Neofusicoccum cryptoaustrale
+    - Publications supporting taxonomic association - Neofusicoccum laricinum
+    - Publications supporting taxonomic association - Neofusicoccum mangroviorum
+    - Publications supporting taxonomic association - Neofusicoccum lumnitzerae
+  candidates:
+  - name: Neofusicoccum australe
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Neofusicoccum australe.
+  - name: Neofusicoccum luteum
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Neofusicoccum luteum.
+  - name: Neofusicoccum stellenboschiana
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Neofusicoccum stellenboschiana.
+  - name: Neofusicoccum cryptoaustrale
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Neofusicoccum cryptoaustrale.
+  - name: Neofusicoccum laricinum
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Neofusicoccum laricinum.
+  - name: Neofusicoccum mangroviorum
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Neofusicoccum mangroviorum.
+  - name: Neofusicoccum lumnitzerae
+    assertions:
+    - id: title
+      type: list
+      value: null
+    - id: source
+      type: list
+      value: null
+    - id: count
+      type: list
+      value: null
+    - id: details
+      type: exact
+      value:
+        sources: []
+        flag4: []
+        explanations:
+        - No publication data available for Neofusicoccum lumnitzerae.
 - id: blast_modal
   assertions:
   - id: title
@@ -235,30 +610,595 @@ components:
   - id: char_more_than_10
     type: bool
     value: 'TRUE'
-  - id: domain
-    type: contains
-    value: Eukaryota
-  - id: kingdom
-    type: contains
-    value: Fungi
-  - id: phylum
-    type: contains
-    value: Ascomycota
-  - id: class
-    type: contains
-    value: Dothideomycetes
-  - id: order
-    type: contains
-    value: Botryosphaeriales
-  - id: family
-    type: contains
-    value: Botryosphaeriaceae
-  - id: genus
-    type: contains
-    value: Neofusicoccum
-  - id: species
-    type: contains
-    value: Neofusicoccum australe
+  - id: selected_rows
+    type: exact
+    value:
+    - - '87'
+      - MT592740
+      - Neofusicoccum stellenboschiana culture CPC:29767 beta-tubulin (tub2) gene, partial cds
+      - '650'
+      - 99.5%
+      - '1265.18'
+      - '0.00e+00'
+      - 100.0%
+    - - '92'
+      - KX505930
+      - Neofusicoccum cryptoaustrale strain LM03 beta-tubulin gene, partial cds
+      - '441'
+      - 99.5%
+      - '858.812'
+      - '0.00e+00'
+      - 67.8%
+    - - '220'
+      - JF271781
+      - Neofusicoccum luteum strain UCR1177 beta-tubulin gene, partial sequence
+      - '403'
+      - 99.3%
+      - '775.557'
+      - '0.00e+00'
+      - 62.0%
+    - - '344'
+      - MT592699
+      - Neofusicoccum mangroviorum culture CBS:140739 beta-tubulin (tub2) gene, partial cds
+      - '493'
+      - 99.0%
+      - '938.102'
+      - '0.00e+00'
+      - 75.8%
+    - - '359'
+      - MT592685
+      - Neofusicoccum lumnitzerae culture CBS:139675 beta-tubulin (tub2) gene, partial cds
+      - '427'
+      - 98.6%
+      - '799.344'
+      - '0.00e+00'
+      - 65.7%
+    - - '370'
+      - KX505922
+      - Neofusicoccum vitifusiforme strain B8 beta-tubulin gene, partial cds
+      - '441'
+      - 98.0%
+      - '803.309'
+      - '0.00e+00'
+      - 67.8%
+    - - '373'
+      - KX465010
+      - Neofusicoccum sp. CBS 118100 culture CBS:118100 beta-tubulin (TUB2) gene, partial cds
+      - '428'
+      - 97.9%
+      - '777.539'
+      - '0.00e+00'
+      - 65.8%
+    - - '374'
+      - MT592745
+      - Neofusicoccum ursorum culture CBS:131680 beta-tubulin (tub2) gene, partial cds
+      - '650'
+      - 97.8%
+      - '1177.96'
+      - '0.00e+00'
+      - 100.0%
+    - - '387'
+      - GU251836
+      - Neofusicoccum mediterraneum strain PD312 beta tubulin gene, partial cds
+      - '489'
+      - 97.5%
+      - '874.67'
+      - '0.00e+00'
+      - 75.2%
+    - - '390'
+      - MT592724
+      - Neofusicoccum protearum culture CBS:113076 beta-tubulin (tub2) gene, partial cds
+      - '442'
+      - 97.5%
+      - '789.433'
+      - '0.00e+00'
+      - 68.0%
+    - - '401'
+      - MW890133
+      - Neofusicoccum mystacidii strain CPC:39221 beta-tubulin (tub2) gene, partial cds
+      - '587'
+      - 97.3%
+      - '1037.22'
+      - '0.00e+00'
+      - 90.3%
+    - - '403'
+      - FJ238525
+      - Botryosphaeria parva strain SDAU07-16 beta-tubulin gene, partial sequence
+      - '441'
+      - 97.3%
+      - '779.521'
+      - '0.00e+00'
+      - 67.8%
+    - - '430'
+      - KY435929
+      - Neofusicoccum mangiferae strain wbhs2 beta-tubulin gene, partial cds
+      - '620'
+      - 97.1%
+      - '1084.79'
+      - '0.00e+00'
+      - 95.4%
+    - - '443'
+      - PV221998
+      - Neofusicoccum sichuanense strain 182-2 beta-tubulin (tub2) gene, partial cds
+      - '649'
+      - 96.9%
+      - '1128.4'
+      - '0.00e+00'
+      - 99.8%
+    - - '450'
+      - OP066357
+      - Neofusicoccum sp. voucher 202105041 beta-tubulin (TUB) gene, partial cds
+      - '581'
+      - 96.9%
+      - '1009.46'
+      - '0.00e+00'
+      - 89.4%
+    - - '480'
+      - GU251809
+      - Neofusicoccum arbuti strain PD244 beta tubulin gene, partial cds
+      - '489'
+      - 96.5%
+      - '835.025'
+      - '0.00e+00'
+      - 75.2%
+    - - '490'
+      - MT592679
+      - Neofusicoccum batangarum culture CPC:29624 beta-tubulin (tub2) gene, partial cds
+      - '650'
+      - 96.0%
+      - '1082.81'
+      - '0.00e+00'
+      - 100.0%
+    - - '499'
+      - GU251786
+      - Neofusicoccum ribis strain PD254 beta tubulin gene, partial cds
+      - '489'
+      - 95.5%
+      - '795.38'
+      - '0.00e+00'
+      - 75.2%
+    - - '500'
+      - MN850331
+      - Neofusicoccum parvum isolate ZD51 beta-tubulin (BT1) gene, partial cds
+      - '646'
+      - 95.2%
+      - '1035.23'
+      - '0.00e+00'
+      - 99.4%
+  - id: selected_details
+    type: exact
+    value:
+    - accession: GU251879
+      alignment: 'HSP 1/1 Alignment length: 489 Identity: 100% E-value: 0 Bitscore: 969.819 Query 154 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC Query 234 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC Query 314 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG Query 394 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA
+        CTCTCTCACT AATCGCACAA ACACGTAAAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCACT AATCGCACAA ACACGTAAAG Query 474 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG Query 554 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG Query 634 GTAACAACT ||||||||| Sbjct 481 GTAACAACT'
+      rank: 1
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum australe
+    - accession: MT592740
+      alignment: 'HSP 1/1 Alignment length: 650 Identity: 99.5% E-value: 0 Bitscore: 1265.18 Query 1 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 5 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA Query 81 CGGGGTCAAC ACCGCTGCGC ACTCGTGCTA ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 85 CGGGGTCAAC ACCGCTGCGC ACTCCTGCTA ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA Query 161 AGTCTCCTCA CATCCGCTGG AATCGCTGCA TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 165 AGTCTCCTCA CATCCGCTGG AATCGCTGCA TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG Query 241 TTGCCAAAAC ACCGCCGCTC CCGCGCTCCC GCTGACGCGA ATCGACACCG
+        CAGGCAGACC ATTTCTGGCG AGCACGGCCT |||||||||| || ||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 245 TTGCCAAAAC ACTGCCGCTC CCGCGCCCCC GCTGACGCGA ATCGACACCG CAGGCAGACC ATTTCTGGCG AGCACGGCCT Query 321 GGACGGCTCT GGCGTGTAAG TCTGCGCCGT TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 325 GGACGGCTCT GGCGTGTAAG TCTGCGCCGT TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC Query 401 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 405 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA Query 481 ATCTTCTGAA CGCGCAGCAG GCGTCGAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 485 ATCTTCTGAA
+        CGCGCAGCAG GCGTCGAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG Query 561 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 565 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA Query 641 CTGGGCCAAG |||||||||| Sbjct 645 CTGGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum stellenboschiana
+      rank: 87
+    - accession: KX505930
+      alignment: 'HSP 1/1 Alignment length: 441 Identity: 99.5% E-value: 0 Bitscore: 858.812 Query 210 GGTAACCAAA TCGGTGCTGC CTTCTGGTTT GTTGCCAAAA CACCGCCGCT CCCGCGCTCC CGCTGACGCG AATCGACACC |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||||| || |||||||||| |||||||||| Sbjct 001 GGTAACCAAA TCGGTGCTGC CTTCTGGTTT GTTGCCAAAA CACTGCCGCT CCCGCGCCCC CGCTGACGCG AATCGACACC Query 290 GCAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCTTGCGC GAATGGCAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 GCAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCTTGCGC GAATGGCAAT Query 370 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT Query 450 CACTAATCGC ACAAACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA
+        GGCGTCGAAC AACAAGTACG TTCCTCGTGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 CACTAATCGC ACAAACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA GGCGTCGAAC AACAAGTACG TTCCTCGTGC Query 530 CGTCCTCGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 CGTCCTCGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT Query 610 TTGTCTTCGG CCAGTCTGGT GCCGGTAACA ACTGGGCCAA G |||||||||| |||||||||| |||||||||| |||||||||| | Sbjct 401 TTGTCTTCGG CCAGTCTGGT GCCGGTAACA ACTGGGCCAA G'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum cryptoaustrale
+      rank: 92
+    - accession: JF271781
+      alignment: 'HSP 1/1 Alignment length: 403 Identity: 99.3% E-value: 0 Bitscore: 775.557 Query 236 GTTTGTTGCC AAAACACCGC CGCTCCCGCG CTCCCGCTGA CGCGAATCGA CACCGCAGGC AGACCATTTC TGGCGAGCAC |||||||||| ||||||| || |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 GTTTGTTGCC AAAACACTGC CGCTCCCGCG CCCCCGCTGA CGCGAATCGA CACCGCAGGC AGACCATTTC TGGCGAGCAC Query 316 GGCCTGGACG GCTCTGGCGT GTAAGTCTGC GCCGTTTCTT GCGCGAATGG CAATGGCTGA CCCGCAGCAG CTACAATGGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 GGCCTGGACG GCTCTGGCGT GTAAGTCTGC GCCGTTTCTT GCGCGAATGG CAATGGCTGA CCCGCAGCAG CTACAATGGC Query 396 ACCTCCGACC TCCAGCTCGA GCGCATGAAC GTCTACTTCA ACGAGGTACT CTCTCACTAA TCGCACAAAC ACGTAAAGTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 161 ACCTCCGACC TCCAGCTCGA GCGCATGAAC GTCTACTTCA ACGAGGTACT CTCTCACTAA TCGCACGAAC ACGTAAAGTA Query 476 TGGCAATCTT CTGAACGCGC AGCAGGCGTC GAACAACAAG TACGTTCCTC
+        GTGCCGTCCT CGTCGACCTC GAGCCCGGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TGGCAATCTT CTGAACGCGC AGCAGGCGTC GAACAACAAG TACGTTCCTC GTGCCGTCCT CGTCGACCTC GAGCCCGGCA Query 556 CCATGGATGC CGTCCGCGCC GGCCCCTTCG GCCAGCTCTT CCGCCCCGAC AACTTTGTCT TCGGCCAGTC TGGTGCCGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 CCATGGATGC CGTCCGCGCC GGCCCCTTCG GCCAGCTCTT CCGCCCCGAC AACTTTGTCT TCGGCCAGTC TGGTGCCGGT Query 636 AAC ||| Sbjct 401 AAC'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum luteum
+      rank: 220
+    - accession: MT592699
+      alignment: 'HSP 1/1 Alignment length: 493 Identity: 99% E-value: 0 Bitscore: 938.102 Query 158 GTAAGTCTCC TCACATCCGC TGGAATCGCT GCATCGCGCT GACTTTGCCC AGGGTAACCA AATCGGTGCT GCCTTCTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 GTAAGTCTCC TCACATCCGC TGGAATCGCT GCATCGCGCT GACTTTGCCC AGGGTAACCA AATCGGTGCT GCCTTCTGGT Query 238 TTGTTGCCAA AACACCGCCG CTCCCGCGCT CCCGCTGACG CGAATCGACA CCGCAGGCAG ACCATTTCTG GCGAGCACGG |||||||||| ||||| |||| | ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 TTGTTGCCAA AACACTGCCG CCCCCGCGCC CCCGCTGACG CGAATCGACA CCGCAGGCAG ACCATTTCTG GCGAGCACGG Query 318 CCTGGACGGC TCTGGCGTGT AAGTCTGCGC CGTTTCTTGC GCGAATGGCA ATGGCTGACC CGCAGCAGCT ACAATGGCAC |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 CCTGGACGGC TCTGGCGTGT AAGTCTGCGT CGTTTCTTGC GCGAATGGCA ATGGCTGACC CGCAGCAGCT ACAATGGCAC Query 398 CTCCGACCTC CAGCTCGAGC GCATGAACGT CTACTTCAAC GAGGTACTCT
+        CTCACTAATC GCACAAACAC GTAAAGTATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| Sbjct 241 CTCCGACCTC CAGCTCGAGC GCATGAACGT CTACTTCAAC GAGGTACTCT CTCACTAATC GCACGAACAC GTAAAGTATG Query 478 GCAATCTTCT GAACGCGCAG CAGGCGTCGA ACAACAAGTA CGTTCCTCGT GCCGTCCTCG TCGACCTCGA GCCCGGCACC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GCAATCTTCT GAACGCGCAG CAGGCGTCGA ACAACAAGTA CGTTCCTCGT GCCGTCCTCG TCGACCTCGA GCCCGGCACC Query 558 ATGGATGCCG TCCGCGCCGG CCCCTTCGGC CAGCTCTTCC GCCCCGACAA CTTTGTCTTC GGCCAGTCTG GTGCCGGTAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 ATGGATGCCG TCCGCGCCGG CCCCTTCGGC CAGCTCTTCC GCCCCGACAA CTTTGTCTTC GGCCAGTCTG GTGCCGGTAA Query 638 CAACTGGGCC AAG |||||||||| ||| Sbjct 481 CAACTGGGCC AAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum mangroviorum
+      rank: 344
+    - accession: MT592685
+      alignment: 'HSP 1/1 Alignment length: 427 Identity: 98.6% E-value: 0 Bitscore: 799.344 Query 224 TGCTGCCTTC TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT |||||| ||| |||||||||| ||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 001 TGCTGCTTTC TGGTTTGTTG CCAAAACACT GCCGCTCCCG CGCCCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT Query 304 TCTGGCGAGC ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 TCTGGCGAGC ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC Query 384 AGCTACAATG GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCACT AATCGCACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 AGCTACAATG GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCACT AATCGCACAA Query 464 ACACGTAAAG TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA
+        AGTACGTTCC TCGTGCCGTC CTCGTCGACC |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| || ||||||| Sbjct 241 ACACGTAAAG TATGGCAATC TTCTGAACGC GCAGCAGGCG TCCAACAACA AGTACGTTCC TCGTGCCGTC CTTGTCGACC Query 544 TCGAGCCCGG CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TCGAGCCCGG CACCATGGAT GCCGTACGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG Query 624 TCTGGTGCCG GTAACAACTG GGCCAAG |||||||||| |||||||||| ||||||| Sbjct 401 TCTGGTGCCG GTAACAACTG GGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum lumnitzerae
+      rank: 359
+    - accession: KX505922
+      alignment: 'HSP 1/1 Alignment length: 441 Identity: 98% E-value: 0 Bitscore: 803.309 Query 210 GGTAACCAAA TCGGTGCTGC CTTCTGGTTT GTTGCCAAAA CACCGCCGCT CCCGCGCTCC CGCTGACGCG AATCGACACC |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||||| || |||||||||| |||||||||| Sbjct 001 GGTAACCAAA TCGGTGCTGC CTTCTGGTTT GTTGCCAAAA CACTGCCGCT CCCGCGCCCC CGCTGACGCG AATCGACACC Query 290 GCAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCTTGCGC GAATGGCAAT ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 ACAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCTTGCGC GAATGGCAAT Query 370 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT Query 450 CACTAATCGC ACAAACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA
+        GGCGTCGAAC AACAAGTACG TTCCTCGTGC ||||||| || || |||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 241 CACTAATTGC ACGCACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA GGCGTCCAAC AACAAGTACG TTCCTCGTGC Query 530 CGTCCTCGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 CGTCCTTGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT Query 610 TTGTCTTCGG CCAGTCTGGT GCCGGTAACA ACTGGGCCAA G |||||||||| |||||||||| || ||||||| |||||||||| | Sbjct 401 TTGTCTTCGG CCAGTCTGGT GCTGGTAACA ACTGGGCCAA G'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum vitifusiforme
+      rank: 370
+    - accession: KX465010
+      alignment: 'HSP 1/1 Alignment length: 428 Identity: 97.89999999999999% E-value: 0 Bitscore: 777.539 Query 223 GTGCTGCCTT CTGGTTTGTT GCCAAAACAC CGCCGCTCCC GCGCTCCCGC TGACGCGAAT CGACACCGCA GGCAGACCAT |||||||||| |||||||||| |||||||||| ||||||||| |||| ||||| |||||||||| ||||||| || |||||||||| Sbjct 001 GTGCTGCCTT CTGGTTTGTT GCCAAAACAC TGCCGCTCCC GCGCCCCCGC TGACGCGAAT CGACACCACA GGCAGACCAT Query 303 TTCTGGCGAG CACGGCCTGG ACGGCTCTGG CGTGTAAGTC TGCGCCGTTT CTTGCGCGAA TGGCAATGGC TGACCCGCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 081 TTCTGGCGAG CACGGCCTGG ACGGCTCTGG CGTGTAAGTC TGCGCCGTTT CTTGCGCGAA TGGCAATGGC TGACCCGCAG Query 383 CAGCTACAAT GGCACCTCCG ACCTCCAGCT CGAGCGCATG AACGTCTACT TCAACGAGGT ACTCTCTCAC TAATCGCACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| |||| Sbjct 161 CAGCTACAAT GGCACCTCCG ACCTCCAGCT CGAGCGCATG AACGTCTACT TCAACGAGGT ACTCTCTCAC TAATTGCACG Query 463 AACACGTAAA GTATGGCAAT CTTCTGAACG CGCAGCAGGC
+        GTCGAACAAC AAGTACGTTC CTCGTGCCGT CCTCGTCGAC ||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| ||| |||||| Sbjct 241 CACACGTAAA GTATGGCAAT CTTCTGAACG CGCAGCAGGC GTCCAACAAC AAGTACGTTC CTCGTGCCGT CCTTGTCGAC Query 543 CTCGAGCCCG GCACCATGGA TGCCGTCCGC GCCGGCCCCT TCGGCCAGCT CTTCCGCCCC GACAACTTTG TCTTCGGCCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 CTCGAGCCCG GCACCATGGA TGCCGTCCGC GCCGGCCCCT TCGGCCAGCT CTTCCGCCCC GACAACTTTG TCTTCGGCCA Query 623 GTCTGGTGCC GGTAACAACT GGGCCAAG ||||||||| |||||||||| |||||||| Sbjct 401 GTCTGGTGCT GGTAACAACT GGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum sp. CBS 118100
+      rank: 373
+    - accession: MT592745
+      alignment: 'HSP 1/1 Alignment length: 650 Identity: 97.8% E-value: 0 Bitscore: 1177.96 Query 1 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 5 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA Query 81 CGGGGTCAAC ACCGCTGCGC ACTCGTGCTA ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA |||||||||| |||||||||| |||| ||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 85 CGGGGTCAAC ACCGCTGCGC ACTCCTGCTA ACATCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA Query 161 AGTCTCCTCA CATCCGCTGG AATCGCTGCA TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG |||||||||| ||||||| | ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 165 AGTCTCCTCA CATCCGCCGA AATCGCTGCG TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG Query 241 TTGCCAAAAC ACCGCCGCTC CCGCGCTCCC GCTGACGCGA ATCGACACCG
+        CAGGCAGACC ATTTCTGGCG AGCACGGCCT |||||||||| || |||||| |||||| ||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 245 TTGCCAAAAC ACTCCCGCTC CCGCGCCCCC GCTGACGCGA ATCGACACCA CAGGCAGACC ATTTCTGGCG AGCACGGCCT Query 321 GGACGGCTCT GGCGTGTAAG TCTGCGCCGT TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC |||||||||| |||||||||| |||||||| | |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 325 GGACGGCTCT GGCGTGTAAG TCTGCGCCAT TTCTTGCGCG AACGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC Query 401 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||| ||| |||||||||| |||||||||| Sbjct 405 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ATTAATTGCA CAAACACGTA AAGTATGGCA Query 481 ATCTTCTGAA CGCGCAGCAG GCGTCGAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 485 ATCTTCTGAA CGCGCAGCAG
+        GCGTCCAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG Query 561 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 565 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA Query 641 CTGGGCCAAG |||||||||| Sbjct 645 CTGGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum ursorum
+      rank: 374
+    - accession: GU251836
+      alignment: 'HSP 1/1 Alignment length: 489 Identity: 97.5% E-value: 0 Bitscore: 874.67 Query 154 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC |||||||||| |||||||||| |||| | ||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ATGCGTAAGT CTCCTCACAT CCGCCGAAAT CGCTGCGTCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC Query 234 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC |||||||||| ||||||||| ||||||||| ||| |||||| |||||||||| |||||| ||| |||||||||| || ||||||| Sbjct 081 TGGTTTGTTG CCAAAACACT CCCGCTCCCG CGCCCCCGCT GACGCGAATC GACACCACAG GCAGACCATT TCCGGCGAGC Query 314 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCATTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG Query 394 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA
+        CTCTCTCACT AATCGCACAA ACACGTAAAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | ||| |||||| |||||||||| Sbjct 241 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCATT AATTGCACAA ACACGTAAAG Query 474 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCCAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG Query 554 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG Query 634 GTAACAACT ||||||||| Sbjct 481 GTAACAACT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum mediterraneum
+      rank: 387
+    - accession: MT592724
+      alignment: 'HSP 1/1 Alignment length: 442 Identity: 97.5% E-value: 0 Bitscore: 789.433 Query 209 GGGTAACCAA ATCGGTGCTG CCTTCTGGTT TGTTGCCAAA ACACCGCCGC TCCCGCGCTC CCGCTGACGC GAATCGACAC |||||||||| |||||||||| |||||||||| |||||||||| |||| |||| |||||||| | |||||||||| |||||| ||| Sbjct 001 GGGTAACCAA ATCGGTGCTG CCTTCTGGTT TGTTGCCAAA ACACTCCCGC TCCCGCGCCC CCGCTGACGC GAATCGGCAC Query 289 CGCAGGCAGA CCATTTCTGG CGAGCACGGC CTGGACGGCT CTGGCGTGTA AGTCTGCGCC GTTTCTTGCG CGAATGGCAA |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 081 CGCAGGCAGA CCATTTCTGG CGAGCACGGC CTGGATGGCT CTGGCGTGTA AGTCTGCGCC ATTTCTTGCG CGAATGGCAA Query 369 TGGCTGACCC GCAGCAGCTA CAATGGCACC TCCGACCTCC AGCTCGAGCG CATGAACGTC TACTTCAACG AGGTACTCTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||||| || Sbjct 161 TGGCTGACCC GCAGCAGCTA CAATGGCACC TCCGACCTCC AGCTCGAGCG CATGAATGTC TACTTCAACG AGGTACTGTC Query 449 TCACTAATCG CACAAACACG TAAAGTATGG CAATCTTCTG AACGCGCAGC
+        AGGCGTCGAA CAACAAGTAC GTTCCTCGTG |||||| ||| ||||| |||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| Sbjct 241 TCACTAGTCG CACAAGCACG TAAAGTATGG CAATCTTCTG AACGCGCAGC AGGCGTCCAA CAACAAGTAC GTTCCTCGTG Query 529 CCGTCCTCGT CGACCTCGAG CCCGGCACCA TGGATGCCGT CCGCGCCGGC CCCTTCGGCC AGCTCTTCCG CCCCGACAAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 CCGTCCTCGT CGACCTCGAG CCCGGCACCA TGGATGCCGT CCGCGCCGGC CCCTTCGGCC AGCTCTTCCG CCCCGACAAC Query 609 TTTGTCTTCG GCCAGTCTGG TGCCGGTAAC AACTGGGCCA AG |||||||||| |||||||||| |||||||||| |||||||||| || Sbjct 401 TTTGTCTTCG GCCAGTCTGG TGCCGGTAAC AACTGGGCCA AG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum protearum
+      rank: 390
+    - accession: MW890133
+      alignment: 'HSP 1/1 Alignment length: 587 Identity: 97.3% E-value: 0 Bitscore: 1037.22 Query 23 CGCTTGTTTT TCTACGCGTC CCCTGACAGC CCCGCGTCTT GCCCCCCGGC TACGACAACG GGGTCAACAC CGCTGCGCAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| Sbjct 01 CGCTTGTTTT TCTACGCGTC CCCTGACAGC CCCGCGTCTT GCCCCCCGGC TACGACAACA GGGTCAACAC CGCTGCGCAC Query 103 TCGTGCTAAC GTCGTCTTTT CGCATCCATA GGTTCACCTC CAGACCGGCC AATGCGTAAG TCTCCTCACA TCCGCTGGAA || ||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| | || Sbjct 081 TCCTGCTAAC ATCGTCTTTT CGCATCCATA GGTTCACCTC CAGACCGGCC AATGCGTAAG TCTCCTCACA TCCGCCGAAA Query 183 TCGCTGCATC GCGCTGACTT TGCCCAGGGT AACCAAATCG GTGCTGCCTT CTGGTTTGTT GCCAAAACAC CGCCGCTCCC ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| | Sbjct 161 TCGCTGCGTC GCGCTGACTT TGCCCAGGGT AACCAAATCG GTGCTGCCTT CTGGTTTGTT GCCAAAACAC TCCCGCTCGC Query 263 GCGCTCCCGC TGACGCGAAT CGACACCGCA GGCAGACCAT TTCTGGCGAG
+        CACGGCCTGG ACGGCTCTGG CGTGTAAGTC ||| ||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 GCGGCCCCGC TGACGCGAAT CGACACCACA GGCAGACCAT TTCTGGCGAG CACGGCCTGG ACGGCTCTGG CGTGTAAGTC Query 343 TGCGCCGTTT CTTGCGCGAA TGGCAATGGC TGACCCGCAG CAGCTACAAT GGCACCTCCG ACCTCCAGCT CGAGCGCATG |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TGCGCCGTTT CCTGCGCGAA TGGCAATGGC TGACCCGCAG CAGCTACAAT GGCACCTCCG ACCTCCAGCT CGAGCGCATG Query 423 AACGTCTACT TCAACGAGGT ACTCTCTCAC TAATCGCACA AACACGTAAA GTATGGCAAT CTTCTGAACG CGCAGCAGGC |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 401 AACGTCTACT TCAACGAGGT ACTCTCTCAC TAATTGCACA AACACGTAAA GTATGGCAAT CCTCTGAACG CGCAGCAGGC Query 503 GTCGAACAAC AAGTACGTTC CTCGTGCCGT CCTCGTCGAC CTCGAGCCCG GCACCATGGA TGCCGTCCGC GCCGGCCCCT ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 GTCCAACAAC AAGTACGTTC
+        CTCGTGCCGT CCTCGTCGAC CTCGAGCCCG GCACCATGGA TGCCGTCCGC GCCGGCCCCT Query 583 TCGGCCAGCT CTTCCGCCCC GACAACT |||||||||| |||||||||| ||||||| Sbjct 561 TCGGCCAGCT CTTCCGCCCC GACAACT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum mystacidii
+      rank: 401
+    - accession: FJ238525
+      alignment: 'HSP 1/1 Alignment length: 441 Identity: 97.3% E-value: 0 Bitscore: 779.521 Query 210 GGTAACCAAA TCGGTGCTGC CTTCTGGTTT GTTGCCAAAA CACCGCCGCT CCCGCGCTCC CGCTGACGCG AATCGACACC |||||||||| |||||||||| ||||||||| |||||||||| ||| ||||| ||||||| || |||||||||| |||||||||| Sbjct 459 GGTAACCAAA TCGGTGCTGC TTTCTGGTTT GTTGCCAAAA CACTCCCGCT CCCGCGCCCC CGCTGACGCG AATCGACACC Query 290 GCAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCTTGCGC GAATGGCAAT ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| |||| |||||||||| Sbjct 539 ACAGGCAGAC CATTTCTGGC GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCCCGCGC GAATGGCAAT Query 370 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 619 GGCTGACCCG CAGCAGCTAC AATGGCACCT CCGACCTGCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT Query 450 CACTAATCGC ACAAACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA
+        GGCGTCGAAC AACAAGTACG TTCCTCGTGC ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 699 CACTAATTGC ACAAACACGT AAAGTATGGC AATCTTCTGA ACGCGCAGCA GGCGTCCAAC AACAAGTACG TTCCTCGTGC Query 530 CGTCCTCGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 779 CGTCCTCGTC GACCTCGAGC CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT Query 610 TTGTCTTCGG CCAGTCTGGT GCCGGTAACA ACTGGGCCAA G | |||||||| ||||||||| |||||||||| |||||||||| | Sbjct 859 TCGTCTTCGG CCAGTCTGGC GCCGGTAACA ACTGGGCCAA G'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum parvum
+      rank: 403
+    - accession: KY435929
+      alignment: 'HSP 1/1 Alignment length: 620 Identity: 97.1% E-value: 0 Bitscore: 1084.79 Query 31 TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA CGGGGTCAAC ACCGCTGCGC ACTCGTGCTA |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 18 TTTCTACGCG T-CCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA CGGGGTCAAC ACCGCTGCGC ACTCCTGCTA Query 111 ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA AGTCTCCTCA CATCCGCTGG AATCGCTGCA || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 098 ACATCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA AGTCTCCTCA CATCCGCTGG AATCGCTGCA Query 191 TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG TTGCCAAAAC ACCGCCGCTC CCGCGCTCCC |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| || |||||| |||||| ||| Sbjct 178 TCGCGCTGAC TTTGCCTAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG TTGCCAAAAC ACTCCCGCTC CCGCGCCCCC Query 271 GCTGACGCGA ATCGACACCG CAGGCAGACC ATTTCTGGCG AGCACGGCCT
+        GGACGGCTCT GGCGTGTAAG TCTGCGCCGT |||||||||| ||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| Sbjct 258 GCTGACGCGA ATCGACACCA CAGGCAGACT ATTTCTGGCG AGCACGGCCT GGACGGCTCT GGCGTGTAAG TTTGCGCCGT Query 351 TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC CGACCTCCAG CTCGAGCGCA TGAACGTCTA || ||||| |||||||||| ||||||| || | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 338 TTTCCGCGCG AATGGCAATG GCTGACCTGC AACAGCTACA ATGGCACCTC CGACCTCCAG CTCGAGCGCA TGAACGTCTA Query 431 CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA ATCTTCTGAA CGCGCAGCAG GCGTCGAACA |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 418 CTTCAACGAG GTACTCTCTC ACTAATCACA CAAACACGTA AAGTATGGCA ATCTTCTGAA CGCGCAGCAG GCGTCCAACA Query 511 ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG GATGCCGTCC GCGCCGGCCC CTTCGGCCAG |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 498 ACAAGTACGT TCCTCGTGCC
+        GTCCTTGTCG ACCTCGAGCC CGGCACCATG GATGCCGTCC GCGCCGGCCC CTTCGGCCAG Query 591 CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA CTGGGCCAAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 578 CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA CTGGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum mangiferae
+      rank: 430
+    - accession: PV221998
+      alignment: 'HSP 1/1 Alignment length: 649 Identity: 96.89999999999999% E-value: 0 Bitscore: 1128.4 Query 2 TTGTAAGTAC CTGCGCCTGC CCGCTTGTTT TTCTACGCGT CCCCTGACAG CCCCGCGTCT TGCCCCCCGG CTACGACAAC |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 1 TTGTAAGTTC CTGCGCCTGC CCGCTTGTTT TTCTACGCGT CCCCTGACAG CCCCGCGTCT GGCCCCCCGG CTACGACAAC Query 82 GGGGTCAACA CCGCTGCGCA CTCGTGCTAA CGTCGTCTTT TCGCATCCAT AGGTTCACCT CCAGACCGGC CAATGCGTAA |||||||||| |||||||||| ||| |||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 GGGGTCAACA CCGCTGCGCA CTCCTGCTAA CATCGTCTTT TCGCATCCAT AGGTTCACCT CCAGACCGGC CAATGCGTAA Query 162 GTCTCCTCAC ATCCGCTGGA ATCGCTGCAT CGCGCTGACT TTGCCCAGGG TAACCAAATC GGTGCTGCCT TCTGGTTTGT |||||||| | |||||||| | |||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 161 GTCTCCTCGC ATCCGCTGCA CTCGCTGCAC CGCGCTGACT TTGCCCAGGG TAACCAAATC GGTGCCGCCT TCTGGTTTGT Query 242 TGCCAAAACA CCGCCGCTCC CGCGCTCCCG CTGACGCGAA
+        TCGACACCGC AGGCAGACCA TTTCTGGCGA GCACGGCCTG |||||||||| | ||||||| ||||| |||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 241 TGCCAAAACA CTCCCGCTCC CGCGCCCCCG CTGACGCGAA TCGACACCAC AGGCAGACCA TTTCTGGCGA GCACGGCCTG Query 322 GACGGCTCTG GCGTGTAAGT CTGCGCCGTT TCTTGCGCGA ATGGCAATGG CTGACCCGCA GCAGCTACAA TGGCACCTCC |||||||||| |||||||||| |||||||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GACGGCTCTG GCGTGTAAGT CTGCGCCGTT TCCCGCGCGA ATGGCAATGG CTGACCCGCA GCAGCTACAA TGGCACCTCC Query 402 GACCTCCAGC TCGAGCGCAT GAACGTCTAC TTCAACGAGG TACTCTCTCA CTAATCGCAC AAACACGTAA AGTATGGCAA ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 401 GACCTGCAGC TCGAGCGCAT GAACGTCTAC TTCAACGAGG TACTCTCTCA CTAATTGCAC AAACACGTAA AGTATGGCAA Query 482 TCTTCTGAAC GCGCAGCAGG CGTCGAACAA CAAGTACGTT CCTCGTGCCG TCCTCGTCGA CCTCGAGCCC GGCACCATGG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 481 TCTTCTGAAC
+        GCGCAGCAGG CGTCCAACAA CAAGTACGTT CCTCGTGCCG TCCTCGTCGA CCTCGAGCCC GGCACCATGG Query 562 ATGCCGTCCG CGCCGGCCCC TTCGGCCAGC TCTTCCGCCC CGACAACTTT GTCTTCGGCC AGTCTGGTGC CGGTAACAAC |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| Sbjct 561 ATGCCGTCCG CGCCGGCCCC TTCGGCCAGC TCTTCCGCCC CGACAACTTC GTCTTCGGCC AGTCTGGCGC CGGTAACAAC Query 642 TGGGCCAAG ||||||||| Sbjct 641 TGGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum sp. RB-2023b
+      rank: 443
+    - accession: OP066357
+      alignment: 'HSP 1/1 Alignment length: 581 Identity: 96.89999999999999% E-value: 0 Bitscore: 1009.46 Query 70 GGCTACGACA ACGGGGTCAA CACCGCTGCG CACTCGTGCT AACGTCGTCT TTTCGCATCC ATAGGTTCAC CTCCAGACCG |||||||||| |||||||||| |||||||||| ||||| |||| ||| |||||| |||||||||| |||||||||| |||||||||| Sbjct 01 GGCTACGACA ACGGGGTCAA CACCGCTGCG CACTCCTGCT AACATCGTCT TTTCGCATCC ATAGGTTCAC CTCCAGACCG Query 150 GCCAATGCGT AAGTCTCCTC ACATCCGCTG GAATCGCTGC ATCGCGCTGA CTTTGCCCAG GGTAACCAAA TCGGTGCTGC |||||||||| |||||||||| ||||||||| | ||||||| | |||||||| |||||||||| |||||||||| ||||||| || Sbjct 081 GCCAATGCGT AAGTCTCCTC GCATCCGCTG CACTCGCTGC ACCGCGCTGA CTTTGCCCAG GGTAACCAAA TCGGTGCCGC Query 230 CTTCTGGTTT GTTGCCAAAA CACCGCCGCT CCCGCGCTCC CGCTGACGCG AATCGACACC GCAGGCAGAC CATTTCTGGC |||||||||| |||||||||| ||| ||||| ||||||| || |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 161 CTTCTGGTTT GTTGCCAAAA CACTCCCGCT CCCGCGCCCC CGCTGACGCG AATCGACACC ACAGGCAGAC CATTTCTGGC Query 310 GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG
+        TTTCTTGCGC GAATGGCAAT GGCTGACCCG CAGCAGCTAC |||||||||| |||||||||| |||||||||| |||||||||| |||| |||| |||||||||| |||||||||| |||||||||| Sbjct 241 GAGCACGGCC TGGACGGCTC TGGCGTGTAA GTCTGCGCCG TTTCCCGCGC GAATGGCAAT GGCTGACCCG CAGCAGCTAC Query 390 AATGGCACCT CCGACCTCCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT CACTAATCGC ACAAACACGT |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 321 AATGGCACCT CCGACCTGCA GCTCGAGCGC ATGAACGTCT ACTTCAACGA GGTACTCTCT CACTAATTGC ACAAACACGT Query 470 AAAGTATGGC AATCTTCTGA ACGCGCAGCA GGCGTCGAAC AACAAGTACG TTCCTCGTGC CGTCCTCGTC GACCTCGAGC |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 AAAGTATGGC AATCTTCTGA ACGCGCAGCA GGCGTCCAAC AACAAGTACG TTCCTCGTGC CGTCCTCGTC GACCTCGAGC Query 550 CCGGCACCAT GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT TTGTCTTCGG CCAGTCTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| ||||||||| Sbjct 481 CCGGCACCAT
+        GGATGCCGTC CGCGCCGGCC CCTTCGGCCA GCTCTTCCGC CCCGACAACT TCGTCTTCGG CCAGTCTGGC Query 630 GCCGGTAACA ACTGGGCCAA G |||||||||| |||||||||| | Sbjct 561 GCCGGTAACA ACTGGGCCAA G'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum sp.
+      rank: 450
+    - accession: GU251809
+      alignment: 'HSP 1/1 Alignment length: 489 Identity: 96.5% E-value: 0 Bitscore: 835.025 Query 154 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC |||||||||| |||||||||| || ||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 001 ATGCGTAAGT CTCCTCACAT CCACTGGACT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC Query 234 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC |||||||||| ||||||||| ||||||||| ||| |||||| |||||||||| |||||| ||| |||||||||| || ||||||| Sbjct 081 TGGTTTGTTG CCAAAACACT CCCGCTCCCG CGCCCCCGCT GACGCGAATC GACACCACAG GCAGACCATT TCCGGCGAGC Query 314 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG |||||||||| |||||||||| |||||||||| |||||||||| |||| ||| |||||||||| |||||||| | |||||||||| Sbjct 161 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC CCGCGCAAAT GGCAATGGCT GACCCGCAAC AGCTACAATG Query 394 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA
+        CTCTCTCACT AATCGCACAA ACACGTAAAG |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| || ||||||| ||| |||||| |||||| ||| Sbjct 241 GCACCTCCGA CCTGCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTATCTCACT AATGGCACAA ACACGTGAAG Query 474 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCCAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG Query 554 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 401 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGCGCCG Query 634 GTAACAACT ||||||||| Sbjct 481 GTAACAACT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum arbuti
+      rank: 480
+    - accession: MT592679
+      alignment: 'HSP 1/1 Alignment length: 650 Identity: 96% E-value: 0 Bitscore: 1082.81 Query 1 ATTGTAAGTA CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TTGCCCCCCG GCTACGACAA ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 5 ATTGTAAGTT CCTGCGCCTG CCCGCTTGTT TTTCTACGCG TCCCCTGACA GCCCCGCGTC TGGCCCCCCG GCTACGACAA Query 81 CGGGGTCAAC ACCGCTGCGC ACTCGTGCTA ACGTCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA |||||||||| |||||||||| |||| ||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 85 CGGGGTCAAC ACCGCTGCGC ACTCCTGCTA ACATCGTCTT TTCGCATCCA TAGGTTCACC TCCAGACCGG CCAATGCGTA Query 161 AGTCTCCTCA CATCCGCTGG AATCGCTGCA TCGCGCTGAC TTTGCCCAGG GTAACCAAAT CGGTGCTGCC TTCTGGTTTG |||||||||| |||| |||| | ||||| || ||||||||| | |||||||| |||||||||| |||||| ||| |||||||||| Sbjct 165 AGTCTCCTCA CATCTGCTGT ACTCGCTTCA CCGCGCTGAC TCTGCCCAGG GTAACCAAAT CGGTGCCGCC TTCTGGTTTG Query 241 TTGCCAAAAC ACCGCCGCTC CCGCGCTCCC GCTGACGCGA ATCGACACCG CAGGCAGACC
+        ATTTCTGGCG AGCACGGCCT |||||||||| || |||||| |||||| ||| |||||||||| ||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 245 TTGCCAAAAC ACTCCCGCTC CCGCGCCCCC GCTGACGCGA ATCGACACCA CAGGCAGACC ATTTCCGGCG AGCACGGCCT Query 321 GGACGGCTCT GGCGTGTAAG TCTGCGCCGT TTCTTGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC |||||||||| ||||||| || |||||||||| ||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 325 GGACGGCTCT GGCGTGTGAG TCTGCGCCGT TTCCCGCGCG AATGGCAATG GCTGACCCGC AGCAGCTACA ATGGCACCTC Query 401 CGACCTCCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATCGCA CAAACACGTA AAGTATGGCA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 405 CGACCTGCAG CTCGAGCGCA TGAACGTCTA CTTCAACGAG GTACTCTCTC ACTAATTGCA CAAACACGTA AAGTATGGCA Query 481 ATCTTCTGAA CGCGCAGCAG GCGTCGAACA ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 485 ATCTTCTGAA CGCGCAGCAG GCGTCCAACA
+        ACAAGTACGT TCCTCGTGCC GTCCTCGTCG ACCTCGAGCC CGGCACCATG Query 561 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CCGACAACTT TGTCTTCGGC CAGTCTGGTG CCGGTAACAA |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||| |||||||| | |||||||||| Sbjct 565 GATGCCGTCC GCGCCGGCCC CTTCGGCCAG CTCTTCCGCC CTGACAACTT CGTCTTCGGT CAGTCTGGCG CCGGTAACAA Query 641 CTGGGCCAAG |||||||||| Sbjct 645 CTGGGCCAAG'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum batangarum
+      rank: 490
+    - accession: GU251786
+      alignment: 'HSP 1/1 Alignment length: 489 Identity: 95.5% E-value: 0 Bitscore: 795.38 Query 154 ATGCGTAAGT CTCCTCACAT CCGCTGGAAT CGCTGCATCG CGCTGACTTT GCCCAGGGTA ACCAAATCGG TGCTGCCTTC |||||||||| |||||||||| | |||| | | ||||||| || |||||||| | |||||||||| |||||||||| ||| |||||| Sbjct 001 ATGCGTAAGT CTCCTCACAT CTGCTGTACT CGCTGCACCG CGCTGACTCT GCCCAGGGTA ACCAAATCGG TGCCGCCTTC Query 234 TGGTTTGTTG CCAAAACACC GCCGCTCCCG CGCTCCCGCT GACGCGAATC GACACCGCAG GCAGACCATT TCTGGCGAGC |||||||||| ||||||||| ||||||||| ||| |||||| |||||||||| |||||| ||| |||||||||| || ||||||| Sbjct 081 TGGTTTGTTG CCAAAACACT CCCGCTCCCG CGCCCCCGCT GACGCGAATC GACACCACAG GCAGACCATT TCCGGCGAGC Query 314 ACGGCCTGGA CGGCTCTGGC GTGTAAGTCT GCGCCGTTTC TTGCGCGAAT GGCAATGGCT GACCCGCAGC AGCTACAATG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||| |||||||||| |||||| ||| |||||||||| Sbjct 161 ACGGCCTGGA CGGCTCTGGC GTGTGAGTCT GCGCCGTTTC CCGCGCGAAT GGCAATGGCT GACCCGTAGC AGCTACAATG Query 394 GCACCTCCGA CCTCCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA
+        CTCTCTCACT AATCGCACAA ACACGTAAAG |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| Sbjct 241 GCACCTCCGA CCTGCAGCTC GAGCGCATGA ACGTCTACTT CAACGAGGTA CTCTCTCACT AATTGCACAA ACACGTAAAG Query 474 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCGAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 TATGGCAATC TTCTGAACGC GCAGCAGGCG TCCAACAACA AGTACGTTCC TCGTGCCGTC CTCGTCGACC TCGAGCCCGG Query 554 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCCG ACAACTTTGT CTTCGGCCAG TCTGGTGCCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | ||||||| || |||||| ||| ||||| |||| Sbjct 401 CACCATGGAT GCCGTCCGCG CCGGCCCCTT CGGCCAGCTC TTCCGCCCTG ACAACTTCGT CTTCGGTCAG TCTGGCGCCG Query 634 GTAACAACT ||||||||| Sbjct 481 GTAACAACT'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum ribis
+      rank: 499
+    - accession: MN850331
+      alignment: 'HSP 1/1 Alignment length: 647 Identity: 95.19999999999999% E-value: 0 Bitscore: 1035.23 Query 3 TGTAAGTACC TGCGCCTGCC CGCTTGTTTT TCTACGCGTC CCCTGACAGC CCCGCGTCTT G-CCCCCCGG CTACGACAAC ||||||| | |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| | |||||||| |||||||||| Sbjct 1 TGTAAGTTCT TGCGCCTGCC CGCTTGTTTT TCTACGCGTC CCCTGACAGC CCCGCGTCTG GCCCCCCCGG CTACGACAAC Query 83 GGGGTCAACA CCGCTGCGCA CTCGTGCTAA CGTCGTCTTT TCGCATCCAT AGGTTCACCT CCAGACCGGC CAATGCGTAA |||||||||| |||||||||| ||| |||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 GGGGTCAACA CCGCTGCGCA CTCCTGCTAA CATCGTCTTT TCGCATCCAT AGGTTCACCT CCAGACCGGC CAATGCGTAA Query 163 GTCTCCTCAC ATCCGCTGGA ATCGCTGCAT CGCGCTGACT TTGCCCAGGG TAACCAAATC GGTGCTGCCT TCTGGTTTGT |||||||| | |||||||| | |||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 161 GTCTCCTCGC ATCCGCTGCA CTCGCTGCAC CGCGCTGACT TTGCCCAGGG TAACCAAATC GGTGCCGCCT TCTGGTTTGT Query 243 TGCCAAAACA CCGCCGCTCC CGCGCTCCCG CTGACGCGAA
+        TCGACACCGC AGGCAGACCA TTTCTGGCGA GCACGGCCTG |||||||||| | ||||||| ||||| |||| |||||||||| |||||||| | |||||||||| |||| ||||| |||||||||| Sbjct 241 TGCCAAAACA CTCCCGCTCC CGCGCCCCCG CTGACGCGAA TCGACACCAC AGGCAGACCA TTTCCGGCGA GCACGGCCTG Query 323 GACGGCTCTG GCGTGTAAGT CTGCGCCGTT TCTTGCGCGA ATGGCAATGG CTGACCCGCA GCAGCTACAA TGGCACCTCC |||||||||| |||||| ||| ||||||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GACGGCTCTG GCGTGTGAGT TTGCGCCGTT TCCCGCGCGA ATGGCAATGG CTGACCCGCA GCAGCTACAA TGGCACCTCC Query 403 GACCTCCAGC TCGAGCGCAT GAACGTCTAC TTCAACGAGG TACTCTCTCA CTAATCGCAC AAACACGTAA AGTATGGCAA ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||| | Sbjct 401 GACCTGCAGC TCGAGCGCAT GAACGTCTAC TTCAACGAGG TACTCTCTCA CTAATTGCAC AAACACGTAA AGTATGGTAC Query 483 TCTTCTGAAC GCGCAGCAGG CGTCGAACAA CAAGTACGTT CCTCGTGCCG TCCTCGTCGA CCTCGAGCCC GGCACCATGG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 481 TCTTCTGAAC
+        GCGCAGCAGG CGTCCAACAA CAAGTACGTT CCTCGTGCCG TTCTCGTCGA CCTCGAGCCC GGCACCATGG Query 563 ATGCCGTCCG CGCCGGCCCC TTCGGCCAGC TCTTCCGCCC CGACAACTTT GTCTTCGGCC AGTCTGGTGC CGGTAACAAC |||||||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||| | ||||||| || ||||||||| Sbjct 561 ATGCCGTCCG CGCCGGCCCC TTCGGCCAGC TCTTCCGCCC TGACAACTTC GTCTTCGGTC AGTCTGGCGC TGGTAACAAC Query 643 TGGGCCA ||||||| Sbjct 641 TGGGCCA'
+      taxonomy:
+      - - Domain
+        - Eukaryota
+      - - Kingdom
+        - Fungi
+      - - Phylum
+        - Ascomycota
+      - - Class
+        - Dothideomycetes
+      - - Order
+        - Botryosphaeriales
+      - - Family
+        - Botryosphaeriaceae
+      - - Genus
+        - Neofusicoccum
+      - - Species
+        - Neofusicoccum parvum
+      rank: 500
+  - id: row_count
+    type: exact
+    value: 500
 - id: tree_modal
   assertions:
   - id: title
@@ -267,6 +1207,115 @@ components:
   - id: min_node
     type: min
     value: '51'
+  - id: tree
+    type: exact
+    value:
+      present: true
+      leaves:
+      - - EF591945
+        - Neofusicoccum australe EF591945
+      - - FJ238525
+        - Neofusicoccum parvum FJ238525
+      - - GU251816
+        - Neofusicoccum nonquaesitum GU251816
+      - - GU251832
+        - Neofusicoccum eucalypti GU251832
+      - - GU251835
+        - Neofusicoccum mediterraneum GU251835
+      - - GU251879
+        - Neofusicoccum australe GU251879
+      - - HQ529729
+        - Neofusicoccum luteum HQ529729
+      - - KF886726
+        - Neofusicoccum vitifusiforme KF886726
+      - - KM103198
+        - Neofusicoccum cryptoaustrale KM103198
+      - - KX465010
+        - Neofusicoccum sp. CBS 118100 KX465010
+      - - KX505918
+        - Neofusicoccum nonquaesitum KX505918
+      - - KX505922
+        - Neofusicoccum vitifusiforme KX505922
+      - - KX505924
+        - Neofusicoccum mediterraneum KX505924
+      - - KX505929
+        - Neofusicoccum luteum KX505929
+      - - KX505930
+        - Neofusicoccum cryptoaustrale KX505930
+      - - KX871719
+        - Neofusicoccum australe KX871719
+      - - KX871722
+        - Neofusicoccum australe KX871722
+      - - KY000179
+        - Neofusicoccum luteum KY000179
+      - - KY000205
+        - Neofusicoccum cryptoaustrale KY000205
+      - - KY000210
+        - Neofusicoccum cryptoaustrale KY000210
+      - - MN318104
+        - Neofusicoccum mediterraneum MN318104
+      - - MN850331
+        - Neofusicoccum parvum MN850331
+      - - MT592685
+        - Neofusicoccum lumnitzerae MT592685
+      - - MT592697
+        - Neofusicoccum mangroviorum MT592697
+      - - MT592698
+        - Neofusicoccum mangroviorum MT592698
+      - - MT592699
+        - Neofusicoccum mangroviorum MT592699
+      - - MT592700
+        - Neofusicoccum mangroviorum MT592700
+      - - MT592702
+        - Neofusicoccum mangroviorum MT592702
+      - - MT592718
+        - Neofusicoccum rapaneae MT592718
+      - - MT592719
+        - Neofusicoccum rapaneae MT592719
+      - - MT592720
+        - Neofusicoccum rapaneae MT592720
+      - - MT592723
+        - Neofusicoccum protearum MT592723
+      - - MT592729
+        - Neofusicoccum protearum MT592729
+      - - MT592732
+        - Neofusicoccum protearum MT592732
+      - - MT592734
+        - Neofusicoccum stellenboschiana MT592734
+      - - MT592744
+        - Neofusicoccum ursorum MT592744
+      - - MT592745
+        - Neofusicoccum ursorum MT592745
+      - - MW890133
+        - Neofusicoccum mystacidii MW890133
+      - - MZ073936
+        - Neofusicoccum laricinum MZ073936
+      - - MZ073937
+        - Neofusicoccum laricinum MZ073937
+      - - ON407018
+        - Neofusicoccum vitifusiforme ON407018
+      - - OP209978
+        - Neofusicoccum australe OP209978
+      - - OP764456
+        - Neofusicoccum cryptoaustrale OP764456
+      - - OQ939557
+        - Neofusicoccum parvum OQ939557
+      - - PQ577391
+        - Neofusicoccum luteum PQ577391
+      - - PQ665323
+        - Dothiorella iberica PQ665323
+      - - PQ665326
+        - Neofusicoccum stellenboschiana PQ665326
+      - - PV835389
+        - Neofusicoccum luteum PV835389
+      - - PX278598
+        - Neofusicoccum stellenboschiana PX278598
+      - - PX278618
+        - Neofusicoccum stellenboschiana PX278618
+      - - PX278622
+        - Neofusicoccum stellenboschiana PX278622
+      query: true
+      canvas: true
 - id: toi_tab
   assertions:
   - id: toi_flag_text
@@ -303,4 +1352,7 @@ components:
     value: []
   - id: match_identity
     type: list
+    value: []
+  - id: row_order
+    type: exact
     value: []

@@ -7,11 +7,11 @@ lives here in code. Consumed by:
 - collect_all() to know which components exist
 """
 
-
 SIMPLE_COMPONENTS = {
     "input_sequence_modal": {
         "sample_id": "contains",
         "dna_sequence": "contains",
+        "metadata": "exact",
     },
     "overview_tab": {
         "conclusion_text": "contains",
@@ -24,6 +24,9 @@ SIMPLE_COMPONENTS = {
         "matching_species_strong": "int",
         "matching_species_moderate": "int",
         "matching_species_weak": "int",
+        "summary_rows": "exact",
+        "target_rows": "target_rows",
+        "explanations": "exact",
     },
     "candidate_tab": {
         "tab_title": "contains",
@@ -35,6 +38,9 @@ SIMPLE_COMPONENTS = {
         "moderate_hits": "int",
         "weak_hits": "int",
         "lowest_hit": "float",
+        "analysis_settings": "exact",
+        "explanations": "exact",
+        "plot": "exact",
     },
     "candidate_tab_table": {
         "species": "list",
@@ -44,6 +50,7 @@ SIMPLE_COMPONENTS = {
         "min_identity": "list",
         "top_e_value": "list",
         "publication": "list",
+        "row_order": "exact",
     },
     "blast_modal": {
         "title": "contains",
@@ -57,19 +64,11 @@ SIMPLE_COMPONENTS = {
         "coverage": "float",
         "alignment_text": "bool",
         "char_more_than_10": "bool",
-        "domain": "contains",
-        "kingdom": "contains",
-        "phylum": "contains",
-        "class": "contains",
-        "order": "contains",
-        "family": "contains",
-        "genus": "contains",
-        "species": "contains",
+        "selected_rows": "exact",
+        "row_count": "exact",
+        "selected_details": "exact",
     },
-    "tree_modal": {
-        "title": "contains",
-        "min_node": "min",
-    },
+    "tree_modal": {"title": "contains", "min_node": "min", "tree": "exact"},
     "toi_tab": {
         "toi_flag_text": "contains",
         "toi_outcome": "contains",
@@ -84,7 +83,10 @@ SIMPLE_COMPONENTS = {
         "match_species": "list",
         "match_accession": "list",
         "match_identity": "list",
+        "row_order": "exact",
     },
+    "database_coverage": {"targets": "exact"},
+    "publication_modal": {"subjects": "exact"},
 }
 
 
@@ -98,10 +100,10 @@ GROUPED_COMPONENTS = {
             "flag_text2": "list",
             "species_count": "list",
             "species_total": "list",
-            "min_bar_count": "min",
-            "first_bar_species": "list",
-            "first_bar_count": "list",
             "country_message": "list",
+            "details": "exact",
+            "chart_species": "species_membership",
+            "chart_counts": "species_counts",
         },
     },
     "publication_modal": {
@@ -110,10 +112,10 @@ GROUPED_COMPONENTS = {
             "title": "list",
             "source": "list",
             "count": "list",
+            "details": "exact",
         },
     },
 }
-
 
 COMPONENT_ORDER = (
     "input_sequence_modal",
@@ -127,3 +129,18 @@ COMPONENT_ORDER = (
     "toi_tab",
     "toi_table",
 )
+
+
+REQUIRED_FIELDS = {
+    "input_sequence_modal": ("metadata",),
+    "overview_tab": ("summary_rows", "target_rows", "explanations"),
+    "candidate_tab": ("analysis_settings", "explanations", "plot"),
+    "candidate_tab_table": ("row_order",),
+    "blast_modal": (
+        "selected_rows", "row_count", "selected_details",
+    ),
+    "tree_modal": ("tree",),
+    "toi_table": ("row_order",),
+    "database_coverage": ("targets",),
+    "publication_modal": ("subjects",),
+}

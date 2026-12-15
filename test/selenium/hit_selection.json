@@ -1,0 +1,1570 @@
+{
+  "Scenario_01": [
+    {
+      "rank": 1,
+      "accession": "OR347106"
+    },
+    {
+      "rank": 5,
+      "accession": "OL539304"
+    },
+    {
+      "rank": 7,
+      "accession": "OR347078"
+    },
+    {
+      "rank": 17,
+      "accession": "MK492950"
+    },
+    {
+      "rank": 34,
+      "accession": "MT881730"
+    },
+    {
+      "rank": 68,
+      "accession": "MK492966"
+    },
+    {
+      "rank": 72,
+      "accession": "MK493020"
+    },
+    {
+      "rank": 76,
+      "accession": "MK493019"
+    },
+    {
+      "rank": 82,
+      "accession": "MT881754"
+    },
+    {
+      "rank": 98,
+      "accession": "OR145095"
+    },
+    {
+      "rank": 105,
+      "accession": "MK493021"
+    },
+    {
+      "rank": 112,
+      "accession": "MN068212"
+    },
+    {
+      "rank": 161,
+      "accession": "MW666000"
+    },
+    {
+      "rank": 195,
+      "accession": "PP230561"
+    },
+    {
+      "rank": 300,
+      "accession": "OR347176"
+    },
+    {
+      "rank": 316,
+      "accession": "XM_050707708"
+    },
+    {
+      "rank": 333,
+      "accession": "MT679546"
+    },
+    {
+      "rank": 407,
+      "accession": "MT180097"
+    },
+    {
+      "rank": 416,
+      "accession": "OQ068443"
+    },
+    {
+      "rank": 466,
+      "accession": "MN427930"
+    }
+  ],
+  "Scenario_02": [
+    {
+      "rank": 1,
+      "accession": "KF919088"
+    },
+    {
+      "rank": 7,
+      "accession": "KT704097"
+    },
+    {
+      "rank": 43,
+      "accession": "KT142446"
+    },
+    {
+      "rank": 44,
+      "accession": "KF919100"
+    },
+    {
+      "rank": 46,
+      "accession": "MG469366"
+    },
+    {
+      "rank": 51,
+      "accession": "KT700339"
+    },
+    {
+      "rank": 81,
+      "accession": "KF919102"
+    },
+    {
+      "rank": 82,
+      "accession": "KR447786"
+    },
+    {
+      "rank": 110,
+      "accession": "MG362844"
+    },
+    {
+      "rank": 133,
+      "accession": "MG464849"
+    },
+    {
+      "rank": 134,
+      "accession": "MG464443"
+    },
+    {
+      "rank": 242,
+      "accession": "MW213046"
+    },
+    {
+      "rank": 248,
+      "accession": "MW211910"
+    },
+    {
+      "rank": 314,
+      "accession": "KT142090"
+    },
+    {
+      "rank": 327,
+      "accession": "KM539667"
+    },
+    {
+      "rank": 388,
+      "accession": "MG358368"
+    },
+    {
+      "rank": 400,
+      "accession": "MG362489"
+    },
+    {
+      "rank": 435,
+      "accession": "MG363961"
+    },
+    {
+      "rank": 466,
+      "accession": "HQ955692"
+    },
+    {
+      "rank": 481,
+      "accession": "NC_053760"
+    }
+  ],
+  "Scenario_03": [
+    {
+      "rank": 1,
+      "accession": "MW499644"
+    },
+    {
+      "rank": 106,
+      "accession": "GU669777"
+    },
+    {
+      "rank": 250,
+      "accession": "GU676968"
+    },
+    {
+      "rank": 260,
+      "accession": "EF599642"
+    },
+    {
+      "rank": 288,
+      "accession": "PX875799"
+    },
+    {
+      "rank": 346,
+      "accession": "MZ627290"
+    },
+    {
+      "rank": 407,
+      "accession": "JF512719"
+    },
+    {
+      "rank": 436,
+      "accession": "NC_022686"
+    },
+    {
+      "rank": 441,
+      "accession": "FJ663711"
+    },
+    {
+      "rank": 445,
+      "accession": "HM390547"
+    },
+    {
+      "rank": 447,
+      "accession": "OQ518947"
+    },
+    {
+      "rank": 448,
+      "accession": "NC_080336"
+    },
+    {
+      "rank": 460,
+      "accession": "HQ949729"
+    },
+    {
+      "rank": 462,
+      "accession": "KM540173"
+    },
+    {
+      "rank": 480,
+      "accession": "OQ064103"
+    },
+    {
+      "rank": 483,
+      "accession": "OQ199890"
+    },
+    {
+      "rank": 484,
+      "accession": "KX843668"
+    },
+    {
+      "rank": 493,
+      "accession": "MF102892"
+    },
+    {
+      "rank": 497,
+      "accession": "MW549197"
+    },
+    {
+      "rank": 499,
+      "accession": "JN271143"
+    }
+  ],
+  "Scenario_04": [
+    {
+      "rank": 1,
+      "accession": "PV031759"
+    },
+    {
+      "rank": 2,
+      "accession": "HM573979"
+    },
+    {
+      "rank": 4,
+      "accession": "MF905679"
+    },
+    {
+      "rank": 6,
+      "accession": "PQ313193"
+    },
+    {
+      "rank": 12,
+      "accession": "PV031744"
+    },
+    {
+      "rank": 15,
+      "accession": "MG483470"
+    },
+    {
+      "rank": 16,
+      "accession": "MG376356"
+    },
+    {
+      "rank": 21,
+      "accession": "KM825924"
+    },
+    {
+      "rank": 29,
+      "accession": "KM560460"
+    },
+    {
+      "rank": 123,
+      "accession": "MF956372"
+    },
+    {
+      "rank": 154,
+      "accession": "MH928724"
+    },
+    {
+      "rank": 163,
+      "accession": "PV944215"
+    },
+    {
+      "rank": 226,
+      "accession": "OQ302715"
+    },
+    {
+      "rank": 337,
+      "accession": "KR805667"
+    },
+    {
+      "rank": 426,
+      "accession": "NC_082111"
+    },
+    {
+      "rank": 439,
+      "accession": "KR792764"
+    },
+    {
+      "rank": 458,
+      "accession": "JQ756569"
+    },
+    {
+      "rank": 480,
+      "accession": "MZ384697"
+    },
+    {
+      "rank": 483,
+      "accession": "MG337772"
+    },
+    {
+      "rank": 499,
+      "accession": "KM563236"
+    }
+  ],
+  "Scenario_05": [
+    {
+      "rank": 1,
+      "accession": "MW664762"
+    },
+    {
+      "rank": 6,
+      "accession": "AB738126"
+    },
+    {
+      "rank": 47,
+      "accession": "OQ908965"
+    },
+    {
+      "rank": 55,
+      "accession": "AB738096"
+    },
+    {
+      "rank": 56,
+      "accession": "MW664782"
+    },
+    {
+      "rank": 83,
+      "accession": "KX052476"
+    },
+    {
+      "rank": 113,
+      "accession": "KX052496"
+    },
+    {
+      "rank": 115,
+      "accession": "JQ235743"
+    },
+    {
+      "rank": 143,
+      "accession": "PV474101"
+    },
+    {
+      "rank": 149,
+      "accession": "PX499749"
+    },
+    {
+      "rank": 169,
+      "accession": "NC_050044"
+    },
+    {
+      "rank": 176,
+      "accession": "KJ940591"
+    },
+    {
+      "rank": 184,
+      "accession": "PQ788195"
+    },
+    {
+      "rank": 201,
+      "accession": "KU543671"
+    },
+    {
+      "rank": 265,
+      "accession": "KC250445"
+    },
+    {
+      "rank": 481,
+      "accession": "PX852270"
+    },
+    {
+      "rank": 482,
+      "accession": "MW321937"
+    },
+    {
+      "rank": 485,
+      "accession": "MZ230356"
+    },
+    {
+      "rank": 492,
+      "accession": "NC_028025"
+    },
+    {
+      "rank": 496,
+      "accession": "XR_009995791"
+    }
+  ],
+  "barcode_57_1916-01_Grapevine_virus_E_cluster_0_RC2300": [
+    {
+      "rank": 1,
+      "accession": "LC746750"
+    },
+    {
+      "rank": 2,
+      "accession": "JX570675"
+    },
+    {
+      "rank": 3,
+      "accession": "LT860202"
+    },
+    {
+      "rank": 4,
+      "accession": "KF588030"
+    },
+    {
+      "rank": 31,
+      "accession": "KF029751"
+    },
+    {
+      "rank": 41,
+      "accession": "AB432911"
+    },
+    {
+      "rank": 47,
+      "accession": "MT324251"
+    },
+    {
+      "rank": 61,
+      "accession": "MW309646"
+    },
+    {
+      "rank": 74,
+      "accession": "KR062097"
+    },
+    {
+      "rank": 75,
+      "accession": "ON236628"
+    },
+    {
+      "rank": 76,
+      "accession": "MW309653"
+    },
+    {
+      "rank": 77,
+      "accession": "LT960629"
+    },
+    {
+      "rank": 79,
+      "accession": "OP893978"
+    },
+    {
+      "rank": 81,
+      "accession": "MH681991"
+    },
+    {
+      "rank": 87,
+      "accession": "MK017719"
+    },
+    {
+      "rank": 97,
+      "accession": "PX438521"
+    },
+    {
+      "rank": 160,
+      "accession": "MW309647"
+    },
+    {
+      "rank": 168,
+      "accession": "MT456280"
+    },
+    {
+      "rank": 169,
+      "accession": "MW309783"
+    },
+    {
+      "rank": 170,
+      "accession": "OP893977"
+    }
+  ],
+  "barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653": [
+    {
+      "rank": 1,
+      "accession": "OR889801"
+    },
+    {
+      "rank": 2,
+      "accession": "PP915795"
+    },
+    {
+      "rank": 6,
+      "accession": "MG662374"
+    },
+    {
+      "rank": 11,
+      "accession": "MF402931"
+    },
+    {
+      "rank": 26,
+      "accession": "OR043664"
+    },
+    {
+      "rank": 34,
+      "accession": "MW316936"
+    },
+    {
+      "rank": 43,
+      "accession": "MK188687"
+    },
+    {
+      "rank": 47,
+      "accession": "PQ683320"
+    },
+    {
+      "rank": 50,
+      "accession": "OR020603"
+    },
+    {
+      "rank": 83,
+      "accession": "ON593772"
+    },
+    {
+      "rank": 120,
+      "accession": "MW316932"
+    },
+    {
+      "rank": 123,
+      "accession": "ON593776"
+    },
+    {
+      "rank": 136,
+      "accession": "ON972813"
+    },
+    {
+      "rank": 145,
+      "accession": "ON593767"
+    },
+    {
+      "rank": 147,
+      "accession": "MH049333"
+    },
+    {
+      "rank": 156,
+      "accession": "LC899177"
+    },
+    {
+      "rank": 163,
+      "accession": "ON593774"
+    },
+    {
+      "rank": 169,
+      "accession": "ON593765"
+    },
+    {
+      "rank": 171,
+      "accession": "MG662375"
+    },
+    {
+      "rank": 173,
+      "accession": "PP133247"
+    }
+  ],
+  "barcode_71_RID8937-1_MOL-016_cluster_14_RC424": [
+    {
+      "rank": 1,
+      "accession": "XM_070154973"
+    },
+    {
+      "rank": 2,
+      "accession": "XM_070160998"
+    }
+  ],
+  "barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62": [
+    {
+      "rank": 1,
+      "accession": "CP089924"
+    },
+    {
+      "rank": 2,
+      "accession": "CP072597"
+    },
+    {
+      "rank": 8,
+      "accession": "CP042218"
+    },
+    {
+      "rank": 16,
+      "accession": "CP117873"
+    },
+    {
+      "rank": 17,
+      "accession": "CP064002"
+    },
+    {
+      "rank": 57,
+      "accession": "CP061714"
+    },
+    {
+      "rank": 60,
+      "accession": "CP076250"
+    },
+    {
+      "rank": 61,
+      "accession": "CP170548"
+    },
+    {
+      "rank": 67,
+      "accession": "LC919038"
+    },
+    {
+      "rank": 74,
+      "accession": "CP060820"
+    },
+    {
+      "rank": 234,
+      "accession": "CP022263"
+    },
+    {
+      "rank": 239,
+      "accession": "AY055110"
+    },
+    {
+      "rank": 245,
+      "accession": "CP083376"
+    },
+    {
+      "rank": 437,
+      "accession": "KY432568"
+    },
+    {
+      "rank": 449,
+      "accession": "CP071517"
+    },
+    {
+      "rank": 450,
+      "accession": "CP134270"
+    },
+    {
+      "rank": 492,
+      "accession": "EU498974"
+    },
+    {
+      "rank": 497,
+      "accession": "CP019797"
+    },
+    {
+      "rank": 499,
+      "accession": "CP003093"
+    },
+    {
+      "rank": 500,
+      "accession": "CP002446"
+    }
+  ],
+  "barcode_83_P59_Potyviridae_cluster_0_RC205": [
+    {
+      "rank": 1,
+      "accession": "FJ597646"
+    },
+    {
+      "rank": 7,
+      "accession": "AJ781776"
+    },
+    {
+      "rank": 10,
+      "accession": "PP887958"
+    },
+    {
+      "rank": 54,
+      "accession": "AM050890"
+    },
+    {
+      "rank": 61,
+      "accession": "MG656422"
+    },
+    {
+      "rank": 114,
+      "accession": "OR829289"
+    },
+    {
+      "rank": 124,
+      "accession": "ON055393"
+    },
+    {
+      "rank": 130,
+      "accession": "KR605478"
+    },
+    {
+      "rank": 142,
+      "accession": "AJ515378"
+    },
+    {
+      "rank": 155,
+      "accession": "MT270381"
+    },
+    {
+      "rank": 174,
+      "accession": "EF990654"
+    },
+    {
+      "rank": 290,
+      "accession": "AB509460"
+    },
+    {
+      "rank": 346,
+      "accession": "MN728808"
+    },
+    {
+      "rank": 434,
+      "accession": "AB438224"
+    },
+    {
+      "rank": 439,
+      "accession": "AJ010699"
+    },
+    {
+      "rank": 443,
+      "accession": "MT270351"
+    },
+    {
+      "rank": 452,
+      "accession": "JQ073713"
+    },
+    {
+      "rank": 463,
+      "accession": "EF155977"
+    },
+    {
+      "rank": 493,
+      "accession": "MH023309"
+    },
+    {
+      "rank": 500,
+      "accession": "AF439637"
+    }
+  ],
+  "barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199": [
+    {
+      "rank": 1,
+      "accession": "AE008923"
+    },
+    {
+      "rank": 4,
+      "accession": "CP062255"
+    },
+    {
+      "rank": 33,
+      "accession": "CP186118"
+    },
+    {
+      "rank": 120,
+      "accession": "CP072265"
+    },
+    {
+      "rank": 150,
+      "accession": "CP195182"
+    },
+    {
+      "rank": 169,
+      "accession": "CP090568"
+    },
+    {
+      "rank": 172,
+      "accession": "CP079709"
+    },
+    {
+      "rank": 187,
+      "accession": "CP023294"
+    },
+    {
+      "rank": 203,
+      "accession": "CP020992"
+    },
+    {
+      "rank": 217,
+      "accession": "CP167230"
+    },
+    {
+      "rank": 219,
+      "accession": "CP167834"
+    },
+    {
+      "rank": 220,
+      "accession": "CP167863"
+    },
+    {
+      "rank": 221,
+      "accession": "CP051651"
+    },
+    {
+      "rank": 222,
+      "accession": "CP018728"
+    },
+    {
+      "rank": 225,
+      "accession": "CP107241"
+    },
+    {
+      "rank": 226,
+      "accession": "CP168190"
+    },
+    {
+      "rank": 230,
+      "accession": "LR990730"
+    },
+    {
+      "rank": 232,
+      "accession": "CP168173"
+    },
+    {
+      "rank": 234,
+      "accession": "LR877303"
+    },
+    {
+      "rank": 239,
+      "accession": "CP155964"
+    }
+  ],
+  "barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263": [
+    {
+      "rank": 1,
+      "accession": "OR031870"
+    },
+    {
+      "rank": 3,
+      "accession": "OR031875"
+    },
+    {
+      "rank": 5,
+      "accession": "NC_040545"
+    },
+    {
+      "rank": 6,
+      "accession": "OR031860"
+    },
+    {
+      "rank": 13,
+      "accession": "OR031882"
+    },
+    {
+      "rank": 15,
+      "accession": "MW309673"
+    },
+    {
+      "rank": 20,
+      "accession": "OR031905"
+    },
+    {
+      "rank": 21,
+      "accession": "PX501548"
+    },
+    {
+      "rank": 22,
+      "accession": "OR031862"
+    },
+    {
+      "rank": 24,
+      "accession": "OR031863"
+    },
+    {
+      "rank": 30,
+      "accession": "MW309674"
+    },
+    {
+      "rank": 39,
+      "accession": "OR031898"
+    },
+    {
+      "rank": 43,
+      "accession": "MW309699"
+    },
+    {
+      "rank": 70,
+      "accession": "MW309694"
+    },
+    {
+      "rank": 71,
+      "accession": "MW309680"
+    },
+    {
+      "rank": 73,
+      "accession": "OQ079124"
+    },
+    {
+      "rank": 77,
+      "accession": "OQ079123"
+    },
+    {
+      "rank": 88,
+      "accession": "OR031915"
+    },
+    {
+      "rank": 98,
+      "accession": "OR031916"
+    },
+    {
+      "rank": 101,
+      "accession": "MW309683"
+    }
+  ],
+  "SME25-218": [
+    {
+      "rank": 1,
+      "accession": "AF200841"
+    },
+    {
+      "rank": 65,
+      "accession": "HM630761"
+    },
+    {
+      "rank": 96,
+      "accession": "M57908"
+    },
+    {
+      "rank": 187,
+      "accession": "PP145070"
+    },
+    {
+      "rank": 189,
+      "accession": "OK380915"
+    },
+    {
+      "rank": 195,
+      "accession": "OR732280"
+    },
+    {
+      "rank": 274,
+      "accession": "NC_028518"
+    },
+    {
+      "rank": 303,
+      "accession": "MT806963"
+    },
+    {
+      "rank": 318,
+      "accession": "OR131588"
+    },
+    {
+      "rank": 321,
+      "accession": "KM383863"
+    },
+    {
+      "rank": 327,
+      "accession": "EU567206"
+    },
+    {
+      "rank": 330,
+      "accession": "MG605150"
+    },
+    {
+      "rank": 331,
+      "accession": "KF312635"
+    },
+    {
+      "rank": 368,
+      "accession": "MK659835"
+    },
+    {
+      "rank": 370,
+      "accession": "LC194107"
+    },
+    {
+      "rank": 375,
+      "accession": "KJ500313"
+    },
+    {
+      "rank": 462,
+      "accession": "JQ679121"
+    },
+    {
+      "rank": 487,
+      "accession": "MK659841"
+    },
+    {
+      "rank": 491,
+      "accession": "LC057191"
+    },
+    {
+      "rank": 494,
+      "accession": "JX887679"
+    }
+  ],
+  "SME25-221": [
+    {
+      "rank": 1,
+      "accession": "MG314115"
+    },
+    {
+      "rank": 5,
+      "accession": "JX836859"
+    },
+    {
+      "rank": 7,
+      "accession": "JX834440"
+    },
+    {
+      "rank": 41,
+      "accession": "MN680519"
+    },
+    {
+      "rank": 43,
+      "accession": "MF750056"
+    },
+    {
+      "rank": 59,
+      "accession": "MF752372"
+    },
+    {
+      "rank": 69,
+      "accession": "KR099879"
+    },
+    {
+      "rank": 71,
+      "accession": "MG513057"
+    },
+    {
+      "rank": 100,
+      "accession": "KR069979"
+    },
+    {
+      "rank": 190,
+      "accession": "KR097886"
+    },
+    {
+      "rank": 205,
+      "accession": "KR070725"
+    },
+    {
+      "rank": 321,
+      "accession": "KM832352"
+    },
+    {
+      "rank": 340,
+      "accession": "KM838969"
+    },
+    {
+      "rank": 351,
+      "accession": "OZ286025"
+    },
+    {
+      "rank": 439,
+      "accession": "KR103096"
+    },
+    {
+      "rank": 471,
+      "accession": "MG508641"
+    },
+    {
+      "rank": 475,
+      "accession": "KM834051"
+    },
+    {
+      "rank": 494,
+      "accession": "MG742171"
+    },
+    {
+      "rank": 496,
+      "accession": "MG315963"
+    },
+    {
+      "rank": 499,
+      "accession": "KR099814"
+    }
+  ],
+  "barcode84_contig1_PE250203-B_REP1_KAPA": [
+    {
+      "rank": 1,
+      "accession": "GQ129020"
+    },
+    {
+      "rank": 23,
+      "accession": "KJ402179"
+    },
+    {
+      "rank": 40,
+      "accession": "MN053284"
+    },
+    {
+      "rank": 44,
+      "accession": "MT726863"
+    },
+    {
+      "rank": 45,
+      "accession": "ON437090"
+    },
+    {
+      "rank": 54,
+      "accession": "OP712337"
+    },
+    {
+      "rank": 58,
+      "accession": "PP124922"
+    },
+    {
+      "rank": 61,
+      "accession": "GQ129016"
+    },
+    {
+      "rank": 85,
+      "accession": "JX678154"
+    },
+    {
+      "rank": 88,
+      "accession": "JX093480"
+    },
+    {
+      "rank": 94,
+      "accession": "LT628574"
+    },
+    {
+      "rank": 98,
+      "accession": "FR990065"
+    },
+    {
+      "rank": 157,
+      "accession": "PV033868"
+    },
+    {
+      "rank": 206,
+      "accession": "FJ664038"
+    },
+    {
+      "rank": 222,
+      "accession": "MK567821"
+    },
+    {
+      "rank": 312,
+      "accession": "GQ128942"
+    },
+    {
+      "rank": 407,
+      "accession": "MN140031"
+    },
+    {
+      "rank": 414,
+      "accession": "MN829476"
+    },
+    {
+      "rank": 462,
+      "accession": "OY751454"
+    },
+    {
+      "rank": 494,
+      "accession": "PX804145"
+    }
+  ],
+  "MG220521_3": [
+    {
+      "rank": 1,
+      "accession": "MG866190"
+    },
+    {
+      "rank": 31,
+      "accession": "HM474390"
+    },
+    {
+      "rank": 32,
+      "accession": "KY372505"
+    },
+    {
+      "rank": 33,
+      "accession": "HM474389"
+    },
+    {
+      "rank": 36,
+      "accession": "KP771957"
+    },
+    {
+      "rank": 83,
+      "accession": "KP692537"
+    },
+    {
+      "rank": 111,
+      "accession": "PV056704"
+    },
+    {
+      "rank": 113,
+      "accession": "KY373114"
+    },
+    {
+      "rank": 116,
+      "accession": "KY372910"
+    },
+    {
+      "rank": 119,
+      "accession": "KP771953"
+    },
+    {
+      "rank": 187,
+      "accession": "MT707324"
+    },
+    {
+      "rank": 244,
+      "accession": "KX015100"
+    },
+    {
+      "rank": 255,
+      "accession": "OP425690"
+    },
+    {
+      "rank": 431,
+      "accession": "KP771955"
+    },
+    {
+      "rank": 453,
+      "accession": "HM474188"
+    },
+    {
+      "rank": 454,
+      "accession": "OX465514"
+    },
+    {
+      "rank": 462,
+      "accession": "LC278435"
+    },
+    {
+      "rank": 478,
+      "accession": "KX966396"
+    },
+    {
+      "rank": 488,
+      "accession": "KP692520"
+    },
+    {
+      "rank": 500,
+      "accession": "PP442574"
+    }
+  ],
+  "VE24-1351_COI": [
+    {
+      "rank": 1,
+      "accession": "PQ008449"
+    },
+    {
+      "rank": 12,
+      "accession": "AF319784"
+    },
+    {
+      "rank": 34,
+      "accession": "MG157231"
+    },
+    {
+      "rank": 35,
+      "accession": "MG291853"
+    },
+    {
+      "rank": 37,
+      "accession": "MG296988"
+    },
+    {
+      "rank": 42,
+      "accession": "MT745825"
+    },
+    {
+      "rank": 43,
+      "accession": "KM972210"
+    },
+    {
+      "rank": 51,
+      "accession": "KT623716"
+    },
+    {
+      "rank": 64,
+      "accession": "MF847087"
+    },
+    {
+      "rank": 71,
+      "accession": "KR238677"
+    },
+    {
+      "rank": 72,
+      "accession": "KR254266"
+    },
+    {
+      "rank": 89,
+      "accession": "KR770852"
+    },
+    {
+      "rank": 102,
+      "accession": "KM910312"
+    },
+    {
+      "rank": 126,
+      "accession": "MW807243"
+    },
+    {
+      "rank": 159,
+      "accession": "KP046975"
+    },
+    {
+      "rank": 230,
+      "accession": "KR253424"
+    },
+    {
+      "rank": 327,
+      "accession": "OM596857"
+    },
+    {
+      "rank": 427,
+      "accession": "MG155008"
+    },
+    {
+      "rank": 455,
+      "accession": "KJ092370"
+    },
+    {
+      "rank": 493,
+      "accession": "MK861017"
+    }
+  ],
+  "FungusB_Btub": [
+    {
+      "rank": 1,
+      "accession": "GU251879"
+    },
+    {
+      "rank": 87,
+      "accession": "MT592740"
+    },
+    {
+      "rank": 92,
+      "accession": "KX505930"
+    },
+    {
+      "rank": 220,
+      "accession": "JF271781"
+    },
+    {
+      "rank": 344,
+      "accession": "MT592699"
+    },
+    {
+      "rank": 359,
+      "accession": "MT592685"
+    },
+    {
+      "rank": 370,
+      "accession": "KX505922"
+    },
+    {
+      "rank": 373,
+      "accession": "KX465010"
+    },
+    {
+      "rank": 374,
+      "accession": "MT592745"
+    },
+    {
+      "rank": 387,
+      "accession": "GU251836"
+    },
+    {
+      "rank": 390,
+      "accession": "MT592724"
+    },
+    {
+      "rank": 401,
+      "accession": "MW890133"
+    },
+    {
+      "rank": 403,
+      "accession": "FJ238525"
+    },
+    {
+      "rank": 430,
+      "accession": "KY435929"
+    },
+    {
+      "rank": 443,
+      "accession": "PV221998"
+    },
+    {
+      "rank": 450,
+      "accession": "OP066357"
+    },
+    {
+      "rank": 480,
+      "accession": "GU251809"
+    },
+    {
+      "rank": 490,
+      "accession": "MT592679"
+    },
+    {
+      "rank": 499,
+      "accession": "GU251786"
+    },
+    {
+      "rank": 500,
+      "accession": "MN850331"
+    }
+  ],
+  "MP23-0432_matK": [
+    {
+      "rank": 1,
+      "accession": "MW628970"
+    },
+    {
+      "rank": 2,
+      "accession": "DQ401357"
+    },
+    {
+      "rank": 10,
+      "accession": "OQ290129"
+    },
+    {
+      "rank": 16,
+      "accession": "NC_051873"
+    },
+    {
+      "rank": 19,
+      "accession": "JQ586657"
+    },
+    {
+      "rank": 23,
+      "accession": "AM920611"
+    },
+    {
+      "rank": 36,
+      "accession": "NC_068801"
+    },
+    {
+      "rank": 38,
+      "accession": "AM920618"
+    },
+    {
+      "rank": 39,
+      "accession": "KX783790"
+    },
+    {
+      "rank": 56,
+      "accession": "KU523413"
+    },
+    {
+      "rank": 81,
+      "accession": "AF387408"
+    },
+    {
+      "rank": 82,
+      "accession": "PZ226531"
+    },
+    {
+      "rank": 109,
+      "accession": "KU523427"
+    },
+    {
+      "rank": 159,
+      "accession": "MH551903"
+    },
+    {
+      "rank": 265,
+      "accession": "EU886588"
+    },
+    {
+      "rank": 270,
+      "accession": "PX683778"
+    },
+    {
+      "rank": 281,
+      "accession": "MH332517"
+    },
+    {
+      "rank": 311,
+      "accession": "MW035336"
+    },
+    {
+      "rank": 461,
+      "accession": "JQ238825"
+    },
+    {
+      "rank": 472,
+      "accession": "PV231679"
+    }
+  ],
+  "512503_1_Andrew": [
+    {
+      "rank": 1,
+      "accession": "KP117235"
+    },
+    {
+      "rank": 8,
+      "accession": "OP459706"
+    },
+    {
+      "rank": 17,
+      "accession": "MG120203"
+    },
+    {
+      "rank": 72,
+      "accession": "OZ219097"
+    },
+    {
+      "rank": 181,
+      "accession": "MW059094"
+    },
+    {
+      "rank": 203,
+      "accession": "EU512135"
+    },
+    {
+      "rank": 204,
+      "accession": "MN241305"
+    },
+    {
+      "rank": 214,
+      "accession": "PP920074"
+    },
+    {
+      "rank": 219,
+      "accession": "LN515537"
+    },
+    {
+      "rank": 230,
+      "accession": "MT357166"
+    },
+    {
+      "rank": 250,
+      "accession": "AF199086"
+    },
+    {
+      "rank": 273,
+      "accession": "PV176515"
+    },
+    {
+      "rank": 274,
+      "accession": "MW532815"
+    },
+    {
+      "rank": 320,
+      "accession": "MK858439"
+    },
+    {
+      "rank": 388,
+      "accession": "MG421953"
+    },
+    {
+      "rank": 394,
+      "accession": "KY904741"
+    },
+    {
+      "rank": 429,
+      "accession": "KT602776"
+    },
+    {
+      "rank": 449,
+      "accession": "NC_026043"
+    },
+    {
+      "rank": 458,
+      "accession": "OR661217"
+    },
+    {
+      "rank": 499,
+      "accession": "MN807147"
+    }
+  ]
+}
