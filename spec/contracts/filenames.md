@@ -22,7 +22,6 @@ the schema-default discrepancies are tabulated in
 | `candidates_fasta` / `_csv` / `_json` | | `candidates.fasta` / `.csv` / `.json` | EXTRACT_CANDIDATES |
 | `boxplot_img` | `boxplot_img_filename` | `candidates_identity_boxplot.png` | EXTRACT_CANDIDATES |
 | `taxonomy_id_csv` | | `assigned_taxonomy.csv` | EXTRACT_CANDIDATES |
-| `pmi_match_csv` | | `preliminary_id_match.csv` | EXTRACT_CANDIDATES |
 | `toi_detected_csv` | | `taxa_of_concern_detected.csv` | EXTRACT_CANDIDATES |
 | `independent_sources_json` | | `aggregated_sources.json` | EVALUATE_SOURCE_DIVERSITY |
 | `candidates_sources_json` | | `candidates_sources.json` | (unused) |

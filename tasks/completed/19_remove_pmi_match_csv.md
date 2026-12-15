@@ -1,6 +1,6 @@
 # Task 19 — Stop writing the unused preliminary_id_match.csv
 
-**Status:** active
+**Status:** done
 **Priority:** low (no consumer reads the file; the issue is labelled `bug`
 because of defect P3-D-008 and the red core check it causes)
 **Issue:** [#377 — Remove generation of the unused preliminary_id_match.csv output](https://github.com/qcif/taxodactyl/issues/377)
@@ -278,51 +278,53 @@ Manual checks stay "pending" until the user reports them.
 Runs with the code (`with-code`), via the `close-out` skill, after
 implementation and automated checks.
 
-- [ ] `spec/python/p3-assign-taxonomy.md`: delete P3-052; delete the
+- [x] `spec/python/p3-assign-taxonomy.md`: delete P3-052; delete the
       `preliminary_id_match.csv` row from the outputs table (line ~50); delete
       P3-D-008 from the defects table (line ~219). Optionally add to §7: "P3
       writes Flag 7 only; no match file is written."
-- [ ] `spec/contracts/query-folder.md`: remove `preliminary_id_match.csv`
+- [x] `spec/contracts/query-folder.md`: remove `preliminary_id_match.csv`
       from the §1 unpublished-file list (line ~27) and its §2 matrix row
       (line ~46).
-- [ ] `spec/contracts/filenames.md` line ~25: remove the `pmi_match_csv` row.
-- [ ] `spec/python/modules/config.md` line ~143: remove the `pmi_match_csv`
+- [x] `spec/contracts/filenames.md` line ~25: remove the `pmi_match_csv` row.
+- [x] `spec/python/modules/config.md` line ~143: remove the `pmi_match_csv`
       row.
-- [ ] `spec/nextflow/config-profiles.md` line ~18: remove `pmi_match_csv`
+- [x] `spec/nextflow/config-profiles.md` line ~18: remove `pmi_match_csv`
       from the list of `ext` filenames.
-- [ ] `spec/nextflow/processes.md` line ~158: remove the
+- [x] `spec/nextflow/processes.md` line ~158: remove the
       `preliminary_id_match_files` output row of EXTRACT_CANDIDATES.
-- [ ] `spec/nextflow/workflow.md`: check the `ch_candidates_for_report`
+- [x] `spec/nextflow/workflow.md`: check the `ch_candidates_for_report`
       description; remove any mention of the PMI-match output (none found at
-      planning time).
-- [ ] `spec/tests.md`: TST-037 — drop the P3-D-008 `C.pmi` example (keep the
+      planning time). None — no mention found; the mixed
+      definition it touched is dead code (NF-D-016).
+- [x] `spec/tests.md`: TST-037 — drop the P3-D-008 `C.pmi` example (keep the
       rule that a failed check blocks only its own component). "Historical
       baseline evaluation (2026-11-24)" — note that the two PMI failures were
       resolved by removing the file (task 19, #377), not by fixing the writer.
-- [ ] `spec/defects.md`: remove P3-D-008 (fixed by removal).
-- [ ] `docs/environment.html` lines ~548–550: remove the
+- [x] `spec/defects.md`: remove P3-D-008 (fixed by removal).
+- [x] `docs/environment.html` lines ~548–550: remove the
       `PMI_MATCH_CSV_FILENAME` row. (Check how this page is produced before
-      editing; if generated, regenerate instead.)
-- [ ] `docs/output.md`, `README.md`: None — neither mentions the file
+      editing; if generated, regenerate instead.) Hand-maintained (no
+      template in `docs/src/`), edited directly.
+- [x] `docs/output.md`, `README.md`: None — neither mentions the file
       (checked at planning time).
-- [ ] `docs/example_report.html`: None — its params table is a recorded
+- [x] `docs/example_report.html`: None — its params table is a recorded
       example run (`pmi_match_csv_filename`), not current settings.
-- [ ] `tasks/changelog.md`: "The workflow no longer writes
+- [x] `tasks/changelog.md`: "The workflow no longer writes
       `preliminary_id_match.csv`, an unused and malformed file; Flag 7 and the
       report are unchanged (task 19_remove_pmi_match_csv, #377)"
-- [ ] Task status: done, brief moved to `tasks/completed/`, removed from
+- [x] Task status: done, brief moved to `tasks/completed/`, removed from
       `tasks/active.md`.
 
 ## Completion criteria
 
-- [ ] Phases 1–4 done; validation steps 1–6 run and their actual outcomes
+- [x] Phases 1–4 done; validation steps 1–6 run and their actual outcomes
       (including failures or skipped checks) recorded in this brief.
-- [ ] No new flake8 or `nextflow lint` findings.
-- [ ] `contracts.test.groovy` passes, including the stray-file scenario.
-- [ ] No snapshot, Selenium fixture, flag baseline or `test/core/expected/`
+- [x] No new flake8 or `nextflow lint` findings.
+- [x] `contracts.test.groovy` passes, including the stray-file scenario.
+- [x] No snapshot, Selenium fixture, flag baseline or `test/core/expected/`
       file changed by the agent.
-- [ ] User handoff checks listed with status (pending until the user reports).
-- [ ] Every `## Close-out` item ticked or marked "None — <reason>".
+- [x] User handoff checks listed with status (pending until the user reports).
+- [x] Every `## Close-out` item ticked or marked "None — <reason>".
 
 ## Risks
 
@@ -428,6 +430,14 @@ Implemented on branch `task-19-remove-pmi-match-csv`
 No report render: the report does not read the file, and Objective 4 expects
 no change. Python integration tests were not run, because they don't
 reference the CSV (see "Test impact").
+
+**Follow-ups**
+
+- `tasks/todo.md`: regenerate or retire the scenario_02/04 snapshots, which
+  still list `preliminary_id_match.csv` (user decision).
+
+**Close-out** (with-code, 2026-12-16): spec, docs, defect P3-D-008,
+changelog and task status updated; left uncommitted for user review.
 
 **Manual (user), all pending**
 

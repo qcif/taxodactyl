@@ -140,7 +140,6 @@ reads `default.yml`, so Nextflow and Python agree.
 | `candidates_sources_json` | `candidates_sources.json` | same |
 | `independent_sources_json` | `aggregated_sources.json` | same |
 | `toi_detected_csv` | `taxa_of_concern_detected.csv` | same |
-| `pmi_match_csv` | `preliminary_id_match.csv` | same |
 | `db_coverage_json` | `db_coverage.json` | same |
 | `bold_taxonomy_json` / `bold_taxon_count_json` / `bold_taxon_collectors_json` | `bold_taxonomy.json` / `bold_taxon_counts.json` / `bold_taxon_collectors.json` | same |
 | `timestamp_filename` | `timestamp.txt` | same |
