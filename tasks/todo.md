@@ -61,14 +61,14 @@ One bullet per item: what needs doing and why, its origin
   Flag 5.3 is ERR rather than wrong, because a synonym genus key finds no
   records. `acceptedUsage.key` in the response has the accepted ID. Origin:
   task 17_gbif_occurrence_taxon_ids, #388, 2026-12-15.
-- Clear or explicitly mark the selected-hit taxonomy unavailable when
-  `TAXONOMY[hit.accession]` is null in
-  `scripts/src/report/templates/components/results/1a-blast-hits-modal.html`.
-  Clicking such a hit throws and leaves the previous hit's taxonomy visible.
-  Observed in the supplied November 23 reports for `512503_1_Andrew` and
-  `MP23-0432_matK`; task 16 adds report assertions but does not change
-  production report rendering. Origin: task 16_complete_selenium_report_assertions,
-  #380, 2026-12-04.
+- Guard `showCandidateTaxonomy` in
+  `scripts/src/report/templates/components/content-tabs.html` against a
+  null `TAXONOMY[accession]` (it reads `TAXONOMY[accession][rank]`
+  unguarded, as `showBlastHit` did before #386). Unreachable today, since
+  hits without taxonomy cannot become candidates (P3-D-002), but it would
+  throw and not open the modal if P2-D-001/P3-D-002 are fixed. Left out of
+  scope by user decision. Origin: task 20_blast_hit_missing_taxonomy,
+  #386, 2026-12-16.
 - Update the task path in `test/selenium/hit_selection.md` to
   `tasks/completed/16_complete_selenium_report_assertions.md` so readers
   can find the selection rationale. Align the mutation prerequisites in
