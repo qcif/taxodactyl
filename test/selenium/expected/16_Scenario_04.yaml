@@ -1,5 +1,5 @@
 sample_id: Scenario_04
-date: '2026-11-27T01:07:08'
+date: '2026-12-15T02:40:26'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_04_2026-11-23_04_32_25.html
@@ -671,7 +671,7 @@ components:
             loaded: true
         messages:
         - 'Classification provided for this sample: "animalia". This classification has been used to ensure that species records reported in this analysis are from the intended taxonomic kingdom (i.e. "Drosophila" is both a fly and a genus of fungus).'
-        - 'Issues encountered: Taxonkit failed to produce taxids for this taxon. Database coverage for this taxon is assumed to be zero, since this likely means it is not represented in the reference database. If this seems unlikely, perhaps check that the classification provided in the sample metadata is correct for this sample?'
+        - 'Issues encountered: Taxonkit failed to produce taxids for this taxon. Database coverage for this taxon is assumed to be zero, since this likely means it is not represented in the reference database. If this seems unlikely, perhaps check that the classification provided in the sample metadata is correct for this sample? Target taxon ''Bruchophagus abnormis'' is listed as a synonym in GBIF. This taxon has been processed using the accepted name ''Bruchophagus abnormis''.'
         target:
           present: true
           heading: Database coverage of Bruchophagus abnormis
@@ -681,16 +681,16 @@ components:
           present: true
           heading: Database coverage of species in genus Bruchophagus
           coverage_percent:
-          - 12%
+          - 9%
           messages:
-          - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
+          - "The reference data offers little support for species in this genus Reasoning: \u226410% of taxon have reference sequence(s) at the given locus"
         country:
           present: true
           heading: Database coverage of species in genus Bruchophagus that occur in country of origin Australia
           flag3:
           - Flag 5.3B
           numbers:
-          - 2/23 (9%)
+          - 1/22 (5%)
           messages:
           - 'The reference data offers some support for species in this genus, when we evaluate only species that occur in the sample''s country of origin Reasoning: Not all species in genus from the country of origin have reference sequence(s) for this locus'
     - id: chart_species
@@ -1189,6 +1189,9 @@ components:
       - '295.849'
       - '1.39e-77'
       - 99.7%
+  - id: row_count
+    type: exact
+    value: 500
   - id: selected_details
     type: exact
     value:
@@ -1624,9 +1627,6 @@ components:
       - - Species
         - Mymaridae sp. BOLD:ABV2812
       rank: 499
-  - id: row_count
-    type: exact
-    value: 500
 - id: tree_modal
   assertions:
   - id: title

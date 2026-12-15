@@ -1,5 +1,5 @@
 sample_id: MG220521_3
-date: '2026-11-27T01:07:08'
+date: '2026-12-15T02:40:26'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MG220521_3_2026-11-23_04_32_25.html
@@ -91,6 +91,14 @@ provenance:
     - chart_species
     - chart_counts
     chart_count_flex: 0.1
+    chart_sources:
+      related/dbcov-plot-related-pmi-550c46a9c2:
+        chart_species: &id001
+          source_html: /mnt/data/tests-wf-2/tests/core_baselines/2026-12-15/reports/report_MG220521_3_2026-12-15_02_40_26.html
+          sha256: dbb0728fdf5cf53e48b96c15e1996aa5ae597405418afb95b50c4dad796e3e48
+        chart_counts: *id001
+      related/dbcov-plot-related-toi-550c46a9c2:
+        chart_species: *id001
   publication_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MG220521_3_2026-11-23_04_32_25.html
     sha256: 39e39addc250fab58c3b00cf995296d1bd7185467d6391926c9ce84bf5246dcf
@@ -215,14 +223,14 @@ components:
         cells:
         - '496'
         - 10%
-        - '[unavailable]'
+        - '[warning]'
         - NCBI BLAST
         match: NA
     - - taxon: Pseudococcus
         cells:
         - '496'
         - 10%
-        - '[unavailable]'
+        - '[warning]'
         - NCBI BLAST
   - id: explanations
     type: exact
@@ -356,10 +364,10 @@ components:
     value:
     - role: pmi
       taxon: Pseudococcus
-      state: '[unavailable]'
+      state: '[warning]'
     - role: toi
       taxon: Pseudococcus
-      state: '[unavailable]'
+      state: '[warning]'
     - role: candidate
       taxon: Pseudococcus longispinus
       state: NA
@@ -429,7 +437,7 @@ components:
           present: true
           heading: Database coverage of species in genus Pseudococcus
           coverage_percent:
-          - 11%
+          - 10%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -453,11 +461,11 @@ components:
         - Pseudococcus baliteus
         - Pseudococcus calceolariae
         - Pseudococcus elisae
-        - Pseudococcus variabilis
         - Pseudococcus odermatti
         - Pseudococcus sociabilis
         - Pseudococcus meridionalis
         - Pseudococcus maritimus
+        - Pseudococcus okinawaensis
         - Pseudococcus occiduus
         - Pseudococcus hirsutus
         - Pseudococcus cribata
@@ -471,7 +479,6 @@ components:
         - Pseudococcus yapensis
         - Pseudococcus xanthorrhoeae
         - Pseudococcus wachendorfiae
-        - Pseudococcus tympanistus
         - Pseudococcus trukensis
         - Pseudococcus transylvanicus
         - Pseudococcus tirolensis
@@ -507,6 +514,7 @@ components:
         - Pseudococcus pittospori
         - Pseudococcus pithecellobii
         - Pseudococcus pipturicolus
+        - Pseudococcus philippinicus
         - Pseudococcus pertusus
         - Pseudococcus perforatus
         - Pseudococcus peregrinabundus
@@ -548,9 +556,9 @@ components:
         - Pseudococcus longisetosus
         - Pseudococcus longipes
         - Pseudococcus linearis
+        - Pseudococcus leptotrichotus
         - Pseudococcus lepelleyi
         - Pseudococcus landoi
-        - Pseudococcus lanatii
         - Pseudococcus kusaiensis
         - Pseudococcus kraussi
         - Pseudococcus kozari
@@ -560,7 +568,9 @@ components:
         - Pseudococcus kawecki
         - Pseudococcus insularis
         - Pseudococcus insuetus
+        - Pseudococcus inconstans
         - Pseudococcus importatus
+        - Pseudococcus iffahae
         - Pseudococcus hypergaeus
         - Pseudococcus grayi
         - Pseudococcus graminivorus
@@ -618,9 +628,11 @@ components:
         - Pseudococcus bambusifolii
         - Pseudococcus bambusicola
         - Pseudococcus bahiensis
+        - Pseudococcus aurantiacus
         - Pseudococcus atalestus
         - Pseudococcus aridorum
         - Pseudococcus araucariarum
+        - Pseudococcus apoplanus
         - Pseudococcus apomicrocirculus
         - Pseudococcus antricolens
         - Pseudococcus angkorensis
@@ -632,7 +644,7 @@ components:
         - Pseudococcus acirculus
         - Pseudococcus acaena
         - Pseudococcus aberrans
-        country/dbcov-plot-relatedCountry-pmi-550c46a9c2: &id001
+        country/dbcov-plot-relatedCountry-pmi-550c46a9c2: &id002
         - Pseudococcus viburni
         - Pseudococcus longispinus
         - Pseudococcus calceolariae
@@ -666,7 +678,7 @@ components:
       value:
         related/dbcov-plot-related-pmi-550c46a9c2:
           Pseudococcus comstocki: 86
-          Pseudococcus markharveyi: 0
+          Pseudococcus macswaini: 0
           Pseudococcus aberrans: 0
         country/dbcov-plot-relatedCountry-pmi-550c46a9c2:
           Pseudococcus viburni: 83
@@ -723,7 +735,7 @@ components:
           present: true
           heading: Database coverage of species in genus Pseudococcus
           coverage_percent:
-          - 11%
+          - 10%
           messages:
           - 'The reference data offers some support for species in this genus Reasoning: 10-90% of related taxa have reference sequence(s) at the given locus'
         country:
@@ -739,8 +751,8 @@ components:
       type: species_membership
       value:
         related/dbcov-plot-related-toi-550c46a9c2:
-          rows: 187
-        country/dbcov-plot-relatedCountry-toi-550c46a9c2: *id001
+          rows: 191
+        country/dbcov-plot-relatedCountry-toi-550c46a9c2: *id002
     - id: chart_counts
       type: species_counts
       flex: 0.1
@@ -1064,6 +1076,9 @@ components:
       - '817.184'
       - '0.00e+00'
       - 100.0%
+  - id: row_count
+    type: exact
+    value: 500
   - id: selected_details
     type: exact
     value:
@@ -1509,9 +1524,6 @@ components:
         - Maconellicoccus
       - - Species
         - Maconellicoccus hirsutus
-  - id: row_count
-    type: exact
-    value: 500
 - id: tree_modal
   assertions:
   - id: title
