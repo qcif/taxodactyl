@@ -228,10 +228,6 @@ PARAMS = {
         'toi_detected_csv',
         env_name='TOI_DETECTED_CSV',
     ),
-    'pmi_match_csv': StringMapping(
-        'pmi_match_csv',
-        env_name='PMI_MATCH_CSV',
-    ),
     'boxplot_img_filename': StringMapping(
         'boxplot_img_filename',
         env_name='BOXPLOT_IMG_FILENAME',

@@ -333,3 +333,112 @@ implementation and automated checks.
 - `candidates_files` (`[folder, *]`) collects the whole candidate folder.
   Once P3 stops writing the CSV it drops out of that channel too; nothing
   else needs changing.
+
+## Outcomes
+
+Implemented on branch `task-19-remove-pmi-match-csv`
+(worktree `.worktrees/task-19-remove-pmi-match-csv`), 2026-12-16.
+
+**Completed work**
+
+- Phase 1: `_write_pmi_match` is now `_write_pmi_flag` in
+  `scripts/p3_assign_taxonomy.py`. It writes Flag 7 only. The comparison is
+  `any(...)` with the same case-insensitive equality. The CSV-writing block is
+  gone. `pmi_match_csv` was removed from `schema.py`, `mappings.py` (env var
+  `PMI_MATCH_CSV`) and `scripts/config/default.yml`. Historical test-data
+  JSON is untouched.
+- Phase 2: removed `ext.pmi_match_csv` (`conf/filenames.config`), the
+  `preliminary_id_match_files` output of EXTRACT_CANDIDATES and its `.mix` into
+  `ch_candidates_for_report`. The grep of `modules workflows subworkflows conf
+  main.nf nextflow.config` finds no hits.
+- Phase 3: removed the `C.pmi` check (`CoreAssertions.groovy`, `schema.yaml`)
+  and `preliminary_id_match.csv` from the `C.content` allowed list and the
+  candidate component's `files:`. The two `C.pmi` contract scenarios are
+  replaced by "preliminary_id_match.csv in a candidate folder is an unknown
+  file". It expects `candidate folder: only known files\nExpected: known
+  files\nActual: ["preliminary_id_match.csv"]`, derived from `msg`/`show` and
+  the `holds` call in `C.content`. `test/core/README.md`: removed the file-table
+  row and the Known-problems bullet. Scenario count is now 22, the new scenario
+  is listed, and the historical retained-view bullet is reworded so it still
+  reads correctly. The example check ID in a `CoreAssertions.groovy` comment
+  changed from `C.pmi` to `C.toi`. `test/core/expected/` and
+  `evidence-provenance.json` were not changed.
+- Phase 4: new `scripts/tests/test_pmi_flag.py`. It covers 7A (match in a
+  different case), 7B and 7NA, and checks that no `preliminary_id_match.csv`
+  is written in each case. A further test confirms that a user config YAML
+  that still sets `pmi_match_csv: x.csv` loads, and that the attribute is
+  gone. The test confirmed that pydantic ignores the unknown key, as expected
+  (`ConfigSchema` has no `extra='forbid'`). Only `config.get_pmi_for_query`
+  is patched. `Flag.write` and the comparison are real.
+
+**Deviations**
+
+- `scripts/tests/test_nf_test_review.py` (6 uses) and
+  `scripts/tests/test_nf_test_ingest.py` (1 use) failed with
+  `KeyError: 'C.pmi'` (7 errors), because the check ID is looked up in
+  `schema.yaml`. As Phase 3 step 6 allows, the sample check ID became `C.toi`.
+  It is in the same *candidates* component, so the ingest test still
+  shows that a failure in another component does not block maps values. Three
+  expected strings come from the schema entry for that ID, so they changed with
+  it: the title (`Taxa of interest table`, twice) and the explanation
+  fragment (`one row per taxon of interest`). What each test asserts is
+  unchanged. The synthetic diagnostics (including the
+  `preliminary_id_match.csv: header line…` text) were kept as they are.
+- `config.get_pmi_for_query` is now called once before the comparison, not
+  once per rank. It is now also called when a taxonomic identity has an
+  empty taxonomy dict. `preliminary_id` is a required metadata column, so
+  this changes nothing in practice.
+
+**Validation (agent)**
+
+1. Unit tests (`PYTHONPATH=scripts GENBANK_CONCURRENCY_TEST=0 python -m
+   unittest discover -s scripts/tests -p "test*.py" -b`). Before: 302 run, OK
+   (1 skipped). After: 306 run, OK (1 skipped). The 4 new tests are in
+   `test_pmi_flag.py`. One intermediate run had 7 errors (the `C.pmi`
+   `KeyError` above). It is resolved.
+   The task venv was created at `scripts/venv` in the worktree with
+   `uv venv` + `uv pip install -r scripts/requirements.txt`, because the main
+   checkout has none.
+2. flake8 (`/home/cameron/.local/envs/claude/bin/flake8`) on
+   `p3_assign_taxonomy.py`, `schema.py`, `mappings.py` and
+   `test_pmi_flag.py`: clean before and after. On
+   `test_nf_test_review.py` and `test_nf_test_ingest.py`: 69 and 33 findings
+   before and after. These are pre-existing (long lines), and none are new.
+3. `nextflow lint modules/extract/candidates/main.nf workflows/taxodactyl.nf`:
+   12 errors and 23 warnings before and after. All are pre-existing (for
+   example `publishDir` output qualifiers and unused variables). Only line
+   numbers shifted. `nextflow config -profile test .` parses (exit 0).
+4. Core contract scenarios, with nf-test 0.9.5's jar
+   (`java -cp ~/.nf-test/nf-test.jar groovy.ui.GroovyMain
+   test/core/contracts.test.groovy "$PWD"`): 22 synthetic scenarios passed,
+   including the new stray-file scenario. Mutation check: with
+   `preliminary_id_match.csv` put back in the allowed list, the new scenario
+   fails at `contracts.test.groovy:191`. The list was restored afterwards.
+5. Repository grep: the remaining hits are only `tasks/` (this brief,
+   `active.md`, `completed/`), the historical `params.json` fixtures,
+   scenario_02/04 `.snap` files, `evidence-provenance.json`, the new negative
+   assertions (`contracts.test.groovy`, `test_pmi_flag.py`), the kept
+   synthetic diagnostic in `test_nf_test_review.py`, historical wording in
+   `test/core/README.md`, and spec/docs items left for close-out
+   (`spec/…`, `docs/environment.html`, `docs/example_report.html`).
+6. `git diff --check`: clean. Diff reviewed against the `AGENTS.md` writing
+   standards: no history comments, docstrings on the renamed function and on
+   test helpers, and no unrelated edits.
+
+No report render: the report does not read the file, and Objective 4 expects
+no change. Python integration tests were not run, because they don't
+reference the CSV (see "Test impact").
+
+**Manual (user), all pending**
+
+1. Add the `nf-test` label to the PR (core + Selenium). Pending.
+2. `nf-test-review`: there is no `C.pmi` row and no
+   `preliminary_id_match.csv` in any candidate folder, all `7.flag` values
+   are valid, and there are no new possible-drift rows. Pending.
+3. Selenium: no Flag 7 differences. Pending.
+4. Optional: spot-check a `7A` report against `main`. Pending.
+5. Decide whether to regenerate or retire the scenario_02/04 snapshots.
+   Pending.
+
+No snapshot, Selenium fixture, flag baseline or `test/core/expected/` file
+was changed.

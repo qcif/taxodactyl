@@ -252,9 +252,6 @@ class ConfigSchema(BaseModel):
             "Match identity",
         ],
         description="TOI detected CSV header")
-    pmi_match_csv: str = Field(
-        default='preliminary_id_match.csv',
-        description="PMI match CSV filename")
     boxplot_img_filename: str = Field(
         default='identity-boxplot.png', description="Boxplot image filename")
     tree_nwk_filename: str = Field(

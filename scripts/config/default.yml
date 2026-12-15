@@ -24,7 +24,6 @@ toi_detected_header:
 - Match species
 - Match accession
 - Match identity
-pmi_match_csv: preliminary_id_match.csv
 boxplot_img_filename: candidates_identity_boxplot.png
 tree_nwk_filename: candidates_phylogeny.nwk
 db_coverage_json: db_coverage.json

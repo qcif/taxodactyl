@@ -88,7 +88,7 @@ class IngestTests(ToolkitCase):
 
     def test_rule_failure_blocks_only_its_sample_and_component(self):
         # A rule failure in another component (candidates) does not block maps values.
-        self.data['rows'].append(invariant(SAMPLE_B, 'C.pmi', status='failed', diagnostic='Malformed'))
+        self.data['rows'].append(invariant(SAMPLE_B, 'C.toi', status='failed', diagnostic='Malformed'))
         self.save()
         self.assertEqual(self.accept(sample=SAMPLE_B, dry_run=True), 0)  # not refused
         # A rule failure in the value's own component does block it.

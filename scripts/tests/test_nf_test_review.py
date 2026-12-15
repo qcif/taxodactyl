@@ -35,22 +35,22 @@ class ReviewTests(ToolkitCase):
         self.all_passed()
         cases = [(lambda: self.find(SAMPLE_A, 'maps/filenames').update(status='unbaselined', expected=None), 'NEEDS BASELINE'),
                  (lambda: self.find(SAMPLE_B, 'maps/filenames').update(status='failed', observed=['new.png']), 'DRIFT'),
-                 (lambda: self.data['rows'].append(invariant(SAMPLE_A, 'C.pmi', status='failed', diagnostic='Malformed')), 'FAILED'),
+                 (lambda: self.data['rows'].append(invariant(SAMPLE_A, 'C.toi', status='failed', diagnostic='Malformed')), 'FAILED'),
                  (lambda: self.data['rows'].append(invariant(SAMPLE_A, 'M.files', status='error', diagnostic='IIOException')), 'INCOMPLETE')]
         for mutate, expected in cases:
             mutate()
             self.assertEqual(self.verdict(self.render()[1]), expected)
 
     def test_needs_attention_order_and_rule_text(self):
-        self.data['rows'] += [invariant(SAMPLE_B, 'C.pmi', status='failed', diagnostic='Malformed preliminary-ID CSV\nmore'),
+        self.data['rows'] += [invariant(SAMPLE_B, 'C.toi', status='failed', diagnostic='Malformed preliminary-ID CSV\nmore'),
                               invariant(SAMPLE_A, 'M.files', status='error', diagnostic='IIOException: unreadable')]
         self.find(SAMPLE_B, 'maps/filenames').update(status='failed', expected=['map_c.png'], observed=['map_d.png'])
         _, text = self.render()
         attention = text[text.index('Needs attention'):text.index('Samples × checks')]
         order = [attention.index(s) for s in ('IIOException', 'Malformed preliminary-ID CSV', '1 stored value(s) changed', 'no stored expectation')]
         self.assertEqual(order, sorted(order))
-        self.assertIn('Preliminary-ID match table', text)                 # plain title from schema.yaml
-        self.assertIn('naming the input preliminary ID', text)          # plain explanation
+        self.assertIn('Taxa of interest table', text)                      # plain title from schema.yaml
+        self.assertIn('one row per taxon of interest', text)           # plain explanation
         self.assertIn('cannot be promoted', text)                       # next step
         self.assertNotIn('contract invariant', text)
         self.assertIn(kit._esc('Difference: missing ["map_c.png"]; unexpected ["map_d.png"]'), text)
@@ -79,7 +79,7 @@ class ReviewTests(ToolkitCase):
         self.assertNotIn('ACC2999', text)
 
     def test_what_this_test_checks_is_a_static_reference_at_the_end(self):
-        self.data['rows'].append(invariant(SAMPLE_B, 'C.pmi', status='failed', diagnostic='x: y\nExpected: 1\nActual: 2'))
+        self.data['rows'].append(invariant(SAMPLE_B, 'C.toi', status='failed', diagnostic='x: y\nExpected: 1\nActual: 2'))
         _, text = self.render()
         start = text.index('<summary>What this test checks</summary>')
         self.assertGreater(start, text.index('<summary>Commands</summary>'))
@@ -93,7 +93,7 @@ class ReviewTests(ToolkitCase):
         self.assertNotIn('<details open', text[start - 20:start + 40])
 
     def test_expected_actual_columns_and_collapsed_expression(self):
-        self.data['rows'].append(invariant(SAMPLE_B, 'C.pmi', status='failed',
+        self.data['rows'].append(invariant(SAMPLE_B, 'C.toi', status='failed',
             diagnostic='preliminary_id_match.csv: header line and one data row\nExpected: "rank,taxon⏎<rank>,Bruchophagus"\n'
                        'Actual: "rank,taxongenus,Bruchophagus". Expression: ok. Values: ok = false'))
         _, text = self.render()
@@ -111,7 +111,7 @@ class ReviewTests(ToolkitCase):
         self.find(SAMPLE_A, 'maps/filenames').update(status='failed', observed=['new.png'])
         self.find(SAMPLE_B, 'maps/filenames').update(status='failed', observed=['new.png'])
         self.find(SAMPLE_A, 'blast_hits/sequence_fingerprints').update(status='failed', observed={'ACC1': 'fedcba9876543210'})
-        self.data['rows'].append(invariant(SAMPLE_B, 'C.pmi', status='failed', diagnostic='Malformed'))
+        self.data['rows'].append(invariant(SAMPLE_B, 'C.toi', status='failed', diagnostic='Malformed'))
         _, text = self.render()
         section = text[text.index('Failure analysis (3)'):text.index('Samples × checks')]
         rule, maps, hits = (section.index(s) for s in ('b-failed', 'Coverage maps', 'BLAST hits'))
@@ -128,13 +128,13 @@ class ReviewTests(ToolkitCase):
         self.assertIn('>possible drift</span>', text)
 
     def test_summary_markdown(self):
-        self.data['rows'].append(invariant(SAMPLE_B, 'C.pmi', status='failed', diagnostic='f.csv: rule\nExpected: "a|b"\nActual: "c". Expression: x'))
+        self.data['rows'].append(invariant(SAMPLE_B, 'C.toi', status='failed', diagnostic='f.csv: rule\nExpected: "a|b"\nActual: "c". Expression: x'))
         self.save()
         summary = self.root/'summary.md'
         kit.render(self.junit, self.html, self.sidecar, summary=summary)
         text = summary.read_text()
         self.assertIn('## Core nf-test: FAILED', text)
-        self.assertIn('| Scenario_04 | rule failed: Preliminary-ID match table | rule — expected "a\\|b", actual "c" |', text)
+        self.assertIn('| Scenario_04 | rule failed: Taxa of interest table | rule — expected "a\\|b", actual "c" |', text)
         self.assertNotIn('known defect', text)
         self.assertNotIn('Expression', text)
 
