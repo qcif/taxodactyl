@@ -6,103 +6,107 @@
 
 **Issue:** [#334 — `assets/schema_input.json` is no longer used but README and docs still present it as the metadata schema](https://github.com/qcif/taxodactyl/issues/334)
 
-**Scope:** Remove the unused and misleading JSON metadata schema and make the
-documentation point to the actual P0 validation behavior. This is a
-documentation/specification correction; it must not reintroduce nf-schema CSV
-validation through `nextflow_schema.json`.
+**Close-out:** with-code
 
-**Source material:** Issue #334, `scripts/p0_validation.py`,
-`spec/python/p0-validation.md`, `README.md`, `docs/detailed_tech.md`, and
-`docs/params.md`.
+**Implementation authorization: pending explicit user instruction**
+
+**Scope:** Remove the unused file and correct documentation. Preserve validation behavior.
+
+## Overview
+
+The README sends people to a file that lists only seven accepted classifications.
+Nextflow stopped using it in `3339050`. The Python input validator (P0) accepts
+twelve values and shares this rule with coverage-only runs. Point readers to
+the actual rules. Update the guides with the asset removal.
+
+**Sources:** #334 and the 2026-12-15 review of `main` at `5dff60b`. No active
+Spec Kit feature directory was configured. Use `spec/contracts/inputs.md`,
+`spec/python/p0-validation.md`, source and tests below.
 
 ## Preconditions
 
-- `nextflow_schema.json` must remain the schema for Nextflow parameters, not
-  the metadata CSV contents.
-- `scripts/p0_validation.py` remains the runtime authority for metadata and
-  FASTA validation.
-- The P0 specification in `spec/python/p0-validation.md` remains aligned with
-  the validator implementation.
+- Run `git grep -nF schema_input` and inspect every match before deletion.
+  At review, only the asset, two user guides, three spec files and this brief
+  matched. Investigate any new executable reference before proceeding.
+- Preserve `nextflow_schema.json` checks for an existing CSV file, including
+  paths with spaces. The metadata parameter has no row-level `schema` key.
+  Preserve staging as `input_metadata.csv` (NF-PR-012).
 
 ## Objective
 
-Users must not be directed to `assets/schema_input.json` as the metadata
-contract. The repository must have one clear authority for metadata validation:
-the P0 validator and its corresponding specification. Documentation must
-reflect the actual accepted values and rules, including all 12 accepted
-classification values:
+A reader can find the valid values for either input mode without opening
+source code. Blank classification is allowed. P0 trims whitespace and
+lowercases nonblank input before checking these keys in
+`scripts/src/utils/config/config.py` (`Config.HIGHER_CLASSIFICATIONS`):
 
 `animalia`, `animal`, `animals`, `plantae`, `plant`, `plants`, `fungi`,
-`chromista`, `bacteria`, `archaea`, `viruses`, and `virus`.
+`chromista`, `bacteria`, `archaea`, `viruses`, `virus`.
 
 ## Implementation
 
-1. Delete `assets/schema_input.json`, after confirming with repository-wide
-   search that no runtime code or test requires it.
-2. Update `README.md` to remove the link claiming that file is the metadata
-   schema. Replace it with a link to the relevant metadata-validation
-   documentation and/or `scripts/p0_validation.py`.
-3. Update `docs/detailed_tech.md` to remove the obsolete
-   `schema_input.json` section. Replace it with a description of P0 metadata
-   validation that links to `scripts/p0_validation.py` and
-   `spec/python/p0-validation.md`.
-4. Update `README.md` and `docs/params.md` so their metadata rules do not
-   present the old seven-value classification list as exhaustive; document
-   the 12 values accepted by `Config.HIGHER_CLASSIFICATIONS`.
-5. Update `spec/python/p0-validation.md` as needed so the issue resolution,
-   obsolete-file removal, and documentation authority are recorded without
-   claiming that a JSON metadata schema is applied.
-6. Update `spec/contracts/inputs.md` so its validation-layer description and
-   provenance no longer treat `assets/schema_input.json` as a current source;
-   retain a concise historical note about the `3339050` change only if it is
-   needed to explain why nf-schema no longer validates CSV rows.
-7. Update the related historical entries in `spec/defects.md`, especially
-   `P0-D-008`, `P0-D-011`, and `P0-D-015`, so they clearly distinguish the
-   resolved historical schema mismatch from the current P0 authority and do
-   not present the deleted file as live documentation.
-8. Correct the classification-discrepancy wording in `P0-D-008` in both
-   `spec/defects.md` and `spec/python/p0-validation.md`: preserve that the
-   mismatch existed before `3339050`, but state that the nf-schema CSV schema
-   was removed in `3339050` and the obsolete artifact is removed by this task.
-   Do not leave wording that implies the seven-value schema still constrains
-   Python validation or current Nextflow runs.
+1. Follow the writing standards in `AGENTS.md`. Compare
+   `_validate_metadata_classification` in `scripts/p0_validation.py` with its
+   caller in `scripts/p0_validation_coverage.py`. Check the key list in
+   parallel with the reference audit.
+2. Once dependencies are ruled out, delete only `assets/schema_input.json`.
+   Keep both validators, the parameter schema and generated guides unchanged.
+3. Apply the documentation and spec checklist at the agreed close-out stage.
+   Complete the link repairs in the same change as deletion.
+
+## Testing decision
+
+**Confirmed 2026-12-15.** The agent runs existing checks only, with no new
+assertions or test edits. The user reviews drift and exclusively owns expected
+result changes. Implementation and manual review are pending.
 
 ## Validation
 
-- Run `rg -n "schema_input\\.json|metadata schema" README.md docs spec assets
-  scripts nextflow_schema.json` and confirm no stale authoritative references
-  remain. Any remaining references in `spec/contracts/inputs.md`,
-  `spec/defects.md`, or `spec/python/p0-validation.md` must be explicitly
-  historical and describe the resolved issue rather than direct users to the
-  file.
-- Confirm `assets/schema_input.json` no longer exists.
-- Run the existing metadata validation tests in
-  `scripts/tests/test_validation.py`.
-- Confirm `nextflow_schema.json` still validates pipeline parameters and does
-  not regain a `schema` property for the `metadata` parameter.
-- Confirm the documented classification list matches
-  `Config.HIGHER_CLASSIFICATIONS` in the implementation.
+- After deletion run `test ! -e assets/schema_input.json`. After close-out run
+  `git grep -nE 'schema_input|metadata schema' -- README.md docs spec scripts test assets nextflow_schema.json`.
+  Check for obsolete guidance and broken links, allowing clearly historical
+  references only. Verify both published lists against all twelve keys.
+- Confirm `git diff HEAD -- nextflow_schema.json scripts/p0_validation.py scripts/p0_validation_coverage.py`
+  shows no task changes. Review the final diff against `AGENTS.md` and run
+  `git diff --check`. No Python lint is needed for asset and prose changes.
+- Run the regression check from the root, following `.vscode/launch.json`
+  and the discovery layout in `.github/workflows/unit-tests.yml`:
+
+  ```bash
+  source scripts/venv/bin/activate
+  PYTHONPATH=.:scripts python -m unittest scripts.tests.test_validation scripts.tests.test_validation_coverage -v
+  ```
+
+## Test impact and manual review
+
+`scripts/tests/test_validation.py` covers metadata and FASTA checks.
+`scripts/tests/test_validation_coverage.py` includes invalid classification
+in coverage mode. Neither suite verifies the published list. Check the rendered
+README and both guides manually, including relative links. No nf-test,
+snapshot, flag or Selenium changes are expected because inputs and runtime
+outputs are unchanged. Investigate any drift and record failures or unavailable
+checks separately. Never copy observed values into expectations to pass a test.
+
+## Close-out
+
+- [ ] `spec/contracts/inputs.md` §1 and provenance, `spec/python/p0-validation.md`
+  P0-027 and P0-061. Preserve the correct twelve-key contract and the
+  distinction between file and row validation. Remove stale asset and defect
+  references. Keep the encoding history of `3339050` where useful.
+- [ ] `README.md` and `docs/params.md` give the full list and refer coverage
+  users to the same rule. Replace the README schema link with a link to the
+  new P0 section in `docs/detailed_tech.md`. Replace the obsolete section
+  there with plain-language guidance linking to `scripts/p0_validation.py`
+  and `spec/python/p0-validation.md`. Remove the instruction to edit the JSON.
+- [ ] Remove P0-D-015 from `spec/defects.md` and `spec/python/p0-validation.md`.
+  P0-D-008 is absent. Preserve P0-D-011 and its decision D-24 in `spec/decisions.md`.
+  They concern how a country value of `NA` is interpreted.
+- [ ] `tasks/changelog.md` — Removed the unused metadata schema and documented
+  all accepted classification names (#334).
+- [ ] Set status to done, move to `tasks/completed/03_remove_obsolete_metadata_schema.md`
+  and remove only this entry from `tasks/active.md`.
 
 ## Completion criteria
 
-- The obsolete JSON file is removed.
-- README and technical documentation identify P0 as the metadata-validation
-  authority.
-- Input contracts and defect/spec records distinguish historical
-  `schema_input.json` usage from the current validation path.
-- The classification discrepancy is recorded only as resolved history; no
-  current specification implies that Python accepts one list while a live
-  `schema_input.json` enforces another.
-- User-facing metadata documentation reflects the actual accepted
-  classification values and does not describe the removed JSON file as live.
-- The P0 validation test suite passes.
-- The task can then be moved to `tasks/completed/`.
-
-## Risks and decisions
-
-- Do not regenerate `assets/schema_input.json` unless a separate decision
-  establishes that a documentation-only schema is required; the issue’s
-  proposed resolution is to remove it and point readers to P0.
-- Preserve the historical defect entry in
-  `spec/python/p0-validation.md` if it is useful for provenance, but mark the
-  obsolete-schema condition as resolved after the documentation change.
+The obsolete file and live references are gone. Both guides match P0,
+validation behavior is unchanged, agreed checks and manual link review have
+recorded outcomes, and every close-out item is checked or has a reason.

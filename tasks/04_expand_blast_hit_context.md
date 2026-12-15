@@ -6,12 +6,24 @@
 
 **Issue:** [#160 — Consider blast hits down to 93.5% identity for better context](https://github.com/qcif/taxodactyl/issues/160)
 
+**Close-out:** after-code-review
+
+**Implementation authorization: pending explicit user instruction**
+
 **Scope:** Rename the retrieval cap to `blast_max_target_seqs` (default 2000),
 extract every XML hit into `all_hits.json`, then derive
 separate `filtered_hits.json` / `filtered_hits.fasta` using 500-hit blocks.
 Publish `filtered_hits.json` / `filtered_hits.fasta`; keep `all_hits.json` as internal workflow artifacts.
 All downstream analysis and reporting use selected hits only. Complete hits
 remain available internally for extraction/selection inspection.
+
+## Overview
+
+The report can describe a limit of 2000 while the search retrieves at most
+500. Keep a complete internal record of what came back and show only the
+selected context to analysts. P1 selects hits after saving the full extraction.
+The independent `blast_context_min_identity` parameter controls when P1 stops
+adding blocks. P3 still uses `min_identity` for candidate eligibility.
 
 **Source material:** Existing issue discussion through 29 October 2025;
 user correction on 3 November 2026 requiring complete extraction followed by
@@ -22,13 +34,12 @@ separate selection, and explicit confirmation to keep the 500-hit block rule;
 
 ## Preconditions
 
-- Update this existing task, preserving number 04 and its entry in
-  `tasks/active.md`. Its implementation worktree is
-  `.worktrees/task-04-expand-blast-hit-context`; reconcile any implementation
-  there against this corrected contract before continuing it.
-- No active Spec Kit feature design directory is configured. Use the existing
-  `spec/` documents, source and tests rather than synthesizing feature files.
-  `.specify/memory/constitution.md` is an unfilled template.
+- Reviewed `main` at `5dff60b` on 2026-12-15. The worktree listed in
+  `tasks/active.md` was absent from `git worktree list`. Check for separate
+  work before starting. These instructions describe the main checkout.
+- No active Spec Kit feature directory was configured. Use the existing
+  `spec/` documents, source and tests. Follow `.specify/memory/constitution.md`
+  v1, especially query independence, provenance and spec-first planning.
 - Baseline `modules/blast/blastn/main.nf` uses `-max_target_seqs 500`,
   `-task megablast`, XML output (`-outfmt 5`), `-evalue 0.05`, `-reward 1`
   and `-penalty -3`. `conf/process.config` pins BLAST 2.16.0.
@@ -92,13 +103,13 @@ reproduce which records a capped live BLAST search would retrieve.
 
 Do not produce a separate selection-decision file or a complete-set accession
 list. `accessions.txt` is generated after block selection and contains only
-selected accessions, regardless of whether selection runs in P1 or a new process.
+selected accessions. P1 writes this list in `EXTRACT_HITS`.
 
 Selection must preserve an exact prefix of the stably identity-sorted complete
 list. Validate this internally, using original hit positions to preserve
 JSON/FASTA associations even when accessions repeat. Preserve the existing
 complete JSON schema. Log complete/selected counts, effective cap/threshold
-and termination reason in the selection process; do not add an audit artifact.
+and termination reason in the P1 log. Do not add an audit artifact.
 
 Every downstream BLAST consumer uses `filtered_hits.json` / `filtered_hits.fasta` or outputs derived
 from it. P3 reads selected JSON/FASTA; P6 reads selected JSON for its BLAST
@@ -109,24 +120,21 @@ species-selection rules. A block-selected hit is not necessarily a candidate.
 `all_hits.json` is internal to extraction and selection, not an input to P2/P3,
 P4/P5, phylogeny or P6. Do not stage it to those processes or publish it.
 Internal work files allow comparison of complete and selected hits; the
-report does not show hits excluded by block selection. If selection becomes
-a separate process, that process alone may consume the complete extraction
-before emitting the selected-only downstream bundle (see open decision).
+report does not show hits excluded by block selection.
 
 ## Implementation
 
-**Confirmed filenames (10 November 2026):** Complete internal extraction uses
-`all_hits_json` with default `all_hits.json`. Selected downstream files use
-`hits_json: filtered_hits.json` and `hits_fasta: filtered_hits.fasta`.
-Rename the former
-`all_xml_hits_json` setting and references to `all_hits_json`. The process
-output `all_xml_hits` and workflow channel `ch_all_xml_hits` retain their names;
-they are distinct from the filename configuration key.
+Follow the writing standards in `AGENTS.md`. The confirmed filenames below
+apply to BLAST. On main, `hits_json` and `hits_fasta` default to
+`all_hits.json` and `all_hits.fasta` in YAML and to `hits.json` and
+`hits.fasta` in the Python schema. Neither `all_xml_hits_json` nor
+`all_hits_json` exists on main. Add the latter. Keep the channel names
+`all_xml_hits` and `ch_all_xml_hits` distinct from this setting.
 
-Selection in P1 remains a provisional architecture. Resolve the process-boundary
-decision before implementing affected wiring. Complete extraction and
-selected-only taxonomy lookup remain required under either architecture.
-The single accession-list filename remains `accessions.txt`.
+**Confirmed 15 December 2026.** Run selection inside P1 in the existing
+`EXTRACT_HITS` process. Keep each hit associated with its original position
+and sequence in memory until selection is complete. Write the complete JSON
+first, then the selected JSON, FASTA and single `accessions.txt` list.
 
 ### 1. Preserve complete extraction and derive selection
 
@@ -180,9 +188,11 @@ The single accession-list filename remains `accessions.txt`.
   `modules/extract/taxonomy/main.nf` receives the resulting taxid list.
 - Migrate selected filenames while retaining configured readers in
   `modules/extract/candidates/main.nf` and `scripts/p3_assign_taxonomy.py`:
-  `filtered_hits.json` / `filtered_hits.fasta` already contains only the selected set when staged downstream.
-  Validate routing and migrate any hard-coded old filename references.
-  Preserve BOLD behavior and P3's existing eligibility/sampling algorithms.
+  stage only `filtered_hits.json`, `filtered_hits.fasta` and `query_title.txt`
+  in the hit bundle. Preserve P3 eligibility and sampling. The same filename
+  settings are used by `scripts/p1_bold_search.py` and `modules/bold/search/main.nf`.
+  Verify BOLD writers, publishing and readers retain their original filenames.
+  Avoid a global substitution that changes BOLD or leaks complete BLAST JSON.
 - Validate `modules/mafft/align/main.nf`, `modules/fastme/main.nf`,
   `scripts/p4_source_diversity.py` and `scripts/p5_db_coverage.py` with their
   existing downstream inputs. Retaining more context can change candidates,
@@ -197,17 +207,19 @@ JSON in `modules/extract/hits/main.nf` as a required named process output:
 path("query_*/${task.ext.all_hits_json}"), arity: '1..*', emit: all_xml_hits
 ```
 
-Bind `ext.all_hits_json` in `conf/filenames.config` from
-`pyDefaults.all_hits_json`, matching the Python filename setting. Do not
+Bind `ext.all_hits_json` in `conf/filenames.config` using the same inline
+YamlSlurper read of `scripts/config/default.yml` as `ext.hits_json`.
+There is no shared `pyDefaults` variable under the current strict syntax. Do not
 hard-code a different filename in the process. Do not mark this output
 optional or create a placeholder: missing complete JSON must fail output
 collection. The glob requires at least one file. Python CLI integration tests must check
 that every XML iteration has its corresponding JSON, including empty hit
 lists; a glob alone does not prove per-query completeness.
 
-Keep `all_xml_hits` separate from `hits_files` and `hits_accessions`. Existing
-`publishDir` patterns must continue to match only selected assets and the
-selected accession list; declaring an output must not publish the complete
+Keep `all_xml_hits` separate from `hits_files` and `hits_accessions`. On main,
+EXTRACT_HITS publishes only FASTA. Add explicit publish patterns for selected
+JSON and the selected accession list at their producer. Keep the selected FASTA
+pattern. Simply declaring an output must not publish the complete
 JSON or put it into P3/P6 input bundles.
 
 In `workflows/taxodactyl.nf`, expose `ch_all_xml_hits` in the workflow `emit:`
@@ -247,19 +259,12 @@ and unpublished, while making its existence and contents accessible to tests.
 - Publish selected JSON/FASTA. Complete internal JSON must not be published or
   read by the report, even as a fallback for missing selected files.
 
-## Documentation and configuration
+## Configuration
 
-- Update `docs/detailed_tech.md`, `docs/params.md`, `scripts/README.md`,
-  `spec/python/p1-parse-blast.md`, `spec/contracts/hits.md`,
-  `spec/python/p3-assign-taxonomy.md`, `spec/python/p6-report.md`,
-  `spec/python/shared/config.md`, `spec/nextflow/processes.md` and
-  `spec/nextflow/params.md` to describe complete extraction, separate block
-  selection, artifacts, selected-only consumer routing and report content.
-  Explicitly document that `filtered_hits.json` / `filtered_hits.fasta` now contains the selected set, while
-  complete extraction is preserved internally as `all_hits.json`.
-- Document parameter migration and that the cap now controls retrieval and
-  selection, while replay extraction always preserves every XML hit. Resolve
-  NF-D-005 in `spec/defects.md` only when live retrieval and report agree.
+- Reuse the Python `blast_max_target_seqs` setting, CLI mapping and environment
+  mapping. Only the Nextflow parameter still has the `_for_report` suffix.
+  Record migration in the close-out docs. Update `scripts/README.md` with
+  the output changes during implementation since it is outside close-out paths.
 - Validate the cap as an integer >= 1 across CLI/config/Nextflow paths; reject
   zero, negative and fractional values. Preserve three-decimal identity and
   block size 500. Validate thresholds as finite numbers in [0, 1], including
@@ -276,89 +281,38 @@ hits_fasta: filtered_hits.fasta
 hits_json: filtered_hits.json
 ```
 
-`all_hits_json` replaces `all_xml_hits_json`. Complete `all_hits.json` remains
+Complete `all_hits.json` remains
 internal and unpublished. Selected `filtered_hits.json` and
 `filtered_hits.fasta` are published and consumed downstream. Update configuration, documentation,
 staging, publishing and validation consistently. `accessions.txt` remains
 selected-only; there is no complete-extraction FASTA.
 
-## Open decision — selection in P1 or a separate process
+## Confirmed decision — independent stopping threshold
 
-**Status: unresolved.** Decide where block selection executes after complete
-extraction; do not silently choose an architecture during implementation.
+**Confirmed 15 December 2026.** The two thresholds share a default only.
+Never derive one from the other, including when one is omitted.
 
-| Option | Behavior | Tradeoff |
-|---|---|---|
-| A — selection within P1 | `scripts/p1_parse_blast.py` writes the complete extraction, then invokes selection and writes the selected assets and `accessions.txt` in `EXTRACT_HITS`. | Fewer workflow stages; extraction and selection share one execution/cache boundary. |
-| B — separate selection process | P1/`EXTRACT_HITS` produces complete extraction only; a new Python entry point and Nextflow process consume it and produce selected assets and the selected-only `accessions.txt`. | Explicit stage boundary and independent selection reruns/caching; additional files, channels and staging. |
-
-For option B, record the exact new script/module paths and process name before
-implementation. Wire the new process after `EXTRACT_HITS` and before
-`BLAST_BLASTDBCMD`/`EXTRACT_TAXONOMY` and P3 in
-`workflows/taxodactyl.nf`. Pass cap/threshold to the selection process rather
-than P1; preserve stable original-hit associations across the serialized
-boundary, including duplicate accessions. Because complete extraction has no
-FASTA and the existing JSON lacks a raw subject-sequence field, also stage
-the source BLAST XML into the selector to recover selected hits' last-HSP
-subject sequences in original BLAST order. Do not reconstruct sequences from
-printable alignment text or introduce a complete-extraction FASTA. For the
-in-P1 option, retain the hit-to-sequence association in memory and write
-FASTA only after selection. This separate selector is the only
-permitted consumer of complete extraction outside P1; all subsequent analysis
-and reporting receive selected hits only. Publish only selected hit files. Update the threshold
-wiring instructions below to target the chosen selection producer.
-
-For either option, **taxonomy lookup runs only on the selected hit accessions**:
-`accessions.txt` (selected accessions only) → `BLAST_BLASTDBCMD` → `EXTRACT_TAXONOMY` → P3.
-P3 evaluates the selected hit JSON/FASTA using the existing candidate rules.
-The full extraction remains internal to extraction/selection work files;
-reporting consumes and displays selected hits only.
-
-## Open decision — stopping threshold
-
-**Status: unresolved.** Decide before implementing threshold configuration.
-The default is 0.935 in either option; do not silently hard-code that value or
-select an option during implementation.
-
-| Option | Behavior | Tradeoff |
-|---|---|---|
-| A — reuse `min_identity` | P1 uses the same effective value as P3's moderate candidate threshold (`criteria.alignment_min_identity`, default 0.935). | Fewer controls; changing candidate stringency also changes retained context and potentially downstream work. |
-| B — separate `blast_context_min_identity` | Add an independent block-stopping parameter, default 0.935; `min_identity` still controls candidate eligibility. | Independent control of context depth and candidate stringency, with extra configuration and documentation. |
-
-For option A, pass `params.min_identity` through
-`modules/extract/hits/main.nf` and `modules/report/main.nf` to P1/P6 via
-`--min-identity`. Add argument support in `scripts/p1_parse_blast.py` and
-`scripts/p6_report.py`, reusing the mapping in
-`scripts/src/utils/config/mappings.py` and existing criteria field. P1, P3
-and P6 must receive the same effective value, including zero; update the
-truthiness-based argument handling in `modules/extract/candidates/main.nf`
-so valid zero values are not omitted.
-
-For option B, add `blast_context_min_identity` to `conf/params.config`,
+Add `blast_context_min_identity` to `conf/params.config`,
 `nextflow_schema.json`, `scripts/config/default.yml` and
 `scripts/src/utils/config/schema.py`, with default 0.935 and range 0–1.
 Add its environment/CLI mapping (`BLAST_CONTEXT_MIN_IDENTITY` /
 `--blast-context-min-identity`) in `scripts/src/utils/config/mappings.py`.
-Wire it through the same P1/P6 entry points and Nextflow modules; P3 continues
-to use `min_identity` unchanged.
-
-For either option, validate a finite numeric threshold in [0, 1] without
-omitting zero. Pass its effective value explicitly into
-`scripts/src/blast/parse_xml.py` and render it in the report templates listed
-above. Update `docs/params.md`, `spec/nextflow/params.md`,
-`spec/python/shared/config.md`, `spec/python/p1-parse-blast.md` and
-`spec/python/p6-report.md` to describe the selected behavior. Record the
-decision here and remove the unselected implementation branch before marking
-the task ready for implementation.
+Pass `params.blast_context_min_identity` through
+`modules/extract/hits/main.nf` and `modules/report/main.nf` to
+`scripts/p1_parse_blast.py` and `scripts/p6_report.py` respectively.
+Preserve zero and reject non-finite or out-of-range values. Pass the
+effective value to the selection helper in `scripts/src/blast/parse_xml.py`
+and display it in P6. Leave P3 and its `min_identity` setting unchanged.
 
 ## Testing decision
 
-**Naming revision, 10 November 2026: confirmed by the user.** The implementer
-updates Python assertions and runs Python checks. All other testing and review
-is manual and user-owned: running nf-tests, flag comparisons and Selenium;
-reviewing output drift; and deciding/editing snapshots, flag baselines and
-Selenium fixtures or expected reports. Manual checks remain pending until the
-user supplies evidence. No automatic baseline regeneration or promotion.
+**Confirmed 15 December 2026**, extending the 10 November naming decision.
+The agent writes and runs Python checks, exposes the observation channel
+and adapts the existing core nf-test, Groovy assertions and assertion schema.
+The user runs all non-Python checks including Groovy, Nextflow lint, nf-test,
+flag checks, Selenium and live comparisons. The user reviews drift and alone
+may edit expected YAML, snapshots, flags, hit selections and reference reports.
+No automatic promotion. Implementation and manual validation are pending.
 
 **Bug-detection requirement:** Derive Python expectations independently from
 the specified contract and deterministic input fixtures, not from the output
@@ -370,27 +324,18 @@ mock away the behavior being tested to make checks pass. Investigate failures;
 fix implementation defects within authorized scope or report unresolved bugs.
 Record commands and results, including failures and unavailable checks.
 
-**Implementation authorization: pending explicit user instruction** for this
-naming revision. This brief update authorizes no application or test edits.
-
-Agreed Python checks and manual handoff: verify YAML/schema defaults and
-Nextflow bindings, then assert the three distinct output paths in the planned
-`scripts/tests/test_p1_cli_integration.py`. Confirm downstream consumers read
-selected files and complete `all_hits.json` stays unpublished. Use the existing
-unit discovery command below for implementer-run Python checks; the user
-runs the core workflow and other manual checks below. Filename
-changes alone must preserve membership, sequences, report values and flags.
-
 ## Validation
 
-Output-channel preparation and Python CLI integration tests are implementer
-work. The user adds the observation channel to the existing core nf-test and
-runs and reviews existing nf-test/flag/Selenium checks manually. Live retrieval
-benchmarks and other non-Python validation are also user-owned. Do not add new cases for those
-suites. Record automated evidence and pending manual checks separately.
+From the repository root run `source scripts/venv/bin/activate` before Python.
+Compare before/after findings on touched files with
+`git diff --name-only --diff-filter=ACMRT HEAD -- '*.py' | xargs -r python -m flake8 --isolated`
+and `git diff --name-only --diff-filter=ACMRT HEAD -- '*.nf' | xargs -r -n1 nextflow lint`.
+Use the same paths on the base revision. Include untracked files explicitly,
+especially `python -m flake8 --isolated scripts/tests/test_p1_cli_integration.py`
+once created. Record existing findings separately and review against `AGENTS.md`.
 
 1. Run existing parser/phylogeny checks:
-   `PYTHONPATH=.:scripts python -m unittest scripts.tests.test_blast_parser scripts.tests.test_phylogeny_sampling`.
+   `PYTHONPATH=.:scripts python -m unittest scripts.tests.test_blast_parser scripts.tests.test_phylogeny_sampling scripts.tests.test_config`.
 2. Exercise the following with default cap 2000 and threshold 0.935. Confirm
    internal complete-set counts, selected-set counts and selected-only report rows.
 
@@ -413,6 +358,10 @@ suites. Record automated evidence and pending manual checks separately.
    shuffled XML order, a multi-HSP hit and different per-query counts.
    Changing cap/threshold on identical XML must leave `all_hits.json` unchanged,
    while selected outputs and `accessions.txt` follow the new selection.
+   Vary `min_identity` alone and verify identical P1 outputs. Then vary
+   `blast_context_min_identity` alone across a stopping boundary. Verify P6
+   shows the new threshold and selected count while P3 retains its configured
+   threshold. Candidate results may change when the selected inputs change.
 4. Verify exact JSON/FASTA membership by original hit index, including duplicate
    accessions. The single `accessions.txt` must equal the unique union of
    selected accessions across queries. Confirm no complete-set accession list
@@ -430,12 +379,12 @@ suites. Record automated evidence and pending manual checks separately.
    or published output (including wildcard rules). Record existing empty/
    no-candidate report defects if encountered rather than claiming success.
 6. Follow `docs/nf-tests.md` and `test/core/README.md` for
-   `test/core/taxodactyl.workflow.nf.test` using local values in
+   `test/core/taxodactyl.assertions.nf.test` using local values in
    `test/core/nextflow.config`. Use a development bind or rebuilt image so
    checks use edited scripts. Verify file staging, per-query joins, taxonomy
    inputs, generated BLAST command and rendered report for default and
    non-default settings. Compare candidate summaries, flags and phylogeny
-   membership; explain differences rather than blindly updating snapshots.
+   membership; explain any differences against the reviewed YAML.
 7. Benchmark 500 versus 2000 live retrieval using the same queries, database
    and BLAST versions. Include dense/sparse queries and a boundary-reaching
    example. Record elapsed time, peak memory where available, XML size,
@@ -446,15 +395,13 @@ suites. Record automated evidence and pending manual checks separately.
 ### Python integration coverage and existing CI suite handoff
 
 Do not create a new nf-test scenario, flag case or Selenium case for task 04.
-The user will add `workflow.out.ch_all_xml_hits` to the existing core nf-test
-in `test/core/taxodactyl.workflow.nf.test` and review its snapshot. The
-implementer supplies the process/workflow channel; exact per-query counts,
-identity order, hit IDs and FASTA/accession membership belong in Python
-integration tests rather than new workflow assertions.
+The agent adapts the current core checks described below. Keep precise
+per-query hit counts, order, IDs and sequences in Python. Verify both sets
+of outputs from a single P1 invocation per configuration.
 
 Add `scripts/tests/test_p1_cli_integration.py` using `unittest` and a real
 subprocess invocation of `scripts/p1_parse_blast.py`. Generate deterministic
-XML/FASTA/metadata in a temporary directory from the existing XML fixture;
+XML/FASTA/metadata in a temporary directory from `scripts/tests/test-data/one_output.xml`;
 do not mock the parser, configuration or writers. Include 1200 hits (600 at
 0.99 followed in identity rank by 600 at 0.90), an empty query and 37 hits,
 with reversed XML order, identity ties and repeated accessions carrying
@@ -475,68 +422,114 @@ to this focused test.
 
 ## Test impact and manual review
 
-**Ownership:** The implementer adds the observation channels and offline Python
-CLI integration tests. The user adds the complete-hit channel to the existing
-core nf-test and reviews nf-test snapshots, flags and Selenium expectations.
-No new workflow/browser/flag test case is needed, and no baselines are
-regenerated or promoted automatically.
+### Core assertions
 
-**Naming revision impact:** `scripts/tests/test_blast_parser.py` asserts parsed
-content using `scripts/tests/test-data/one_hit.json` and
-`scripts/tests/test-data/one_hit.fasta`; these fixtures need no rename for output
-configuration changes. Update filename assertions in the planned
-`scripts/tests/test_p1_cli_integration.py`. Review
-`test/core/taxodactyl.workflow.nf.test.snap` for selected-output filename/path
-drift. Flag baselines in `test/core/flags/*.flag` and Selenium expectations in
-`test/selenium/expected/*.yaml` and `test/selenium/expected/reports/*.html` need
-manual user review if changed; scientific values should not change from this
-rename alone. Capture before/after output inventories with the handoff artifacts
-to distinguish path changes from content drift. Ownership follows the confirmed
-testing decision above: implementer-run Python checks, all other validation
-and expected-result review/changes manually performed by the user.
+The old workflow snapshot is retired. A filename-only change will fail the
+current core checks even if every record is identical. The agent should:
 
-**CI inspected:** `.github/workflows/nf-test.yml` runs only
-`test/core/taxodactyl.workflow.nf.test`, compares `test/core/flags`, then runs
-`test/selenium/test_reports.py` against the resulting reports. Its checked-in
-runner label is `ubuntu-latest`, not `self-hosted`; this advice concerns that
-version of the workflow, not an uninspected runner configuration. It uses
-BLAST data dated 2026-07-29 and taxonomy data dated 2026-05-08.
-`.github/workflows/mock-nf-test.yml` replays an archived 2026-08-04 run for
-flags/Selenium and cannot validate fresh P1 code or its new channel.
+1. Register `ch_all_xml_hits` in `test/core/taxodactyl.assertions.nf.test`.
+   In `test/core/CoreAssertions.groovy` handle its folder/file pairs
+   separately from the grouped selected files. Check exactly one complete
+   JSON per expected folder, including empty queries. Surface missing,
+   duplicate or misplaced files with the affected folder and expected path.
+2. Update H (hit bundle) and C (candidate copies) together in
+   `test/core/CoreAssertions.groovy`, `test/core/schema.yaml`,
+   `test/core/contracts.test.groovy` and `test/core/README.md`. Cover exact
+   filenames, allowed files, copy checks, sequence comparisons, diagnostic
+   paths and synthetic inputs. Keep the title and all current integrity
+   checks. Review the synthetic field in `scripts/tests/test_nf_test_artifacts.py`
+   and retain legacy snapshot-reader coverage.
+3. Core checks assume unique accessions and key sequence fingerprints by
+   accession. Preserve this check on the existing fixture. The Python duplicate
+   case must check each occurrence independently. If real duplicates appear,
+   report the conflict before changing the fixture contract. Never silently
+   collapse multiple records into one. Keep `scripts/tests/test-data/one_hit.json`
+   and `scripts/tests/test-data/one_hit.fasta` as parser examples.
 
-| Existing CI coverage | Where task 04 can affect it | User action / implementer preparation |
-|---|---|---|
-| `test/core/taxodactyl.workflow.nf.test` and `.snap` | Currently snapshots `ch_hits_for_report`, `ch_candidates_for_report`, `ch_source_diversity_for_report`, `ch_homology_trees`. Increased BLAST context may change their file hashes/content. The new complete-hit channel is not yet in that snapshot. | Implementer exposes `EXTRACT_HITS.out.all_xml_hits` and query-keyed `ch_all_xml_hits`, without mixing it into the four existing channels. User adds the new channel to the existing nf-test snapshot and reviews changes. Exact hit counts/IDs are checked in Python. |
-| Core nf-test size assertions | Existing expectations include 20 reports, one versions/params/timestamp item, 18 map groups / 34 maps, 20 coverage JSONs, 20 flag groups / 60 P5 flags. The new observation channel itself does not justify changing any of these. Scientific output changes may affect map counts; missing reports require investigation. | Preserve these assertions unless the user determines an actual intended behavior change. Do not replace them with new hard-coded values simply to pass. |
-| `bin/collect_flags.sh`, `bin/test_flags.py`, `test/core/flags/*.flag` | The runner compares P5 flags **5.1–5.3**, not every flag. More context may affect candidate-derived coverage decisions; no change is guaranteed. Channel emission alone must not change flags. | Existing collector/comparator need no new case. User inspects `flags_results.txt` / `flags_errors.txt` and accepts any justified baseline changes. P3 flags 1/2/7 must be reviewed through existing report/snapshot coverage instead. |
-| `test/selenium/test_reports.py`, `test/selenium/lib/candidate.py`, `test/selenium/lib/schema.py`, `test/selenium/expected/*.yaml` and `expected/reports/*.html` | Existing candidate collectors assert strong/moderate/weak hit counts, lowest hit, per-species `no_of_hits`, `top_identity`, `median_identity`, `min_identity`; BLAST modal checks the first row's rank/accession/identity and other fields. Tree checks include `min_node`; flag/TOI fields may also change. These are possible scientific changes, not guaranteed replacements. The current BLAST collector does not assert the new block-description prose or total XML count. | Reuse current report cases. User reviews fresh reports and existing field diffs; adjust collectors/assertions only if desired for changed wording, and promote expected YAML/reference reports only after review. Complete JSON must not appear in report data. |
-| `.github/workflows/unit-tests.yml` | Discovers the new offline `scripts/tests/test_p1_cli_integration.py` through its existing `test*.py` pattern. | Implementer adds/runs exact count/identity/ID/sequence assertions without new nf-test/Selenium/flag cases. |
+### User-run checks and review
 
-The current runner does not execute `test/scenario_01/` through
-`test/scenario_04/` in this job. Do not claim CI covers them or require new
-cases there; the user may review them separately if they run those suites.
+- `.github/workflows/nf-test.yml` uses a self-hosted runner with Nextflow
+  25.04.6 and Python 3.12. It defaults to live BLAST (`MOCK_BLAST=false`).
+  Record the image, revision, effective settings, `test/core/metadata.csv`,
+  BLAST subset 2026-07-29, taxdump 2026-05-08, API cache mode, fixture
+  version (2026-11-26 when cached) and misses. Separate live data drift from
+  replay using `test/core/blast_result.xml`.
+- Follow `test/core/README.md` for the local config and `NFT_JAR`.
+  Run `java -cp "$NFT_JAR" groovy.ui.GroovyMain test/core/contracts.test.groovy "$PWD"`.
+  Then use a fresh directory outside Git and the documented config:
 
-Manual handoff: use the existing core command
-`nf-test test test/core/taxodactyl.workflow.nf.test` with the runner's resolved
-configuration. Review snapshot differences and flag result/error artifacts.
-From `test/selenium/`, run
-`pytest test_reports.py -v --dir <fresh-report-directory>`, then
-`python testkit.py render`; inspect `test-report.json`, `review.html` and
-reference/fresh HTML before promotion. Record data versions and effective
-cap/threshold so selection effects can be distinguished from database drift.
-Keep nf-test/flag/Selenium acceptance **pending user review** until results
-are supplied; successful Python tests do not replace manual acceptance.
+  ```bash
+  mkdir -p /absolute/run/nf-test
+  export CORE_ASSERTIONS_OUTPUT=/absolute/run/nf-test/nf-test-assertions.json
+  nf-test test -c /absolute/run/core.nf-test.config test/core/taxodactyl.assertions.nf.test --ci --junitxml /absolute/run/nf-test/nf-test.xml
+  source scripts/venv/bin/activate
+  python test/core/testkit.py render --junit /absolute/run/nf-test/nf-test.xml --assertions "$CORE_ASSERTIONS_OUTPUT" --output /absolute/run/nf-test/nf-test-review.html
+  ```
+
+- Review `test/core/expected/*.yaml`, especially
+  `blast_hits.sequence_fingerprints`, and `test/core/evidence-provenance.json`.
+  A rename alone should preserve values. Compare membership, ordering,
+  sequence associations, candidate copies, trees and flags across all samples.
+  Keep before/after inventories, sizes and semantic diffs for large changes.
+  The current core job checks flag structure and allowed values. Legacy
+  `test/core/flags/*.flag` comparisons via `bin/collect_flags.sh` and
+  `bin/test_flags.py` remain in `.github/workflows/mock-nf-test.yml`.
+  Archived output cannot validate this change. Review any legacy flag or
+  other scenario snapshot drift manually.
+- From `test/selenium/` with its test dependencies and fresh reports, run
+  `pytest test_reports.py test_assertions.py test_report_mutations.py -v --dir /absolute/run/reports`
+  followed by `./testkit.py render`. Inspect `test/selenium/test-report.json`,
+  `test/selenium/review.html` and `test/selenium/review.csv` against
+  `test/selenium/expected/*.yaml` and `test/selenium/expected/reports/*.html`.
+  `test/selenium/lib/candidate.py`, `test/selenium/lib/complete.py` and
+  `test/selenium/lib/additions.py` cover the first row, row count, last row,
+  fixed selections from `test/selenium/hit_selection.json` and clicked details.
+  Inspect missing selections, rank shifts, taxonomy, alignments, candidate
+  statistics, tree and flag values. Check the new explanatory text manually.
+  This sampling cannot establish exhaustive order or membership. Keep the
+  full Python checks. Coordinate missing-taxonomy behavior with
+  `tasks/20_blast_hit_missing_taxonomy.md` without taking on that fix.
 
 ## Dependencies and parallel opportunities
 
 Complete extraction and association tracking precede selected outputs;
 those contracts precede P3/P6 wiring, which precedes end-to-end validation.
-Use the confirmed current artifact names and resolve the selection process
-boundary and threshold configuration before implementing that wiring. Retrieval
+Use the confirmed P1 and independent threshold decisions above. Retrieval
 parameter changes and complete extraction work can proceed independently;
 report presentation can proceed against the selected JSON contract once
 fixed. Minimum deliverable includes complete internal JSON, separate selection,
 selected-only downstream routing and reporting together.
+
+## Close-out
+
+After implementation and agreed automated tests, set status to
+`awaiting-close-out` and keep the active entry. After reviewers agree in
+the PR, the user initiates close-out.
+
+- [ ] `spec/nextflow/processes.md` NF-PR-030/050, `spec/nextflow/workflow.md`
+  NF-WF-031–033/040 and `spec/nextflow/params.md` describe the effective cap,
+  selection inside P1, independent `blast_context_min_identity` parameter,
+  replay and internal channel.
+- [ ] `spec/python/p1-parse-blast.md` P1-002/003/007/011–013 distinguish
+  complete extraction, block selection, FASTA order and accession membership.
+  Align `spec/python/modules/config.md` and `spec/contracts/filenames.md`.
+- [ ] Update `spec/architecture.md`, `spec/contracts/hits.md`,
+  `spec/contracts/query-folder.md`, `spec/contracts/outputs.md` and
+  `spec/contracts/candidates.md` for internal, staged and published files.
+  Align `spec/python/p3-assign-taxonomy.md` P3-001/042/074 and
+  `spec/python/p6-report.md` P6-040 and the hits table with selected inputs.
+  Document assertion coverage in `spec/tests.md`.
+- [ ] `README.md`, `docs/output.md`, `docs/params.md` and `docs/detailed_tech.md`
+  show the new output layout, parameter migration and how to interpret the
+  stopping block and report counts. Use plain language.
+- [ ] Remove NF-D-005 from `spec/defects.md` and `spec/nextflow/processes.md`
+  only after verifying live retrieval and report settings agree. Retain
+  P1-D-001 with the current BLAST filename. Update `spec/decisions.md` D-15
+  to reflect the resolved cap and retain the other open settings.
+- [ ] `tasks/changelog.md` — Made the BLAST retrieval limit configurable and
+  showed the selected hit context in published files and reports (#160).
+- [ ] Mark done, move to `tasks/completed/04_expand_blast_hit_context.md`
+  and remove only this entry from `tasks/active.md`.
 
 ## Completion criteria
 
@@ -562,13 +555,13 @@ selected-only downstream routing and reporting together.
 - All downstream consumers use selected hits or their derived outputs: P3
   evaluates selected assets, P6 shows selected hits, and taxonomy uses
   `accessions.txt`. Complete files are not staged to analysis/report processes.
-- Retrieval, selection and report use consistent validated configuration;
-  threshold configuration and the selection process boundary are resolved and
-  documented. Use the confirmed filenames and `all_hits_json` configuration key consistently.
+- P1 and P6 use the same validated `blast_context_min_identity` value,
+  independent of P3’s `min_identity`. Retrieval, selection and reporting agree
+  on the cap. Use the confirmed filenames and `all_hits_json` key consistently.
 - Specs and documentation match the new contract, and validation evidence
   explains any remaining limitations and changes in scientific outputs.
-- On implementation completion, move this brief to `tasks/completed/` and
-  remove its entry from `tasks/active.md`.
+- Record lint and diff review, automated results and user acceptance separately.
+  Every close-out item must be checked or have a reason.
 
 ## Risks and limits
 
