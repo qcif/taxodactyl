@@ -306,6 +306,32 @@ Implemented 2026-12-16 on branch `task-20-blast-hit-missing-taxonomy`.
   results (selected-hit taxonomy failures for the four samples should be
   gone). Only the user may promote fixtures.
 
+### CI image fix (added after the first nf-test run)
+
+The first nf-test run on PR #397 tested `neoformit/taxodactyl:main`, not
+the fix: its `512503_1_Andrew` report still contained the old
+`showBlastHit`. `build-pr.yml` built a branch image only when `.py`,
+`Dockerfile`, `requirements.txt` or `config/` files changed, so a
+template-only PR fell back to `:main` (log: `Tag for nf-test: main`).
+`build-main.yml` used the same paths, so after merge `:main` would not
+have been rebuilt and production reports would have kept the bug.
+
+By user decision (2026-12-16), this was fixed on the task branch, outside
+the brief's original file scope:
+
+- `.github/workflows/build-pr.yml`: rebuild when any changed file is under
+  `scripts/` but not `scripts/tests/` or `scripts/dev/` (the two folders
+  `scripts/.dockerignore` leaves out of the image).
+- `.github/workflows/build-main.yml`: the same rule as `paths` filters.
+- Checked locally: both files parse as YAML; the detection snippet returns
+  `true` for this branch, a template change and a `.py` change, and `false`
+  for tests-only and docs-only changes. `git diff --check` clean.
+- Close-out re-run: DEP-024 and DEP-D-014 (`spec/deployment.md`,
+  `spec/defects.md`), TST-024 (`spec/tests.md`), `docs/customise.md` and a
+  second changelog line.
+- Pending: re-add the `nf-test` label; `build` should now print the branch
+  tag and build an image.
+
 ### Follow-ups
 
 - Added to `tasks/todo.md`: `test/selenium/README.md` names
