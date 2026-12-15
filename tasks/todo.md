@@ -75,3 +75,9 @@ One bullet per item: what needs doing and why, its origin
   `test/selenium/README.md` with Scenario_01 and Scenario_02. These files
   are outside close-out scope (task 16_complete_selenium_report_assertions,
   #380, 2026-12-15).
+- Correct `test/selenium/README.md` ("Run the comparison tests and browser
+  mutation checks"): it shows `pytest test_assertions.py --dir …`, but that
+  suite only tests the framework's failure semantics and never opens the
+  reports, so it passes whatever `--dir` holds. Report comparisons run in
+  `test_reports.py`. Origin: task 20_blast_hit_missing_taxonomy, #386,
+  2026-12-16.

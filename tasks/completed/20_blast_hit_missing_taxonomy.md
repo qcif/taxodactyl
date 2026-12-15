@@ -1,6 +1,6 @@
 # Task 20 — Clear the selected-hit taxonomy when a BLAST hit has none
 
-**Status:** active
+**Status:** done
 **Priority:** medium (wrong taxonomy can be shown next to a hit; four core
 samples fail their Selenium selected-hit checks because of it)
 **Issue:** [#386 — Selecting a BLAST hit with missing taxonomy shows the previous hit’s taxonomy](https://github.com/qcif/taxodactyl/issues/386)
@@ -209,23 +209,23 @@ checks that were skipped or unavailable.
 
 Close-out runs with the code (`**Close-out:** with-code`).
 
-- [ ] `spec/python/p6-report.md`: add requirement **P6-007** under the §2a.2
+- [x] `spec/python/p6-report.md`: add requirement **P6-007** under the §2a.2
   requirement table: "Selecting a row in the BLAST hits modal MUST show
   that hit's alignment, highlight the row and set all eight taxonomy ranks.
   A rank with no value, or a hit whose `hits_taxonomy` entry is `None`,
   shows `No data`. Taxonomy from a previously selected hit MUST NOT remain
   on screen." Extend the Tab 3 row's `1a-blast-hits-modal.html` description
   to cite P6-007.
-- [ ] `docs/` / `README.md`: None. `docs/automated_testing.md` already says
+- [x] `docs/` / `README.md`: None. `docs/automated_testing.md` already says
   missing taxonomy reads `No data`, and `docs/output.md` does not describe
   the hits modal.
-- [ ] `spec/defects.md`: None. This defect was never recorded there. It was
+- [x] `spec/defects.md`: None. This defect was never recorded there. It was
   tracked in `tasks/todo.md`, and that item was removed when this brief was
   written.
-- [ ] `tasks/changelog.md`: "In the report's BLAST hits list, selecting a
+- [x] `tasks/changelog.md`: "In the report's BLAST hits list, selecting a
   hit with no taxonomy now shows `No data` instead of the previous hit's
   taxonomy (task 20_blast_hit_missing_taxonomy, #386)"
-- [ ] Task status: done, brief moved to `tasks/completed/`, removed from
+- [x] Task status: done, brief moved to `tasks/completed/`, removed from
   `tasks/active.md`.
 
 ## Completion criteria
@@ -305,3 +305,9 @@ Implemented 2026-12-16 on branch `task-20-blast-hit-missing-taxonomy`.
 - User: add the `nf-test` label to the PR and review the CI Selenium
   results (selected-hit taxonomy failures for the four samples should be
   gone). Only the user may promote fixtures.
+
+### Follow-ups
+
+- Added to `tasks/todo.md`: `test/selenium/README.md` names
+  `test_assertions.py` as the comparison suite. Report comparisons run in
+  `test_reports.py` (see the deviation under Validation, item 3).

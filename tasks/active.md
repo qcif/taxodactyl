@@ -4,4 +4,3 @@
 - 13_print_friendly_workflow_report branch:task-13-print-friendly-workflow-report worktree:.worktrees/task-13-print-friendly-workflow-report
 - 15_improve_title_locus_matching branch:task-15-improve-title-locus-matching worktree:.worktrees/task-15-improve-title-locus-matching
 - 19_remove_pmi_match_csv branch:task-19-remove-pmi-match-csv worktree:.worktrees/task-19-remove-pmi-match-csv
-- 20_blast_hit_missing_taxonomy branch:task-20-blast-hit-missing-taxonomy worktree:.worktrees/task-20-blast-hit-missing-taxonomy
