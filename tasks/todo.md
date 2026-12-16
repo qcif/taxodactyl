@@ -80,3 +80,9 @@ One bullet per item: what needs doing and why, its origin
   `preliminary_id_match.csv:md5,…`, which the workflow no longer writes, so
   they will fail if run. They are not run in CI; the user decides. Origin:
   task 19_remove_pmi_match_csv, #377, 2026-12-16.
+- Correct `test/selenium/README.md` ("Run the comparison tests and browser
+  mutation checks"): it shows `pytest test_assertions.py --dir …`, but that
+  suite only tests the framework's failure semantics and never opens the
+  reports, so it passes whatever `--dir` holds. Report comparisons run in
+  `test_reports.py`. Origin: task 20_blast_hit_missing_taxonomy, #386,
+  2026-12-16.

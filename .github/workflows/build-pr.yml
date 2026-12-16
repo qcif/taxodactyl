@@ -1,7 +1,8 @@
 name: build-pr
-# Builds a neoformit/taxodactyl:<branch> image when a PR changes the Python
-# scripts. nf-test runs against that image (or :main if unchanged) only when
-# the "nf-test" label is added to the PR; the label is removed when the run
+# Builds a neoformit/taxodactyl:<branch> image when a PR changes anything
+# that goes into the image (scripts/, except tests/ and dev/). nf-test runs
+# against that image (or :main if unchanged) only when the "nf-test" label is
+# added to the PR; the label is removed when the run
 # finishes, so adding it again starts a new run.
 # The branch tag is deleted from Docker Hub when the PR is closed.
 
@@ -39,16 +40,20 @@ jobs:
           fetch-depth: 0
 
       # Same paths as build-main.yml: only rebuild if the image would differ
-      - name: Detect Python changes
+      - name: Detect image changes
         id: changes
         env:
           BASE_REF: ${{ github.base_ref }}
         run: |
           changed_files=$(git diff --name-only "origin/$BASE_REF...HEAD")
           echo "$changed_files"
-          if echo "$changed_files" | grep -qE \
-            '^scripts/(.*\.py|Dockerfile|requirements\.txt|config/.*)$'
-          then
+          image_files=$(
+            echo "$changed_files" \
+              | grep -E '^scripts/' \
+              | grep -vE '^scripts/(tests|dev)/' \
+              || true
+          )
+          if [[ -n "$image_files" ]]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"

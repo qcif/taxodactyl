@@ -256,12 +256,15 @@ commands, as required by `AGENTS.md`.
 
 ### Known selected-hit taxonomy regression
 
-The complete per-hit check requires `No data` for a rank when the source hit
-has no taxonomy. Some reports instead retain the previously selected hit's
-taxonomy because their click handler throws on a null taxonomy record. The
-user chose to keep this regression failing on 2026-12-04. Do not accept the
-stale values, skip those hits or mark this check as an expected failure.
-The production fix is tracked in `tasks/todo.md` separately from task 16.
+The per-hit check expects `No data` for each rank when a hit has no
+taxonomy. Reports made by the current workflow show `No data` for such a hit.
+
+Older reports had a bug: clicking a hit with no taxonomy left the previous
+hit's taxonomy on screen. The reference reports in `expected/reports/` and
+the 2026-11-23 run were made before the fix, so they still show these old
+values, and this check fails for them. That failure is intended. Do not
+accept the old values, skip those hits or mark this check as an expected
+failure.
 
 The supplied historical reports show only the last alignment segment for a
 hit with multiple segments. Their new alignment expectations describe that
