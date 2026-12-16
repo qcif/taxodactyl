@@ -25,11 +25,9 @@ via `validate_params`) checks only the `--metadata` *parameter*: the path
 must match `^.+\.csv$` (`.csv` extension; spaces are allowed), exist,
 and be a file. `PREPARE_INPUTS` stages it under the fixed name
 `input_metadata.csv`, so the original filename is not used after
-staging (NF-PR-012). Until `3339050` the parameter also carried
-`"schema": "assets/schema_input.json"`, which made nf-schema parse and
-validate every CSV row as UTF-8 before any process started. That crashed
-the run on cp1252 files exported from Excel (#326), so it was removed;
-`assets/schema_input.json` is now unused (`P0-D-015`).
+staging (NF-PR-012). Since `3339050`, P0 handles CSV decoding and encoding repair
+before row validation, so nf-schema does not attempt to read cp1252 files
+as UTF-8 (#326).
 
 | Column | Req. | Enforced by | Rule | Consumed as |
 |---|---|---|---|---|
@@ -38,7 +36,7 @@ the run on cp1252 files exported from Excel (#326), so it was removed;
 | `preliminary_id` | yes | P0-022 | letters and spaces only | Flag 7; P5 target |
 | `taxa_of_interest` | no | P0-023 | `\|`-separated names, letters/spaces | Flag 2; P5 targets (first 10) |
 | `country` | no | P0-024 | pycountry name/alpha-2/alpha-3 | Flag 5.3 (converted to alpha-2) |
-| `classification` | no | P0-027 | one of 12 keys of `HIGHER_CLASSIFICATIONS`: `animalia, plantae, fungi, chromista, bacteria, archaea, viruses` plus `animal, animals, plant, plants, virus` | taxonomy filters (P2, P5) |
+| `classification` | no | P0-027 | after trimming and lowercasing, one of 12 keys of `HIGHER_CLASSIFICATIONS`: `animalia, plantae, fungi, chromista, bacteria, archaea, viruses` plus `animal, animals, plant, plants, virus` | taxonomy filters (P2, P5) |
 | `host` | no | — (no enforcement) | free text | report only |
 | `sequence` | cond. | P0-026 | IUPAC DNA; required per row if no FASTA | split into `sequences.fasta`, then dropped from metadata |
 | *any other* | no | — (no enforcement) | free text | report "Sample metadata" (values injected unescaped, P6-D-002) |
@@ -89,7 +87,7 @@ de-duplication (P0-063). A worked example is `test/coverage_example.csv`.
 
 ## Provenance
 
-**Initially derived from:** `assets/schema_input.json`, `nextflow_schema.json`, [p0-validation.md](../python/p0-validation.md) §4, [services/input-validation.md](../services/input-validation.md) — each already derived from source. §1 rewritten for `3339050` (nf-schema no longer reads the CSV; encoding repair). §4 added from `ef96c8f` (#323). See [README.md Version](../README.md#version) for the exact commit.
+**Sources:** `scripts/p0_validation.py`, `nextflow_schema.json`, [p0-validation.md](../python/p0-validation.md) §4, [services/input-validation.md](../services/input-validation.md) — each already derived from source. §1 rewritten for `3339050` (nf-schema no longer reads the CSV; encoding repair). §4 added from `ef96c8f` (#323). See [README.md Version](../README.md#version) for the exact commit.
 
 This spec describes the intended behaviour. If the agent identifies a
 suspected error, ambiguity, or inconsistency in the spec, including a conflict
