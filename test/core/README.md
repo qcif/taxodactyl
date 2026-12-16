@@ -219,7 +219,8 @@ output channels; the review page has a legend.
 
 | Files | What is checked |
 |---|---|
-| H `all_hits.fasta`, `all_hits.json` | Each accession appears once; hits have the required fields; the sample ID matches; the FASTA is valid; each sequence matches its alignment in the JSON |
+| X `all_hits.json` | One internal file per sample, separate from the selected files |
+| H `filtered_hits.fasta`, `filtered_hits.json` | Each accession appears once; hits have the required fields; the sample ID matches; the FASTA is valid; each sequence matches its alignment in the JSON |
 | C copies of the hit files, `query_title.txt` | Exact copies of the hit files |
 | C `candidates.json`, `.csv`, `.fasta`, `_count.txt` | Well formed; species and accessions unique; the three files list the same hits; sequences match the hits; the count matches the species |
 | C `1.flag`, `2.flag`, `7.flag` | One record, no target, an allowed value |

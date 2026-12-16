@@ -20,15 +20,20 @@ process EXTRACT_HITS {
     tuple path("query_*/${task.ext.hits_fasta}"),
         path("query_*/${task.ext.hits_json}"),
         path("query_*/${task.ext.query_title_file}"), emit: hits_files // Output: tuple of hits FASTA, JSON, and title files
+
+    path("query_*/${task.ext.all_hits_json}"), arity: '1..*', emit: all_xml_hits
     // Process run log.
     path("${task.ext.log_filename}"), emit: extract_hits_log // Output: log file
 
     publishDir "${params.outdir}", mode: 'copy',
         pattern:    "query_*/${task.ext.hits_fasta}" // Publish hit FASTA files to output directory
 
+    publishDir "${params.outdir}", mode: 'copy',
+        pattern: "query_*/${task.ext.hits_json}"
+    publishDir "${params.outdir}", mode: 'copy',
+        pattern: "${task.ext.accessions_filename}"
+
     script:
-    // Build optional CLI flags only when corresponding params are set.
-    def blast_max_target_seqs_arg = params.blast_max_target_seqs_for_report ? "--blast-max-target-seqs ${params.blast_max_target_seqs_for_report}" : ''
     """
     # Run the BLAST hit parsing Python script
     python /app/scripts/p1_parse_blast.py \
@@ -36,7 +41,8 @@ process EXTRACT_HITS {
         --query-fasta ${sequences_file} \
         --metadata-csv ${metadata_file} \
         --output-dir ./ \
-        ${blast_max_target_seqs_arg}
+        --blast-max-target-seqs ${params.blast_max_target_seqs} \
+        --blast-context-min-identity ${params.blast_context_min_identity}
 
     # Ensure each query folder has a FASTA file so downstream matching/publishing is stable.
     shopt -s nullglob

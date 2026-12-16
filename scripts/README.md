@@ -317,6 +317,17 @@ readable by Python and other programs. It also extracts FASTA sequences for
 BLAST hit subjects, and writes a list of hit accessions to be used as the input
 for the next workflow step.
 
+For BLAST, `--blast-max-target-seqs` (default 2000) caps selection. Hits are
+stably sorted by aggregate identity and retained in blocks of up to 500 until
+the last hit is at or below `--blast-context-min-identity` (default 0.935),
+or hits/the cap run out. Keep the whole stopping block, including lower
+identities. P1 first writes internal `all_hits.json` with every XML hit
+and calculated identity, with no corresponding FASTA. This JSON is not
+published or staged downstream. Published `filtered_hits.json`, `filtered_hits.fasta`
+and the single `accessions.txt` all use the retained set.
+FASTA preserves relative BLAST order. Candidate `min_identity` is independent.
+P6 accepts both arguments too, so its report describes P1's effective settings.
+
 ```
 $ python scripts/p1_parse_blast.py -h
 
@@ -331,7 +342,9 @@ options:
                         Directory to save parsed output files (JSON and FASTA).
                         Defaults to env variable 'OUTPUT_DIR' or 'output'.
   --blast-max-target-seqs BLAST_MAX_TARGET_SEQS
-                        Maximum number of target sequences for BLAST
+                        Maximum retrieved/selected BLAST hits per query
+  --blast-context-min-identity BLAST_CONTEXT_MIN_IDENTITY
+                        Aggregate identity stopping threshold (default 0.935)
 ```
 
 Output is in per-query directories corresponding to the sequence index in
@@ -341,12 +354,14 @@ the query FASTA file:
 output/
 ├── accessions.txt  # input file for blastdbcmd
 ├── query_001
-│   ├── hits.fasta
-│   ├── hits.json
+│   ├── all_hits.json
+│   ├── filtered_hits.fasta
+│   ├── filtered_hits.json
 │   └── query_title.txt
 ├── query_002
-│   ├── hits.fasta
-│   ├── hits.json
+│   ├── all_hits.json
+│   ├── filtered_hits.fasta
+│   ├── filtered_hits.json
 │   └── query_title.txt
 ├── ...
 ...
