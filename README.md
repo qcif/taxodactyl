@@ -177,7 +177,7 @@ The metadata file provides essential information about each sequence and must fo
 #### Optional Columns
 1. **taxa_of_interest** - Taxa of interest for the sample. If multiple, separate them with a `|` character.
 2. **country** - Country of origin for the sample. If unknown, leave this field empty (do not use `NA`, which is the country code for Namibia).
-3. **classification** - High-level taxonomic classification for the sample. Must be one of `animalia`, `plantae`, `fungi`, `chromista`, `bacteria`, `archaea`, `viruses`.
+3. **classification** - Leave this blank or enter one of `animalia`, `animal`, `animals`, `plantae`, `plant`, `plants`, `fungi`, `chromista`, `bacteria`, `archaea`, `viruses`, or `virus`. Capitalisation and spaces at either end do not matter.
 4. **sequence** - Nucleotide sequence for the sample (required if `--sequences` is not provided).
 
 In addition to the above, you can include arbitrary columns (e.g., `host`, `sequencing_platform`, `sequencing_read_coverage`) which will be displayed in the workflow report's "Sample metadata" section.
@@ -228,7 +228,7 @@ In addition to the above, you can include arbitrary columns (e.g., `host`, `sequ
 > - All required columns must be present for every sample.
 > - Optional columns can be left blank or completely omitted if not applicable.
 > - Arbitrary columns (such as `host`, `sequencing_platform`, `sequencing_read_coverage`) will be displayed in the workflow report "Sample metadata" section.
-> - For more details on the metadata schema, see [`assets/schema_input.json`](assets/schema_input.json).
+> - See [how Taxodactyl checks your metadata](docs/detailed_tech.md#metadata-validation).
 > - Example can be downloaded from [`test/metadata.csv`](test/metadata.csv).
 
 To run the pipeline against local BLAST Core Nt Database:
@@ -284,7 +284,7 @@ Aphididae,COI,,
 
 - `taxon` (required): one taxon name per row, at any rank.
 - `locus` (required): as for `metadata.csv`. Enter `NA` to count whole-genome records with no locus.
-- `country` and `classification` (optional): as for `metadata.csv`. If you leave the country empty, flag 5.3 is not assessed.
+- `country` and `classification` (optional): use the same rules as the [optional columns](#optional-columns) in `metadata.csv`. If you leave the country empty, flag 5.3 is not assessed.
 - Rows that repeat the same taxon, locus, country and classification are duplicates: the first is kept and the rest are dropped with a warning. The same taxon may appear more than once with a different locus, country or classification.
 - A maximum of 100 taxa is allowed (counted after removing duplicates).
 
