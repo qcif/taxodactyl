@@ -107,6 +107,11 @@ say so in the report.
    add it on GitHub. Never add the label before the close-out changes are
    pushed.
 
+## Merge conflicts
+
+1. Check for merge conflicts with origin/main
+2. If found, ask the user whether to resolve them or let the user fix it themselves.
+
 ## Report
 
 Tell the user what was updated (spec files with requirement IDs, docs,
