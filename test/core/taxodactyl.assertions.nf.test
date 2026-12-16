@@ -18,7 +18,7 @@ nextflow_workflow {
                        execution_success:workflow.success]
             def core = contracts.newInstance(root, destination, run)
             def channels = [:]
-            ['ch_hits_for_report','ch_candidates_for_report','ch_source_diversity_for_report',
+            ['ch_all_xml_hits','ch_hits_for_report','ch_candidates_for_report','ch_source_diversity_for_report',
              'ch_homology_trees','ch_db_coverage_json','ch_db_coverage_flags','ch_db_coverage_maps',
              'ch_html_report','ch_collated_versions','ch_params_json','ch_workflow_timestamp'].each {
                 try { channels[it] = workflow.out[it] } catch (Exception ignored) { channels[it] = null }

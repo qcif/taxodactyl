@@ -8,7 +8,7 @@
 
 **Close-out:** after-code-review
 
-**Implementation authorization: pending explicit user instruction**
+**Implementation authorization: granted 16 December 2026, no close-out**
 
 **Scope:** Rename the retrieval cap to `blast_max_target_seqs` (default 2000),
 extract every XML hit into `all_hits.json`, then derive
@@ -200,7 +200,7 @@ first, then the selected JSON, FASTA and single `accessions.txt` list.
 
 ### 2a. Expose complete JSON for validation without publishing it
 
-**Requested 4 November 2026; pending implementation.** Declare the internal
+**Requested 4 November 2026.** Declare the internal
 JSON in `modules/extract/hits/main.nf` as a required named process output:
 
 ```nextflow
@@ -312,7 +312,7 @@ and adapts the existing core nf-test, Groovy assertions and assertion schema.
 The user runs all non-Python checks including Groovy, Nextflow lint, nf-test,
 flag checks, Selenium and live comparisons. The user reviews drift and alone
 may edit expected YAML, snapshots, flags, hit selections and reference reports.
-No automatic promotion. Implementation and manual validation are pending.
+No automatic promotion. Implementation is recorded below. Manual validation is pending.
 
 **Bug-detection requirement:** Derive Python expectations independently from
 the specified contract and deterministic input fixtures, not from the output
@@ -575,3 +575,54 @@ the PR, the user initiates close-out.
   before checking zero; record malformed-fixture failures separately.
 - Candidate eligibility and phylogeny sampling remain separate from block
   selection. More context may change results without making every hit eligible.
+
+## Outcomes
+
+### Implementation on 16 December 2026
+
+Started a fresh worktree from `036064f` and fast-forwarded to the main
+tracking entry at `12eb478`. Adapted the relevant implementation and tests
+from `f6af6df`. The older branch and its close-out changes were left alone.
+
+P1 writes all XML hits before selecting blocks. The workflow exposes a
+separate internal channel and publishes the selected JSON, FASTA and
+accession list. P3 and P6 explicitly choose the database's hit filenames.
+The BLAST readers have no fallback to complete JSON. The report describes
+the configured cap and independent stopping threshold. Updated the existing
+core checks and their synthetic cases. No baseline, snapshot, flag or
+Selenium expectation was promoted.
+
+### Evidence
+
+Used `source ../../scripts/venv/bin/activate` from this worktree and
+`PYTHONPATH=.:scripts`. The new tests failed on the initial checkout as
+expected. An intermediate P1 syntax error was corrected before the green runs.
+
+- `python -m unittest discover -s scripts/tests -p 'test*.py' -v` ran 311
+  tests with 309 passes and two skips (GenBank concurrency and missing
+  `hmmsearch`). After final FASTA handle cleanup and test formatting, the
+  focused run passed all 52 tests with `PYTHONPATH=.:scripts:scripts/tests`
+  and `python -m unittest scripts.tests.test_blast_parser scripts.tests.test_blast_context scripts.tests.test_config scripts.tests.test_p1_cli_integration scripts.tests.test_phylogeny_sampling scripts.tests.test_nf_test_artifacts`.
+- Replayed `scripts/tests/test-data/integration/blast/110/blast_result.xml`
+  with cap 300 and threshold 0.95. Repeating with environment overrides and
+  `MIN_IDENTITY=0.77` preserved both JSON files, FASTA and accession list
+  byte for byte. CLI rejected caps 0 and 0.5 and thresholds NaN and 1.2.
+- P1, P3 and P6 preview in ignored `results/04/report.html` used 500 XML
+  hits and 300 selected rows. Verified the HTML row indices, accessions,
+  count and 95% threshold with complete JSON removed from the query folder.
+  The initial render lacked flag 4. Used 4B from the Andrew Selenium case,
+  matching core 5.x flags, fixture taxonomy, tree and coverage, and placeholder
+  maps. Source details were unavailable. This preview covers presentation only.
+- `python -m flake8 --isolated` on touched Python files compared 19 existing
+  findings before and 17 after, all remaining in
+  `scripts/tests/test_nf_test_artifacts.py`. No new findings. Reviewed the
+  diff against `AGENTS.md` and ran `git diff --check`. No extension hooks
+  or feature checklists applied.
+
+### Pending user validation
+
+The user owns Nextflow lint, Groovy contracts, core nf-test and publication
+checks, live 500/2000 comparisons, flags, Selenium and drift acceptance
+under the testing decision above. No live performance or end-to-end claims.
+The task stays active pending required evidence. Close-out was explicitly
+deferred. No spec, user guide, changelog or completed-task edits were made.

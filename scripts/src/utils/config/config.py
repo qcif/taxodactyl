@@ -720,16 +720,18 @@ class Config:
             return self.query_sequences[int(index)]
         return self.query_sequences
 
-    def read_hits_json(self, query):
-        """Read BLAST hits from JSON file."""
+    def read_hits_json(self, query, *, bold=False):
+        """Read the downstream hit records for the requested database."""
         query_dir = self.get_query_dir(query)
-        path = query_dir / self.hits_json
+        name = self.bold_hits_json if bold else self.hits_json
+        path = query_dir / name
         return self.read_json(path)
 
-    def read_hits_fasta(self, query) -> list[SeqIO.SeqRecord]:
-        """Read BLAST hits from JSON file."""
+    def read_hits_fasta(self, query, *, bold=False) -> list[SeqIO.SeqRecord]:
+        """Read hit sequences for the requested database."""
         query_dir = self.get_query_dir(query)
-        path = query_dir / self.hits_fasta
+        name = self.bold_hits_fasta if bold else self.hits_fasta
+        path = query_dir / name
         return self.read_fasta(path)
 
     def read_taxonomy_file(self) -> dict[str, dict[str, str]]:
@@ -747,7 +749,8 @@ class Config:
 
     def read_fasta(self, path):
         """Read FASTA file."""
-        return list(SeqIO.parse(path, "fasta"))
+        with path.open() as handle:
+            return list(SeqIO.parse(handle, "fasta"))
 
     def to_json(self) -> dict:
         """Serialize object to JSON-friendly dict."""

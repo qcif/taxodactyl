@@ -13,7 +13,7 @@ process BOLD_SEARCH {
     path("${task.ext.log_filename}"), emit: bold_search_log // Output: log file
 
     publishDir "${params.outdir}", mode: 'copy',
-        pattern:    "query_*/${task.ext.hits_fasta}" // Publish hit FASTA files to output directory
+        pattern:    "query_*/${task.ext.bold_hits_fasta}" // Publish hit FASTA files to output directory
 
     script:
     def bold_database_arg = params.bold_database_name ? "--bold-database ${params.bold_database_name}" : ''
