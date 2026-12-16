@@ -21,3 +21,4 @@ notes; clear the list below after each release.
 - Country coverage (flag 5.3) and occurrence maps no longer report a genus such as *Pseudococcus* as absent when GBIF's name list and occurrence records use different Catalogue of Life IDs. If the records can't be matched, flag 5.3 is ERR and the report says country coverage could not be assessed (task 17_gbif_occurrence_taxon_ids, #388)
 - Check HTML reports across all 20 core samples, review selected hits and coverage changes by name, and find failures in the Actions summary or downloadable HTML and CSV reviews (task 16_complete_selenium_report_assertions, #380)
 - Removed the unused metadata schema and documented all 12 classification names accepted in metadata and database coverage files (task 03_remove_obsolete_metadata_schema, #334)
+- The workflow no longer writes `preliminary_id_match.csv`, an unused and malformed file; Flag 7 and the report are unchanged (task 19_remove_pmi_match_csv, #377)

@@ -38,7 +38,7 @@ linked issue keep the record.
 |---|---|
 | High | 16 |
 | Medium | 69 |
-| Low | 60 |
+| Low | 59 |
 
 ## High
 
@@ -161,7 +161,6 @@ linked issue keep the record.
 | P2-D-005 | P2 | Latent crash: when no `classification` is given and taxonkit `lineage` returns no parseable lines, the "matched none" warning dereferences `higher_classification['ncbi']` on `None` (`TypeError`). Effectively unreachable today, because taxonkit echoes every input taxid. | [python/p2-extract-taxonomy.md §3.2](python/p2-extract-taxonomy.md) | [`#336`](https://github.com/qcif/taxodactyl/issues/336) | `cd6e10d` |
 | P3-D-006 | P3 | Candidate species de-duplication is case-sensitive, but species *counts* are computed case-insensitively — the same species spelled two ways can be de-duplicated inconsistently between the two. | [python/p3-assign-taxonomy.md](python/p3-assign-taxonomy.md) | — | v1 |
 | P3-D-007 | P3 | `median_identity` is computed as the *upper* median for an even number of values, not a true statistical median (which would average the two middle values). | [python/p3-assign-taxonomy.md](python/p3-assign-taxonomy.md) | — | v1 |
-| P3-D-008 | P3 | `preliminary_id_match.csv` is written without a newline between its header and data row (`rank,taxonspecies,X`); moot in practice since no consumer reads the file at all, not even P6 (see [contracts/query-folder.md](contracts/query-folder.md)). | [python/p3-assign-taxonomy.md](python/p3-assign-taxonomy.md) | — | v1 |
 | P3-D-009 | P3 | PMI/TOI comparisons check the `accession`/`taxid` columns of a hit's taxonomy row as if they were taxonomic ranks, which they aren't. | [python/p3-assign-taxonomy.md](python/p3-assign-taxonomy.md) | — | v1 |
 | P3-D-010 | P3 | `Match identity` is written unrounded in places (e.g. `98.69999999999999%`), a float-precision artifact reaching the report. | [python/p3-assign-taxonomy.md](python/p3-assign-taxonomy.md) | — | v1 |
 | P3-D-011 | P3 | `plt.boxplot(labels=…)` uses a Matplotlib parameter deprecated since 3.9 (renamed `tick_labels`) — works today, breaks on a future Matplotlib upgrade. | [python/p3-assign-taxonomy.md](python/p3-assign-taxonomy.md) | — | v1 |

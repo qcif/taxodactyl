@@ -44,8 +44,6 @@ process EXTRACT_CANDIDATES {
     tuple val(query_folder),
         path("$query_folder/${task.ext.taxonomy_id_csv}"), optional: true, emit: assigned_taxonomy_files
     tuple val(query_folder),
-        path("$query_folder/${task.ext.pmi_match_csv}"), optional: true, emit: preliminary_id_match_files
-    tuple val(query_folder),
         path("$query_folder/${task.ext.toi_detected_csv}"), optional: true, emit: taxa_of_concern_detected_files
 
     publishDir "${params.outdir}", mode: 'copy',
