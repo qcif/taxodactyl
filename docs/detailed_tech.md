@@ -188,9 +188,20 @@ This file defines the Nextflow schema for pipeline parameters. It is used for pa
 
 ---
 
-# [schema_input.json](../assets/schema_input.json)
+# Metadata validation
 
-This JSON schema describes the required structure and columns for the metadata CSV file used as input to the pipeline. If you need to add columns or change the metadata format, update this schema accordingly to ensure proper validation and compatibility. The [Python P6 module](https://github.com/qcif/taxodactyl/tree/main/scripts#p6-report-generation) will handle the additional columns and put the metadata in the report.
+If a run reports a problem with your metadata, check the file path first.
+Nextflow checks that the file exists and has a `.csv` extension.
+The input validator (P0) then checks the contents. It checks required
+columns, values such as country and classification, and whether sample IDs
+match the supplied FASTA file.
+
+The same [classification values](params.md#classification-values) apply to
+metadata and database coverage files. For example, `Plants` is valid in both.
+
+See the [validation rules](../spec/python/p0-validation.md) for details.
+If you change a rule, update the [P0 validator](../scripts/p0_validation.py)
+and its specification together.
 
 ---
 
