@@ -1,6 +1,6 @@
 # Task 03 — Remove the obsolete metadata schema documentation
 
-**Status:** active
+**Status:** done
 
 **Priority:** P1
 
@@ -88,21 +88,21 @@ checks separately. Never copy observed values into expectations to pass a test.
 
 ## Close-out
 
-- [ ] `spec/contracts/inputs.md` §1 and provenance, `spec/python/p0-validation.md`
+- [x] `spec/contracts/inputs.md` §1 and provenance, `spec/python/p0-validation.md`
   P0-027 and P0-061. Preserve the correct twelve-key contract and the
   distinction between file and row validation. Remove stale asset and defect
   references. Keep the encoding history of `3339050` where useful.
-- [ ] `README.md` and `docs/params.md` give the full list and refer coverage
+- [x] `README.md` and `docs/params.md` give the full list and refer coverage
   users to the same rule. Replace the README schema link with a link to the
   new P0 section in `docs/detailed_tech.md`. Replace the obsolete section
   there with plain-language guidance linking to `scripts/p0_validation.py`
   and `spec/python/p0-validation.md`. Remove the instruction to edit the JSON.
-- [ ] Remove P0-D-015 from `spec/defects.md` and `spec/python/p0-validation.md`.
+- [x] Remove P0-D-015 from `spec/defects.md` and `spec/python/p0-validation.md`.
   P0-D-008 is absent. Preserve P0-D-011 and its decision D-24 in `spec/decisions.md`.
   They concern how a country value of `NA` is interpreted.
-- [ ] `tasks/changelog.md` — Removed the unused metadata schema and documented
+- [x] `tasks/changelog.md` — Removed the unused metadata schema and documented
   all accepted classification names (#334).
-- [ ] Set status to done, move to `tasks/completed/03_remove_obsolete_metadata_schema.md`
+- [x] Set status to done, move to `tasks/completed/03_remove_obsolete_metadata_schema.md`
   and remove only this entry from `tasks/active.md`.
 
 ## Completion criteria
@@ -123,3 +123,11 @@ recorded outcomes, and every close-out item is checked or has a reason.
   All 45 tests passed. No expected results changed.
 - Reviewed the diff and ran `git diff --check HEAD` successfully. Python
   and Nextflow lint do not apply to the asset and Markdown changes.
+- Rendered README and both guides with markdown2. Inspected the new links,
+  heading targets and all 12 values against `Config.HIGHER_CLASSIFICATIONS`.
+  The post-removal search found no stale schema references in the checked
+  docs, spec, assets, code, tests or parameter schema.
+- Updated P0-027 and verified P0-061 uses the same rule. Removed P0-D-015,
+  retained P0-D-011 and D-24, and recounted the register because its summary
+  was already stale. The remaining rows total 16 high, 69 medium and 60 low.
+  No changes to fixtures or follow-up tasks were needed.
