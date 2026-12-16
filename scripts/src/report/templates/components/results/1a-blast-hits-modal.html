@@ -154,10 +154,11 @@
   <script>
     function showBlastHit(index) {
       const hit = HITS[index];
+      const taxonomy = TAXONOMY[hit.accession] || {};
       showBlastAlignment(hit);
       $('#selectedHitTaxonomy td[data-rank]').each((i, el) => {
         const rank = $(el).data('rank');
-        const value = TAXONOMY[hit.accession][rank] || 'No data';
+        const value = taxonomy[rank] || 'No data';
         $(el).text(value);
       });
       $('tr.interactive').removeClass('active');

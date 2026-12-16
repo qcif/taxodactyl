@@ -47,7 +47,6 @@ sequences go into the tree.
 | `candidates_count.txt` | yes | number of selected species (§4) |
 | `taxa_of_concern_detected.csv` | iff TOIs given | §8 |
 | `assigned_taxonomy.csv` | iff exactly 1 strict species | copy of `candidates.csv` |
-| `preliminary_id_match.csv` | iff PMI matched | §7 |
 | `candidates_identity_boxplot.png` | iff selected species > `max_candidates_for_analysis` | §6.4 |
 
 ## 2. Terms
@@ -167,7 +166,8 @@ species:
 |---|---|
 | P3-050 | Only when Flag 1 is `A` (exactly one strict species): compare the PMI (case-insensitive, exact string) against every value in that species' taxonomy row. Any equality ⇒ `7A`; else `7B`. |
 | P3-051 | Otherwise write `7NA`. |
-| P3-052 | On `7A`, write `preliminary_id_match.csv` with the first matching `(rank, taxon)`. |
+
+P3 writes Flag 7 only; no match file is written.
 
 The PMI is never compared against moderate-only or multiple candidates.
 Homonyms across kingdoms can produce false `7A` (documented limitation).
@@ -216,7 +216,6 @@ taxonomy CSV, or BOLD `similarity = None` (§11) are such cases.
 | P3-D-005 | Medium | BOLD: `similarity` can be `None` (P1-BOLD), which raises `TypeError` in threshold comparisons. |
 | P3-D-006 | Low | Candidate species de-duplication is case-sensitive, species counts are case-insensitive. |
 | P3-D-007 | Low | `median_identity` is the upper median for even counts. |
-| P3-D-008 | Low | `preliminary_id_match.csv` is written without a newline between header and row (`rank,taxonspecies,X`); no consumer reads it (not used by P6). |
 | P3-D-009 | Low | PMI and TOI comparisons include the `accession`/`taxid` columns of the taxonomy row as if they were ranks. |
 | P3-D-010 | Low | `Match identity` is unrounded (`98.69999999999999%`). |
 | P3-D-011 | Low | `plt.boxplot(labels=…)` is deprecated in Matplotlib ≥ 3.9 (`tick_labels`). |

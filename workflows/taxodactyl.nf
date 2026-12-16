@@ -203,7 +203,6 @@ workflow TAXODACTYL {
         .mix(ch_candidates_count_files)
         .mix(EXTRACT_CANDIDATES.out.candidates_boxplot_files)
         .mix(ch_candidates_for_alignment)
-        .mix(EXTRACT_CANDIDATES.out.preliminary_id_match_files)
         .mix(EXTRACT_CANDIDATES.out.taxa_of_concern_detected_files)
         .groupTuple(by: 0)
         .map { sample, files -> tuple(sample, files.flatten()) }

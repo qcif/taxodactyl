@@ -134,7 +134,7 @@ components:
   title: Candidates
   channel: C
   description: Reads each sample's candidate folder. Checks that the candidate list, table, sequences and count agree with each other and with the BLAST hits; that optional files appear only when they should; and that each flag file has one valid value. Flag values are not compared (left to Selenium).
-  files: candidates.json, candidates.csv, candidates.fasta, candidates_count.txt, candidates_phylogeny.fasta, 1.flag, 2.flag, 7.flag, assigned_taxonomy.csv, taxa_of_concern_detected.csv, preliminary_id_match.csv, candidates_identity_boxplot.png, copies of the hit files
+  files: candidates.json, candidates.csv, candidates.fasta, candidates_count.txt, candidates_phylogeny.fasta, 1.flag, 2.flag, 7.flag, assigned_taxonomy.csv, taxa_of_concern_detected.csv, candidates_identity_boxplot.png, copies of the hit files
   producer: EXTRACT_CANDIDATES (scripts/p3_assign_taxonomy.py)
   checks:
     C.copy.filtered_hits.fasta:
@@ -176,11 +176,6 @@ components:
       title: Taxa of interest table
       rule: Present only when the input has taxa of interest; header, one row per input TOI in order, match accessions belong to candidates.
       explain: taxa_of_concern_detected.csv exists only when the sample lists taxa of interest, has one row per taxon of interest in input order, and any matching accession is one of the candidates.
-      on_fail: *rule_fail
-    C.pmi:
-      title: Preliminary-ID match table
-      rule: 'Present only for flag 7A; header rank,taxon and exactly one row naming the input preliminary ID.'
-      explain: 'preliminary_id_match.csv exists only when the preliminary ID matched (flag 7 is A). It should be two lines: the header rank,taxon and one row such as genus,Bruchophagus naming the input preliminary ID.'
       on_fail: *rule_fail
 
 - id: phylogeny

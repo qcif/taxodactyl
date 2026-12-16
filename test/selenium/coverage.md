@@ -90,8 +90,8 @@ Null taxonomy is an explicit regression contract, not an observed-value
 promotion: require `No data` for unavailable ranks. The user requested keeping
 this check failing on 2026-12-04. The source audit found stale displayed ranks
 in `512503_1_Andrew`, `MP23-0432_matK`, `Scenario_04` and
-`barcode84_contig1_PE250203-B_REP1_KAPA`. The separate rendering defect is
-recorded in `tasks/todo.md`.
+`barcode84_contig1_PE250203-B_REP1_KAPA`. Reports made after that rendering
+defect was fixed (#386) show `No data` for these ranks.
 
 When a coverage section or publication modal is absent, the checks pin the
 visible NA/no-data message or table cell instead of inventing a raw flag code.

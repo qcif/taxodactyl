@@ -192,17 +192,13 @@ components:
  expectedFile.text=baseline+'- id: maps\n  assertions:\n  - id: pixels\n    value: 1\n'
  expect('unknown assertion fails') { assert rowOf(run(),'expected.files').diagnostic.contains('unknown assertion pixels') }
  expectedFile.text=baseline
- def flag7=new File(c.find { it.endsWith('7.flag') }); def flag7Text=flag7.text
- flag7.text=JsonOutput.toJson([[flag_id:'7',value:'A',target:null,target_type:null]])
- def pmi=make('C','preliminary_id_match.csv','rank,taxongenus,Taxon'); c << pmi
- expect('PMI CSV with joined lines explains itself in plain words') {
-    def row=rowOf(run(),'C.pmi')
+ def stray=make('C','preliminary_id_match.csv','rank,taxon\ngenus,Taxon\n'); c << stray
+ expect('preliminary_id_match.csv in a candidate folder is an unknown file') {
+    def row=rowOf(run(),'C.content')
     assert row.status=='failed'
-    assert row.diagnostic.startsWith('preliminary_id_match.csv: header line and one data row\nExpected: "rank,taxon⏎<rank>,Taxon"\nActual: "rank,taxongenus,Taxon"')
+    assert row.diagnostic.startsWith('candidate folder: only known files\nExpected: known files\nActual: ["preliminary_id_match.csv"]')
  }
- new File(pmi).text='rank,taxon\ngenus,Taxon\n'
- expect('well-formed PMI CSV passes') { assert rowOf(run(),'C.pmi').status=='passed' }
- c.remove(pmi); new File(pmi).delete(); flag7.text=flag7Text
+ c.remove(stray); new File(stray).delete()
  channels.ch_hits_for_report=[]
  expect('routing failure names missing samples') {
     assert rowOf(run(),'H.routing').diagnostic.startsWith('ch_hits_for_report: one entry for every sample in metadata.csv\nExpected: ["query_001_Synthetic"]\nActual: []\nDifference: missing ["query_001_Synthetic"]; unexpected []')

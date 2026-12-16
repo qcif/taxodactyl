@@ -155,7 +155,6 @@ wired successfully in the current workflow.
 | `candidates_fasta_files` / `csv` / `json` | `candidates.fasta` / `.csv` / `.json` | no |
 | `candidates_boxplot_files` | boxplot image | yes |
 | `assigned_taxonomy_files` | taxonomy-id CSV | yes |
-| `preliminary_id_match_files` | PMI-match CSV | yes |
 | `taxa_of_concern_detected_files` | TOI-detected CSV | yes |
 | `extract_candidates_log` | run log | no |
 

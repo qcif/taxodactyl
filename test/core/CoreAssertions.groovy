@@ -531,7 +531,7 @@ class CoreAssertions {
             if (plot) png(artifact(sample,'C','candidates_identity_boxplot.png'))
             def allowed = ['1.flag','2.flag','7.flag','filtered_hits.fasta','filtered_hits.json','query_title.txt',
                 'candidates.csv','candidates.json','candidates.fasta','candidates_count.txt','candidates_phylogeny.fasta',
-                'assigned_taxonomy.csv','preliminary_id_match.csv','taxa_of_concern_detected.csv','candidates_identity_boxplot.png']
+                'assigned_taxonomy.csv','taxa_of_concern_detected.csv','candidates_identity_boxplot.png']
             holds(allowed.containsAll(names), 'candidate folder', 'only known files', d('known files'), names - allowed)
             def f1 = flag(artifact(sample,'C','1.flag'),'1')
             present('assigned_taxonomy.csv', "present only for flag 1A (flag 1 is ${f1[0].value})", f1[0].value == 'A', names.contains('assigned_taxonomy.csv'))
@@ -565,21 +565,6 @@ class CoreAssertions {
                     if (row['Match accession']) holds(candidates[sample].hits*.accession.contains(row['Match accession']), 'taxa_of_concern_detected.csv',
                                                       'match accession is a candidate hit', d('a candidate accession'), row['Match accession'])
                 }
-            }
-        }
-        // Preliminary-ID match table: present only for flag 7A; exactly "rank,taxon" + one row.
-        check(sid,'C.pmi','C/preliminary_id_match.csv',paths(sample,'C',['preliminary_id_match.csv','7.flag'])) {
-            def rows = flag(artifact(sample,'C','7.flag'),'7')
-            boolean exists = files.C[sample]*.name.contains('preliminary_id_match.csv')
-            present('preliminary_id_match.csv', "present only for flag 7A (flag 7 is ${rows[0].value})", rows[0].value == 'A', exists)
-            if (exists) {
-                def text = artifact(sample,'C','preliminary_id_match.csv').text.replaceAll(/\s+$/, '')
-                def pmi = input.preliminary_id.trim()
-                def lines = text.readLines()
-                holds(lines.size() == 2 && lines[0] == 'rank,taxon' && lines[1].split(',', -1).size() == 2,
-                      'preliminary_id_match.csv', 'header line and one data row', d("\"rank,taxon⏎<rank>,${pmi}\""), text)
-                def table = csv(artifact(sample,'C','preliminary_id_match.csv'))
-                holds(table[1][0].taxon.equalsIgnoreCase(pmi), 'preliminary_id_match.csv', 'taxon is the input preliminary ID', pmi, table[1][0].taxon)
             }
         }
         // Source diversity (S): output only for 1..max candidate species; one entry and flag 4 per species.

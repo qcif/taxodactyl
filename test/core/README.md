@@ -225,7 +225,6 @@ output channels; the review page has a legend.
 | C `candidates.json`, `.csv`, `.fasta`, `_count.txt` | Well formed; species and accessions unique; the three files list the same hits; sequences match the hits; the count matches the species |
 | C `1.flag`, `2.flag`, `7.flag` | One record, no target, an allowed value |
 | C `assigned_taxonomy.csv` | Present only for flag 1A; same header and rows as the candidates CSV |
-| C `preliminary_id_match.csv` | Present only for flag 7A; header `rank,taxon` and one row naming the sample's preliminary ID (see "Known problems") |
 | C `taxa_of_concern_detected.csv` | Present only when the sample lists taxa of interest; one row per taxon, in input order; matches are candidate hits |
 | C `candidates_phylogeny.fasta` | Valid; sequences match the hits |
 | C `candidates_identity_boxplot.png` | Present only above the candidate limit; a readable image |
@@ -253,12 +252,6 @@ cover every sample, some of these are compared by neither suite** (spec
 
 ## Known problems
 
-- **`C.pmi` fails for Scenario_04 and barcode_83_P59_Potyviridae_cluster_0_RC205.**
-  `scripts/p3_assign_taxonomy.py` writes `preliminary_id_match.csv` without a
-  line break between the header and the row (defect P3-D-008; nothing reads the
-  file). By user decision it stays failing until a separate task fixes it, so
-  core CI is red for this reason alone. It blocks only that sample's
-  *candidates* values; map filenames and hit fingerprints can still be accepted.
 - **Copying a run can lose files.** Zip archives and artifact downloads can drop
   symlinks and files whose names differ only in letter case. A retained copy
   lost `map_Bulimulus_sporadicus.png` that way. Copy runs with the tarball (see
@@ -541,7 +534,7 @@ PYTHONPATH=scripts python -m unittest discover -s scripts/tests -p 'test_nf_test
 java -cp "$NFT_JAR" groovy.ui.GroovyMain test/core/contracts.test.groovy "$PWD"
 ```
 
-The 23 Groovy scenarios use disposable synthetic files. They cover:
+The 22 Groovy scenarios use disposable synthetic files. They cover:
 - valid empty and skipped cases, and a new sample without a file (needs baseline);
 - accepted synthetic data;
 - missing, duplicate or wrongly placed samples, and malformed outputs;
@@ -549,7 +542,8 @@ The 23 Groovy scenarios use disposable synthetic files. They cover:
 - changed flag values and coverage content, which must *not* fail core;
 - a changed hit sequence failing only its fingerprint;
 - a stored value core no longer compares, failing as unknown;
-- orphan or duplicate files, unknown values, and independent failures.
+- orphan or duplicate files, unknown values, and independent failures;
+- a leftover `preliminary_id_match.csv` failing as an unknown candidate file.
 
 The 43 Python tests cover:
 - verdicts, the needs-attention order and rule text, and possible-drift labels;
@@ -591,7 +585,9 @@ The hit (H) originals were present and passed. For comparison only,
 `.nf-test/task12-review/retained-view/` rebuilds those links from the recorded
 staging commands, logged in `retained-view-manifest.json`, without changing the
 original files. It found:
-- the two malformed PMI files (P3-D-008, see "Known problems");
+- two malformed `preliminary_id_match.csv` files (P3-D-008). The workflow
+  no longer writes this file (task 19, #377), so the check that found them
+  has been removed;
 - the missing `query_020_512503_1_Andrew/map_Bulimulus_sporadicus.png` (the
   folder had only `map_Bulimulus_Sporadicus.png`).
 

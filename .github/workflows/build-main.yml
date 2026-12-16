@@ -5,10 +5,9 @@ on:
   push:
     branches: [main]
     paths:
-      - 'scripts/**.py'
-      - 'scripts/Dockerfile'
-      - 'scripts/requirements.txt'
-      - 'scripts/config/**'
+      - 'scripts/**'
+      - '!scripts/tests/**'
+      - '!scripts/dev/**'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}

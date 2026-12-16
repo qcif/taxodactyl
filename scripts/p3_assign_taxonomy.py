@@ -336,7 +336,7 @@ def _assign_species_id(
     if len(selected_species) > config.criteria.max_candidates_for_analysis:
         _write_boxplot(query_dir, selected_species_hits, bold)
     taxonomic_id = _write_taxonomic_id(query_dir, candidate_species_strict)
-    _write_pmi_match(taxonomic_id, query_dir)
+    _write_pmi_flag(taxonomic_id, query_dir)
     return selected_species
 
 
@@ -552,25 +552,25 @@ def _write_candidates_count(query_dir, candidate_species):
     logger.info(f"Written candidate count [{count}] to {path}")
 
 
-def _write_pmi_match(taxonomic_identity, query_dir):
-    """Write PMI match as a flag."""
+def _write_pmi_flag(taxonomic_identity, query_dir):
+    """Write Flag 7: whether the preliminary ID matches the taxonomic ID.
+
+    Writes 7A if the preliminary ID equals (case-insensitive) any rank of
+    the taxonomic identity, 7B if it does not, and 7NA if there is no
+    taxonomic identity. No other output is written.
+    """
     if taxonomic_identity:
-        match = [
-            (rank, taxon)
-            for rank, taxon in taxonomic_identity["taxonomy"].items()
-            if taxon.lower() == config.get_pmi_for_query(query_dir).lower()
-        ]
+        pmi = config.get_pmi_for_query(query_dir).lower()
+        match = any(
+            taxon.lower() == pmi
+            for taxon in taxonomic_identity["taxonomy"].values()
+        )
         logger.info("Writing PMI match flag")
         Flag.write(
             query_dir,
             FLAGS.PMI,
             FLAGS.A if match else FLAGS.B,
         )
-        if match:
-            path = query_dir / config.pmi_match_csv
-            with path.open('w') as f:
-                f.write(','.join(('rank', 'taxon')))
-                f.write(','.join(match[0]))
     else:
         logger.info("No taxonomic ID - PMI flag 7NA written.")
         Flag.write(
