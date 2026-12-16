@@ -1,5 +1,5 @@
 - 01_block_taxodactyl_bold branch:task-01-block-taxodactyl-bold worktree:.worktrees/task-01-block-taxodactyl-bold
-- 04_expand_blast_hit_context branch:task-04-expand-blast-hit-context worktree:.worktrees/task-04-expand-blast-hit-context
+- 04_expand_blast_hit_context branch:task-04-expand-blast-hit-context-fresh worktree:.worktrees/task-04-expand-blast-hit-context-fresh
 - 13_print_friendly_workflow_report branch:task-13-print-friendly-workflow-report worktree:.worktrees/task-13-print-friendly-workflow-report
 - 15_improve_title_locus_matching branch:task-15-improve-title-locus-matching worktree:.worktrees/task-15-improve-title-locus-matching
 - 19_remove_pmi_match_csv branch:task-19-remove-pmi-match-csv worktree:.worktrees/task-19-remove-pmi-match-csv
