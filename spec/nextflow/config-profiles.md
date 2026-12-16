@@ -15,7 +15,7 @@
 `candidates_phylogeny_fasta`, `candidates_json`, `candidates_sources_json`,
 `independent_sources_json`, `bold_taxonomy_json`, `taxonomy_file`,
 `candidates_msa`, `tree_nwk`, `query_title_file`, `candidates_count_file`,
-`taxonomy_id_csv`, `pmi_match_csv`, `toi_detected_csv`, `log_filename`,
+`taxonomy_id_csv`, `toi_detected_csv`, `log_filename`,
 `versions_yml`. Values are fixed in `scripts/config/default.yml`; see
 [../contracts/filenames.md](../contracts/filenames.md).
 

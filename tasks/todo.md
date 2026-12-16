@@ -75,6 +75,11 @@ One bullet per item: what needs doing and why, its origin
   `test/selenium/README.md` with Scenario_01 and Scenario_02. These files
   are outside close-out scope (task 16_complete_selenium_report_assertions,
   #380, 2026-12-15).
+- Regenerate or retire the scenario_02 and scenario_04 nf-test snapshots
+  (`test/scenario_0{2,4}/taxodactyl.workflow.nf.test.snap`). They still list
+  `preliminary_id_match.csv:md5,…`, which the workflow no longer writes, so
+  they will fail if run. They are not run in CI; the user decides. Origin:
+  task 19_remove_pmi_match_csv, #377, 2026-12-16.
 - Correct `test/selenium/README.md` ("Run the comparison tests and browser
   mutation checks"): it shows `pytest test_assertions.py --dir …`, but that
   suite only tests the framework's failure semantics and never opens the
