@@ -190,7 +190,8 @@
                   The reference database includes records for <em>{{ context.target_taxon }}</em>,
                   but no retained hit met candidate criteria. BLAST retrieval was capped at
                   {{ context.config.blast_max_target_seqs }} sequences per query. Context was
-                  retained in blocks of up to 500, stopping at or below
+                  retained in BLAST order, in blocks of up to 500, stopping once the
+                  lowest retained hit was at or below
                   {{ (context.config.blast_context_min_identity * 100) | round(3) }}%
                   aggregate identity or when the available hits or cap were exhausted.
                   Candidate eligibility is assessed separately. The capped search and

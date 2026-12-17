@@ -113,16 +113,39 @@ class TestBlastContext(unittest.TestCase):
         hits, _ = self.parse([0.9] * 2600, 2500)
         self.assertEqual(len(hits[0]['hits']), 500)
 
+    def test_blocks_follow_blast_order(self):
+        """Cut blocks in XML order and stop on the lowest selected identity."""
+        cases = [
+            ([0.9] * 500 + [1.0] * 1500, range(500)),
+            ([0.99] * 499 + [0.9] + [1.0] * 1500, range(500)),
+            ([0.99] * 700 + [0.9] + [0.99] * 1299, range(1000)),
+        ]
+        for identities, expected in cases:
+            with self.subTest(expected=len(expected)):
+                hits, fastas = self.parse(identities)
+                self.assertEqual(
+                    sorted(int(h['accession']) for h in hits[0]['hits']),
+                    list(expected),
+                )
+                self.assertEqual(
+                    [r.id for r in fastas[0]], [str(i) for i in expected]
+                )
+
     def test_stable_sort_and_fasta_membership(self):
         """Verify tie order and original FASTA order."""
         hits, fastas = self.parse([0.9, 0.99, 0.98, 0.99], 3)
         self.assertEqual(
-            [h['accession'] for h in hits[0]['hits']], ['1', '3', '2']
+            [h['accession'] for h in hits[0]['hits']], ['1', '2', '0']
         )
-        self.assertEqual([r.id for r in fastas[0]], ['1', '2', '3'])
+        self.assertEqual([r.id for r in fastas[0]], ['0', '1', '2'])
         self.assertEqual(
-            [str(r.seq) for r in fastas[0]], ['AC', 'ACC', 'ACCC']
+            [str(r.seq) for r in fastas[0]], ['A', 'AC', 'ACC']
         )
+        hits, fastas = self.parse([0.9, 0.99, 0.98, 0.99], 4)
+        self.assertEqual(
+            [h['accession'] for h in hits[0]['hits']], ['1', '3', '2', '0']
+        )
+        self.assertEqual([r.id for r in fastas[0]], ['0', '1', '2', '3'])
 
     def test_configurable_threshold_and_rounding(self):
         """Stop using rounded identity at the configured threshold."""
@@ -165,8 +188,17 @@ class TestBlastContext(unittest.TestCase):
             return_value=[record, empty],
         ):
             hits, fastas = select_blast_hits(*parse_blast_xml(XML), 1)
-        self.assertEqual(hits[0]['hits'][0]['identity'], 0.99)
-        self.assertEqual(str(fastas[0][0].seq), 'GT')
+        self.assertEqual(hits[0]['hits'][0]['identity'], 0.933)
+        self.assertEqual(str(fastas[0][0].seq), 'AC')
+        with patch(
+            'scripts.src.blast.parse_xml.NCBIXML.parse',
+            return_value=[record, empty],
+        ):
+            hits, fastas = select_blast_hits(*parse_blast_xml(XML), 2)
+        self.assertEqual(
+            [h['identity'] for h in hits[0]['hits']], [0.99, 0.933]
+        )
+        self.assertEqual([str(r.seq) for r in fastas[0]], ['AC', 'GT'])
         self.assertEqual(hits[1]['hits'], [])
         self.assertEqual(fastas[1], [])
         record.alignments = [copy.deepcopy(first) for _ in range(600)]
@@ -289,13 +321,17 @@ class TestBlastContext(unittest.TestCase):
                     selected = json.loads(
                         (query_dir(0) / 'filtered_hits.json').read_text()
                     )['hits']
-                    self.assertEqual(selected, complete[0]['hits'][:cap])
+                    selected_ranks = {1: [1], 2: [0, 1], 3: [0, 1, 2]}
+                    self.assertEqual(
+                        selected,
+                        [complete[0]['hits'][r] for r in selected_ranks[cap]],
+                    )
                     with (
                         query_dir(0) / 'filtered_hits.fasta'
                     ).open() as handle:
                         fasta = list(SeqIO.parse(handle, 'fasta'))
                     expected_sequences = {
-                        1: ['GT'],
+                        1: ['AC'],
                         2: ['AC', 'GT'],
                         3: ['AC', 'GT', 'AC'],
                     }

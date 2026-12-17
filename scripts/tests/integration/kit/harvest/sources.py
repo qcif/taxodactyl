@@ -105,11 +105,12 @@ def resolve_sources(
             " run."
         )
 
-    # blast_result.xml is published to <outdir>/blast_result.xml; the
-    # per-query candidates_phylogeny.nwk is published to
+    # The per-query candidates_phylogeny.nwk is published to
     # <outdir>/<fastme.tag>/candidates_phylogeny.nwk. These publishDir
     # copies rescue us when the source workdir is unreachable (stale
-    # staging symlinks, cleaned scratch, etc.).
+    # staging symlinks, cleaned scratch, etc.). The workflow no longer
+    # publishes blast_result.xml, so its fallback only finds a copy in
+    # output folders that already contain one.
     return [
         SourceFile(
             CASE_BLAST_XML, blastn.workdir_uri, WD_BLAST_XML, "xml",

@@ -44,11 +44,14 @@ class TestP1CliIntegration(unittest.TestCase):
                 prototype.find('Iteration_hits/Hit')
             )
             iterations.clear()
-            # Reversed XML order checks stable ties and FASTA's original order.
+            # Reversed tiers check stable ties and FASTA's original order.
+            # The last query puts 100 higher-identity hits after 500 lower
+            # ones in BLAST order; blocks must not pull them forward.
             query_indices = [
-                list(reversed(range(1200))),
+                list(reversed(range(600))) + list(reversed(range(600, 1200))),
                 [],
                 list(reversed(range(37))),
+                list(range(600, 1100)) + list(range(100)),
             ]
             for number, indices in enumerate(query_indices, 1):
                 iteration = copy.deepcopy(prototype)
@@ -105,7 +108,7 @@ class TestP1CliIntegration(unittest.TestCase):
             fasta.write_text(
                 ''.join(
                     f'>sample_{i}\n' + 'A' * 1000 + '\n'
-                    for i in range(1, 4)
+                    for i in range(1, 5)
                 )
             )
             metadata = base / 'metadata.csv'
@@ -113,18 +116,18 @@ class TestP1CliIntegration(unittest.TestCase):
                 writer = csv.writer(handle)
                 writer.writerow(['sample_id', 'locus', 'classification'])
                 writer.writerows(
-                    (f'sample_{i}', 'CO1', 'animalia') for i in range(1, 4)
+                    (f'sample_{i}', 'CO1', 'animalia') for i in range(1, 5)
                 )
             env = {**os.environ, 'PYTHONPATH': str(SCRIPTS)}
             original_complete = None
             for cap, threshold, expected_counts in [
-                (2000, 0.935, [1000, 0, 37]),
-                (750, 0.935, [750, 0, 37]),
-                (300, 0, [300, 0, 37]),
+                (2000, 0.935, [1000, 0, 37, 500]),
+                (750, 0.935, [750, 0, 37, 500]),
+                (300, 0, [300, 0, 37, 300]),
                 (
                     2000,
                     0.99,
-                    [500, 0, 37],
+                    [500, 0, 37, 500],
                 ),  # Equality stops at the first block.
             ]:
                 with self.subTest(cap=cap, threshold=threshold):
@@ -155,7 +158,7 @@ class TestP1CliIntegration(unittest.TestCase):
                         result.returncode, 0, result.stdout + result.stderr
                     )
                     folders = sorted(output.glob('query_*'))
-                    self.assertEqual(len(folders), 3)
+                    self.assertEqual(len(folders), 4)
                     complete_bytes = []
                     union = set()
                     for folder, indices, count in zip(
@@ -172,7 +175,10 @@ class TestP1CliIntegration(unittest.TestCase):
                         ranked = [i for i in indices if i < 600] + [
                             i for i in indices if i >= 600
                         ]
-                        expected = ranked[:count]
+                        blast_prefix = indices[:count]
+                        expected = [i for i in blast_prefix if i < 600] + [
+                            i for i in blast_prefix if i >= 600
+                        ]
                         self.assertEqual(len(complete), len(indices))
                         self.assertEqual(
                             [h['hit_id'] for h in complete],
@@ -186,16 +192,16 @@ class TestP1CliIntegration(unittest.TestCase):
                             [h['hit_id'] for h in selected],
                             [f'hit_{i}' for i in expected],
                         )
-                        self.assertEqual(selected, complete[:count])
+                        by_id = {h['hit_id']: h for h in complete}
+                        self.assertEqual(
+                            selected, [by_id[f'hit_{i}'] for i in expected]
+                        )
                         self.assertTrue(all(h['hsps'] for h in complete))
                         with (
                             folder / 'filtered_hits.fasta'
                         ).open() as handle:
                             records = list(SeqIO.parse(handle, 'fasta'))
-                        expected_set = set(expected)
-                        original_order = [
-                            i for i in indices if i in expected_set
-                        ]
+                        original_order = blast_prefix
                         self.assertEqual(
                             [r.id for r in records],
                             [accession(i) for i in original_order],

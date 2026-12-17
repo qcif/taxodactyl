@@ -205,28 +205,32 @@ def parse_blast_xml(
 def select_blast_hits(
     hits, fastas, max_target_seqs=2000, stopping_identity=0.935,
 ):
-    """Select an identity prefix and its sequences in original order."""
+    """Select a BLAST-order prefix in 500-hit blocks.
+
+    Blocks are added in BLAST (XML) order while the lowest identity selected
+    so far is above ``stopping_identity``. Selected JSON hits keep the
+    complete list's identity order; FASTA records keep BLAST order.
+    """
     max_target_seqs = positive_hit_cap(max_target_seqs)
     stopping_identity = context_identity(stopping_identity)
     selected_queries, selected_fastas = [], []
     for i, (query, sequences) in enumerate(zip(hits, fastas, strict=True)):
         query_hits = query["hits"]
+        ranks = [record.annotations["identity_rank"] for record in sequences]
+        if sorted(ranks) != list(range(len(query_hits))):
+            raise ValueError(f"Query {i}: inconsistent FASTA ranks")
         available = min(len(query_hits), max_target_seqs)
         end = min(BLOCK_SIZE, available)
-        while end < available:
-            if query_hits[end - 1]["identity"] <= stopping_identity:
-                break
-            end = min(end + BLOCK_SIZE, available)
-        if sorted(r.annotations["identity_rank"] for r in sequences) != list(
-            range(len(query_hits))
-        ):
-            raise ValueError(f"Query {i}: inconsistent FASTA ranks")
-        selected_queries.append({**query, "hits": query_hits[:end]})
-        selected_fastas.append([
-            record for record in sequences
-            if record.annotations["identity_rank"] < end
-        ])
-        minimum = query_hits[end - 1]["identity"] if end else None
+        minimum = _lowest_identity(query_hits, ranks[:end])
+        while end < available and minimum > stopping_identity:
+            block = ranks[end:min(end + BLOCK_SIZE, available)]
+            minimum = min(minimum, _lowest_identity(query_hits, block))
+            end += len(block)
+        selected_queries.append({
+            **query,
+            "hits": [query_hits[rank] for rank in sorted(ranks[:end])],
+        })
+        selected_fastas.append(sequences[:end])
         reason = ("no hits" if not end else
                   "threshold" if minimum <= stopping_identity else
                   "cap" if end < len(query_hits) else "exhausted")
@@ -237,3 +241,8 @@ def select_blast_hits(
             max_target_seqs, stopping_identity,
         )
     return selected_queries, selected_fastas
+
+
+def _lowest_identity(query_hits, ranks):
+    """Return the lowest identity among the hits at these ranks, or None."""
+    return min((query_hits[rank]["identity"] for rank in ranks), default=None)

@@ -16,11 +16,12 @@
         <p>
           This table shows {{ hits | length }} retained BLAST hits. Selection is
           capped at {{ config.blast_max_target_seqs }} sequences per query.
-          Retrieved hits are sorted by aggregate identity and retained in blocks
-          of up to 500 until the last hit is at or below
+          Retrieved hits are retained in BLAST order, in blocks of up to 500,
+          until the lowest retained hit is at or below
           {{ (config.blast_context_min_identity * 100) | round(3) }}% identity,
           or the available hits or cap are exhausted. The whole stopping block
-          is retained, including lower-identity hits. Candidate eligibility is
+          is retained, including lower-identity hits. Retained hits are then
+          sorted by aggregate identity. Candidate eligibility is
           assessed separately.
           Each row represents a reference sequence that matched the query.
           Use <code>CTRL+F</code> to search the table, and click table headers
