@@ -11,8 +11,6 @@ process MOCK_BLASTN {
     path("${task.ext.blast_xml_filename}"), emit: blast_output // Mock BLAST XML output
     path "${task.ext.versions_yml}"           , emit: versions         // Mock BLAST version info
 
-    publishDir "${params.outdir}", mode: 'copy', pattern: "${task.ext.blast_xml_filename}" // Publish mock BLAST XML to output directory
-    
     when:
     task.ext.when == null || task.ext.when 
 

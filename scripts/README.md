@@ -318,13 +318,15 @@ BLAST hit subjects, and writes a list of hit accessions to be used as the input
 for the next workflow step.
 
 For BLAST, `--blast-max-target-seqs` (default 2000) caps selection. Hits are
-stably sorted by aggregate identity and retained in blocks of up to 500 until
-the last hit is at or below `--blast-context-min-identity` (default 0.935),
-or hits/the cap run out. Keep the whole stopping block, including lower
-identities. P1 first writes internal `all_hits.json` with every XML hit
+retained in BLAST order, in blocks of up to 500, until the lowest retained
+identity is at or below `--blast-context-min-identity` (default 0.935), or
+hits/the cap run out. Keep the whole stopping block, including lower
+identities. Retained hits are then stably sorted by aggregate identity. P1 first writes internal `all_hits.json` with every XML hit
 and calculated identity, with no corresponding FASTA. This JSON is not
-published or staged downstream. Published `filtered_hits.json`, `filtered_hits.fasta`
-and the single `accessions.txt` all use the retained set.
+published or staged downstream. `filtered_hits.json`, `filtered_hits.fasta`
+and the single `accessions.txt` all use the retained set. The workflow
+publishes `filtered_hits.fasta` and `accessions.txt`; `filtered_hits.json`
+and the BLAST XML stay in the work directory.
 FASTA preserves relative BLAST order. Candidate `min_identity` is independent.
 P6 accepts both arguments too, so its report describes P1's effective settings.
 

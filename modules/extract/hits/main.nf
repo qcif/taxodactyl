@@ -8,6 +8,12 @@ process EXTRACT_HITS {
         "--bind ${file(params.outdir)}${bind_app_data}"
     }
 
+    publishDir "${params.outdir}", mode: 'copy',
+        pattern:    "query_*/${task.ext.hits_fasta}" // Publish hit FASTA files to output directory
+
+    publishDir "${params.outdir}", mode: 'copy',
+        pattern: "${task.ext.accessions_filename}"
+
     input:
     path(blast_xml)    // BLAST XML results file
     path(sequences_file) // Copied sequences file
@@ -24,14 +30,6 @@ process EXTRACT_HITS {
     path("query_*/${task.ext.all_hits_json}"), arity: '1..*', emit: all_xml_hits
     // Process run log.
     path("${task.ext.log_filename}"), emit: extract_hits_log // Output: log file
-
-    publishDir "${params.outdir}", mode: 'copy',
-        pattern:    "query_*/${task.ext.hits_fasta}" // Publish hit FASTA files to output directory
-
-    publishDir "${params.outdir}", mode: 'copy',
-        pattern: "query_*/${task.ext.hits_json}"
-    publishDir "${params.outdir}", mode: 'copy',
-        pattern: "${task.ext.accessions_filename}"
 
     script:
     """

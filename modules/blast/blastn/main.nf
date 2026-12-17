@@ -12,8 +12,6 @@ process BLAST_BLASTN {
     path("${task.ext.blast_xml_filename}"), emit: blast_output // BLAST XML output
     path "${task.ext.versions_yml}"           , emit: versions         // BLAST version info
 
-    publishDir "${params.outdir}", mode: 'copy', pattern: "${task.ext.blast_xml_filename}" // Publish BLAST XML to output directory
-    
     when:
     task.ext.when == null || task.ext.when 
 

@@ -332,7 +332,7 @@
                     "default": 0.935,
                     "minimum": 0,
                     "maximum": 1,
-                    "description": "Stop expanding 500-hit context blocks when the last aggregate identity is at or below this fraction. The whole stopping block is retained. This setting is independent of min_identity.",
+                    "description": "Stop adding 500-hit context blocks, taken in BLAST order, once the lowest retained aggregate identity is at or below this fraction. The whole stopping block is retained. This setting is independent of min_identity.",
                     "errorMessage": "Parameter 'blast_context_min_identity' must be a number in [0, 1]. Default: 0.935."
                 },
                 "report_debug": {
