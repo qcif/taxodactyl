@@ -6,8 +6,11 @@ timestamp_filename: timestamp.txt
 accessions_filename: accessions.txt
 taxonomy_file: taxonomy.csv
 query_title_file: query_title.txt
-hits_json: all_hits.json
-hits_fasta: all_hits.fasta
+all_hits_json: all_hits.json
+bold_hits_json: all_hits.json
+bold_hits_fasta: all_hits.fasta
+hits_json: filtered_hits.json
+hits_fasta: filtered_hits.fasta
 taxonomy_id_csv: assigned_taxonomy.csv
 candidates_fasta: candidates.fasta
 phylogeny_fasta: candidates_phylogeny.fasta
@@ -28,6 +31,7 @@ boxplot_img_filename: candidates_identity_boxplot.png
 tree_nwk_filename: candidates_phylogeny.nwk
 db_coverage_json: db_coverage.json
 blast_max_target_seqs: 2000
+blast_context_min_identity: 0.935
 bold_database: COX1_SPECIES_PUBLIC
 bold_flag: BOLD
 bold_taxon_count_json: bold_taxon_counts.json

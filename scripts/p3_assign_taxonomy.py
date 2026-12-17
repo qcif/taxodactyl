@@ -1,6 +1,6 @@
 """Run logic for pipeline phase 1-2.
 
-- Attempt species ID from BLAST all_hits.json (flag 1)
+- Attempt species ID from BLAST filtered_hits.json (flag 1)
 - Detect Taxa of Interest (flag 2)
 
 Taxa of Interest output has the following CSV fields:
@@ -58,7 +58,7 @@ CANDIDATE_CSV_HEADER_BOLD = [
 def main():
     args = _parse_args()
     config.update_from_args(args)
-    result = config.read_hits_json(args.query_dir)
+    result = config.read_hits_json(args.query_dir, bold=args.bold)
     if args.bold:
         filtered_hits = result['hits']
         candidate_hits, candidate_hits_strict = _filter_hits_bold(
@@ -519,7 +519,7 @@ def _write_candidates_fasta(query_dir, hits, filtered_hits, bold=False):
     identity_key = "similarity" if bold else "identity"
     path = query_dir / config.candidates_fasta
     phylo_path = query_dir / config.phylogeny_fasta
-    fastas = config.read_hits_fasta(query_dir)
+    fastas = config.read_hits_fasta(query_dir, bold=bold)
     accessions = [
         hit[id_key] for hit in hits
     ]

@@ -6,7 +6,10 @@ from Bio.Blast import NCBIXML
 from Bio.Seq import Seq
 from Bio.SeqRecord import SeqRecord
 
+from .settings import positive_hit_cap, context_identity
+
 logger = logging.getLogger(__name__)
+BLOCK_SIZE = 500
 
 
 def calculate_hit_bitscore(hsps):
@@ -102,11 +105,13 @@ def parse_hit_def(hit_def: str) -> str:
     return hit_def.split('>')[0].strip()
 
 
-def parse_blast_xml(blast_xml_path: str) -> tuple[
+def parse_blast_xml(
+    blast_xml_path: str,
+) -> tuple[
     list[dict],
     list[list[SeqRecord]],
 ]:
-    """Parse BLAST XML output file and extract information about alignments."""
+    """Extract every XML hit; FASTA records stay in memory in BLAST order."""
     with open(blast_xml_path, "r") as handle:
         blast_records = NCBIXML.parse(handle)
         results = []
@@ -181,15 +186,63 @@ def parse_blast_xml(blast_xml_path: str) -> tuple[
                     f" [{query_record['query_title']}]"
                 )
 
-            # Re-order hits by identity
-            query_record["hits"].sort(
-                key=lambda x: x["identity"],
+            # Duplicate accessions require position-based FASTA matching.
+            hits = query_record["hits"]
+            positions = sorted(
+                range(len(hits)), key=lambda pos: hits[pos]["identity"],
                 reverse=True,
             )
-
-            logger.info(f"Query [{i}] - collected {len(query_record["hits"])}"
-                        f" BLAST hits")
+            query_record["hits"] = [hits[pos] for pos in positions]
+            for rank, pos in enumerate(positions):
+                fastas[pos].annotations["identity_rank"] = rank
+            logger.info("Query [%s] - extracted %s BLAST hits", i, len(hits))
             fasta_results.append(fastas)
             results.append(query_record)
 
     return results, fasta_results
+
+
+def select_blast_hits(
+    hits, fastas, max_target_seqs=2000, stopping_identity=0.935,
+):
+    """Select a BLAST-order prefix in 500-hit blocks.
+
+    Blocks are added in BLAST (XML) order while the lowest identity selected
+    so far is above ``stopping_identity``. Selected JSON hits keep the
+    complete list's identity order; FASTA records keep BLAST order.
+    """
+    max_target_seqs = positive_hit_cap(max_target_seqs)
+    stopping_identity = context_identity(stopping_identity)
+    selected_queries, selected_fastas = [], []
+    for i, (query, sequences) in enumerate(zip(hits, fastas, strict=True)):
+        query_hits = query["hits"]
+        ranks = [record.annotations["identity_rank"] for record in sequences]
+        if sorted(ranks) != list(range(len(query_hits))):
+            raise ValueError(f"Query {i}: inconsistent FASTA ranks")
+        available = min(len(query_hits), max_target_seqs)
+        end = min(BLOCK_SIZE, available)
+        minimum = _lowest_identity(query_hits, ranks[:end])
+        while end < available and minimum > stopping_identity:
+            block = ranks[end:min(end + BLOCK_SIZE, available)]
+            minimum = min(minimum, _lowest_identity(query_hits, block))
+            end += len(block)
+        selected_queries.append({
+            **query,
+            "hits": [query_hits[rank] for rank in sorted(ranks[:end])],
+        })
+        selected_fastas.append(sequences[:end])
+        reason = ("no hits" if not end else
+                  "threshold" if minimum <= stopping_identity else
+                  "cap" if end < len(query_hits) else "exhausted")
+        logger.info(
+            "Query [%s] - retrieved %s; retained %s; minimum identity %s; "
+            "stopped: %s (cap=%s, threshold=%s)",
+            i, len(query_hits), end, minimum, reason,
+            max_target_seqs, stopping_identity,
+        )
+    return selected_queries, selected_fastas
+
+
+def _lowest_identity(query_hits, ranks):
+    """Return the lowest identity among the hits at these ranks, or None."""
+    return min((query_hits[rank]["identity"] for rank in ranks), default=None)
