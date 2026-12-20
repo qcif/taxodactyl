@@ -86,3 +86,7 @@ One bullet per item: what needs doing and why, its origin
   reports, so it passes whatever `--dir` holds. Report comparisons run in
   `test_reports.py`. Origin: task 20_blast_hit_missing_taxonomy, #386,
   2026-12-16.
+- Re-render `docs/allowed-loci.html` (`scripts/dev/render_docs.py`): it is
+  stale against the allowed-loci config (`ß-tub` should be `β-tub`; `AChE`
+  and `Acetylcholinesterase` are missing). Left out of task 21's close-out
+  as unrelated. Origin: task 21_flag5_error_warning, #376, 2026-12-21.

@@ -52,7 +52,7 @@ apply; only database coverage is shown.
 | ID | Requirement |
 |---|---|
 | P6-050 | The report MUST have one row per coverage CSV row, in file order. A taxon whose folder has no `db_coverage.json` (its task failed or was killed) MUST still have a row, marked as not completed, showing its error messages or, if none were recorded, a message that the task was probably stopped before finishing and should be re-run. This is the coverage-mode counterpart of CONSTITUTION rule 8: no partial result is shown, but the failure is visible. |
-| P6-051 | Each completed taxon MUST get a summary Flag 5 badge (FLG-013) and a database coverage modal like the per-query report's PMI modal. |
+| P6-051 | Each completed taxon MUST get a summary Flag 5 badge (FLG-013, FLG-015) and a database coverage modal like the per-query report's PMI modal. |
 | P6-052 | The report MUST be written to `<output_dir>/report_[BOLD_]coverage_<timestamp>.html` (CFG-039), titled "Database Coverage Report" (prefixed `BOLD - ` in BOLD mode), with BOLD wording applied as P6-003. |
 | P6-053 | It MUST show workflow parameters, facility, analyst, start/end/wall time and flag definitions as the per-query report does; there are no software versions (no `--versions_yml` is passed, NF-PR-125). |
 

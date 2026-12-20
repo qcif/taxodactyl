@@ -24,3 +24,4 @@ notes; clear the list below after each release.
 - The workflow no longer writes `preliminary_id_match.csv`, an unused and malformed file; Flag 7 and the report are unchanged (task 19_remove_pmi_match_csv, #377)
 - In the report's BLAST hits list, selecting a hit with no taxonomy now shows `No data` instead of the previous hit's taxonomy (task 20_blast_hit_missing_taxonomy, #386)
 - Changes to report templates and other non-Python files in `scripts/` now rebuild the Docker image, for pull requests (so nf-test tests them) and on `main` (task 20_blast_hit_missing_taxonomy, #386)
+- In the report, the database coverage button is now yellow with "The analysis could not be completed due to errors" when any coverage check (5.1–5.3) failed, instead of grey like "not applicable" (task 21_flag5_error_warning, #376)

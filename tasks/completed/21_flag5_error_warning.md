@@ -1,6 +1,6 @@
 # Task 21 — Show database coverage errors as a yellow warning
 
-**Status:** active
+**Status:** done
 **Priority:** medium (an analyst can skip a coverage check that only
 partly ran, because the button looks "not applicable")
 **Issue:** [#376 — Db coverage: 5.1 flag assessed + 5.2/5.3 not assessed (ERR) shows cumulative db coverage as greyed out](https://github.com/qcif/taxodactyl/issues/376)
@@ -246,33 +246,29 @@ checks that were skipped or unavailable.
 
 ## Close-out
 
-- [ ] `spec/python/modules/flags.md` §2 catalogue: row `5` becomes
+- [x] `spec/python/modules/flags.md` §2 catalogue: row `5` is now
   `NA(0) B(2) ERR(2) — per target`.
-- [ ] `spec/python/modules/flags.md` FLG-013: "Summary Flag 5 per
-  `(target_type, target)`: if any of 5.1/5.2/5.3 is `ERR`, use `5ERR`
-  (level 2, 'The analysis could not be completed due to errors').
-  Otherwise, among 5.1/5.2/5.3 take the highest level, or the lowest if
-  any is level 0; if the chosen level is < 2 and the query has no locus,
-  use `5B` instead, unless all three are `NA` (not assessed by design,
-  P5-015). A `5NA` 'null' fallback is always present per target type."
-- [ ] `spec/python/modules/flags.md` FLG-D-002 and `spec/defects.md`
-  FLG-D-002, `spec/decisions.md` D-16: None — not fixed; the general
-  level-0 rule stays open. Optionally note that `ERR` is now handled
-  separately (FLG-013).
-- [ ] `spec/python/p6-report.md` P6-051: None — it cites FLG-013, which
-  carries the change.
-- [ ] `docs/src/understanding-the-analysis.md` "Assessment of database
-  coverage" (edit the template in `docs/src/`, not the rendered HTML; see
-  `docs/README.md`): add a plain-language sentence, e.g. "If any of these
-  checks fails with an error, the database coverage button turns yellow.
-  Open it to see which check failed and why."
-- [ ] `docs/output.md` / `README.md`: None — they don't describe button
+- [x] `spec/python/modules/flags.md` FLG-013 / new FLG-015: the `ERR`
+  rule is new behaviour, so it got a new ID, FLG-015 ("any `ERR`
+  sub-flag gives `5ERR`, level 2, whatever the others"), instead of being
+  folded into FLG-013. FLG-013 now applies when no sub-flag is `ERR`, and
+  its `ERR` exception for `5B` was removed (unreachable).
+- [x] `spec/python/modules/flags.md` FLG-D-002: noted that `ERR`
+  sub-flags are handled first by FLG-015. `spec/defects.md` FLG-D-002 and
+  `spec/decisions.md` D-16: unchanged, because the general level-0 rule
+  stays open.
+- [x] `spec/python/p6-report.md` P6-051: now cites FLG-013 and FLG-015
+  (planned as "None"; added so the requirement points at the error rule
+  too).
+- [x] `docs/src/understanding-the-analysis.md` "Assessment of database
+  coverage": added a plain-language paragraph; rendered into
+  `docs/understanding-the-analysis.html` with `scripts/dev/render_docs.py`.
+  The render also changed `docs/allowed-loci.html` (unrelated, stale
+  against config); that was reverted and recorded in `tasks/todo.md`.
+- [x] `docs/output.md` / `README.md`: None — they don't describe button
   colours.
-- [ ] `tasks/changelog.md`: "In the report, the database coverage button
-  is now yellow with 'The analysis could not be completed due to errors'
-  when any coverage check (5.1–5.3) failed, instead of grey like 'not
-  applicable' (task 21_flag5_error_warning, #376)".
-- [ ] Task status: done, brief moved to `tasks/completed/`, removed from
+- [x] `tasks/changelog.md`: line added (task 21_flag5_error_warning, #376).
+- [x] Task status: done, brief moved to `tasks/completed/`, removed from
   `tasks/active.md`.
 
 ## Completion criteria
