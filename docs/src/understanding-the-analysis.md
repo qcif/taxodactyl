@@ -378,6 +378,8 @@ For each target, three analyses may be performed:
     Analyses <code>5.2</code> and <code>5.3</code> are only run when the target is of rank genus or species. This is because there would be far too much data to analyse at higher ranks.
 </p>
 
+In the report, each target has one database coverage button. Its colour sums up the three analyses. If any of them fails with an error, the button is yellow, with the message "The analysis could not be completed due to errors". Open it to see which analyses did run, and why the others failed.
+
 ### Obtaining related species
 
 To obtain "species in genus" in analyses `5.2` and `5.3`, we use the GBIF API:

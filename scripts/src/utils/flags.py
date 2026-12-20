@@ -193,6 +193,12 @@ class Flag:
     def _post_process_flags(cls, flags, query, as_json, get_level):
         """Post-process flags to handle missing data and create summary flags.
         """
+        def get_value(flag):
+            """Get the value (e.g. 'A', 'NA', 'ERR') of the given flag."""
+            if as_json:
+                return flag['value']
+            return flag.value
+
         # Create a copy to avoid modifying the original
         processed_flags = flags.copy()
 
@@ -235,54 +241,69 @@ class Flag:
                     coverage_country = processed_flags[
                         FLAGS.DB_COVERAGE_RELATED_COUNTRY]
                     flag_5_3 = coverage_country[ttype][target]
-                    repr_flag_func = max
-                    if 0 in (
-                        get_level(flag_5_1),
-                        get_level(flag_5_2),
-                        get_level(flag_5_3),
-                    ):
-                        # If any of the flags are level 0, take that flag to
-                        # represent the analysis
-                        repr_flag_func = min
-                    repr_flag = repr_flag_func([
-                        flag_5_1,
-                        flag_5_2,
-                        flag_5_3,
-                    ], key=lambda x: get_level(x))
-                    repr_value = (
-                        repr_flag['value']
-                        if as_json
-                        else repr_flag.value
-                    )
-                    # An error means that coverage was not assessed at all,
-                    # and all-NA means it was not assessed by design (e.g.
-                    # a kingdom or family target), so don't replace either
-                    # with the "no locus" warning
-                    all_na = all(
-                        (f['value'] if as_json else f.value) == FLAGS.NA
-                        for f in (flag_5_1, flag_5_2, flag_5_3)
-                    )
-                    needs_special_flag = (
-                        get_level(repr_flag) < 2 and
-                        repr_value != FLAGS.ERROR and
-                        not all_na and
-                        not config.locus_was_provided_for(query)
-                    )
-                    if needs_special_flag:
-                        # If no locus provided, level should be 2
-                        # (warning) or higher, so provide a special flag
+                    sub_flags = (flag_5_1, flag_5_2, flag_5_3)
+                    sub_values = [get_value(f) for f in sub_flags]
+                    if FLAGS.ERROR in sub_values:
                         repr_flag = Flag(
                             FLAGS.DB_COVERAGE_ALL,
-                            value=FLAGS.B,
+                            value=FLAGS.ERROR,
                             target=target,
                             target_type=ttype,
                             query=query,
+                        )
+                        if as_json:
+                            repr_flag = repr_flag.to_json()
+                    else:
+                        repr_flag = cls._represent_assessed_coverage(
+                            sub_flags,
+                            sub_values,
+                            get_level,
+                            target,
+                            ttype,
+                            query,
                         )
                     db_coverage_all = processed_flags[FLAGS.DB_COVERAGE_ALL]
                     coverage_all_ttype = db_coverage_all[ttype]
                     coverage_all_ttype[target] = repr_flag
 
         return processed_flags
+
+    @classmethod
+    def _represent_assessed_coverage(
+        cls,
+        sub_flags,
+        sub_values,
+        get_level,
+        target,
+        target_type,
+        query,
+    ):
+        """Choose the summary flag 5 for 5.1-5.3 flags without errors.
+
+        Takes the highest level, or the lowest if any is level 0. If that is
+        below a warning and the query has no locus, returns flag 5B instead,
+        unless every sub-flag is NA (not assessed by design, e.g. a kingdom
+        or family target).
+        """
+        if 0 in (get_level(f) for f in sub_flags):
+            repr_flag = min(sub_flags, key=get_level)
+        else:
+            repr_flag = max(sub_flags, key=get_level)
+        all_na = all(value == FLAGS.NA for value in sub_values)
+        needs_no_locus_flag = (
+            get_level(repr_flag) < 2
+            and not all_na
+            and not config.locus_was_provided_for(query)
+        )
+        if needs_no_locus_flag:
+            return Flag(
+                FLAGS.DB_COVERAGE_ALL,
+                value=FLAGS.B,
+                target=target,
+                target_type=target_type,
+                query=query,
+            )
+        return repr_flag
 
     @classmethod
     def write(

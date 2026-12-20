@@ -14,6 +14,7 @@ config = Config()
 TAXON = 'Pandoravirus'
 CSV_NO_LOCUS = 'taxon,locus\nPandoravirus,NA\n'
 CSV_LOCUS = 'taxon,locus\nPandoravirus,COI\n'
+ERROR_OUTCOME = 'The analysis could not be completed due to errors'
 
 
 class FlagRollupTestCase(unittest.TestCase):
@@ -51,14 +52,33 @@ class FlagRollupTestCase(unittest.TestCase):
                 query_dir, flag_id, value, target=TAXON, target_type='pmi')
         return Flag.read(query_dir)['5']['pmi'][TAXON]
 
-    def test_error_without_locus_stays_an_error(self):
-        flag = self._roll_up(CSV_NO_LOCUS, 'ERR', 'ERR', 'ERR')
-        self.assertEqual(flag.level, 0)
-        self.assertEqual(flag.bs_class, 'secondary')
+    def assert_error_warning(self, flag):
+        """Assert that flag is the summary 5ERR warning."""
+        self.assertEqual(flag.flag_id, FLAGS.DB_COVERAGE_ALL)
+        self.assertEqual(flag.value, FLAGS.ERROR)
+        self.assertEqual(flag.level, 2)
+        self.assertEqual(flag.bs_class, 'warning')
+        self.assertEqual(flag.outcome, ERROR_OUTCOME)
 
-    def test_error_with_locus_is_neutral(self):
+    def test_all_errors_without_locus_is_a_warning(self):
+        flag = self._roll_up(CSV_NO_LOCUS, 'ERR', 'ERR', 'ERR')
+        self.assert_error_warning(flag)
+
+    def test_all_errors_with_locus_is_a_warning(self):
         flag = self._roll_up(CSV_LOCUS, 'ERR', 'ERR', 'ERR')
-        self.assertEqual(flag.bs_class, 'secondary')
+        self.assert_error_warning(flag)
+
+    def test_success_with_related_errors_is_a_warning(self):
+        flag = self._roll_up(CSV_LOCUS, 'A', 'ERR', 'ERR')
+        self.assert_error_warning(flag)
+
+    def test_error_outranks_danger(self):
+        flag = self._roll_up(CSV_LOCUS, 'C', 'ERR', 'A')
+        self.assert_error_warning(flag)
+
+    def test_error_outranks_not_assessed(self):
+        flag = self._roll_up(CSV_LOCUS, 'A', 'ERR', 'NA')
+        self.assert_error_warning(flag)
 
     def test_success_without_locus_is_still_a_warning(self):
         flag = self._roll_up(CSV_NO_LOCUS, 'A', 'A', 'A')

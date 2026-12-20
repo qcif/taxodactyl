@@ -11,6 +11,7 @@ id,name,value,explanation,outcome,level
 4,Supporting publications,B,Matching sequence records for this species have only 1-5 independent sources,Reference sequence sources lack diversity and may therefore be unreliable,2
 5,Database coverage,NA,Criteria to perform this analysis were not met,Database coverage could not be assessed for this taxon.,0
 5,Database coverage,B,Locus was not provided for this sample,Database coverage could not be fully assessed for this taxon.,2
+5,Database coverage,ERR,One or more database coverage analyses could not be completed. Please see error messages displayed in the Database Coverage report,The analysis could not be completed due to errors,2
 5.1,Database representation for target taxon,A,The given locus for this taxon is well represented in reference database (>5 entries),The reference data supports this taxon well,1
 5.1,Database representation for target taxon,B,The given locus for this taxon has limited representation in reference database (≤5 entries),The reference data has some support for this taxon,2
 5.1,Database representation for target taxon,C,The given locus for this taxon is not present in reference database (0 entries),The reference data are likely to be unreliable for this species,3
