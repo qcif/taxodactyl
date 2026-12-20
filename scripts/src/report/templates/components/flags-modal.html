@@ -5,7 +5,9 @@
     <div class="modal-content">
       <div class="modal-header">
         <h5 class="modal-title print-hide" id="flagsModalLabel">Flag definitions</h5>
-        <h2 class="print-only">Appendix — Flag definitions</h2>
+        {% if appendix_number is defined %}
+        <h2 class="print-only">Appendix {{ appendix_number.flags }} — Flag definitions</h2>
+        {% endif %}
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">

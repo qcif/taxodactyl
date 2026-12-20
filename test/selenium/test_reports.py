@@ -88,18 +88,28 @@ def test_print_report(driver, reports_dir, tmp_path):
         ]
         assert all(pane.is_displayed() for pane in panes)
         assert not driver.find_element(By.ID, "mainTabs").is_displayed()
+        flag_buttons = driver.find_elements(By.CSS_SELECTOR, "button.print-static")
+        assert flag_buttons and all(button.is_displayed() for button in flag_buttons)
         assert [
             element.text for element in driver.find_elements(
-                By.CSS_SELECTOR, ".print-appendix h2"
+                By.CSS_SELECTOR,
+                ".print-appendix-list > h2, .print-appendix-group > h2,"
+                " .print-appendix h2.print-only",
             )
-        ] == ["Appendix — BLAST hits", "Appendix — Flag definitions"]
+        ] == [
+            "List of appendices",
+            "Appendix 1 — Database coverage reports",
+            "Appendix 2 — Publication assessments",
+            "Appendix 3 — BLAST hits",
+            "Appendix 4 — Flag definitions",
+        ]
         assert all(row.is_displayed() for row in rows)
         assert [row.find_element(By.CSS_SELECTOR, "td:nth-child(2)").text
                 for row in rows] == report_data["accessions"]
 
         for role, selector, names in (
-            ("Candidate", "#results-candidate-species [id^='candidate-']", report_data["candidate"]),
-            ("Taxon of Interest", "#toi-coverage-panels [id^='toi-']", report_data["toi"]),
+            ("Candidate", "#appendix-coverage [id^='candidate-']", report_data["candidate"]),
+            ("Taxon of Interest", "#appendix-coverage [id^='toi-']", report_data["toi"]),
         ):
             panels = driver.find_elements(By.CSS_SELECTOR, f"{selector}.print-panel")
             assert panels and all(panel.is_displayed() for panel in panels)
@@ -107,7 +117,7 @@ def test_print_report(driver, reports_dir, tmp_path):
                 f"Database coverage of {role} {name}" for name in names
             } for panel in panels)
         publication_panels = driver.find_elements(
-            By.CSS_SELECTOR, "#results-candidate-species [id^='publicationsModal-'].print-panel"
+            By.CSS_SELECTOR, "#appendix-publications [id^='publicationsModal-'].print-panel"
         )
         assert publication_panels and all(panel.is_displayed() for panel in publication_panels)
 

@@ -341,7 +341,7 @@ tr.interactive.active {
   .workflow-report .modal-backdrop,
   .workflow-report .tooltip,
   .workflow-report .info-badge,
-  .workflow-report button:not(.accordion-button),
+  .workflow-report button:not(.accordion-button):not(.print-static),
   .workflow-report #saveButton,
   .workflow-report #mainTabs,
   .workflow-report footer,
@@ -388,7 +388,11 @@ tr.interactive.active {
     break-after: avoid;
   }
 
-  .workflow-report .print-appendix {
+  .workflow-report #mainTabsContent > .tab-pane ~ .tab-pane,
+  .workflow-report .print-appendix-list,
+  .workflow-report .print-appendix-group,
+  .workflow-report .print-appendix,
+  .workflow-report .print-appendix-group .print-panel ~ .print-panel {
     break-before: page;
   }
 
@@ -503,6 +507,11 @@ tr.interactive.active {
 
   .workflow-report #blastHitsModal tr.interactive {
     background: transparent;
+  }
+
+  .workflow-report button.print-static {
+    pointer-events: none;
+    box-shadow: none;
   }
 
   .workflow-report .print-note {

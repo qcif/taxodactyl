@@ -85,14 +85,16 @@ not the current repo).
 |---|---|---|---|
 | 1 | "1. Inputs" | `overview.html` | Wall-time panel (`walltime.html`); a plain-language paragraph explaining what the report is; `inputs.html` — sample metadata table, plus "Workflow parameters" and "Software versions" modals (the P6-D-001 unfiltered-params surface). |
 | 2 | "2. Overview" | `results-summary.html` | Headline result alert (species/"Inconclusive", `bs_class` colour, Flag 1 badge — with the "pending verification of reference data" caveat text when `sources_verified` is false, P6-010); a "Matching species: Strong / Moderate / Weak" badge row (`candidates.hit_counts`); three sub-tables (`conclusions/candidates-table.html`, `pmi-table.html`, `toi-table.html`); subjective textarea #1. |
-| 3 | "3. Candidates" | `results/1-candidate-species.html` | Flag 1 banner; the candidate-screening criteria table rendered from P6's own `config.criteria.*` (`alignment_min_nt`, `alignment_min_q_coverage`, `alignment_min_identity`, `alignment_min_identity_strict`). These are **not** guaranteed to be the thresholds P3 applied: `REPORT` forwards none of the overrides, so P6 shows defaults (P6-D-010); the candidate species table; modals for BLAST hits (`1a-blast-hits-modal.html` — selecting a hit shows the alignment of **every** HSP, each headed `HSP i/n` with its length, identity, e-value and bitscore, highlights the row and sets its taxonomy, P6-007), BOLD hits (`1b-bold-hits-modal.html`), the distance tree (`1c-distance-tree-modal.html`), and source diversity (`3-source-diversity-modal.html`). |
+| 3 | "3. Candidates" | `results/1-candidate-species.html` | Flag 1 banner; the candidate-screening criteria table rendered from P6's own `config.criteria.*` (`alignment_min_nt`, `alignment_min_q_coverage`, `alignment_min_identity`, `alignment_min_identity_strict`). These are **not** guaranteed to be the thresholds P3 applied: `REPORT` forwards none of the overrides, so P6 shows defaults (P6-D-010); the candidate species table; modals for BLAST hits (`1a-blast-hits-modal.html` — selecting a hit shows the alignment of **every** HSP, each headed `HSP i/n` with its length, identity, e-value and bitscore, highlights the row and sets its taxonomy, P6-007), BOLD hits (`1b-bold-hits-modal.html`), the distance tree (`1c-distance-tree-modal.html`), and source diversity (`3-source-diversity-modal.html`, rendered in `appendices.html`). |
 | 4 | "4. Taxa of Interest" | `results/2-taxa-of-interest.html` | Per-TOI detection table (Flag 2). |
 | 5 | "5. Conclusions" | `conclusions.html` | `conclusion-checklist.html` — a fixed analyst checklist of yes/no prompts (e.g. "Species ID is sufficiently genetically distinct from other candidate species", "Database coverage is sufficient to rule out other species in genus"), shown conditionally based on earlier answers; a free-text "Concluding remarks" textarea; an "Analyst notes" section that aggregates every subjective textarea from every tab into a read-only summary on tab click (`save-report.js`-adjacent inline script); `taxonomy-check.html`. |
 
 Shared, not inside any tab: `candidateTaxonomyModal` (full lineage for a
-clicked candidate accession, `content-tabs.html`), `save-modal.html`,
-`flags-modal.html` and `error-modal.html`. The TOI coverage dialogs follow
-the TOI tab and both the Overview and TOI tabs can open them.
+clicked candidate accession, `content-tabs.html`), `save-modal.html` and
+`error-modal.html`. `appendices.html` follows the tabs and holds every P5
+coverage dialog (PMI, candidates, TOIs), the P4 source diversity dialogs,
+the BLAST hits dialog and `flags-modal.html`. Buttons in any tab open them
+by ID.
 
 | ID | Requirement |
 |---|---|
@@ -102,12 +104,19 @@ the TOI tab and both the Overview and TOI tabs can open them.
 
 ### 2a.3 Browser print and Save as PDF
 
-Print lays out all five tabs in order, with P4 publications and P5 coverage
-beside the associated candidate, taxon of interest or preliminary morphology
-ID. Related-species counts print as tables that can span pages. The BLAST hit
-table prints in an appendix when hits are available, followed by the flag
-definitions. The appendix includes all rendered hits regardless of the active
-screen filter.
+Print lays out the five tabs in order, each from a new page, then a list of
+appendices and the appendices themselves, each from a new page:
+
+1. Database coverage reports (P5): preliminary morphology ID, then each
+   candidate, then each taxon of interest, one report per page.
+2. Publication assessments (P4): one report per candidate.
+3. BLAST hits: every rendered hit, regardless of the active screen filter.
+4. Flag definitions.
+
+An appendix that has no content is left out and the later ones renumber; for
+example, a BOLD report has no BLAST hits appendix. Tables in the tabs point
+to the appendix number beside their dialog buttons. Related-species
+counts print as tables that can span pages.
 
 Labelled static boxes show the current Yes/No selections and the applicable
 follow-up questions. Unanswered choices stay empty. Entered notes print in

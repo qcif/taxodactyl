@@ -1,5 +1,4 @@
 {% from 'macros/blast-link.html' import render_blast_link %}
-{% from "macros/db-coverage-target-modal.html" import render_target_modal %}
 
 {% set flags = conclusions.flags %}
 {% set taxon = metadata.preliminary_id %}
@@ -77,7 +76,7 @@
           style="display: inline-block;"
         >
           <button
-            class="btn btn-{{ flag.bs_class }} p-0 my-1"
+            class="btn btn-{{ flag.bs_class }} p-0 my-1 print-static"
             data-bs-toggle="modal"
             data-bs-target="#{{ target_id }}Modal"
             type="button"
@@ -85,7 +84,7 @@
           >
             {{ render_level_icon(flag.level) }}
           </button>
-          <span class="print-only">See coverage below</span>
+          <span class="print-only">See Appendix {{ appendix_number.coverage }}</span>
         </div>
       </td>
       <td>
@@ -105,20 +104,3 @@
     </tr>
   </tbody>
 </table>
-
-{% set modal_context = {
-  'data': db_coverage.full.pmi[taxon],
-  'target_id': target_id,
-  'target_taxon': taxon,
-  'target_type': 'pmi',
-  'target_type_text': "Preliminary Morphology ID",
-  'flags': flags,
-  'metadata': metadata,
-  'error_log': error_log,
-  'error_locations': error_locations,
-  'config': config,
-  'tois_detected': {},
-  'locus_provided': locus_provided,
-  'ncbi_taxonomy_url': db_coverage.ncbi_urls[taxon]['taxonomy'],
-} %}
-{{ render_target_modal(modal_context) }}

@@ -36,7 +36,7 @@
 
   <div class="tab-pane fade" id="results-summary" role="tabpanel" aria-labelledby="results-summary-tab">
     <h2 class="print-only">Results overview</h2>
-    <p class="print-only">See the Flag definitions appendix for the meaning of each flag.</p>
+    <p class="print-only">See Appendix {{ appendix_number.flags }} for the meaning of each flag.</p>
     {% include "components/results-summary.html" %}
   </div>
 
@@ -46,11 +46,6 @@
 
   <div class="tab-pane fade" id="results-taxa-of-interest" role="tabpanel" aria-labelledby="taxa-of-interest-tab">
     {% include "components/results/2-taxa-of-interest.html" %}
-  </div>
-
-  {# The Overview and TOI tabs both open these dialogs. #}
-  <div id="toi-coverage-panels">
-    {% include "components/results/toi-modals.html" %}
   </div>
 
   <div class="tab-pane fade" id="conclusions" role="tabpanel" aria-labelledby="conclusions-tab">
