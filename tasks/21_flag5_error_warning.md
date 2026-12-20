@@ -299,3 +299,86 @@ checks that were skipped or unavailable.
 - The `as_json=True` path of `Flag.read` has no production caller; keep
   it consistent (`to_json()`) but it is only exercised if a test covers
   it.
+
+## Outcomes
+
+Implementation completed 2026-12-21 on branch `task-21-flag5-error-warning`
+(worktree `.worktrees/task-21-flag5-error-warning`).
+
+**Implementation status:** done. **Manual validation status:** pending
+(Selenium handoff below).
+
+### Completed work
+
+- `scripts/config/flags.csv`: new row `5ERR`, level 2, outcome "The
+  analysis could not be completed due to errors". No quoting needed (no
+  commas in fields).
+- `scripts/src/utils/flags.py`: in `Flag._post_process_flags`, any `ERR`
+  among 5.1/5.2/5.3 now gives summary `5ERR` (converted with `to_json()`
+  when `as_json`). The existing highest/lowest-level rule and the `5B`
+  "no locus" rule moved, unchanged apart from dropping the now-unreachable
+  `ERR` exclusion, into a new classmethod
+  `Flag._represent_assessed_coverage`. A local `get_value` helper reads a
+  flag's value in both object and JSON form.
+- `scripts/tests/test_flags_coverage.py`: the two all-`ERR` tests now
+  expect `5ERR` warning (renamed to
+  `test_all_errors_without_locus_is_a_warning` /
+  `test_all_errors_with_locus_is_a_warning`); added
+  `test_success_with_related_errors_is_a_warning` (A/ERR/ERR, the issue's
+  case), `test_error_outranks_danger` (C/ERR/A) and
+  `test_error_outranks_not_assessed` (A/ERR/NA). Each checks flag id,
+  value, level, `bs_class` and outcome text. Other tests unchanged.
+- Templates: unchanged, as planned.
+
+### Deviations
+
+- Brief step 2 said to keep the change inline. Adding the `ERR` branch
+  inline would have nested the existing rule another level, past the
+  79-character limit, so the non-error branch moved into
+  `_represent_assessed_coverage`. Behaviour is the same: same flag order,
+  and `min`/`max` still return the first flag on ties.
+- The main checkout has no `scripts/venv`. Checks used
+  `.worktrees/task-20-blast-hit-missing-taxonomy/scripts/venv` (a plain
+  venv with no extra environment variables; dependencies are unchanged
+  since task 20).
+
+### Validation (checks actually run)
+
+1. Unit tests, baseline on the branch before edits: 306 run, OK
+   (1 skipped).
+2. New/changed tests before the code change: 5 of 9 in
+   `tests.test_flags_coverage` failed, as expected (they detect the bug).
+3. After the change: `tests.test_flags_coverage` 9/9 OK; full suite
+   (`GENBANK_CONCURRENCY_TEST=0 PYTHONPATH=scripts python -m unittest
+   discover -s scripts/tests -p 'test*.py' -b`) 309 run, OK (1 skipped).
+4. Lint: `/home/cameron/.local/envs/claude/bin/flake8 --isolated
+   scripts/src/utils/flags.py scripts/tests/test_flags_coverage.py`, clean
+   before and after (no pre-existing findings). `git diff --check` clean.
+   No Nextflow changes, so no `nextflow lint`.
+5. CSV check: `flags.csv` loads (covered by the unit tests).
+6. Rendered report (Validation step 4): the database coverage mode
+   fixture `scripts/tests/test-data/coverage_report` (target *Aphididiae*,
+   5.1/5.2/5.3 all `ERR`) was rendered with `main` and with this branch,
+   in scratch copies:
+   - before: `/tmp/claude-1000/s/058672139577/scratchpad/render/before/report_coverage_2026-12-21_09_00_00.html`
+   - after: `/tmp/claude-1000/s/058672139577/scratchpad/render/after/report_coverage_2026-12-21_09_00_00.html`
+   The only differences: the *Aphididiae* button changes from
+   `btn btn-secondary` (dash icon) to `btn btn-warning` (exclamation
+   icon), and the flag definitions table gains the `5ERR` row. A
+   per-query report (where the button tooltip shows the outcome text) was
+   not rendered: no local per-query output with `ERR` flags exists, and
+   the integration tests need live APIs. The tooltip text is covered by
+   the unit tests' `outcome` assertion.
+7. Diff review: changes limited to `scripts/config/flags.csv`,
+   `scripts/src/utils/flags.py`, `scripts/tests/test_flags_coverage.py`
+   and this brief; checked against `AGENTS.md` writing standards (new
+   method and helper have docstrings; no history comments).
+
+### Pending manual review (user)
+
+- Selenium (CI, `nf-test` label): expect `14_Scenario_02`
+  (*Phyllocnistinae sp. BOLD:ABZ3983*) and
+  `7_barcode84_contig1_PE250203-B_REP1_KAPA` (*Lycaenidae sp. SSG-2014a*)
+  `database_coverage` → `targets` state to change from `[unavailable]` to
+  `[warning]`. The user reviews and updates those expected YAMLs. Not
+  marked passed.
