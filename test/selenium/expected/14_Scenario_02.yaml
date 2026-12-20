@@ -189,7 +189,7 @@ components:
     value:
     - - taxon: Diptera
         cells:
-        - '1307256'
+        - '1307226'
         - '-'
         - '[unavailable]'
         - NCBI BLAST
@@ -312,7 +312,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '1307256'
+      - '1307226'
     - id: flag_text2
       type: list
       value:

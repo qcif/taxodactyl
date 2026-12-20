@@ -396,13 +396,15 @@ Implementation completed 2026-12-21 on branch `task-21-flag5-error-warning`
   `test/selenium/testkit.py promote <N> -d <unzipped reports>` (Selenium
   venv created at `test/selenium/venv`, gitignored). A `--yes` preview on
   a scratch copy listed every change first. Only the state changes were
-  accepted. Declined: `14_Scenario_02` PMI *Diptera* DB record count
+  accepted at first. `14_Scenario_02` PMI *Diptera* DB record count
   1307256 → 1307226 (`overview_tab.target_rows` and
-  `database_coverage.record_count`), which is live-data drift within the
-  ±10% tolerance and unrelated to this task, so the existing expected
-  number is kept. Promotion also bumped each fixture's `date:`, moved an
+  `database_coverage.record_count`) is live-data drift within the
+  ±10% tolerance; it was declined at first, then promoted at the
+  user's request (2026-12-21). Promotion also bumped each fixture's `date:`, moved an
   unchanged `row_count` entry (schema round-trip), and replaced the four
   reference HTMLs in `test/selenium/expected/reports/` with the CI
   reports.
 - After promotion, `pytest test_reports.py --dir <unzipped reports> -k
   "Scenario_02 or barcode_73 or barcode84 or barcode_90"`: 4 passed.
+- After promoting the *Diptera* drift: `pytest test_reports.py --dir
+  <unzipped reports> -k Scenario_02`: 1 passed.
