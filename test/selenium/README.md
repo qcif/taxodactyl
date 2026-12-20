@@ -41,10 +41,10 @@ pytest test_reports.py -v --dir /path/to/my/html_reports/
 
 `--dir` (long form: `--reports-dir`) is **required** — the framework won't run without an explicit reports directory. This forces you to state whether you're validating fresh workflow output or self-testing the framework itself.
 
-To self-test the framework against the checked-in reference reports:
+To self-test the screen-mode checks against the checked-in reference reports:
 
 ```bash
-pytest test_reports.py -v --dir expected/reports/
+pytest test_reports.py -v -k "not test_print_report" --dir expected/reports/
 ```
 
 Each `.yaml` file in [expected/](expected/) is picked up automatically and run as a separate parametrised test case. Reports are matched to fixtures by `sample_id`, so timestamps and prefixes in the report filenames don't need to line up with the fixtures.

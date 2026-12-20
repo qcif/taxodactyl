@@ -1,6 +1,17 @@
 {% from "macros/alert-level-icon.html" import render_level_icon %}
 {% from "macros/error-message.html" import render_error_message %}
 
+{% macro print_counts(counts) %}
+<table class="table print-only">
+  <thead><tr><th>Species</th><th>Reference sequences</th></tr></thead>
+  <tbody>
+    {% for species, count in counts | dictsort %}
+    <tr><td><em>{{ species }}</em></td><td>{{ count }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endmacro %}
+
 {% macro render_target_modal(context) %}
 
 {% set flag_5_1 = context.flags['5.1'][context.target_type][context.target_taxon] %}
@@ -13,7 +24,7 @@
   )
 %}
 
-<div class="modal fade" id="{{ context.target_id }}Modal" tabindex="-1" aria-hidden="true">
+<div class="modal fade print-panel" id="{{ context.target_id }}Modal" tabindex="-1" aria-hidden="true">
   <div class="modal-dialog modal-xl">
     <div class="modal-content">
       <div class="modal-header">
@@ -315,7 +326,10 @@
                       {% endif %}
                     </p>
 
-                    <div class="verticalScrollChart" id="dbcov-plot-related-{{ context.target_id }}"></div>
+                    <div class="verticalScrollChart print-hide" id="dbcov-plot-related-{{ context.target_id }}"></div>
+                    {% if not context.coverage_mode %}
+                      {{ print_counts(context.data.related) }}
+                    {% endif %}
 
                     <script>
                       document.addEventListener('DOMContentLoaded', function() {
@@ -447,7 +461,10 @@
                         {% endif %}
                       </p>
 
-                      <div class="verticalScrollChart" id="dbcov-plot-relatedCountry-{{ context.target_id }}"></div>
+                      <div class="verticalScrollChart print-hide" id="dbcov-plot-relatedCountry-{{ context.target_id }}"></div>
+                      {% if not context.coverage_mode %}
+                        {{ print_counts(context.data.country) }}
+                      {% endif %}
 
                       <script>
                         document.addEventListener('DOMContentLoaded', function() {

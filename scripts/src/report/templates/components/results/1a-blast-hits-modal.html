@@ -1,10 +1,11 @@
 {% from "macros/info-badge.html" import info_badge %}
 
-<div class="modal fade" id="blastHitsModal" tabindex="-1">
+<div class="modal fade print-panel print-appendix" id="blastHitsModal" tabindex="-1">
   <div class="modal-dialog modal-xxl">
     <div class="modal-content">
       <div class="modal-header">
-        <h5 class="modal-title">BLAST search results</h5>
+        <h5 class="modal-title print-hide">BLAST search results</h5>
+        <h2 class="print-only">Appendix — BLAST hits</h2>
         <button
           type="button"
           class="btn-close"
@@ -17,45 +18,47 @@
           This table shows all results that were returned by the BLAST search.
             Each row represents a reference sequence that matched the query
             sequence.
-          Use <code>CTRL+F</code> to search the table, and click table headers
+          <span class="print-hide">Use <code>CTRL+F</code> to search the table, and click table headers
             to sort by column. Click on a row to show the corresponding BLAST
-            alignment and taxonomy information in the bottom panes.
+            alignment and taxonomy information in the bottom panes.</span>
         </p>
-        <div class="mb-3" style="max-height: 35vh; overflow-y: auto; border-bottom: 1px solid lightgray;">
+        <div class="mb-3 print-scroll" style="max-height: 35vh; overflow-y: auto; border-bottom: 1px solid lightgray;">
           <table class="table tight font-small sortable freeze-header">
             <thead class="no-wrap">
-              <th class="text-center" data-sort-method="number">
-                Rank
-                {{ info_badge("The hit rank determined in the BLAST program output.") }}
-              </th>
-              <th>
-                Accession
-                {{ info_badge("The NCBI accession number for the reference sequence record. Click to view on NCBI.") }}
-              </th>
-              <th>
-                Hit subject
-                {{ info_badge("A description of the NCBI sequence record (information provided by the sequence submitter).") }}
-              </th>
-              <th class="text-center" data-sort-method="number">
-                Align length
-                {{ info_badge("The proportion of nucleotides that match between the query and reference sequence.") }}
-              </th>
-              <th class="text-center" data-sort-method="number">
-                Identity
-                {{ info_badge("The proportion of nucleotides that match between the query and reference sequence.") }}
-              </th>
-              <th class="text-center" data-sort-method="number">
-                Bitscore
-                {{ info_badge("A match score calculated by the BLAST algorithm based on the number of matches,mismatches and gaps in the sequence alignment.") }}
-              </th>
-              <th class="text-center" data-sort-method="number" style="white-space: nowrap;">
-                E-value
-                {{ info_badge("A measure of likelihood that the match is due to random chance. A value of zero is an excellent match.") }}
-              </th>
-              <th class="text-center" data-sort-method="number">
-                Query coverage
-                {{ info_badge("The proportion of the sample DNA sequence that must be matched by the hit sequence.") }}
-              </th>
+              <tr>
+                <th class="text-center" data-sort-method="number">
+                  Rank
+                  {{ info_badge("The hit rank determined in the BLAST program output.") }}
+                </th>
+                <th>
+                  Accession
+                  {{ info_badge("The NCBI accession number for the reference sequence record. Click to view on NCBI.") }}
+                </th>
+                <th>
+                  Hit subject
+                  {{ info_badge("A description of the NCBI sequence record (information provided by the sequence submitter).") }}
+                </th>
+                <th class="text-center" data-sort-method="number">
+                  Align length
+                  {{ info_badge("The proportion of nucleotides that match between the query and reference sequence.") }}
+                </th>
+                <th class="text-center" data-sort-method="number">
+                  Identity
+                  {{ info_badge("The proportion of nucleotides that match between the query and reference sequence.") }}
+                </th>
+                <th class="text-center" data-sort-method="number">
+                  Bitscore
+                  {{ info_badge("A match score calculated by the BLAST algorithm based on the number of matches,mismatches and gaps in the sequence alignment.") }}
+                </th>
+                <th class="text-center" data-sort-method="number" style="white-space: nowrap;">
+                  E-value
+                  {{ info_badge("A measure of likelihood that the match is due to random chance. A value of zero is an excellent match.") }}
+                </th>
+                <th class="text-center" data-sort-method="number">
+                  Query coverage
+                  {{ info_badge("The proportion of the sample DNA sequence that must be matched by the hit sequence.") }}
+                </th>
+              </tr>
             </thead>
             {% for hit in hits %}
             {% set hit_taxonomy = hits_taxonomy.get(hit.accession) %}
@@ -84,7 +87,7 @@
           </table>
         </div>
 
-        <div class="d-flex justify-content-around">
+        <div class="d-flex justify-content-around print-hide">
           <div style="flex: 1.5; margin-right: 2rem;">
             <p class="lead">
               Selected alignment

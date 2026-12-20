@@ -116,7 +116,8 @@
 <div class="my-5">
   <h3>Candidate species</h3>
 
-  <div class="mb-3" style="max-height: 500px; overflow-y: auto;">
+  {% set coverage = namespace(by_taxon={}) %}
+  <div class="mb-3 print-scroll" style="max-height: 500px; overflow-y: auto;">
     <table class="table table-striped freeze-header sortable">
 
       {% set flags = conclusions.flags %}
@@ -237,6 +238,7 @@
           >
             {{ render_level_icon(flag.level) }}
           </button>
+          <span class="print-only">See coverage below</span>
 
           {% set modal_context = {
             'data': db_coverage.full.candidate[taxon],
@@ -253,10 +255,10 @@
             'locus_provided': locus_provided,
             'ncbi_taxonomy_url': db_coverage.ncbi_urls[taxon]['taxonomy'],
           } %}
-          {{ render_target_modal(modal_context) }}
+          {% set _ = coverage.by_taxon.update({taxon: render_target_modal(modal_context)}) %}
+          {% endif %}
 
         </td>
-        {% endif %}
         <td class="text-center">
           {% set pub_modal_id = 'publicationsModal-' + taxon | css_hash %}
           {% if aggregated_sources and aggregated_sources.get(taxon) %}
@@ -273,6 +275,7 @@
             >
               <strong>{{ src_groups|length }}</strong>
             </button>
+            <span class="print-only">{{ src_groups | length }}</span>
           {% else %}
             <span
               class="badge bg-secondary px-2"
@@ -297,12 +300,13 @@
     </table>
   </div>
 
-  <!-- Publications Modals -->
+  <!-- Supporting reports -->
   {% for candidate in candidates.species %}
   {% set taxon = candidate.species %}
   {% set pub_modal_id = 'publicationsModal-' + taxon | css_hash %}
   
   {% include "components/results/3-source-diversity-modal.html" %}
+  {{ coverage.by_taxon.get(taxon, "") }}
   {% endfor %}
 
   {% if hits | length %}
@@ -327,7 +331,7 @@
     {% if bold %}
       {% include "components/results/1b-bold-hits-modal.html" %}
     {% else %}
-      {% include "components/results/1a-blast-hits-modal.html" %}
+      <p class="print-only">See the BLAST hits appendix for the full hit table.</p>
     {% endif %}
     
     {% if tree_nwk_str %}

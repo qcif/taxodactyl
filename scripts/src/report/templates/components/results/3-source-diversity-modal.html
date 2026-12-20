@@ -14,7 +14,7 @@
    - url_from_accession: Function to generate URLs from accessions
 #}
 
-<div class="modal fade" id="{{ pub_modal_id }}" tabindex="-1" aria-labelledby="{{ pub_modal_id }}Label" aria-hidden="true">
+<div class="modal fade print-panel" id="{{ pub_modal_id }}" tabindex="-1" aria-labelledby="{{ pub_modal_id }}Label" aria-hidden="true">
   <div class="modal-dialog modal-xl">
     <div class="modal-content">
       <div class="modal-header">
@@ -157,7 +157,7 @@
 
                   {% set remaining_publications = ns.counter - 2 %}
                   {% if remaining_publications > 0 %}
-                  <tr>
+                  <tr class="print-hide">
                     <td colspan="5">
                       <a href="javascript:void(0);" onclick="togglePublicationsCollapse(this);">
                         <span class="toggle-collapse">Show</span>

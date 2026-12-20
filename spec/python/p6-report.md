@@ -91,13 +91,27 @@ not the current repo).
 
 Shared, not inside any tab: `candidateTaxonomyModal` (full lineage for a
 clicked candidate accession, `content-tabs.html`), `save-modal.html`,
-`flags-modal.html`, `error-modal.html`, `results/toi-modals.html`.
+`flags-modal.html` and `error-modal.html`. The TOI coverage dialogs follow
+the TOI tab and both the Overview and TOI tabs can open them.
 
 | ID | Requirement |
 |---|---|
 | P6-005 | Tab 3's screening-criteria table MUST show the thresholds P3 actually applied: an operator who overrides `--min_nt`, `--min_q_coverage`, `--min_identity` or `--min_identity_strict` sees the override reflected in every report. **Currently violated (P6-D-010):** the template reads `config.criteria.*` at render time, but `REPORT` (`modules/report/main.nf`) does not forward these params and `p6_report.py` does not accept them, so P6 renders its own defaults. For example, `--min_nt 500` filters at 500 bp in P3 while the report displays 300 bp. |
 | P6-006 | The analyst checklist (`conclusion-checklist.html`) is **not** read back into any flag or stored output — it only toggles which follow-up questions are shown and feeds the "Analyst notes" summary via `save-report.js`; it has no effect on `candidates.json`, flags, or any other machine-readable file. |
 | P6-007 | Selecting a row in the BLAST hits modal MUST show that hit's alignment, highlight the row and set all eight taxonomy ranks. A rank with no value, or a hit whose `hits_taxonomy` entry is `None`, shows `No data`. Taxonomy from a previously selected hit MUST NOT remain on screen. |
+
+### 2a.3 Browser print and Save as PDF
+
+Print lays out all five tabs in order, with P4 publications and P5 coverage
+beside the associated candidate, taxon of interest or preliminary morphology
+ID. Related-species counts print as tables that can span pages. The BLAST hit
+table prints in an appendix when hits are available, followed by the flag
+definitions. The appendix includes all rendered hits regardless of the active
+screen filter.
+
+Labelled static boxes show the current Yes/No selections and the applicable
+follow-up questions. Unanswered choices stay empty. Entered notes print in
+full, including in an HTML copy reopened after saving.
 
 ## 3. Render context (data contract)
 
