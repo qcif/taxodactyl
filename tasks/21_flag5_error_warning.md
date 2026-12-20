@@ -1,0 +1,301 @@
+# Task 21 — Show database coverage errors as a yellow warning
+
+**Status:** active
+**Priority:** medium (an analyst can skip a coverage check that only
+partly ran, because the button looks "not applicable")
+**Issue:** [#376 — Db coverage: 5.1 flag assessed + 5.2/5.3 not assessed (ERR) shows cumulative db coverage as greyed out](https://github.com/qcif/taxodactyl/issues/376)
+**Close-out:** with-code
+**Implementation authorization:** granted 2026-12-21 (user invoked speckit-implement 21)
+**Scope:** Change how summary Flag 5 is worked out from flags 5.1, 5.2 and
+5.3 (FLG-013) so that any `ERR` sub-flag gives a new summary value `5ERR`:
+level 2 (yellow, `warning`) with the tooltip "The analysis could not be
+completed due to errors". `ERR` always wins, even over a danger sub-flag
+(user decision 2026-12-21). Out of scope: the levels of `5.1ERR`, `5.2ERR`
+and `5.3ERR` themselves (they stay level 0, grey, inside the coverage
+modal); the wider level-0 aggregation question in decision D-16 /
+FLG-D-002 (e.g. 5.1C + 5.3C), which stays open; report template changes;
+Selenium fixture updates (user-owned).
+**Source material:**
+- Issue #376 and its comments (a reviewer suggested orange/warning,
+  like the "no locus" `5B` case).
+- Example report from the user:
+  `/home/cameron/Downloads/wf2-nftest-20261216/report_Scenario_02_2026-12-15_22_07_28.html`.
+  In tab "Candidates", the database coverage button for candidate
+  *Phyllocnistinae sp. BOLD:ABZ3983* (the issue text says
+  "Phyllocnistidae", but the report's taxon is Phyllocnistinae) is
+  `btn btn-secondary` with title "The analysis could not be completed
+  because an error occurred". Its modal shows 5.1 green (A), 5.2 and 5.3
+  grey (ERR).
+- `spec/python/modules/flags.md` §2 (catalogue) and FLG-013;
+  `spec/decisions.md` D-16; `spec/defects.md` FLG-D-002.
+- No Spec Kit feature directory is used; this brief is based on `spec/`
+  and the source files directly. `tasks/todo.md` has no item for this.
+
+## Overview
+
+Each database coverage target (candidate, preliminary ID or taxon of
+interest) has three checks: 5.1, 5.2 and 5.3. The report rolls these up
+into one coloured button, "Flag 5", which opens the coverage details.
+
+Today, if any check has level 0 (grey), the roll-up picks the *lowest*
+level. An error (`ERR`) is level 0, so one failed check turns the whole
+button grey, the same colour as "not applicable". Users then don't open
+it, even though 5.1 may have a useful result and the errors need reading.
+
+The fix: if any of 5.1/5.2/5.3 is `ERR`, Flag 5 becomes a new value
+`5ERR`, which is yellow (warning), with the tooltip "The analysis could
+not be completed due to errors". This is a small change in
+`scripts/src/utils/flags.py` plus one new row in `scripts/config/flags.csv`.
+No template changes are needed: the buttons already take their colour,
+icon and tooltip from the summary flag.
+
+Decided: `ERR` wins even when another check is danger (red). Still open,
+and not part of this task: the general level-0 rule (D-16 / FLG-D-002).
+
+## Preconditions
+
+- Check the current branch first (`git branch --show-current`); don't
+  assume `main`. Work on a task branch/worktree as speckit-implement sets
+  up.
+- `source scripts/venv/bin/activate` before running Python.
+- Implementation must not start until the user explicitly asks for it.
+
+## Objective
+
+For every target type (`candidate`, `pmi`, `toi`) and in both report modes
+(per-query report and database coverage mode report, P6-051), the summary
+Flag 5 for a target is:
+
+1. `5ERR` (level 2, `warning`) if **any** of 5.1, 5.2, 5.3 has value
+   `ERR`, regardless of the other two values.
+2. Otherwise, the current rule, unchanged: highest level of the three, or
+   the lowest if any is level 0; then `5B` if the chosen level is < 2, the
+   query has no locus, and not all three are `NA`.
+
+Expected examples (independent of the code, derived from the rule):
+
+| 5.1 | 5.2 | 5.3 | Locus? | Flag 5 | Level / class |
+|---|---|---|---|---|---|
+| A | ERR | ERR | yes | 5ERR | 2 / warning |
+| ERR | ERR | ERR | yes | 5ERR | 2 / warning |
+| ERR | ERR | ERR | no | 5ERR | 2 / warning |
+| C | ERR | A | yes | 5ERR | 2 / warning |
+| A | ERR | NA | yes | 5ERR | 2 / warning |
+| A | A | A | no | 5B | 2 / warning (unchanged) |
+| NA | NA | NA | no | 5NA | 0 / secondary (unchanged) |
+| A | A | NA | no | 5B | 2 / warning (unchanged) |
+
+## Implementation
+
+Follow "Writing standards" in `AGENTS.md` (docstrings for new functions,
+no history comments, comments only where the logic is not obvious) and the
+Python style in the user's global instructions (79-character lines,
+constants for magic values, no trailing whitespace).
+
+1. **`scripts/config/flags.csv`** — add a row for flag `5`, value `ERR`,
+   after the existing `5,…,B` row:
+   - id `5`, name `Database coverage`, value `ERR`
+   - explanation: `One or more database coverage analyses could not be
+     completed. Please see error messages displayed in the Database
+     Coverage report`
+   - outcome: `The analysis could not be completed due to errors`
+   - level `2`
+   Quote fields that contain commas. This row also appears automatically
+   in the report's "Flag definitions" modal
+   (`scripts/src/report/templates/components/flags-modal.html`).
+2. **`scripts/src/utils/flags.py`**, in `Flag.read`, the loop that builds
+   `processed_flags[FLAGS.DB_COVERAGE_ALL][ttype][target]` (currently
+   around lines 230–290):
+   - Before the min/max selection, check whether any of `flag_5_1`,
+     `flag_5_2`, `flag_5_3` has value `FLAGS.ERROR` (read `['value']`
+     when `as_json`, else `.value`, as the existing `all_na` check does).
+   - If so, set `repr_flag = Flag(FLAGS.DB_COVERAGE_ALL,
+     value=FLAGS.ERROR, target=target, target_type=ttype, query=query)`,
+     converted with `.to_json()` when `as_json` (as `null_flag` is), and
+     skip the min/max and `5B` logic for that target.
+   - Otherwise keep the existing logic. The `repr_value != FLAGS.ERROR`
+     term in `needs_special_flag` becomes unreachable once errors are
+     handled first; remove it and update the neighbouring comment so it
+     no longer mentions errors. Keep the `all_na` exclusion.
+   - Keep the change small. Don't refactor the surrounding merge code.
+3. **Templates:** no change. Confirm by reading
+   `scripts/src/report/templates/components/results/1-candidate-species.html`
+   (line ~227), `components/results/2-taxa-of-interest.html`,
+   `components/results/toi-modals.html`,
+   `components/conclusions/toi-table.html`,
+   `components/conclusions/pmi-table.html` and
+   `macros/db-coverage-target-modal.html`: all use `flag.bs_class`,
+   `flag.outcome` and `flag.level` from `flags['5']`, so they pick up the
+   new value. `render_level_icon(2)` shows the exclamation-circle icon.
+4. **Unit tests** (agent-owned, see Testing decision) in
+   `scripts/tests/test_flags_coverage.py`, using the existing `_roll_up`
+   helper:
+   - Change `test_error_without_locus_stays_an_error` and
+     `test_error_with_locus_is_neutral`: the agreed contract changed
+     (#376), so they now expect `flag.value == 'ERR'`,
+     `flag.flag_id == '5'`, `flag.level == 2`, `flag.bs_class ==
+     'warning'` and `flag.outcome == 'The analysis could not be completed
+     due to errors'`. Rename them to describe the new behaviour (e.g.
+     `test_all_errors_without_locus_is_a_warning`,
+     `test_all_errors_with_locus_is_a_warning`).
+   - Add cases from the Objective table: `A, ERR, ERR` with locus (the
+     issue's case); `C, ERR, A` with locus (`ERR` beats danger: value
+     `ERR`, level 2, not 3); `A, ERR, NA` with locus (`ERR` beats a level-0
+     `NA`).
+   - Keep all other existing tests and assertions unchanged.
+   - Write expected values from the table above, not by calling the
+     production roll-up code.
+
+## Testing decision
+
+Recorded 2026-12-21 by the user for the scope of task 21 (issue #376):
+**mixed**.
+
+- **Affected suites:** unit tests `scripts/tests/test_flags_coverage.py`
+  (2 tests change, ≥3 added); Selenium report checks
+  `test/selenium/test_reports.py` via
+  `test/selenium/expected/14_Scenario_02.yaml` and
+  `test/selenium/expected/7_barcode84_contig1_PE250203-B_REP1_KAPA.yaml`
+  (`database_coverage` → `targets` state).
+- **New assertions:** the agent writes and changes the unit tests in
+  `scripts/tests/test_flags_coverage.py` described above.
+- **Who runs checks:** the agent runs the unit tests and flake8. The user
+  runs nf-test core + Selenium in CI (`nf-test` label on the PR).
+- **Who reviews drift:** the user reviews Selenium drift.
+- **Who may update expected results:** the user only, for Selenium
+  expected YAMLs and reference reports. The agent must not edit
+  `test/selenium/expected/**`, run `testkit.py promote`/`ingest`, or
+  change `test/*/flags` baselines or nf-test snapshots.
+
+## Validation
+
+Record each check actually run and its outcome, including failures and
+checks that were skipped or unavailable.
+
+1. **Unit tests** (`.vscode/launch.json` "Unit tests"), on `main` first
+   for a baseline, then on the branch:
+   ```bash
+   source scripts/venv/bin/activate
+   GENBANK_CONCURRENCY_TEST=0 PYTHONPATH=scripts \
+     python -m unittest discover -s scripts/tests -p 'test*.py' -b
+   ```
+   And the focused file:
+   ```bash
+   cd scripts
+   python -m unittest tests.test_flags_coverage -v
+   ```
+   Expect all `test_flags_coverage` cases to pass, and no new failures
+   elsewhere compared with the `main` baseline. Before the code change,
+   the new/changed tests must fail (this shows they detect the bug).
+2. **Lint:** flake8 with default rules on the changed Python files,
+   before and after, to separate existing findings from new ones:
+   ```bash
+   /home/cameron/.local/envs/claude/bin/flake8 --isolated \
+     scripts/src/utils/flags.py \
+     scripts/tests/test_flags_coverage.py
+   ```
+   No new findings. No Nextflow files change, so `nextflow lint` is not
+   needed.
+3. **CSV check:** `scripts/config/flags.csv` still loads: the unit tests
+   load it through `Config.read_flag_details_csv`; a malformed level would
+   raise `ValueError`.
+4. **Optional local report check (agent):** if a query directory with
+   flags is available locally (e.g. from an integration-test run), render
+   a report with `p6_report.py` and confirm the target with `ERR`
+   sub-flags shows `btn btn-warning` and the new tooltip. Otherwise skip
+   and say so.
+5. **Diff review:** the final diff touches only
+   `scripts/config/flags.csv`, `scripts/src/utils/flags.py`,
+   `scripts/tests/test_flags_coverage.py` and the close-out files. Check
+   it against `AGENTS.md` writing standards, with no unrelated cleanup.
+
+## Test impact and manual review
+
+- **Expected change (Selenium, user review):** in reports regenerated with
+  the fix, these coverage target states change from `'[unavailable]'` to
+  `'[warning]'`:
+  - `test/selenium/expected/14_Scenario_02.yaml`, `database_coverage` →
+    `targets`: candidate *Phyllocnistinae sp. BOLD:ABZ3983* (5.2ERR,
+    5.3ERR).
+  - `test/selenium/expected/7_barcode84_contig1_PE250203-B_REP1_KAPA.yaml`,
+    `database_coverage` → `targets`: candidate *Lycaenidae sp. SSG-2014a*
+    (5.2ERR, 5.3ERR).
+  These were found by scanning `test/selenium/expected/reports/*.html`
+  for the ERR tooltip on summary buttons and the YAMLs for `5.xERR`; no
+  other fixture has an `ERR` sub-flag. The reference reports in
+  `test/selenium/expected/reports/` would also differ if regenerated.
+- **Possible change, needing evidence:** live data may produce `ERR` for
+  other targets in a CI run (e.g. GBIF API failures); those would also
+  show `[warning]`. Classify them as reference-data drift, not as this
+  task's change.
+- **Not affected:** flag baselines `test/*/flags` and `bin/test_flags.py`
+  (only 5.1/5.2/5.3 files are compared; summary Flag 5 is computed at
+  read time and never written); nf-test core assertions and snapshots;
+  sub-flag rows inside the coverage modal (5.xERR stays grey).
+- **Handoff to the user (manual review, pending):**
+  1. Add the `nf-test` label to the PR. This runs
+     `.github/workflows/nf-test.yml` with the branch image.
+  2. In the Selenium summary / `review.html` artifact, confirm the two
+     candidates above now show `[warning]` and no other coverage state
+     changed for reasons other than live-data drift.
+  3. Update the two expected YAMLs (and reference reports if desired).
+     Only the user may promote fixtures.
+  4. Open the regenerated Scenario_02 report and check the
+     *Phyllocnistinae sp. BOLD:ABZ3983* button is yellow with the tooltip
+     "The analysis could not be completed due to errors".
+
+## Close-out
+
+- [ ] `spec/python/modules/flags.md` §2 catalogue: row `5` becomes
+  `NA(0) B(2) ERR(2) — per target`.
+- [ ] `spec/python/modules/flags.md` FLG-013: "Summary Flag 5 per
+  `(target_type, target)`: if any of 5.1/5.2/5.3 is `ERR`, use `5ERR`
+  (level 2, 'The analysis could not be completed due to errors').
+  Otherwise, among 5.1/5.2/5.3 take the highest level, or the lowest if
+  any is level 0; if the chosen level is < 2 and the query has no locus,
+  use `5B` instead, unless all three are `NA` (not assessed by design,
+  P5-015). A `5NA` 'null' fallback is always present per target type."
+- [ ] `spec/python/modules/flags.md` FLG-D-002 and `spec/defects.md`
+  FLG-D-002, `spec/decisions.md` D-16: None — not fixed; the general
+  level-0 rule stays open. Optionally note that `ERR` is now handled
+  separately (FLG-013).
+- [ ] `spec/python/p6-report.md` P6-051: None — it cites FLG-013, which
+  carries the change.
+- [ ] `docs/src/understanding-the-analysis.md` "Assessment of database
+  coverage" (edit the template in `docs/src/`, not the rendered HTML; see
+  `docs/README.md`): add a plain-language sentence, e.g. "If any of these
+  checks fails with an error, the database coverage button turns yellow.
+  Open it to see which check failed and why."
+- [ ] `docs/output.md` / `README.md`: None — they don't describe button
+  colours.
+- [ ] `tasks/changelog.md`: "In the report, the database coverage button
+  is now yellow with 'The analysis could not be completed due to errors'
+  when any coverage check (5.1–5.3) failed, instead of grey like 'not
+  applicable' (task 21_flag5_error_warning, #376)".
+- [ ] Task status: done, brief moved to `tasks/completed/`, removed from
+  `tasks/active.md`.
+
+## Completion criteria
+
+- `5ERR` row exists in `scripts/config/flags.csv` with level 2 and the
+  agreed outcome text.
+- `Flag.read` returns `5ERR` for every target with any `ERR` sub-flag,
+  and is otherwise unchanged (Objective table).
+- `scripts/tests/test_flags_coverage.py` covers the table rows; all unit
+  tests pass with no new failures against `main`; flake8 shows no new
+  findings.
+- Diff limited to the files listed in Validation step 5.
+- Every `## Close-out` item is ticked or has a reason.
+- Implementation status and manual validation status are reported
+  separately. The Selenium handoff stays **pending** until the user
+  reports the CI result and updates the two expected YAMLs; it is never
+  marked passed without user evidence.
+
+## Risks
+
+- `ERR` now outranks a danger result (e.g. 5.1C "not in database" + 5.2
+  ERR shows yellow, not red). This was the user's choice; the danger is
+  still visible inside the modal.
+- The `as_json=True` path of `Flag.read` has no production caller; keep
+  it consistent (`to_json()`) but it is only exercised if a test covers
+  it.
