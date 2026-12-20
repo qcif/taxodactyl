@@ -627,18 +627,18 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
   <tr>
     <td class="fw-bold">Analysis start</td>
-    <td><code>2026-11-27 01:07:08</code></td>
+    <td><code>2026-12-20 21:52:04</code></td>
   </tr>
   <tr>
     <td class="fw-bold">Analysis end</td>
-    <td><code>2026-11-27 01:54:30</code></td>
+    <td><code>2026-12-20 22:19:49</code></td>
   </tr>
   <tr>
     <td class="fw-bold">Wall time</td>
     <td>
       <code>
         
-        0:47:22
+        0:27:45
         hours
         
       </code>
@@ -1521,7 +1521,7 @@ document.addEventListener('DOMContentLoaded', () => {
               </td>
               <td>
                 <code class="text-dark">
-                  2026-11-27_01-07-06
+                  2026-12-20_21-52-01
                 </code>
               </td>
             </tr>
@@ -1534,7 +1534,7 @@ document.addEventListener('DOMContentLoaded', () => {
               </td>
               <td>
                 <code class="text-dark">
-                  /mnt/data/ubuntu/actions-runner/_work/_temp/nf-test/tests/a6b58f1ab761dd04d3bfb3044ca4834/meta
+                  /mnt/data/ubuntu/actions-runner/_work/_temp/nf-test/tests/2e98a7ba5a50a29abfa740752a06cc63/meta
                 </code>
               </td>
             </tr>
@@ -1547,7 +1547,7 @@ document.addEventListener('DOMContentLoaded', () => {
               </td>
               <td>
                 <code class="text-dark">
-                  output/pipeline_info/execution_trace_2026-11-27_01-07-06.txt
+                  output/pipeline_info/execution_trace_2026-12-20_21-52-01.txt
                 </code>
               </td>
             </tr>
@@ -1962,7 +1962,7 @@ GTAGGCGTTGAGCGCCGCATCGTCCTTCAGGTACAGCTC
           style="display: inline-block;"
         >
           <button
-            class="btn btn-secondary p-0 my-1"
+            class="btn btn-warning p-0 my-1"
             data-bs-toggle="modal"
             data-bs-target="#pmi-1b0f00870eModal"
             type="button"
@@ -1970,8 +1970,8 @@ GTAGGCGTTGAGCGCCGCATCGTCCTTCAGGTACAGCTC
           >
             
   
-    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dash-circle-fill" viewBox="0 0 16 16">
-  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M4.5 7.5a.5.5 0 0 0 0 1h7a.5.5 0 0 0 0-1z"/>
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-exclamation-circle-fill" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 4a.905.905 0 0 0-.9.995l.35 3.507a.552.552 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4m.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2"/>
 </svg>
   
 
@@ -2255,7 +2255,7 @@ GTAGGCGTTGAGCGCCGCATCGTCCTTCAGGTACAGCTC
           style="display: inline-block;"
         >
           <button
-            class="btn btn-secondary p-0 my-1"
+            class="btn btn-warning p-0 my-1"
             data-bs-toggle="modal"
             data-bs-target="#toi-1b0f00870eModal"
             type="button"
@@ -2263,8 +2263,8 @@ GTAGGCGTTGAGCGCCGCATCGTCCTTCAGGTACAGCTC
           >
             
   
-    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dash-circle-fill" viewBox="0 0 16 16">
-  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M4.5 7.5a.5.5 0 0 0 0 1h7a.5.5 0 0 0 0-1z"/>
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-exclamation-circle-fill" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 4a.905.905 0 0 0-.9.995l.35 3.507a.552.552 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4m.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2"/>
 </svg>
   
 
@@ -14360,10 +14360,11 @@ GTAGGCGTTGAGCGCCGCATCGTCCTTCAGGTACAGCTC
   <script>
     function showBlastHit(index) {
       const hit = HITS[index];
+      const taxonomy = TAXONOMY[hit.accession] || {};
       showBlastAlignment(hit);
       $('#selectedHitTaxonomy td[data-rank]').each((i, el) => {
         const rank = $(el).data('rank');
-        const value = TAXONOMY[hit.accession][rank] || 'No data';
+        const value = taxonomy[rank] || 'No data';
         $(el).text(value);
       });
       $('tr.interactive').removeClass('active');
@@ -14546,20 +14547,20 @@ GTAGGCGTTGAGCGCCGCATCGTCCTTCAGGTACAGCTC
       <div
         data-bs-toggle="tooltip"
         data-bs-placement="bottom"
-        title="The analysis could not be completed because an error occurred"
+        title="The analysis could not be completed due to errors"
       >
         <button
           data-bs-toggle="modal"
           data-bs-target="#toi-1b0f00870eModal"
-          class="btn btn-secondary"
+          class="btn btn-warning"
           type="button"
           style="min-width: 3rem;"
         >
           <!-- Modals are rendered in index.html -->
           
   
-    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dash-circle-fill" viewBox="0 0 16 16">
-  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M4.5 7.5a.5.5 0 0 0 0 1h7a.5.5 0 0 0 0-1z"/>
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-exclamation-circle-fill" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 4a.905.905 0 0 0-.9.995l.35 3.507a.552.552 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4m.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2"/>
 </svg>
   
 
@@ -15223,6 +15224,17 @@ GTAGGCGTTGAGCGCCGCATCGTCCTTCAGGTACAGCTC
                 <td>Database coverage</td>
                 <td>Locus was not provided for this sample</td>
                 <td>Database coverage could not be fully assessed for this taxon.</td>
+                <td class="text-center">2</td>
+              </tr>
+              
+              <tr
+                class="alert-warning"
+                
+              >
+                <td class="text-center">5ERR</td>
+                <td>Database coverage</td>
+                <td>One or more database coverage analyses could not be completed. Please see error messages displayed in the Database Coverage report</td>
+                <td>The analysis could not be completed due to errors</td>
                 <td class="text-center">2</td>
               </tr>
               

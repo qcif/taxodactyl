@@ -301,8 +301,8 @@ checks that were skipped or unavailable.
 Implementation completed 2026-12-21 on branch `task-21-flag5-error-warning`
 (worktree `.worktrees/task-21-flag5-error-warning`).
 
-**Implementation status:** done. **Manual validation status:** pending
-(Selenium handoff below).
+**Implementation status:** done. **Manual validation status:** done (user reviewed CI 2026-12-21; fixtures promoted)
+(Selenium review below).
 
 ### Completed work
 
@@ -370,11 +370,39 @@ Implementation completed 2026-12-21 on branch `task-21-flag5-error-warning`
    and this brief; checked against `AGENTS.md` writing standards (new
    method and helper have docstrings; no history comments).
 
-### Pending manual review (user)
+### Selenium review and fixture promotion
 
-- Selenium (CI, `nf-test` label): expect `14_Scenario_02`
-  (*Phyllocnistinae sp. BOLD:ABZ3983*) and
-  `7_barcode84_contig1_PE250203-B_REP1_KAPA` (*Lycaenidae sp. SSG-2014a*)
-  `database_coverage` → `targets` state to change from `[unavailable]` to
-  `[warning]`. The user reviews and updates those expected YAMLs. Not
-  marked passed.
+- 2026-12-21: the user ran nf-test on PR #402 (artifacts
+  `~/Downloads/td-pr-402/`: `test-report.json`, `reports.zip`) and
+  confirmed the results were as expected. Four fixtures failed, all with
+  only `[unavailable]` → `[warning]` drift:
+  - `14_Scenario_02` — candidate *Phyllocnistinae sp. BOLD:ABZ3983*
+    (`database_coverage.targets`).
+  - `7_barcode84_contig1_PE250203-B_REP1_KAPA` — candidate *Lycaenidae
+    sp. SSG-2014a* (`database_coverage.targets`).
+  - `5_barcode_73_rid8934-1-1_MOL-025_cluster_7_RC62` — PMI and TOI
+    *Xanthomonas gyrase B* (`overview_tab.target_rows` and
+    `database_coverage.targets`).
+  - `9_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263` — PMI
+    and TOI *Grapevine vitivirus* (same fields).
+- Samples 5 and 9 were not predicted in the Test impact section. Their
+  targets are in neither COL nor NCBI, so 5.1–5.3 are all `ERR` (the
+  report says coverage "could not be evaluated"). The planning scan
+  looked for the `ERR` tooltip on candidate/TOI result buttons and for
+  `5.xERR` text in the YAMLs; PMI/TOI conclusion-table buttons carry no
+  outcome tooltip, and these modals show no flag text, so both checks
+  missed them. The drift is the intended behaviour.
+- At the user's request, the agent promoted the four fixtures with
+  `test/selenium/testkit.py promote <N> -d <unzipped reports>` (Selenium
+  venv created at `test/selenium/venv`, gitignored). A `--yes` preview on
+  a scratch copy listed every change first. Only the state changes were
+  accepted. Declined: `14_Scenario_02` PMI *Diptera* DB record count
+  1307256 → 1307226 (`overview_tab.target_rows` and
+  `database_coverage.record_count`), which is live-data drift within the
+  ±10% tolerance and unrelated to this task, so the existing expected
+  number is kept. Promotion also bumped each fixture's `date:`, moved an
+  unchanged `row_count` entry (schema round-trip), and replaced the four
+  reference HTMLs in `test/selenium/expected/reports/` with the CI
+  reports.
+- After promotion, `pytest test_reports.py --dir <unzipped reports> -k
+  "Scenario_02 or barcode_73 or barcode84 or barcode_90"`: 4 passed.
