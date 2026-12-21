@@ -1,10 +1,5 @@
 {% macro grade_badge(hit) %}
-<span
-  class="badge alert-{{ hit.grade | grade_bs_class }} font-normal"
-  data-bs-toggle="tooltip"
-  data-bs-placement="bottom"
-  title="{{ hit.identity | grade_tooltip(hit.longest_hsp_length) }}"
->
+<span class="badge alert-{{ hit.grade | grade_bs_class }} font-normal">
   {{ "%.1f" | format(hit.grade) }}
 </span>
 {% endmacro %}

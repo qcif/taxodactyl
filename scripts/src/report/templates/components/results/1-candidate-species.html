@@ -137,10 +137,6 @@
           Query cover
           {{ info_badge("How much of the sample sequence is matched by the best-matching hit for this species.") }}
         </th>
-        <th class="text-center" data-sort-method="number">
-          Subject cover
-          {{ info_badge("How much of the reference sequence is matched. This is expected to be low when the reference is a long record such as a mitochondrial genome.") }}
-        </th>
         {% endif %}
         <th class="text-center" data-sort-method="number">
           Top identity
@@ -209,9 +205,6 @@
         </td>
         <td class="text-center" data-sort="{{ candidate.query_coverage }}">
           {{ coverage_badge(candidate.alignment_length, query_length) }}
-        </td>
-        <td class="text-center" data-sort="{{ candidate.subject_coverage }}">
-          {{ coverage_badge(candidate.subject_alignment_length, candidate.subject_length) }}
         </td>
         {% endif %}
         <td class="text-center" data-sort="{{ candidate.identity }}">
@@ -308,7 +301,7 @@
 
       {% if candidates.species | length == 0 %}
       <tr>
-        <td colspan="{{ 8 if bold else 10 }}" class="text-danger text-center">
+        <td colspan="{{ 8 if bold else 9 }}" class="text-danger text-center">
           <em>No candidate species identified</em>
         </td>
       </tr>

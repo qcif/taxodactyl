@@ -8,7 +8,7 @@
 **Scope:** In BLAST mode, calculate three new values for every hit in P1
 (longest HSP length, subject coverage and a 0–100 "Grade") and store them in
 the hits JSON. In the report, replace the "Top E-value" column of the
-candidates table with Grade, Query cover and Subject cover columns, and add
+candidates table with Grade and Query cover columns, and add
 a Grade column to the overview candidates table.
 Out of scope: BOLD mode (its tables keep their current columns); ordering
 hits or ranking candidates by Grade (follow-up, see `tasks/todo.md`);
@@ -118,25 +118,18 @@ Expected values, worked out by hand from the formula:
 ### Report (P6, BLAST mode only)
 
 1. **Candidates tab, "Candidate species" table.** The "Top E-value" column
-   is removed. Three columns are added between "No. hits" and "Top
-   identity", in this order: Grade, Query cover, Subject cover. The column
-   order becomes: Species, No. hits, Grade, Query cover, Subject cover, Top
-   identity, Median identity, Min identity, Coverage, Publications.
-2. **Coverage badges.** Each coverage cell is a badge reading
-   `<aligned nt>/<total nt>`, for example `123/143`, with the percentage
-   (one decimal place, for example `86.0%`) as a tooltip on hover.
-   - Query cover: `alignment_length` / query length.
-   - Subject cover: `subject_alignment_length` / `subject_length`.
-   - Colour: success at ≥ 90%, warning at ≥ 75%, danger below 75%. The two
-     thresholds are constants.
+   is removed. Two columns are added between "No. hits" and "Top
+   identity", in this order: Grade, Query cover. The column order becomes:
+   Species, No. hits, Grade, Query cover, Top identity, Median identity,
+   Min identity, Coverage, Publications (9 columns; BOLD keeps its 8).
+2. **Query cover badge.** A badge reading `<aligned nt>/<query nt>`, for
+   example `123/143`, with the percentage (one decimal place, for example
+   `86.0%`) as a tooltip on hover. Colour: success at ≥ 90%, warning at
+   ≥ 75%, danger below 75%. The two thresholds are constants.
 3. **Grade cell.** A Bootstrap badge showing the grade to one decimal
-   place. Colour: success at ≥ 90, warning at ≥ 75, danger below 75. The two
-   thresholds are constants. The tooltip says briefly how the number was
-   derived, using the hit's identity and `longest_hsp_length`:
-   - with a reduction: "Identity 99.0%, reduced because the longest
-     continuous alignment is 50 nt (no reduction at 500 nt or more)";
-   - without: "Identity 99.0%, not reduced: the longest continuous
-     alignment is 620 nt".
+   place, with no tooltip of its own: the Grade header's info badge
+   explains the number. Colour: success at ≥ 90, warning at ≥ 75, danger
+   below 75. The two thresholds are constants.
 4. **Overview tab, candidates table.** A Grade column is added before "Max
    Identity", formatted the same way.
 5. All values in a candidate row come from that species' representative
@@ -161,8 +154,11 @@ Expected values, worked out by hand from the formula:
 - The representative hit of a species stays the top-identity hit for now.
 - The coverage badge thresholds are ≥ 90% success, ≥ 75% warning, otherwise
   danger.
-- Grade is shown as a Bootstrap badge with thresholds of 90 and 75, and a
-  tooltip that briefly says how the number was derived.
+- Grade is shown as a Bootstrap badge with thresholds of 90 and 75.
+- Revision after review of the first rendered reports (user, 2026-12-21):
+  no Subject cover column, and no tooltip on the Grade badge (the header
+  info badge is enough). Subject coverage is still calculated and stored on
+  every hit in P1.
 
 ## Implementation
 
@@ -444,24 +440,23 @@ checks that were skipped or unavailable.
 - [ ] `spec/python/blast-vs-bold.md`: add the four fields to the BLAST
   "Per-hit fields" row; note BOLD has none of them.
 - [ ] `spec/python/p6-report.md` §3 table: update row 3 ("3. Candidates")
-  to describe the Grade, Query cover and Subject cover columns, the badge
+  to describe the Grade and Query cover columns, the badge
   thresholds and the removal of E-value; update row 2 ("2. Overview") to
   mention the Grade column. Add a requirement with the next unused P6 ID
-  for the coverage and Grade badge thresholds, the Grade tooltip and
+  for the query cover and Grade badge thresholds and
   BLAST-only display. Add the query length to
   the template context table.
 - [ ] `spec/tests.md`: update the Selenium section: the candidate table
   fixtures check `grade` and no longer check `top_e_value`.
 - [ ] `docs/src/understanding-the-analysis.md` "Candidate species": add
-  plain-language guidance on Grade, Query cover and Subject cover (what
-  they are, what a low value means, and that low subject cover is normal
-  for long reference records such as mitochondrial genomes). Re-render the
-  page the same way task 21's close-out did.
+  plain-language guidance on Grade and Query cover (what they are and
+  what a low value means). Re-render the page the same way task 21's
+  close-out did.
 - [ ] `README.md`: None — it does not describe report columns (confirm
   during close-out).
 - [ ] `spec/defects.md`: None — no listed defect is fixed by this task.
 - [ ] `tasks/changelog.md`: "The report's candidates table now shows a
-  Grade, query cover and subject cover for each candidate instead of the
+  Grade and query cover for each candidate instead of the
   E-value, so matches made of short fragments are easy to spot. Grade is
   also shown in the overview (task 23_grade_and_coverage_columns, #346)"
 - [ ] Task status: done, brief moved to `tasks/completed/`, removed from
@@ -492,9 +487,6 @@ checks that were skipped or unavailable.
 
 ## Risks
 
-- **Subject cover will often be red for good matches** to long records
-  (mitochondrial or whole genomes). The header tooltip and the docs must
-  say this is expected, or analysts may distrust good hits.
 - **The constants are a first estimate.** The 30 nt and 500 nt anchors and
   the 0.5 floor were chosen by reasoning, not from data. Expect to tune
   them against real samples; keep them as named constants.
@@ -504,7 +496,8 @@ checks that were skipped or unavailable.
   by the promote step.
 - **Short queries show a warning or danger Grade badge** even for their
   best possible hit (a 200 nt query cannot grade above about 84). This
-  follows from the agreed design; the tooltip explains the reduction.
+  follows from the agreed design; the Grade info badge explains the
+  reduction.
 
 ## Outcomes
 
@@ -662,6 +655,19 @@ Implementation on branch `task-23-grade-and-coverage-columns`
     (`test/selenium/lib/table_layout.py`, `test/selenium/lib/database_coverage.py`),
     needed because the new columns moved the candidate Coverage column. No
     unrelated cleanup.
+
+### Revision 1 (user review, 2026-12-21)
+
+- Removed the Subject cover column from the candidates table (BLAST table
+  now 9 columns; empty-row colspan 9). `subject_alignment_length` and
+  `subject_coverage` are still stored on every hit in P1.
+- Removed the Grade badge tooltip, the `grade_tooltip` filter and its three
+  tests; the Grade header's info badge explains the number. 323 unit tests
+  pass (1 skipped); flake8 clean on the changed files.
+- Selenium: neither change touches an asserted field (Subject cover was
+  never asserted and the Grade value is unchanged), and the candidate
+  Coverage column is found from the end of the row, so no fixture changes
+  are expected.
 
 ### Grade examples from the core test samples
 
