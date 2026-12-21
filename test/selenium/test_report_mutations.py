@@ -576,6 +576,16 @@ const alert = document.querySelector('#results-summary .alert');
 const headline = alert.querySelector('p');
 const emphasis = headline.querySelector('em');
 const note = document.getElementById('analystConclusionNote');
+const section = document.getElementById('conclusionOverride');
+const visible = element => element.offsetParent !== null;
+const radios = Array.from(document.querySelectorAll(
+  '[name="conclusionOverride"]'));
+const lastRadioBottom = radios.length ? radios[radios.length - 1]
+  .closest('.form-check').getBoundingClientRect().bottom : null;
+const selects = ['conclusionOverrideSpecies', 'conclusionOverrideGenus']
+  .map(id => document.getElementById(id)).filter(Boolean);
+const taxonomyCheck = Array.from(document.querySelectorAll('#conclusions h3'))
+  .find(h => text(h) === 'Taxonomy Check');
 return {
   alert_classes: Array.from(alert.classList).sort(),
   headline_classes: Array.from(headline.classList).sort(),
@@ -585,12 +595,15 @@ return {
     svg => svg.getAttribute('class')),
   flag_row: text(alert.querySelector('.row')),
   note: note ? text(note) : null,
-  radios: Array.from(document.querySelectorAll(
-    '[name="conclusionOverride"]')).map(
-    radio => [radio.value, radio.checked, radio.disabled]),
-  selects: ['conclusionOverrideSpecies', 'conclusionOverrideGenus'].map(
-    id => document.getElementById(id)).filter(Boolean).map(
-    select => [select.value, select.disabled]),
+  section_visible: section ? visible(section) : null,
+  before_taxonomy_check: section && taxonomyCheck ? Boolean(
+    section.compareDocumentPosition(taxonomyCheck)
+    & Node.DOCUMENT_POSITION_FOLLOWING) : null,
+  radios: radios.map(radio => [radio.value, radio.checked, radio.disabled]),
+  selects: selects.map(
+    select => [select.value, select.disabled, visible(select)]),
+  visible_selects_below_radios: selects.filter(visible).every(
+    select => select.getBoundingClientRect().top >= lastRadioBottom),
 };
 """
 DISPLAYED_STATE_KEYS = (
@@ -622,11 +635,28 @@ def _flag1_badge(driver, path):
     )
 
 
-def _open_override_report(driver, reports_dir):
-    """Open the first Flag 1B/1C/1D report on its Conclusions tab."""
+def _click(driver, element):
+    """Scroll an element to the middle of the window, then click it."""
+    driver.execute_script(
+        "arguments[0].scrollIntoView("
+        "{block: 'center', behavior: 'instant'});", element)
+    element.click()
+
+
+def _answer_positive_id(driver, answer):
+    """Answer "A positive species identification has been made"."""
+    _click(driver, driver.find_element(
+        By.CSS_SELECTOR, f'label[for="conclusion_chk_1_{answer}"]'))
+
+
+def _open_override_report(driver, reports_dir, confirm=True):
+    """Open the first Flag 1B/1C/1D report on its Conclusions tab, and
+    answer "Yes" to the positive identification check unless told not to."""
     for path in sorted(reports_dir.glob("*.html")):
         if _flag1_badge(driver, path) in OVERRIDE_FLAG_BADGES:
             open_tab(driver, "conclusions-tab", "conclusions")
+            if confirm:
+                _answer_positive_id(driver, "yes")
             return path
     pytest.fail(f"No Flag 1B, 1C or 1D report found in {reports_dir}")
 
@@ -639,14 +669,6 @@ def _conclusion_state(driver):
 def _displayed(state):
     """Keep only the parts of a conclusion state shown on the Overview tab."""
     return {key: state[key] for key in DISPLAYED_STATE_KEYS}
-
-
-def _click(driver, element):
-    """Scroll an element to the middle of the window, then click it."""
-    driver.execute_script(
-        "arguments[0].scrollIntoView("
-        "{block: 'center', behavior: 'instant'});", element)
-    element.click()
 
 
 def _choose_override(driver, value, option_index=None):
@@ -687,25 +709,40 @@ def _expected_override(before, name, rank, level, icon):
     }
 
 
+def _visible_selects(state):
+    """Return whether each override select is shown."""
+    return [visible for _, _, visible in state["selects"]]
+
+
 def test_conclusion_override_default(driver, reports_dir):
-    """The form starts on "keep" and leaves the Overview headline alone."""
-    _open_override_report(driver, reports_dir)
-    state = _conclusion_state(driver)
-    assert state["radios"] == [
+    """The form is hidden until a positive ID is confirmed, then starts on
+    "keep" with no list shown and the Overview headline unchanged."""
+    _open_override_report(driver, reports_dir, confirm=False)
+    hidden = _conclusion_state(driver)
+    assert hidden["section_visible"] is False
+    assert hidden["before_taxonomy_check"] is True
+    assert "Inconclusive" in hidden["headline"]
+    assert hidden["name"] is None
+    assert hidden["note"] == ""
+    pane = pane_values(driver, "results-summary-tab", "results-summary")
+    assert "Conclusion updated by the analyst" not in pane["messages"][0]
+
+    open_tab(driver, "conclusions-tab", "conclusions")
+    _answer_positive_id(driver, "yes")
+    shown = _conclusion_state(driver)
+    assert shown["section_visible"] is True
+    assert shown["radios"] == [
         ["keep", True, False],
         ["species", False, False],
         ["genus", False, False],
     ]
-    assert [disabled for _, disabled in state["selects"]] == [True, True]
-    assert "Inconclusive" in state["headline"]
-    assert state["name"] is None
-    assert state["note"] == ""
-    pane = pane_values(driver, "results-summary-tab", "results-summary")
-    assert "Conclusion updated by the analyst" not in pane["messages"][0]
+    assert _visible_selects(shown) == [False, False]
+    assert _displayed(shown) == _displayed(hidden)
 
 
 def test_conclusion_override_species(driver, reports_dir):
-    """A non-first species turns the headline green with an analyst note."""
+    """A non-first species turns the headline green with an analyst note;
+    only the species list is shown, below the radio buttons."""
     _open_override_report(driver, reports_dir)
     assert _option_count(driver, "species") >= 2
     before = _conclusion_state(driver)
@@ -714,12 +751,14 @@ def test_conclusion_override_species(driver, reports_dir):
     expected = _expected_override(
         before, species, "species", "success", "check-circle-fill")
     assert {key: after[key] for key in expected} == expected
-    assert after["selects"][0] == [species, False]
-    assert after["selects"][1][1] is True
+    assert after["selects"][0] == [species, False, True]
+    assert _visible_selects(after) == [True, False]
+    assert after["visible_selects_below_radios"] is True
 
 
 def test_conclusion_override_genus(driver, reports_dir):
-    """A genus replaces an earlier species choice with a yellow headline."""
+    """A genus replaces an earlier species choice with a yellow headline;
+    only the genus list is shown, below the radio buttons."""
     _open_override_report(driver, reports_dir)
     before = _conclusion_state(driver)
     _choose_override(driver, "species", 1)
@@ -729,8 +768,9 @@ def test_conclusion_override_genus(driver, reports_dir):
     expected = _expected_override(
         before, genus, "genus", "warning", "exclamation-circle-fill")
     assert {key: after[key] for key in expected} == expected
-    assert after["selects"][0][1] is True
-    assert after["selects"][1] == [genus, False]
+    assert after["selects"][1] == [genus, False, True]
+    assert _visible_selects(after) == [False, True]
+    assert after["visible_selects_below_radios"] is True
 
 
 def test_conclusion_override_reset(driver, reports_dir):
@@ -742,7 +782,19 @@ def test_conclusion_override_reset(driver, reports_dir):
     _choose_override(driver, "keep")
     after = _conclusion_state(driver)
     assert _displayed(after) == _displayed(before)
-    assert [disabled for _, disabled in after["selects"]] == [True, True]
+    assert _visible_selects(after) == [False, False]
+
+
+def test_conclusion_override_positive_id_no(driver, reports_dir):
+    """Answering "No" hides the form and restores the automated headline."""
+    _open_override_report(driver, reports_dir)
+    before = _conclusion_state(driver)
+    _choose_override(driver, "species", 1)
+    _answer_positive_id(driver, "no")
+    after = _conclusion_state(driver)
+    assert after["section_visible"] is False
+    assert after["radios"][0] == ["keep", True, False]
+    assert _displayed(after) == _displayed(before)
 
 
 @pytest.mark.parametrize(
@@ -764,11 +816,13 @@ def test_conclusion_override_saved_copy(driver, reports_dir, tmp_path,
     open_tab(driver, "conclusions-tab", "conclusions")
     state = _conclusion_state(driver)
     assert _displayed(state) == _displayed(overridden)
+    assert state["section_visible"] is True
     assert state["selects"][0][0] == species
+    assert _visible_selects(state) == [True, False]
     if readonly:
         assert [radio[1:] for radio in state["radios"]] == [
             [False, True], [True, True], [False, True]]
-        assert [disabled for _, disabled in state["selects"]] == [True, True]
+        assert [select[1] for select in state["selects"]] == [True, True]
         return
     assert state["radios"] == overridden["radios"]
     assert state["selects"] == overridden["selects"]

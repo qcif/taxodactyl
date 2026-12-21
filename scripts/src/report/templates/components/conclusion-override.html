@@ -1,69 +1,52 @@
-<section id="conclusionOverride" class="my-5">
+<section id="conclusionOverride" class="my-5" hidden>
   <h3>Update the conclusion</h3>
   <p>
     If the evidence supports a confident identification, choose it here.
     The headline on the Overview tab will change; Flag 1 stays as calculated.
   </p>
 
+  {% for value, label in [
+    ('keep', 'Keep the automated conclusion'),
+    ('species', 'Conclusive species'),
+    ('genus', 'Conclusive genus'),
+  ] %}
   <div class="form-check mb-2">
     <input
       class="form-check-input"
       type="radio"
       name="conclusionOverride"
-      id="conclusionOverride_keep"
-      value="keep"
-      checked
+      id="conclusionOverride_{{ value }}"
+      value="{{ value }}"
+      {% if value == 'keep' %}checked{% endif %}
     >
-    <label class="form-check-label" for="conclusionOverride_keep">
-      Keep the automated conclusion
+    <label class="form-check-label" for="conclusionOverride_{{ value }}">
+      {{ label }}
     </label>
   </div>
+  {% endfor %}
 
-  <div class="form-check mb-2">
-    <input
-      class="form-check-input"
-      type="radio"
-      name="conclusionOverride"
-      id="conclusionOverride_species"
-      value="species"
-    >
-    <label class="form-check-label" for="conclusionOverride_species">
-      Conclusive species
-    </label>
-    <select
-      class="form-select mt-1"
-      id="conclusionOverrideSpecies"
-      aria-label="Conclusive species"
-      disabled
-    >
-      {% for candidate in candidates.species %}
-      <option value="{{ candidate.species | e }}">{{ candidate.species | e }}</option>
-      {% endfor %}
-    </select>
-  </div>
+  <select
+    class="form-select mt-3"
+    id="conclusionOverrideSpecies"
+    aria-label="Conclusive species"
+    hidden
+  >
+    {% for candidate in candidates.species %}
+    <option value="{{ candidate.species | e }}">{{ candidate.species | e }}</option>
+    {% endfor %}
+  </select>
+  <select
+    class="form-select mt-3"
+    id="conclusionOverrideGenus"
+    aria-label="Conclusive genus"
+    hidden
+  >
+    {% for genus in candidate_genera %}
+    <option value="{{ genus | e }}">{{ genus | e }}</option>
+    {% endfor %}
+  </select>
 
-  <div class="form-check mb-2">
-    <input
-      class="form-check-input"
-      type="radio"
-      name="conclusionOverride"
-      id="conclusionOverride_genus"
-      value="genus"
-    >
-    <label class="form-check-label" for="conclusionOverride_genus">
-      Conclusive genus
-    </label>
-    <select
-      class="form-select mt-1"
-      id="conclusionOverrideGenus"
-      aria-label="Conclusive genus"
-      disabled
-    >
-      {% for genus in candidate_genera %}
-      <option value="{{ genus | e }}">{{ genus | e }}</option>
-      {% endfor %}
-    </select>
-  </div>
+  <hr class="my-5" />
 </section>
 
 <template id="analystConclusionNoteTemplate">
@@ -85,6 +68,7 @@
       genus: 'conclusionOverrideGenus',
     };
     const BS_CLASSES = ['success', 'warning', 'danger', 'secondary'];
+    const POSITIVE_ID_YES = 'conclusion_chk_1_yes';
 
     function setBsClass(element, prefix, bsClass) {
       BS_CLASSES.forEach(c => element.classList.remove(`${prefix}-${c}`));
@@ -109,12 +93,26 @@
       return note;
     }
 
+    function showOverrideForm() {
+      const confirmed = document.getElementById(POSITIVE_ID_YES).checked;
+      document.getElementById('conclusionOverride').hidden = !confirmed;
+      if (!confirmed) {
+        document.getElementById('conclusionOverride_keep').checked = true;
+      }
+    }
+
     function applyConclusionOverride() {
-      const radios = document.querySelectorAll('[name="conclusionOverride"]');
-      const readonly = Array.from(radios).every(radio => radio.disabled);
-      const choice = Array.from(radios).find(radio => radio.checked).value;
+      const radios = Array.from(
+        document.querySelectorAll('[name="conclusionOverride"]'));
+      const readonly = radios.every(radio => radio.disabled);
+      if (!readonly) {
+        showOverrideForm();
+      }
+      const choice = radios.find(radio => radio.checked).value;
       Object.entries(OVERRIDE_SELECTS).forEach(([rank, id]) => {
-        document.getElementById(id).disabled = readonly || rank !== choice;
+        const select = document.getElementById(id);
+        select.hidden = rank !== choice;
+        select.disabled = readonly;
       });
       const note = document.getElementById('analystConclusionNote');
 
@@ -138,7 +136,9 @@
 
     document.addEventListener('DOMContentLoaded', () => {
       document
-        .querySelectorAll('#conclusionOverride input, #conclusionOverride select')
+        .querySelectorAll(
+          '#conclusionOverride input, #conclusionOverride select,'
+          + ' [name="conclusion_chk_1"]')
         .forEach(el => el.addEventListener('change', applyConclusionOverride));
       applyConclusionOverride();
     });
