@@ -5,7 +5,7 @@
 says "Inconclusive" after the analyst has made a confident identification)
 **Issue:** [#347 — Workflow report conclusion should update outcome outline](https://github.com/qcif/taxodactyl/issues/347)
 **Close-out:** with-code
-**Implementation authorization:** pending explicit user instruction
+**Implementation authorization:** granted 2026-12-21 (`/speckit-implement`)
 **Scope:** Add a control at the end of the report's "5. Conclusions" tab
 that lets the analyst replace the automated headline on the "2. Overview"
 tab with a conclusive species or genus picked from the candidate species.
@@ -75,7 +75,7 @@ of scope. Assumed (see Open decisions): the form only appears for Flag 1B,
   `python -m venv venv && source venv/bin/activate && pip install -r
   requirements.txt` (see `test/selenium/README.md`), and Chrome/
   chromedriver as `test/selenium/conftest.py` `make_driver` expects.
-- Implementation must not start until the user explicitly asks for it.
+- Implementation authorized by the user on 2026-12-21.
 
 ## Objective
 

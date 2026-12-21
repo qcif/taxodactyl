@@ -1,2 +1,3 @@
 - 01_block_taxodactyl_bold branch:task-01-block-taxodactyl-bold worktree:.worktrees/task-01-block-taxodactyl-bold
 - 04_expand_blast_hit_context branch:task-04-expand-blast-hit-context-fresh worktree:.worktrees/task-04-expand-blast-hit-context-fresh
+- 22_analyst_conclusion_override branch:task-22-analyst-conclusion-override worktree:.worktrees/task-22-analyst-conclusion-override
