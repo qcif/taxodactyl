@@ -605,4 +605,53 @@ Implementation on branch `task-23-grade-and-coverage-columns`
    here). Instead both edited templates were rendered directly with stub
    data: BOLD keeps its 8 candidate columns and 7 overview columns, and
    the empty-row colspans are 8 / 7 (BLAST: 10 / 8).
-6. **CI run:** pending (PR, `nf-test` label).
+6. **CI run 1** (PR #405, run 50745508239, image built from the branch):
+   - Core nf-test (`test/core/taxodactyl.assertions.nf.test`): **passed**.
+     No nf-test expectations needed changing, so no nf-test promotion was
+     needed.
+   - Selenium: 17 of 20 report fixtures drifted; all 204 other Selenium
+     tests (assertion and mutation tests) passed. The drift was of two
+     kinds:
+     - `overview_tab.summary_rows` (206 cells): the new overview Grade
+       column. A script compared every drifted row with its fixture: each
+       is the old row with a Grade value inserted before Max Identity, and
+       nothing else changed.
+     - `database_coverage.targets[*].state` (71 cells): a **collector
+       bug** caused by this change, not report drift.
+       `test/selenium/lib/table_layout.py` placed the candidate Coverage
+       column at index 6, which in the 10-column BLAST table is now an
+       identity cell. Fixed by indexing Coverage from the end (`-2`, true
+       in both the 10-column BLAST and 8-column BOLD tables), and by making
+       `test/selenium/lib/database_coverage.py` read the candidate table's
+       direct-child rows and cells, so cells of the coverage modals nested
+       in each row are not counted.
+   - No candidate table drift was reported, because the comparison skips
+     fixture fields the collector no longer observes (`top_e_value`) and
+     does not assert fields absent from the fixture (`grade`). Promote
+     rewrites fixtures from the schema, so the `grade` entries came from
+     two promote passes (the first adds `grade: null` and drops
+     `top_e_value`; the second fills `grade` in).
+7. **Grade hand check:** a scratch script (outside Git) read each CI
+   report's embedded `HITS` data and recomputed every candidate's grade
+   from identity and the longest HSP with its own implementation of the
+   formula. All 74 candidate rows in the 20 reports match the badge,
+   including 16 reduced grades: for example *Neofusicoccum luteum*
+   (FungusB_Btub) at 99.7% identity and longest HSP 397 nt grades 95.6;
+   Pelamoviroid malleusmali (barcode_59) at 95.1% over 185 nt grades 78.3.
+8. **Fixture promotion** (`./testkit.py promote --all --yes -d <CI
+   reports>`, run twice, from `test/selenium/`, with the fixed collectors):
+   all 17 drifted fixtures promoted, plus `grade: []` in place of
+   `top_e_value` for the 3 fixtures with no candidates (4, 5, 19). Every
+   promoted fixture's differences are the overview Grade column, the
+   `top_e_value` → `grade` swap, the report date, `row_count` moving to
+   schema order, and in `6_barcode_83_P59_Potyviridae_cluster_0_RC205` a
+   GenBank record count of 36951 → 36945 (live data, within its 10% flex).
+   The 71 promoted grade values equal the hand-checked values. The 17
+   reference reports in `test/selenium/expected/reports/` were replaced by
+   the CI reports (123.4 MB → 124.1 MB in total; the growth is the new hit
+   fields plus the task 22 conclusion-override markup already on main).
+   `test/selenium/expected/test/*.yaml` still mention `top_e_value`; no
+   test discovers that folder, so it was left unchanged.
+   Local rerun against the CI reports: `pytest test_reports.py
+   test_assertions.py` 183 passed.
+9. **CI run 2:** pending, to confirm the promoted fixtures on CI.

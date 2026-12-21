@@ -1,5 +1,5 @@
 sample_id: barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T06:49:34'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653_2026-11-23_04_32_25.html
@@ -182,6 +182,7 @@ components:
     - - Pelamoviroid malleusmali
       - '126'
       - '6'
+      - '78.3'
       - 95.1%
       - 83.8%
       - 100%
@@ -274,10 +275,10 @@ components:
     type: list
     value:
     - '83.8'
-  - id: top_e_value
+  - id: grade
     type: list
     value:
-    - '2.20726e-76'
+    - '78.3'
   - id: publication
     type: list
     value:
@@ -897,6 +898,9 @@ components:
       - '117.446'
       - '1.81e-24'
       - 97.8%
+  - id: row_count
+    type: exact
+    value: 173
   - id: selected_details
     type: exact
     value:
@@ -1300,9 +1304,6 @@ components:
       - - Species
         - Pelamoviroid malleusmali
       rank: 173
-  - id: row_count
-    type: exact
-    value: 173
 - id: tree_modal
   assertions:
   - id: title

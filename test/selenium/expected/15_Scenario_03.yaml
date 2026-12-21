@@ -1,5 +1,5 @@
 sample_id: Scenario_03
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T06:49:34'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
@@ -174,6 +174,7 @@ components:
     - - Leptidea sinapis
       - '226'
       - NA
+      - '100.0'
       - 100.0%
       - 98.7%
       - '-'
@@ -181,6 +182,7 @@ components:
     - - Ophiuroglypha carinifera
       - '1'
       - NA
+      - '100.0'
       - 100.0%
       - 100.0%
       - '-'
@@ -188,6 +190,7 @@ components:
     - - Erebia pandrose
       - '1'
       - NA
+      - '99.8'
       - 99.8%
       - 99.8%
       - '-'
@@ -195,6 +198,7 @@ components:
     - - Leptidea reali
       - '38'
       - NA
+      - '98.9'
       - 98.9%
       - 96.8%
       - '-'
@@ -202,6 +206,7 @@ components:
     - - Lepidoptera sp. BOLD:AAA6298
       - '2'
       - NA
+      - '98.5'
       - 98.5%
       - 98.5%
       - '-'
@@ -315,14 +320,14 @@ components:
     - '99.8'
     - '96.8'
     - '98.5'
-  - id: top_e_value
+  - id: grade
     type: list
     value:
-    - '0.0'
-    - '0.0'
-    - '0.0'
-    - '0.0'
-    - '0.0'
+    - '100.0'
+    - '100.0'
+    - '99.8'
+    - '98.9'
+    - '98.5'
   - id: publication
     type: list
     value:
@@ -803,6 +808,9 @@ components:
       - '690.32'
       - '0.00e+00'
       - 100.0%
+  - id: row_count
+    type: exact
+    value: 500
   - id: selected_details
     type: exact
     value:
@@ -1246,9 +1254,6 @@ components:
       - - Species
         - Scrobipalpa vasconiella
       rank: 499
-  - id: row_count
-    type: exact
-    value: 500
 - id: tree_modal
   assertions:
   - id: title

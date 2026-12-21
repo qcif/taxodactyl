@@ -149,7 +149,7 @@ components:
   - id: min_identity
     type: list
     value: []
-  - id: top_e_value
+  - id: grade
     type: list
     value: []
   - id: publication
