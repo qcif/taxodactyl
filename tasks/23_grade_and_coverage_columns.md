@@ -505,3 +505,104 @@ checks that were skipped or unavailable.
 - **Short queries show a warning or danger Grade badge** even for their
   best possible hit (a 200 nt query cannot grade above about 84). This
   follows from the agreed design; the tooltip explains the reduction.
+
+## Outcomes
+
+Implementation on branch `task-23-grade-and-coverage-columns`
+(worktree `.worktrees/task-23-grade-and-coverage-columns`), 2026-12-21.
+
+### Completed work
+
+- `scripts/src/blast/parse_xml.py`: added `GRADE_MIN_LENGTH_NT`,
+  `GRADE_FULL_LENGTH_NT` and `GRADE_LENGTH_FLOOR`; pulled the interval merge
+  out into `_merged_interval_length` (used for query and subject) and the
+  coverage ratio into `_coverage_fraction`; added
+  `calculate_subject_alignment_length`, `calculate_hit_subject_coverage`,
+  `calculate_longest_hsp_length` and `calculate_hit_grade`. Every hit now has
+  `subject_alignment_length`, `subject_coverage`, `longest_hsp_length` and
+  `grade`. `calculate_alignment_length` keeps its signature and behaviour,
+  and the hit sort is unchanged.
+- `scripts/p3_assign_taxonomy.py`: no change. Species records are the hit
+  dictionaries, so the new fields reach `candidates.json` unchanged;
+  `CANDIDATE_CSV_HEADER` is untouched.
+- `scripts/src/report/filters/score_badges.py` (new): badge thresholds
+  (coverage 0.9 / 0.75, Grade 90 / 75), `threshold_bs_class`,
+  `coverage_bs_class`, `grade_bs_class` and `grade_tooltip`, registered as
+  Jinja filters in `scripts/src/report/report.py`. The context gains
+  `query_length` and `grade_full_length_nt`.
+- `scripts/src/report/templates/macros/score-badges.html` (new):
+  `grade_badge` and `coverage_badge` macros, used by both tables.
+- `scripts/src/report/templates/components/results/1-candidate-species.html`:
+  removed Top E-value; added Grade, Query cover and Subject cover (BLAST
+  only) before Top identity, with numeric sorting; empty-row colspan is now
+  10 (BLAST) or 8 (BOLD).
+- `scripts/src/report/templates/components/conclusions/candidates-table.html`:
+  Grade column before Max Identity (BLAST only); every colspan now follows
+  the column count (7 for BOLD, 8 for BLAST). The two "more species" / "no
+  candidates" rows used `colspan="6"` in a 7-column table before this
+  change.
+- `test/selenium/lib/candidate.py`: `CandidateTableCollector` now finds
+  columns by header text (accepting "similarity" for BOLD), reads only
+  direct-child rows and cells (nested coverage-modal cells no longer count),
+  collects `grade` and no longer collects `top_e_value`.
+  `test/selenium/lib/schema.py`: `top_e_value` replaced by `grade` (list).
+  `test/selenium/lib/overview.py` needed no change (it reads only the first
+  cell of each row).
+- Tests: `scripts/tests/test_blast_parser.py` gains subject alignment
+  length (non-overlapping, overlapping, minus strand), longest HSP, subject
+  coverage (normal, zero length, capped), the full Grade table and the four
+  new fields in `test_parse_blast_xml`; `scripts/tests/test-data/one_hit.json`
+  gains the four fields, worked out by hand from `one_output.xml` (one HSP,
+  subject 311–912 of 1575, so 602 / 0.382 / 602 / 100.0).
+  `scripts/tests/test_report_score_badges.py` (new) covers each badge
+  threshold exactly on and just below it, and both tooltip wordings.
+
+### Deviations from the brief
+
+- The badge thresholds and helpers live in a filter module
+  (`scripts/src/report/filters/score_badges.py`, next to `css_hash`) rather
+  than in `report.py`, so they can be unit tested without importing
+  `report.py`, which builds a `Config` at import.
+- The Selenium `grade` values are collected as badge text (for example
+  `'97.1'`), matching how the identity columns are collected, rather than
+  as numbers.
+
+### Validation
+
+1. **Unit tests** (`GENBANK_CONCURRENCY_TEST=0 PYTHONPATH=scripts python -m
+   unittest discover -s scripts/tests -p 'test*.py' -b`): baseline on the
+   new branch before edits 309 tests OK (1 skipped); after, 322 tests OK
+   (1 skipped). The 13 new tests' expected values come from the brief's
+   hand-worked table, not from the production functions.
+2. **Lint** (`/home/cameron/.local/envs/claude/bin/flake8 --isolated` on
+   `scripts/src/blast/parse_xml.py`, `scripts/src/report/report.py`,
+   `scripts/src/report/filters/score_badges.py`,
+   `scripts/tests/test_blast_parser.py`,
+   `scripts/tests/test_report_score_badges.py`,
+   `test/selenium/lib/candidate.py`, `test/selenium/lib/schema.py`): clean
+   before and after. `git diff --check`: clean.
+3. **Integration tests** ("Integration tests" launch config, with
+   `MPLBACKEND=Agg`): 14 of 21 cases pass P0–P6. The other 7 (161, 44, 75,
+   80, c06, c09, c10) fail only the `db_coverage.json` fixture check: taxa
+   the fixtures expect to have null taxonomy (for example "Pteromalidae
+   sp.") now resolve. P5 is not touched by this task, and case 44 fails the
+   same way on `main` at `5b3d818`, so this is existing drift and these
+   fixtures were not promoted. Without `MPLBACKEND=Agg` the run crashes in
+   P5 (Tk backend used from a worker thread); this is a local environment
+   issue.
+4. **Local report check:** reports rendered for cases A, c03 and 93 and
+   inspected through their HTML. The candidates table has the ten agreed
+   columns and no E-value; coverage badges read `aligned/total` with a
+   percentage tooltip (for example `602/1575`, "38.2%", danger); the Grade
+   tooltip gives the longest continuous alignment (c03: "Identity 97.7%,
+   reduced because the longest continuous alignment is 476 nt (no
+   reduction at 500 nt or more)", grade 96.8, checked by hand); new cells
+   carry numeric `data-sort` values; the overview table shows Grade. Sorting
+   and hover were not clicked through in a browser.
+5. **BOLD check:** the "BOLD Integration tests" case 112 fails at P1 before
+   any report, with an existing harness error (`'Namespace' object has no
+   attribute 'query_fasta'` in `scripts/p1_bold_search.py`, not touched
+   here). Instead both edited templates were rendered directly with stub
+   data: BOLD keeps its 8 candidate columns and 7 overview columns, and
+   the empty-row colspans are 8 / 7 (BLAST: 10 / 8).
+6. **CI run:** pending (PR, `nf-test` label).

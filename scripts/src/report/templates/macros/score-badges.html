@@ -1,0 +1,22 @@
+{% macro grade_badge(hit) %}
+<span
+  class="badge alert-{{ hit.grade | grade_bs_class }} font-normal"
+  data-bs-toggle="tooltip"
+  data-bs-placement="bottom"
+  title="{{ hit.identity | grade_tooltip(hit.longest_hsp_length) }}"
+>
+  {{ "%.1f" | format(hit.grade) }}
+</span>
+{% endmacro %}
+
+{% macro coverage_badge(aligned, total) %}
+{% set coverage = aligned / total if total else 0 %}
+<span
+  class="badge alert-{{ coverage | coverage_bs_class }} font-normal"
+  data-bs-toggle="tooltip"
+  data-bs-placement="bottom"
+  title="{{ "%.1f" | format(coverage * 100) }}%"
+>
+  {{ aligned }}/{{ total }}
+</span>
+{% endmacro %}

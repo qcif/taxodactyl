@@ -7,8 +7,12 @@ from scripts.src.blast.parse_xml import (
     calculate_alignment_length,
     calculate_hit_bitscore,
     calculate_hit_e_value,
+    calculate_hit_grade,
     calculate_hit_identity,
     calculate_hit_query_coverage,
+    calculate_hit_subject_coverage,
+    calculate_longest_hsp_length,
+    calculate_subject_alignment_length,
     parse_blast_xml
 )
 
@@ -16,6 +20,28 @@ DATA_DIR = Path(__file__).parent / 'test-data'
 BLAST_XML_PATH = DATA_DIR / "one_output.xml"
 EXPECTED_JSON = DATA_DIR / 'one_hit.json'
 EXPECTED_FASTA = DATA_DIR / 'one_hit.fasta'
+
+# (identity, longest HSP length, expected grade), worked out by hand
+EXPECTED_GRADES = [
+    (0.99, 50, 58.5),
+    (0.99, 150, 77.8),
+    (0.99, 300, 90.0),
+    (0.99, 450, 97.1),
+    (0.94, 450, 92.2),
+    (0.935, 500, 93.5),
+    (1.0, 1000, 100.0),
+    (1.0, 30, 50.0),
+    (1.0, 20, 50.0),
+    (0.0, 500, 0.0),
+]
+
+
+def _mock_hsp(sbjct_start=1, sbjct_end=1, align_length=1):
+    hsp = MagicMock()
+    hsp.sbjct_start = sbjct_start
+    hsp.sbjct_end = sbjct_end
+    hsp.align_length = align_length
+    return hsp
 
 
 class TestBlastParser(unittest.TestCase):
@@ -131,6 +157,46 @@ class TestBlastParser(unittest.TestCase):
                                         for start, end in merged_regions)
         self.assertEqual(result, expected_alignment_length)
 
+    def test_calculate_subject_alignment_length(self):
+        hsps = [_mock_hsp(1, 100), _mock_hsp(201, 250)]
+        self.assertEqual(calculate_subject_alignment_length(hsps), 150)
+
+    def test_calculate_subject_alignment_length_overlap(self):
+        hsps = [_mock_hsp(1, 100), _mock_hsp(51, 150)]
+        self.assertEqual(calculate_subject_alignment_length(hsps), 150)
+
+    def test_calculate_subject_alignment_length_minus_strand(self):
+        hsps = [_mock_hsp(300, 201)]
+        self.assertEqual(calculate_subject_alignment_length(hsps), 100)
+
+    def test_calculate_longest_hsp_length(self):
+        hsps = [
+            _mock_hsp(align_length=50),
+            _mock_hsp(align_length=120),
+            _mock_hsp(align_length=80),
+        ]
+        self.assertEqual(calculate_longest_hsp_length(hsps), 120)
+
+    def test_calculate_hit_subject_coverage(self):
+        self.assertEqual(calculate_hit_subject_coverage(150, 600), 0.25)
+
+    def test_calculate_hit_subject_coverage_zero_length(self):
+        self.assertEqual(calculate_hit_subject_coverage(150, 0), 0)
+
+    def test_calculate_hit_subject_coverage_capped(self):
+        self.assertEqual(calculate_hit_subject_coverage(700, 600), 1)
+
+    def test_calculate_hit_grade(self):
+        for identity, longest_hsp_length, expected in EXPECTED_GRADES:
+            with self.subTest(
+                identity=identity,
+                longest_hsp_length=longest_hsp_length,
+            ):
+                self.assertEqual(
+                    calculate_hit_grade(identity, longest_hsp_length),
+                    expected,
+                )
+
     def test_parse_blast_xml(self):
         # Parse the BLAST XML file
         results, fasta_results = parse_blast_xml(BLAST_XML_PATH)
@@ -159,6 +225,13 @@ class TestBlastParser(unittest.TestCase):
         self.assertEqual(hit['bitscore'], expected_hit['bitscore'])
         self.assertEqual(hit['e_value'], expected_hit['e_value'])
         self.assertEqual(hit['identity'], expected_hit['identity'])
+        self.assertEqual(hit['longest_hsp_length'],
+                         expected_hit['longest_hsp_length'])
+        self.assertEqual(hit['subject_alignment_length'],
+                         expected_hit['subject_alignment_length'])
+        self.assertEqual(hit['subject_coverage'],
+                         expected_hit['subject_coverage'])
+        self.assertEqual(hit['grade'], expected_hit['grade'])
 
         # Check if HSPs match
         hsp = hit['hsps'][0]
