@@ -667,7 +667,8 @@ Implementation on branch `task-23-grade-and-coverage-columns`
 - Selenium: neither change touches an asserted field (Subject cover was
   never asserted and the Grade value is unchanged), and the candidate
   Coverage column is found from the end of the row, so no fixture changes
-  are expected.
+  were expected. CI run 50779395794 confirmed this: core nf-test passed and
+  all 221 Selenium tests passed with no fixture changes.
 
 ### Grade examples from the core test samples
 
