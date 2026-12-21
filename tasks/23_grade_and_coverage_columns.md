@@ -663,6 +663,40 @@ Implementation on branch `task-23-grade-and-coverage-columns`
     needed because the new columns moved the candidate Coverage column. No
     unrelated cleanup.
 
+### Grade examples from the core test samples
+
+Taken from the reports of nf-test run 50745508239. "Longest HSP" is the longest single continuous alignment, which sets the reduction. "Aligned" is the query length covered by all of a hit's HSPs together (`alignment_length`). Grade is the identity, reduced when the longest HSP is under 500 nt.
+
+**Top candidate per sample** (all are single-HSP hits):
+
+| Sample | Top candidate | Identity | Longest HSP (nt) | Aligned (nt) | Grade |
+|---|---|---|---|---|---|
+| Scenario_01 | *Spodoptera frugiperda* | 99.8% | 659 | 659 | 99.8 |
+| MP23-0432_matK | *Xanthosoma sagittifolium* | 100.0% | 738 | 738 | 100.0 |
+| 512503_1_Andrew | *Bulimulus* aff. *sporadicus* | 98.6% | 653 | 653 | 98.6 |
+| FungusB_Btub | *Neofusicoccum australe* | 100.0% | 489 | 489 | 99.6 |
+| MG220521_3 | *Pseudococcus longispinus* | 97.7% | 476 | 476 | 96.8 |
+| VE24-1351_COI | *Lycoriella mali* (3rd candidate) | 100.0% | 406 | 406 | 96.3 |
+| barcode_83 (Potyviridae) | *Potyvirus batataplumei* | 100.0% | 327 | 327 | 92.5 |
+| barcode_57 (Grapevine virus E) | *Vitivirus epsilonvitis* | 100.0% | 195 | 195 | 83.3 |
+| barcode_59 (hammerhead viroid) | *Pelamoviroid malleusmali* | 95.1% | 185 | 182 | 78.3 |
+
+Full-length barcodes keep their identity as their grade. A barcode a little under 500 nt loses a point or two. The short virus and viroid queries (about 180–330 nt) can't reach 90 even at 100% identity, which is the expected short-query penalty.
+
+**Hits where the grade and identity disagree most** (not candidates):
+
+| Sample | Hit | Identity | HSPs | Longest HSP (nt) | Aligned (nt) | Grade |
+|---|---|---|---|---|---|---|
+| barcode_57 | KF588016, Grapevine virus E coat protein clone | 100.0% | 1 | 38 | 38 | 54.2 |
+| barcode_86 (*X. citri*) | CP114795, *X. citri* chromosome | 98.7% | 2 | 296 | 489 | 89.5 |
+| barcode_86 (*X. citri*) | top candidate, *X. citri* | 100.0% | 1 | 491 | 491 | 99.7 |
+| barcode_73 | CP061714, *Luteimonas* sp. genome | 87.9% | 3 | 301 | 396 | 80.0 |
+| barcode_83 | MT270381, Sweet potato virus G genome | 94.6% | 4 | 486 | 839 | 94.1 |
+
+- KF588016 is the clearest case: 100% identity over just 38 nt gives a grade of 54.2.
+- The two *X. citri* rows show the fragment penalty. The chromosome hit covers nearly the same 489 nt of the query as the top candidate, but in two pieces, so it grades 89.5 against 99.7.
+- None of the core samples reproduces the failure in #346, where fragmented high-identity hits outranked a contiguous related-species hit. The sample that showed it is still pending from the client.
+
 ### Unresolved and follow-up
 
 - Close-out (spec, docs, changelog) is left for after code review, as
