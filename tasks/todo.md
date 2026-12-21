@@ -101,3 +101,9 @@ One bullet per item: what needs doing and why, its origin
   merged alignment length reaches `alignment_min_nt`, even if that length
   is made of many short HSPs. Consider filtering on the longest HSP.
   Origin: task 23_grade_and_coverage_columns, #346, 2026-12-21.
+- Update the Overview tab's "Preliminary ID" row
+  (`scripts/src/report/templates/components/conclusions/pmi-table.html`,
+  `report._get_pmi_result`, P6-020) when the analyst overrides the headline
+  (P6-012). It still reads "Inconclusive taxonomic identity (Flag 1X)" next
+  to a green species headline. Out of scope by user decision. Origin: task
+  22_analyst_conclusion_override, #347, 2026-12-21.

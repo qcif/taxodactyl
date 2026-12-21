@@ -59,6 +59,13 @@ The workflow report aims to deliver clear outcomes with supporting evidence. The
 1. If there are multiple candidates, the report will prompt the analyst to make a genus-level assignment for the sample. To aid in this process the analyst should refer to:
     1. The identities (top and median) of each candidate
     1. The phylogenetic tree, to see how the query sequence relates to the reference sequences. We hope to see the query sequence clustering with a monophyletic clade of one species.
+1. If you are confident of the species or genus, record it in the report so that readers don't see "Inconclusive":
+    1. Go to the "5. Conclusions" tab and answer "Yes" to "A positive species identification has been made". The "Update the conclusion" section appears, just above "Taxonomy Check".
+    1. Choose "Conclusive species" or "Conclusive genus". A list of names appears below the choices: pick one. For example, choose "Conclusive species" and *Epinephelus coioides*.
+    1. The headline on the "2. Overview" tab changes to your choice: green for a species, yellow for a genus. Flag 1 stays as the workflow calculated it, and a note below it says that you updated the conclusion.
+    1. Save the report to keep your choice. To undo it, choose "Keep the automated conclusion", or answer "No" to the positive identification question.
+
+    This option appears only when Flag 1 is B, C or D (more than one candidate species).
 
 
 ### Taxa of interest
