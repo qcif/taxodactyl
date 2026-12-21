@@ -1,6 +1,6 @@
 # Task 23 — Grade and coverage columns in the candidates table
 
-**Status:** active
+**Status:** awaiting-close-out
 **Priority:** Unassigned; DAFF enhancement.
 **Issue:** [#346 — Show top qcov in report candidates table](https://github.com/qcif/taxodactyl/issues/346)
 **Close-out:** after-code-review
@@ -654,4 +654,25 @@ Implementation on branch `task-23-grade-and-coverage-columns`
    test discovers that folder, so it was left unchanged.
    Local rerun against the CI reports: `pytest test_reports.py
    test_assertions.py` 183 passed.
-9. **CI run 2:** pending, to confirm the promoted fixtures on CI.
+9. **CI run 2** (run 50759598372): core nf-test passed; Selenium 221
+   passed, 0 failed.
+10. **Diff review:** the diff touches the files named in "Implementation",
+    the new filter module and badge macro, the agreed tests and fixtures,
+    and two Selenium collector files outside the brief's list
+    (`test/selenium/lib/table_layout.py`, `test/selenium/lib/database_coverage.py`),
+    needed because the new columns moved the candidate Coverage column. No
+    unrelated cleanup.
+
+### Unresolved and follow-up
+
+- Close-out (spec, docs, changelog) is left for after code review, as
+  agreed.
+- Sorting and hover on the new columns were not clicked through in a
+  browser; the markup (`data-sort`, `data-sort-method`, tooltips) was
+  checked in the HTML.
+- Existing issues found but not fixed here (outside scope):
+  `scripts/tests/integration` `db_coverage.json` fixtures drift for 7
+  cases on `main`; the BOLD integration harness fails at P1
+  (`args.query_fasta`); the integration suite needs `MPLBACKEND=Agg` on a
+  desktop session; `test/selenium/expected/test/*.yaml` still mention
+  `top_e_value` but have no consumer.
