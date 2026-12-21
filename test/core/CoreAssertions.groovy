@@ -465,7 +465,7 @@ class CoreAssertions {
         String sid = input.sample_id
         // Hits (H): filtered_hits.json/.fasta agree; stores sequence fingerprints.
         check(sid,'H.files','H',paths(sample,'H')) {
-            sameSet('hits output', 'file names', ['filtered_hits.fasta','filtered_hits.json','query_title.txt'], files.H[sample]*.name)
+            sameSet('hits output', 'file names', ['filtered_hits.fasta','filtered_hits.json','report_hits.json','query_title.txt'], files.H[sample]*.name)
             same('query_title.txt', 'sample ID', sid, artifact(sample,'H','query_title.txt').text.trim())
             def hits = json(artifact(sample,'H','filtered_hits.json'))
             holds(hits instanceof Map && hits.hits instanceof List && hits.query_length instanceof Number, 'filtered_hits.json',
@@ -480,6 +480,11 @@ class CoreAssertions {
             unique('filtered_hits.json', 'each accession appears once', hits.hits*.accession)
             def seq = fasta(artifact(sample,'H','filtered_hits.fasta')); hitSequences[sample]=seq
             sameSet('filtered_hits.fasta', 'same accessions as filtered_hits.json', hits.hits*.accession, seq.keySet())
+            def report = json(artifact(sample,'H','report_hits.json'))
+            same('report_hits.json', 'BLAST order matches FASTA', seq.keySet().toList(), report.hits*.accession)
+            def ranked = report.hits.sort(false) { a, b -> b.identity <=> a.identity }
+            holds(hits == (report + [hits: ranked]), 'report_hits.json',
+                  'same query and hits after stable identity sort', d('identical records'), d('different records or order'))
             data(sid,'blast_hits',null,null,'sequence_fingerprints',seq.collectEntries { id, sequence -> [id, fingerprint(sequence)] }.sort(),
                  paths(sample,'H',['filtered_hits.fasta']),[field:'H/filtered_hits.fasta',detail:seq])
             // Last subject HSP is the documented P1 contract (including gaps).

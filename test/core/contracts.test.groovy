@@ -23,6 +23,8 @@ def hit = { seq -> [accession:'ACC1',hit_id:'h1',hit_subject:'s',identity:0.9,hs
                    alignment_length:4,query_coverage:1,bitscore:1,e_value:0] }
 def hitsJson = { seq -> [query_title:'Synthetic',query_length:4,hits:[hit(seq)]] }
 def h = [make('H','filtered_hits.fasta','>ACC1\nACGT\n'),make('H','filtered_hits.json',hitsJson('ACGT')),make('H','query_title.txt','Synthetic')]
+def reportFile = new File(make('H','report_hits.json',hitsJson('ACGT')))
+h << reportFile.toString()
 def c = ['filtered_hits.fasta','filtered_hits.json','query_title.txt'].collect { name -> make('C',name,new File(h.find { it.endsWith('/'+name) }).text) }
 c += ['1':'E','2':'B','7':'NA'].collect { id,value -> make('C',id+'.flag',[[flag_id:id,value:value,target:null,target_type:null]]) }
 c += [make('C','candidates.csv','species,taxid,accession,hit_subject,identity,query_coverage,alignment_length,e_value,bitscore\n'),
@@ -100,7 +102,12 @@ try {
     assert !result[0].rows.any { it.absent && it.component=='blast_hits' }
  }
  hitsFile.text=hitsText
+ reportFile.text=JsonOutput.toJson(hitsJson('ACGA'))
+ expect('report with different alignment evidence fails') {
+    assert rowOf(run(),'H.files').status=='failed'
+ }
  def rewriteHits = { seq ->
+    reportFile.text=JsonOutput.toJson(hitsJson(seq))
     [h,c].each { list ->
         new File(list.find { it.endsWith('filtered_hits.fasta') }).text=">ACC1\n${seq}\n"
         new File(list.find { it.endsWith('filtered_hits.json') }).text=JsonOutput.toJson(hitsJson(seq))

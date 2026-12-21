@@ -82,6 +82,7 @@ workflow TAXODACTYL {
 
         // Capture BOLD search outputs for downstream analysis and reporting
         ch_hits_files = BOLD_SEARCH.out.hits
+        ch_hits_for_report = ch_hits_files
         ch_taxonomy_file = BOLD_SEARCH.out.taxonomy.first()
     } else {
         // BLAST search branch - use mock or real BLAST based on params.mock_blast
@@ -120,6 +121,13 @@ workflow TAXODACTYL {
             .flatten()
             .map { file-> [file.parent.name, file] }
             .groupTuple()
+
+        ch_report_json = EXTRACT_HITS.out.report_hits
+            .flatten()
+            .map { file -> tuple(file.parent.name, file) }
+        ch_hits_for_report = ch_hits_files
+            .join(ch_report_json, failOnMismatch: true, failOnDuplicate: true)
+            .map { sample, files, report -> tuple(sample, files + [report]) }
 
         // Retrieve taxonomy identifiers for selected hit accessions
         BLAST_BLASTDBCMD (
@@ -296,7 +304,7 @@ workflow TAXODACTYL {
         .map { sample, files -> tuple(sample, files.flatten()) }
 
     // Combine all files needed for the final report
-    ch_files_for_report = ch_hits_files
+    ch_files_for_report = ch_hits_for_report
         .combine(ch_candidates_files, by: 0) 
         .combine(ch_db_coverage_files, by: 0)
         .combine(ch_db_coverage_errors_for_report, by: 0)
@@ -343,7 +351,6 @@ workflow TAXODACTYL {
 
     // Expose final workflow outputs on consistently named channels
     // nf-tests rely on them
-    ch_hits_for_report = ch_hits_files
     ch_candidates_for_report = ch_candidates_files
     ch_homology_trees = FASTME.out.nwk
     ch_html_report = REPORT.out.html_report

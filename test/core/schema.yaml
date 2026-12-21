@@ -116,12 +116,12 @@ components:
   title: BLAST hits
   channel: H
   description: Reads each sample's BLAST hits. Checks that the hit list (JSON) and hit sequences (FASTA) describe the same hits, belong to the right sample and are well formed, and compares the stored sequence fingerprints (keyed by accession, so a changed hit list shows here too).
-  files: filtered_hits.json, filtered_hits.fasta, query_title.txt
+  files: filtered_hits.json, report_hits.json, filtered_hits.fasta, query_title.txt
   producer: EXTRACT_HITS (scripts/p1_parse_blast.py)
   checks:
     H.files:
       title: Hit files
-      rule: filtered_hits.fasta, filtered_hits.json and query_title.txt exist; the title is the sample ID; every hit has the required fields; FASTA accessions equal JSON accessions; each FASTA sequence equals the last subject HSP.
+      rule: report_hits.json follows FASTA order and matches filtered_hits.json after stable descending identity sort. filtered_hits.fasta, filtered_hits.json and query_title.txt exist; the title is the sample ID; every hit has the required fields; FASTA accessions equal JSON accessions; each FASTA sequence equals the last subject HSP.
       explain: The three hit files exist and belong to this sample; every hit has its required fields; the FASTA and JSON list the same hits, and each FASTA sequence is the aligned part of that hit.
       on_fail: *rule_fail
   assertions:

@@ -10,6 +10,7 @@ all_hits_json: all_hits.json
 bold_hits_json: all_hits.json
 bold_hits_fasta: all_hits.fasta
 hits_json: filtered_hits.json
+report_hits_json: report_hits.json
 hits_fasta: filtered_hits.fasta
 taxonomy_id_csv: assigned_taxonomy.csv
 candidates_fasta: candidates.fasta

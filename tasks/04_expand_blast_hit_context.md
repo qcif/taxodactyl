@@ -8,25 +8,27 @@
 
 **Close-out:** after-code-review
 
-**Implementation authorization: granted 16 December 2026, no close-out**
+**Implementation authorization: granted 16 December 2026 and extended 21 December 2026 for separate report ordering, no close-out**
 
 **Scope:** Rename the retrieval cap to `blast_max_target_seqs` (default 2000),
 extract every XML hit into `all_hits.json`, then derive
-separate `filtered_hits.json` / `filtered_hits.fasta` using 500-hit blocks.
+the selected `filtered_hits.json`, `report_hits.json` and `filtered_hits.fasta` using 500-hit blocks.
 Publish `filtered_hits.fasta` and `accessions.txt`; keep `all_hits.json`,
-`filtered_hits.json` and `blast_result.xml` as unpublished workflow artifacts.
+`filtered_hits.json`, `report_hits.json` and `blast_result.xml` as unpublished workflow artifacts.
 All downstream analysis and reporting use selected hits only. Complete hits
 remain available internally for extraction/selection inspection.
 
 ## Overview
 
-The report can describe a limit of 2000 while the search retrieves at most
-500. Keep a complete internal record of what came back and show only the
-selected context to analysts. P1 selects hits after saving the full extraction.
+For queries with many close relatives, the first 500 hits can all have
+very high identity. Selecting additional blocks gives analysts context
+about more distant matches. A short perfect match can outrank a nearly
+complete match by identity alone. Keep the report in original BLAST order
+and use the same records in descending identity order for candidate selection.
 The independent `blast_context_min_identity` parameter controls when P1 stops
 adding blocks. P3 still uses `min_identity` for candidate eligibility.
 
-**Source material:** Existing issue discussion through 29 October 2025;
+**Source material:** User proposal “Expanding BLAST hit context and aligning hit ranking” (21 December 2026). Existing issue discussion through 29 October 2025;
 user correction on 3 November 2026 requiring complete extraction followed by
 separate selection, and explicit confirmation to keep the 500-hit block rule;
 `spec/python/p1-parse-blast.md`, `spec/contracts/hits.md`,
@@ -72,7 +74,8 @@ all block-selected hits available for downstream evaluation, not all XML hits.
    effective stopping threshold (default 0.935), append the next 500 hits in
    BLAST order, until the lowest selected identity is at or below the
    threshold or available hits/the configured cap are exhausted. Then sort
-   the selected hits by identity, keeping BLAST order for ties.
+   the candidate input by identity, keeping BLAST order for ties.
+   Preserve the selected XML prefix in the report input.
 5. Keep the whole stopping block, including below-threshold hits. This is a
    block stopping condition, not a per-hit minimum-identity exclusion filter.
 6. Use the selected set for every downstream consumer, including taxonomy,
@@ -116,6 +119,7 @@ reproduce which records a capped live BLAST search would retrieve.
 | `blast_result.xml` | Complete raw retrieval evidence. Not published; stays in the `BLAST_BLASTN` / `MOCK_BLASTN` work directory. |
 | `query_*/all_hits.json` | Every XML hit, original top-level query schema and full HSP evidence, sorted by calculated identity. Internal, required output on `EXTRACT_HITS.out.all_xml_hits`; not published. |
 | `query_*/filtered_hits.json` | Same query/hit schema, containing only block-selected hits, sorted by identity. Staged to P3/P6; not published. |
+| `query_*/report_hits.json` | Same query, retained hits and HSPs as `filtered_hits.json`, in original XML order. Required only for P6. Unpublished. |
 | `query_*/filtered_hits.fasta` | Corresponding selected records in relative BLAST order. Published. |
 | `accessions.txt` | Unique union of selected-hit accessions across queries; the only accession list, used for downstream taxonomy lookup. |
 
@@ -123,15 +127,15 @@ Do not produce a separate selection-decision file or a complete-set accession
 list. `accessions.txt` is generated after block selection and contains only
 selected accessions. P1 writes this list in `EXTRACT_HITS`.
 
-Selection must be an exact prefix of BLAST (XML) order, written to JSON in
-stable identity order. Validate this internally, using original hit positions to preserve
+Selection must be an exact prefix of BLAST (XML) order, written to `report_hits.json` in
+that order and to `filtered_hits.json` in stable descending identity order. Validate this internally, using original hit positions to preserve
 JSON/FASTA associations even when accessions repeat. Preserve the existing
 complete JSON schema. Log complete/selected counts, effective cap/threshold
 and termination reason in the P1 log. Do not add an audit artifact.
 
-Every downstream BLAST consumer uses `filtered_hits.json` / `filtered_hits.fasta` or outputs derived
-from it. P3 reads selected JSON/FASTA; P6 reads selected JSON for its BLAST
-table. Taxonomy lookup uses the selected-only `accessions.txt`. Candidate
+P3 reads `filtered_hits.json` and `filtered_hits.fasta`. P6 uses
+`report_hits.json` for the BLAST table and clicked alignments. Retain the
+identity-ordered input for its existing tree and summary logic. Taxonomy lookup uses the selected-only `accessions.txt`. Candidate
 outputs remain based on P3's existing coverage/length, identity and
 species-selection rules. A block-selected hit is not necessarily a candidate.
 
@@ -258,10 +262,9 @@ and unpublished, while making its existence and contents accessible to tests.
 
 - In `scripts/src/report/report.py` and
   `scripts/src/report/templates/components/results/1a-blast-hits-modal.html`,
-  use the configured `hits_json` reader (default `filtered_hits.json`) and render only block-selected hits with their calculated
+  read `report_hits_json` through `scripts/src/utils/config/config.py` and render only block-selected hits with their calculated
   aggregate identity. Display the selected count, effective threshold, cap
-  and block rule. Define table rank as aggregate-identity rank among selected
-  hits, not BLAST score rank. Do not add All / Selected / Excluded views or
+  and block rule. Show one-based BLAST rank and keep it fixed on column sorts. Do not add All / Selected / Excluded views or
   read complete extraction to derive excluded rows or counts.
 - Distinguish block selection from P3 candidate eligibility. Below-threshold
   hits in the final selected block remain in the BLAST table; selection does
@@ -297,6 +300,7 @@ provisional names:
 all_hits_json: all_hits.json
 hits_fasta: filtered_hits.fasta
 hits_json: filtered_hits.json
+report_hits_json: report_hits.json
 ```
 
 Complete `all_hits.json` remains
@@ -333,7 +337,24 @@ Preserve zero and reject non-finite or out-of-range values. Pass the
 effective value to the selection helper in `scripts/src/blast/parse_xml.py`
 and display it in P6. Leave P3 and its `min_identity` setting unchanged.
 
+## Confirmed decision — separate report ordering
+
+On 21 December 2026 the user requested the two-file proposal. Configure
+`report_hits_json` in the same YAML, schema and Nextflow filename bindings
+as `hits_json`. Reject overlapping JSON filenames. In `scripts/p1_parse_blast.py`
+use the selected FASTA records' original position mapping into complete
+hits to write the report file, including empty queries and repeated accessions.
+In `modules/extract/hits/main.nf` emit required `report_hits`. In
+`workflows/taxodactyl.nf` join it by query folder only into
+`ch_hits_for_report`. Keep BOLD, candidate inputs and publishing unchanged.
+The extra JSON increases work directory storage.
+
 ## Testing decision
+
+**Confirmed 21 December 2026 for report ordering.** The user extended
+the allocation below. The agent writes and runs Python tests, lints changed
+files including Nextflow, and adapts core assertions. The user runs Groovy,
+workflow, flag and browser checks, reviews drift and owns all baseline edits.
 
 **Confirmed 15 December 2026**, extending the 10 November naming decision.
 The agent writes and runs Python checks, exposes the observation channel
@@ -456,6 +477,14 @@ to this focused test.
 
 ## Test impact and manual review
 
+Check all report records against XML order in `scripts/tests/test_p1_cli_integration.py`.
+Cover rank, repeated accessions, missing report input and collisions in
+`scripts/tests/test_blast_context.py`. Compare both orders in H.files.
+Review `test/scenario_0{1,2,3,4}/taxodactyl.workflow.nf.test.snap` where
+the BLAST report channel gains a file. Inspect initial ranks and clicked
+details after interactive sorting in Selenium. Candidate and flag results
+should stay unchanged for identical input.
+
 ### Core assertions
 
 The old workflow snapshot is retired. A filename-only change will fail the
@@ -543,16 +572,17 @@ the PR, the user initiates close-out.
 - [ ] `spec/nextflow/processes.md` NF-PR-030/050, `spec/nextflow/workflow.md`
   NF-WF-031–033/040 and `spec/nextflow/params.md` describe the effective cap,
   selection inside P1, independent `blast_context_min_identity` parameter,
-  replay and internal channel.
+  replay, internal channel and query-keyed report staging.
 - [ ] `spec/python/p1-parse-blast.md` P1-002/003/007/011–013 distinguish
   complete extraction, block selection in BLAST order with the
   lowest-selected-identity stopping test, FASTA order and accession membership.
+  Describe both JSON orders in `scripts/README.md`.
   Align `spec/python/modules/config.md` and `spec/contracts/filenames.md`.
 - [ ] Update `spec/architecture.md`, `spec/contracts/hits.md`,
   `spec/contracts/query-folder.md`, `spec/contracts/outputs.md` and
   `spec/contracts/candidates.md` for internal, staged and published files.
   Align `spec/python/p3-assign-taxonomy.md` P3-001/042/074 and
-  `spec/python/p6-report.md` P6-040 and the hits table with selected inputs.
+  `spec/python/p6-report.md` P6-007/040 with BLAST rank, row details and independent candidate order.
   Document assertion coverage in `spec/tests.md`.
 - [ ] `README.md`, `docs/output.md`, `docs/params.md` and `docs/detailed_tech.md`
   show the new output layout (no `blast_result.xml` or `filtered_hits.json`
@@ -585,9 +615,10 @@ the PR, the user initiates close-out.
 - Separate selected assets follow the confirmed 500-hit block rule, including
   the entire stopping block; no individual minimum-identity filter replaces it.
 - Complete and selected sets can be compared internally. The report shows
-  only selected hits and its counts agree with the selected JSON.
+  the exact retained records in BLAST order with stable ranks and matching
+  row details. Candidate JSON remains in descending identity order.
 - `filtered_hits.fasta` and `accessions.txt` are published; `all_hits.json`,
-  `filtered_hits.json` and `blast_result.xml` are not copied into the
+  `filtered_hits.json`, `report_hits.json` and `blast_result.xml` are not copied into the
   published output.
 - Only one `accessions.txt` is produced, containing selected accessions, and
   no selection-decision artifact is produced.
@@ -729,3 +760,54 @@ runs core nf-test, Groovy contracts, flags and Selenium. Expect Selenium
 expected-report drift in the BLAST-hits modal text and in hit tables where
 selection changed. Check that `blast_result.xml` and `filtered_hits.json`
 are absent from the output folder.
+
+### Revision on 21 December 2026 — separate BLAST report order
+
+P1 writes unpublished `report_hits.json` from the selected FASTA positions
+and complete hit records. P3 still receives the original three-file bundle.
+The report bundle adds one JSON file per query through a strict keyed join.
+P6 uses it for table rows and alignment indices, retaining the existing
+input for the tree and summaries. BLAST rank stays fixed when sorting.
+Review found the row highlight used the current table position after
+sorting. It now follows the same fixed index as the alignment. BOLD is
+unchanged. Core H.files checks report order against FASTA and compares
+full records after stable identity sorting. No baselines changed.
+
+**Evidence**
+
+- Used the existing main environment linked temporarily at scripts/venv,
+  `source scripts/venv/bin/activate`, `PYTHONPATH=.:scripts:scripts/tests`
+  and `GENBANK_CONCURRENCY_TEST=0`. Initial focused checks failed on the
+  missing file, reader and collision guard (one failure and six errors).
+  `python -m unittest discover -s scripts/tests -p 'test*.py'` ran 316
+  tests with two skips and no failures. After adding the modal check and
+  mixed identity fixture, `python -m unittest scripts.tests.test_blast_context scripts.tests.test_p1_cli_integration`
+  passed all 11 tests, including repeated accessions and empty queries.
+- Replayed fixture `scripts/tests/test-data/integration/blast/110` with
+  cap 300 and threshold 0.95 through P1, P3 and P6. The old December 16
+  preview predates BLAST-order selection. For a controlled comparison,
+  ran P1 and P3 from 4c487db with identical inputs. All 14 previous query
+  files and the accession list matched byte for byte. All 300 rendered
+  ranks, row IDs, click indices and accessions matched XML order. The
+  embedded hit data matched report JSON. 299 positions differed between
+  the two orders.
+- Local presentation preview at
+  `/tmp/task04-report-RgI7oi/query_001_512503_1_Andrew/report_512503_1_Andrew_Unknown.html`.
+  Used the fixture tree, taxonomy and coverage, prior Andrew 4 and 5.x
+  flags, placeholder maps and no source diversity. Complete JSON was
+  outside the query directory. This does not validate a live workflow.
+- Before and after, `python -m flake8 --isolated` covered
+  `scripts/p1_parse_blast.py`, `scripts/src/utils/config/{config,schema}.py`,
+  `scripts/src/report/report.py` and
+  `scripts/tests/{test_blast_context,test_p1_cli_integration}.py`.
+  Clean baseline and final lint after fixing two introduced long lines.
+  `nextflow lint modules/extract/hits/main.nf` passed.
+  `nextflow lint workflows/taxodactyl.nf` retained the same nine existing
+  publishDir errors in six imported modules (BOLD, candidates, FastME,
+  MAFFT, log preparation and report). Reviewed diff and ran
+  `git diff --check`. No extension hooks configured.
+
+**Pending user validation.** Task remains active for Groovy, workflow,
+publication, flag, live comparison and Selenium checks, including row
+selection after sorting and manual review of expected reports and snapshots.
+Close-out remains deferred until code review.

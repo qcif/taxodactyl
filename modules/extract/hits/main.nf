@@ -27,6 +27,7 @@ process EXTRACT_HITS {
         path("query_*/${task.ext.hits_json}"),
         path("query_*/${task.ext.query_title_file}"), emit: hits_files // Output: tuple of hits FASTA, JSON, and title files
 
+    path("query_*/${task.ext.report_hits_json}"), arity: '1..*', emit: report_hits
     path("query_*/${task.ext.all_hits_json}"), arity: '1..*', emit: all_xml_hits
     // Process run log.
     path("${task.ext.log_filename}"), emit: extract_hits_log // Output: log file

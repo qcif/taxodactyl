@@ -727,6 +727,11 @@ class Config:
         path = query_dir / name
         return self.read_json(path)
 
+    def read_report_hits_json(self, query):
+        """Read the retained BLAST hits in their original search order."""
+        path = self.get_query_dir(query) / self.report_hits_json
+        return self.read_json(path)
+
     def read_hits_fasta(self, query, *, bold=False) -> list[SeqIO.SeqRecord]:
         """Read hit sequences for the requested database."""
         query_dir = self.get_query_dir(query)

@@ -221,6 +221,8 @@ class ConfigSchema(BaseModel):
     bold_hits_fasta: str = 'all_hits.fasta'
     all_hits_json: str = Field(
         default="all_hits.json", description="Complete BLAST hits")
+    report_hits_json: str = Field(
+        default='report_hits.json', description="BLAST hits in report order")
     hits_json: str = Field(
         default='filtered_hits.json', description="Hits JSON filename")
     hits_fasta: str = Field(

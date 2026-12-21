@@ -19,8 +19,13 @@ config = Config()
 def main():
     args = _parse_args()
     config.update_from_args(args)
-    if config.all_hits_json == config.hits_json:
-        raise ValueError("Complete and selected JSON filenames must differ")
+    filenames = (
+        config.all_hits_json, config.hits_json, config.report_hits_json
+    )
+    if len(set(map(Path, filenames))) != len(filenames):
+        raise ValueError(
+            "all_hits_json, hits_json and report_hits_json must differ"
+        )
     complete_hits, complete_fastas = parse_blast_xml(args.blast_xml_path)
     for i, query in enumerate(complete_hits):
         config.create_query_dir(i, query['query_title'])
@@ -30,6 +35,9 @@ def main():
         config.blast_context_min_identity,
     )
     _write_hits(hits, config.hits_json)
+    _write_hits(
+        _report_queries(complete_hits, fastas), config.report_hits_json
+    )
     _write_fastas(fastas)
     _write_accessions(hits)
 
@@ -74,6 +82,18 @@ def _parse_args():
              " (default 0.935)",
     )
     return parser.parse_args()
+
+
+def _report_queries(complete_hits, selected_fastas):
+    """Look up retained hits by position, preserving repeated accessions."""
+    for query, records in zip(complete_hits, selected_fastas, strict=True):
+        yield {
+            **query,
+            "hits": [
+                query["hits"][record.annotations["identity_rank"]]
+                for record in records
+            ],
+        }
 
 
 def _write_hits(hits, filename):

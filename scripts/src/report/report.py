@@ -127,6 +127,9 @@ def _get_report_context(query_ix, bold, params_json, versions_yml):
     """Build the context for the report template."""
     query_fasta_str = config.read_query_fasta(query_ix).format('fasta')
     hits = config.read_hits_json(query_ix, bold=bold)['hits']
+    table_hits = (
+        hits if bold else config.read_report_hits_json(query_ix)['hits']
+    )
     id_key = "hit_id" if bold else "accession"
     html_title = (
         'BOLD - ' + config.report.title

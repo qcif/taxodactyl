@@ -17,12 +17,11 @@
           This table shows {{ hits | length }} retained BLAST hits. Selection is
           capped at {{ config.blast_max_target_seqs }} sequences per query.
           Retrieved hits are retained in BLAST order, in blocks of up to 500,
-          until the lowest retained hit is at or below
+          until at least one retained hit has at most
           {{ (config.blast_context_min_identity * 100) | round(3) }}% identity,
           or the available hits or cap are exhausted. The whole stopping block
-          is retained, including lower-identity hits. Retained hits are then
-          sorted by aggregate identity. Candidate eligibility is
-          assessed separately.
+          is retained, including lower-identity hits. The table opens in BLAST order.
+          Candidate eligibility is assessed separately.
           Each row represents a reference sequence that matched the query.
           Use <code>CTRL+F</code> to search the table, and click table headers
             to sort by column. Click on a row to show the corresponding BLAST
@@ -32,8 +31,8 @@
           <table class="table tight font-small sortable freeze-header">
             <thead class="no-wrap">
               <th class="text-center" data-sort-method="number">
-                Rank
-                {{ info_badge("Rank by aggregate identity among retained hits. Ties keep BLAST order.") }}
+                BLAST rank
+                {{ info_badge("Position in the original BLAST results. Sorting the table preserves this rank.") }}
               </th>
               <th>
                 Accession
@@ -67,7 +66,7 @@
             {% for hit in hits %}
             {% set hit_taxonomy = hits_taxonomy.get(hit.accession) %}
             {% set hit_species = hit_taxonomy.get('species') if hit_taxonomy else none %}
-            <tr class="interactive" data-species="{{ hit_species }}" onclick="showBlastHit({{ loop.index0 }});">
+            <tr class="interactive" id="blast-hit-{{ loop.index0 }}" data-species="{{ hit_species }}" onclick="showBlastHit({{ loop.index0 }});">
               <td class="text-center">{{ loop.index }}</td>
               <td>
                 <a
@@ -162,8 +161,8 @@
         const value = taxonomy[rank] || 'No data';
         $(el).text(value);
       });
-      $('tr.interactive').removeClass('active');
-      $('tr.interactive')[index].classList.add('active');
+      $('#blastHitsModal tr.interactive').removeClass('active');
+      $('#blast-hit-' + index).addClass('active');
     }
 
     function showBlastAlignment(hit) {

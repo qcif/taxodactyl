@@ -50,7 +50,7 @@ class TestP1CliIntegration(unittest.TestCase):
             query_indices = [
                 list(reversed(range(600))) + list(reversed(range(600, 1200))),
                 [],
-                list(reversed(range(37))),
+                [601, *reversed(range(35)), 600],
                 list(range(600, 1100)) + list(range(100)),
             ]
             for number, indices in enumerate(query_indices, 1):
@@ -169,9 +169,10 @@ class TestP1CliIntegration(unittest.TestCase):
                         complete = json.loads(complete_path.read_text())[
                             'hits'
                         ]
-                        selected = json.loads(
+                        candidate = json.loads(
                             (folder / 'filtered_hits.json').read_text()
-                        )['hits']
+                        )
+                        selected = candidate.pop('hits')
                         ranked = [i for i in indices if i < 600] + [
                             i for i in indices if i >= 600
                         ]
@@ -196,6 +197,13 @@ class TestP1CliIntegration(unittest.TestCase):
                         self.assertEqual(
                             selected, [by_id[f'hit_{i}'] for i in expected]
                         )
+                        report = json.loads(
+                            (folder / 'report_hits.json').read_text()
+                        )
+                        self.assertEqual(report.pop('hits'), [
+                            by_id[f'hit_{i}'] for i in blast_prefix
+                        ])
+                        self.assertEqual(report, candidate)
                         self.assertTrue(all(h['hsps'] for h in complete))
                         with (
                             folder / 'filtered_hits.fasta'
@@ -220,6 +228,7 @@ class TestP1CliIntegration(unittest.TestCase):
                             {
                                 'all_hits.json',
                                 'filtered_hits.json',
+                                'report_hits.json',
                                 'filtered_hits.fasta',
                             },
                         )

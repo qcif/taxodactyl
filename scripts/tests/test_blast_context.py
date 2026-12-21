@@ -13,6 +13,7 @@ from scripts import p1_parse_blast as p1
 from Bio import SeqIO
 from Bio.Blast import NCBIXML
 from scripts.src.blast.parse_xml import parse_blast_xml, select_blast_hits
+from src.report import report
 from src.utils.config.schema import ConfigSchema
 from src.utils.config.mappings import PARAMS
 
@@ -29,6 +30,7 @@ class TestBlastContext(unittest.TestCase):
             'all_hits_json': 'all_hits.json',
             'bold_hits_json': 'all_hits.json',
             'bold_hits_fasta': 'all_hits.fasta',
+            'report_hits_json': 'report_hits.json',
             'hits_json': 'filtered_hits.json',
             'hits_fasta': 'filtered_hits.fasta',
         }
@@ -85,9 +87,38 @@ class TestBlastContext(unittest.TestCase):
                 )
                 records = p1.config.read_hits_fasta(folder, bold=bold)
                 self.assertEqual([r.id for r in records], [stem])
+            with self.assertRaises(FileNotFoundError):
+                p1.config.read_report_hits_json(folder)
+            (folder / 'report_hits.json').write_text('["report"]')
+            self.assertEqual(
+                p1.config.read_report_hits_json(folder), ['report']
+            )
             (folder / 'filtered_hits.json').unlink()
             with self.assertRaises(FileNotFoundError):
                 p1.config.read_hits_json(folder)
+
+    def test_blast_rank_in_report(self):
+        """Show a longer BLAST match before a short perfect match."""
+        template = report._get_j2_env().get_template(
+            'components/results/1a-blast-hits-modal.html'
+        )
+        hits = [
+            dict(accession='LONG', identity=0.99, query_coverage=1),
+            dict(accession='SHORT', identity=1, query_coverage=0.1),
+        ]
+        for hit in hits:
+            hit.update(
+                e_value=0, bitscore=100,
+                alignment_length=int(100 * hit['query_coverage']),
+            )
+        html = template.render(hits=hits, hits_taxonomy={}, config=p1.config)
+        self.assertIn('BLAST rank', html)
+        self.assertRegex(html, r'<table[^>]*\bsortable\b')
+        for index, hit in enumerate(hits):
+            row = html.split(f'id="blast-hit-{index}"')[1].split('</tr>')[0]
+            self.assertIn(f'onclick="showBlastHit({index});"', row)
+            self.assertIn(f'>{index + 1}</td>', row)
+            self.assertIn(f'nuccore/{hit["accession"]}"', row)
 
     def test_boundaries(self):
         """Check partial, full and capped blocks."""
@@ -279,6 +310,7 @@ class TestBlastContext(unittest.TestCase):
 
             config = SimpleNamespace(
                 output_dir=root,
+                report_hits_json="report_hits.json",
                 hits_json="filtered_hits.json",
                 hits_fasta="filtered_hits.fasta",
                 all_hits_json="all_hits.json",
@@ -310,6 +342,11 @@ class TestBlastContext(unittest.TestCase):
             ), patch.object(
                 p1, 'select_blast_hits', side_effect=select_after_write
             ):
+                for name in (config.hits_json, config.all_hits_json):
+                    config.report_hits_json = name
+                    with self.assertRaisesRegex(ValueError, 'must differ'):
+                        p1.main()
+                config.report_hits_json = 'report_hits.json'
                 for cap, threshold in [(1, 0.935), (2, 0), (3, 1)]:
                     config.blast_max_target_seqs = cap
                     config.blast_context_min_identity = threshold
@@ -321,6 +358,13 @@ class TestBlastContext(unittest.TestCase):
                     selected = json.loads(
                         (query_dir(0) / 'filtered_hits.json').read_text()
                     )['hits']
+                    report = json.loads(
+                        (query_dir(0) / 'report_hits.json').read_text()
+                    )
+                    self.assertEqual(
+                        report['hits'],
+                        [complete[0]['hits'][r] for r in [1, 0, 2][:cap]],
+                    )
                     selected_ranks = {1: [1], 2: [0, 1], 3: [0, 1, 2]}
                     self.assertEqual(
                         selected,
@@ -362,6 +406,7 @@ class TestBlastContext(unittest.TestCase):
                         {
                             'all_hits.json',
                             'filtered_hits.json',
+                            'report_hits.json',
                             'filtered_hits.fasta',
                         },
                     )
