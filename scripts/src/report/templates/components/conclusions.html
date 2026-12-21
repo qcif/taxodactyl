@@ -37,6 +37,10 @@
 
 {% include "components/taxonomy-check.html" %}
 
+{% if conclusions.flags['1'].value in ['B', 'C', 'D'] and candidates.species %}
+{% include "components/conclusion-override.html" %}
+{% endif %}
+
 <script>
   // Collect all subjective inputs and display them as read-only summaries
 

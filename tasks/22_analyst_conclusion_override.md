@@ -464,3 +464,105 @@ checks skipped or unavailable.
   has no autoescaping, P6-D-002), so a crafted name cannot inject HTML.
 - If static JS is used, it is inlined into the coverage report too; it must
   be a no-op there.
+
+## Outcomes
+
+Implementation completed 2026-12-21 on branch
+`task-22-analyst-conclusion-override`.
+
+### Completed work
+
+- `scripts/src/report/templates/components/results-summary.html`: the
+  headline alert now has `id="conclusionAlert"`, and its paragraph has
+  `id="conclusionHeadline"`. An empty `#analystConclusionNote` sits after
+  the flag row. The automated headline is captured once with
+  `{% set automated_headline %}` and rendered twice: in the alert and in
+  `<template id="automatedConclusionTemplate" data-bs-class="…">`. The
+  `conclusionIconLevel1` and `conclusionIconLevel2` templates hold the
+  check-circle and exclamation-circle icons.
+- New `scripts/src/report/templates/components/conclusion-override.html`
+  holds the "Update the conclusion" form: the keep, species and genus
+  radios and two `<select>`s, with names inserted using `| e`. It also
+  holds the analyst note `<template>` and an inline script.
+  `applyConclusionOverride()` sets the alert and box classes, the icon, the
+  `<em>` name (set with `textContent`) and the note. Choosing keep restores
+  the headline from the template. The script is inline rather than a static
+  JS file, so it exists only in reports that show the form, and the coverage
+  report and Flag 1A/1E reports don't get it.
+- `scripts/src/report/templates/components/conclusions.html` includes the
+  form at the end, only when Flag 1 is B, C or D and there are candidate
+  species.
+- `scripts/src/report/report.py`: new `_get_candidate_genera()` and context
+  key `candidate_genera`. The genus comes from the hit's taxonomy, falling
+  back to the first word of the species name; genera are distinct and kept
+  in first-appearance order. `_get_candidates()` is now called once before
+  the context dict, so the genus list can use its result.
+- `scripts/src/report/static/js/save-report.js`: saved copies now set
+  `selected` on the chosen option of **every** `<select>` in the report, not
+  only the override selects. Matching is by index against the live
+  document. A read-only save also disables the override radios and selects.
+  If an override radio is disabled, `applyConclusionOverride()` leaves
+  both selects disabled.
+- Tests: 7 Selenium cases in `test/selenium/test_report_mutations.py`
+  (`-k conclusion_override`) and 4 unit tests in the new
+  `scripts/tests/test_report_conclusion.py`.
+
+### Validation (run 2026-12-21)
+
+1. **Reports rendered** from copies of `scripts/output/query_001_LC438549.1`
+   (1A) and `query_002_ON075825.1` (1B) in the scratchpad. Database coverage
+   (P5) had to be re-run on the copies first, because the local outputs were
+   older than the report code; this needed `TAXONKIT_DATA=$HOME/.taxonkit`
+   and `MPLBACKEND=Agg`, and used live GBIF/NCBI data. Both reports were
+   rendered on `main` (before) and on the branch (after).
+   **BOLD: not checked.** The local BOLD outputs come from an older pipeline
+   version (`hits.json` rather than `all_hits.json`, and empty flag files),
+   and making new ones would need live BOLD searches.
+2. **Selenium, new tests:**
+   - On the `main` reports: 6 failed and `test_conclusion_override_absent`
+     passed. That test passes trivially there, because there is no form.
+   - On the branch reports: 7 passed.
+   - Against `expected/reports/` (`test_assertions.py` and
+     `test_report_mutations.py`): 194 passed, and the 6 new tests failed as
+     expected, because the reference reports predate the template. The
+     reference reports were not changed. CI runs this file against freshly
+     rendered reports (`.github/workflows/nf-test.yml`, line 478).
+3. **No default drift:** `pane_values(... "results-summary")` is identical
+   between `main` and branch for both reports (scratch script, not
+   committed).
+4. **CI:** pending. No CI run yet; the user adds the `nf-test` label to run
+   it.
+5. **Manual browser save:** not done by hand. The automated
+   `test_conclusion_override_saved_copy[editable|readonly]` covers it by
+   stubbing `window.showSaveFilePicker` and reloading the captured HTML.
+6. **Unit tests:** 313 passed and 1 skipped on the branch. On `main`, 309
+   passed and 1 skipped (the difference is the 4 new tests).
+   `test_report_coverage.py` passes.
+7. **Lint:** `flake8 --isolated` on `scripts/src/report/report.py`,
+   `scripts/tests/test_report_conclusion.py` and
+   `test/selenium/test_report_mutations.py` gave 0 findings both before and
+   after. There is no JS or HTML linter; I checked the JS by eye. Unused
+   variables: none. Trailing whitespace: none.
+8. **Diff review:** only the files listed in Validation step 8 changed.
+   `git diff --check` is clean. There are no history comments, and the new
+   Python function has a docstring.
+
+### Deviations and notes
+
+- The note's wording matches Objective 4. The note is a `<p>` inside
+  `#analystConclusionNote`, built from a template in
+  `conclusion-override.html`.
+- The default-state test checks for the note's exact wording, not for the
+  word "analyst", because Flag 1B's own Outcome text contains "analyst".
+- The test click helper scrolls with `behavior: 'instant'`. Bootstrap
+  sets `scroll-behavior: smooth`, which made clicks land before the page
+  had scrolled.
+- The Preliminary ID spin-off this brief mentions is no longer in
+  `tasks/todo.md` on `main`; it was removed there before implementation.
+  It is not re-added here; the user decides.
+
+### Pending
+
+- CI drift review (Validation 4), after the user adds the `nf-test` label.
+- User decision: whether to regenerate `test/selenium/expected/reports/` so
+  the new tests also pass locally against the reference reports.

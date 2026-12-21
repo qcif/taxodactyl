@@ -1,0 +1,146 @@
+<section id="conclusionOverride" class="my-5">
+  <h3>Update the conclusion</h3>
+  <p>
+    If the evidence supports a confident identification, choose it here.
+    The headline on the Overview tab will change; Flag 1 stays as calculated.
+  </p>
+
+  <div class="form-check mb-2">
+    <input
+      class="form-check-input"
+      type="radio"
+      name="conclusionOverride"
+      id="conclusionOverride_keep"
+      value="keep"
+      checked
+    >
+    <label class="form-check-label" for="conclusionOverride_keep">
+      Keep the automated conclusion
+    </label>
+  </div>
+
+  <div class="form-check mb-2">
+    <input
+      class="form-check-input"
+      type="radio"
+      name="conclusionOverride"
+      id="conclusionOverride_species"
+      value="species"
+    >
+    <label class="form-check-label" for="conclusionOverride_species">
+      Conclusive species
+    </label>
+    <select
+      class="form-select mt-1"
+      id="conclusionOverrideSpecies"
+      aria-label="Conclusive species"
+      disabled
+    >
+      {% for candidate in candidates.species %}
+      <option value="{{ candidate.species | e }}">{{ candidate.species | e }}</option>
+      {% endfor %}
+    </select>
+  </div>
+
+  <div class="form-check mb-2">
+    <input
+      class="form-check-input"
+      type="radio"
+      name="conclusionOverride"
+      id="conclusionOverride_genus"
+      value="genus"
+    >
+    <label class="form-check-label" for="conclusionOverride_genus">
+      Conclusive genus
+    </label>
+    <select
+      class="form-select mt-1"
+      id="conclusionOverrideGenus"
+      aria-label="Conclusive genus"
+      disabled
+    >
+      {% for genus in candidate_genera %}
+      <option value="{{ genus | e }}">{{ genus | e }}</option>
+      {% endfor %}
+    </select>
+  </div>
+</section>
+
+<template id="analystConclusionNoteTemplate">
+  <p class="mt-3 mb-0">
+    <strong>Analyst conclusion:</strong>
+    Conclusion updated by the analyst: <em></em> (<span data-rank></span>),
+    based on the reported evidence.
+  </p>
+</template>
+
+<script>
+  (() => {
+    const OVERRIDE_STYLES = {
+      species: { bsClass: 'success', iconTemplate: 'conclusionIconLevel1' },
+      genus: { bsClass: 'warning', iconTemplate: 'conclusionIconLevel2' },
+    };
+    const OVERRIDE_SELECTS = {
+      species: 'conclusionOverrideSpecies',
+      genus: 'conclusionOverrideGenus',
+    };
+    const BS_CLASSES = ['success', 'warning', 'danger', 'secondary'];
+
+    function setBsClass(element, prefix, bsClass) {
+      BS_CLASSES.forEach(c => element.classList.remove(`${prefix}-${c}`));
+      element.classList.add(`${prefix}-${bsClass}`);
+    }
+
+    function cloneTemplate(id) {
+      return document.getElementById(id).content.cloneNode(true);
+    }
+
+    function showHeadline(bsClass, ...content) {
+      setBsClass(document.getElementById('conclusionAlert'), 'alert', bsClass);
+      const headline = document.getElementById('conclusionHeadline');
+      setBsClass(headline, 'box', bsClass);
+      headline.replaceChildren(...content);
+    }
+
+    function analystNote(name, rank) {
+      const note = cloneTemplate('analystConclusionNoteTemplate');
+      note.querySelector('em').textContent = name;
+      note.querySelector('[data-rank]').textContent = rank;
+      return note;
+    }
+
+    function applyConclusionOverride() {
+      const radios = document.querySelectorAll('[name="conclusionOverride"]');
+      const readonly = Array.from(radios).every(radio => radio.disabled);
+      const choice = Array.from(radios).find(radio => radio.checked).value;
+      Object.entries(OVERRIDE_SELECTS).forEach(([rank, id]) => {
+        document.getElementById(id).disabled = readonly || rank !== choice;
+      });
+      const note = document.getElementById('analystConclusionNote');
+
+      if (choice === 'keep') {
+        const automated = document.getElementById('automatedConclusionTemplate');
+        showHeadline(
+          automated.dataset.bsClass,
+          automated.content.cloneNode(true),
+        );
+        note.replaceChildren();
+        return;
+      }
+
+      const name = document.getElementById(OVERRIDE_SELECTS[choice]).value;
+      const style = OVERRIDE_STYLES[choice];
+      const emphasis = document.createElement('em');
+      emphasis.textContent = name;
+      showHeadline(style.bsClass, cloneTemplate(style.iconTemplate), emphasis);
+      note.replaceChildren(analystNote(name, choice));
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document
+        .querySelectorAll('#conclusionOverride input, #conclusionOverride select')
+        .forEach(el => el.addEventListener('change', applyConclusionOverride));
+      applyConclusionOverride();
+    });
+  })();
+</script>

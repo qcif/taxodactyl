@@ -51,6 +51,21 @@ async function saveReport(readonly = false) {
     }
   });
 
+  const liveSelects = document.querySelectorAll('select');
+  clone.querySelectorAll('select').forEach((select, ix) => {
+    Array.from(select.options).forEach((option, optionIx) => {
+      option.toggleAttribute(
+        'selected', optionIx === liveSelects[ix].selectedIndex);
+    });
+  });
+
+  if (readonly) {
+    clone
+      .querySelectorAll(
+        '[name="conclusionOverride"], #conclusionOverride select')
+      .forEach(el => el.setAttribute('disabled', 'disabled'));
+  }
+
   // Create a Blob with the modified HTML
   const doctype = '<!DOCTYPE html>';
   const htmlContent = doctype + '\n' + clone.outerHTML;
