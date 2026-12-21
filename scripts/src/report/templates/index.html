@@ -28,18 +28,30 @@
 
   </head>
 
-  <body>
+  {% set appendices = [('coverage', 'Database coverage reports')] %}
+  {% if candidates.species %}
+    {% set appendices = appendices + [('publications', 'Publication assessments')] %}
+  {% endif %}
+  {% if hits | length and not bold %}
+    {% set appendices = appendices + [('blast', 'BLAST hits')] %}
+  {% endif %}
+  {% set appendices = appendices + [('flags', 'Flag definitions')] %}
+  {% set appendix_number = {} %}
+  {% for key, title in appendices %}
+    {% set _ = appendix_number.update({key: loop.index}) %}
+  {% endfor %}
+
+  <body class="workflow-report">
 
     <div class="container">
       {% include "components/heading.html" %}
       {% include "components/content-tabs.html" %}
+      {% include "components/appendices.html" %}
       {% include "components/footer.html" %}
     </div>
 
     {% include "components/save-modal.html" %}
-    {% include "components/flags-modal.html" %}
     {% include "components/error-modal.html" %}
-    {% include "components/results/toi-modals.html" %}
 
   </body>
 
@@ -51,7 +63,21 @@
   </script>
 
   <script>
+    function updatePrintedNotes() {
+      document.querySelectorAll('textarea[data-print-note]').forEach(field => {
+        const note = field.nextElementSibling;
+        note.textContent = field.value;
+        note.classList.toggle('print-only', field.value.trim() !== '');
+      });
+    }
+
+    window.addEventListener('beforeprint', updatePrintedNotes);
+
     $(document).ready(function() {
+      updatePrintedNotes();
+      document.querySelectorAll('textarea[data-print-note]').forEach(field => {
+        field.addEventListener('input', updatePrintedNotes);
+      });
       document.querySelectorAll("table.sortable").forEach(function(table) {
         new Tablesort(table);
       });

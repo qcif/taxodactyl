@@ -78,7 +78,7 @@
           style="display: inline-block;"
         >
           <button
-            class="btn btn-{{ flag.bs_class }} p-0 my-1"
+            class="btn btn-{{ flag.bs_class }} p-0 my-1 print-static"
             data-bs-toggle="modal"
             data-bs-target="#{{ target_id }}Modal"
             type="button"
@@ -86,6 +86,7 @@
           >
             {{ render_level_icon(flag.level) }}
           </button>
+          <span class="print-only">See Appendix {{ appendix_number.coverage }}</span>
         </div>
         {% endif %}
       </td>

@@ -303,3 +303,254 @@ tr.interactive.active {
         max-width:1400px
     }
 }
+
+.print-only,
+.workflow-report .print-note {
+  display: none;
+}
+
+@media print {
+  @page workflow-report {
+    margin: 14mm;
+  }
+
+  body.workflow-report {
+    page: workflow-report;
+    overflow: visible !important;
+    padding: 0 !important;
+    font-size: 10pt;
+    print-color-adjust: exact;
+  }
+
+  .workflow-report > .container {
+    max-width: none;
+    padding: 0;
+  }
+
+  .workflow-report .print-only {
+    display: block;
+  }
+
+  .workflow-report table.print-only {
+    display: table;
+  }
+
+  .workflow-report .print-hide,
+  .workflow-report .modal:not(.print-panel),
+  .workflow-report .modal-footer,
+  .workflow-report .modal-backdrop,
+  .workflow-report .tooltip,
+  .workflow-report .info-badge,
+  .workflow-report button:not(.accordion-button):not(.print-static),
+  .workflow-report #saveButton,
+  .workflow-report #mainTabs,
+  .workflow-report footer,
+  .workflow-report .report-note:not(:has(.print-only)) {
+    display: none !important;
+  }
+
+  .workflow-report #mainTabsContent > .tab-pane,
+  .workflow-report .print-panel,
+  .workflow-report .print-panel .collapse {
+    display: block !important;
+    opacity: 1;
+  }
+
+  .workflow-report #mainTabsContent > .tab-pane {
+    margin-bottom: 1.5rem;
+  }
+
+  .workflow-report .print-panel,
+  .workflow-report .print-panel .modal-dialog {
+    position: static;
+    width: auto;
+    height: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0 !important;
+    overflow: visible;
+    transform: none;
+  }
+
+  .workflow-report .print-panel .modal-content {
+    display: block;
+    border: 0;
+  }
+
+  .workflow-report .print-panel .modal-header,
+  .workflow-report .print-panel .modal-body {
+    display: block;
+    padding: 0;
+  }
+
+  .workflow-report .print-panel .modal-header {
+    margin-top: 1rem;
+    break-after: avoid;
+  }
+
+  .workflow-report #mainTabsContent > .tab-pane ~ .tab-pane,
+  .workflow-report .print-appendix-list,
+  .workflow-report .print-appendix-group,
+  .workflow-report .print-appendix,
+  .workflow-report .print-appendix-group .print-panel ~ .print-panel {
+    break-before: page;
+  }
+
+  .workflow-report .print-scroll,
+  .workflow-report .table-responsive {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .workflow-report .print-panel .row,
+  .workflow-report .print-panel .row > .col {
+    display: block;
+    width: auto;
+  }
+
+  .workflow-report .print-panel .accordion-button {
+    display: block;
+    padding: .5rem 0;
+    color: inherit;
+    background: none;
+    box-shadow: none;
+    break-after: avoid;
+  }
+
+  .workflow-report .print-panel .accordion-button::after,
+  .workflow-report table.sortable th::before,
+  .workflow-report .occurrence-map.expanded::before {
+    content: none;
+  }
+
+  .workflow-report .occurrence-map.expanded {
+    position: relative;
+    inset: auto;
+    width: auto;
+    transform: none;
+  }
+
+  .workflow-report img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .workflow-report h2,
+  .workflow-report h3,
+  .workflow-report h4,
+  .workflow-report h5 {
+    break-after: avoid;
+  }
+
+  .workflow-report section {
+    margin-bottom: 1rem;
+    padding: .5rem 0;
+  }
+
+  .workflow-report table {
+    width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .workflow-report thead {
+    display: table-header-group;
+  }
+
+  .workflow-report tr {
+    break-inside: avoid;
+  }
+
+  .workflow-report th,
+  .workflow-report td,
+  .workflow-report .badge {
+    white-space: normal !important;
+  }
+
+  .workflow-report table.tight th,
+  .workflow-report table.tight td {
+    padding: .15rem .25rem;
+  }
+
+  .workflow-report #blastHitsModal table {
+    table-layout: fixed;
+    font-size: 8.5pt;
+  }
+
+  .workflow-report #blastHitsModal th:nth-child(1) {
+    width: 6%;
+  }
+
+  .workflow-report #blastHitsModal th:nth-child(2) {
+    width: 17%;
+  }
+
+  .workflow-report #blastHitsModal th:nth-child(n+4) {
+    width: 9%;
+  }
+
+  .workflow-report #blastHitsModal td:nth-child(n+4) {
+    white-space: nowrap !important;
+  }
+
+  .workflow-report .print-panel .p-5 {
+    padding: .65rem !important;
+  }
+
+  .workflow-report .freeze-header th {
+    position: static !important;
+  }
+
+  .workflow-report .print-panel tr.hide,
+  .workflow-report #blastHitsModal tr.interactive {
+    display: table-row !important;
+  }
+
+  .workflow-report #blastHitsModal tr.interactive {
+    background: transparent;
+  }
+
+  .workflow-report button.print-static {
+    pointer-events: none;
+    box-shadow: none;
+  }
+
+  .workflow-report .print-note {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .workflow-report .report-checks label.btn {
+    padding: 0 .3em;
+    border: 0;
+    background: none;
+    color: inherit;
+    white-space: nowrap;
+  }
+
+  .workflow-report .report-checks label::before {
+    content: "";
+    display: inline-block;
+    width: .9em;
+    height: .9em;
+    margin-right: .25em;
+    border: 1px solid currentColor;
+    vertical-align: -.06em;
+  }
+
+  .workflow-report .report-checks input:checked + label::before {
+    background: currentColor;
+    box-shadow: inset 0 0 0 1.5px white;
+  }
+
+  .workflow-report #conclusionChecksPositiveId,
+  .workflow-report #conclusionChecksToiMatched,
+  .workflow-report #conclusionChecksToiNotMatched {
+    display: none !important;
+  }
+
+  .workflow-report section:has(#conclusion_chk_1_yes:checked) #conclusionChecksPositiveId,
+  .workflow-report section:has(#toi_chk_1_yes:checked) #conclusionChecksToiMatched,
+  .workflow-report section:has(#toi_chk_1_no:checked) #conclusionChecksToiNotMatched {
+    display: block !important;
+  }
+}

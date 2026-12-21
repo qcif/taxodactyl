@@ -51,13 +51,13 @@
         <button
           data-bs-toggle="modal"
           data-bs-target="#{{ target_id }}Modal"
-          class="btn btn-{{ flag.bs_class }}"
+          class="btn btn-{{ flag.bs_class }} print-static"
           type="button"
           style="min-width: 3rem;"
         >
-          <!-- Modals are rendered in index.html -->
           {{ render_level_icon(flag.level) }}
         </button>
+        <span class="print-only">See Appendix {{ appendix_number.coverage }}</span>
       </div>
     </td>
     </tr>

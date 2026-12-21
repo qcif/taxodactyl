@@ -1,0 +1,82 @@
+{# Supporting reports that open as dialogs on screen and print as appendices
+   after the Conclusions section. Numbering comes from `appendices` and
+   `appendix_number`, set in index.html. #}
+
+{% from "macros/db-coverage-target-modal.html" import render_target_modal %}
+
+{% set flags = conclusions.flags %}
+
+<section id="appendices">
+
+  <div class="print-only print-appendix-list">
+    <h2>List of appendices</h2>
+    <ul class="list-unstyled">
+      {% for key, title in appendices %}
+      <li>Appendix {{ loop.index }} — {{ title }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div id="appendix-coverage" class="print-appendix-group">
+    <h2 class="print-only">Appendix {{ appendix_number.coverage }} — Database coverage reports</h2>
+
+    {% set taxon = metadata.preliminary_id %}
+    {{ render_target_modal({
+      'data': db_coverage.full.pmi[taxon],
+      'target_id': 'pmi-' + taxon | css_hash,
+      'target_taxon': taxon,
+      'target_type': 'pmi',
+      'target_type_text': "Preliminary Morphology ID",
+      'flags': flags,
+      'metadata': metadata,
+      'error_log': error_log,
+      'error_locations': error_locations,
+      'config': config,
+      'tois_detected': {},
+      'locus_provided': locus_provided,
+      'ncbi_taxonomy_url': db_coverage.ncbi_urls[taxon]['taxonomy'],
+    }) }}
+
+    {% if candidates.species | length <= config.criteria.max_candidates_for_analysis %}
+      {% for candidate in candidates.species %}
+      {% set taxon = candidate.species %}
+      {{ render_target_modal({
+        'data': db_coverage.full.candidate[taxon],
+        'target_id': 'candidate-' + taxon | css_hash,
+        'target_taxon': taxon,
+        'target_type': 'candidate',
+        'target_type_text': "Candidate",
+        'flags': flags,
+        'metadata': metadata,
+        'error_log': error_log,
+        'error_locations': error_locations,
+        'config': config,
+        'tois_detected': {},
+        'locus_provided': locus_provided,
+        'ncbi_taxonomy_url': db_coverage.ncbi_urls[taxon]['taxonomy'],
+      }) }}
+      {% endfor %}
+    {% endif %}
+
+    {% include "components/results/toi-modals.html" %}
+  </div>
+
+  {% if 'publications' in appendix_number %}
+  <div id="appendix-publications" class="print-appendix-group">
+    <h2 class="print-only">Appendix {{ appendix_number.publications }} — Publication assessments</h2>
+
+    {% for candidate in candidates.species %}
+    {% set taxon = candidate.species %}
+    {% set pub_modal_id = 'publicationsModal-' + taxon | css_hash %}
+    {% include "components/results/3-source-diversity-modal.html" %}
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if 'blast' in appendix_number %}
+    {% include "components/results/1a-blast-hits-modal.html" %}
+  {% endif %}
+
+  {% include "components/flags-modal.html" %}
+
+</section>

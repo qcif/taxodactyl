@@ -30,10 +30,13 @@
 
 <div class="tab-content my-3 py-3" id="mainTabsContent">
   <div class="tab-pane fade show active" id="overview" role="tabpanel" aria-labelledby="overview-tab">
+    <h2 class="print-only">Inputs</h2>
     {% include "components/overview.html" %}
   </div>
 
   <div class="tab-pane fade" id="results-summary" role="tabpanel" aria-labelledby="results-summary-tab">
+    <h2 class="print-only">Results overview</h2>
+    <p class="print-only">See Appendix {{ appendix_number.flags }} for the meaning of each flag.</p>
     {% include "components/results-summary.html" %}
   </div>
 

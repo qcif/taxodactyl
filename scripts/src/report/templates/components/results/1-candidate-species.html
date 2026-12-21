@@ -1,6 +1,5 @@
 {% from "macros/subjective.html" import render_subjective_input %}
 {% from "macros/alert-level-icon.html" import render_level_icon %}
-{% from "macros/db-coverage-target-modal.html" import render_target_modal %}
 {% from "macros/flag-badge.html" import render_flag %}
 {% from "macros/info-badge.html" import info_badge %}
 
@@ -116,7 +115,7 @@
 <div class="my-5">
   <h3>Candidate species</h3>
 
-  <div class="mb-3" style="max-height: 500px; overflow-y: auto;">
+  <div class="mb-3 print-scroll" style="max-height: 500px; overflow-y: auto;">
     <table class="table table-striped freeze-header sortable">
 
       {% set flags = conclusions.flags %}
@@ -227,7 +226,7 @@
           {% set flag = flags['5']['candidate'].get(taxon, flags['5']['candidate'].null) %}
 
           <button
-            class="btn btn-{{ flag.bs_class }}"
+            class="btn btn-{{ flag.bs_class }} print-static"
             data-bs-toggle="tooltip"
             data-bs-placement="bottom"
             title="{{ flag.outcome }}"
@@ -237,26 +236,11 @@
           >
             {{ render_level_icon(flag.level) }}
           </button>
+          <span class="print-only">See Appendix {{ appendix_number.coverage }}</span>
 
-          {% set modal_context = {
-            'data': db_coverage.full.candidate[taxon],
-            'target_id': target_id,
-            'target_taxon': taxon,
-            'target_type': 'candidate',
-            'target_type_text': "Candidate",
-            'flags': flags,
-            'metadata': metadata,
-            'error_log': error_log,
-            'error_locations': error_locations,
-            'config': config,
-            'tois_detected': {},
-            'locus_provided': locus_provided,
-            'ncbi_taxonomy_url': db_coverage.ncbi_urls[taxon]['taxonomy'],
-          } %}
-          {{ render_target_modal(modal_context) }}
+          {% endif %}
 
         </td>
-        {% endif %}
         <td class="text-center">
           {% set pub_modal_id = 'publicationsModal-' + taxon | css_hash %}
           {% if aggregated_sources and aggregated_sources.get(taxon) %}
@@ -273,6 +257,7 @@
             >
               <strong>{{ src_groups|length }}</strong>
             </button>
+            <span class="print-only">{{ src_groups | length }} (see Appendix {{ appendix_number.publications }})</span>
           {% else %}
             <span
               class="badge bg-secondary px-2"
@@ -297,14 +282,6 @@
     </table>
   </div>
 
-  <!-- Publications Modals -->
-  {% for candidate in candidates.species %}
-  {% set taxon = candidate.species %}
-  {% set pub_modal_id = 'publicationsModal-' + taxon | css_hash %}
-  
-  {% include "components/results/3-source-diversity-modal.html" %}
-  {% endfor %}
-
   {% if hits | length %}
     <p class="text-center">
       <button
@@ -327,7 +304,7 @@
     {% if bold %}
       {% include "components/results/1b-bold-hits-modal.html" %}
     {% else %}
-      {% include "components/results/1a-blast-hits-modal.html" %}
+      <p class="print-only">See Appendix {{ appendix_number.blast }} for the full BLAST hit table.</p>
     {% endif %}
     
     {% if tree_nwk_str %}
