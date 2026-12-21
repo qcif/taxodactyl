@@ -1,6 +1,6 @@
 # Task 22 — Let the analyst update the report's headline conclusion
 
-**Status:** active
+**Status:** done
 **Priority:** medium (requested by DAFF; clients are confused when a report
 says "Inconclusive" after the analyst has made a confident identification)
 **Issue:** [#347 — Workflow report conclusion should update outcome outline](https://github.com/qcif/taxodactyl/issues/347)
@@ -386,7 +386,7 @@ checks skipped or unavailable.
 
 ## Close-out
 
-- [ ] `spec/python/p6-report.md` new **P6-012** in §4.1: "When Flag 1 is
+- [x] `spec/python/p6-report.md` new **P6-012** in §4.1: "When Flag 1 is
   `B`, `C` or `D` and there are candidate species, the Conclusions tab MUST
   offer an analyst override of the headline: keep (default), a conclusive
   species from `candidates.species` (headline shows the species, `success`,
@@ -396,15 +396,16 @@ checks skipped or unavailable.
   based on the reported evidence.' is added. The override is browser-only
   and is kept by save-report.js." Note that P6-011 still describes the
   server-rendered default.
-- [ ] `spec/python/p6-report.md` P6-004: add that saving keeps selected
+- [x] `spec/python/p6-report.md` P6-004: add that saving keeps selected
   `<select>` options, and that a read-only save disables the override form.
-- [ ] `spec/python/p6-report.md` P6-006: add that the conclusion override
+- [x] `spec/python/p6-report.md` P6-006: add that the conclusion override
   (P6-012), like the checklist, is not written to any flag or
   machine-readable output.
-- [ ] `spec/python/p6-report.md` §2a.2 tab table: row 2 (headline can be
+- [x] `spec/python/p6-report.md` §2a.2 tab table: row 2 (headline can be
   replaced by the analyst override, P6-012) and row 5 (adds
   `conclusion-override.html`).
-- [ ] `docs/src/understanding-the-analysis.md` "Candidate species" (around
+- [x] `docs/src/understanding-the-analysis.md` (also re-rendered
+  `docs/understanding-the-analysis.html`) "Candidate species" (around
   line 59, the step about multiple candidates; edit `docs/src/`, not the
   rendered HTML, see `docs/README.md`): add plain-language steps, e.g. "If
   you are confident of the species or genus, go to the Conclusions tab and
@@ -412,20 +413,22 @@ checks skipped or unavailable.
   changes to your choice. Flag 1 stays as the workflow calculated it, with
   a note that you updated the conclusion. Save the report to keep your
   choice."
-- [ ] `docs/output.md` / `README.md`: None — they don't describe the
+- [x] `docs/output.md` / `README.md`: None — they don't describe the
   report's headline or tabs. `docs/example_report.html`: None — a
   generated example; regenerating it is optional and not needed for this
   change.
-- [ ] `spec/defects.md`: None — no listed defect covers this.
-- [ ] `spec/tests.md`: add the new `test_report_mutations.py` conclusion
+- [x] `spec/defects.md`: None — no listed defect covers this.
+- [x] `spec/tests.md`: add the new `test_report_mutations.py` conclusion
   override tests to the Selenium suite description, if that section lists
-  the mutation tests.
-- [ ] `tasks/changelog.md`: "In the report, the analyst can now update the
+  the mutation tests. Done: no change needed. `spec/tests.md`
+  describes the Selenium suites by file (row 4, TST-040) and doesn't list
+  individual mutation tests.
+- [x] `tasks/changelog.md`: "In the report, the analyst can now update the
   headline conclusion to a confident species (green) or genus (yellow) from
   the Conclusions tab when Flag 1 is B, C or D. Flag 1 is unchanged and a
   note records the analyst's choice, which is kept when the report is saved
   (task 22_analyst_conclusion_override, #347)".
-- [ ] Task status: done, brief moved to `tasks/completed/`, removed from
+- [x] Task status: done, brief moved to `tasks/completed/`, removed from
   `tasks/active.md`.
 
 ## Completion criteria
@@ -464,3 +467,143 @@ checks skipped or unavailable.
   has no autoescaping, P6-D-002), so a crafted name cannot inject HTML.
 - If static JS is used, it is inlined into the coverage report too; it must
   be a no-op there.
+
+## Outcomes
+
+Implementation completed 2026-12-21 on branch
+`task-22-analyst-conclusion-override`.
+
+### Completed work
+
+- `scripts/src/report/templates/components/results-summary.html`: the
+  headline alert now has `id="conclusionAlert"`, and its paragraph has
+  `id="conclusionHeadline"`. An empty `#analystConclusionNote` sits after
+  the flag row. The automated headline is captured once with
+  `{% set automated_headline %}` and rendered twice: in the alert and in
+  `<template id="automatedConclusionTemplate" data-bs-class="…">`. The
+  `conclusionIconLevel1` and `conclusionIconLevel2` templates hold the
+  check-circle and exclamation-circle icons.
+- New `scripts/src/report/templates/components/conclusion-override.html`
+  holds the "Update the conclusion" form: the keep, species and genus
+  radios and two `<select>`s, with names inserted using `| e`. It also
+  holds the analyst note `<template>` and an inline script.
+  `applyConclusionOverride()` sets the alert and box classes, the icon, the
+  `<em>` name (set with `textContent`) and the note. Choosing keep restores
+  the headline from the template. The script is inline rather than a static
+  JS file, so it exists only in reports that show the form, and the coverage
+  report and Flag 1A/1E reports don't get it.
+- `scripts/src/report/templates/components/conclusions.html` includes the
+  form at the end, only when Flag 1 is B, C or D and there are candidate
+  species.
+- `scripts/src/report/report.py`: new `_get_candidate_genera()` and context
+  key `candidate_genera`. The genus comes from the hit's taxonomy, falling
+  back to the first word of the species name; genera are distinct and kept
+  in first-appearance order. `_get_candidates()` is now called once before
+  the context dict, so the genus list can use its result.
+- `scripts/src/report/static/js/save-report.js`: saved copies now set
+  `selected` on the chosen option of **every** `<select>` in the report, not
+  only the override selects. Matching is by index against the live
+  document. A read-only save also disables the override radios and selects.
+  If an override radio is disabled, `applyConclusionOverride()` leaves
+  both selects disabled.
+- Tests: 7 Selenium cases in `test/selenium/test_report_mutations.py`
+  (`-k conclusion_override`) and 4 unit tests in the new
+  `scripts/tests/test_report_conclusion.py`.
+
+### Validation (run 2026-12-21)
+
+1. **Reports rendered** from copies of `scripts/output/query_001_LC438549.1`
+   (1A) and `query_002_ON075825.1` (1B) in the scratchpad. Database coverage
+   (P5) had to be re-run on the copies first, because the local outputs were
+   older than the report code; this needed `TAXONKIT_DATA=$HOME/.taxonkit`
+   and `MPLBACKEND=Agg`, and used live GBIF/NCBI data. Both reports were
+   rendered on `main` (before) and on the branch (after).
+   **BOLD: not checked.** The local BOLD outputs come from an older pipeline
+   version (`hits.json` rather than `all_hits.json`, and empty flag files),
+   and making new ones would need live BOLD searches.
+2. **Selenium, new tests:**
+   - On the `main` reports: 6 failed and `test_conclusion_override_absent`
+     passed. That test passes trivially there, because there is no form.
+   - On the branch reports: 7 passed.
+   - Against `expected/reports/` (`test_assertions.py` and
+     `test_report_mutations.py`): 194 passed, and the 6 new tests failed as
+     expected, because the reference reports predate the template. The
+     reference reports were not changed. CI runs this file against freshly
+     rendered reports (`.github/workflows/nf-test.yml`, line 478).
+3. **No default drift:** `pane_values(... "results-summary")` is identical
+   between `main` and branch for both reports (scratch script, not
+   committed).
+4. **CI:** pending. No CI run yet; the user adds the `nf-test` label to run
+   it.
+5. **Manual browser save:** not done by hand. The automated
+   `test_conclusion_override_saved_copy[editable|readonly]` covers it by
+   stubbing `window.showSaveFilePicker` and reloading the captured HTML.
+6. **Unit tests:** 313 passed and 1 skipped on the branch. On `main`, 309
+   passed and 1 skipped (the difference is the 4 new tests).
+   `test_report_coverage.py` passes.
+7. **Lint:** `flake8 --isolated` on `scripts/src/report/report.py`,
+   `scripts/tests/test_report_conclusion.py` and
+   `test/selenium/test_report_mutations.py` gave 0 findings both before and
+   after. There is no JS or HTML linter; I checked the JS by eye. Unused
+   variables: none. Trailing whitespace: none.
+8. **Diff review:** only the files listed in Validation step 8 changed.
+   `git diff --check` is clean. There are no history comments, and the new
+   Python function has a docstring.
+
+### Deviations and notes
+
+- The note's wording matches Objective 4. The note is a `<p>` inside
+  `#analystConclusionNote`, built from a template in
+  `conclusion-override.html`.
+- The default-state test checks for the note's exact wording, not for the
+  word "analyst", because Flag 1B's own Outcome text contains "analyst".
+- The test click helper scrolls with `behavior: 'instant'`. Bootstrap
+  sets `scroll-behavior: smooth`, which made clicks land before the page
+  had scrolled.
+- The Preliminary ID spin-off this brief mentions was missing from
+  `tasks/todo.md` on `main` at implementation time. Close-out re-added it,
+  because no brief covers it.
+
+### Revision 1 (user request, 2026-12-21)
+
+The user asked for three changes after reviewing the first version. All
+three are implemented in commit `3e326cf`, which supersedes the matching
+parts of Objective 1–2 and Phase 2 above:
+
+1. "Update the conclusion" now comes **before** "Taxonomy Check" in
+   `components/conclusions.html`, not at the end of the tab.
+2. The section is `hidden` until the analyst answers "Yes" to "A positive
+   species identification has been made" (`conclusion_chk_1_yes`, from
+   `conclusion-checklist.html`). Answering "No" hides it again and resets
+   it to "keep", so the automated headline returns. In a read-only saved
+   copy the Yes/No buttons don't change the section (its saved visibility
+   and choice stay as saved).
+3. The two `<select>`s now sit below all three radio buttons and are
+   `hidden` until their radio is chosen; only the chosen one is shown.
+   They are no longer disabled when unchosen; a read-only save still
+   disables them.
+
+The section's divider (`<hr>`) is inside the section, so nothing extra
+shows while it is hidden.
+
+Tests for the revision (`test/selenium/test_report_mutations.py`): the
+default test now checks the form is hidden before "Yes", appears after it,
+and comes before "Taxonomy Check". The species and genus tests check that
+only the chosen list is visible and that it sits below the radio buttons.
+A new `test_conclusion_override_positive_id_no` checks that "No" hides the
+form and restores the automated headline. Saved-copy tests check the
+section and chosen list stay visible.
+
+Validation after the revision (2026-12-21): reports re-rendered from the
+branch. The 8 override tests pass on them. On the `main` reports, 7 fail
+and 1 passes (the "absent" test, trivially). Default Overview text is still
+identical to `main` for the 1A and 1B reports. `test_report_coverage.py` and
+`test_report_conclusion.py` pass. flake8 shows no findings on the test file.
+`git diff --check` is clean. Close-out edits (P6-012 and tab row 5 in the
+spec, the docs steps, the changelog line) were updated to match.
+
+### Pending
+
+- CI drift review (Validation 4), after the user adds the `nf-test` label.
+- User decision: whether to regenerate `test/selenium/expected/reports/` so
+  the new tests also pass locally against the reference reports.

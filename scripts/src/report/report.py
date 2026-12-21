@@ -148,6 +148,7 @@ def _get_report_context(query_ix, bold, params_json, versions_yml):
         if bold
         else _load_taxonomies(hits)
     )
+    candidates = _get_candidates(query_ix)
     tree_accessions = {
         acc: (
             'Unknown'
@@ -175,7 +176,9 @@ def _get_report_context(query_ix, bold, params_json, versions_yml):
         'hits': hits,
         'query_length': hits_json.get('query_length'),
         'grade_full_length_nt': GRADE_FULL_LENGTH_NT,
-        'candidates': _get_candidates(query_ix),
+        'candidates': candidates,
+        'candidate_genera': _get_candidate_genera(
+            candidates['species'], hits_taxonomy),
         'hits_taxonomy': hits_taxonomy,
         'taxonomic_ranks': [
             'domain',
@@ -435,6 +438,22 @@ def _get_candidates(query_ix):
         flags[FLAGS.POSITIVE_ID].value
         not in (FLAGS.D, FLAGS.E))
     return candidates
+
+
+def _get_candidate_genera(candidate_species, hits_taxonomy):
+    """Return the distinct genera of the candidate species, in order of
+    first appearance.
+
+    A candidate's genus comes from its hit's taxonomy, or from the first word
+    of its species name when the taxonomy has no genus.
+    """
+    genera = []
+    for candidate in candidate_species:
+        taxonomy = hits_taxonomy.get(candidate.get('accession')) or {}
+        genus = taxonomy.get('genus') or candidate['species'].split()[0]
+        if genus not in genera:
+            genera.append(genus)
+    return genera
 
 
 def _load_taxonomies(hits):

@@ -2,8 +2,7 @@
 {% from "macros/flag-badge.html" import render_flag %}
 {% from "macros/subjective.html" import render_subjective_input %}
 
-<div class="alert alert-{{ conclusions.summary.result.bs_class }} my-3">
-  <p class="box-{{ conclusions.summary.result.bs_class }} text-center font-xxl mb-3">
+{% set automated_headline %}
     <span class="px-3" style="position: relative; top: -0.1rem;">
       {{ render_level_icon(conclusions.summary.result.level, width=24) }}
     </span>
@@ -14,6 +13,11 @@
     {% else %}
     <strong>Inconclusive</strong>
     {% endif %}
+{% endset %}
+
+<div class="alert alert-{{ conclusions.summary.result.bs_class }} my-3" id="conclusionAlert">
+  <p class="box-{{ conclusions.summary.result.bs_class }} text-center font-xxl mb-3" id="conclusionHeadline">
+    {{ automated_headline }}
   </p>
   {% if conclusions.summary.result.sources_verified is false %}
   {{ render_flag(
@@ -24,7 +28,22 @@
   {% else %}
   {{ render_flag(conclusions.flags['1']) }}
   {% endif %}
+  <div id="analystConclusionNote"></div>
 </div>
+
+<template id="automatedConclusionTemplate" data-bs-class="{{ conclusions.summary.result.bs_class }}">
+  {{ automated_headline }}
+</template>
+<template id="conclusionIconLevel1">
+  <span class="px-3" style="position: relative; top: -0.1rem;">
+    {{ render_level_icon(1, width=24) }}
+  </span>
+</template>
+<template id="conclusionIconLevel2">
+  <span class="px-3" style="position: relative; top: -0.1rem;">
+    {{ render_level_icon(2, width=24) }}
+  </span>
+</template>
 
 <div class="mb-3 text-center">
   <strong>

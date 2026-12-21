@@ -35,6 +35,10 @@
   <hr class="my-5" />
 </section>
 
+{% if conclusions.flags['1'].value in ['B', 'C', 'D'] and candidates.species %}
+{% include "components/conclusion-override.html" %}
+{% endif %}
+
 {% include "components/taxonomy-check.html" %}
 
 <script>
