@@ -1,5 +1,5 @@
 sample_id: barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263
-date: '2026-11-27T01:07:08'
+date: '2026-12-20T21:52:04'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_90_Bljuzgavac_Grapevine_vitivirus_cluster_4_RC263_2026-11-23_04_32_25.html
@@ -187,14 +187,14 @@ components:
         cells:
         - '-'
         - '-'
-        - '[unavailable]'
+        - '[warning]'
         - NA
         match: '[no]'
     - - taxon: Grapevine vitivirus
         cells:
         - '-'
         - '-'
-        - '[unavailable]'
+        - '[warning]'
         - NA
         match: '[no]'
   - id: explanations
@@ -287,10 +287,10 @@ components:
     value:
     - role: pmi
       taxon: Grapevine vitivirus
-      state: '[unavailable]'
+      state: '[warning]'
     - role: toi
       taxon: Grapevine vitivirus
-      state: '[unavailable]'
+      state: '[warning]'
     - role: candidate
       taxon: Vitivirus etavitis
       state: '[warning]'
@@ -954,6 +954,9 @@ components:
       - '313.69'
       - '1.61e-83'
       - 95.3%
+  - id: row_count
+    type: exact
+    value: 101
   - id: selected_details
     type: exact
     value:
@@ -1357,9 +1360,6 @@ components:
       - - Species
         - Vitivirus etavitis
       rank: 101
-  - id: row_count
-    type: exact
-    value: 101
 - id: tree_modal
   assertions:
   - id: title
