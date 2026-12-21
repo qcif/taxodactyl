@@ -1,0 +1,146 @@
+<section id="conclusionOverride" class="my-5" hidden>
+  <h3>Update the conclusion</h3>
+  <p>
+    If the evidence supports a confident identification, choose it here.
+    The headline on the Overview tab will change; Flag 1 stays as calculated.
+  </p>
+
+  {% for value, label in [
+    ('keep', 'Keep the automated conclusion'),
+    ('species', 'Conclusive species'),
+    ('genus', 'Conclusive genus'),
+  ] %}
+  <div class="form-check mb-2">
+    <input
+      class="form-check-input"
+      type="radio"
+      name="conclusionOverride"
+      id="conclusionOverride_{{ value }}"
+      value="{{ value }}"
+      {% if value == 'keep' %}checked{% endif %}
+    >
+    <label class="form-check-label" for="conclusionOverride_{{ value }}">
+      {{ label }}
+    </label>
+  </div>
+  {% endfor %}
+
+  <select
+    class="form-select mt-3"
+    id="conclusionOverrideSpecies"
+    aria-label="Conclusive species"
+    hidden
+  >
+    {% for candidate in candidates.species %}
+    <option value="{{ candidate.species | e }}">{{ candidate.species | e }}</option>
+    {% endfor %}
+  </select>
+  <select
+    class="form-select mt-3"
+    id="conclusionOverrideGenus"
+    aria-label="Conclusive genus"
+    hidden
+  >
+    {% for genus in candidate_genera %}
+    <option value="{{ genus | e }}">{{ genus | e }}</option>
+    {% endfor %}
+  </select>
+
+  <hr class="my-5" />
+</section>
+
+<template id="analystConclusionNoteTemplate">
+  <p class="mt-3 mb-0">
+    <strong>Analyst conclusion:</strong>
+    Conclusion updated by the analyst: <em></em> (<span data-rank></span>),
+    based on the reported evidence.
+  </p>
+</template>
+
+<script>
+  (() => {
+    const OVERRIDE_STYLES = {
+      species: { bsClass: 'success', iconTemplate: 'conclusionIconLevel1' },
+      genus: { bsClass: 'warning', iconTemplate: 'conclusionIconLevel2' },
+    };
+    const OVERRIDE_SELECTS = {
+      species: 'conclusionOverrideSpecies',
+      genus: 'conclusionOverrideGenus',
+    };
+    const BS_CLASSES = ['success', 'warning', 'danger', 'secondary'];
+    const POSITIVE_ID_YES = 'conclusion_chk_1_yes';
+
+    function setBsClass(element, prefix, bsClass) {
+      BS_CLASSES.forEach(c => element.classList.remove(`${prefix}-${c}`));
+      element.classList.add(`${prefix}-${bsClass}`);
+    }
+
+    function cloneTemplate(id) {
+      return document.getElementById(id).content.cloneNode(true);
+    }
+
+    function showHeadline(bsClass, ...content) {
+      setBsClass(document.getElementById('conclusionAlert'), 'alert', bsClass);
+      const headline = document.getElementById('conclusionHeadline');
+      setBsClass(headline, 'box', bsClass);
+      headline.replaceChildren(...content);
+    }
+
+    function analystNote(name, rank) {
+      const note = cloneTemplate('analystConclusionNoteTemplate');
+      note.querySelector('em').textContent = name;
+      note.querySelector('[data-rank]').textContent = rank;
+      return note;
+    }
+
+    function showOverrideForm() {
+      const confirmed = document.getElementById(POSITIVE_ID_YES).checked;
+      document.getElementById('conclusionOverride').hidden = !confirmed;
+      if (!confirmed) {
+        document.getElementById('conclusionOverride_keep').checked = true;
+      }
+    }
+
+    function applyConclusionOverride() {
+      const radios = Array.from(
+        document.querySelectorAll('[name="conclusionOverride"]'));
+      const readonly = radios.every(radio => radio.disabled);
+      if (!readonly) {
+        showOverrideForm();
+      }
+      const choice = radios.find(radio => radio.checked).value;
+      Object.entries(OVERRIDE_SELECTS).forEach(([rank, id]) => {
+        const select = document.getElementById(id);
+        select.hidden = rank !== choice;
+        select.disabled = readonly;
+      });
+      const note = document.getElementById('analystConclusionNote');
+
+      if (choice === 'keep') {
+        const automated = document.getElementById('automatedConclusionTemplate');
+        showHeadline(
+          automated.dataset.bsClass,
+          automated.content.cloneNode(true),
+        );
+        note.replaceChildren();
+        return;
+      }
+
+      const name = document.getElementById(OVERRIDE_SELECTS[choice]).value;
+      const style = OVERRIDE_STYLES[choice];
+      const emphasis = document.createElement('em');
+      emphasis.textContent = name;
+      showHeadline(style.bsClass, cloneTemplate(style.iconTemplate), emphasis);
+      note.replaceChildren(analystNote(name, choice));
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document
+        .querySelectorAll(
+          '#conclusionOverride input, #conclusionOverride select,'
+          + ' [name="conclusion_chk_1"]')
+        .forEach(el => el.addEventListener('change', applyConclusionOverride));
+      applyConclusionOverride();
+    });
+  })();
+</script>
