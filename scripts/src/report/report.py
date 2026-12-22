@@ -166,7 +166,7 @@ def _get_report_context(query_ix, bold, params_json, versions_yml):
         'flag_definitions': config.read_flag_details_csv(),
         'input_fasta': query_fasta_str,
         'conclusions': _draw_conclusions(query_ix, hits),
-        'hits': hits,
+        'hits': table_hits,
         'candidates': candidates,
         'candidate_genera': _get_candidate_genera(
             candidates['species'], hits_taxonomy),

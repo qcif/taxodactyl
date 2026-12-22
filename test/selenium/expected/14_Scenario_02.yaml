@@ -1,9 +1,5 @@
 sample_id: Scenario_02
-<<<<<<< HEAD
-date: '2026-12-20T21:52:04'
-=======
 date: '2026-12-21T04:07:13'
->>>>>>> 4272150 (Drift promotion)
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_02_2026-11-23_04_32_25.html
@@ -1314,9 +1310,6 @@ components:
       - 94.8%
       - '842.954'
       - '0.00e+00'
-<<<<<<< HEAD
-      - 99.8%
-=======
       - 81.6%
     - - '485'
       - MG464443
@@ -1334,7 +1327,6 @@ components:
       - '840.972'
       - '0.00e+00'
       - 91.8%
->>>>>>> 4272150 (Drift promotion)
   - id: row_count
     type: exact
     value: 500
@@ -1780,10 +1772,6 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis citrella
-<<<<<<< HEAD
-      rank: 481
-=======
->>>>>>> 4272150 (Drift promotion)
 - id: tree_modal
   assertions:
   - id: title
