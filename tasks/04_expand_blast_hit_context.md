@@ -370,6 +370,12 @@ BLAST hits modal text: the 20 reference copies in
 Selenium YAML assertion uses it. The user reviews that drift and owns any
 fixture update.
 
+**Hit selection, 22 December 2026.** The user asked the agent to renumber
+`test/selenium/hit_selection.json` and `test/selenium/hit_selection.md` to
+BLAST-order ranks and approved the replacements for MG220521_3, Scenario_05
+and SME25-221. The user still re-runs Selenium and promotes those three
+YAMLs. No YAML or reference report was edited by the agent.
+
 **Confirmed 21 December 2026 for report ordering.** The user extended
 the allocation below. The agent writes and runs Python tests, lints changed
 files including Nextflow, and adapts core assertions. The user runs Groovy,
@@ -906,4 +912,49 @@ Review found two conflict-resolution errors and several simplifications.
 **Pending user validation.** Unchanged from 21 December, plus the
 modal-sentence drift in the reference reports noted in the testing decision.
 Close-out remains deferred until code review.
+
+### Revision on 22 December 2026 — hit selection in BLAST order
+
+**Why.** `test/selenium/test_assertions.py::test_all_sample_selections_match_fixture_membership`
+failed with `'MT592740' == 'GU251879'`. The hit selections were chosen when
+the BLAST hits table was in identity order. The browser finds each
+selected hit by accession and records the rank it shows, so the
+drift-promoted YAMLs hold BLAST-order ranks while `hit_selection.json` kept
+the old ones. The test also requires rank 1 to be selected.
+
+**Changes.**
+
+- `test/selenium/hit_selection.json`: ranks renumbered from the reference
+  reports in `test/selenium/expected/reports/`. Each entry keeps its
+  position, so the 17 unchanged YAMLs still list details in the same order.
+- Replacements approved by the user: MG220521_3 adds new first hit
+  `HM474381` in place of `MG866190` (same species, now rank 195).
+  Scenario_05 adds new first hit `MN733755` in place of `OQ908965` (same
+  species). SME25-221 replaces `MF752372` and `MG508641`, which BLAST no
+  longer returns, with `MF748648` (rank 3) and `MG312673` (rank 268).
+- `test/selenium/hit_selection.md`: a dated note, renumbered tables sorted
+  by rank, rows for the four new entries, the hit counts per sample, and
+  anchor labels ("first-hit anchor (BLAST order)" and "first-hit anchor in
+  identity order").
+
+**Evidence.**
+
+- For all 20 samples, each selected hit's rank in the reference report
+  HTML equals the rank in its YAML, and the YAML detail order equals the
+  selection order. No report repeats an accession.
+- Rebuilding the existing markdown rows from the report data reproduced 378
+  rows exactly. The 4 that differ are hits with no taxonomy, a case none of
+  the new rows has.
+- `python -m pytest test_assertions.py` from `test/selenium`: 162 passed and
+  1 failed. The membership test now passes for 17 samples. It fails only for
+  MG220521_3, Scenario_05 and SME25-221, whose YAMLs lack details for the
+  new entries.
+
+**Pending user validation.** Re-run Selenium on the current reports and
+promote `test/selenium/expected/11_MG220521_3.yaml`,
+`test/selenium/expected/17_Scenario_05.yaml` and
+`test/selenium/expected/19_SME25-221.yaml`, then re-run
+`test_assertions.py`. Open question: Scenario_01's second block (ranks
+560–802) has eight hits with missing ranks. Under the task 16 rules these
+patterns would be prioritised, but the selection was not changed.
 
