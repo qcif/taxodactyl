@@ -131,7 +131,7 @@
         {% if not bold %}
         <th class="text-center" data-sort-method="number">
           Grade
-          {{ info_badge("The identity of the best-matching hit for this species, reduced when its longest continuous alignment is shorter than " ~ grade_full_length_nt ~ " nt. A high identity with a low grade means the match is made of short fragments.") }}
+          {{ info_badge("The identity of the best-matching hit, weighted by alignment length. High identity and low grade indicates a match comprised of short fragments.") }}
         </th>
         <th class="text-center" data-sort-method="number">
           Query cover

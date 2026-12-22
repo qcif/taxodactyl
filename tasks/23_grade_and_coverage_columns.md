@@ -691,8 +691,10 @@ Implementation on branch `task-23-grade-and-coverage-columns`
   from the formula, clamping below 75 and above 100, and the CSS string.
   325 unit tests pass (1 skipped); flake8 clean on the changed files.
 - Rendered integration case c03 (grades 90.3-96.8) and a swatch page of
-  grades 54-100 for the user to check. Selenium does not assert badge
-  colour, so no fixture changes are expected.
+  grades 54-100 for the user to check; the user approved the look.
+  Selenium does not assert badge colour. CI run 50996824053 confirmed no
+  fixture changes: core nf-test passed and all 221 Selenium tests
+  passed.
 
 ### Grade examples from the core test samples
 
