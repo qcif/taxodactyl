@@ -1,5 +1,5 @@
 sample_id: barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T04:07:13'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_59_1906-01_AB_Apple_hammerhead_viroid_cluster_0_RC3653_2026-11-23_04_32_25.html
@@ -717,25 +717,25 @@ components:
     value: '1'
   - id: accession
     type: contains
-    value: OR889801
+    value: MF402931
   - id: subject
     type: contains
-    value: 'MAG: Pelamoviroid malleusmali isolate A14, complete sequence'
+    value: Apple hammerhead viroid-like circular RNA isolate PG_NS15_04, complete genome
   - id: length
     type: int
-    value: '130'
+    value: '182'
   - id: identity
     type: float
-    value: '96.2'
+    value: '95.1'
   - id: bitscore
     type: float
-    value: '218.541'
+    value: '289.902'
   - id: evalue
     type: contains
-    value: '6.70e-55'
+    value: '2.21e-76'
   - id: coverage
     type: float
-    value: '71.4'
+    value: '100.0'
   - id: alignment_text
     type: bool
     value: 'TRUE'
@@ -745,31 +745,7 @@ components:
   - id: selected_rows
     type: exact
     value:
-    - - '2'
-      - PP915795
-      - Pelamoviroid malleusmali isolate AHVd 20, complete genome
-      - '130'
-      - 96.2%
-      - '218.541'
-      - '6.70e-55'
-      - 71.4%
-    - - '6'
-      - MG662374
-      - Apple hammerhead viroid-like RNA isolate AHVd-17-OH, complete sequence
-      - '130'
-      - 95.4%
-      - '210.612'
-      - '1.63e-52'
-      - 71.4%
-    - - '11'
-      - MF402931
-      - Apple hammerhead viroid-like circular RNA isolate PG_NS15_04, complete genome
-      - '182'
-      - 95.1%
-      - '289.902'
-      - '2.21e-76'
-      - 100.0%
-    - - '26'
+    - - '15'
       - OR043664
       - Pelamoviroid malleusmali isolate 554 genomic sequence
       - '182'
@@ -777,15 +753,7 @@ components:
       - '274.044'
       - '1.31e-71'
       - 100.0%
-    - - '34'
-      - MW316936
-      - Pelamoviroid malleusmali isolate FT161, partial genome
-      - '130'
-      - 93.1%
-      - '186.825'
-      - '2.36e-45'
-      - 71.4%
-    - - '43'
+    - - '25'
       - MK188687
       - Pelamoviroid malleusmali isolate SD17_G-2, complete genome
       - '182'
@@ -793,15 +761,7 @@ components:
       - '234.399'
       - '1.13e-59'
       - 100.0%
-    - - '47'
-      - PQ683320
-      - Pelamoviroid malleusmali isolate F2668, complete sequence
-      - '112'
-      - 91.2%
-      - '143.215'
-      - '3.17e-32'
-      - 61.5%
-    - - '50'
+    - - '29'
       - OR020603
       - Pelamoviroid malleusmali isolate 32/21, partial sequence
       - '182'
@@ -809,7 +769,31 @@ components:
       - '226.47'
       - '2.75e-57'
       - 100.0%
-    - - '83'
+    - - '35'
+      - OR889801
+      - 'MAG: Pelamoviroid malleusmali isolate A14, complete sequence'
+      - '130'
+      - 96.2%
+      - '218.541'
+      - '6.70e-55'
+      - 71.4%
+    - - '36'
+      - PP915795
+      - Pelamoviroid malleusmali isolate AHVd 20, complete genome
+      - '130'
+      - 96.2%
+      - '218.541'
+      - '6.70e-55'
+      - 71.4%
+    - - '45'
+      - MG662374
+      - Apple hammerhead viroid-like RNA isolate AHVd-17-OH, complete sequence
+      - '130'
+      - 95.4%
+      - '210.612'
+      - '1.63e-52'
+      - 71.4%
+    - - '84'
       - ON593772
       - Apple hammerhead viroid isolate HU_RedElstar, partial genome
       - '174'
@@ -817,23 +801,7 @@ components:
       - '194.754'
       - '9.69e-48'
       - 95.6%
-    - - '120'
-      - MW316932
-      - Pelamoviroid malleusmali isolate FT146, partial genome
-      - '172'
-      - 88.6%
-      - '182.86'
-      - '3.69e-44'
-      - 94.5%
-    - - '123'
-      - ON593776
-      - Apple hammerhead viroid isolate HU_RegalPrince1, partial genome
-      - '112'
-      - 88.5%
-      - '119.428'
-      - '4.59e-25'
-      - 61.5%
-    - - '136'
+    - - '104'
       - ON972813
       - Apple hammerhead viroid isolate ApCl22, complete genome
       - '182'
@@ -841,7 +809,7 @@ components:
       - '186.825'
       - '2.36e-45'
       - 100.0%
-    - - '145'
+    - - '120'
       - ON593767
       - Apple hammerhead viroid isolate HU_Remo2, complete genome
       - '182'
@@ -849,7 +817,23 @@ components:
       - '186.825'
       - '2.36e-45'
       - 100.0%
-    - - '147'
+    - - '121'
+      - MW316936
+      - Pelamoviroid malleusmali isolate FT161, partial genome
+      - '130'
+      - 93.1%
+      - '186.825'
+      - '2.36e-45'
+      - 71.4%
+    - - '123'
+      - MW316932
+      - Pelamoviroid malleusmali isolate FT146, partial genome
+      - '172'
+      - 88.6%
+      - '182.86'
+      - '3.69e-44'
+      - 94.5%
+    - - '130'
       - MH049333
       - Pelamoviroid malleusmali isolate AHVd_17_Australia, partial genome
       - '164'
@@ -857,7 +841,7 @@ components:
       - '167.002'
       - '2.19e-39'
       - 90.1%
-    - - '156'
+    - - '136'
       - LC899177
       - Pelamoviroid malleusmali SG_Sep1 RNA, partial genome region
       - '158'
@@ -865,7 +849,15 @@ components:
       - '147.18'
       - '2.03e-33'
       - 86.8%
-    - - '163'
+    - - '139'
+      - PQ683320
+      - Pelamoviroid malleusmali isolate F2668, complete sequence
+      - '112'
+      - 91.2%
+      - '143.215'
+      - '3.17e-32'
+      - 61.5%
+    - - '149'
       - ON593774
       - Apple hammerhead viroid isolate HU_Redwinter, partial genome
       - '156'
@@ -873,7 +865,7 @@ components:
       - '135.286'
       - '7.73e-30'
       - 85.7%
-    - - '169'
+    - - '153'
       - ON593765
       - Apple hammerhead viroid isolate HU_Reglindis, complete genome
       - '164'
@@ -881,15 +873,15 @@ components:
       - '129.339'
       - '4.77e-28'
       - 90.1%
-    - - '171'
-      - MG662375
-      - Apple hammerhead viroid-like RNA isolate AHVd-17-Italy, complete sequence
-      - '134'
-      - 84.7%
-      - '99.6052'
-      - '4.26e-19'
-      - 73.6%
-    - - '173'
+    - - '168'
+      - ON593776
+      - Apple hammerhead viroid isolate HU_RegalPrince1, partial genome
+      - '112'
+      - 88.5%
+      - '119.428'
+      - '4.59e-25'
+      - 61.5%
+    - - '170'
       - PP133247
       - Pelamoviroid malleusmali isolate 38/21, complete genome
       - '178'
@@ -897,12 +889,23 @@ components:
       - '117.446'
       - '1.81e-24'
       - 97.8%
+    - - '173'
+      - MG662375
+      - Apple hammerhead viroid-like RNA isolate AHVd-17-Italy, complete sequence
+      - '134'
+      - 84.7%
+      - '99.6052'
+      - '4.26e-19'
+      - 73.6%
+  - id: row_count
+    type: exact
+    value: 173
   - id: selected_details
     type: exact
     value:
     - accession: OR889801
       alignment: 'HSP 1/1 Alignment length: 130 Identity: 96.2% E-value: 6.69568e-55 Bitscore: 218.541 Query 53 TCCAACCTCT TTTTCGGAAG AGGATACCGT ACTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC |||||||||| |||||| || |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 240 TCCAACCTCT GTTTCGGCAG AGGATACCGT GCTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC Query 133 CTATACATCC TCTCAGGCAT AGAGATGACC ATTTGCCTAG GGTGAGTCTT || | ||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 320 CTGTCCATCC TCTCAGGCAT AGAGATGACC ATTTGCCTAG GGTGAGTCTT'
-      rank: 1
+      rank: 35
       taxonomy:
       - - Domain
         - No data
@@ -922,6 +925,7 @@ components:
         - Pelamoviroid malleusmali
     - accession: PP915795
       alignment: 'HSP 1/1 Alignment length: 130 Identity: 96.2% E-value: 6.69568e-55 Bitscore: 218.541 Query 53 TCCAACCTCT TTTTCGGAAG AGGATACCGT ACTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC |||||||||| |||||| || |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 284 TCCAACCTCT GTTTCGGCAG AGGATACCGT GCTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC Query 133 CTATACATCC TCTCAGGCAT AGAGATGACC ATTTGCCTAG GGTGAGTCTT || | ||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 364 CTGTCCATCC TCTCAGGCAT AGAGATGACC ATTTGCCTAG GGTGAGTCTT'
+      rank: 36
       taxonomy:
       - - Domain
         - No data
@@ -939,9 +943,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 2
     - accession: MG662374
       alignment: 'HSP 1/1 Alignment length: 131 Identity: 95.39999999999999% E-value: 1.63184e-52 Bitscore: 210.612 Query 53 TCCAACCTCT TTTTCGGAAG AGGATACCGT ACTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC |||||||||| |||||| || |||||||||| |||||| ||| ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 241 TCCAACCTCT GTTTCGGCAG AGGATACCGT ACTCCCTAGC TGTAAGGCTA GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC Query 133 CTATA-CATC CTCTCAGGCA TAGAGATGAC CATTTGCCTA GGGTGAGTCT T || || |||| |||||||||| |||||||||| |||||||||| |||||||||| | Sbjct 321 CT-TACCATC CTCTCAGGCA TAGAGATGAC CATTTGCCTA GGGTGAGTCT T'
+      rank: 45
       taxonomy:
       - - Domain
         - No data
@@ -959,9 +963,9 @@ components:
         - No data
       - - Species
         - Apple hammerhead viroid-like RNA
-      rank: 6
     - accession: MF402931
       alignment: 'HSP 1/1 Alignment length: 185 Identity: 95.1% E-value: 2.20726e-76 Bitscore: 289.902 Query 1 GAATAAGGCC GGAGTACATT CCCAATGGAA CT-GGGAA-- TCTCCGGAAT CTACCTCCAA CCTCTTTTTC GGAAGAGGAT |||||||||| |||||||||| |||||||||| || ||||| |||||| | || ||||| |||||||||| |||||||||| Sbjct 188 GAATAAGGCC GGAGTACATT CCCAATGGAA CTAGGGAACC CCTCCGG--T CTTA-TCCAA CCTCTTTTTC GGAAGAGGAT Query 81 ACCGTACTCC CAAGCTGTAA GGCTTGGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTATA CATCCTCTCA GGCATAGAGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 268 ACCGTACTCC CAAGCTGTAA GGCTTGGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTATA CATCCTCTCA GGCATAGAGA Query 161 TGACCATTTG CCTAGGGTGA GTCTT |||||||||| |||||||||| ||||| Sbjct 348 TGACCATTTG CCTAGGGTGA GTCTT'
+      rank: 1
       taxonomy:
       - - Domain
         - No data
@@ -979,9 +983,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 11
     - accession: OR043664
       alignment: 'HSP 1/1 Alignment length: 185 Identity: 94.1% E-value: 1.31104e-71 Bitscore: 274.044 Query 1 GAATAAGGCC GGAGTACATT CCCAATGGAA CT-GGGAA-- TCTCCGGAAT CTACCTCCAA CCTCTTTTTC GGAAGAGGAT |||||||||| |||||||||| |||||||||| || ||||| |||||| | || ||||| |||||||||| |||||||||| Sbjct 122 GAATAAGGCC GGAGTACATT CCCAATGGAA CTAGGGAACC CCTCCGG--T CTTA-TCCAA CCTCTTTTTC GGAAGAGGAT Query 81 ACCGTACTCC CAAGCTGTAA GGCTTGGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTATA CATCCTCTCA GGCATAGAGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| | |||||||||| |||||||||| Sbjct 202 ACCGTACTCC CAAGCTGTAA GGCTTGGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTGTC CATCCTCTCA GGCATAGAGA Query 161 TGACCATTTG CCTAGGGTGA GTCTT |||||||||| |||||||||| ||||| Sbjct 282 TGACCATTTG CCTAGGGTGA GTCTT'
+      rank: 15
       taxonomy:
       - - Domain
         - No data
@@ -999,9 +1003,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 26
     - accession: MW316936
       alignment: 'HSP 1/1 Alignment length: 130 Identity: 93.10000000000001% E-value: 2.36224e-45 Bitscore: 186.825 Query 53 TCCAACCTCT TTTTCGGAAG AGGATACCGT ACTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC |||||||||| |||||| || |||||||||| |||| ||| ||||||||| ||||||||| |||||||||| |||||||||| Sbjct 170 TCCAACCTCT GTTTCGGCAG AGGATACCGT GCTCCTTAGC TGTAAGGCTA AGGGCCCGAG AGAAGTCGCT CTCTCTCGCC Query 133 CTATACATCC TCTCAGGCAT AGAGATGACC ATTTGCCTAG GGTGAGTCTT || | ||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 250 CTGTCCATCC TCTCAGGCAT AGAGATGACC ATTTGCCTAG GGTGAGTCTT'
+      rank: 121
       taxonomy:
       - - Domain
         - No data
@@ -1019,9 +1023,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 34
     - accession: MK188687
       alignment: 'HSP 1/1 Alignment length: 186 Identity: 91.4% E-value: 1.12727e-59 Bitscore: 234.399 Query 1 GAATAAGGCC GGAGTACATT CCCAATGGAA CT--GGGAA- -TCTCCGGAA TCTACCTCCA ACCTCTTTTT CGGAAGAGGA ||||||| || |||||||||| ||| |||||| || ||||| |||||| ||| |||| |||||| ||| ||| |||||| Sbjct 187 GAATAAGACC GGAGTACATT CCCTATGGAA CTAAGGGAAC CCCTCCGG-- TCTTA-TCCA ACCTCTGTTT CGGCAGAGGA Query 81 TACCGTACTC CCAAGCTGTA AGGCTTGGGG CCCGAGAGAA GTCGCTCTCT CTCGCCCTAT ACATCCTCTC AGGCATAGAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | ||||||||| |||||||||| Sbjct 267 TACCGTACTC CCAAGCTGTA AGGCTTGGGG CCCGAGAGAA GTCGCTCTCT CTCGCCCTGT CCATCCTCTC AGGCATAGAG Query 161 ATGACCATTT GCCTAGGGTG AGTCTT |||||||||| |||||||||| |||||| Sbjct 347 ATGACCATTT GCCTAGGGTG AGTCTT'
+      rank: 25
       taxonomy:
       - - Domain
         - No data
@@ -1039,9 +1043,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 43
     - accession: PQ683320
       alignment: 'HSP 1/1 Alignment length: 113 Identity: 91.2% E-value: 3.17087e-32 Bitscore: 143.215 Query 53 TCCAACCTCT TTTTCGGAAG AGGATACCGT ACTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC |||||||||| |||||| || |||||||||| ||||| ||| ||||||||| ||||||||| |||||||||| |||||||||| Sbjct 240 TCCAACCTCT GTTTCGGCAG AGGATACCGT ACTCCATAGC TGTAAGGCTA TGGGCCCGAG AGAAGTCGCT CTCTCTCGCC Query 133 CTATACATCC -TCTCAGGCA TAGAGATGAC CAT || ||||||| |||| |||| | |||||||| ||| Sbjct 320 CTTTACATCC CTCTC-GGCA TTGAGATGAC CAT'
+      rank: 139
       taxonomy:
       - - Domain
         - No data
@@ -1059,9 +1063,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 47
     - accession: OR020603
       alignment: 'HSP 1/1 Alignment length: 186 Identity: 90.9% E-value: 2.74734e-57 Bitscore: 226.47 Query 1 GAATAAGGCC GGAGTACATT CCCAAT-GGA ACT-GGGAA- -TCTCCGGAA TCTACCTCCA ACCTCTTTTT CGGAAGAGGA ||| ||| || |||||||||| |||||| ||| ||| ||||| |||||| ||| |||| |||||| ||| ||| |||||| Sbjct 22 GAACAAGCCC GGAGTACATT CCCAATTGGA ACTAGGGAAC CCCTCCGG-- TCT-TGTCCA ACCTCTGTTT CGGCAGAGGA Query 81 TACCGTACTC CCAAGCTGTA AGGCTTGGGG CCCGAGAGAA GTCGCTCTCT CTCGCCCTAT ACATCCTCTC AGGCATAGAG |||||| ||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 102 TACCGTGCTC CCAAGTTGTA AGGCTTGGGG CCCGAGAGAA GTCGCTCTCT CTCGCCCTAT ACATCCTCTC AGGCATAGAG Query 161 ATGACCATTT GCCTAGGGTG AGTCTT |||||||||| |||||| ||| |||||| Sbjct 182 ATGACCATTT GCCTAGAGTG AGTCTT'
+      rank: 29
       taxonomy:
       - - Domain
         - No data
@@ -1079,9 +1083,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 50
     - accession: ON593772
       alignment: 'HSP 1/1 Alignment length: 177 Identity: 89.3% E-value: 9.69264e-48 Bitscore: 194.754 Query 9 CCGGAGTACA TTCCCAATGG AACT-GGGAA --TCTCCGGA ATCTACCTCC AACCTCTTTT TCGGAAGAGG ATACCGTACT |||||||||| |||||||||| |||| ||||| |||||| ||| ||| ||||||| || |||| ||||| ||||||| || Sbjct 2 CCGGAGTACA TTCCCAATGG AACTAGGGAA CCCCTCCGG- -TCTTA-TCC AACCTCTGTT TCGGCAGAGG ATACCGTGCT Query 89 CCCAAGCTGT AAGGCTTGGG GCCCGAGAGA AGTCGCTCTC TCTCGCCCTA TACATCCTCT CAGGCATAGA GATGACCATT || || ||| ||| || || |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| Sbjct 82 CCACAGTTGT AAGACTGTGG GCCCGAGAGA AGTCGCTCTC TCTCGCCCTA TACATCCTCT CATGCATAGA GATGACCATT Query 169 TGCCTAGGGT GAGTCTT |||||||||| ||||||| Sbjct 162 TGCCTAGGGT GAGTCTT'
+      rank: 84
       taxonomy:
       - - Domain
         - No data
@@ -1099,9 +1103,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 83
     - accession: MW316932
       alignment: 'HSP 1/1 Alignment length: 175 Identity: 88.6% E-value: 3.68779e-44 Bitscore: 182.86 Query 1 GAATAAGGCC GGAGTACATT CCCAATGGAA CT-GGGAA-- TCTCCGGAAT CTACCTCCAA CCTCTTTTTC GGAAGAGGAT ||||||| || |||||||||| |||||||||| || ||||| |||||| | || ||||| ||||| |||| || ||||||| Sbjct 49 GAATAAGCCC GGAGTACATT CCCAATGGAA CTAGGGAACC CCTCCGG--T CTTA-TCCAA CCTCTGTTTC GGCAGAGGAT Query 81 ACCGTACTCC CAAGCTGTAA GGCTTGGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTATA CATCCTCTCA GGCATAGAGA ||||| |||| |||| || ||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 129 ACCGTGCTCC ACGGCTGGAA GGCCGTGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTATA CATCCTCTCA GGCATAGAGA Query 161 TGACCATTTG CCTAG |||||||||| ||||| Sbjct 209 TGACCATTTG CCTAG'
+      rank: 123
       taxonomy:
       - - Domain
         - No data
@@ -1119,9 +1123,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 120
     - accession: ON593776
       alignment: 'HSP 1/1 Alignment length: 113 Identity: 88.5% E-value: 4.59014e-25 Bitscore: 119.428 Query 53 TCCAACCTCT TTTTCGGAAG AGGATACCGT ACTCCCAAGC TGTAAGGCTT GGGGCCCGAG AGAAGTCGCT CTCTCTCGCC ||||||||| |||||| || |||||||||| |||| ||| ||||||||| ||||||||| |||||||||| |||||||||| Sbjct 40 TCCAACCTCC GTTTCGGCAG AGGATACCGT GCTCCATAGC TGTAAGGCTA TGGGCCCGAG AGAAGTCGCT CTCTCTCGCC Query 133 CTATACATCC -TCTCAGGCA TAGAGATGAC CAT || |||||| |||| |||| | |||||||| ||| Sbjct 120 CTTCACATCC CTCTC-GGCA TTGAGATGAC CAT'
+      rank: 168
       taxonomy:
       - - Domain
         - No data
@@ -1139,9 +1143,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 123
     - accession: ON972813
       alignment: 'HSP 1/1 Alignment length: 185 Identity: 88.1% E-value: 2.36224e-45 Bitscore: 186.825 Query 1 GAATAAGGCC GGAGTACATT CCCAATGGAA CT-GGGAA-- TCTCCGGAAT CTACCTCCAA CCTCTTTTTC GGAAGAGGAT ||||||| || |||||||||| |||||||||| || ||||| |||||| | || ||||| || || |||| || ||||||| Sbjct 181 GAATAAGCCC GGAGTACATT CCCAATGGAA CTAGGGAACC CCTCCGG--T CTTA-TCCAA CCCCTGTTTC GGCAGAGGAT Query 81 ACCGTACTCC CAAGCTGTAA GGCTTGGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTATA CATCCTCTCA GGCATAGAGA ||||| |||| |||| || ||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 261 ACCGTGCTCC ACGGCTGGAA GGCCGTGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTATA CATCCTCTCA GGCATAGAGA Query 161 TGACCATTTG CCTAGGGTGA GTCTT |||||||||| ||||| |||| ||||| Sbjct 341 TGACCATTTG CCTAGAGTGA GTCTT'
+      rank: 104
       taxonomy:
       - - Domain
         - No data
@@ -1159,9 +1163,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 136
     - accession: ON593767
       alignment: 'HSP 1/1 Alignment length: 185 Identity: 88.1% E-value: 2.36224e-45 Bitscore: 186.825 Query 1 GAATAAGGCC GGAGTACATT CCCAATGGAA CT-GGGAA-- TCTCCGGAAT CTACCTCCAA CCTCTTTTTC GGAAGAGGAT ||||||| || |||||||||| |||||||||| || ||||| |||||| | || ||||| ||||| |||| || ||||||| Sbjct 40 GAATAAGCCC GGAGTACATT CCCAATGGAA CTAGGGAACC CCTCCGG--T CTTA-TCCAA CCTCTGTTTC GGCAGAGGAT Query 81 ACCGTACTCC CAAGCTGTAA GGCTTGGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTATA CATCCTCTCA GGCATAGAGA ||||| |||| || || || | || |||| |||||||||| | |||||||| ||||||| || |||||||||| |||||||||| Sbjct 120 ACCGTGCTCC ACAGTTGGAA GACTGTGGGC CCGAGAGAAG TTGCTCTCTC TCGCCCTGTA CATCCTCTCA GGCATAGAGA Query 161 TGACCATTTG CCTAGGGTGA GTCTT |||||||||| |||||||||| ||||| Sbjct 200 TGACCATTTG CCTAGGGTGA GTCTT'
+      rank: 120
       taxonomy:
       - - Domain
         - No data
@@ -1179,9 +1183,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 145
     - accession: MH049333
       alignment: 'HSP 1/1 Alignment length: 168 Identity: 88.1% E-value: 2.19044e-39 Bitscore: 167.002 Query 1 GAATAAGGCC GGAGTACATT CCCAATGGAA CT-GGGAA-- TCTCCGGAAT CTACCTCCAA CCTCTTTTTC GGAAGAGGAT |||||||||| |||||||||| |||||||||| || ||||| |||||| | || ||||| ||||| |||| || ||||||| Sbjct 161 GAATAAGGCC GGAGTACATT CCCAATGGAA CTAGGGAACC CCTCCGG--T CTTA-TCCAA CCTCTGTTTC GGCAGAGGAT Query 81 ACCGTACTCC CAAGCTGTAA GGCTTGGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTATA CATCC-TCTC AGGCATAGAG |||||||||| |||||||| |||| |||| |||||||||| |||||||||| ||||||| | ||||| |||| ||||| ||| Sbjct 241 ACCGTACTCC ATAGCTGTAA GGCTATGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCTTCA CATCCCTCTC -GGCATTGAG Query 161 ATGACCAT |||||||| Sbjct 321 ATGACCAT'
+      rank: 130
       taxonomy:
       - - Domain
         - No data
@@ -1199,9 +1203,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 147
     - accession: LC899177
       alignment: 'HSP 1/1 Alignment length: 162 Identity: 87% E-value: 2.03113e-33 Bitscore: 147.18 Query 1 GAATAAGGCC GGAGTACATT CCCAATGGAA CT-GGGAA-- TCTCCGGAAT CTACCTCCAA CCTCTTTTTC GGAAGAGGAT ||||||| || |||||||||| |||||||||| || ||||| |||||| | || ||||| ||||| |||| || ||||||| Sbjct 130 GAATAAGCCC GGAGTACATT CCCAATGGAA CTAGGGAACC CCTCCGG--T CTTA-TCCAA CCTCTGTTTC GGCAGAGGAT Query 81 ACCGTACTCC CAAGCTGTAA GGCTTGGGGC CCGAGAG-AA GTCGCTCTCT CTCGCCCTAT ACATCCTCTC AGGCATAGAG ||||| |||| |||| || ||| |||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 210 ACCGTGCTCC ACGGCTGGAA GGCCGTGGGC CCGAGAGTAA GTCGCTCTCT CTCGCCCTAT ACATCCTCTC AGGCATAGAG Query 161 AT || Sbjct 290 AT'
+      rank: 136
       taxonomy:
       - - Domain
         - No data
@@ -1219,9 +1223,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 156
     - accession: ON593774
       alignment: 'HSP 1/1 Alignment length: 161 Identity: 86.3% E-value: 7.72789e-30 Bitscore: 135.286 Query 9 CCGGAGTACA TTCCCAATGG AACT-GGGAA --TCTCCGGA ATC-TACCTC CAACCTCTTT TTCGGAAGAG GATACCGTAC |||||||||| ||||| |||| |||| ||||| |||||| || || || |||||||| | ||||| |||| || ||||||| Sbjct 4 CCGGAGTACA TTCCCGATGG AACTAGGGAA CCCCTCCGG- -TCGTA--TC CAACCTCTGT TTCGGCAGAG GACACCGTAC Query 89 TCCCAAGCTG TAAGGCTTGG GGCCCGAGAG AAGTCGCTCT CTCTCGCCCT ATACATCC-T CTCAGGCATA GAGATGACCA ||| ||||| ||||||| | |||||||||| |||||||||| |||||||||| |||||| | ||| ||||| |||||||||| Sbjct 84 TCCATAGCTG TAAGGCTATG GGCCCGAGAG AAGTCGCTCT CTCTCGCCCT TCACATCCCT CTC-GGCATT GAGATGACCA Query 169 T | Sbjct 164 T'
+      rank: 149
       taxonomy:
       - - Domain
         - No data
@@ -1239,9 +1243,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 163
     - accession: ON593765
       alignment: 'HSP 1/1 Alignment length: 171 Identity: 85.39999999999999% E-value: 4.76675e-28 Bitscore: 129.339 Query 1 GAATAAGGCC GGAGTACATT CCCAA--TGG AAC--TGGGA A--TCTCCGG AATCTACCTC CAACCTCTTT TTCGGAAGAG |||||||||| |||||||||| ||||| ||| ||| ||||| | |||||| ||| || |||||||| | ||||| |||| Sbjct 40 GAATAAGGCC GGAGTACATT CCCAAATTGG AACTATGGGA ACCCCTCCGG --TCTTA-TC CAACCTCTGT TTCGGCAGAG Query 81 GATACCGTAC TCCCAAGCTG TAAGGCTTGG GGCCCGAGAG AAGTCGCTCT CTCTCGCCCT ATACATCC-T CTCAGGCATA || ||||| | ||| ||||| ||||||| | |||||||||| |||||||||| |||||||||| |||||| | ||| ||||| Sbjct 120 GACACCGTGC TCCACAGCTG TAAGGCTGTG GGCCCGAGAG AAGTCGCTCT CTCTCGCCCT TCACATCCCT CTC-GGCATT Query 161 GAGATGACCA T |||||||||| | Sbjct 200 GAGATGACCA T'
+      rank: 153
       taxonomy:
       - - Domain
         - No data
@@ -1259,9 +1263,9 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 169
     - accession: MG662375
       alignment: 'HSP 1/1 Alignment length: 137 Identity: 84.7% E-value: 4.2563e-19 Bitscore: 99.6052 Query 1 GAATAAGGCC GGAGTACATT CCCAATGGAA CT-GGGAA-- TCTCCGGAAT CTACCTCCAA CCTCTTTTTC GGAAGAGGAT ||||||| || |||||||||| |||||||||| || ||||| |||||| | || ||||| ||||| |||| || ||||||| Sbjct 189 GAATAAGCCC GGAGTACATT CCCAATGGAA CTAGGGAACC CCTCCGG--T CTTA-TCCAA CCTCTGTTTC GGCAGAGGAT Query 81 ACCGTACTCC CAAGCTGTAA GGCTTGGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCT |||||||||| | || || | | |||| |||||||||| |||||||||| ||||||| Sbjct 269 ACCGTACTCC ATGGTTGGAA GACCATGGGC CCGAGAGAAG TCGCTCTCTC TCGCCCT'
+      rank: 173
       taxonomy:
       - - Domain
         - No data
@@ -1279,9 +1283,9 @@ components:
         - No data
       - - Species
         - Apple hammerhead viroid-like RNA
-      rank: 171
     - accession: PP133247
       alignment: 'HSP 1/1 Alignment length: 185 Identity: 83.8% E-value: 1.81362e-24 Bitscore: 117.446 Query 1 GAATAAGGCC GGAGTACATT CCCAAT-GGA ACT-GGGAA- -TCTCCGGAA TCTACCTCCA ACCTCTTTTT CGG-A-AGAG ||||||| || |||||||||| |||||| ||| ||| ||||| |||||| ||| |||| |||||| ||| ||| | || | Sbjct 188 GAATAAGCCC GGAGTACATT CCCAATTGGA ACTAGGGAAC CCCTCCGG-- TCTTA-TCCA ACCTCTGTTT CGGCAGAGGG Query 81 GATACCGTAC TCCCAAGCTG TAAGGCTTGG GGCCCGAGAG AAGTCGCTCT CTCTCGCCCT ATACATCC-T CTCAGGCATA |||||||| | ||| ||||| |||||| | |||||||||| |||||||||| |||||||||| | ||| | ||| |||||| Sbjct 268 GATACCGTGC TCCATAGCTG GAAGGCTATG GGCCCGAGAG AAGTCGCTCT CTCTCGCCCT TCAACTCCCT CTC-GGCATA Query 161 GAGATGACCA TTTGCCTAGG GTGAG |||||||||| | ||| ||| ||||| Sbjct 348 GAGATGACCA TAGGCCAAGG GTGAG'
+      rank: 170
       taxonomy:
       - - Domain
         - No data
@@ -1299,10 +1303,6 @@ components:
         - Pelamoviroid
       - - Species
         - Pelamoviroid malleusmali
-      rank: 173
-  - id: row_count
-    type: exact
-    value: 173
 - id: tree_modal
   assertions:
   - id: title

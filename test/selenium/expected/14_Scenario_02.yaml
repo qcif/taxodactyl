@@ -1,5 +1,9 @@
 sample_id: Scenario_02
+<<<<<<< HEAD
 date: '2026-12-20T21:52:04'
+=======
+date: '2026-12-21T04:07:13'
+>>>>>>> 4272150 (Drift promotion)
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_02_2026-11-23_04_32_25.html
@@ -1167,23 +1171,7 @@ components:
   - id: selected_rows
     type: exact
     value:
-    - - '7'
-      - KT704097
-      - Phyllocnistis ampelopsiella voucher BIOUG22626-E12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '575'
-      - 97.9%
-      - '1045.14'
-      - '0.00e+00'
-      - 87.4%
-    - - '43'
-      - KT142446
-      - Phyllocnistis sp. BOLD-2016 voucher BIOUG08570-D11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '548'
-      - 96.4%
-      - '928.191'
-      - '0.00e+00'
-      - 83.3%
-    - - '44'
+    - - '20'
       - KF919100
       - Phyllocnistinae sp. BOLD:ABV1053 voucher AYK_MJ_81 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '657'
@@ -1191,23 +1179,15 @@ components:
       - '1064.97'
       - '0.00e+00'
       - 99.8%
+    - - '35'
+      - KT704097
+      - Phyllocnistis ampelopsiella voucher BIOUG22626-E12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '575'
+      - 97.9%
+      - '1045.14'
+      - '0.00e+00'
+      - 87.4%
     - - '46'
-      - MG469366
-      - Phyllocnistinae sp. BIOUG26649-D08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '588'
-      - 95.2%
-      - '944.049'
-      - '0.00e+00'
-      - 89.4%
-    - - '51'
-      - KT700339
-      - Phyllocnistis vitegenella voucher BIOUG22465-B08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '537'
-      - 94.8%
-      - '842.954'
-      - '0.00e+00'
-      - 81.6%
-    - - '81'
       - KF919102
       - Phyllocnistinae sp. BOLD:AAI3014 voucher AYK_MJ_C16 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '657'
@@ -1215,7 +1195,15 @@ components:
       - '1009.46'
       - '0.00e+00'
       - 99.8%
-    - - '82'
+    - - '62'
+      - MG469366
+      - Phyllocnistinae sp. BIOUG26649-D08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '588'
+      - 95.2%
+      - '944.049'
+      - '0.00e+00'
+      - 89.4%
+    - - '63'
       - KR447786
       - Phyllocnistis sp. BOLD:AAI3014 voucher BIOUG08724-B10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '611'
@@ -1223,31 +1211,15 @@ components:
       - '942.067'
       - '0.00e+00'
       - 92.9%
-    - - '110'
-      - MG362844
-      - Phyllocnistis sp. BIOUG24400-D02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '563'
-      - 94.3%
-      - '862.776'
+    - - '67'
+      - KT142446
+      - Phyllocnistis sp. BOLD-2016 voucher BIOUG08570-D11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '548'
+      - 96.4%
+      - '928.191'
       - '0.00e+00'
-      - 85.6%
-    - - '133'
-      - MG464849
-      - Phyllocnistis sp. BIOUG22738-D02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '600'
-      - 93.2%
-      - '864.759'
-      - '0.00e+00'
-      - 91.2%
-    - - '134'
-      - MG464443
-      - Phyllocnistis sp. BIOUG26729-C06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '585'
-      - 93.2%
-      - '842.954'
-      - '0.00e+00'
-      - 88.9%
-    - - '242'
+      - 83.3%
+    - - '71'
       - MW213046
       - Phyllocnistis labyrinthella voucher BC ZSM Lep 99643 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '657'
@@ -1255,7 +1227,7 @@ components:
       - '922.244'
       - '0.00e+00'
       - 99.8%
-    - - '248'
+    - - '89'
       - MW211910
       - Phyllocnistis xenia voucher LAD1xen cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '645'
@@ -1263,31 +1235,7 @@ components:
       - '906.386'
       - '0.00e+00'
       - 98.0%
-    - - '314'
-      - KT142090
-      - Phyllocnistis populiella voucher BIOUG17695-H06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '606'
-      - 92.6%
-      - '844.936'
-      - '0.00e+00'
-      - 92.1%
-    - - '327'
-      - KM539667
-      - Phyllocnistis sp. BOLD:AAF6337 voucher BIOUG06425-G12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '627'
-      - 92.5%
-      - '870.706'
-      - '0.00e+00'
-      - 95.3%
-    - - '388'
-      - MG358368
-      - Phyllocnistis sp. BIOUG23799-G05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '620'
-      - 92.3%
-      - '848.901'
-      - '0.00e+00'
-      - 94.2%
-    - - '400'
+    - - '177'
       - MG362489
       - Phyllocnistis sp. BIOUG23799-H07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '652'
@@ -1295,7 +1243,15 @@ components:
       - '888.546'
       - '0.00e+00'
       - 99.1%
-    - - '435'
+    - - '257'
+      - KM539667
+      - Phyllocnistis sp. BOLD:AAF6337 voucher BIOUG06425-G12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '627'
+      - 92.5%
+      - '870.706'
+      - '0.00e+00'
+      - 95.3%
+    - - '286'
       - MG363961
       - Phyllocnistis sp. BIOUG22383-B12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '636'
@@ -1303,7 +1259,7 @@ components:
       - '866.741'
       - '0.00e+00'
       - 96.7%
-    - - '466'
+    - - '302'
       - HQ955692
       - Lepidoptera sp. BOLD:AAD7979 voucher BC ZSM Lep 35217 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '657'
@@ -1311,7 +1267,23 @@ components:
       - '866.741'
       - '0.00e+00'
       - 99.8%
-    - - '481'
+    - - '337'
+      - MG464849
+      - Phyllocnistis sp. BIOUG22738-D02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '600'
+      - 93.2%
+      - '864.759'
+      - '0.00e+00'
+      - 91.2%
+    - - '355'
+      - MG362844
+      - Phyllocnistis sp. BIOUG24400-D02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '563'
+      - 94.3%
+      - '862.776'
+      - '0.00e+00'
+      - 85.6%
+    - - '368'
       - NC_053760
       - Phyllocnistis citrella mitochondrion, complete genome
       - '658'
@@ -1319,14 +1291,50 @@ components:
       - '860.794'
       - '0.00e+00'
       - 100.0%
-    - - '500'
-      - OR596515
-      - Phyllocnistis sp. 17 YL-2023a voucher 31-076818 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
-      - '657'
-      - 91.2%
+    - - '458'
+      - MG358368
+      - Phyllocnistis sp. BIOUG23799-G05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '620'
+      - 92.3%
+      - '848.901'
+      - '0.00e+00'
+      - 94.2%
+    - - '475'
+      - KT142090
+      - Phyllocnistis populiella voucher BIOUG17695-H06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '606'
+      - 92.6%
+      - '844.936'
+      - '0.00e+00'
+      - 92.1%
+    - - '480'
+      - KT700339
+      - Phyllocnistis vitegenella voucher BIOUG22465-B08 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '537'
+      - 94.8%
       - '842.954'
       - '0.00e+00'
+<<<<<<< HEAD
       - 99.8%
+=======
+      - 81.6%
+    - - '485'
+      - MG464443
+      - Phyllocnistis sp. BIOUG26729-C06 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '585'
+      - 93.2%
+      - '842.954'
+      - '0.00e+00'
+      - 88.9%
+    - - '500'
+      - KM554093
+      - Phyllocnistis populiella voucher BIOUG05263-F10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '604'
+      - 92.5%
+      - '840.972'
+      - '0.00e+00'
+      - 91.8%
+>>>>>>> 4272150 (Drift promotion)
   - id: row_count
     type: exact
     value: 500
@@ -1359,6 +1367,7 @@ components:
       alignment: 'HSP 1/1 Alignment length: 575 Identity: 97.89999999999999% E-value: 0 Bitscore: 1045.14 Query 2 ACTTTATATT TTTTATTTGG AATTTGATCT GGTATAGTTG GAACTTCTTT AAGATTATTA ATTCGAATAG AATTAGGTAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1 ACTTTATATT TTTTATTTGG AATTTGATCT GGTATAGTTG GAACTTCTTT AAGATTATTA ATTCGAATAG AATTAGGTAA Query 82 CCCAGGTAAT TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTCACAG CTCATGCTTT CATTATAATT TTTTTTATAG |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 81 CCCAGGTAGA TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTCACAG CTCATGCTTT CATTATAATT TTTTTTATAG Query 162 TTATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CTGATATAGC TTTCCCTCGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| Sbjct 161 TTATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CTGATATAGC TTTTCCTCGA Query 242 TTAAATAATA TAAGATTTTG ATTATTACCC CCTTCTTTAT
         TATTATTAAT TTCTAGAAGT TTAGTAGAAA ATGGAGCCGG ||||||||| |||||||||| |||| ||||| || ||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 241 CTAAATAATA TAAGATTTTG ATTACTACCC CCCTCTTTAT TATTATTAAT TTCTAGAAGT TTAGTAGAAA ATGGAGCTGG Query 322 AACAGGTTGA ACAGTTTACC CACCTCTTTC TTCTAATATT GCTCATGGAG GAAGATCAGT TGATTTAGCT ATTTTTTCTT |||||||||| |||||||||| | ||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 AACAGGTTGA ACAGTTTACC CGCCTCTCTC TTCTAATATT GCTCATGGAG GAAGATCAGT TGATTTAGCT ATTTTTTCTT Query 402 TACATCTTGC TGGAATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACA ACAATTATTA ATATACGAAT TAATAAAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TACATCTTGC TGGAATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACA ACAATTATTA ATATACGAAT TAATAAAATA Query 482 ACTTTAGATT CAATATCTTT ATTTGTATGA TCTGTAGGAA TTACTGCCTT ACTTTTACTT CTATCATTAC CAGTATTAGC |||||||||| |||||||||| |||||||||| ||||| |||| ||||||| || |||||||||| ||||||||| |||||||||| Sbjct 481 ACTTTAGATT
         CAATATCTTT ATTTGTATGA TCTGTGGGAA TTACTGCTTT ACTTTTACTT TTATCATTAC CAGTATTAGC Query 562 TGGAGCTATT ACTAT |||||||||| ||||| Sbjct 561 TGGAGCTATT ACTAT'
+      rank: 35
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1376,11 +1385,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis ampelopsiella
-      rank: 7
     - accession: KT142446
       alignment: 'HSP 1/1 Alignment length: 548 Identity: 96.39999999999999% E-value: 0 Bitscore: 928.191 Query 2 ACTTTATATT TTTTATTTGG AATTTGATCT GGTATAGTTG GAACTTCTTT AAGATTATTA ATTCGAATAG AATTAGGTAA |||||||||| ||||||| || |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 1 ACTTTATATT TTTTATTCGG AATTTGATCT GGTATAGTCG GAACTTCTTT AAGATTATTA ATTCGAATAG AATTAGGAAA Query 82 CCCAGGTAAT TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTCACAG CTCATGCTTT CATTATAATT TTTTTTATAG |||||| | |||||||||| |||||||||| |||||||||| ||||| |||| | |||||||| ||||||||| |||||||||| Sbjct 81 CCCAGGCAGA TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTTACAG CCCATGCTTT TATTATAATT TTTTTTATAG Query 162 TTATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CTGATATAGC TTTCCCTCGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 161 TTATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CTGATATAGC TTTCCCTCGA Query 242 TTAAATAATA TAAGATTTTG ATTATTACCC CCTTCTTTAT
         TATTATTAAT TTCTAGAAGT TTAGTAGAAA ATGGAGCCGG |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | ||||| || Sbjct 241 TTAAATAATA TAAGATTCTG ATTATTACCC CCTTCTTTAT TATTATTAAT TTCTAGAAGT TTAGTAGAAA ACGGAGCTGG Query 322 AACAGGTTGA ACAGTTTACC CACCTCTTTC TTCTAATATT GCTCATGGAG GAAGATCAGT TGATTTAGCT ATTTTTTCTT |||||||||| |||||||||| ||||||| || ||| |||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 321 AACAGGTTGA ACAGTTTACC CACCTCTCTC TTCCAATATT GCTCATGGTG GAAGATCAGT TGATTTAGCT ATTTTTTCTT Query 402 TACATCTTGC TGGAATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACA ACAATTATTA ATATACGAAT TAATAAAATA |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TACATCTTGC TGGAATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACG ACAATTATTA ATATACGAAT TAATAAAATA Query 482 ACTTTAGATT CAATATCTTT ATTTGTATGA TCTGTAGGAA TTACTGCCTT ACTTTTACTT CTATCATT |||||||||| ||||||| || |||||| ||| |||||||||| ||||||| || |||||||||| || ||||| Sbjct 481 ACTTTAGATT CAATATCCTT ATTTGTTTGA
         TCTGTAGGAA TTACTGCTTT ACTTTTACTT CTTTCATT'
+      rank: 67
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1398,11 +1407,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis sp. BOLD-2016
-      rank: 43
     - accession: KF919100
       alignment: 'HSP 1/1 Alignment length: 657 Identity: 95.39999999999999% E-value: 0 Bitscore: 1064.97 Query 1 AACTTTATAT TTTTTATTTG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1 AACTTTATAT TTTTTATTCG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA Query 81 ACCCAGGTAA TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTCACA GCTCATGCTT TCATTATAAT TTTTTTTATA ||||||||| ||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| | |||||||| |||||||||| Sbjct 81 ACCCAGGTAG ATTAATTGGA GATGATCAAA TTTATAATAC TATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCTCG |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| ||||||||| || ||||||| ||||||| || Sbjct 161 GTTATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TGCCTATTAT ATTAGGAGCC CCCGATATAG CTTTCCCCCG Query 241 ATTAAATAAT ATAAGATTTT GATTATTACC CCCTTCTTTA
         TTATTATTAA TTTCTAGAAG TTTAGTAGAA AATGGAGCCG |||||| ||| |||||||||| ||||| |||| || |||||| |||||||||| |||||||||| ||||| ||| || ||||| | Sbjct 241 ATTAAACAAT ATAAGATTTT GATTACTACC TCCATCTTTA TTATTATTAA TTTCTAGAAG ATTAGTGGAA AACGGAGCTG Query 321 GAACAGGTTG AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 321 GAACAGGTTG AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCC Query 401 TTACATCTTG CTGGAATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT ||||| |||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TTACACCTTG CTGGAATTAG CTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT Query 481 AACTTTAGAT TCAATATCTT TATTTGTATG ATCTGTAGGA ATTACTGCCT TACTTTTACT TCTATCATTA CCAGTATTAG || ||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| | |||| || |||||||||| Sbjct 481 AAATTTAGAT
         TCAATATCTT TATTTGTTTG ATCTGTAGGA ATTACTGCCT TACTTTTACT TTTATCTCTA CCAGTATTAG Query 561 CTGGAGCTAT TACTATGTTA TTAACAGATC GAAATCTAAA TACTTCTTTT TTTGATCCTG CAGGAGGAGG TGATCCAATT ||||||| || |||||| ||| |||||||||| ||||| |||| |||||| ||| |||||||||| |||||||||| ||| |||||| Sbjct 561 CTGGAGCAAT TACTATATTA TTAACAGATC GAAATTTAAA TACTTCCTTT TTTGATCCTG CAGGAGGAGG TGACCCAATT Query 641 TTATATCAAC ATTTATT |||||||||| ||||||| Sbjct 641 TTATATCAAC ATTTATT'
+      rank: 20
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1420,11 +1429,11 @@ components:
         - No data
       - - Species
         - Phyllocnistinae sp. BOLD:ABV1053
-      rank: 44
     - accession: MG469366
       alignment: 'HSP 1/1 Alignment length: 588 Identity: 95.19999999999999% E-value: 0 Bitscore: 944.049 Query 2 ACTTTATATT TTTTATTTGG AATTTGATCT GGTATAGTTG GAACTTCTTT AAGATTATTA ATTCGAATAG AATTAGGTAA |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1 ACTTTATATT TTTTATTCGG AATTTGATCT GGTATAGTTG GAACTTCTTT AAGATTATTA ATTCGAATAG AATTAGGTAA Query 82 CCCAGGTAAT TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTCACAG CTCATGCTTT CATTATAATT TTTTTTATAG |||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| Sbjct 81 CCCAGGTAGA TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTTACAG CTCATGCTTT TATTATAATT TTTTTTATAG Query 162 TTATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CTGATATAGC TTTCCCTCGA |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||| | | |||||||| |||||| ||| Sbjct 161 TTATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT GCCTATTATA TTAGGAGCCC CCGATATAGC TTTCCCCCGA Query 242 TTAAATAATA TAAGATTTTG ATTATTACCC CCTTCTTTAT
         TATTATTAAT TTCTAGAAGT TTAGTAGAAA ATGGAGCCGG ||||| |||| |||||||||| |||| |||| || ||||||| |||||||||| ||||||||| ||||| |||| | ||||| || Sbjct 241 TTAAACAATA TAAGATTTTG ATTACTACCT CCATCTTTAT TATTATTAAT TTCTAGAAGA TTAGTGGAAA ACGGAGCTGG Query 322 AACAGGTTGA ACAGTTTACC CACCTCTTTC TTCTAATATT GCTCATGGAG GAAGATCAGT TGATTTAGCT ATTTTTTCTT |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 321 AACAGGTTGA ACAGTTTATC CACCTCTTTC TTCTAATATT GCTCATGGAG GAAGATCAGT TGATTTAGCT ATTTTTTCCT Query 402 TACATCTTGC TGGAATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACA ACAATTATTA ATATACGAAT TAATAAAATA |||| ||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TACACCTTGC TGGAATTAGC TCAATTTTAG GAGCTATTAA TTTTATTACA ACAATTATTA ATATACGAAT TAATAAAATA Query 482 ACTTTAGATT CAATATCTTT ATTTGTATGA TCTGTAGGAA TTACTGCCTT ACTTTTACTT CTATCATTAC CAGTATTAGC | |||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||| ||| |||||||||| Sbjct 481 AATTTAGATT
         CAATATCTTT ATTTGTTTGA TCTGTAGGAA TTACTGCCTT ACTTTTACTT TTATCTCTAC CAGTATTAGC Query 562 TGGAGCTATT ACTATGTTAT TAACAGAT |||||| ||| ||||| |||| |||||||| Sbjct 561 TGGAGCAATT ACTATATTAT TAACAGAT'
+      rank: 62
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1442,10 +1451,10 @@ components:
         - No data
       - - Species
         - Phyllocnistinae sp. BIOUG26649-D08
-      rank: 46
     - accession: KT700339
       alignment: 'HSP 1/1 Alignment length: 537 Identity: 94.8% E-value: 0 Bitscore: 842.954 Query 5 TTATATTTTT TATTTGGAAT TTGATCTGGT ATAGTTGGAA CTTCTTTAAG ATTATTAATT CGAATAGAAT TAGGTAACCC |||||||||| ||||||| || |||||| ||| ||||| |||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 1 TTATATTTTT TATTTGGTAT TTGATCAGGT ATAGTAGGAA CTTCTTTAAG ATTATTAATT CGAATAGAAT TAGGAAACCC Query 85 AGGTAATTTA ATTGGAGATG ATCAAATTTA TAATACTATT GTCACAGCTC ATGCTTTCAT TATAATTTTT TTTATAGTTA ||||| ||| ||||| |||| ||||||| || |||||||||| || ||||||| ||||||| || |||||||||| |||||||||| Sbjct 81 AGGTAGATTA ATTGGGGATG ATCAAATCTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTTA Query 165 TACCAATAAT AATTGGAGGA TTTGGAAATT GATTAGTTCC TATTATATTA GGAGCTCCTG ATATAGCTTT CCCTCGATTA |||| ||||| |||||||||| |||||||||| ||||||| || |||||||||| ||||| |||| |||||||||| ||| |||||| Sbjct 161 TACCCATAAT AATTGGAGGA TTTGGAAATT GATTAGTGCC TATTATATTA GGAGCCCCTG ATATAGCTTT CCCACGATTA Query 245 AATAATATAA GATTTTGATT ATTACCCCCT TCTTTATTAT TATTAATTTC
         TAGAAGTTTA GTAGAAAATG GAGCCGGAAC |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||| || || Sbjct 241 AATAATATAA GATTTTGATT ATTACCCCCT TCTTTACTAT TATTAATTTC TAGAAGTTTA GTAGAAAATG GAGCTGGTAC Query 325 AGGTTGAACA GTTTACCCAC CTCTTTCTTC TAATATTGCT CATGGAGGAA GATCAGTTGA TTTAGCTATT TTTTCTTTAC |||||||||| ||||| || | ||||||| || ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 AGGTTGAACA GTTTATCCTC CTCTTTCCTC CAATATTGCT CATGGAGGAA GATCAGTTGA TTTAGCTATT TTTTCTTTAC Query 405 ATCTTGCTGG AATTAGTTCA ATTTTAGGAG CTATTAATTT TATTACAACA ATTATTAATA TACGAATTAA TAAAATAACT || | ||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 ATTTAGCTGG TATTAGTTCA ATTTTAGGAG CTATTAATTT TATTACAACA ATTATTAATA TACGAATTAA TAAAATAACT Query 485 TTAGATTCAA TATCTTTATT TGTATGATCT GTAGGAATTA CTGCCTTACT TTTACTT | ||||||| |||| ||||| ||| |||||| |||||||||| |||||||||| ||||||| Sbjct 481 CTTGATTCAA TATCATTATT TGTTTGATCT GTAGGAATTA CTGCCTTACT TTTACTT'
+      rank: 480
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1463,11 +1472,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis vitegenella
-      rank: 51
     - accession: KF919102
       alignment: 'HSP 1/1 Alignment length: 657 Identity: 94.39999999999999% E-value: 0 Bitscore: 1009.46 Query 1 AACTTTATAT TTTTTATTTG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA |||||||||| |||||||||| | |||||||| |||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 1 AACTTTATAT TTTTTATTTG GTATTTGATC AGGTATAGTA GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGAA Query 81 ACCCAGGTAA TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTCACA GCTCATGCTT TCATTATAAT TTTTTTTATA | ||||||| |||||||| |||||||||| | |||||||| |||||| ||| |||||||||| | |||||||| |||||||||| Sbjct 81 ATCCAGGTAG ATTAATTGGG GATGATCAAA TCTATAATAC TATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCTCG |||||||| | |||||||||| |||||||||| |||||||||| | |||||||| ||||||||| |||||||||| ||||||| || Sbjct 161 GTTATACCCA TAATAATTGG AGGATTTGGA AATTGATTAG TGCCTATTAT ATTAGGAGCC CCTGATATAG CTTTCCCACG Query 241 ATTAAATAAT ATAAGATTTT GATTATTACC CCCTTCTTTA TTATTATTAA
         TTTCTAGAAG TTTAGTAGAA AATGGAGCCG |||||||||| |||||||||| |||||||||| ||||||||| ||||||||| |||||||||| |||||||||| |||||||| | Sbjct 241 ATTAAATAAT ATAAGATTTT GATTATTACC TCCTTCTTTA CTATTATTAA TTTCTAGAAG TTTAGTAGAA AATGGAGCTG Query 321 GAACAGGTTG AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT | |||||||| ||||||||| || ||||||| | || ||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GTACAGGTTG AACAGTTTAT CCCCCTCTTT CCTCCAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT Query 401 TTACATCTTG CTGGAATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT |||||| | | |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TTACATTTAG CTGGTATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT Query 481 AACTTTAGAT TCAATATCTT TATTTGTATG ATCTGTAGGA ATTACTGCCT TACTTTTACT TCTATCATTA CCAGTATTAG |||| | ||| |||||||| | ||||||| || |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 481 AACTCTTGAT TCAATATCAT
         TATTTGTTTG ATCTGTAGGA ATTACTGCCT TACTTTTACT TTTATCATTA CCAGTATTAG Query 561 CTGGAGCTAT TACTATGTTA TTAACAGATC GAAATCTAAA TACTTCTTTT TTTGATCCTG CAGGAGGAGG TGATCCAATT | ||||| || ||| || ||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 561 CAGGAGCAAT TACCATATTA TTAACAGATC GAAATTTAAA TACTTCTTTT TTTGATCCTG CAGGAGGAGG AGATCCAATT Query 641 TTATATCAAC ATTTATT |||||||||| ||||||| Sbjct 641 TTATATCAAC ATTTATT'
+      rank: 46
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1485,11 +1494,11 @@ components:
         - No data
       - - Species
         - Phyllocnistinae sp. BOLD:AAI3014
-      rank: 81
     - accession: KR447786
       alignment: 'HSP 1/1 Alignment length: 611 Identity: 94.39999999999999% E-value: 0 Bitscore: 942.067 Query 1 AACTTTATAT TTTTTATTTG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA |||||||||| |||||||||| | |||||||| |||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 1 AACTTTATAT TTTTTATTTG GTATTTGATC AGGTATAGTA GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGAA Query 81 ACCCAGGTAA TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTCACA GCTCATGCTT TCATTATAAT TTTTTTTATA ||||||||| |||||||| |||||||||| | |||||||| |||||| ||| |||||||||| | |||||||| |||||||||| Sbjct 81 ACCCAGGTAG ATTAATTGGG GATGATCAAA TCTATAATAC TATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCTCG |||||||| | |||||||||| |||||||||| |||||||||| | |||||||| ||||||||| |||||||||| ||||||| || Sbjct 161 GTTATACCCA TAATAATTGG AGGATTTGGA AATTGATTAG TGCCTATTAT ATTAGGAGCC CCTGATATAG CTTTCCCACG Query 241 ATTAAATAAT ATAAGATTTT GATTATTACC CCCTTCTTTA TTATTATTAA
         TTTCTAGAAG TTTAGTAGAA AATGGAGCCG |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||| | Sbjct 241 ATTAAATAAT ATAAGATTTT GATTATTACC CCCTTCTTTA CTATTATTAA TTTCTAGAAG TTTAGTAGAA AATGGAGCTG Query 321 GAACAGGTTG AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT | |||||||| ||||||||| || ||||||| | || ||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 321 GTACAGGTTG AACAGTTTAT CCTCCTCTTT CCTCCAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT Query 401 TTACATCTTG CTGGAATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT |||||| | | |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TTACATTTAG CTGGTATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT Query 481 AACTTTAGAT TCAATATCTT TATTTGTATG ATCTGTAGGA ATTACTGCCT TACTTTTACT TCTATCATTA CCAGTATTAG |||| | ||| |||||||| | ||||||| || |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 481 AACTCTTGAT TCAATATCAT
         TATTTGTTTG ATCTGTAGGA ATTACTGCCT TACTTTTACT TTTATCATTA CCAGTATTAG Query 561 CTGGAGCTAT TACTATGTTA TTAACAGATC GAAATCTAAA TACTTCTTTT T | ||||| || ||| || ||| |||||||||| ||||| |||| |||||||||| | Sbjct 561 CAGGAGCAAT TACCATATTA TTAACAGATC GAAATTTAAA TACTTCTTTT T'
+      rank: 63
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1507,11 +1516,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis sp. BOLD:AAI3014
-      rank: 82
     - accession: MG362844
       alignment: 'HSP 1/1 Alignment length: 563 Identity: 94.3% E-value: 0 Bitscore: 862.776 Query 11 TTTTTATTTG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA ACCCAGGTAA |||||||||| | |||||||| |||||||| |||||||||| |||||||||| |||||||||| |||||||| | ||||||||| Sbjct 01 TTTTTATTTG GTATTTGATC AGGTATAGTA GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGAA ACCCAGGTAG Query 91 TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTCACA GCTCATGCTT TCATTATAAT TTTTTTTATA GTTATACCAA |||||||| |||||||||| | |||||||| |||||| ||| |||||||||| | |||||||| |||||||||| |||||||| | Sbjct 81 ATTAATTGGG GATGATCAAA TCTATAATAC TATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA GTTATACCCA Query 171 TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCTCG ATTAAATAAT |||||||||| |||||||||| |||||||||| | |||||||| ||||||||| |||||||||| ||||||| || |||||||||| Sbjct 161 TAATAATTGG AGGATTTGGA AATTGATTAG TGCCTATTAT ATTAGGAGCC CCTGATATAG CTTTCCCACG ATTAAATAAT Query 251 ATAAGATTTT GATTATTACC CCCTTCTTTA TTATTATTAA TTTCTAGAAG TTTAGTAGAA
         AATGGAGCCG GAACAGGTTG |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||| | | |||||||| Sbjct 241 ATAAGATTTT GATTATTACC CCCTTCTTTA CTATTATTAA TTTCTAGAAG TTTAGTAGAA AATGGAGCTG GTACAGGTTG Query 331 AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT TTACATCTTG ||||||||| || ||||||| | || ||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||| | | Sbjct 321 AACAGTTTAT CCTCCTCTTT CCTCCAATAT TGCTCATGGG GGAAGATCAG TTGATTTAGC TATTTTTTCT TTACATTTAG Query 411 CTGGAATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT AACTTTAGAT |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| | ||| Sbjct 401 CTGGTATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT AACTCTTGAT Query 491 TCAATATCTT TATTTGTATG ATCTGTAGGA ATTACTGCCT TACTTTTACT TCTATCATTA CCAGTATTAG CTGGAGCTAT |||||||| | ||||||| || |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| | ||||| || Sbjct 481 TCAATATCAT TATTTGTTTG ATCTGTAGGA
         ATTACTGCCT TACTTTTACT TTTATCATTA CCAGTATTAG CAGGAGCAAT Query 571 TAC ||| Sbjct 561 TAC'
+      rank: 355
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1529,11 +1538,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis sp. BIOUG24400-D02
-      rank: 110
     - accession: MG464849
       alignment: 'HSP 1/1 Alignment length: 600 Identity: 93.2% E-value: 0 Bitscore: 864.759 Query 5 TTATATTTTT TATTTGGAAT TTGATCTGGT ATAGTTGGAA CTTCTTTAAG ATTATTAATT CGAATAGAAT TAGGTAACCC |||||||| | |||||||||| |||||| ||| |||||||| | |||||||||| ||||||||| |||||||||| |||| || || Sbjct 4 TTATATTTCT TATTTGGAAT TTGATCAGGT ATAGTTGGTA CTTCTTTAAG TTTATTAATT CGAATAGAAT TAGGAAATCC Query 85 AGGTAATTTA ATTGGAGATG ATCAAATTTA TAATACTATT GTCACAGCTC ATGCTTTCAT TATAATTTTT TTTATAGTTA ||||| ||| |||||||||| |||||||||| |||||||||| || ||||||| ||||||| || |||||||||| |||||||| | Sbjct 84 AGGTAGATTA ATTGGAGATG ATCAAATTTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTAA Query 165 TACCAATAAT AATTGGAGGA TTTGGAAATT GATTAGTTCC TATTATATTA GGAGCTCCTG ATATAGCTTT CCCTCGATTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| || | ||||||| || ||| ||| | Sbjct 164 TACCAATAAT AATTGGAGGA TTTGGAAATT GATTAGTTCC TATTATATTA GGAGCCCCAG ATATAGCATT CCCCCGACTT Query 245 AATAATATAA GATTTTGATT ATTACCCCCT TCTTTATTAT TATTAATTTC TAGAAGTTTA
         GTAGAAAATG GAGCCGGAAC || ||||||| |||||||||| |||||||||| || |||||| | |||||||| |||||||||| || ||||| | |||| ||||| Sbjct 244 AACAATATAA GATTTTGATT ATTACCCCCT TCATTATTAC TCTTAATTTC TAGAAGTTTA GTTGAAAACG GAGCTGGAAC Query 325 AGGTTGAACA GTTTACCCAC CTCTTTCTTC TAATATTGCT CATGGAGGAA GATCAGTTGA TTTAGCTATT TTTTCTTTAC |||||||||| |||||||| | |||| ||||| ||||||||| |||||||||| ||||||| || |||||| ||| |||||||||| Sbjct 324 AGGTTGAACA GTTTACCCCC CTCTATCTTC AAATATTGCT CATGGAGGAA GATCAGTAGA TTTAGCCATT TTTTCTTTAC Query 405 ATCTTGCTGG AATTAGTTCA ATTTTAGGAG CTATTAATTT TATTACAACA ATTATTAATA TACGAATTAA TAAAATAACT |||||||||| ||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 ATCTTGCTGG TATTAGTTCA ATTTTAGGTG CTATTAATTT TATTACAACA ATTATTAATA TACGAATTAA TAAAATAACT Query 485 TTAGATTCAA TATCTTTATT TGTATGATCT GTAGGAATTA CTGCCTTACT TTTACTTCTA TCATTACCAG TATTAGCTGG |||||||| | |||| ||||| ||| ||||| || ||||||| |||||||||| |||||| ||| |||||||||| | ||||| || Sbjct 484 TTAGATTCTA TATCATTATT TGTTTGATCA
         GTTGGAATTA CTGCCTTACT TTTACTCCTA TCATTACCAG TCTTAGCAGG Query 565 AGCTATTACT ATGTTATTAA CAGATCGAAA TCTAAATACT ||| |||||| |||||||||| |||||||||| | |||||||| Sbjct 564 AGCAATTACT ATGTTATTAA CAGATCGAAA TTTAAATACT'
+      rank: 337
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1551,11 +1560,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis sp. BIOUG22738-D02
-      rank: 133
     - accession: MG464443
       alignment: 'HSP 1/1 Alignment length: 585 Identity: 93.2% E-value: 0 Bitscore: 842.954 Query 5 TTATATTTTT TATTTGGAAT TTGATCTGGT ATAGTTGGAA CTTCTTTAAG ATTATTAATT CGAATAGAAT TAGGTAACCC |||||||| | |||||||||| |||||| ||| |||||||| | |||||||||| ||||||||| |||||||||| |||| ||||| Sbjct 4 TTATATTTCT TATTTGGAAT TTGATCAGGT ATAGTTGGTA CTTCTTTAAG TTTATTAATT CGAATAGAAT TAGGAAACCC Query 85 AGGTAATTTA ATTGGAGATG ATCAAATTTA TAATACTATT GTCACAGCTC ATGCTTTCAT TATAATTTTT TTTATAGTTA ||||| ||| |||||||||| |||||||||| |||||||||| || ||||||| ||||||| || |||||||||| |||||||| | Sbjct 84 AGGTAGATTA ATTGGAGATG ATCAAATTTA TAATACTATT GTTACAGCTC ATGCTTTTAT TATAATTTTT TTTATAGTAA Query 165 TACCAATAAT AATTGGAGGA TTTGGAAATT GATTAGTTCC TATTATATTA GGAGCTCCTG ATATAGCTTT CCCTCGATTA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| || | ||||||| || ||| ||| | Sbjct 164 TACCAATAAT AATTGGAGGA TTTGGAAATT GATTAGTTCC TATTATATTA GGAGCCCCAG ATATAGCATT CCCCCGACTT Query 245 AATAATATAA GATTTTGATT ATTACCCCCT TCTTTATTAT TATTAATTTC TAGAAGTTTA
         GTAGAAAATG GAGCCGGAAC || ||||||| |||||||||| |||||||||| || |||||| | |||||||| |||||||||| || ||||| | |||| ||||| Sbjct 244 AACAATATAA GATTTTGATT ATTACCCCCT TCATTATTAC TCTTAATTTC TAGAAGTTTA GTTGAAAACG GAGCTGGAAC Query 325 AGGTTGAACA GTTTACCCAC CTCTTTCTTC TAATATTGCT CATGGAGGAA GATCAGTTGA TTTAGCTATT TTTTCTTTAC |||||||||| |||||||| | |||| ||||| |||||||| |||||||||| ||||||| || |||||| ||| |||||||||| Sbjct 324 AGGTTGAACA GTTTACCCCC CTCTATCTTC AAATATTGCC CATGGAGGAA GATCAGTAGA TTTAGCCATT TTTTCTTTAC Query 405 ATCTTGCTGG AATTAGTTCA ATTTTAGGAG CTATTAATTT TATTACAACA ATTATTAATA TACGAATTAA TAAAATAACT |||||||||| ||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 404 ATCTTGCTGG TATTAGTTCA ATTTTAGGTG CTATTAATTT TATTACAACA ATTATTAATA TACGAATTAA TAAAATAACT Query 485 TTAGATTCAA TATCTTTATT TGTATGATCT GTAGGAATTA CTGCCTTACT TTTACTTCTA TCATTACCAG TATTAGCTGG |||||||| | |||| ||||| ||| ||||| || ||||||| |||||||||| |||||| ||| |||||||||| | ||||| || Sbjct 484 TTAGATTCTA TATCATTATT TGTTTGATCA
         GTTGGAATTA CTGCCTTACT TTTACTCCTA TCATTACCAG TCTTAGCAGG Query 565 AGCTATTACT ATGTTATTAA CAGAT ||| |||||| |||||||||| ||||| Sbjct 564 AGCAATTACT ATGTTATTAA CAGAT'
+      rank: 485
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1573,11 +1582,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis sp. BIOUG26729-C06
-      rank: 134
     - accession: MW213046
       alignment: 'HSP 1/1 Alignment length: 657 Identity: 92.7% E-value: 0 Bitscore: 922.244 Query 1 AACTTTATAT TTTTTATTTG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA |||||||||| || ||||||| |||||||||| ||||||||| || ||||||| |||| ||||| |||||||||| |||||||| | Sbjct 1 AACTTTATAT TTCTTATTTG GAATTTGATC AGGTATAGTT GGTACTTCTT TAAGTTTATT AATTCGAATA GAATTAGGAA Query 81 ACCCAGGTAA TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTCACA GCTCATGCTT TCATTATAAT TTTTTTTATA ||||||||| ||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| | |||||||| |||||||||| Sbjct 81 ACCCAGGTAG ATTAATTGGA GATGATCAAA TTTATAATAC TATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCTCG || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| | |||||||| Sbjct 161 GTAATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCAGATATAG CATTCCCTCG Query 241 ATTAAATAAT ATAAGATTTT GATTATTACC CCCTTCTTTA TTATTATTAA TTTCTAGAAG
         TTTAGTAGAA AATGGAGCCG | | |||||| |||||||||| | |||||||| ||||| ||| ||| | |||| |||||||||| |||||| ||| |||||||| | Sbjct 241 ACTTAATAAT ATAAGATTTT GGTTATTACC TCCTTCATTA TTACTTTTAA TTTCTAGAAG TTTAGTTGAA AATGGAGCTG Query 321 GAACAGGTTG AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT |||||||||| |||||||||| |||||| | | | || ||||| |||||||| |||||||| | |||||||||| |||||| ||| Sbjct 321 GAACAGGTTG AACAGTTTAC CCACCTTTAT CCTCAAATAT CGCTCATGGT GGAAGATCTG TTGATTTAGC TATTTTCTCT Query 401 TTACATCTTG CTGGAATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT |||||||| | |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 401 TTACATCTAG CTGGTATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAACAAAAT Query 481 AACTTTAGAT TCAATATCTT TATTTGTATG ATCTGTAGGA ATTACTGCCT TACTTTTACT TCTATCATTA CCAGTATTAG |||||||||| || ||||| | ||||||| || ||||||||| |||||||| | |||||||||| | |||| ||| ||||| |||| Sbjct 481 AACTTTAGAT TCTATATCAT TATTTGTTTG
         ATCTGTAGGT ATTACTGCTT TACTTTTACT TTTATCGTTA CCAGTTTTAG Query 561 CTGGAGCTAT TACTATGTTA TTAACAGATC GAAATCTAAA TACTTCTTTT TTTGATCCTG CAGGAGGAGG TGATCCAATT | |||||||| |||||| ||| |||||||||| ||||| |||| |||||||||| ||||| |||| | || || || ||||||||| Sbjct 561 CAGGAGCTAT TACTATATTA TTAACAGATC GAAATTTAAA TACTTCTTTT TTTGACCCTG CTGGTGGGGG AGATCCAATT Query 641 TTATATCAAC ATTTATT |||||||||| ||||||| Sbjct 641 TTATATCAAC ATTTATT'
+      rank: 71
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1595,11 +1604,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis labyrinthella
-      rank: 242
     - accession: MW211910
       alignment: 'HSP 1/1 Alignment length: 645 Identity: 92.7% E-value: 0 Bitscore: 906.386 Query 1 AACTTTATAT TTTTTATTTG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA |||||||||| || ||||||| |||||||||| ||||||||| || ||||||| |||| ||||| |||||||||| |||||||| | Sbjct 1 AACTTTATAT TTCTTATTTG GAATTTGATC AGGTATAGTT GGTACTTCTT TAAGTTTATT AATTCGAATA GAATTAGGAA Query 81 ACCCAGGTAA TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTCACA GCTCATGCTT TCATTATAAT TTTTTTTATA ||||||||| ||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| | |||||||| |||||||||| Sbjct 81 ACCCAGGTAG ATTAATTGGA GATGATCAAA TTTATAATAC TATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCTCG || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| | |||||||| Sbjct 161 GTAATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCAGATATAG CATTCCCTCG Query 241 ATTAAATAAT ATAAGATTTT GATTATTACC CCCTTCTTTA TTATTATTAA TTTCTAGAAG
         TTTAGTAGAA AATGGAGCCG | | |||||| |||||||||| |||||||||| ||||| ||| ||| | |||| |||||||||| |||||| ||| |||||||| | Sbjct 241 ACTTAATAAT ATAAGATTTT GATTATTACC ACCTTCATTA TTACTTTTAA TTTCTAGAAG TTTAGTTGAA AATGGAGCTG Query 321 GAACAGGTTG AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT |||||||||| |||||||||| |||||| | | | || ||||| ||||||||| |||||||| | |||||||||| |||||| ||| Sbjct 321 GAACAGGTTG AACAGTTTAC CCACCTTTAT CCTCAAATAT TGCTCATGGT GGAAGATCTG TTGATTTAGC TATTTTCTCT Query 401 TTACATCTTG CTGGAATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT |||||||| | |||| || || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 401 TTACATCTAG CTGGTATCAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAACAAAAT Query 481 AACTTTAGAT TCAATATCTT TATTTGTATG ATCTGTAGGA ATTACTGCCT TACTTTTACT TCTATCATTA CCAGTATTAG |||||||||| || ||||| | ||||||| || ||| ||||| |||||||| | |||||||||| | |||||||| ||||| |||| Sbjct 481 AACTTTAGAT TCTATATCAT TATTTGTTTG
         ATCAGTAGGT ATTACTGCTT TACTTTTACT TTTATCATTA CCAGTTTTAG Query 561 CTGGAGCTAT TACTATGTTA TTAACAGATC GAAATCTAAA TACTTCTTTT TTTGATCCTG CAGGAGGAGG TGATCCAATT | |||||||| |||||| ||| |||||||||| ||||| |||| |||||||||| ||||| |||| | || || || ||||||||| Sbjct 561 CAGGAGCTAT TACTATATTA TTAACAGATC GAAATTTAAA TACTTCTTTT TTTGACCCTG CTGGTGGGGG AGATCCAATT Query 641 TTATA ||||| Sbjct 641 TTATA'
+      rank: 89
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1617,11 +1626,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis xenia
-      rank: 248
     - accession: KT142090
       alignment: 'HSP 1/1 Alignment length: 606 Identity: 92.60000000000001% E-value: 0 Bitscore: 844.936 Query 2 ACTTTATATT TTTTATTTGG AATTTGATCT GGTATAGTTG GAACTTCTTT AAGATTATTA ATTCGAATAG AATTAGGTAA |||||||||| | |||||||| ||||||||| |||||||||| | |||||||| ||| |||||| |||||||||| ||||||| || Sbjct 1 ACTTTATATT TCTTATTTGG AATTTGATCA GGTATAGTTG GTACTTCTTT AAGTTTATTA ATTCGAATAG AATTAGGAAA Query 82 CCCAGGTAAT TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTCACAG CTCATGCTTT CATTATAATT TTTTTTATAG |||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| Sbjct 81 CCCAGGTAGA TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTTACAG CTCATGCTTT TATTATAATT TTTTTTATAG Query 162 TTATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CTGATATAGC TTTCCCTCGA | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| ||||| ||| Sbjct 161 TAATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CAGATATAGC ATTCCCCCGA Query 242 TTAAATAATA TAAGATTTTG ATTATTACCC CCTTCTTTAT TATTATTAAT
         TTCTAGAAGT TTAGTAGAAA ATGGAGCCGG | ||||| | |||||||||| |||||| ||| ||||| |||| || | ||||| |||||||||| ||||| |||| ||||||| || Sbjct 241 CTTAATAACA TAAGATTTTG ATTATTGCCC CCTTCATTAT TACTTTTAAT TTCTAGAAGT TTAGTTGAAA ATGGAGCTGG Query 322 AACAGGTTGA ACAGTTTACC CACCTCTTTC TTCTAATATT GCTCATGGAG GAAGATCAGT TGATTTAGCT ATTTTTTCTT |||||||||| |||||||||| ||||||| || || |||||| || || || | ||||||| || |||||||||| ||||| |||| Sbjct 321 AACAGGTTGA ACAGTTTACC CACCTCTATC CTCAAATATT GCCCACGGTG GAAGATCTGT TGATTTAGCT ATTTTCTCTT Query 402 TACATCTTGC TGGAATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACA ACAATTATTA ATATACGAAT TAATAAAATA ||||||| || ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| Sbjct 401 TACATCTAGC TGGTATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACA ACAATTATTA ATATACGAAT TAACAAAATA Query 482 ACTTTAGATT CAATATCTTT ATTTGTATGA TCTGTAGGAA TTACTGCCTT ACTTTTACTT CTATCATTAC CAGTATTAGC |||||||||| | ||||| || |||||| ||| || ||||| | ||||||| || |||||||||| |||| |||| |||| ||||| Sbjct 481 ACTTTAGATT CTATATCATT
         ATTTGTTTGA TCAGTAGGTA TTACTGCTTT ACTTTTACTT TTATCGTTAC CAGTTTTAGC Query 562 TGGAGCTATT ACTATGTTAT TAACAGATCG AAATCTAAAT ACTTCT ||||||||| ||||| |||| |||||||||| |||| ||||| |||||| Sbjct 561 AGGAGCTATT ACTATATTAT TAACAGATCG AAATTTAAAT ACTTCT'
+      rank: 475
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1639,11 +1648,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis populiella
-      rank: 314
     - accession: KM539667
       alignment: 'HSP 1/1 Alignment length: 627 Identity: 92.5% E-value: 0 Bitscore: 870.706 Query 1 AACTTTATAT TTTTTATTTG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA ||| |||||| || ||||||| |||||||||| ||||||||| || ||||||| |||| ||||| |||||||||| |||||||| | Sbjct 1 AACCTTATAT TTCTTATTTG GAATTTGATC AGGTATAGTT GGTACTTCTT TAAGTTTATT AATTCGAATA GAATTAGGAA Query 81 ACCCAGGTAA TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTCACA GCTCATGCTT TCATTATAAT TTTTTTTATA | ||||||| ||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| | |||||||| |||||||||| Sbjct 81 ATCCAGGTAG ATTAATTGGA GATGATCAAA TTTATAATAC TATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCTCG || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| || ||||||| | ||||| || Sbjct 161 GTAATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCC CCAGATATAG CATTCCCCCG Query 241 ATTAAATAAT ATAAGATTTT GATTATTACC CCCTTCTTTA TTATTATTAA TTTCTAGAAG
         TTTAGTAGAA AATGGAGCCG | | || ||| |||||||||| |||||||||| |||||| ||| ||| | |||| |||||||||| |||||| ||| || ||||| | Sbjct 241 ACTTAACAAT ATAAGATTTT GATTATTACC CCCTTCATTA TTACTCTTAA TTTCTAGAAG TTTAGTTGAA AACGGAGCTG Query 321 GAACAGGTTG AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT |||||||||| |||||||||| || ||||| | |||| ||||| ||| |||||| |||||||||| | |||||||| ||||||||| Sbjct 321 GAACAGGTTG AACAGTTTAC CCCCCTCTAT CTTCAAATAT TGCCCATGGA GGAAGATCAG TAGATTTAGC CATTTTTTCT Query 401 TTACATCTTG CTGGAATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT |||||||||| |||| ||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 401 TTACATCTTG CTGGTATTAG TTCAATTTTA GGTGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT Query 481 AACTTTAGAT TCAATATCTT TATTTGTATG ATCTGTAGGA ATTACTGCCT TACTTTTACT TCTATCATTA CCAGTATTAG |||||||||| || ||||| | ||||||| || ||| || ||| |||||||||| |||||||||| ||||||||| ||||| |||| Sbjct 481 AACTTTAGAT TCTATATCAT TATTTGTTTG
         ATCAGTTGGA ATTACTGCCT TACTTTTACT CCTATCATTA CCAGTCTTAG Query 561 CTGGAGCTAT TACTATGTTA TTAACAGATC GAAATCTAAA TACTTCTTTT TTTGATCCTG CAGGAGG | ||||| || |||||||||| |||||||||| ||||| |||| ||||||||| || || |||| | ||||| Sbjct 561 CAGGAGCAAT TACTATGTTA TTAACAGATC GAAATTTAAA TACTTCTTTC TTCGACCCTG CTGGAGG'
+      rank: 257
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1661,11 +1670,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis sp. BOLD:AAF6337
-      rank: 327
     - accession: MG358368
       alignment: 'HSP 1/1 Alignment length: 620 Identity: 92.30000000000001% E-value: 0 Bitscore: 848.901 Query 2 ACTTTATATT TTTTATTTGG AATTTGATCT GGTATAGTTG GAACTTCTTT AAGATTATTA ATTCGAATAG AATTAGGTAA |||||||||| | |||||||| ||||||||| |||||||||| | |||||||| ||| |||||| |||||||||| ||||||| || Sbjct 1 ACTTTATATT TCTTATTTGG AATTTGATCG GGTATAGTTG GTACTTCTTT AAGTTTATTA ATTCGAATAG AATTAGGAAA Query 82 CCCAGGTAAT TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTCACAG CTCATGCTTT CATTATAATT TTTTTTATAG |||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| Sbjct 81 CCCAGGTAGA TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTTACAG CTCATGCTTT TATTATAATT TTTTTTATAG Query 162 TTATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CTGATATAGC TTTCCCTCGA | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| ||||| ||| Sbjct 161 TAATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CAGATATAGC ATTCCCCCGA Query 242 TTAAATAATA TAAGATTTTG ATTATTACCC CCTTCTTTAT TATTATTAAT
         TTCTAGAAGT TTAGTAGAAA ATGGAGCCGG | ||||| | |||||||||| |||||| ||| ||||| |||| || | ||||| |||||||||| ||||| |||| | ||||| || Sbjct 241 CTTAATAACA TAAGATTTTG ATTATTGCCC CCTTCATTAT TACTTTTAAT TTCTAGAAGT TTAGTTGAAA ACGGAGCTGG Query 322 AACAGGTTGA ACAGTTTACC CACCTCTTTC TTCTAATATT GCTCATGGAG GAAGATCAGT TGATTTAGCT ATTTTTTCTT |||||||||| |||||||||| ||||||| || || |||||| || || || | ||||||| || |||||||||| ||||| |||| Sbjct 321 AACAGGTTGA ACAGTTTACC CACCTCTATC CTCAAATATT GCCCACGGTG GAAGATCTGT TGATTTAGCT ATTTTCTCTT Query 402 TACATCTTGC TGGAATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACA ACAATTATTA ATATACGAAT TAATAAAATA ||||||| || ||| |||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| ||| |||||| Sbjct 401 TACATCTAGC TGGTATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACA ACGATTATTA ATATACGAAT TAACAAAATA Query 482 ACTTTAGATT CAATATCTTT ATTTGTATGA TCTGTAGGAA TTACTGCCTT ACTTTTACTT CTATCATTAC CAGTATTAGC |||||||||| | ||||| || |||||| ||| || ||||| | ||||||| || |||||||||| |||| |||| |||| ||||| Sbjct 481 ACTTTAGATT CTATATCATT
         ATTTGTTTGA TCAGTAGGTA TTACTGCTTT ACTTTTACTT TTATCGTTAC CAGTTTTAGC Query 562 TGGAGCTATT ACTATGTTAT TAACAGATCG AAATCTAAAT ACTTCTTTTT TTGATCCTGC ||||||||| ||||| |||| |||||||||| |||| ||||| |||||||||| |||| ||||| Sbjct 561 AGGAGCTATT ACTATATTAT TAACAGATCG AAATTTAAAT ACTTCTTTTT TTGACCCTGC'
+      rank: 458
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1683,11 +1692,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis sp. BIOUG23799-G05
-      rank: 388
     - accession: MG362489
       alignment: 'HSP 1/1 Alignment length: 652 Identity: 92.2% E-value: 0 Bitscore: 888.546 Query 1 AACTTTATAT TTTTTATTTG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA |||||||||| || ||||||| |||||||||| ||||||||| || ||||||| |||| ||||| |||||||||| |||||||| | Sbjct 1 AACTTTATAT TTCTTATTTG GAATTTGATC AGGTATAGTT GGTACTTCTT TAAGTTTATT AATTCGAATA GAATTAGGAA Query 81 ACCCAGGTAA TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTCACA GCTCATGCTT TCATTATAAT TTTTTTTATA ||||||||| ||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| | |||||||| |||||||||| Sbjct 81 ACCCAGGTAG ATTAATTGGA GATGATCAAA TTTATAATAC TATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCTCG || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| | ||||| || Sbjct 161 GTAATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCAGATATAG CATTCCCCCG Query 241 ATTAAATAAT ATAAGATTTT GATTATTACC CCCTTCTTTA TTATTATTAA TTTCTAGAAG
         TTTAGTAGAA AATGGAGCCG | | ||||| |||||||||| ||||||| || |||||| ||| ||| | |||| |||||||||| |||||| ||| |||||||| | Sbjct 241 ACTTAATAAC ATAAGATTTT GATTATTGCC CCCTTCATTA TTACTTTTAA TTTCTAGAAG TTTAGTTGAA AATGGAGCTG Query 321 GAACAGGTTG AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT |||||||||| |||||||||| |||||||| | | || ||||| ||| || || |||||||| | |||||||||| |||||| ||| Sbjct 321 GAACAGGTTG AACAGTTTAC CCACCTCTAT CCTCAAATAT TGCCCACGGT GGAAGATCTG TTGATTTAGC TATTTTCTCT Query 401 TTACATCTTG CTGGAATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT |||||||| | |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 401 TTACATCTAG CTGGTATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAACAAAAT Query 481 AACTTTAGAT TCAATATCTT TATTTGTATG ATCTGTAGGA ATTACTGCCT TACTTTTACT TCTATCATTA CCAGTATTAG |||||||||| || ||||| | ||||||| || ||| ||||| |||||||| | |||||||||| | |||| ||| ||||| |||| Sbjct 481 AACTTTAGAT TCTATATCAT TATTTGTTTG
         ATCAGTAGGT ATTACTGCTT TACTTTTACT TTTATCGTTA CCAGTTTTAG Query 561 CTGGAGCTAT TACTATGTTA TTAACAGATC GAAATCTAAA TACTTCTTTT TTTGATCCTG CAGGAGGAGG TGATCCAATT | |||||||| |||||| ||| |||||||||| ||||| |||| |||||||||| ||||| |||| | || || || ||||||||| Sbjct 561 CAGGAGCTAT TACTATATTA TTAACAGATC GAAATTTAAA TACTTCTTTT TTTGACCCTG CTGGTGGGGG AGATCCAATT Query 641 TTATATCAAC AT ||||| |||| || Sbjct 641 TTATACCAAC AT'
+      rank: 177
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1705,11 +1714,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis sp. BIOUG23799-H07
-      rank: 400
     - accession: MG363961
       alignment: 'HSP 1/1 Alignment length: 636 Identity: 92.10000000000001% E-value: 0 Bitscore: 866.741 Query 2 ACTTTATATT TTTTATTTGG AATTTGATCT GGTATAGTTG GAACTTCTTT AAGATTATTA ATTCGAATAG AATTAGGTAA |||||||||| | |||||||| ||||||||| |||||||||| | |||||||| ||| |||||| |||||||||| ||||||| || Sbjct 1 ACTTTATATT TCTTATTTGG AATTTGATCA GGTATAGTTG GTACTTCTTT AAGTTTATTA ATTCGAATAG AATTAGGAAA Query 82 CCCAGGTAAT TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTCACAG CTCATGCTTT CATTATAATT TTTTTTATAG |||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| Sbjct 81 CCCAGGTAGA TTAATTGGAG ATGATCAAAT TTATAATACT ATTGTTACAG CTCATGCTTT TATTATAATT TTTTTTATAG Query 162 TTATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CTGATATAGC TTTCCCTCGA | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| ||||| ||| Sbjct 161 TAATACCAAT AATAATTGGA GGATTTGGAA ATTGATTAGT TCCTATTATA TTAGGAGCTC CAGATATAGC ATTCCCCCGA Query 242 TTAAATAATA TAAGATTTTG ATTATTACCC CCTTCTTTAT TATTATTAAT
         TTCTAGAAGT TTAGTAGAAA ATGGAGCCGG | ||||| | |||||||||| |||||| ||| ||||| |||| || | ||||| |||||||||| ||||| |||| ||||||| || Sbjct 241 CTTAATAACA TAAGATTTTG ATTATTGCCC CCTTCATTAT TACTTTTAAT TTCTAGAAGT TTAGTTGAAA ATGGAGCTGG Query 322 AACAGGTTGA ACAGTTTACC CACCTCTTTC TTCTAATATT GCTCATGGAG GAAGATCAGT TGATTTAGCT ATTTTTTCTT |||||||||| |||||||||| ||||||| || || |||||| || || || | ||||||| || |||||||||| ||||| |||| Sbjct 321 AACAGGTTGA ACAGTTTACC CACCTCTATC CTCAAATATT GCCCACGGTG GAAGATCTGT TGATTTAGCT ATTTTCTCTT Query 402 TACATCTTGC TGGAATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACA ACAATTATTA ATATACGAAT TAATAAAATA ||||||| || ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| Sbjct 401 TACATCTAGC TGGTATTAGT TCAATTTTAG GAGCTATTAA TTTTATTACA ACAATTATTA ATATACGAAT TAACAAAATA Query 482 ACTTTAGATT CAATATCTTT ATTTGTATGA TCTGTAGGAA TTACTGCCTT ACTTTTACTT CTATCATTAC CAGTATTAGC |||||||||| | ||||| || |||||| ||| || ||||| | ||||||| || |||||||||| |||| |||| |||| ||||| Sbjct 481 ACTTTAGATT CTATATCATT
         ATTTGTTTGA TCAGTAGGTA TTACTGCTTT ACTTTTACTT TTATCGTTAC CAGTTTTAGC Query 562 TGGAGCTATT ACTATGTTAT TAACAGATCG AAATCTAAAT ACTTCTTTTT TTGATCCTGC AGGAGGAGGT GATCCA ||||||||| ||||| |||| |||||||||| |||| ||||| |||||||||| |||| ||||| || || || |||||| Sbjct 561 AGGAGCTATT ACTATATTAT TAACAGATCG AAATTTAAAT ACTTCTTTTT TTGACCCTGC TGGNGGGGGA GATCCA'
+      rank: 286
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1727,11 +1736,11 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis sp. BIOUG22383-B12
-      rank: 435
     - accession: HQ955692
       alignment: 'HSP 1/1 Alignment length: 657 Identity: 91.60000000000001% E-value: 0 Bitscore: 866.741 Query 1 AACTTTATAT TTTTTATTTG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA ||| |||||| |||||||||| |||||||||| || ||||| |||||||| | |||||||||| |||||||||| |||||||| | Sbjct 1 AACATTATAT TTTTTATTTG GAATTTGATC CGGAATAGTA GGAACTTCAT TAAGATTATT AATTCGAATA GAATTAGGAA Query 81 ACCCAGGTAA TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTCACA GCTCATGCTT TCATTATAAT TTTTTTTATA | ||||||| ||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| | |||||||| |||||||||| Sbjct 81 ATCCAGGTAG ATTAATTGGA GATGATCAAA TTTATAATAC TATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCTCG |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | ||||| || Sbjct 161 GTTATACCAA TAATAATTGG TGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CATTCCCCCG Query 241 ATTAAATAAT ATAAGATTTT GATTATTACC CCCTTCTTTA TTATTATTAA
         TTTCTAGAAG TTTAGTAGAA AATGGAGCCG | | |||||| |||||||||| || ||||||| || || ||| ||| | |||| |||||||||| ||||||||| |||||||| | Sbjct 241 ACTTAATAAT ATAAGATTTT GACTATTACC ACCATCATTA TTACTTTTAA TTTCTAGAAG ATTAGTAGAA AATGGAGCAG Query 321 GAACAGGTTG AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT ||||||| || ||||||||| |||||| | | |||| ||||| |||||||||| || ||||||| |||||||||| |||||||||| Sbjct 321 GAACAGGATG AACAGTTTAT CCACCTTTAT CTTCCAATAT TGCTCATGGA GGGAGATCAG TTGATTTAGC TATTTTTTCT Query 401 TTACATCTTG CTGGAATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC AACAATTATT AATATACGAA TTAATAAAAT |||||| | | |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| || ||||||| |||||||||| Sbjct 401 TTACATTTAG CTGGAATTAG TTCAATTTTA GGAGCTATTA ATTTTATTAC TACAATTATT AACATACGAA TTAATAAAAT Query 481 AACTTTAGAT TCAATATCTT TATTTGTATG ATCTGTAGGA ATTACTGCCT TACTTTTACT TCTATCATTA CCAGTATTAG |||| | ||| |||||||| | |||||||||| |||||| || ||||| || |||||||||| | |||||||| ||||| ||| Sbjct 481 AACTCTTGAT TCAATATCAT
         TATTTGTATG ATCTGTTGGT ATTACAGCTC TACTTTTACT TTTATCATTA CCAGTGCTAG Query 561 CTGGAGCTAT TACTATGTTA TTAACAGATC GAAATCTAAA TACTTCTTTT TTTGATCCTG CAGGAGGAGG TGATCCAATT |||| ||||| |||||| ||| ||||| |||| ||||| |||| |||||| ||| ||||| |||| | || ||||| || |||||| Sbjct 561 CTGGTGCTAT TACTATATTA TTAACTGATC GAAATTTAAA TACTTCATTT TTTGACCCTG CTGGTGGAGG AGACCCAATT Query 641 TTATATCAAC ATTTATT |||||||||| ||||||| Sbjct 641 TTATATCAAC ATTTATT'
+      rank: 302
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1749,11 +1758,11 @@ components:
         - No data
       - - Species
         - Lepidoptera sp. BOLD:AAD7979
-      rank: 466
     - accession: NC_053760
       alignment: 'HSP 1/1 Alignment length: 659 Identity: 91.5% E-value: 0 Bitscore: 860.794 Query 1 AACTTTATAT TTTTTATTTG GAATTTGATC TGGTATAGTT GGAACTTCTT TAAGATTATT AATTCGAATA GAATTAGGTA ||| |||||| |||||||||| |||||||||| || |||||| || ||||||| |||| ||||| |||||| ||| |||||||| | Sbjct 1518 AACATTATAT TTTTTATTTG GAATTTGATC AGGAATAGTT GGTACTTCTT TAAGTTTATT AATTCGGATA GAATTAGGAA Query 81 ACCCAGGTAA TTTAATTGGA GATGATCAAA TTTATAATAC TATTGTCACA GCTCATGCTT TCATTATAAT TTTTTTTATA | ||||| || | |||||||| |||||||||| |||||||||| |||||| ||| |||||||||| | |||||||| |||||||||| Sbjct 1598 ATCCAGGAAA TCTAATTGGA GATGATCAAA TTTATAATAC TATTGTTACA GCTCATGCTT TTATTATAAT TTTTTTTATA Query 161 GTTATACCAA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCTCG || ||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 1678 GTGATACCTA TAATAATTGG AGGATTTGGA AATTGATTAG TTCCTATTAT ATTAGGAGCT CCTGATATAG CTTTCCCACG Query 241 ATTAAATAAT ATAAGATTTT GATTATTACC CCCTTCTTTA TTATTATTAA
         TTTCTAGAAG TTTAGTAGAA AATGGAGCCG | | |||||| |||||||||| |||||||||| ||| |||||| ||||||||| |||| ||||| |||||| ||| || ||||| | Sbjct 1758 ACTTAATAAT ATAAGATTTT GATTATTACC CCCATCTTTA CTATTATTAA TTTCAAGAAG TTTAGTTGAA AACGGAGCTG Query 321 GAACAGGTTG AACAGTTTAC CCACCTCTTT CTTCTAATAT TGCTCATGGA GGAAGATCAG TTGATTTAGC TATTTTTTCT ||||||| || |||||||||| ||||| | | | |||||||| ||| || || || ||||||| |||||||||| |||||||||| Sbjct 1838 GAACAGGATG AACAGTTTAC CCACCATTAT CATCTAATAT TGCCCACGGT GGTAGATCAG TTGATTTAGC TATTTTTTCT Query 401 TTACATCTT- GCTGGAATTA GTTCAATTTT AGGAGCTATT AATTTTATTA CAACAATTAT TAATATACGA ATTAATAAAA ||||| ||| ||||| |||| |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1918 TTACA-CTTA GCTGGTATTA GTTCAATTTT AGGTGCTATT AATTTTATTA CAACAATTAT TAATATACGA ATTAATAAAA Query 481 TAACTTTAGA TTCAATATCT TTATTTGTAT GATCTGTAGG AATTACTGCC TTACTTTTAC TTCTATCATT ACCAGTATTA |||||||||| |||||||||| |||||||| | |||| || || |||||| ||| ||| | |||| || |||| || ||| |||||| Sbjct 1998 TAACTTTAGA
         TTCAATATCT TTATTTGTTT GATCAGTTGG AATTACAGCC TTATTATTAC TTTTATCTTT ACCTGTATTA Query 561 GCTGGAGCTA TTACTATGTT ATTAACAGAT CGAAATCTAA ATACTTCTTT TTTTGATCCT GCAGGAGGAG GTGATCCAAT |||||||||| |||| || || |||||| || ||||| ||| ||||||| || |||||||||| || ||||||| | |||||||| Sbjct 2078 GCTGGAGCTA TTACAATATT ATTAACTGAC CGAAACTTAA ATACTTCATT TTTTGATCCT GCTGGAGGAG GAGATCCAAT Query 641 TTTATATCAA CATTTATTC | | |||||| ||||||||| Sbjct 2158 TCTTTATCAA CATTTATTC'
+      rank: 368
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1771,7 +1780,10 @@ components:
         - Phyllocnistis
       - - Species
         - Phyllocnistis citrella
+<<<<<<< HEAD
       rank: 481
+=======
+>>>>>>> 4272150 (Drift promotion)
 - id: tree_modal
   assertions:
   - id: title

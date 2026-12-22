@@ -1,5 +1,5 @@
 sample_id: barcode_71_RID8937-1_MOL-016_cluster_14_RC424
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T04:07:13'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_71_RID8937-1_MOL-016_cluster_14_RC424_2026-11-23_04_32_25.html
@@ -455,25 +455,25 @@ components:
     value: '1'
   - id: accession
     type: contains
-    value: XM_070154973
+    value: XM_070160998
   - id: subject
     type: contains
-    value: 'PREDICTED: Nicotiana sylvestris uncharacterized protein (LOC138876080), mRNA'
+    value: 'PREDICTED: Nicotiana sylvestris uncharacterized protein (LOC138880819), mRNA'
   - id: length
     type: int
-    value: '38'
+    value: '159'
   - id: identity
     type: float
-    value: '100.0'
+    value: '83.6'
   - id: bitscore
     type: float
-    value: '75.8181'
+    value: '109.517'
   - id: evalue
     type: contains
-    value: '9.39e-12'
+    value: '6.74e-22'
   - id: coverage
     type: float
-    value: '14.2'
+    value: '59.6'
   - id: alignment_text
     type: bool
     value: 'TRUE'
@@ -484,19 +484,22 @@ components:
     type: exact
     value:
     - - '2'
-      - XM_070160998
-      - 'PREDICTED: Nicotiana sylvestris uncharacterized protein (LOC138880819), mRNA'
-      - '159'
-      - 83.6%
-      - '109.517'
-      - '6.74e-22'
-      - 59.6%
+      - XM_070154973
+      - 'PREDICTED: Nicotiana sylvestris uncharacterized protein (LOC138876080), mRNA'
+      - '38'
+      - 100.0%
+      - '75.8181'
+      - '9.39e-12'
+      - 14.2%
+  - id: row_count
+    type: exact
+    value: 2
   - id: selected_details
     type: exact
     value:
     - accession: XM_070154973
       alignment: 'HSP 1/1 Alignment length: 38 Identity: 100% E-value: 9.39423e-12 Bitscore: 75.8181 Query 225 TCCCTTTTCT TGGACGTGCC ACCAGACTGT AGAGCCTT |||||||||| |||||||||| |||||||||| |||||||| Sbjct 749 TCCCTTTTCT TGGACGTGCC ACCAGACTGT AGAGCCTT'
-      rank: 1
+      rank: 2
       taxonomy:
       - - Domain
         - Eukaryota
@@ -516,6 +519,7 @@ components:
         - Nicotiana sylvestris
     - accession: XM_070160998
       alignment: 'HSP 1/1 Alignment length: 159 Identity: 83.6% E-value: 6.73924e-22 Bitscore: 109.517 Query 1 GTTGGGTGTT GTAGGCTTGG TAGACGTGTG CGGGTTGGGA GTATCTGGGT GAAGTAGGTT GATATGTGGG TGGTGGAGGT |||||| ||| || |||||| || || |||| || ||||| ||||| ||| ||||| | || |||||||||| |||||||||| Sbjct 1216 GTTGGGAGTT ATATGCTTGG TACACATGTG CGTCATGGGA ATATCTTGGT GAAGTGGATT GATATGTGGG TGGTGGAGGT Query 81 GATTGGTAAG TAGGTGGTGG AGCTTGGTAA GAGGGCGAGG GTGCTTGGTA ATTTGGGGTA GGTTGATATG TGAGTGGAG |||||||| | |||||||| | |||||| ||| |||| |||||||||| | |||||| |||||||||| | ||| ||| Sbjct 1296 GATTGGTAGG CGGGTGGTGG AATTTGGTAT ATGGGTGAGG GTGCTTGGTA ACTTGGGGAG GGTTGATATG TTAGTAGAG'
+      rank: 1
       taxonomy:
       - - Domain
         - Eukaryota
@@ -533,10 +537,6 @@ components:
         - Nicotiana
       - - Species
         - Nicotiana sylvestris
-      rank: 2
-  - id: row_count
-    type: exact
-    value: 2
 - id: tree_modal
   assertions:
   - id: title

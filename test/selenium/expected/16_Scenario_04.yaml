@@ -1,5 +1,5 @@
 sample_id: Scenario_04
-date: '2026-12-15T02:40:26'
+date: '2026-12-21T04:07:13'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_04_2026-11-23_04_32_25.html
@@ -1030,14 +1030,6 @@ components:
     type: exact
     value:
     - - '2'
-      - HM573979
-      - Neochrysocharis chlorogaster isolate Nchl14 cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
-      - '433'
-      - 85.9%
-      - '375.14'
-      - '1.88e-101'
-      - 66.6%
-    - - '4'
       - MF905679
       - Eurytomidae sp. BIOUG21119-G11 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '648'
@@ -1045,7 +1037,7 @@ components:
       - '549.579'
       - '5.79e-154'
       - 99.7%
-    - - '6'
+    - - '4'
       - PQ313193
       - Torymidae sp. voucher EM_Tube-00270 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
       - '599'
@@ -1053,39 +1045,7 @@ components:
       - '492.093'
       - '1.17e-136'
       - 92.2%
-    - - '12'
-      - PV031744
-      - Aximopsis sp. 4 YMZ-2025a voucher USNMENT01525830 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
-      - '477'
-      - 85.1%
-      - '383.069'
-      - '7.71e-104'
-      - 73.4%
-    - - '15'
-      - MG483470
-      - Eulophidae sp. BIOUG03060-G07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '388'
-      - 85.1%
-      - '309.725'
-      - '9.24e-82'
-      - 59.7%
-    - - '16'
-      - MG376356
-      - Pteromalidae sp. BIOUG23059-D12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '559'
-      - 84.9%
-      - '436.59'
-      - '5.97e-120'
-      - 86.0%
-    - - '21'
-      - KM825924
-      - Eupodidae sp. BOLD:ACJ7499 voucher BIOUG08426-F04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '161'
-      - 84.8%
-      - '123.392'
-      - '1.14e-25'
-      - 24.8%
-    - - '29'
+    - - '7'
       - KM560460
       - Hymenoptera sp. BOLD:ACC3882 voucher BIOUG03711-H02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '648'
@@ -1093,23 +1053,7 @@ components:
       - '488.129'
       - '1.82e-135'
       - 99.7%
-    - - '123'
-      - MF956372
-      - Didactyliocerus dispar voucher PJAN1180 cytochrome oxidase subunit I gene, partial cds; mitochondrial
-      - '615'
-      - 84.0%
-      - '436.59'
-      - '5.97e-120'
-      - 94.6%
-    - - '154'
-      - MH928724
-      - Mymaridae sp. INDOBIOSYS-CCDB25313-H04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '508'
-      - 84.0%
-      - '365.228'
-      - '1.81e-98'
-      - 78.2%
-    - - '163'
+    - - '68'
       - PV944215
       - Aphelinus sp. 2 ZGD-2025a voucher Y37 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
       - '648'
@@ -1117,23 +1061,31 @@ components:
       - '454.43'
       - '2.54e-125'
       - 99.7%
-    - - '226'
-      - OQ302715
-      - Tetramesa sp. 12 CVS-2023a voucher GFS_2021_00901 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
-      - '436'
-      - 83.8%
-      - '301.796'
-      - '2.25e-79'
-      - 67.1%
-    - - '337'
-      - KR805667
-      - Eulophidae sp. BOLD-2016 voucher BIOUG17472-A05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '587'
-      - 83.1%
-      - '373.158'
-      - '7.43e-101'
-      - 90.3%
-    - - '426'
+    - - '114'
+      - MG376356
+      - Pteromalidae sp. BIOUG23059-D12 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '559'
+      - 84.9%
+      - '436.59'
+      - '5.97e-120'
+      - 86.0%
+    - - '116'
+      - MF956372
+      - Didactyliocerus dispar voucher PJAN1180 cytochrome oxidase subunit I gene, partial cds; mitochondrial
+      - '615'
+      - 84.0%
+      - '436.59'
+      - '5.97e-120'
+      - 94.6%
+    - - '295'
+      - PV031744
+      - Aximopsis sp. 4 YMZ-2025a voucher USNMENT01525830 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '477'
+      - 85.1%
+      - '383.069'
+      - '7.71e-104'
+      - 73.4%
+    - - '311'
       - NC_082111
       - Blastothrix speciosa isolate 220724Bla mitochondrion, complete genome
       - '650'
@@ -1141,15 +1093,31 @@ components:
       - '379.104'
       - '1.20e-102'
       - 100.0%
-    - - '439'
-      - KR792764
-      - Copidosoma floridanum voucher BIOUG09807-F01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '531'
-      - 82.4%
-      - '311.707'
-      - '2.34e-82'
-      - 81.7%
-    - - '458'
+    - - '318'
+      - HM573979
+      - Neochrysocharis chlorogaster isolate Nchl14 cytochrome c oxidase subunit I (COI) gene, partial cds; mitochondrial
+      - '433'
+      - 85.9%
+      - '375.14'
+      - '1.88e-101'
+      - 66.6%
+    - - '333'
+      - KR805667
+      - Eulophidae sp. BOLD-2016 voucher BIOUG17472-A05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '587'
+      - 83.1%
+      - '373.158'
+      - '7.43e-101'
+      - 90.3%
+    - - '351'
+      - MH928724
+      - Mymaridae sp. INDOBIOSYS-CCDB25313-H04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '508'
+      - 84.0%
+      - '365.228'
+      - '1.81e-98'
+      - 78.2%
+    - - '390'
       - JQ756569
       - Seres solweziensis voucher 2611_02 cytochrome oxidase subunit I (COI) gene, partial cds; mitochondrial
       - '625'
@@ -1157,15 +1125,7 @@ components:
       - '353.335'
       - '6.89e-95'
       - 96.2%
-    - - '480'
-      - MZ384697
-      - Tetrastichus argutus voucher BC-ZSM-HYM-25460-C05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
-      - '562'
-      - 81.6%
-      - '291.885'
-      - '2.17e-76'
-      - 86.5%
-    - - '483'
+    - - '443'
       - MG337772
       - Eulophidae sp. BIOUG25531-B07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '648'
@@ -1173,7 +1133,31 @@ components:
       - '327.565'
       - '3.94e-87'
       - 99.7%
-    - - '499'
+    - - '467'
+      - KR792764
+      - Copidosoma floridanum voucher BIOUG09807-F01 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '531'
+      - 82.4%
+      - '311.707'
+      - '2.34e-82'
+      - 81.7%
+    - - '468'
+      - MG483470
+      - Eulophidae sp. BIOUG03060-G07 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '388'
+      - 85.1%
+      - '309.725'
+      - '9.24e-82'
+      - 59.7%
+    - - '482'
+      - OQ302715
+      - Tetramesa sp. 12 CVS-2023a voucher GFS_2021_00901 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+      - '436'
+      - 83.8%
+      - '301.796'
+      - '2.25e-79'
+      - 67.1%
+    - - '495'
       - KM563236
       - Mymaridae sp. BOLD:ABV2812 voucher BIOUG03757-E02 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
       - '605'
@@ -1181,14 +1165,30 @@ components:
       - '291.885'
       - '2.17e-76'
       - 93.1%
+    - - '498'
+      - MZ384697
+      - Tetrastichus argutus voucher BC-ZSM-HYM-25460-C05 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '562'
+      - 81.6%
+      - '291.885'
+      - '2.17e-76'
+      - 86.5%
+    - - '499'
+      - KM825924
+      - Eupodidae sp. BOLD:ACJ7499 voucher BIOUG08426-F04 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '161'
+      - 84.8%
+      - '123.392'
+      - '1.14e-25'
+      - 24.8%
     - - '500'
-      - PQ313198
-      - Eulophidae sp. voucher EM_Tube-00348 cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
-      - '648'
-      - 80.8%
-      - '295.849'
-      - '1.39e-77'
-      - 99.7%
+      - KM834912
+      - Eupodidae sp. BOLD:ACJ7499 voucher BIOUG08426-E10 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '161'
+      - 84.8%
+      - '123.392'
+      - '1.14e-25'
+      - 24.8%
   - id: row_count
     type: exact
     value: 500
@@ -1220,6 +1220,7 @@ components:
     - accession: HM573979
       alignment: 'HSP 1/1 Alignment length: 433 Identity: 85.9% E-value: 1.87932e-101 Bitscore: 375.14 Query 218 TCCTGATATA GCATTTCCTC GGATAAATAA TATAAGTTTT TGATTGTTAA TTCCAAGAAT TATATTATTA ATTTCTAGAA |||||||||| || ||||||| | |||||||| |||||||||| ||||| ||| ||||||||| |||||||||| |||||||||| Sbjct 028 TCCTGATATA GCTTTTCCTC GAATAAATAA TATAAGTTTT TGATTATTAC CTCCAAGAAT TATATTATTA ATTTCTAGAA Query 298 TATTTGTTGG TAGTGGTACA GGTACTGGGT GGACTATTTA TCCTCCTTTA TCTGGAAATT TATTTCATAG AAGATCTTCA ||||| |||| ||| || || || || |||| | ||| |||| |||||||||| || ||||| | | |||||| || ||||| Sbjct 108 TATTTATTGG TAGGGGGACT GGGACGGGGT GAACTGTTTA TCCTCCTTTA TCCTCAAATT TGTCTCATAG TAGGCCTTCA Query 378 GTCGATTTAT CAATTTTTAG ACTTCATATT GCTGGTATAA GATCTATTAT AGGTTCAATT AATTTTATTT CTACTGTTTT || ||||||| | |||||| |||||| | ||||| |||| |||| ||||| |||||||||| ||||||||| |||| |||| Sbjct 188 GTTGATTTAT CGATTTTTTC TCTTCATTTA GCTGGGATAA GATCAATTAT AGGTTCAATT AATTTTATTA CTACAATTTT Query 458 AAATATAAAA ATTTATAGGT TTGAATTAAT TCCTTTATTT GCTTGATCTG
         TTTTATTGAC TGCTATTTTA TTATTATTAG |||||||||| ||||||| ||||| | || ||| |||||| |||||||| | ||||| || |||||||||| ||||||||| Sbjct 268 AAATATAAAA ATTTATAAAA TTGAAATTAT TCCATTATTT GCTTGATCAA TATTATTAAC TGCTATTTTA TTATTATTAT Query 538 CTTTACCTGT ATTAGCAGGG GCTATTACAA TATTATTGTT TGACCGAAAT TTGAATACAT CATTTTTTGA TCCTGCCGGG ||||||| || ||||| ||| || ||||| | ||||||| || ||| |||||| || ||||| | |||||||||| ||| | || Sbjct 348 CTTTACCAGT TTTAGCGGGG GCAATTACTA TATTATTATT TGATCGAAAT TTAAATACTT CATTTTTTGA CCCTTCAGGA Query 618 GGTGGGGATC CAATTTTGTT TCAACATTTA TTT || ||||||| | ||||| | |||||||||| ||| Sbjct 428 GGAGGGGATC CTATTTTATA TCAACATTTA TTT'
+      rank: 318
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1237,11 +1238,11 @@ components:
         - Neochrysocharis
       - - Species
         - Neochrysocharis chlorogaster
-      rank: 2
     - accession: MF905679
       alignment: 'HSP 1/1 Alignment length: 651 Identity: 85.7% E-value: 5.78876e-154 Bitscore: 549.579 Query 3 ATTTTATATT TTATTTTTGG TATGTGGTCT GGGATTTTTG GATTGTCATT AAGAATAATA ATTCGTTTGG AATTAGGTTC |||||||||| |||||||||| ||| || | || ||||| | || | ||||| ||||||| || |||||| | | ||||||| Sbjct 2 ATTTTATATT TTATTTTTGG TATATGAGCA GGAATTTTAG GACTTTCATT AAGAATATTA ATTCGTATAG AATTAGGGAA Query 83 TCCTGGATCT TTAATTGGCA ATGATCAAAT TTATAATTCT ATTGTAACGG CTCATGCTTT TATTATAATT T--TTTTTTG ||| |||||| |||||||| | |||||||||| |||||||||| ||||| || ||||||| || | |||||||| | ||||||| Sbjct 82 TCCAGGATCT TTAATTGGTA ATGATCAAAT TTATAATTCT ATTGTTACTA CTCATGCATT TGTTATAATT TTCTTTTTTG Query 163 TAATACCAGT GATAATAGGG GG-TTTGGGA ATTATTTGGT TCCTTTAATT TTAGGGTCTC CTGATATAGC ATTTCCTCGG ||||||| || |||||||| || ||||| | ||| |||| | |||||||||| ||||| || |||||||||| ||||||||| Sbjct 162 TAATACCTGT AATAATAGGT GGATTTGGAA ATTTTTTGAT TCCTTTAATT TTAGGAATTC CTGATATAGC ATTTCCTCGA Query 243 ATAAATAATA TAAGTTTTTG ATTGTTAATT CCAAGAATTA TATTATTAAT
         TTCTAGAATA TTTGTTGGTA GTGGTACAGG |||||||||| |||| ||||| ||| |||||| |||||| | | |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 242 ATAAATAATA TAAGATTTTG ATTATTAATT CCAAGATTAA TATTATTAAT TTCTAGAATA TTTGTTGGTA ATGGTACAGG Query 323 TACTGGGTGG ACTATTTATC CTCCTTTATC TGGAAATTTA TTTCATAGAA GATCTTCAGT CGATTTATCA ATTTTTAGAC ||| || || || |||||| |||||||||| ||||||||| | |||| || | ||||||| ||||||||| |||||| Sbjct 322 TACAGGATGA ACAGTTTATC CTCCTTTATC AGGAAATTTA TCTCATGGAG GTCCTTCAGT TGATTTATCA ATTTTTTCTT Query 403 TTCATATTGC TGGTATAAGA TCTATTATAG GTTCAATTAA TTTTATTTCT ACTGTTTTAA ATATAAAAAT TTATAGGTTT | |||||||| ||| | ||| |||||||||| |||||||| ||||||||| ||| || ||| |||||||||| ||||| | Sbjct 402 TACATATTGC TGGGGTTAGA TCTATTATAG CATCAATTAA TTTTATTTCA ACTATTATAA ATATAAAAAT TTATAAAATA Query 483 GAATTAATTC CTTTATTTGC TTGATCTGTT TTATTGACTG CTATTTTATT ATTATTAGCT TTACCTGTAT TAGCAGGGGC |||||||||| | |||||||| ||||||| | ||||| || | | |||||||| ||||||| || ||||| || | |||| || || Sbjct 482 GAATTAATTC CATTATTTGC TTGATCTATA
         TTATTAACAG CAATTTTATT ATTATTATCT TTACCAGTTT TAGCTGGAGC Query 563 TATTACAATA TTATTGTTTG ACCGAAATTT GAATACATCA TTTTTTGATC CTGCCGGGGG TGGGGATCCA ATTTTGTTTC ||||| ||| | || |||| | |||||||| ||||| ||| |||||||||| | || || || ||| |||||| ||||| | || Sbjct 562 AATTACTATA CTTTTATTTG ATCGAAATTT AAATACTTCA TTTTTTGATC CAGCTGGTGG TGGAGATCCA ATTTTATATC Query 643 AACATTTATT T |||||||||| | Sbjct 642 AACATTTATT T'
+      rank: 2
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1259,11 +1260,11 @@ components:
         - No data
       - - Species
         - Eurytomidae sp. BIOUG21119-G11
-      rank: 4
     - accession: PQ313193
       alignment: 'HSP 1/1 Alignment length: 606 Identity: 85.5% E-value: 1.16811e-136 Bitscore: 492.093 Query 52 TAAGAATAAT AATTCGTTTG GAATTAGGTT CTCCTGGATC TTTAATTGGC AATGATCAAA TTTATAATTC TATTGTAACG |||||||||| |||||||| ||||||||| | || || || ||||||||| |||||||||| |||||||||| |||||| || Sbjct 51 TAAGAATAAT TATTCGTTTA GAATTAGGTA CCCCCGGTTC TTTAATTGGT AATGATCAAA TTTATAATTC TATTGTCACT Query 132 GCTCATGCTT TTATTATAA- -TTTTTTTTT GTAATACCAG TGATAATAGG GGG-TTTGGG AATTATTTGG TTCCTTTAAT ||||||| | ||| ||||| ||||||||| || ||||| | | |||||||| ||| ||||| |||||||| ||||| || | Sbjct 131 ACTCATGCAT TTACTATAAT TTTTTTTTTT GTTATACCTG TAATAATAGG GGGTTTTGGA AATTATTTAA TTCCTATATT Query 212 TTTAGG-GTC TCCTGATATA GCATTTCCTC GGATAAATAA TATAAGTTTT TGATTGTTAA TTCCAAGAAT TATATTATTA |||||| || |||||||||| |||||||||| |||||||||| |||||||||| ||||| ||| ||||||||| ||||||||| Sbjct 211 TTTAGGTGT- TCCTGATATA GCATTTCCTC GGATAAATAA TATAAGTTTT TGATTATTAC CTCCAAGAAT TATATTATTG Query 292 ATTTCTAGAA TATTTGTTGG TAGTGGTACA GGTACTGGGT GGACTATTTA
         TCCTCCTTTA TCTGGAAATT TATTTCATAG |||||||||| ||||||| || | |||||| || ||||||| | ||| |||| |||||||||| ||| |||||| ||| |||||| Sbjct 291 ATTTCTAGAA TATTTGTAGG TTCTGGTACT GGGACTGGGT GAACTGTTTA TCCTCCTTTA TCTAGAAATT TATCTCATAG Query 372 AAGATCTTCA GTCGATTTAT CAATTTTTAG ACTTCATATT GCTGGTATAA GATCTATTAT AGGTTCAATT AATTTTATTT | | | || || ||||||| |||||||| |||||| | |||||| || || ||||| ||| || | |||||||||| Sbjct 371 AGGTCCATCT GTTGATTTAT CAATTTTTTC TCTTCATGTA GCTGGTTTAT CTTCAATTAT AGGATCTGTA AATTTTATTT Query 452 CTACTGTTTT AAATATAAAA --ATTTA-TA GGTTTGAATT AATTCCTTTA TTTGCTTGAT CTGTTTTATT GACTGCTATT ||||| |||| |||||||||| ||||| || |||| || ||||||||| ||| |||| || | ||||| ||||||||| Sbjct 451 CTACTATTTT AAATATAAAA TTATTTAATA ---TTGAGTT AATTCCTTTG TTTAGTTGAG CTATATTATT AACTGCTATT Query 532 TTATTATTAT TAGCTTTACC TGTATTAGCA GGGGCTATTA CAATATTATT GTTTGACCGA AATTTGAATA CATCATTTTT |||||||||| | | || || ||| |||||| |||||||||| | |||||||| ||||| || |||||||||| | |||||||| Sbjct 531 TTATTATTAT TGTCATTGCC TGTTTTAGCA GGGGCTATTA
         CTATATTATT ATTTGATCGT AATTTGAATA CTTCATTTTT Query 612 TGATCCTGCC GGGGGTGGGG ATCCAATTTT GTTTCAACAT TTATTT ||||||| | || ||||||| |||||||||| | ||||||| |||||| Sbjct 611 TGATCCTTCA GGTGGTGGGG ATCCAATTTT ATATCAACAT TTATTT'
+      rank: 4
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1281,10 +1282,10 @@ components:
         - No data
       - - Species
         - Torymidae sp.
-      rank: 6
     - accession: PV031744
       alignment: 'HSP 1/1 Alignment length: 478 Identity: 85.1% E-value: 7.71113e-104 Bitscore: 383.069 Query 174 AATAGGGGG- TTTGGGAATT ATTTGGTTCC TTTAATTTTA GGGTCTCCTG ATATAGCATT TCCTCGGATA AATAATATAA ||||||||| ||||| |||| ||| ||||| |||||||||| ||| ||||| ||||||| || |||||| ||| |||||||||| Sbjct 001 AATAGGGGGA TTTGGAAATT TTTTAGTTCC TTTAATTTTA GGGATTCCTG ATATAGCTTT TCCTCGAATA AATAATATAA Query 254 GTTTTTGATT GTTAATTCCA AGAATTATAT TATTAATTTC TAGAATATTT GTTGGTAGTG GTACAGGTAC TGGGTGGACT ||||||| || ||| |||| || | || |||||||||| |||||||||| || || || | |||||||||| ||||||||| Sbjct 081 GTTTTTGGTT ATTACCTCCA AGGTTAATTC TATTAATTTC TAGAATATTT GTAGGAAGGG GTACAGGTAC TGGGTGGACA Query 334 ATTTATCCTC CTTTATCTGG AAATTTATTT CATAGAAGAT CTTCAGTCGA TTTATCAATT TTTAGACTTC ATATTGCTGG ||||||||| |||| ||||| |||| ||| | ||| | || | ||||| || |||||||||| ||| ||| | |||||||||| Sbjct 161 GTTTATCCTC CTTTGTCTGG AAATCTATCT CATGGGGGAC CGTCAGTAGA TTTATCAATT TTTTCACTAC ATATTGCTGG Query 414 TATAAGATCT ATTATAGGTT CAATTAATTT TATTTCTACT GTTTTAAATA
         TAAAAATTTA TAGGTTTGAA TTAATTCCTT ||||| |||||||||| |||||||||| ||||||||| ||||||||| |||||||||| || ||||| |||||||| | Sbjct 241 AGCTAGATCA ATTATAGGTT CAATTAATTT TATTTCTACG ATTTTAAATA TAAAAATTTA TAAAATTGAA TTAATTCCCT Query 494 TATTTGCTTG ATCTGTTTTA TTGACTGCTA TTTTATTATT ATTAGCTTTA CCTGTATTAG CAGGGGCTAT TACAATATTA |||||||||| |||| | ||| || ||| ||| |||||||||| ||| |||| ||||| |||| | || ||||| ||| |||||| Sbjct 321 TATTTGCTTG ATCTATGTTA TTAACTACTA TTTTATTATT ATTGTCTTTG CCTGTTTTAG CTGGAGCTAT TACTATATTA Query 574 TTGTTTGACC GAAATTTGAA TACATCATTT TTTGATCCTG CCGGGGGTGG GGATCCAATT TTGTTTCAAC ATTTATTT || ||||| | | || || || || |||||| |||||||||| | || ||||| ||||| | || | ||||| |||||||| Sbjct 401 TTATTTGATC GTAACTTAAA CACTTCATTT TTTGATCCTG CAGGTGGTGG TGATCCTGTA TTATATCAAC ATTTATTT'
+      rank: 295
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1302,10 +1303,10 @@ components:
         - Aximopsis
       - - Species
         - Aximopsis sp. 4 YMZ-2025a
-      rank: 12
     - accession: MG483470
       alignment: 'HSP 1/1 Alignment length: 388 Identity: 85.1% E-value: 9.24231e-82 Bitscore: 309.725 Query 218 TCCTGATATA GCATTTCCTC GGATAAATAA TATAAGTTTT TGATTGTTAA TTCCAAGAAT TATATTATTA ATTTCTAGAA |||||||||| |||||||||| | ||||| || |||||| ||| ||||| ||| || ||||| |||||||||| |||||||||| Sbjct 070 TCCTGATATA GCATTTCCTC GAATAAACAA TATAAGATTT TGATTATTAC CCCCTAGAAT TATATTATTA ATTTCTAGAA Query 298 TATTTGTTGG TAGTGGTACA GGTACTGGGT GGACTATTTA TCCTCCTTTA TCTGGAAATT TATTTCATAG AAGATCTTCA ||||| |||| ||| ||||| || ||||||| | || |||| |||||||||| || ||||| ||| |||||| | ||||| Sbjct 150 TATTTATTGG TAGGGGTACT GGGACTGGGT GAACAGTTTA TCCTCCTTTA TCATCAAATT TATCTCATAG ATCTCCTTCA Query 378 GTCGATTTAT CAATTTTTAG ACTTCATATT GCTGGTATAA GATCTATTAT AGGTTCAATT AATTTTATTT CTACTGTTTT || ||||||| |||||||| | | ||| | |||||||||| |||| ||||| |||||||||| ||||||||| | || |||| Sbjct 230 GTGGATTTAT CAATTTTTTC ATTACATTTA GCTGGTATAA GATCAATTAT AGGTTCAATT AATTTTATTA CAACAATTTT Query 458 AAATATAAAA ATTTATAGGT TTGAATTAAT TCCTTTATTT GCTTGATCTG
         TTTTATTGAC TGCTATTTTA TTATTATTAG |||||||||| | |||| |||||||||| |||||||||| || ||||| | ||||| || ||| |||||| ||| |||| Sbjct 310 AAATATAAAA TTATATAAAA TTGAATTAAT TCCTTTATTT GCATGATCAA TATTATTAAC TGCAATTTTA TTACTATTGT Query 538 CTTTACCTGT ATTAGCAGGG GCTATTACAA TATTATTGTT TGACCGAAAT TTGAATACAT CATTTTTT | ||||| || ||||| || || ||||||| ||||||| || ||| |||||| || ||||||| |||||||| Sbjct 390 CATTACCAGT TTTAGCTGGT GCAATTACAA TATTATTATT TGATCGAAAT TTAAATACAT CATTTTTT'
+      rank: 468
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1323,11 +1324,11 @@ components:
         - No data
       - - Species
         - Eulophidae sp. BIOUG03060-G07
-      rank: 15
     - accession: MG376356
       alignment: 'HSP 1/1 Alignment length: 564 Identity: 84.89999999999999% E-value: 5.9657e-120 Bitscore: 436.59 Query 52 TAAGAATAAT AATTCGTTTG GAATTAGGTT CTCCTGGATC TTTAATTGGC AATGATCAAA TTTATAATTC TATTGTAACG |||||||||| ||||| | ||||| ||| ||||||||| |||||||| |||||||||| ||||||| || |||||||| Sbjct 26 TAAGAATAAT TATTCGAATA GAATTGGGTA ATCCTGGATC ATTAATTGGA AATGATCAAA TTTATAACTC AATTGTAACA Query 132 GCTCATGCTT TTATTATAA- -TTTTTTTTT GTAATACCAG TGATAATAGG GGG-TTTGGG AATTATTTGG TTCCTTTAAT ||||||||| ||||||||| ||||||||| || ||||| | | |||||||| ||| ||||| |||||||| |||| ||||| Sbjct 106 ACTCATGCTT TTATTATAAT TTTTTTTTTT GTTATACCTG TAATAATAGG GGGATTTGGT AATTATTTTA TTCCATTAAT Query 212 TTTAGGGTCT -CCTGATATA GCATTTCCTC GGATAAATAA TATAAGTTTT TGATTGTTAA TTCCAAGAAT TATATTATTA | |||| | | || |||||| || ||||||| | |||||||| |||||||||| ||||| ||| || ||||| |||||||||| Sbjct 186 TATAGG-TAT CCCAGATATA GCTTTTCCTC GTATAAATAA TATAAGTTTT TGATTATTAC CACCTAGAAT TATATTATTA Query 292 ATTTCTAGAA TATTTGTTGG TAGTGGTACA GGTACTGGGT GGACTATTTA
         TCCTCCTTTA TCTGGAAATT TATTTCATAG |||||||||| ||||| |||| || |||||| |||||||| | | ||| |||| ||| |||||| ||| |||| ||| ||||| Sbjct 266 ATTTCTAGAA TATTTATTGG TACTGGTACT GGTACTGGAT GAACTGTTTA TCCACCTTTA TCTTTAAATA TATCTCATAA Query 372 AAGATCTTCA GTCGATTTAT CAATTTTTAG ACTTCATATT GCTGGTATAA GATCTATTAT AGGTTCAATT AATTTTATTT || ||||| || ||||||| |||||||| ||||||||| |||||| | ||||||||| || ||||||| |||||||||| Sbjct 346 TAGTCCTTCA GTTGATTTAT CAATTTTTTC GCTTCATATT GCTGGTTTTT CATCTATTAT AGCTTCAATT AATTTTATTT Query 452 CTACTGTTTT AAATATAAAA ATTTATAGGT TTGAATTAAT TCCTTTATT- TGCTTGATCT GTTTTATTGA CTGCTATTTT ||||| || | |||||||||| ||||||| | ||| |||| ||| ||||| || ||| | | ||||| | |||| ||||| Sbjct 426 CTACTATTAT AAATATAAAA ATTTATAAAA TAGAAATAAT TCCATTATTG TG-TTGGGCA ATATTATTAA CTGCGATTTT Query 532 ATTATTATTA GCTTTACCTG TATTAGCAGG GGCTATTACA ATATTATTGT TTGACCGAAA TTTGAATACA TCATTTTTTG |||||||||| ||||||||| ||||||| || ||||||||| |||||||| | |||| || || ||| ||| || || ||||||| Sbjct 506 ATTATTATTA TCTTTACCTG TATTAGCTGG
         TGCTATTACA ATATTATTAT TTGATCGTAA TTTAAATTCA TCTTTTTTTG Query 612 ATCC |||| Sbjct 586 ATCC'
+      rank: 114
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1345,9 +1346,9 @@ components:
         - No data
       - - Species
         - Pteromalidae sp. BIOUG23059-D12
-      rank: 16
     - accession: KM825924
       alignment: 'HSP 1/1 Alignment length: 164 Identity: 84.8% E-value: 1.14161e-25 Bitscore: 123.392 Query 102 AATGATCAAA TTTATAATTC TATTGTAACG GCTCATGCTT TTATTATAAT TTTTTTT-T- GTAATACCAG TGATAATAGG ||||||||| |||||||| ||| ||||| |||||||||| || | ||||| ||||||| | || ||||| | ||||| || Sbjct 101 AATGATCAAC TTTATAATGT TATAGTAACT GCTCATGCTT TTGTAATAAT TTTTTTTATG GTTATACCTA TTATAATTGG Query 182 GGGTTT-GGG AATTATTTGG TTCCTTTAAT TTTAGGGTCT CCTGATATAG CATTTCCTCG GATAAATAAT ATAAGTTTTT |||||| || |||| || | | |||||||| | || || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 181 GGGTTTTGGA AATTGATTAG TACCTTTAAT GATTGGTGCT CCTGATATAG CATTTCCTCG GATAAATAAT ATAAGTTTTT Query 262 GATT |||| Sbjct 261 GATT'
+      rank: 499
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1365,11 +1366,11 @@ components:
         - No data
       - - Species
         - Eupodidae sp. BOLD:ACJ7499
-      rank: 21
     - accession: KM560460
       alignment: 'HSP 1/1 Alignment length: 651 Identity: 84.5% E-value: 1.82358e-135 Bitscore: 488.129 Query 3 ATTTTATATT TTATTTTTGG TATGTGGTCT GGGATTTTTG GATTGTCATT AAGAATAATA ATTCGTTTGG AATTAGGTTC |||||||||| |||||||||| ||||||||| || ||||| | |||| ||||| ||||||||| |||||||| | |||||||| Sbjct 2 ATTTTATATT TTATTTTTGG TATGTGGTCA GGAATTTTAG GATTATCATT AAGAATAATT ATTCGTTTAG AATTAGGTAA Query 83 TCCTGGATCT TTAATTGGCA ATGATCAAAT TTATAATTCT ATTGTAACGG CTCATGCTTT TATTATAA-- TTTTTTTTTG |||||| ||| |||||||| | |||||||||| |||||||||| ||||| || |||||||||| | |||||| |||||||||| Sbjct 82 TCCTGGTTCT TTAATTGGAA ATGATCAAAT TTATAATTCT ATTGTTACTA CTCATGCTTT TGTTATAATT TTTTTTTTTG Query 163 TAATACCAGT GATAATA-GG GGGTTTGGGA ATTATTTGGT TCCTTTAATT TTAGGGTCTC CTGATATAGC ATTTCCTCGG |||||||||| |||||| || |||||||| | ||||||| | ||| ||| || |||||| || |||||||||| |||||||| Sbjct 162 TAATACCAGT TATAATAGGG GGGTTTGGAA ATTATTTAAT TCCATTATTT TTAGGGGTTC CTGATATAGC TTTTCCTCGA Query 243 ATAAATAATA TAAGTTTTTG ATTGTTAATT CCAAGAATTA TATTATTAAT
         TTCTAGAATA TTTGTTGGTA GTGGTACAGG |||||||||| |||||||||| ||| ||| | ||||| || | || ||||| | ||| ||| ||| |||| ||| || || Sbjct 242 ATAAATAATA TAAGTTTTTG ATTATTACCT CCAAGGGTTT TTTTGTTAAT TAGTAGTATA TTTATTGGAT CTGGAACTGG Query 323 TACTGGGTGG ACTATTTATC CTCCTTTATC TGGAAATTTA TTTCATAGAA GATCTTCAGT CGATTTATCA ATTTTTAGAC ||| || || ||| |||||| |||||||||| | ||||||| | |||||| | |||| || |||||||| |||||| Sbjct 322 TACAGGTTGA ACTGTTTATC CTCCTTTATC TTCAAATTTA TCTCATAGTG GTCCTTCTGT AGATTTATCT ATTTTTTCTT Query 403 TTCATATTGC TGGTATAAGA TCTATTATAG GTTCAATTAA TTTTATTTCT ACTGTTTTAA ATATAAAAAT TTATAGGTTT | ||||| || || | || ||||||| |||||||||| |||||||| | || |||||| |||||||||| ||||| || Sbjct 402 TACATATAGC GGGGGTTTCT TCAATTATAG GTTCAATTAA TTTTATTTGT ACAATTTTAA ATATAAAAAT TTATAAAATT Query 483 GAATTAATTC CTTTATTTGC TTGATCTGTT TTATTGACTG CTATTTTATT ATTATTAGCT TTACCTGTAT TAGCAGGGGC || ||||||| |||||||||| ||||||| | ||||| ||| | |||||||| ||||||| | |||||||| | ||||||| || Sbjct 482 GAGTTAATTC CTTTATTTGC TTGATCTATA TTATTAACTA
         CAATTTTATT ATTATTATCA TTACCTGTTT TAGCAGGAGC Query 563 TATTACAATA TTATTGTTTG ACCGAAATTT GAATACATCA TTTTTTGATC CTGCCGGGGG TGGGGATCCA ATTTTGTTTC ||||| ||| ||||| |||| | |||||||| ||||| || |||||||||| || | || || ||||||||| ||||| | || Sbjct 562 AATTACTATA TTATTATTTG ATCGAAATTT AAATACTTCT TTTTTTGATC CTTCTGGAGG NGGGGATCCA ATTTTATATC Query 643 AACATTTATT T |||||||||| | Sbjct 642 AACATTTATT T'
+      rank: 7
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1387,11 +1388,11 @@ components:
         - No data
       - - Species
         - Hymenoptera sp. BOLD:ACC3882
-      rank: 29
     - accession: MF956372
       alignment: 'HSP 1/1 Alignment length: 620 Identity: 84% E-value: 5.9657e-120 Bitscore: 436.59 Query 36 ATTTTTGGAT TGTCATTAAG AATAATAATT CGTTTGGAAT TAGGTTCTCC TGGATCTTTA ATTGGCAATG ATCAAATTTA ||||| |||| | ||| | || |||||| ||| ||||| |||| |||| |||| || |||||| ||||| |||| |||||||||| Sbjct 01 ATTTTAGGAT TATCAATGAG AATAATTATT CGTTTAGAAT TAGGAACTCC AGGTTCTTTA ATTGGAAATG ATCAAATTTA Query 116 TAATTCTATT GTAACGGCTC ATGCTTTTAT TATAA--TTT TTTTTTGTAA TACCAGTGAT AATAGGGGG- TTTGGGAATT |||||| ||| |||||| ||| |||| |||| |||| ||| |||||||| | ||||||| || ||| || || ||||| |||| Sbjct 081 TAATTCAATT GTAACGACTC ATGCATTTAC AATAATTTTT TTTTTTGTTA TACCAGTAAT AATGGGTGGA TTTGGTAATT Query 196 ATTTGGTTCC TTTAATTTTA GG-GTCTCCT GATATAGCAT TTCCTCGGAT AAATAATATA AGTTTTTGAT TGTTAATTCC |||| |||| || ||||| || || ||| |||||||||| ||||||| || |||||||||| || ||||||| | ||| ||| Sbjct 161 ATTTAATTCC ATTGTTTTTA GGTGT-TCCG GATATAGCAT TTCCTCGAAT AAATAATATA AGATTTTGAT TATTACCTCC Query 276 AAGAATTATA TTATTAATTT CTAGAATATT TGTTGGTAGT GGTACAGGTA
         CTGGGTGGAC TATTTATCCT CCTTTATCTG |||||||||| |||||||||| |||||||||| | |||| || ||||| || | |||| || || | | ||||| |||||||| | Sbjct 241 AAGAATTATA TTATTAATTT CTAGAATATT TATTGGAAGA GGTACGGGAA CTGGATGAAC TGTATATCCA CCTTTATCAG Query 356 GAAATTTATT TCATAGAAGA TCTTCAGTCG ATTTATCAAT TTTTAGACTT CATATTGCTG GTATAAGATC TATTATAGGT ||||||||| ||| | | | ||||| | |||||||||| |||| | |||||||||| | ||| || |||||||||| Sbjct 321 GAAATTTATC ACATGGTGGT CCATCAGTAG ATTTATCAAT TTTTTCTTTA CATATTGCTG GAATATCTTC TATTATAGGT Query 436 TCAATTAATT TTATTTCTAC TGTTTTAAAT ATAAAAAT-T TATAGGTTTG AATTAATTCC TTTATTTGCT TGATCTGTTT |||||||||| ||||||| || |||||||| |||||| | | || | | |||| ||||| |||||||| | ||| | | | Sbjct 401 TCAATTAATT TTATTTCAAC AATTTTAAAT ATAAAATTAT TAAAAATAGA AATT-ATTCC TTTATTTGGT TGAGCAATAT Query 516 TATTGACTGC TATTTTATTA TTATTAGCTT TACCTGTATT AGCAGGGGCT ATTACAATAT TATTGTTTGA CCGAAATTTG |||| || || |||||||||| |||||| | | ||||||| || ||| |||||| ||||| |||| |||||||||| |||||||| Sbjct 481 TATTAACAGC TATTTTATTA TTATTATCAT
         TACCTGTTTT AGCTGGGGCT ATTACTATAT TATTGTTTGA TCGAAATTTA Query 596 AATACATCAT TTTTTGATCC TGCCGGGGGT GGGGATCCAA TTTTGTTTCA ACATTTATTT ||||| |||| |||||||||| || || ||| || ||||||| |||| | ||| |||||||||| Sbjct 561 AATACTTCAT TTTTTGATCC CGCAGGAGGT GGAGATCCAA TTTTATATCA ACATTTATTT'
+      rank: 116
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1409,10 +1410,10 @@ components:
         - Didactyliocerus
       - - Species
         - Didactyliocerus dispar
-      rank: 123
     - accession: MH928724
       alignment: 'HSP 1/1 Alignment length: 512 Identity: 84% E-value: 1.80969e-98 Bitscore: 365.228 Query 102 AATGATCAAA TTTATAATTC TATTGTAACG GCTCATGCTT TTATTATAA- -TTTTTTTTT GTAATACCAG TGATAATAGG |||||||||| |||||||||| |||||||| | |||||||| ||||||||| ||||||||| |||||||||| | |||||||| Sbjct 044 AATGATCAAA TTTATAATTC AATTGTAACA GTTCATGCTT TTATTATAAT TTTTTTTTTT GTAATACCAG TAATAATAGG Query 182 -GGGTTTGGG AATTATTTGG TTCCTTTAAT TTTAGG-GTC TCCTGATATA GCATTTCCTC GGATAAATAA TATAAGTTTT || ||||| |||||||| | |||||||||| |||| || |||||||||| |||||||||| | |||||||| |||||| ||| Sbjct 124 TGGTTTTGGT AATTATTTNG TTCCTTTAAT AATAGGAGT- TCCTGATATA GCATTTCCTC GTATAAATAA TATAAGATTT Query 262 TGATTGTTAA TTCCAAGAAT TATATTATTA ATTTCTAGAA TATTTGTTGG TAGTGGTACA GGTACTGGGT GGACTATTTA ||||| ||| | |||||||| |||||||||| |||||||||| ||||| |||| | || ||| || || || | | || |||| Sbjct 204 TGATTATTAT TACCAAGAAT TATATTATTA ATTTCTAGAA TATTTATTGG TTTAGGNACA GGAACAGGTT GAACNGTTTA Query 342 TCCTCCTTTA TCTGGAAATT TATTTCATAG AAGATCTTCA GTCGATTTAT
         CAATTTTTAG ACTTCATATT GCTGGTATAA |||||||||| ||| ||| | | |||||| | | | || || ||||||| | |||||| | |||||| ||||| | Sbjct 284 TCCTCCTTTA TCTTATAATA TTTCTCATAG AGGTCCATCT GTTGATTTAT CTATTTTTTC TTTACATATT GCTGGAGTTT Query 422 GATCTATTAT AGGTTCAATT AATTTTATTT CTACTGTTTT AAATATAAAA ATTTATAGGT TTGAATTAAT TCCTTTATTT |||||||| || |||||| |||||||||| ||||| |||| |||||||||| | | || | | ||| | | | |||||||| Sbjct 364 CTTCTATTAT AGCATCAATT AATTTTATTT CTACTATTTT AAATATAAAA TTGTTTAAAT TAGAAAAAGT TACTTTATTT Query 502 GCTTGATCTG TTTTATTGAC TGCTATTTTA TTATTATTAG CTTTACCTGT ATTAGCAGGG GCTATTACAA TATTATTGTT ||||||| | ||||||| || |||||| ||||||||| |||||||||| ||||||||| |||||||| | ||||||| || Sbjct 444 TGTTGATCTA TAATATTGAC AGCAATTTTA TTATTATTAT CTTTACCTGT ATTAGCAGGA GCTATTACTA TATTATTATT Query 582 TGACCGAAAT TTGAATACAT CATTTTTTGA TC ||| || ||| || ||||| | |||||||||| || Sbjct 524 TGATCGTAAT TTAAATACTT CATTTTTTGA TC'
+      rank: 351
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1430,11 +1431,11 @@ components:
         - No data
       - - Species
         - Mymaridae sp. INDOBIOSYS-CCDB25313-H04
-      rank: 154
     - accession: PV944215
       alignment: 'HSP 1/1 Alignment length: 651 Identity: 83.89999999999999% E-value: 2.542e-125 Bitscore: 454.43 Query 3 ATTTTATATT TTATTTTTGG TATGTGGTCT GGGATTTTTG GATTGTCATT AAGAATAATA ATTCGTTTGG AATTAGGTTC |||||||||| |||||||||| || || | || ||||| | | || ||| | ||| |||| |||||||| | |||||||| Sbjct 16 ATTTTATATT TTATTTTTGG AATATGAGCA GGAATTTTAG GTTTATCAAT AAGGTTAATT ATTCGTTTAG AATTAGGTAA Query 83 TCCTGGATCT TTAATTGGCA ATGATCAAAT TTATAATTCT ATTGTAACGG CTCATGCTTT TATTATAA-- TTTTTTTTTG |||||| ||| |||||||| | |||||||||| |||||||||| |||||||| ||||||||| || ||||| |||||||||| Sbjct 96 TCCTGGTTCT TTAATTGGTA ATGATCAAAT TTATAATTCT ATTGTAACTA GTCATGCTTT TACTATAATT TTTTTTTTTG Query 163 TAATACCAGT GATAATAGGG GG-TTTGGGA ATTATTTGGT TCCTTTAATT TTAGGGTCTC CTGATATAGC ATTTCCTCGG | |||||||| ||||||||| || ||||| | ||||||| | ||||||||| | || |||| | |||||||| ||||||||| Sbjct 176 TTATACCAGT AATAATAGGG GGATTTGGAA ATTATTTAAT TCCTTTAATA CTTGGTTCTC CAGATATAGC ATTTCCTCGA Query 243 ATAAATAATA TAAGTTTTTG ATTGTTAATT CCAAGAATTA TATTATTAAT
         TTCTAGAATA TTTGTTGGTA GTGGTACAGG |||||||||| |||||||||| ||||||| | |||||| | | ||||||| | || || ||| ||| |||||| |||||| || Sbjct 256 ATAAATAATA TAAGTTTTTG ATTGTTACCT CCAAGATTAA TATTATTGTT GTCAAGTATA TTTATTGGTA TTGGTACTGG Query 323 TACTGGGTGG ACTATTTATC CTCCTTTATC TGGAAATTTA TTTCATAGAA GATCTTCAGT CGATTTATCA ATTTTTAGAC |||||| || ||| |||||| |||||||||| | ||||||| | ||||| | |||| || ||||||||| |||||| Sbjct 336 TACTGGTTGA ACTGTTTATC CTCCTTTATC TTTAAATTTA TCACATAGGG GGCCTTCTGT TGATTTATCA ATTTTTTCTT Query 403 TTCATATTGC TGGTATAAGA TCTATTATAG GTTCAATTAA TTTTATTTCT ACTGTTTTAA ATATAAAAAT TTATAGGTTT | |||||||| |||| | || ||||||| |||||||||| |||||||| | || |||||| |||||||||| ||||| || Sbjct 416 TACATATTGC TGGTCTTTCT TCAATTATAG GTTCAATTAA TTTTATTTGT ACAATTTTAA ATATAAAAAT TTATAAAATT Query 483 GAATTAATTC CTTTATTTGC TTGATCTGTT TTATTGACTG CTATTTTATT ATTATTAGCT TTACCTGTAT TAGCAGGGGC ||| ||| |||||||| | ||| || | ||||| |||| |||||||||| ||||||| || |||||||| | ||||||| || Sbjct 496 GAAAATATTT CTTTATTTTC TTGGGCTATA TTATTAACTG
         CTATTTTATT ATTATTATCT TTACCTGTTT TAGCAGGTGC Query 563 TATTACAATA TTATTGTTTG ACCGAAATTT GAATACATCA TTTTTTGATC CTGCCGGGGG TGGGGATCCA ATTTTGTTTC ||||| ||| |||| |||| | || ||||| ||||| || |||||||||| |||| || || ||| |||||| ||||| | || Sbjct 576 AATTACTATA CTATTATTTG ATCGTAATTT AAATACTTCT TTTTTTGATC CTGCTGGTGG TGGTGATCCA ATTTTATATC Query 643 AACATTTATT T |||||||||| | Sbjct 656 AACATTTATT T'
+      rank: 68
       taxonomy:
       - - Domain
         - No data
@@ -1452,10 +1453,10 @@ components:
         - No data
       - - Species
         - No data
-      rank: 163
     - accession: OQ302715
       alignment: 'HSP 1/1 Alignment length: 437 Identity: 83.8% E-value: 2.25249e-79 Bitscore: 301.796 Query 152 TTTTTTTTGT AATACCAGTG ATAATAGGGG G-TTTGGGAA TTATTTGGTT CCTTTAATTT TAGGGTCTCC TGATATAGCA |||||||||| |||||| || |||||||||| | || || || || ||| || |||||||||| ||||| ||| ||||||||| Sbjct 001 TTTTTTTTGT AATACCTGTA ATAATAGGGG GATTCGGAAA TTTTTTAATT CCTTTAATTT TAGGGGTTCC TGATATAGCT Query 232 TTTCCTCGGA TAAATAATAT AAGTTTTTGA TTGTTAATTC CAAGAATTAT ATTATTAATT TCTAGAATAT TTGTTGGTAG ||||| || | | |||||||| ||| |||||| || ||||||| | || | || ||| || ||| || ||||||| ||| |||| Sbjct 081 TTTCCACGAA TGAATAATAT AAGATTTTGA TTATTAATTC CTAGGCTGAT ATTGTTGATT TCAAGAATAT TTGCAGGTAA Query 312 TGGTACAGGT ACTGGGTGGA CTATTTATCC TCCTTTATCT GGAAATTTAT TTCATAGAAG ATCTTCAGTC GATTTATCAA |||||| ||| ||||| || | | ||||||| ||||||||| || ||||||| |||||| | | ||||| |||||||||| Sbjct 161 TGGTACTGGT ACTGGTTGAA CAGTTTATCC TCCTTTATCA GGTAATTTAT CACATAGAGG TCCATCAGTT GATTTATCAA Query 392 TTTTTAGACT TCATATTGCT GGTATAAGAT CTATTATAGG TTCAATTAAT
         TTTATTTCTA CTGTTTTAAA TATAAAAATT ||||| | | |||||||| || |||||| |||||||||| |||||||||| |||||||||| | | ||||| ||||||| || Sbjct 241 TTTTTTCATT ACATATTGCA GGAGTAAGAT CTATTATAGG TTCAATTAAT TTTATTTCTA CAATCTTAAA TATAAAAGTT Query 472 TATAGGTTTG AATTAATTCC TTTATTTGCT TGATCTGTTT TATTGACTGC TATTTTATTA TTATTAGCTT TACCTGTATT |||| ||| || ||||||| |||||||||| ||||| | | |||| || | ||||||| | |||||| ||| |||||||||| Sbjct 321 TATAAAATTG AAGTAATTCC TTTATTTGCT TGATCAATAT TATTAACAAC TATTTTACTT TTATTATCTT TACCTGTATT Query 552 AGCAGGGGCT ATTACAATAT TATTGTTTGA CCGAAAT ||| || || ||||| |||| | || ||||| |||||| Sbjct 401 AGCTGGTGCA ATTACTATAT TGTTATTTGA TCGAAAT'
+      rank: 482
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1473,11 +1474,11 @@ components:
         - Tetramesa
       - - Species
         - Tetramesa sp. 12 CVS-2023a
-      rank: 226
     - accession: KR805667
       alignment: 'HSP 1/1 Alignment length: 593 Identity: 83.1% E-value: 7.42542e-101 Bitscore: 373.158 Query 3 ATTTTATATT TTATTTTTGG TATGTGGTCT GGGATTTTTG GATTGTCATT AAGAATAATA ATTCGTTTGG AATTAGGTTC |||||||||| |||||||||| ||||||| | || ||||| | |||| ||||| ||| ||||| ||||| | | ||||||| Sbjct 1 ATTTTATATT TTATTTTTGG TATGTGGGCC GGTATTTTGG GATTATCATT AAGTATAATT ATTCGAATAG AATTAGGAAA Query 83 TCCTGGATCT TTAATTGGCA ATGATCAAAT TTATAATTCT ATTGTAACGG CTCATGCTTT TATTATAATT T--TTTTTTG |||||| || |||||||| | ||||||| || ||||||| | |||||||| |||||||||| |||||||||| | ||||||| Sbjct 81 TCCTGGCTCA TTAATTGGAA ATGATCAGAT TTATAATAGT ATTGTAACTA CTCATGCTTT TATTATAATT TTCTTTTTTG Query 163 TAATACCAGT GATAATAGGG GG-TTTGGGA ATTATTTGGT TCCTTTAATT TTAGG-GTCT CCTGATATAG CATTTCCTCG | ||||| || ||||||||| || ||||| | ||| ||| | |||| || || ||||| ||| || ||||||| | |||||||| Sbjct 161 TTATACCGGT TATAATAGGG GGTTTTGGTA ATTTTTTAAT TCCTATATTT TTAGGAGTC- CCGGATATAG CTTTTCCTCG Query 243 GATAAATAAT ATAAGTTTTT GATTGTTAAT TCCAAGAATT ATATTATTAA TTTCTAGAAT
         ATTTGTTGG- T-AGTGGTAC ||||||||| ||||| |||| | || ||| ||| |||||| |||||||||| |||||||||| |||| |||| | || || || Sbjct 241 AATAAATAAT ATAAGATTTT GGTTATTACC TCCTAGAATT ATATTATTAA TTTCTAGAAT ATTTATTGGC TCAG-GG-AC Query 323 AGGTACTGGG TGGACTATTT ATCCTCCTTT ATCTGGAAAT TTATTTCATA GAAGATCTTC AGTCGATTTA TCAATTTTTA ||| ||||| || || | | |||| ||||| |||| |||| ||| ||||| || || |||| || |||||| ||||||||| Sbjct 321 AGGGACTGGA TGAACAGTAT ATCCACCTTT ATCTTCAAAT TTAGCTCATA GAGGACCTTC TGTAGATTTA TCAATTTTTT Query 403 GACTTCATAT TGCTGGTATA AGATCTATTA TAGGTTCAAT TAATTTTATT TCTACTGTTT TAAATATAAA AATTTATAGG | | || | || ||| || || || |||| |||||||||| |||||||||| | || ||| |||||||||| | | |||| Sbjct 401 CATTACACTT AGCAGGTGTA AGGTCAATTA TAGGTTCAAT TAATTTTATT ACAACAATTT TAAATATAAA ATTATATAAA Query 483 TTTGAATTAA TTCCTTTATT TGCTTGATCT GTTTTATTGA CTGCTATTTT ATTATTATTA GCTTTACCTG TATTAGCAGG ||||| | | |||||||||| ||||||||| | ||||| | | || ||||| |||||||||| | ||||| | |||||||||| Sbjct 481 ATTGAAATTA TTCCTTTATT TGCTTGATCA ATGTTATTAA
         CAGCAATTTT ATTATTATTA TCATTACCAG TATTAGCAGG Query 563 GGCTATTACA ATATTATTGT TTGACCGAAA TTT || |||||| |||||||| | |||| || || ||| Sbjct 561 AGCAATTACA ATATTATTAT TTGATCGTAA TTT'
+      rank: 333
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1495,11 +1496,11 @@ components:
         - No data
       - - Species
         - Eulophidae sp. BOLD-2016
-      rank: 337
     - accession: NC_082111
       alignment: 'HSP 1/1 Alignment length: 653 Identity: 82.39999999999999% E-value: 1.20381e-102 Bitscore: 379.104 Query 1 GTATTTTATA TTTTATTTTT GGTATGTGGT CTGGGATTTT TGGATTGTCA TTAAGAATAA TAATTCGTTT GGAATTAGGT |||||||||| |||||||||| || || || |||| |||| || | || |||||||||| |||||||||| |||||||| Sbjct 6307 GTATTTTATA TTTTATTTTT GGGATATGAG CTGGAGTTTT AGGTCTTTCT TTAAGAATAA TAATTCGTTT AGAATTAGGA Query 81 TCTCCTGGAT CTTTAATTGG CAATGATCAA ATTTATAATT CTATTGTAAC GGCTCATGCT TTTATTATAA TTTTTTTTT- | |||||| | |||||||| |||||| || |||||||||| ||||||| || |||||||| |||||||||| ||||||||| Sbjct 6387 AATTCTGGAT CATTAATTGG CAATGACCAG ATTTATAATT CTATTGTTAC TACTCATGCT TTTATTATAA TTTTTTTTTT Query 161 -GTAATACCA GTGATAATAG GGGG-TTTGG GAATTATTTG GTTCCTTTAA TTTTAGGGTC TCCTGATATA GCATTTCCTC || ||||| || ||||||| |||| ||||| |||||||| ||||||||| || |||| |||||||||| || ||||| | Sbjct 6467 TGTTATACCT GTAATAATAG GGGGATTTGG AAATTATTTA ATTCCTTTAA TTATAGGAAT TCCTGATATA GCTTTTCCAC Query 241 GGATAAATAA TATAAGTTTT TGATTGTTAA TTCCAAGAAT TATATTATTA
         ATTTCTAGAA TATTTGTTGG TAGTGGTACA | |||||||| |||||| ||| ||||| ||| ||||||||| |||||||||| |||||||||| ||||| |||| | |||||| Sbjct 6547 GAATAAATAA TATAAGATTT TGATTATTAC CTCCAAGAAT TATATTATTA ATTTCTAGAA TATTTATTGG TTTAGGTACA Query 321 GGTACTGGGT GGACTATTTA TCCTCCTTTA TCTGGAAATT TATTTCATAG AAGATCTTCA GTCGATTTAT CAATTTTTAG || || || | | || |||| |||||||||| ||| |||| | | ||||| | | ||||| || ||||| | | |||||| Sbjct 6627 GGAACAGGTT GAACAGTTTA TCCTCCTTTA TCTTTAAATG TTTCTCATAT AGGTCCTTCA GTGGATTTGT CTATTTTTTC Query 401 ACTTCATATT GCTGGTATAA GATCTATTAT AGGTTCAATT AATTTTATTT CTACTGTTTT AAATATAAAA ATTTATAGGT | ||| || |||||||| ||||||||| || |||||| |||||||||| |||| |||| |||||||||| ||| || Sbjct 6707 TTTACATGTT GCTGGTATTT CATCTATTAT AGCGTCAATT AATTTTATTT CTACAATTTT AAATATAAAA CTTTTTAAAA Query 481 TTGAATTAAT TCCTTTATTT GCTTGATCTG TTTTATTGAC TGCTATTTTA TTATTATTAG CTTTACCTGT ATTAGCAGGG ||||||| || |||||| ||| |||||||| | | || || |||||||| ||| | ||| ||||||| || ||||| || Sbjct 6787 TTGAATTTAT TCCTTTGTTT GCTTGATCAA TACTTTTAAC
         AGCTATTTTG TTACTTTTAT CTTTACCAGT TTTAGCTGGT Query 561 GCTATTACAA TATTATTGTT TGACCGAAAT TTGAATACAT CATTTTTTGA TCCTGCCGGG GGTGGGGATC CAATTTTGTT || ||||| | ||||||| || ||| || ||| || ||||| | | ||||| || |||| || ||||| |||| ||||||| | Sbjct 6867 GCAATTACTA TATTATTATT TGATCGTAAT TTTAATACTT CTTTTTTCGA TCCTATGGGT GGTGGCGATC CAATTTTATA Query 641 TCAACATTTA TTT |||||||||| ||| Sbjct 6947 TCAACATTTA TTT'
+      rank: 311
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1517,10 +1518,10 @@ components:
         - Blastothrix
       - - Species
         - Blastothrix speciosa
-      rank: 426
     - accession: KR792764
       alignment: 'HSP 1/1 Alignment length: 535 Identity: 82.39999999999999% E-value: 2.33916e-82 Bitscore: 311.707 Query 50 ATTAAGAATA ATAATTCGTT TGGAATTAGG TTCTCCTGGA TCTTTAATTG GCAATGATCA AATTTATAAT TCTATTGTAA ||||||||| ||||||| | | |||||||| ||||||| |||||||||| | |||||||| |||||||||| ||| | || | Sbjct 49 ATTAAGAATT TTAATTCGAT TAGAATTAGG AAATCCTGGA TCTTTAATTG GAAATGATCA AATTTATAAT TCTTTAGTTA Query 130 CGGCTCATGC TTTTATTATA ATTTTTTTTT --GTAATACC AGTGATAATA GG-GGGTTTG GGAATTATTT GGTTCCTTTA | |||||||| || |||||| |||||||||| || ||||| || |||||| || || |||| |||| ||||| |||| || Sbjct 129 CAGCTCATGC ATTCATTATA ATTTTTTTTT TCGTTATACC TGTAATAATA GGAGGATTTG GGAACTATTT AATTCCAATA Query 210 ATTTTAGGGT CTCCTGATAT AGCATTTCCT CGGATAAATA ATATAAGTTT TTGATTGTTA ATTCCAAGAA TTATATTATT ||| |||| ||||||||| ||| |||||| || ||||||| ||||||| || |||||| ||| ||| |||| |||||||||| Sbjct 209 ATTATAGGTA TTCCTGATAT AGCTTTTCCT CGAATAAATA ATATAAGATT TTGATTATTA CCTCCCAGAA TTATATTATT Query 290 AATTTCTAGA ATATTTGTTG GTAGTGGTAC AGGTACTGGG
         TGGACTATTT ATCCTCCTTT ATCTGGAAAT TTATTTCATA |||||||||| |||||||||| | ||| || ||| || || |||||| ||| |||| ||||| |||| ||| |||| ||||| Sbjct 289 AATTTCTAGA ATATTTGTTG GATCTGGAAC AGGGACAGGT TGGACTGTTT ATCCACCTTT ATCTTCTAAT TTATCTCATA Query 370 GAAGATCTTC AGTCGATTTA TCAATTTTTA GACTTCATAT TGCTGGTATA AGATCTATTA TAGGTTCAAT TAATTTTATT | || | || ||| |||||| ||||||||| | ||||| ||| || ||| ||| |||| |||| || || |||||||||| Sbjct 369 TAGGACCATC AGTAGATTTA TCAATTTTTT CTTTACATAT TGCAGGAATA TCATCAATTA TAGGATCTAT TAATTTTATT Query 450 TCTACTGTTT TAAATATAAA AATTTATAGG TTT-GAATTA ATTCCTTTAT TTGCTTGATC TGTTTTATTG ACTGCTATTT || || ||| |||||||||| ||||| || | |||| | | ||||||| |||||||| | | ||||| || || |||| Sbjct 449 TCAACAATTT TAAATATAAA AATTTNTAAA TCAAGAAT-A TTACCTTTAT TTGCTTGAGC AATATTATTA ACAGCAATTT Query 530 TATTATTATT AGCTTTACCT GTATTAGCAG GGGCTATTAC AATATTATTG TTTGA |||||||||| | || | ||| |||||||||| | || || || |||||||| ||||| Sbjct 529 TATTATTATT ATCTCTTCCT GTATTAGCAG GAGCAATCAC TATATTATTA TTTGA'
+      rank: 467
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1538,11 +1539,11 @@ components:
         - Copidosoma
       - - Species
         - Copidosoma floridanum
-      rank: 439
     - accession: JQ756569
       alignment: 'HSP 1/1 Alignment length: 630 Identity: 82.1% E-value: 6.88537e-95 Bitscore: 353.335 Query 10 ATTTTATTTT TGGTATGTGG TCTGGGATTT TTGGATTGTC ATTAAGAATA ATAATTCGTT TGGAATTAGG TTCTCCTGGA |||||||||| ||| ||||| || || ||| | ||| | || |||||||||| ||||||| | | |||||||| |||||| Sbjct 01 ATTTTATTTT TGGAATGTGA TCAGGAATTA TAGGACTATC ATTAAGAATA TTAATTCGAT TAGAATTAGG AAATCCTGGT Query 90 TCTTTAATTG GCAATGATCA AATTTATAAT TCTATTGTAA CGGCTCATGC TTTTATTATA ATTTTTTTTT --GTAATACC || ||||||| | |||||||| |||||||||| |||||||||| | |||||||| |||| ||| |||||||||| |||||||| Sbjct 81 TCATTAATTG GAAATGATCA AATTTATAAT TCTATTGTAA CTGCTCATGC ATTTACAATA ATTTTTTTTT TCGTAATACC Query 170 AGTGATAATA GGGGG-TTTG GGAATTATTT GGTTCCTTTA ATTTTAGGGT CTCCTGATAT AGCATTTCCT CGGATAAATA || ||||| || || |||| | |||||||| |||| || ||| |||| |||| ||||| ||| |||||| || ||||||| Sbjct 161 TGTAATAATG GGAGGATTTG GTAATTATTT AATTCCAATA ATTATAGGTG CTCCAGATAT AGCTTTTCCT CGAATAAATA Query 250 ATATAAGTTT TTGATTGTTA ATTCCAAGAA TTATATTATT AATTTCTAGA ATATTTGTTG
         GTAGTGGTAC AGGTACTGGG ||||||| || |||||| ||| ||| |||| | || ||||| |||| ||||| |||||| ||| | | ||||| ||||||||| Sbjct 241 ATATAAGATT TTGATTATTA CCTCCTAGAA TAATTTTATT AATTGCTAGA ATATTTATTG GAACAGGTAC TGGTACTGGG Query 330 TGGACTATTT ATCCTCCTTT ATCTGGAAAT TTATTTCATA GAAGATCTTC AGTCGATTTA TCAATTTTTA GACTTCATAT || ||||||| | |||||||| |||| ||| ||| |||| || | | || ||| |||||| || |||||| | ||||| Sbjct 321 TGAACTATTT AYCCTCCTTT ATCTTCTAAT TTAGCTCATG GAGGTCCATC AGTAGATTTA TCTATTTTTT CTTTACATAT Query 410 TGCTGGTATA AGATCTATTA TAGGTTCAAT TAATTTTATT TCTACTGTTT TAAATATAAA AATTTATAGG TTTGAATTAA |||||| ||||||| |||| || || |||||||||| |||| || |||||||||| | |||||| || ||| || Sbjct 401 TGCTGGRGCT TCCTCTATTA TAGGATCTAT TAATTTTATT AGTACTATTA TAAATATAAA ARTTTATAAA TT--AATAAA Query 490 T-T-CCTTTA TTTGCTTGAT CTGTTTTATT GACTGCTATT TTATTATTAT TAGCTTTACC TGTATTAGCA GGGGCTATTA | | |||||| || | ||| | || ||||| || || ||| |||||||||| |||| ||||| || |||||| || ||||||| Sbjct 481 TATTCCTTTA TTATCATGAG CAGTATTATT AACAGCAATT TTATTATTAT
         TAGCATTACC AGTTTTAGCA GGTGCTATTA Query 570 CAATATTATT GTTTGACCGA AATTTGAATA CATCATTTTT TGATCCTGCC GGGGGTGGGG ATCCAATTTT | |||||||| ||||| ||| ||||| |||| | |||||||| ||||||||| ||||| || | |||||||||| Sbjct 561 CTATATTATT ATTTGATCGA AATTTAAATA CTTCATTTTT TGATCCTGCT GGGGGAGGTG ATCCAATTTT'
+      rank: 390
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1560,11 +1561,11 @@ components:
         - Seres
       - - Species
         - Seres solweziensis
-      rank: 458
     - accession: MZ384697
       alignment: 'HSP 1/1 Alignment length: 566 Identity: 81.6% E-value: 2.16903e-76 Bitscore: 291.885 Query 46 TGTCATTAAG AATAATAATT CGTTTGGAAT TAGGTTCTCC TGGATCTTTA ATTGGCAATG ATCAAATTTA TAATTCTATT ||||| |||| |||||| ||| || | |||| |||| ||| ||||| || ||||| |||| |||||||||| |||||||||| Sbjct 09 TGTCAATAAG AATAATTATT CGAATAGAAT TAGGAAATCC AGGATCAATA ATTGGAAATG ATCAAATTTA TAATTCTATT Query 126 GTAACGGCTC ATGCTTTTAT TATAA--TTT TTTTTTGTAA TACCAGTGAT AATA-GGGGG TTTGGGAATT ATTTGGTTCC ||||| ||| ||||||||| |||| ||| |||||||||| |||| || || |||| ||||| |||||||||| |||| |||| Sbjct 089 GTAACTACTC ATGCTTTTAC AATAATTTTT TTTTTTGTAA TACCTGTAAT AATAGGGGGG TTTGGGAATT ATTTAATTCC Query 206 TTTAATTTTA GG-GTCTCCT GATATAGCAT TTCCTCGGAT AAATAATATA AGTTTTTGAT TGTTAATTCC AAGAATTATA | |||| || || || |||| || ||||| | | ||||| || |||||||||| || ||||||| | ||| || ||| | ||| Sbjct 169 TATAATAATA GGTGT-TCCT GACATAGCTT TCCCTCGAAT AAATAATATA AGATTTTGAT TATTACCCCC TAGATTAATA Query 286 TTATTAATTT CTAGAATATT TGTTGGTAGT GGTACAGGTA CTGGGTGGAC
         TATTTATCCT CCTTTATCTG GAAATTTATT |||||| | | |||||||||| | ||||||| || || || | |||| || || | |||||| || ||||| ||||||||| Sbjct 249 TTATTATTAT CTAGAATATT TATTGGTAGA GGGACTGGAA CTGGATGAAC AGTATATCCT CCATTATCAA GAAATTTATC Query 366 TCATAGAAGA TCTTCAGTCG ATTTATCAAT TTTTAGACTT CATATTGCTG GTATAAGATC TATTATAGGT TCAATTAATT |||||| || | || || | |||||||||| |||| ||| |||||||| | | || ||| ||||||| | |||||||| | Sbjct 329 TCATAGGGGA CCATCTGTTG ATTTATCAAT TTTTTCTCTT CATATTGCCG GAGTATCATC AATTATAGCT TCAATTAACT Query 446 TTATTTCTAC TGTTTTAAAT ATAAAAATTT ATAGGTTTGA ATTAATTCCT TTATTTGCTT GATCTGTTTT ATTGACTGCT |||||||||| | || | ||| |||||||||| ||| || || | ||||| | |||||| | | |||| | | ||| || || Sbjct 409 TTATTTCTAC TATTATTAAT ATAAAAATTT ATAAATTAGA AATAATTTCC TTATTTTCAT GATCAATAAT ATTAACAGCA Query 526 ATTTTATTAT TATTAGCTTT ACCTGTATTA GCAGGGGCTA TTACAATATT ATTGTTTGAC CGAAATTTGA ATACATCATT ||||||||| | ||| | || ||| ||| || || ||||| | |||| ||||| ||| ||||| |||||||| | |||| ||||| Sbjct 489 ATTTTATTAC TTTTATCATT ACCAGTACTA
         GCTGGGGCAA TTACTATATT ATTATTTGAT CGAAATTTAA ATACTTCATT Query 606 TTTTGA |||||| Sbjct 569 TTTTGA'
+      rank: 498
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1582,11 +1583,11 @@ components:
         - Tetrastichus
       - - Species
         - Tetrastichus argutus
-      rank: 480
     - accession: MG337772
       alignment: 'HSP 1/1 Alignment length: 651 Identity: 81.39999999999999% E-value: 3.93818e-87 Bitscore: 327.565 Query 3 ATTTTATATT TTATTTTTGG TATGTGGTCT GGGATTTTTG GATTGTCATT AAGAATAATA ATTCGTTTGG AATTAGGTTC |||||||||| |||||||||| ||| || | || |||| | ||||||| | ||| |||| |||||||| | ||||||| Sbjct 2 ATTTTATATT TTATTTTTGG TATATGAGCA GGAGTTTTAG GATTGTCTAT AAGTTTAATT ATTCGTTTAG AATTAGGAAA Query 83 TCCTGGATCT TTAATTGGCA ATGATCAAAT TTATAATTCT ATTGTAACGG CTCATGCTTT TATTATAATT TTTTTTT--G |||||||||| |||||||| | |||||||||| |||||||||| |||||||| |||||||||| || |||||| ||||||| | Sbjct 82 TCCTGGATCT TTAATTGGGA ATGATCAAAT TTATAATTCT ATTGTAACTA CTCATGCTTT TACAATAATT TTTTTTTTCG Query 163 TAATACCAGT GATAATA-GG GGGTTTGGGA ATTATTTGGT TCCTTTAATT TTAGGGTCTC CTGATATAGC ATTTCCTCGG | |||||||| |||||| || |||||||||| ||| ||| | |||| |||| ||||| ||| ||||||| || |||||||| Sbjct 162 TTATACCAGT AATAATAGGG GGGTTTGGGA ATTTTTTAAT TCCTATAATA TTAGGAGCTC CTGATATGGC GTTTCCTCGA Query 243 ATAAATAATA TAAGTTTTTG ATTGTTAATT CCAAGAATTA TATTATTAAT
         TTCTAGAATA TTTGTTGGTA GTGGTACAGG || ||||||| | || ||||| |||||| ||||| | | |||||||||| ||| |||||| ||| |||||| ||| ||||| Sbjct 242 ATGAATAATA TGAGGTTTTG GTTGTTACCA CCAAGGTTAA TATTATTAAT TTCAAGAATA TTTATTGGTA CTGGGACAGG Query 323 TACTGGGTGG ACTATTTATC CTCCTTTATC TGGAAATTTA TTTCATAGAA GATCTTCAGT CGATTTATCA ATTTTTAGAC || ||||| ||| |||||| |||||||||| | ||||||| |||||| | ||||||| |||||||| |||||| Sbjct 322 GACAGGGTGA ACTGTTTATC CTCCTTTATC TTCAAATTTA GGGCATAGAG GTCCTTCAGT GGATTTATCT ATTTTTTCTT Query 403 TTCATATTGC TGGTATAAGA TCTATTATAG GTTCAATTAA TTTTATTTCT ACTGTTTTAA ATATAAAAAT TTATAGGTTT | |||||||| |||| || || |||| |||| ||||| ||||||| || || | | ||||||| | ||||| || Sbjct 402 TACATATTGC TGGTGCTTCT TCAATCATAG GTTCCATTAA TTTTATTAGG ACAATTATTA ATATAAAGAA TTATAAAATT Query 483 GAATTAATTC CTTTATTTGC TTGATCTGTT TTATTGACTG CTATTTTATT ATTATTAGCT TTACCTGTAT TAGCAGGGGC ||| ||| |||||||| | ||| || | ||||| |||| | |||||||| ||||| || | ||||||| ||||||| || Sbjct 482 GAAAATATTT CTTTATTTTC TTGGGCTATA TTATTAACTG CAATTTTATT
         GTTATTGTCT CTTCCTGTAT TAGCAGGAGC Query 563 TATTACAATA TTATTGTTTG ACCGAAATTT GAATACATCA TTTTTTGATC CTGCCGGGGG TGGGGATCCA ATTTTGTTTC ||||||||| | || |||| | |||||||| || |||||| |||||||| | || | ||||| |||||||| ||||| | || Sbjct 562 AATTACAATA CTTTTATTTG ATCGAAATTT AAACACATCA TTTTTTGACC CTTCAGGGGG AGGGGATCCT ATTTTATATC Query 643 AACATTTATT T |||||||||| | Sbjct 642 AACATTTATT T'
+      rank: 443
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1604,11 +1605,11 @@ components:
         - No data
       - - Species
         - Eulophidae sp. BIOUG25531-B07
-      rank: 483
     - accession: KM563236
       alignment: 'HSP 1/1 Alignment length: 609 Identity: 81.10000000000001% E-value: 2.16903e-76 Bitscore: 291.885 Query 3 ATTTTATATT TTATTTTTGG TATGTGGTCT GGGATTTTTG GATTGTCATT AAGAATAATA ATTCGTTTGG AATTAGGTTC ||||| |||| |||||||||| || || || ||| |||| | |||| || || ||| |||||| ||||| || | |||||||| Sbjct 2 ATTTTGTATT TTATTTTTGG AATATGATCA GGGTTTTTAG GATTATCTTT AAGNATAATA ATTCGATTAG AATTAGGTAA Query 83 TCCTGGATCT TTAATTGGCA ATGATCAAAT TTATAATTCT ATTGTAACGG CTCATGCTTT TATTATAA-- TTTTTTTTTG |||||| || || | || | |||||||||| ||||||||| ||||| || | |||||| || |||||||| |||||||||| Sbjct 82 TCCTGGTTCA TTTTTAGGTA ATGATCAAAT TTATAATTCA ATTGTTACAG TTCATGCATT TATTATAATT TTTTTTTTTG Query 163 TAATACCAGT GATAATAGG- GGGTTTGGGA ATTATTTGGT TCCTTTAATT TTAGG-GTCT CCTGATATAG CATTTCCTCG | |||||||| |||||||| || ||||| | ||||||| || || ||||| |||| || | |||||||||| | ||||| || Sbjct 162 TTATACCAGT AATAATAGGA GGTTTTGGTA ATTATTTAGT ACCATTAATA ATAGGAGT-T CCTGATATAG CTTTTCCACG Query 243 GATAAATAAT ATAAGTTTTT GATTGTTAAT TCCAAGAATT ATATTATTAA
         TTTCTAGAAT ATTTGTTGGT AGTGGTACAG ||||||||| |||||||||| |||| ||| | ||||||||| |||||||||| |||||||||| |||| ||||| || || | Sbjct 242 AATAAATAAT ATAAGTTTTT GATTATTATT ACCAAGAATT ATATTATTAA TTTCTAGAAT ATTTATTGGT TTAGGAACTG Query 323 GTACTGGGTG GACTATTTAT CCTCCTTTAT CTGGAAATTT ATTTCATAGA AGATCTTCAG TCGATTTATC AATTTTTAGA |||| || || ||| ||||| ||||| |||| || ||| | | |||||| || | |||| | ||||| || |||||| Sbjct 322 GTACGGGTTG AACTGTTTAT CCTCCATTAT CTTACAATAT TTCTCATAGT GGACCATCAG TAGATTTGTC TATTTTTTCT Query 403 CTTCATATTG CTGGTATAAG ATCTATTATA GGTTCAATTA ATTTTATTTC TACTGTTTTA AATATAAAAA TTTATAGGTT | ||||||| | || ||| || |||||| | ||||||| |||| ||| ||| |||| ||||||||| | | || || Sbjct 402 TTACATATTG CAGGAATATC TTCAATTATA GCATCAATTA ATTTCATTAT TACAATTTTG AATATAAAAT TATTTAAATT Query 483 TGAATTAATT CCTTTATTTG CTTGATCTGT TTTATTGACT GCTATTTTAT TATTATTAGC TTTACCTGTA TTAGCAGGGG ||| | || | |||||| |||||| | |||| ||| |||||||||| ||||||| | |||||||||| ||||| || | Sbjct 482 AGAAAAAGTT ACATTATTTT GTTGATCAAT AATATTAACT GCTATTTTAT
         TATTATTGTC TTTACCTGTA TTAGCTGGAG Query 563 CTATTACAAT ATTATTGTTT GACCGAAATT TGAATACATC ATTTTTTGA ||||||| || |||||| ||| || ||||||| | ||||| || ||||||||| Sbjct 562 CTATTACTAT ATTATTATTT GATCGAAATT TAAATACTTC ATTTTTTGA'
+      rank: 495
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1626,7 +1627,6 @@ components:
         - No data
       - - Species
         - Mymaridae sp. BOLD:ABV2812
-      rank: 499
 - id: tree_modal
   assertions:
   - id: title

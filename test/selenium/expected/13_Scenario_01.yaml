@@ -1,5 +1,5 @@
 sample_id: Scenario_01
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T04:07:13'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
@@ -178,7 +178,7 @@ components:
     value: '0'
   - id: matching_species_weak
     type: int
-    value: '0'
+    value: '118'
   - id: summary_rows
     type: exact
     value:
@@ -243,10 +243,10 @@ components:
     value: '0'
   - id: weak_hits
     type: int
-    value: '0'
+    value: '500'
   - id: lowest_hit
     type: float
-    value: '99.8'
+    value: '88.0'
   - id: analysis_settings
     type: exact
     value:
@@ -5709,14 +5709,17 @@ components:
       - '1296.89'
       - '0.00e+00'
       - 100.0%
-    - - '500'
-      - OR347306
-      - Spodoptera frugiperda isolate USAMNu1 mitochondrion, complete genome
-      - '659'
-      - 99.8%
-      - '1296.89'
+    - - '1000'
+      - GU676740
+      - Scolitantides orion voucher RVcoll.08-J662 cytochrome oxidase subunit 1 (COI) gene, partial cds; mitochondrial
+      - '658'
+      - 88.0%
+      - '676.444'
       - '0.00e+00'
-      - 100.0%
+      - 99.8%
+  - id: row_count
+    type: exact
+    value: 1000
   - id: selected_details
     type: exact
     value:
@@ -6160,9 +6163,6 @@ components:
       - - Species
         - Spodoptera frugiperda
       rank: 466
-  - id: row_count
-    type: exact
-    value: 500
 - id: tree_modal
   assertions:
   - id: title
@@ -6174,10 +6174,44 @@ components:
   - id: tree
     type: exact
     value:
-      present: true
+      canvas: true
       leaves:
+      - - HQ949223
+        - Parerastria castaneata HQ949223
+      - - HQ949224
+        - Parerastria castaneata HQ949224
+      - - HQ949225
+        - Parerastria castaneata HQ949225
+      - - JF784671
+        - Pantherodes conglomerata JF784671
+      - - JF784676
+        - Pantherodes conglomerata JF784676
+      - - KF261121
+        - Rachiplusia nu KF261121
+      - - KF972208
+        - Acrapex salmona KF972208
+      - - KU380809
+        - Eois ambarilla KU380809
+      - - MH850896
+        - Manga fuliginosa MH850896
+      - - MH850897
+        - Manga fuliginosa MH850897
       - - MT881730
         - Spodoptera exigua MT881730
+      - - OP160605
+        - Rachiplusia nu OP160605
+      - - OP160610
+        - Rachiplusia nu OP160610
+      - - OQ064169
+        - Paectes roseovincta OQ064169
+      - - OQ064200
+        - Paectes cristatrix OQ064200
+      - - OQ199890
+        - Lophoptera sp. OQ199890
+      - - OQ199984
+        - Paectes roseovincta OQ199984
+      - - OQ236075
+        - Lophoptera sp. OQ236075
       - - OR347055
         - Spodoptera frugiperda OR347055
       - - OR347106
@@ -6188,8 +6222,8 @@ components:
         - Spodoptera frugiperda OR347306
       - - PP230604
         - Spodoptera frugiperda PP230604
+      present: true
       query: true
-      canvas: true
 - id: toi_tab
   assertions:
   - id: toi_flag_text
