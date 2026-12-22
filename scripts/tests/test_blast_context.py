@@ -12,7 +12,9 @@ import yaml
 from scripts import p1_parse_blast as p1
 from Bio import SeqIO
 from Bio.Blast import NCBIXML
-from scripts.src.blast.parse_xml import parse_blast_xml, select_blast_hits
+from scripts.src.blast.parse_xml import (
+    parse_blast_xml, select_blast_hits, sort_by_identity,
+)
 from src.report import report
 from src.utils.config.schema import ConfigSchema
 from src.utils.config.mappings import PARAMS
@@ -50,7 +52,7 @@ class TestBlastContext(unittest.TestCase):
             cls.record = next(NCBIXML.parse(handle))
 
     def parse(self, identities, cap=2000, threshold=0.935):
-        """Parse a controlled set of alignments and check immutability."""
+        """Return selected hits by identity and FASTA in BLAST order."""
         record = copy.deepcopy(self.record)
         template = record.alignments[0]
         record.alignments = []
@@ -67,13 +69,21 @@ class TestBlastContext(unittest.TestCase):
             return_value=[record],
         ):
             complete, sequences = parse_blast_xml(XML)
+            self.assertEqual(
+                [hit['accession'] for hit in complete[0]['hits']],
+                [str(i) for i in range(len(identities))],
+            )
             before = copy.deepcopy(complete)
-            selected = select_blast_hits(
+            selected, fastas = select_blast_hits(
                 complete, sequences, cap, threshold
             )
             self.assertEqual(complete, before)
-            self.assertEqual(len(complete[0]['hits']), len(identities))
-            return selected
+            for query, records in zip(selected, fastas):
+                self.assertEqual(
+                    [hit['accession'] for hit in query['hits']],
+                    [record.id for record in records],
+                )
+            return [sort_by_identity(query) for query in selected], fastas
 
     def test_downstream_readers(self):
         """Verify explicit mode selection and no complete-file fallback."""
@@ -218,16 +228,20 @@ class TestBlastContext(unittest.TestCase):
             'scripts.src.blast.parse_xml.NCBIXML.parse',
             return_value=[record, empty],
         ):
-            hits, fastas = select_blast_hits(*parse_blast_xml(XML), 1)
+            hits, fastas = select_blast_hits(*parse_blast_xml(XML), 1, 0.935)
         self.assertEqual(hits[0]['hits'][0]['identity'], 0.933)
         self.assertEqual(str(fastas[0][0].seq), 'AC')
         with patch(
             'scripts.src.blast.parse_xml.NCBIXML.parse',
             return_value=[record, empty],
         ):
-            hits, fastas = select_blast_hits(*parse_blast_xml(XML), 2)
+            hits, fastas = select_blast_hits(*parse_blast_xml(XML), 2, 0.935)
         self.assertEqual(
-            [h['identity'] for h in hits[0]['hits']], [0.99, 0.933]
+            [h['identity'] for h in hits[0]['hits']], [0.933, 0.99]
+        )
+        self.assertEqual(
+            [h['identity'] for h in sort_by_identity(hits[0])['hits']],
+            [0.99, 0.933],
         )
         self.assertEqual([str(r.seq) for r in fastas[0]], ['AC', 'GT'])
         self.assertEqual(hits[1]['hits'], [])
@@ -237,7 +251,7 @@ class TestBlastContext(unittest.TestCase):
             'scripts.src.blast.parse_xml.NCBIXML.parse',
             return_value=[record],
         ):
-            hits, _ = select_blast_hits(*parse_blast_xml(XML))
+            hits, _ = select_blast_hits(*parse_blast_xml(XML), 2000, 0.935)
         self.assertEqual(
             len(hits[0]['hits']), 500
         )  # Aggregate .933, first HSP 1.0
@@ -258,18 +272,6 @@ class TestBlastContext(unittest.TestCase):
                         ConfigSchema(**{name: value})
                     with self.assertRaises(ValueError):
                         PARAMS[name].cast(value)
-                    with self.assertRaises(ValueError):
-                        select_blast_hits(
-                            [],
-                            [],
-                            **{
-                                (
-                                    'max_target_seqs'
-                                    if name.endswith('seqs')
-                                    else 'stopping_identity'
-                                ): value
-                            },
-                        )
         settings = ConfigSchema(
             blast_context_min_identity=0,
             criteria={'alignment_min_identity': 0.98},
@@ -325,13 +327,18 @@ class TestBlastContext(unittest.TestCase):
             original_json = None
             real_select = p1.select_blast_hits
 
+            blast = complete[0]['hits']
+            by_identity = {
+                **complete[0], 'hits': [blast[1], blast[0], blast[2]],
+            }
+
             def select_after_write(*args):
                 """Check serialization before running the actual selector."""
                 self.assertEqual(
                     json.loads(
                         (query_dir(0) / 'all_hits.json').read_text()
                     ),
-                    complete[0],
+                    by_identity,
                 )
                 return real_select(*args)
 
@@ -342,11 +349,6 @@ class TestBlastContext(unittest.TestCase):
             ), patch.object(
                 p1, 'select_blast_hits', side_effect=select_after_write
             ):
-                for name in (config.hits_json, config.all_hits_json):
-                    config.report_hits_json = name
-                    with self.assertRaisesRegex(ValueError, 'must differ'):
-                        p1.main()
-                config.report_hits_json = 'report_hits.json'
                 for cap, threshold in [(1, 0.935), (2, 0), (3, 1)]:
                     config.blast_max_target_seqs = cap
                     config.blast_context_min_identity = threshold
@@ -361,14 +363,11 @@ class TestBlastContext(unittest.TestCase):
                     report = json.loads(
                         (query_dir(0) / 'report_hits.json').read_text()
                     )
-                    self.assertEqual(
-                        report['hits'],
-                        [complete[0]['hits'][r] for r in [1, 0, 2][:cap]],
-                    )
-                    selected_ranks = {1: [1], 2: [0, 1], 3: [0, 1, 2]}
+                    self.assertEqual(report['hits'], blast[:cap])
+                    selected_positions = {1: [0], 2: [1, 0], 3: [1, 0, 2]}
                     self.assertEqual(
                         selected,
-                        [complete[0]['hits'][r] for r in selected_ranks[cap]],
+                        [blast[pos] for pos in selected_positions[cap]],
                     )
                     with (
                         query_dir(0) / 'filtered_hits.fasta'

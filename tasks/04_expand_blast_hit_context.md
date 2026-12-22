@@ -8,7 +8,7 @@
 
 **Close-out:** after-code-review
 
-**Implementation authorization: granted 16 December 2026 and extended 21 December 2026 for separate report ordering, no close-out**
+**Implementation authorization: granted 16 December 2026, extended 21 December 2026 for separate report ordering and 22 December 2026 for rebase conflict fixes and review simplifications; no close-out**
 
 **Scope:** Rename the retrieval cap to `blast_max_target_seqs` (default 2000),
 extract every XML hit into `all_hits.json`, then derive
@@ -128,8 +128,11 @@ list. `accessions.txt` is generated after block selection and contains only
 selected accessions. P1 writes this list in `EXTRACT_HITS`.
 
 Selection must be an exact prefix of BLAST (XML) order, written to `report_hits.json` in
-that order and to `filtered_hits.json` in stable descending identity order. Validate this internally, using original hit positions to preserve
-JSON/FASTA associations even when accessions repeat. Preserve the existing
+that order and to `filtered_hits.json` in stable descending identity order. The parser
+keeps hits and FASTA records as parallel lists in BLAST order, and selection
+cuts both to the same length. This keeps each hit with its own sequence even
+when accessions repeat. Sort by identity only when writing `all_hits.json`
+and `filtered_hits.json`. Preserve the existing
 complete JSON schema. Log complete/selected counts, effective cap/threshold
 and termination reason in the P1 log. Do not add an audit artifact.
 
@@ -169,9 +172,9 @@ first, then the selected JSON, FASTA and single `accessions.txt` list.
   write selected assets and the single selected-only `accessions.txt`. Preserve all HSPs, stable ties and
   original FASTA content/order. Do not extend blocks to include tied records.
   Write empty selected JSON and an empty selected FASTA
-  when selection is empty. Preserve existing complete-set zero-hit behavior;
-  `modules/extract/hits/main.nf` still ensures the downstream `filtered_hits.fasta`
-  exists. Complete extraction with no hits still produces internal JSON
+  when selection is empty. P1 writes `filtered_hits.fasta` for every query
+  folder, so `modules/extract/hits/main.nf` creates no placeholder FASTA.
+  Complete extraction with no hits still produces internal JSON
   containing an empty hit list. Do not create a complete-extraction FASTA.
 - In `scripts/config/default.yml` and `scripts/src/utils/config/schema.py`,
   set `all_hits_json: all_hits.json`, `hits_json: filtered_hits.json` and
@@ -289,7 +292,12 @@ and unpublished, while making its existence and contents accessible to tests.
 - Validate the cap as an integer >= 1 across CLI/config/Nextflow paths; reject
   zero, negative and fractional values. Preserve three-decimal identity and
   block size 500. Validate thresholds as finite numbers in [0, 1], including
-  zero, using the configuration decision below.
+  zero, using the configuration decision below. Validate each path once:
+  `nextflow_schema.json` for Nextflow parameters, the `ConfigSchema` field
+  validators for YAML values, and the `HitCapMapping` /
+  `ContextIdentityMapping` casts for CLI and environment values. Both Python
+  owners call `scripts/src/blast/settings.py`. Do not repeat the checks in
+  argparse types, pydantic `Field` limits or the selection helper.
 
 ## Confirmed decision — hit artifact filenames
 
@@ -317,8 +325,9 @@ selected-only; there is no complete-extraction FASTA.
 `modules/blast/blastn/main.nf` and `modules/mock/blastn/main.nf`. Both
 files are still produced, staged and available in work directories.
 Developer workflows that read the XML from the output folder must use the
-`BLAST_BLASTN` work directory instead: `docs/subset_blastdb.md` and the
-`outdir_subpath` fallback in `scripts/tests/integration/kit/harvest/sources.py`.
+`BLAST_BLASTN` work directory instead: `docs/subset_blastdb.md`, and
+`scripts/tests/integration/kit/harvest/sources.py`, which has no output-folder
+fallback for the XML.
 
 ## Confirmed decision — independent stopping threshold
 
@@ -341,15 +350,25 @@ and display it in P6. Leave P3 and its `min_identity` setting unchanged.
 
 On 21 December 2026 the user requested the two-file proposal. Configure
 `report_hits_json` in the same YAML, schema and Nextflow filename bindings
-as `hits_json`. Reject overlapping JSON filenames. In `scripts/p1_parse_blast.py`
-use the selected FASTA records' original position mapping into complete
-hits to write the report file, including empty queries and repeated accessions.
+as `hits_json`. The defaults name three distinct JSON files; P1 does not
+re-check configured names at run time. In `scripts/p1_parse_blast.py` write
+the selected BLAST-order prefix as the report file and its stable identity
+sort as `filtered_hits.json`, including empty queries and repeated accessions.
 In `modules/extract/hits/main.nf` emit required `report_hits`. In
 `workflows/taxodactyl.nf` join it by query folder only into
 `ch_hits_for_report`. Keep BOLD, candidate inputs and publishing unchanged.
 The extra JSON increases work directory storage.
 
 ## Testing decision
+
+**Revision on 22 December 2026 (rebase fixes and review simplifications).**
+The test scope is unchanged, so the allocation below still applies. The
+agent updates and runs the Python tests and lints changed files. P1 output
+must stay byte-identical. The only report change is one sentence of the
+BLAST hits modal text: the 20 reference copies in
+`test/selenium/expected/reports/*.html` will differ there, while no
+Selenium YAML assertion uses it. The user reviews that drift and owns any
+fixture update.
 
 **Confirmed 21 December 2026 for report ordering.** The user extended
 the allocation below. The agent writes and runs Python tests, lints changed
@@ -478,7 +497,7 @@ to this focused test.
 ## Test impact and manual review
 
 Check all report records against XML order in `scripts/tests/test_p1_cli_integration.py`.
-Cover rank, repeated accessions, missing report input and collisions in
+Cover rank, repeated accessions and missing report input in
 `scripts/tests/test_blast_context.py`. Compare both orders in H.files.
 Review `test/scenario_0{1,2,3,4}/taxodactyl.workflow.nf.test.snap` where
 the BLAST report channel gains a file. Inspect initial ranks and clicked
@@ -576,6 +595,8 @@ the PR, the user initiates close-out.
 - [ ] `spec/python/p1-parse-blast.md` P1-002/003/007/011–013 distinguish
   complete extraction, block selection in BLAST order with the
   lowest-selected-identity stopping test, FASTA order and accession membership.
+  P1-003 and NF-PR-050: P1 now writes `filtered_hits.fasta` for every query,
+  including empty ones; `EXTRACT_HITS` no longer creates placeholders.
   Describe both JSON orders in `scripts/README.md`.
   Align `spec/python/modules/config.md` and `spec/contracts/filenames.md`.
 - [ ] Update `spec/architecture.md`, `spec/contracts/hits.md`,
@@ -811,3 +832,78 @@ full records after stable identity sorting. No baselines changed.
 publication, flag, live comparison and Selenium checks, including row
 selection after sorting and manual review of expected reports and snapshots.
 Close-out remains deferred until code review.
+
+### Revision on 22 December 2026 — rebase fixes and review simplifications
+
+The branch was rebased onto `origin/main` (`211ee81`) and force-pushed.
+Review found two conflict-resolution errors and several simplifications.
+
+**Rebase fixes (one commit).**
+
+- `scripts/src/report/report.py` kept only main's side, so `table_hits` was
+  computed but unused and the BLAST table showed identity order. It now
+  passes `table_hits` along with main's `candidates` and `candidate_genera`.
+- Conflict markers were committed in
+  `test/selenium/expected/14_Scenario_02.yaml` and the reference reports for
+  Scenario_02, barcode_73, barcode84 and Bljuzgavac. They now match the
+  drift-promoted versions, which already contained main's changes (yellow
+  coverage warning, coverage counts, conclusion override, moved
+  `row_count`). Checked line by line against a 3-way merge.
+
+**Simplifications (one commit).**
+
+- `scripts/src/blast/parse_xml.py`: `parse_blast_xml` returns hits and FASTA
+  records in BLAST order. `select_blast_hits` cuts both lists to the same
+  block length and returns them in BLAST order. The new `sort_by_identity`
+  gives the identity order. Removed the `identity_rank` FASTA annotation, its
+  consistency check, `_lowest_identity` and the setting defaults and
+  re-validation in the helper. A small `_stop_reason` replaces the nested
+  conditional expression.
+- `scripts/p1_parse_blast.py`: writes `all_hits.json` and
+  `filtered_hits.json` through `sort_by_identity` and the report file from
+  the BLAST-order selection. Removed `_report_queries`, the run-time
+  filename-overlap check and the argparse `type=` validators.
+- `scripts/p6_report.py`: removed the duplicate argparse `type=` validators.
+- `scripts/src/utils/config/schema.py`: removed `Field` limits that repeated
+  the field validators. Added descriptions for the BOLD filename fields and
+  clearer ones for the selected BLAST files.
+- `modules/extract/hits/main.nf`: removed the shell loop that created empty
+  FASTA files, because P1 already writes one for every query.
+- `scripts/tests/integration/kit/harvest/sources.py`: removed the
+  output-folder fallback for `blast_result.xml`, which is no longer
+  published, and the history comment.
+- `1a-blast-hits-modal.html`: the stopping sentence now uses the same
+  "at or below … aggregate identity" wording as the database coverage modal.
+- `scripts/tests/test_blast_context.py`: adapted to the new helper
+  signatures. Expected values are unchanged and now use BLAST positions.
+  The parser test also checks BLAST order and hit/FASTA pairing, and the
+  removed overlap and helper-validation cases went with the code.
+- Not applied: renaming `all_xml_hits` / `ch_all_xml_hits`. The
+  Implementation section keeps these names on purpose. The BOLD filename
+  keys keep their values, because BOLD outputs must not change.
+
+**Evidence.**
+
+- Before the simplifications, P1 ran on fixtures 110, A, B, 44 and c03 with
+  2000/0.935, 300/0.95, 750/0 and 2000/0.99. It also ran on a 2000-hit XML
+  built from fixture 110 (repeated accessions, several orders) with
+  2000/0.935, 2000/0.99, 2000/1, 1200/0.99, 2000/0, 1200/0 and 1000/0.5.
+  After the change, all 162 output files were byte-identical (`diff -r`).
+- Invalid CLI values (cap 0 and 0.5, threshold NaN and 1.2) and
+  `BLAST_MAX_TARGET_SEQS=0` still stop P1 with exit code 1 and a message
+  naming the setting. CLI errors now come from the mapping cast, not
+  argparse (formerly exit code 2 with usage text).
+- Writing `filtered_hits.json` unsorted on purpose made 5 checks fail in
+  `test_blast_context` and `test_p1_cli_integration`. The change was reverted.
+- `python -m unittest discover -s scripts/tests -p 'test*.py' -b` with
+  `PYTHONPATH=scripts`: 324 tests OK, 2 skipped. Before the rebase fixes,
+  the 12 nf-test ingest and promote tests failed on the conflict markers.
+- `python -m flake8 --isolated` on the six changed Python files: clean
+  before and after. `nextflow lint modules/extract/hits/main.nf`: no
+  errors. `git diff --check` clean. Used `/mnt/data/td-magda/scripts/venv`,
+  because this worktree has no `scripts/venv`. No extension hooks configured.
+
+**Pending user validation.** Unchanged from 21 December, plus the
+modal-sentence drift in the reference reports noted in the testing decision.
+Close-out remains deferred until code review.
+

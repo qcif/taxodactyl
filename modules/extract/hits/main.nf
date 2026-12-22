@@ -42,15 +42,5 @@ process EXTRACT_HITS {
         --output-dir ./ \
         --blast-max-target-seqs ${params.blast_max_target_seqs} \
         --blast-context-min-identity ${params.blast_context_min_identity}
-
-    # Ensure each query folder has a FASTA file so downstream matching/publishing is stable.
-    shopt -s nullglob
-    for qdir in query_*/; do
-        [ -d "\$qdir" ] || continue
-        if [[ ! -f "\${qdir}${task.ext.hits_fasta}" ]]; then
-            : > "\${qdir}${task.ext.hits_fasta}"
-        fi
-    done
-
     """
 }

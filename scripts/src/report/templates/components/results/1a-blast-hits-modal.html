@@ -17,9 +17,9 @@
           This table shows {{ hits | length }} retained BLAST hits. Selection is
           capped at {{ config.blast_max_target_seqs }} sequences per query.
           Retrieved hits are retained in BLAST order, in blocks of up to 500,
-          until at least one retained hit has at most
-          {{ (config.blast_context_min_identity * 100) | round(3) }}% identity,
-          or the available hits or cap are exhausted. The whole stopping block
+          until the lowest retained hit is at or below
+          {{ (config.blast_context_min_identity * 100) | round(3) }}%
+          aggregate identity, or the available hits or cap are exhausted. The whole stopping block
           is retained, including lower-identity hits. The table opens in BLAST order.
           Candidate eligibility is assessed separately.
           Each row represents a reference sequence that matched the query.

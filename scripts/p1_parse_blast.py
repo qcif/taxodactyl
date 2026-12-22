@@ -6,11 +6,12 @@ import logging
 from Bio import SeqIO
 from pathlib import Path
 
-from src.blast.parse_xml import parse_blast_xml, select_blast_hits
+from src.blast.parse_xml import (
+    parse_blast_xml, select_blast_hits, sort_by_identity,
+)
 from src.utils import existing_path
 from src.utils.config import Config
 from src.utils.config.mappings import CLI_ARGS
-from src.blast.settings import positive_hit_cap, context_identity
 
 logger = logging.getLogger(__name__)
 config = Config()
@@ -19,27 +20,18 @@ config = Config()
 def main():
     args = _parse_args()
     config.update_from_args(args)
-    filenames = (
-        config.all_hits_json, config.hits_json, config.report_hits_json
-    )
-    if len(set(map(Path, filenames))) != len(filenames):
-        raise ValueError(
-            "all_hits_json, hits_json and report_hits_json must differ"
-        )
-    complete_hits, complete_fastas = parse_blast_xml(args.blast_xml_path)
-    for i, query in enumerate(complete_hits):
+    queries, fastas = parse_blast_xml(args.blast_xml_path)
+    for i, query in enumerate(queries):
         config.create_query_dir(i, query['query_title'])
-    _write_hits(complete_hits, config.all_hits_json)
-    hits, fastas = select_blast_hits(
-        complete_hits, complete_fastas, config.blast_max_target_seqs,
+    _write_hits(map(sort_by_identity, queries), config.all_hits_json)
+    report_queries, selected_fastas = select_blast_hits(
+        queries, fastas, config.blast_max_target_seqs,
         config.blast_context_min_identity,
     )
-    _write_hits(hits, config.hits_json)
-    _write_hits(
-        _report_queries(complete_hits, fastas), config.report_hits_json
-    )
-    _write_fastas(fastas)
-    _write_accessions(hits)
+    _write_hits(report_queries, config.report_hits_json)
+    _write_hits(map(sort_by_identity, report_queries), config.hits_json)
+    _write_fastas(selected_fastas)
+    _write_accessions(report_queries)
 
 
 def _parse_args():
@@ -72,28 +64,13 @@ def _parse_args():
     )
     parser.add_argument(
         f"--{CLI_ARGS['blast_max_target_seqs'].cli_name}",
-        type=positive_hit_cap,
-        help="Maximum retrieved/selected BLAST hits per query (default 2000)",
+        help="Maximum retrieved/selected BLAST hits per query",
     )
     parser.add_argument(
         f"--{CLI_ARGS['blast_context_min_identity'].cli_name}",
-        type=context_identity,
-        help="Aggregate identity stopping threshold for 500-hit blocks"
-             " (default 0.935)",
+        help="Aggregate identity stopping threshold for 500-hit blocks",
     )
     return parser.parse_args()
-
-
-def _report_queries(complete_hits, selected_fastas):
-    """Look up retained hits by position, preserving repeated accessions."""
-    for query, records in zip(complete_hits, selected_fastas, strict=True):
-        yield {
-            **query,
-            "hits": [
-                query["hits"][record.annotations["identity_rank"]]
-                for record in records
-            ],
-        }
 
 
 def _write_hits(hits, filename):
