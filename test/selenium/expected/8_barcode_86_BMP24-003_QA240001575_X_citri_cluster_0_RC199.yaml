@@ -1,5 +1,5 @@
 sample_id: barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T04:07:13'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
@@ -2394,7 +2394,7 @@ components:
       - '932.156'
       - '0.00e+00'
       - 100.0%
-    - - '172'
+    - - '171'
       - CP079709
       - Xanthomonas citri pv. punicae strain 121 chromosome
       - '491'
@@ -2402,7 +2402,7 @@ components:
       - '916.298'
       - '0.00e+00'
       - 100.0%
-    - - '187'
+    - - '186'
       - CP023294
       - Xanthomonas citri pv. fuscans strain Xff49 chromosome
       - '489'
@@ -2410,7 +2410,7 @@ components:
       - '1745.376'
       - '0.00e+00'
       - 99.6%
-    - - '203'
+    - - '202'
       - CP020992
       - Xanthomonas citri pv. phaseoli var. fuscans strain CFBP4885, complete sequence
       - '489'
@@ -2418,7 +2418,7 @@ components:
       - '872.688'
       - '0.00e+00'
       - 99.6%
-    - - '217'
+    - - '216'
       - CP167230
       - Xanthomonas axonopodis pv. phyllanthi strain NCPPB 2066 chromosome, complete genome
       - '489'
@@ -2426,7 +2426,7 @@ components:
       - '864.759'
       - '0.00e+00'
       - 99.6%
-    - - '219'
+    - - '218'
       - CP167834
       - Xanthomonas axonopodis pv. cajani strain NCPPB 2063 chromosome, complete genome
       - '491'
@@ -2434,7 +2434,7 @@ components:
       - '852.865'
       - '0.00e+00'
       - 100.0%
-    - - '220'
+    - - '219'
       - CP167863
       - Xanthomonas sp. NCPPB 1068 chromosome, complete genome
       - '488'
@@ -2450,47 +2450,7 @@ components:
       - '569.402'
       - '4.67e-160'
       - 100.0%
-    - - '222'
-      - CP018728
-      - Xanthomonas hortorum pv. gardneri strain JS749-3 chromosome, complete genome
-      - '346'
-      - 87.0%
-      - '329.548'
-      - '7.46e-88'
-      - 70.5%
-    - - '225'
-      - CP107241
-      - Xanthomonas hortorum strain Oregano 108 chromosome, complete genome
-      - '350'
-      - 86.3%
-      - '313.69'
-      - '4.43e-83'
-      - 71.3%
-    - - '226'
-      - CP168190
-      - Xanthomonas hortorum pv. hederae strain WHRI 7714 chromosome, complete genome
-      - '350'
-      - 85.4%
-      - '287.92'
-      - '2.54e-75'
-      - 71.3%
-    - - '230'
-      - LR990730
-      - 'Xanthomonas sp. LMG 31884 genome assembly, chromosome: LMG31884'
-      - '350'
-      - 85.4%
-      - '287.92'
-      - '2.54e-75'
-      - 71.3%
-    - - '232'
-      - CP168173
-      - Xanthomonas hortorum pv. hederae strain WHRI 7734A chromosome, complete genome
-      - '346'
-      - 85.4%
-      - '283.956'
-      - '3.96e-74'
-      - 70.5%
-    - - '234'
+    - - '223'
       - LR877303
       - 'Xanthomonas arboricola isolate Xanthomonas sp. CPBF 122 genome assembly, chromosome: 1'
       - '484'
@@ -2498,7 +2458,7 @@ components:
       - '371.175'
       - '2.20e-100'
       - 98.6%
-    - - '239'
+    - - '228'
       - CP155964
       - Xanthomonas campestris pv. raphani strain BR25 chromosome, complete genome
       - '484'
@@ -2506,14 +2466,49 @@ components:
       - '337.477'
       - '3.06e-90'
       - 98.6%
+    - - '235'
+      - CP018728
+      - Xanthomonas hortorum pv. gardneri strain JS749-3 chromosome, complete genome
+      - '346'
+      - 87.0%
+      - '329.548'
+      - '7.46e-88'
+      - 70.5%
+    - - '236'
+      - CP107241
+      - Xanthomonas hortorum strain Oregano 108 chromosome, complete genome
+      - '350'
+      - 86.3%
+      - '313.69'
+      - '4.43e-83'
+      - 71.3%
+    - - '238'
+      - CP168190
+      - Xanthomonas hortorum pv. hederae strain WHRI 7714 chromosome, complete genome
+      - '350'
+      - 85.4%
+      - '287.92'
+      - '2.54e-75'
+      - 71.3%
+    - - '242'
+      - LR990730
+      - 'Xanthomonas sp. LMG 31884 genome assembly, chromosome: LMG31884'
+      - '350'
+      - 85.4%
+      - '287.92'
+      - '2.54e-75'
+      - 71.3%
     - - '244'
-      - CP156013
-      - Xanthomonas campestris pv. raphani strain 0609 chromosome, complete genome
-      - '484'
-      - 83.8%
-      - '331.53'
-      - '1.89e-88'
-      - 98.6%
+      - CP168173
+      - Xanthomonas hortorum pv. hederae strain WHRI 7734A chromosome, complete genome
+      - '346'
+      - 85.4%
+      - '283.956'
+      - '3.96e-74'
+      - 70.5%
+  - id: row_count
+    type: exact
+    value: 244
   - id: selected_details
     type: exact
     value:
@@ -2646,7 +2641,7 @@ components:
     - accession: CP079709
       alignment: 'HSP 1/1 Alignment length: 491 Identity: 98.6% E-value: 0 Bitscore: 916.298 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 360259 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGCGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 360339 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| ||||| |||| |||||||||| Sbjct 360419 GATACCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGCGGCAA GCCATCGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 360499 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 360579 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC C-GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 360659 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 360739 ATCGAAGGCT T'
-      rank: 172
+      rank: 171
       taxonomy:
       - - Domain
         - Bacteria
@@ -2669,7 +2664,7 @@ components:
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 4676718 GTGTGGAAGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATTGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG | |||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| Sbjct 4676798 CTTGGTCCTT GTCATGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC --GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| ||||| |||| |||||||| | ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 4676878 TGCGCGACAC CTTATTCCTG GCCGAGACCG CATTCGCGTT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGC ||||||||| Sbjct 4676958 ATCGAAGGC HSP 2/2 Alignment length: 489 Identity: 97.5% E-value: 0 Bitscore: 872.688 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC
         AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4797040 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4797120 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 4797200 GATGCCGAAT TCGAACAAGC CCAGTTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGAG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 4797280
         GTGTGGAAGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATTGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG | |||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| Sbjct 4797360 CTTGGTCCTT GTCATGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC --GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| ||||| |||| |||||||| | ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 4797440 TGCGCGACAC CTTATTCCTG GCCGAGACCG CATTCGCGTT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGC ||||||||| Sbjct 4797520 ATCGAAGGC'
-      rank: 187
+      rank: 186
       taxonomy:
       - - Domain
         - Bacteria
@@ -2690,7 +2685,7 @@ components:
     - accession: CP020992
       alignment: 'HSP 1/1 Alignment length: 489 Identity: 97.5% E-value: 0 Bitscore: 872.688 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4539174 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4539254 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 4539334 GATGCCGAAT TCGAACAAGC CCAGTTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGAG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 4539414 GTGTGGAAGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATTGCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG | |||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| Sbjct 4539494 CTTGGTCCTT GTCATGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC --GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| |||||||||| ||||| |||| |||||||| | ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 4539574 TGCGCGACAC CTTATTCCTG GCCGAGACCG CATTCGCGTT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGC ||||||||| Sbjct 4539654 ATCGAAGGC'
-      rank: 203
+      rank: 202
       taxonomy:
       - - Domain
         - Bacteria
@@ -2711,7 +2706,7 @@ components:
     - accession: CP167230
       alignment: 'HSP 1/1 Alignment length: 489 Identity: 97.3% E-value: 0 Bitscore: 864.759 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| ||||||| || |||||||||| Sbjct 4913870 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ACCCACTTCC AGGCGAAGCC CGCCAAGCGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 4913950 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||| |||| |||||||||| Sbjct 4914030 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTATGCCACC ACCACGACCA GGGGTGGCAA GCCAGCGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA
         CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| Sbjct 4914110 GTGGGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCCCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| Sbjct 4914190 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC --GGAGAGCG ATCGGTGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC | |||||||| |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 4914270 TACGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGC ||||||||| Sbjct 4914350 ATCGAAGGC'
-      rank: 217
+      rank: 216
       taxonomy:
       - - Domain
         - Bacteria
@@ -2732,7 +2727,7 @@ components:
     - accession: CP167834
       alignment: 'HSP 1/1 Alignment length: 491 Identity: 96.89999999999999% E-value: 0 Bitscore: 852.865 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| Sbjct 330071 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGCGC GCGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 330151 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| |||||||||| |||||||||| ||| |||||| ||||| |||| |||||||||| |||| |||| |||||||||| Sbjct 330231 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTATGCCACC ACCACGACCA GGGGTGGCAA GCCAGCGCGG CGCGCGCGGG Query 241 GTGTGGAGGT TGGCATGAAA TGACCGCTAG
         ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| Sbjct 330311 GTGGGGAGGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCCCC TGCTGCTGCG CAACATGGCG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| |||||||||| ||||||| || |||||||||| |||||| || |||||||||| |||| ||||| |||||||||| Sbjct 330391 CCTGGTCCTT GTCGTGCGGG CTGAGCCGTT GGCCAGGCCG CACCTT--CC CCGGAGAGCG ATCGATGAGC AACCCGCCAG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC ||||||| || |||||||||| |||||||||| ||| |||||| ||| |||||| ||||| |||| |||||||||| |||||||||| Sbjct 330471 TGCGCGATAC CTTATTCCTG GCCGACACCG CATCCGCGGT CGACGGCGCT GGCCCTTTCT ACTGCGGCGA CTGCATCGCC Query 481 ATCGAAGGCT T |||||||||| | Sbjct 330551 ATCGAAGGCT T'
-      rank: 219
+      rank: 218
       taxonomy:
       - - Domain
         - Bacteria
@@ -2753,7 +2748,7 @@ components:
     - accession: CP167863
       alignment: 'HSP 1/1 Alignment length: 488 Identity: 90.60000000000001% E-value: 1.32502e-169 Bitscore: 601.118 Query 1 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACTTCC AGGCGAAGCC CGCCAAGTGC GCGCAGCGGG |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| ||||||| || ||||||||| Sbjct 4513099 CGATGATGGT GTGCGCAGCA TCGAGAAGAT CCAGCCCGCC ATCCACCTCC AGGCGAAGCC CGCCAAGCGC ACGCAGCGGG Query 81 CCGGGTTCGG CCGCTGCAAT CGCAAACCGA TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTGGT |||||||||| | || || || || ||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 4513179 CCGGGTTCGG CTGCGGCGAT GGCGAACCGG TACCAGCCCG GGCCCACTTC CGGGCGCGGC AATCCGAAGA TTTCGGTCGT Query 161 GATGCCGAAT TCGAACAAGC CCAGCTGGTC GTACGCCACC ACCACCACCA GGGGTGGCAA GCCATGGCGG CGCGCGCGGG |||||||||| ||||||| || |||||||||| ||| |||||| |||||||||| | || ||||| ||| ||| || |||||| Sbjct 4513259 GATGCCGAAT TCGAACAGGC CCAGCTGGTC GTAGGCCACC ACCACCACCA GTGGCGGCAA CTCATCGCGA CGTGCGCGGT Query 241 GTGTGGAGGT TGGCATGAAA
         TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGGCG || |||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 4513339 GTCTGGAAGT TGGCATGAAA TGACCGCTAG ATGGCGTTTA CGCCACTTTC ACCCATCGCC TGCTGCTGCG CAACATGACG Query 321 CCTGGTCCTT GTCGTGCGGG CTGAGCCATT GGCCAGGCCG CACCTTCCCC CCGGAGAGCG ATCGGTGAGC AACCCGCCAG |||||||||| ||| |||| | |||||||||| |||| | | |||||| || |||||||| |||||||||| || ||| | Sbjct 4513419 CCTGGTCCTT GTCATGCGAG CTGAGCCATT GGCCGGTTTG CACCTTTTCC T-GGAGAGCG ATCGGTGAGC AATCCGTTGG Query 401 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC | |||||||| ||| |||||| |||||||||| ||| ||||| ||| |||| | ||||| |||| ||||||| || |||||| ||| Sbjct 4513499 TCCGCGACAC CTTGTTCCTG GCCGACACCG AATTTGCGGT CGATGGCGAT GGCCCTTTCT ACTGCGGTGA CTGCATTGCC Query 481 ATCGAAGG |||||||| Sbjct 4513579 ATCGAAGG'
-      rank: 220
+      rank: 219
       taxonomy:
       - - Domain
         - Bacteria
@@ -2795,7 +2790,7 @@ components:
     - accession: CP018728
       alignment: 'HSP 1/1 Alignment length: 346 Identity: 87% E-value: 7.46356e-88 Bitscore: 329.548 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || | || |||| ||||| ||||||||| ||||| || | ||| || || ||| || || |||||||||| Sbjct 969741 GATGATGGTG TGGGCGGTAT CGAGCAGATC GAGCCCGCCA TCCACCTCGA TGCGTAGTCC GCCCAGCGCA CGCAGCGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG |||||||||| ||| ||||| || ||||||| |||||||||| |||||||||| |||||||||| |||| ||||| || |||||| Sbjct 969821 CGGGTTCGGC CGCGGCAATA GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCAAAGAT CTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TACGCCACCA CCACCACCAG GGGTGGCAAG CCATGGCGGC GCGCGCGGGG || ||||||| |||||| ||| || |||||| || || |||| ||||||||| ||| ||||| ||| ||| | || ||||| Sbjct 969901 ATCCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CCACCACCAA GGGCGGCAAC GCATCGCGAC GCACGCGGTT Query 242 TGTGGAGGTT GGCATGAAAT GACCGCTAGA TGGCGTTTAC
         GCCACTTTCA CCCATCGCCT GCTGCTGCGC AACATGGCGC | | || ||| |||||||||| || || |||| |||||||||| |||||| || |||||||||| |||||||||| |||||||||| Sbjct 969981 TTTCGAAGTT GGCATGAAAT GAACGATAGA TGGCGTTTAC GCCACTGTCC CCCATCGCCT GCTGCTGCGC AACATGGCGC Query 322 CTGGTCCTTG TCGTGCGGGC TGAGCC ||||||| || || |||| || | |||| Sbjct 970061 CTGGTCCCTG TCATGCGAGC TCAGCC'
-      rank: 222
+      rank: 235
       taxonomy:
       - - Domain
         - Bacteria
@@ -2816,7 +2811,7 @@ components:
     - accession: CP107241
       alignment: 'HSP 1/1 Alignment length: 350 Identity: 86.3% E-value: 4.43314e-83 Bitscore: 313.69 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || |||| |||||||||| |||||||| ||||| || | ||| || || ||| || ||| |||||||||| Sbjct 5233456 GATGATGGTG TGGGCGGCAT CGAGAAGATC GAGCCCGCCG TCCACCTCAA TGCGCAGTCC GCCCAGCGCG CGCAGCGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG | |||||||| ||| ||||| || ||||||| |||||||||| |||||||||| || ||||||| ||| ||||| ||| |||||| Sbjct 5233536 CAGGTTCGGC CGCGGCAATG GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGCCGCGGCA GTCCAAAGAT TTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TACGCCACCA CCACCACCAG GGGTGGCAAG CCATGGCGGC GCGCGCGGGG || ||||||| |||||| ||| || |||||| || || |||| ||||||||| ||| ||||| || ||| | || |||| Sbjct 5233616 ATCCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CCACCACCAA GGGCGGCAAC GTATCGCGAC GCACGCGTTT Query 242 TGTGGAGGTT GGCATGAAAT GACCGCTAGA TGGCGTTTAC
         GCCACTTTCA CCCATCGCCT GCTGCTGCGC AACATGGCGC | | || ||| |||||||||| || || |||| |||||||||| |||||| || |||||||||| |||||||||| |||||||||| Sbjct 5233696 TTTCGAAGTT GGCATGAAAT GAACGATAGA TGGCGTTTAC GCCACTGTCC CCCATCGCCT GCTGCTGCGC AACATGGCGC Query 322 CTGGTCCTTG TCGTGCGGGC TGAGCCATTG ||||||| || || |||| || | |||| ||| Sbjct 5233776 CTGGTCCCTG TCATGCGAGC TCAGCCGTTG'
-      rank: 225
+      rank: 236
       taxonomy:
       - - Domain
         - Bacteria
@@ -2837,7 +2832,7 @@ components:
     - accession: CP168190
       alignment: 'HSP 1/1 Alignment length: 350 Identity: 85.39999999999999% E-value: 2.53559e-75 Bitscore: 287.92 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || | || |||| ||||| ||||||||| ||||| || | ||| || || ||| || || ||||| |||| Sbjct 5005802 GATGATGGTG TGGGCGGTAT CGAGCAGATC GAGCCCGCCA TCCACCTCGA TGCGTAGTCC GCCCAGCGCA CGCAGGGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG |||||||||| ||| ||||| || ||||||| |||||||||| |||||||||| ||||| |||| |||| ||||| || |||||| Sbjct 5005882 CGGGTTCGGC CGCGGCAATG GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGTGGCA ATCCAAAGAT CTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TACGCCACCA CCACCACCAG GGGTGGCAAG CCATGGCGGC GCGCGCGGGG || ||||||| |||||| ||| || |||||| || || |||| ||||||||| || ||||| ||| ||| | || |||| Sbjct 5005962 ATCCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CCACCACCAA AGGCGGCAAC GCATCGCGAC GCACGCGTTT Query 242 TGTGGAGGTT GGCATGAAAT GACCGCTAGA
         TGGCGTTTAC GCCACTTTCA CCCATCGCCT GCTGCTGCGC AACATGGCGC | | || ||| |||||||||| || || |||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||| ||| Sbjct 5006042 TTTCGAAGTT GGCATGAAAT GAACGATAGA TGGCGTTTAC GCCACTGTCA CCCATCGCCT GCTGCTGCGC AACATGACGC Query 322 CTGGTCCTTG TCGTGCGGGC TGAGCCATTG ||| ||| || || |||| || | |||| ||| Sbjct 5006122 CTG-TCCCTG TCATGCGAGC TCAGCCGTTG'
-      rank: 226
+      rank: 238
       taxonomy:
       - - Domain
         - Bacteria
@@ -2858,7 +2853,7 @@ components:
     - accession: LR990730
       alignment: 'HSP 1/1 Alignment length: 350 Identity: 85.39999999999999% E-value: 2.53559e-75 Bitscore: 287.92 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || | || |||| ||||| ||||||||| ||||| || | ||| || || ||| || || |||||||||| Sbjct 4966094 GATGATGGTG TGGGCGGTAT CGAGCAGATC GAGCCCGCCA TCCACCTCGA TGCGTAGTCC GCCCAGCGCA CGCAGCGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG |||||||||| || ||||| || ||||||| |||||||||| |||||||||| |||||||||| |||| ||||| || |||||| Sbjct 4966174 CGGGTTCGGC TGCGGCAATG GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCAAAGAT CTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TACGCCACCA CCACCACCAG GGGTGGCAAG CCATGGCGGC GCGCGCGGGG || ||||||| |||||| ||| || |||||| || || |||| | ||||||| ||| ||||| || ||| | || |||| Sbjct 4966254 ATTCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CTACCACCAA GGGCGGCAAC GTATCGCGAC GCACGCGTTT Query 242 TGTGGAGGTT GGCATGAAAT GACCGCTAGA
         TGGCGTTTAC GCCACTTTCA CCCATCGCCT GCTGCTGCGC AACATGGCGC | | || ||| |||||||||| || || ||| |||||||||| |||||| || |||||||||| |||||||||| |||||||||| Sbjct 4966334 TTTCGAAGTT GGCATGAAAT GAACGATAGG TGGCGTTTAC GCCACTGTC- CCCATCGCCT GCTGCTGCGC AACATGGCGC Query 322 CTGGTCCTTG TCGTGCGGGC TGAGCCATTG ||||||| || || |||| || | |||| ||| Sbjct 4966414 CTGGTCCCTG TCATGCGAGC TCAGCCGTTG'
-      rank: 230
+      rank: 242
       taxonomy:
       - - Domain
         - Bacteria
@@ -2879,7 +2874,7 @@ components:
     - accession: CP168173
       alignment: 'HSP 1/1 Alignment length: 349 Identity: 85.39999999999999% E-value: 3.95841e-74 Bitscore: 283.956 Query 2 GATGATGGTG TGCGCAGCAT CGAGAAGATC CAGCCCGCCA TCCACTTCCA GGCGAAGCCC GCCAAGTGCG CGCAGCGGGC |||||||||| || || | || |||| ||||| ||||||||| ||||| || | ||| || || ||| || || ||||| |||| Sbjct 616653 GATGATGGTG TGGGCGGTAT CGAGCAGATC GAGCCCGCCA TCCACCTCGA TGCGTAGTCC GCCCAGCGCA CGCAGGGGGC Query 82 CGGGTTCGGC CGCTGCAATC GCAAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGCGGCA ATCCGAAGAT TTCGGTGGTG |||||||||| ||| ||||| || ||||||| |||||||||| |||||||||| ||||| |||| |||| ||||| || |||||| Sbjct 616733 CGGGTTCGGC CGCGGCAATG GCGAACCGAT ACCAGCCCGG GCCCACTTCC GGGCGTGGCA ATCCAAAGAT CTCAGTGGTG Query 162 ATGCCGAATT CGAACAAGCC CAGCTGGTCG TA--CG-CCA CCACCACCAC CAGGGGTGGC AAGCCATGGC GGCGCGCGCG || ||||||| |||||| ||| || |||||| || || ||| |||||||||| || || ||| || ||| || | ||| |||| Sbjct 616813 ATCCCGAATT CGAACAGGCC AAGTTGGTCG TAGGCGACCA CCACCACCAC CAAAGGCGGC AACGCATCGC GACGCACGCG Query 242 GGGTGTGGAG GTTGGCATGA AATGACCGCT
         AGATGGCGTT TACGCCACTT TCACCCATCG CCTGCTGCTG CGCAACATGG | | || |||||||||| ||||| || | |||||||||| ||||||||| |||||||||| |||||||||| ||||||||| Sbjct 616893 TTTTTTCGAA GTTGGCATGA AATGAACGAT AGATGGCGTT TACGCCACTG TCACCCATCG CCTGCTGCTG CGCAACATGA Query 322 CGCCTGGTCC TTGTCGTGCG GGCTGAGCC ||||| |||| |||| |||| ||| |||| Sbjct 616973 CGCCT-GTCC CTGTCATGCG AGCTCAGCC'
-      rank: 232
+      rank: 244
       taxonomy:
       - - Domain
         - Bacteria
@@ -2900,7 +2895,7 @@ components:
     - accession: LR877303
       alignment: 'HSP 1/1 Alignment length: 488 Identity: 84.8% E-value: 2.19691e-100 Bitscore: 371.175 Query 5 GATGGTGTGC GCAGCATCGA GAAGATCCAG CCCGCCATCC ACTTCCAGGC GAAGCCCGCC AAGTGCGCGC AGCGGGCCGG ||||||||| || ||||||| | ||||| || ||||||||| ||||| | || | || ||||| | || ||| |||||||||| Sbjct 4633255 GATGGTGTGG GCGGCATCGA GCAGATCGAG GCCGCCATCC ACTTCGATGC GTAGTCCGCC CAACGCACGC AGCGGGCCGG Query 85 GTTCGGCCGC TGCAATCGCA AACCGATACC AGCCCGGGCC CACTTCCGGG CGCGGCAATC CGAAGATTTC GGTGGTGATG |||||||||| ||||| ||| |||||||||| |||||||||| ||||||||| |||||||| | |||||||||| |||| ||| Sbjct 4633335 GTTCGGCCGC GGCAATGGCA AACCGATACC AGCCCGGGCC CACTTCCGGC CGCGGCAAGC CGAAGATTTC AGTGGCGATC Query 165 CCGAATTCGA ACAAGCCCAG CTGGTCGTAC GCCACCACCA CCACCAGGGG TGGCAAGCCA TGGCGGCGCG CGCGGGGTGT |||||||||| ||| ||| || |||||||||| || ||||||| |||||| || ||||| || | || ||| ||| | | Sbjct 4633415 CCGAATTCGA ACAGGCCGAG CTGGTCGTAC GCGACCACCA CCACCAACGG CGGCAACGCA TCACGACGCA GGCGTTTTTT Query 245 GGAGGTTGGC ATGAAATGAC CGCTAGATGG CGTTTACGCC
         ACTTTCACCC ATCGCCTGCT GCTGCGCAAC ATGGCGCCTG || |||||| |||||||| || ||||||| |||||||||| |||||||||| ||||||||| |||||||||| ||||| |||| Sbjct 4633495 CGAAGTTGGC ATGAAATGCA CGATAGATGG CGTTTACGCC ACTTTCACCC ATCGCCTGCG GCTGCGCAAC ATGGC-CCTG Query 325 GTCCTTGTCG TGCGGGCTGA GCCATTGGCC AGGC-CGCAC CTTCCCCC-- CGGAGAGCGA TCGGTGAGCA A-CCCGCCAG |||| |||| |||| ||| | || | | || ||| || | | ||| | ||||||| || |||||||||| | || || | Sbjct 4633575 GTCC-TGTCA TGCGAGCTCA GCGGT-GACC TGGCTCGT-C C-CCCCACGT CGGAGAGTGA TCGGTGAGCA AGTCCCCC-G Query 405 TGCGCGACAC CTTATTCCTG GCCGACACCG CATTCGCGGT CGAGGGCGCT GGCCCGTTCT ACTGCGGCGA CTGCATCGCC |||||||||| ||| |||||| ||||| || | |||||| || |||||||| | |||||||||| |||| ||||| |||||| ||| Sbjct 4633655 TGCGCGACAC CTTGTTCCTG GCCGAGACGG CATTCGTCGT CGAGGGCGAT GGCCCGTTCT ACTGTGGCGA CTGCATTGCC Query 485 ATCGAAGG |||||||| Sbjct 4633735 ATCGAAGG'
-      rank: 234
+      rank: 223
       taxonomy:
       - - Domain
         - Bacteria
@@ -2921,7 +2916,7 @@ components:
     - accession: CP155964
       alignment: 'HSP 1/1 Alignment length: 487 Identity: 84% E-value: 3.06241e-90 Bitscore: 337.477 Query 5 GATGGTGTGC GCAGCATCGA GAAGATCCAG CCCGCCATCC ACTTCCAGGC GAAGCCCGCC AAGTGCGCGC AGCGGGCCGG ||||||||| || ||||||| | ||||| || |||||||||| || || | || |||| ||||| | || ||| |||||||| | Sbjct 4582927 GATGGTGTGG GCGGCATCGA GGAGATCGAG CCCGCCATCC ACCTCGATGC GAAGTCCGCC CATCGCACGC AGCGGGCCAG Query 85 GTTCGGCCGC TGCAATCGCA AACCGATACC AGCCCGGGCC CACTTCCGGG CGCGGCAATC CGAAGATTTC GGTGGTGATG |||||||||| ||||| ||| |||||||||| ||||||||| ||||||||| |||||||| | |||||||||| |||| ||| Sbjct 4583007 GTTCGGCCGC GGCAATGGCA AACCGATACC TGCCCGGGCC CACTTCCGGC CGCGGCAAAC CGAAGATTTC AGTGGCGATA Query 165 CCGAATTCGA ACAAGCCCAG CTGGTCGTAC GCCACCACCA CCACCAGGGG TGGCAA-GCC ATGGCGGCGC GCGCGGGGTG |||||||||| ||| ||| || ||||| ||| || ||||||| |||||| || ||||| | | ||| ||| ||| Sbjct 4583087 CCGAATTCGA ACAGGCCGAG TTGGTCATAC GCGACCACCA CCACCAACGG CGGCAACGTC C-CGCGACGC AGGCGTTTCT Query 245 TGGAGGTTGG CATGAAATGA CCGCTAGATG GCGTTTACGC CACTTTCACC
         CATCGCCTGC TGCTGCGCAA CATGGCGCCT | || ||||| ||||||||| || |||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||| ||| Sbjct 4583167 TTGAAGTTGG CATGAAATGG ACGATAGATG GCGTTTACGC CACTGTCACC CATCGCCTGC TGCTGCGCAA CATGGCACCT Query 325 GGTCCTTGTC GTGCGGGCTG AGCCATTGGC CAGGC-CGCA CCTTCCCCCC GGAGAGCGAT CGGTGAGCAA -CCCGCCAGT |||||| || |||| ||| ||||||| | ||||| |||| | | |||| |||||| ||| ||||||||| || || || Sbjct 4583247 GGTCCT-GTG ATGCGAGCTC AGCCATTT-C CAGGCTCGCA CGT-CCCCT- GGAGAGTGAT TGGTGAGCAA TTCCCCC-GT Query 405 GCGCGACACC TTATTCCTGG CCGACACCGC ATTCGCGGTC GAGGGCGCTG GCCCGTTCTA CTGCGGCGAC TGCATCGCCA |||||||||| | ||||||| |||| || || ||||| ||| || |||| || |||| ||||| ||| |||||| |||||||||| Sbjct 4583327 GCGCGACACC CTGTTCCTGG CCGAGACGGC GTTCGCCGTC GATGGCGATG GCCCTTTCTA CTGTGGCGAC TGCATCGCCA Query 485 TCGAAGG | ||||| Sbjct 4583407 TTGAAGG'
-      rank: 239
+      rank: 228
       taxonomy:
       - - Domain
         - Bacteria
@@ -2939,9 +2934,6 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas campestris
-  - id: row_count
-    type: exact
-    value: 244
 - id: tree_modal
   assertions:
   - id: title

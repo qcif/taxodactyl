@@ -12,6 +12,8 @@ from pydantic import (
     field_validator,
 )
 
+from ...blast.settings import positive_hit_cap, context_identity
+
 SCRIPTS_ROOT = Path(__file__).parents[3]
 
 
@@ -215,10 +217,20 @@ class ConfigSchema(BaseModel):
         default='taxonomy.csv', description="Taxonomy filename")
     query_title_file: str = Field(
         default='query_title.txt', description="Query title filename")
+    bold_hits_json: str = Field(
+        default='all_hits.json', description="BOLD hits JSON filename")
+    bold_hits_fasta: str = Field(
+        default='all_hits.fasta', description="BOLD hits FASTA filename")
+    all_hits_json: str = Field(
+        default="all_hits.json", description="Complete BLAST hits")
+    report_hits_json: str = Field(
+        default='report_hits.json', description="BLAST hits in report order")
     hits_json: str = Field(
-        default='hits.json', description="Hits JSON filename")
+        default='filtered_hits.json',
+        description="Selected BLAST hits by identity")
     hits_fasta: str = Field(
-        default='hits.fasta', description="Hits FASTA filename")
+        default='filtered_hits.fasta',
+        description="Selected BLAST hit sequences")
     taxonomy_id_csv: str = Field(
         default='assigned_taxonomy.csv',
         description="Taxonomy ID CSV filename")
@@ -261,7 +273,21 @@ class ConfigSchema(BaseModel):
 
     # BLAST configuration
     blast_max_target_seqs: int = Field(
-        default=2000, description="BLAST maximum target sequences")
+        default=2000, description="BLAST retrieval and selection cap")
+    blast_context_min_identity: float = Field(
+        default=0.935, description="BLAST block stopping identity")
+
+    @field_validator('blast_max_target_seqs', mode='before')
+    @classmethod
+    def validate_hit_cap(cls, value):
+        """Validate the retrieval cap without rounding."""
+        return positive_hit_cap(value)
+
+    @field_validator('blast_context_min_identity', mode='before')
+    @classmethod
+    def validate_context_identity(cls, value):
+        """Validate the context threshold, including zero."""
+        return context_identity(value)
 
     # BOLD configuration
     bold_database: str = Field(

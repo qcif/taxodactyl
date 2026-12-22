@@ -1,20 +1,24 @@
 sample_id: SME25-221
-date: '2026-11-23T06:31:55.109129714Z'
+date: '2026-12-21T04:36:36.628644134Z'
 provenance:
-  source_run: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834
-  source_test: test/core/taxodactyl.workflow.nf.test
-  evaluated_at: '2026-11-23T06:31:55.109129714Z'
-  accepted_at: '2026-11-23'
-  reason: 'User explicitly instructed: I want you to use these values as baseline. These have been validated (migrated from test/core/expectations.json, task 12 Phase 5: record counts dropped, sequences fingerprinted)'
+  source_run: '50725265604'
+  source_test: test/core/taxodactyl.assertions.nf.test
+  evaluated_at: '2026-12-21T04:36:36.628644134Z'
+  accepted_at: '2026-12-22T04:28:13.554374+00:00'
+  reason: '"even when 500 hits are retained, they will be slightly different than before due to blast selecting 2000 hits heuristically"'
 components:
 - id: blast_hits
   assertions:
   - id: sequence_fingerprints
     type: fingerprints
     value:
+      GQ129016: '8599b9920278318b'
+      GU686296: '59ae81be94e558a6'
+      GU686302: '12b331f68591fff7'
       HE659612: 'd87663bb8f208c01'
       HM907404: '5b73d03adb705f96'
       JF262050: 'ca7c9fdf0d0dfe8b'
+      JF262057: 'e48a99814ba49ab0'
       JF273077: 'c65674a28b63478d'
       JF784671: '5b1bb17d353f8a65'
       JF784676: '5b1bb17d353f8a65'
@@ -235,7 +239,6 @@ components:
       KR103628: '04ccb453d4ff96ad'
       KR103666: '8544c1391f3901e8'
       KR103674: '632265b0f1900e31'
-      KR103725: '2d5046232e538a97'
       KR103744: 'e3a1ddddb864c83c'
       KR103836: '9140c4bff0bd1c25'
       KR104233: 'f26d084cd1ccb7b2'
@@ -245,7 +248,6 @@ components:
       KR104517: '19d07cad16da0c11'
       KR104573: 'efc8faa7157eef94'
       KR104732: '764e997d31e06f3d'
-      KR104780: 'bea3792fa3d3c77b'
       KR104827: 'be692b91aaf52cbc'
       KR104956: '7e163d86c16b8161'
       KR104964: 'f98a4c55b512e71b'
@@ -319,8 +321,6 @@ components:
       MF751264: 'bfd32428aa9c904d'
       MF751910: 'dcb21b0e1e999864'
       MF752303: 'a283ba9bef6f91db'
-      MF752372: '6f48264713608972'
-      MG093654: '3e21ec9a645a7a6b'
       MG310412: '6081d6cbee72ef83'
       MG310416: '1f5b3cf129c11f74'
       MG310543: 'a0d248f93e693172'
@@ -367,7 +367,6 @@ components:
       MG314006: 'a5ec773b0dd62d6b'
       MG314036: 'ade3b2c4fab0d9c3'
       MG314045: 'ce3f91fcbc62c840'
-      MG314049: '718f1daab3da68b9'
       MG314072: 'fa598b8521714c24'
       MG314115: 'e63947aef6b3bbb6'
       MG314182: '3cc167701d8b5cfc'
@@ -440,14 +439,12 @@ components:
       MG321096: 'aab5211e49be1bfc'
       MG507559: 'b01287fa3897218f'
       MG508180: 'a05a0354cfb82651'
-      MG508641: 'cf9a652ec593dc0a'
       MG509214: '91fa85600f1c0298'
       MG509612: '6fda21d0922ac9c6'
       MG509621: '6805ccc6802c506c'
       MG510318: '1ef4e73151d5d456'
       MG513057: '5e7e8ace337396c2'
       MG514306: '4d800ca166b7dd58'
-      MG514876: '72c646a423c38857'
       MG742171: '0ecdeae28c5a2c9c'
       MH921577: '8b00bfbac3a059da'
       MN348042: 'a61f143e70ac514f'
@@ -506,9 +503,12 @@ components:
       MN364217: '8a41f3a8d91a0182'
       MN364287: '8ef7efc248881afe'
       MN680519: '66c7f8d31b6c5a94'
+      MW499466: 'd1f94705bc931632'
+      MW503223: '532d92e9c8822b95'
       OP431036: '1ada62de6149e1f3'
       OP524376: '7d05007097165e8a'
       OP524387: '00e38d6bc024920b'
+      OQ152404: 'ca04f8a5c92ebe49'
       OR200939: '2b05169cc910e668'
       OZ286025: 'aa90a14acce22aa6'
       PV033868: 'e2394bef833e716e'

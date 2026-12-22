@@ -7,6 +7,7 @@ from Bio.Seq import Seq
 from Bio.SeqRecord import SeqRecord
 
 logger = logging.getLogger(__name__)
+BLOCK_SIZE = 500
 
 
 def calculate_hit_bitscore(hsps):
@@ -102,11 +103,13 @@ def parse_hit_def(hit_def: str) -> str:
     return hit_def.split('>')[0].strip()
 
 
-def parse_blast_xml(blast_xml_path: str) -> tuple[
+def parse_blast_xml(
+    blast_xml_path: str,
+) -> tuple[
     list[dict],
     list[list[SeqRecord]],
 ]:
-    """Parse BLAST XML output file and extract information about alignments."""
+    """Extract every XML hit and its FASTA record, both in BLAST order."""
     with open(blast_xml_path, "r") as handle:
         blast_records = NCBIXML.parse(handle)
         results = []
@@ -181,15 +184,59 @@ def parse_blast_xml(blast_xml_path: str) -> tuple[
                     f" [{query_record['query_title']}]"
                 )
 
-            # Re-order hits by identity
-            query_record["hits"].sort(
-                key=lambda x: x["identity"],
-                reverse=True,
+            logger.info(
+                "Query [%s] - extracted %s BLAST hits",
+                i, len(query_record["hits"]),
             )
-
-            logger.info(f"Query [{i}] - collected {len(query_record["hits"])}"
-                        f" BLAST hits")
             fasta_results.append(fastas)
             results.append(query_record)
 
     return results, fasta_results
+
+
+def sort_by_identity(query):
+    """Return a copy of a query record with hits by descending identity.
+
+    The sort is stable, so hits with equal identity keep BLAST order.
+    """
+    hits = sorted(query["hits"], key=lambda hit: hit["identity"], reverse=True)
+    return {**query, "hits": hits}
+
+
+def select_blast_hits(queries, fastas, max_target_seqs, stopping_identity):
+    """Select each query's leading BLAST hits in 500-hit blocks.
+
+    Blocks are added in BLAST (XML) order while the lowest identity selected
+    so far is above ``stopping_identity``, up to ``max_target_seqs`` hits.
+    Returns the selected query records and FASTA records, both in BLAST
+    order.
+    """
+    selected_queries, selected_fastas = [], []
+    for i, (query, records) in enumerate(zip(queries, fastas, strict=True)):
+        identities = [hit["identity"] for hit in query["hits"]]
+        available = min(len(identities), max_target_seqs)
+        end = min(BLOCK_SIZE, available)
+        while end < available and min(identities[:end]) > stopping_identity:
+            end = min(end + BLOCK_SIZE, available)
+        selected_queries.append({**query, "hits": query["hits"][:end]})
+        selected_fastas.append(records[:end])
+        lowest = min(identities[:end], default=None)
+        logger.info(
+            "Query [%s] - retrieved %s; retained %s; minimum identity %s; "
+            "stopped: %s (cap=%s, threshold=%s)",
+            i, len(identities), end, lowest,
+            _stop_reason(end, len(identities), lowest, stopping_identity),
+            max_target_seqs, stopping_identity,
+        )
+    return selected_queries, selected_fastas
+
+
+def _stop_reason(retained, retrieved, lowest, stopping_identity):
+    """Name the condition that ended block selection, for the P1 log."""
+    if not retained:
+        return "no hits"
+    if lowest <= stopping_identity:
+        return "threshold"
+    if retained < retrieved:
+        return "cap"
+    return "exhausted"

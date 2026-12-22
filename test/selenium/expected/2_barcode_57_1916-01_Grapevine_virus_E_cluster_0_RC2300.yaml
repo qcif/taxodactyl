@@ -1,5 +1,5 @@
 sample_id: barcode_57_1916-01_Grapevine_virus_E_cluster_0_RC2300
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T04:07:13'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_57_1916-01_Grapevine_virus_E_cluster_0_RC2300_2026-11-23_04_32_25.html
@@ -1281,31 +1281,7 @@ components:
       - '387.033'
       - '1.37e-105'
       - 100.0%
-    - - '3'
-      - LT860202
-      - Grapevine virus E partial Rbd gene for Nucleic-acid-binding protein, isolate GN12194
-      - '143'
-      - 100.0%
-      - '283.956'
-      - '1.47e-74'
-      - 73.3%
-    - - '4'
-      - KF588030
-      - Grapevine virus E isolate 20 clone 1 coat protein gene, complete cds
-      - '38'
-      - 100.0%
-      - '75.8181'
-      - '6.66e-12'
-      - 19.5%
-    - - '31'
-      - KF029751
-      - Grapevine virus E isolate 59PE movement protein gene, partial cds; coat protein gene, complete cds; and putative nucleic acid-binding protein gene, partial cds
-      - '112'
-      - 99.1%
-      - '214.576'
-      - '1.13e-53'
-      - 57.4%
-    - - '41'
+    - - '23'
       - AB432911
       - 'Grapevine virus E genes for replicase, hypothetical protein, movement protein, coat protein, putative nucleic acid binding protein, partial and complete cds, strain: TvP15'
       - '195'
@@ -1313,15 +1289,7 @@ components:
       - '371.175'
       - '8.16e-101'
       - 100.0%
-    - - '47'
-      - MT324251
-      - Grapevine virus E isolate 109.B7-7_618/F movement protein gene, partial cds; coat protein gene, complete cds; and putative nucleic acid binding protein gene, partial cds
-      - '90'
-      - 98.9%
-      - '170.967'
-      - '1.52e-40'
-      - 46.2%
-    - - '61'
+    - - '42'
       - MW309646
       - Grapevine virus E strain RSA-09-11_Colombard_GVE replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
       - '195'
@@ -1329,7 +1297,7 @@ components:
       - '363.246'
       - '1.99e-98'
       - 100.0%
-    - - '74'
+    - - '55'
       - KR062097
       - Grapevine virus E isolate DAA5 coat protein and putative nucleic acid binding protein genes, partial cds
       - '195'
@@ -1337,15 +1305,7 @@ components:
       - '355.317'
       - '4.85e-96'
       - 100.0%
-    - - '75'
-      - ON236628
-      - Grapevine virus E isolate GVE-12152 putative nucleic acid binding protein gene, partial cds
-      - '122'
-      - 97.5%
-      - '218.541'
-      - '7.23e-55'
-      - 62.6%
-    - - '76'
+    - - '56'
       - MW309653
       - Grapevine virus E strain RSA-15-14_Hebron_GVE replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
       - '195'
@@ -1353,31 +1313,39 @@ components:
       - '347.388'
       - '1.18e-93'
       - 100.0%
-    - - '77'
-      - LT960629
-      - Grapevine virus E coat protein gene for CP, isolate H56-1
-      - '38'
-      - 97.4%
-      - '67.889'
-      - '1.62e-09'
-      - 19.5%
-    - - '79'
-      - OP893978
-      - Grapevine virus L isolate PKs1-8 replicase, hypothetical protein, movement protein, coat protein, and putative nucleic acid binding protein genes, complete cds
-      - '74'
-      - 95.9%
-      - '123.392'
-      - '3.18e-26'
-      - 37.9%
-    - - '81'
-      - MH681991
-      - Grapevine virus L isolate VL, complete genome
-      - '80'
-      - 95.0%
-      - '127.357'
-      - '2.03e-27'
-      - 41.0%
-    - - '87'
+    - - '57'
+      - LT860202
+      - Grapevine virus E partial Rbd gene for Nucleic-acid-binding protein, isolate GN12194
+      - '143'
+      - 100.0%
+      - '283.956'
+      - '1.47e-74'
+      - 73.3%
+    - - '58'
+      - ON236628
+      - Grapevine virus E isolate GVE-12152 putative nucleic acid binding protein gene, partial cds
+      - '122'
+      - 97.5%
+      - '218.541'
+      - '7.23e-55'
+      - 62.6%
+    - - '59'
+      - KF029751
+      - Grapevine virus E isolate 59PE movement protein gene, partial cds; coat protein gene, complete cds; and putative nucleic acid-binding protein gene, partial cds
+      - '112'
+      - 99.1%
+      - '214.576'
+      - '1.13e-53'
+      - 57.4%
+    - - '60'
+      - MT324251
+      - Grapevine virus E isolate 109.B7-7_618/F movement protein gene, partial cds; coat protein gene, complete cds; and putative nucleic acid binding protein gene, partial cds
+      - '90'
+      - 98.9%
+      - '170.967'
+      - '1.52e-40'
+      - 46.2%
+    - - '66'
       - MK017719
       - Grapevine virus L isolate CH8935 RNA binding protein gene, partial cds
       - '86'
@@ -1385,7 +1353,15 @@ components:
       - '131.321'
       - '1.30e-28'
       - 44.1%
-    - - '97'
+    - - '76'
+      - MH681991
+      - Grapevine virus L isolate VL, complete genome
+      - '80'
+      - 95.0%
+      - '127.357'
+      - '2.03e-27'
+      - 41.0%
+    - - '77'
       - PX438521
       - Grapevine virus L isolate HB-CS-1, complete genome
       - '87'
@@ -1393,23 +1369,15 @@ components:
       - '125.375'
       - '8.04e-27'
       - 44.6%
-    - - '160'
-      - MW309647
-      - Grapevine virus E strain RSA-09-13_Concord_GVE replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
-      - '86'
-      - 91.9%
-      - '115.463'
-      - '7.74e-24'
-      - 44.1%
-    - - '168'
-      - MT456280
-      - Grapevine virus L isolate Grapevine17 putative nucleic acid binding protein gene, partial cds
-      - '101'
-      - 89.1%
-      - '113.481'
-      - '3.06e-23'
-      - 51.8%
-    - - '169'
+    - - '83'
+      - OP893978
+      - Grapevine virus L isolate PKs1-8 replicase, hypothetical protein, movement protein, coat protein, and putative nucleic acid binding protein genes, complete cds
+      - '74'
+      - 95.9%
+      - '123.392'
+      - '3.18e-26'
+      - 37.9%
+    - - '92'
       - MW309783
       - Grapevine virus L strain RSA-29-04_Sangioveto_Chiantigiani_GVL replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
       - '122'
@@ -1417,7 +1385,23 @@ components:
       - '123.392'
       - '3.18e-26'
       - 62.6%
-    - - '170'
+    - - '142'
+      - MW309647
+      - Grapevine virus E strain RSA-09-13_Concord_GVE replicase, hypothetical protein, movement protein, coat protein, and RNA-binding protein genes, complete cds
+      - '86'
+      - 91.9%
+      - '115.463'
+      - '7.74e-24'
+      - 44.1%
+    - - '151'
+      - MT456280
+      - Grapevine virus L isolate Grapevine17 putative nucleic acid binding protein gene, partial cds
+      - '101'
+      - 89.1%
+      - '113.481'
+      - '3.06e-23'
+      - 51.8%
+    - - '152'
       - OP893977
       - Grapevine virus L isolate Auth69/1 replicase, hypothetical protein, movement protein, coat protein, and putative nucleic acid binding protein genes, complete cds
       - '122'
@@ -1425,6 +1409,33 @@ components:
       - '107.534'
       - '1.89e-21'
       - 62.6%
+    - - '153'
+      - KF588030
+      - Grapevine virus E isolate 20 clone 1 coat protein gene, complete cds
+      - '38'
+      - 100.0%
+      - '75.8181'
+      - '6.66e-12'
+      - 19.5%
+    - - '169'
+      - LT960629
+      - Grapevine virus E coat protein gene for CP, isolate H56-1
+      - '38'
+      - 97.4%
+      - '67.889'
+      - '1.62e-09'
+      - 19.5%
+    - - '170'
+      - MG252887
+      - Grapevine virus E isolate E45-11 coat protein (CP) gene, complete cds
+      - '38'
+      - 97.4%
+      - '67.889'
+      - '1.62e-09'
+      - 19.5%
+  - id: row_count
+    type: exact
+    value: 170
   - id: selected_details
     type: exact
     value:
@@ -1450,6 +1461,7 @@ components:
         - Vitivirus epsilonvitis
     - accession: JX570675
       alignment: 'HSP 1/1 Alignment length: 195 Identity: 100% E-value: 1.37425e-105 Bitscore: 387.033 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 564 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT Query 81 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 644 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG Query 161 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC |||||||||| |||||||||| |||||||||| ||||| Sbjct 724 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC'
+      rank: 2
       taxonomy:
       - - Domain
         - No data
@@ -1467,9 +1479,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 2
     - accession: LT860202
       alignment: 'HSP 1/1 Alignment length: 143 Identity: 100% E-value: 1.47075e-74 Bitscore: 283.956 Query 53 GGTATGGGTA GTGCTTATCT AGGTGAGTCT CGTAGTGCTG CAAAACGTAG AGCGGTAAGG TATGGTAGGT GTTATTGTTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 01 GGTATGGGTA GTGCTTATCT AGGTGAGTCT CGTAGTGCTG CAAAACGTAG AGCGGTAAGG TATGGTAGGT GTTATTGTTG Query 133 TGGTAGATTA GAATGTAATG GTAATGTGCG CACAACTATA TCACAAGATC AAGTTAAGCA GGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| Sbjct 081 TGGTAGATTA GAATGTAATG GTAATGTGCG CACAACTATA TCACAAGATC AAGTTAAGCA GGC'
+      rank: 57
       taxonomy:
       - - Domain
         - No data
@@ -1487,9 +1499,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 3
     - accession: KF588030
       alignment: 'HSP 1/1 Alignment length: 38 Identity: 100% E-value: 6.65583e-12 Bitscore: 75.8181 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAG |||||||||| |||||||||| |||||||||| |||||||| Sbjct 563 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAG'
+      rank: 153
       taxonomy:
       - - Domain
         - No data
@@ -1507,9 +1519,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 4
     - accession: KF029751
       alignment: 'HSP 1/1 Alignment length: 112 Identity: 99.1% E-value: 1.12917e-53 Bitscore: 214.576 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 990 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TAAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT Query 81 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GG |||||||||| |||||||||| |||||||||| || Sbjct 1070 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GG'
+      rank: 59
       taxonomy:
       - - Domain
         - No data
@@ -1527,9 +1539,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 31
     - accession: AB432911
       alignment: 'HSP 1/1 Alignment length: 195 Identity: 99% E-value: 8.16263e-101 Bitscore: 371.175 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2718 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT Query 81 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2798 CTCGTAGTGC TGCAAAACGT AGAGCGGTCA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG Query 161 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC | |||||||| |||||||||| |||||||||| ||||| Sbjct 2878 CACACAACTA TATCACAAGA TCAAGTTAAG CAGGC'
+      rank: 23
       taxonomy:
       - - Domain
         - No data
@@ -1547,9 +1559,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 41
     - accession: MT324251
       alignment: 'HSP 1/1 Alignment length: 90 Identity: 98.9% E-value: 1.5157e-40 Bitscore: 170.967 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 676 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TAAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT Query 81 CTCGTAGTGC |||||||||| Sbjct 756 CTCGTAGTGC'
+      rank: 60
       taxonomy:
       - - Domain
         - No data
@@ -1567,9 +1579,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 47
     - accession: MW309646
       alignment: 'HSP 1/1 Alignment length: 195 Identity: 98.5% E-value: 1.98936e-98 Bitscore: 363.246 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 5885 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TAAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT Query 81 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG |||||||||| ||| |||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 5965 CTCGTAGTGC TGCGAAACGT AGAGCAGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG Query 161 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC |||||||||| |||||||||| |||||||||| ||||| Sbjct 6045 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC'
+      rank: 42
       taxonomy:
       - - Domain
         - No data
@@ -1587,9 +1599,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 61
     - accession: KR062097
       alignment: 'HSP 1/1 Alignment length: 195 Identity: 97.89999999999999% E-value: 4.84836e-96 Bitscore: 355.317 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| ||||| |||| |||||||||| Sbjct 434 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TAAGTCAATT AAGGTATGGG TAGTGTTTAT CTAGGTGAGT Query 81 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 514 CTCGTAGTGC TGCAAAACGT AGAGCGGCAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG Query 161 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC |||||||||| |||||||||| ||| |||||| ||||| Sbjct 594 CGCACAACTA TATCACAAGA TCAGGTTAAG CAGGC'
+      rank: 55
       taxonomy:
       - - Domain
         - No data
@@ -1607,9 +1619,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 74
     - accession: ON236628
       alignment: 'HSP 1/1 Alignment length: 122 Identity: 97.5% E-value: 7.23299e-55 Bitscore: 218.541 Query 74 GGTGAGTCTC GTAGTGCTGC AAAACGTAGA GCGGTAAGGT ATGGTAGGTG TTATTGTTGT GGTAGATTAG AATGTAATGG ||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| Sbjct 03 GGTGAGTCTA GAAGTGCTGC AAAACGTAGA GCGGTAAGGT ATGGTAGGTG TTATTGTTGT GGTAGATTAG AATGCAATGG Query 154 TAATGTGCGC ACAACTATAT CACAAGATCA AGTTAAGCAG GC |||||||||| |||||||||| |||||||||| |||||||||| || Sbjct 083 TAATGTGCGC ACAACTATAT CACAAGATCA AGTTAAGCAG GC'
+      rank: 58
       taxonomy:
       - - Domain
         - No data
@@ -1627,9 +1639,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 75
     - accession: MW309653
       alignment: 'HSP 1/1 Alignment length: 195 Identity: 97.39999999999999% E-value: 1.18162e-93 Bitscore: 347.388 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TTAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| Sbjct 7054 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAGAC TAAGTCAATT AAGGTATGGG TAGTGCTTAT CTAGGTGAGT Query 81 CTCGTAGTGC TGCAAAACGT AGAGCGGTAA GGTATGGTAG GTGTTATTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG |||||||||| ||| |||||| ||||| ||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 7134 CTCGTAGTGC TGCGAAACGT AGAGCAATAA GGTATGGTAG GTGTTACTGT TGTGGTAGAT TAGAATGTAA TGGTAATGTG Query 161 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC |||||||||| |||||||||| |||||||||| ||||| Sbjct 7214 CGCACAACTA TATCACAAGA TCAAGTTAAG CAGGC'
+      rank: 56
       taxonomy:
       - - Domain
         - No data
@@ -1647,9 +1659,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 76
     - accession: LT960629
       alignment: 'HSP 1/1 Alignment length: 38 Identity: 97.39999999999999% E-value: 1.62213e-9 Bitscore: 67.889 Query 1 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AAGTCTAG |||||||||| |||||||||| |||||||||| | |||||| Sbjct 563 CTCAGTCACA GGTTGGTGAA AGCTCGGTGG AGGTCTAG'
+      rank: 169
       taxonomy:
       - - Domain
         - No data
@@ -1667,9 +1679,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 77
     - accession: OP893978
       alignment: 'HSP 1/1 Alignment length: 74 Identity: 95.89999999999999% E-value: 3.1762e-26 Bitscore: 123.392 Query 110 AGGTATGGTA GGTGTTATTG TTGTGGTAGA TTAGAATGTA ATGGTAATGT GCGCACAACT ATATCACAAG ATCA |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| ||||| |||| |||| Sbjct 7180 AGGTTTGGTA GGTGTTATTG TTGTGGTAGA TTAGAATGTA ATGGTAATGT GCGCACTACT ATATCCCAAG ATCA'
+      rank: 83
       taxonomy:
       - - Domain
         - No data
@@ -1687,9 +1699,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus GVL
-      rank: 79
     - accession: MH681991
       alignment: 'HSP 1/1 Alignment length: 80 Identity: 95% E-value: 2.03454e-27 Bitscore: 127.357 Query 116 GGTAGGTGTT ATTGTTGTGG TAGATTAGAA TGTAATGGTA ATGTGCGCAC AACTATATCA CAAGATCAAG TTAAGCAGGC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| |||||||| | | |||||||| Sbjct 7187 GGTAGGTGTT ATTGTTGTGG TAGATTAGAA TGTAATGGTA ATGTGCGCAC TACTATATCC CAAGATCAGG TGAAGCAGGC'
+      rank: 76
       taxonomy:
       - - Domain
         - No data
@@ -1707,9 +1719,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus GVL
-      rank: 81
     - accession: MK017719
       alignment: 'HSP 1/1 Alignment length: 86 Identity: 94.19999999999999% E-value: 1.30324e-28 Bitscore: 131.321 Query 110 AGGTATGGTA GGTGTTATTG TTGTGGTAGA TTAGAATGTA ATGGTAATGT GCGCACAACT ATATCACAAG ATCAAGTTAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| ||||| || | |||| || || Sbjct 077 AGGTATGGTA GGTGTTATTG TTGTGGTAGA TTAGAATGTA ATGGTAATGT GCGCACTACT ATATCTCAGG ATCAGGTGAA Query 190 GCAGGC |||||| Sbjct 157 GCAGGC'
+      rank: 66
       taxonomy:
       - - Domain
         - No data
@@ -1727,9 +1739,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus GVL
-      rank: 87
     - accession: PX438521
       alignment: 'HSP 1/1 Alignment length: 87 Identity: 93.10000000000001% E-value: 8.03872e-27 Bitscore: 125.375 Query 109 AAGGTATGGT AGGTGTTATT GTTGTGGTAG ATTAGAATGT AATGGTAATG TGCGCACAAC TATATCACAA GATCAAGTTA ||||| | || |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||| ||| ||||| || | Sbjct 7180 AAGGTTTAGT AGGTGTTATT GTTGTGGTAG ATTAGAATGT AATGGTAATG TGCGCACTAC TATATCTCAA GATCAGGTGA Query 189 AGCAGGC ||||||| Sbjct 7260 AGCAGGC'
+      rank: 77
       taxonomy:
       - - Domain
         - No data
@@ -1747,9 +1759,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus GVL
-      rank: 97
     - accession: MW309647
       alignment: 'HSP 1/1 Alignment length: 86 Identity: 91.9% E-value: 7.74087e-24 Bitscore: 115.463 Query 110 AGGTATGGTA GGTGTTATTG TTGTGGTAGA TTAGAATGTA ATGGTAATGT GCGCACAACT ATATCACAAG ATCAAGTTAA |||| ||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||| || ||||| |||| |||| || || Sbjct 5779 AGGTTTGGTA GGTGTTACTG TTGTGGTAGA TTAGAATGTA ATGGTAATGT GCGCACCACC ATATCTCAAG ATCAGGTGAA Query 190 GCAGGC |||||| Sbjct 5859 GCAGGC'
+      rank: 142
       taxonomy:
       - - Domain
         - No data
@@ -1767,9 +1779,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus epsilonvitis
-      rank: 160
     - accession: MT456280
       alignment: 'HSP 1/1 Alignment length: 101 Identity: 89.1% E-value: 3.05851e-23 Bitscore: 113.481 Query 95 AAACGTAGAG CGGTAAGGTA TGGTAGGTGT TATTGTTGTG GTAGATTAGA ATGTAATGGT AATGTGCGCA CAACTATATC |||||||||| | |||||| |||||||| |||||||||| |||||||||| |||||||||| |||||||| | | |||||||| Sbjct 73 AAACGTAGAG CCAAAAGGTA CGGTAGGTGC TATTGTTGTG GTAGATTAGA ATGTAATGGT AATGTGCGTA CTACTATATC Query 175 ACAAGATCAA GTTAAGCAGG C || ||||| || ||||||| | Sbjct 153 CCAGGATCAG GTGAAGCAGG C'
+      rank: 151
       taxonomy:
       - - Domain
         - No data
@@ -1787,9 +1799,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus GVL
-      rank: 168
     - accession: MW309783
       alignment: 'HSP 1/1 Alignment length: 123 Identity: 87.8% E-value: 3.1762e-26 Bitscore: 123.392 Query 74 GGTGAGTCTC GTAGTGCTGC AAAACGTAGA GCGGTA-AGG TATGGTAGGT GTTATTGTTG TGGTAGATTA GAATGTAATG ||||||||| | ||||||| || |||||| || | ||| | |||||||| |||| ||||| |||||||||| |||||||||| Sbjct 7157 GGTGAGTCTA GGAGTGCTGG TAAGCGTAGA GC-TAAGAGG TTTGGTAGGT GTTACTGTTG TGGTAGATTA GAATGTAATG Query 154 GTAATGTGCG CACAACTATA TCACAAGATC AAGTTAAGCA GGC |||||||||| ||| |||||| || ||||||| | || ||||| ||| Sbjct 7237 GTAATGTGCG CACTACTATA TCTCAAGATC AGGTGAAGCA GGC'
+      rank: 92
       taxonomy:
       - - Domain
         - No data
@@ -1807,9 +1819,9 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus GVL
-      rank: 169
     - accession: OP893977
       alignment: 'HSP 1/1 Alignment length: 122 Identity: 86.1% E-value: 1.88657e-21 Bitscore: 107.534 Query 74 GGTGAGTCTC GTAGTGCTGC AAAACGTAGA GCGGTAAGGT ATGGTAGGTG TTATTGTTGT GGTAGATTAG AATGTAATGG ||||||||| | |||||| ||||||||| || ||||| |||||||| ||||| ||| |||||||||| |||||||||| Sbjct 7132 GGTGAGTCTA GGAGTGCTAA TAAACGTAGA GCTAAAAGGT TCGGTAGGTG CTATTGCTGT GGTAGATTAG AATGTAATGG Query 154 TAATGTGCGC ACAACTATAT CACAAGATCA AGTTAAGCAG GC ||||||||| || ||||||| | |||||||| || |||||| || Sbjct 7212 TAATGTGCGT ACTACTATAT CCCAAGATCA GGTGAAGCAG GC'
+      rank: 152
       taxonomy:
       - - Domain
         - No data
@@ -1827,10 +1839,6 @@ components:
         - Vitivirus
       - - Species
         - Vitivirus GVL
-      rank: 170
-  - id: row_count
-    type: exact
-    value: 170
 - id: tree_modal
   assertions:
   - id: title

@@ -1,5 +1,5 @@
 sample_id: MP23-0432_matK
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T04:07:13'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
@@ -1333,15 +1333,7 @@ components:
       - '1463.4'
       - '0.00e+00'
       - 100.0%
-    - - '10'
-      - OQ290129
-      - Xanthosoma robustum voucher Anastasio Sotero 20963 (MEXU, US) maturase K (matK) gene, partial cds; chloroplast
-      - '709'
-      - 100.0%
-      - '1405.92'
-      - '0.00e+00'
-      - 96.1%
-    - - '16'
+    - - '15'
       - NC_051873
       - Xanthosoma helleborifolium voucher MO:103054 chloroplast, complete genome
       - '738'
@@ -1349,15 +1341,15 @@ components:
       - '1407.9'
       - '0.00e+00'
       - 100.0%
-    - - '19'
-      - JQ586657
-      - Xanthosoma wendlandii voucher BioBot00148 maturase K (matK) gene, partial cds; chloroplast
-      - '718'
-      - 98.9%
-      - '1360.32'
+    - - '16'
+      - OQ290129
+      - Xanthosoma robustum voucher Anastasio Sotero 20963 (MEXU, US) maturase K (matK) gene, partial cds; chloroplast
+      - '709'
+      - 100.0%
+      - '1405.92'
       - '0.00e+00'
-      - 97.3%
-    - - '23'
+      - 96.1%
+    - - '20'
       - AM920611
       - Syngonium auritum plastid partial trnK gene intron and matK gene for maturase K
       - '738'
@@ -1365,7 +1357,7 @@ components:
       - '1368.25'
       - '0.00e+00'
       - 100.0%
-    - - '36'
+    - - '31'
       - NC_068801
       - Caladium lindenii isolate RMQNY chloroplast, complete genome
       - '738'
@@ -1373,7 +1365,15 @@ components:
       - '1360.32'
       - '0.00e+00'
       - 100.0%
-    - - '38'
+    - - '32'
+      - JQ586657
+      - Xanthosoma wendlandii voucher BioBot00148 maturase K (matK) gene, partial cds; chloroplast
+      - '718'
+      - 98.9%
+      - '1360.32'
+      - '0.00e+00'
+      - 97.3%
+    - - '46'
       - AM920618
       - Zomicarpella amazonica plastid partial trnK gene intron and matK gene for maturase K
       - '727'
@@ -1381,7 +1381,7 @@ components:
       - '1338.52'
       - '0.00e+00'
       - 98.5%
-    - - '39'
+    - - '55'
       - KX783790
       - Syngonium podophyllum voucher Hosam00170 maturase K (matK) gene, partial cds; chloroplast
       - '714'
@@ -1389,15 +1389,7 @@ components:
       - '1312.75'
       - '0.00e+00'
       - 96.7%
-    - - '56'
-      - KU523413
-      - Amorphophallus angulatus maturase K (matK) gene, partial cds; chloroplast
-      - '682'
-      - 97.5%
-      - '1217.6'
-      - '0.00e+00'
-      - 92.4%
-    - - '81'
+    - - '67'
       - AF387408
       - Amorphophallus napalensis trnK gene, partial intron sequence; and maturase K (matK) gene, partial cds; chloroplast genes for chloroplast products
       - '735'
@@ -1405,7 +1397,7 @@ components:
       - '1298.87'
       - '0.00e+00'
       - 99.6%
-    - - '82'
+    - - '68'
       - PZ226531
       - Amorphophallus fornicatus chloroplast, complete genome
       - '735'
@@ -1413,15 +1405,7 @@ components:
       - '1298.87'
       - '0.00e+00'
       - 99.6%
-    - - '109'
-      - KU523427
-      - Amorphophallus cicatricifer maturase K (matK) gene, partial cds; chloroplast
-      - '703'
-      - 97.2%
-      - '1239.41'
-      - '0.00e+00'
-      - 95.3%
-    - - '159'
+    - - '185'
       - MH551903
       - Peltandra virginica isolate OSBAR 000406 maturase K (matK) gene, partial cds; chloroplast
       - '727'
@@ -1429,7 +1413,7 @@ components:
       - '1267.16'
       - '0.00e+00'
       - 98.5%
-    - - '265'
+    - - '202'
       - EU886588
       - Protarum sechellarum tRNA-Lys (trnK) gene, partial sequence; and maturase K-like (matK) gene, complete sequence; chloroplast
       - '738'
@@ -1437,7 +1421,7 @@ components:
       - '1263.19'
       - '0.00e+00'
       - 100.0%
-    - - '270'
+    - - '208'
       - PX683778
       - Amorphophallus ochroleucus chloroplast, complete genome
       - '735'
@@ -1445,7 +1429,15 @@ components:
       - '1259.23'
       - '0.00e+00'
       - 99.6%
-    - - '281'
+    - - '327'
+      - KU523427
+      - Amorphophallus cicatricifer maturase K (matK) gene, partial cds; chloroplast
+      - '703'
+      - 97.2%
+      - '1239.41'
+      - '0.00e+00'
+      - 95.3%
+    - - '444'
       - MH332517
       - Amorphophallus paeoniifolius var. campanulatus voucher gp-158 maturase K (matK) gene, partial cds; chloroplast
       - '712'
@@ -1453,15 +1445,7 @@ components:
       - '1221.57'
       - '0.00e+00'
       - 96.5%
-    - - '311'
-      - MW035336
-      - Amorphophallus commutatus var. commutatus maturase K (matK) gene, partial cds; chloroplast
-      - '721'
-      - 96.3%
-      - '1215.62'
-      - '0.00e+00'
-      - 97.7%
-    - - '461'
+    - - '459'
       - JQ238825
       - Alocasia culionensis tRNA-Lys (trnK) gene, partial sequence; and maturase K (matK) gene, complete cds; chloroplast
       - '735'
@@ -1469,7 +1453,15 @@ components:
       - '1219.58'
       - '0.00e+00'
       - 99.6%
-    - - '472'
+    - - '462'
+      - KU523413
+      - Amorphophallus angulatus maturase K (matK) gene, partial cds; chloroplast
+      - '682'
+      - 97.5%
+      - '1217.6'
+      - '0.00e+00'
+      - 92.4%
+    - - '469'
       - PV231679
       - Arisaema thunbergii voucher JH220519001 chloroplast, partial genome
       - '738'
@@ -1477,6 +1469,14 @@ components:
       - '1217.6'
       - '0.00e+00'
       - 100.0%
+    - - '493'
+      - MW035336
+      - Amorphophallus commutatus var. commutatus maturase K (matK) gene, partial cds; chloroplast
+      - '721'
+      - 96.3%
+      - '1215.62'
+      - '0.00e+00'
+      - 97.7%
     - - '500'
       - GU067607
       - Arum palaestinum trnK gene, partial sequence; and maturase K (matK) gene, complete cds; chloroplast
@@ -1485,6 +1485,9 @@ components:
       - '1209.67'
       - '0.00e+00'
       - 100.0%
+  - id: row_count
+    type: exact
+    value: 500
   - id: selected_details
     type: exact
     value:
@@ -1514,6 +1517,7 @@ components:
       alignment: 'HSP 1/1 Alignment length: 738 Identity: 100% E-value: 0 Bitscore: 1463.4 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1206 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1286 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1366 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1446 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1526 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1606 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1686 TTTCATGGAA
         ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1766 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1846 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 1926 CATCTTGTAT CCAGCATT'
+      rank: 2
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1531,11 +1535,11 @@ components:
         - Xanthosoma
       - - Species
         - Xanthosoma mafaffa
-      rank: 2
     - accession: OQ290129
       alignment: 'HSP 1/1 Alignment length: 709 Identity: 100% E-value: 0 Bitscore: 1405.92 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 709 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 789 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 869 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 949 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1029 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1109 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1189 TTTCATGGAA
         ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1269 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1349 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATG'
+      rank: 16
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1553,11 +1557,11 @@ components:
         - Xanthosoma
       - - Species
         - Xanthosoma robustum
-      rank: 10
     - accession: NC_051873
       alignment: 'HSP 1/1 Alignment length: 738 Identity: 99.1% E-value: 0 Bitscore: 1407.9 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2496 ATATCCGACC AAACCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2576 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2656 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2736 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||| ||| |||||||||| |||||||||| Sbjct 2816 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAGC CAGAATGGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2896 ATGCATGAAA GGATCCTTAA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2976 TTTCATGGAA
         ATGTGTTCGC TCAAGAAGGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 3056 AATATGGATT CACATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCAAAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 3136 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 3216 CATCTTGTAT CCAGCATT'
+      rank: 15
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1575,11 +1579,11 @@ components:
         - Xanthosoma
       - - Species
         - Xanthosoma helleborifolium
-      rank: 16
     - accession: JQ586657
       alignment: 'HSP 1/1 Alignment length: 718 Identity: 98.9% E-value: 0 Bitscore: 1360.32 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 718 ATATCCGACC AAACCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 798 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT | |||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 878 TGTTAAAAAA GAATTCTCGA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 958 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 1038 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1118 ATGCATGAAA GGATCCTTAA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1198 TTTCATGGAA
         ATGTGTTCGC TCAAGAAGGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1278 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGG |||||||||| |||||||||| | | |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| Sbjct 1358 GTTAGATTTC TTTGGAGTAA TCAAATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGG'
+      rank: 32
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1597,11 +1601,11 @@ components:
         - Xanthosoma
       - - Species
         - Xanthosoma wendlandii
-      rank: 19
     - accession: AM920611
       alignment: 'HSP 1/1 Alignment length: 738 Identity: 98.4% E-value: 0 Bitscore: 1368.25 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1246 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 1326 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATAGAAA TAATTGGAAC TCTAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1406 TATTAAAAAA AAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1486 GGAAAGAAAA ATGTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 1566 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1646 ATGCATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1726 TTTCATGGAA
         ATGTGTTCGT TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 1806 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAATAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1886 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 1966 CATCTTGTAT CCAGCATT'
+      rank: 20
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1619,11 +1623,11 @@ components:
         - Syngonium
       - - Species
         - Syngonium auritum
-      rank: 23
     - accession: NC_068801
       alignment: 'HSP 1/1 Alignment length: 738 Identity: 98.2% E-value: 0 Bitscore: 1360.32 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2546 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2626 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2706 TATTAAAAAA AAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| || ||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 2786 GGAAAGAAAA ATGTGAGAAT TGGTTTATGT GGATCCTAGA GGGTTGAGAC CAAAAGTGAA AATGACATTG GCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 2866 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2946 ATGCATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 3026 TTTCATGGAA
         ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 3106 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAATAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 3186 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 3266 CATCTTGTAT CCAGCATT'
+      rank: 31
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1641,11 +1645,11 @@ components:
         - Caladium
       - - Species
         - Caladium lindenii
-      rank: 36
     - accession: AM920618
       alignment: 'HSP 1/1 Alignment length: 727 Identity: 98.2% E-value: 0 Bitscore: 1338.52 Query 12 AACCTATCAA TAATATCAGA ATCTGACAAA TCGGCCCAAA CTGGTTTACT AATAGGATTC CCCGATACGT TACAAAATTT |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| || ||||||| |||||||||| Sbjct 1226 AACCGATCAA TAATATCAGA ATCTGACAAA TCGGCCCAAA CTGGTTTACT AATAGGATTC CCTGATACGT TACAAAATTT Query 92 CGCTTTTGAC AATGATCCAA CCATAGAAAT AATTGGAACT ATAGTTTCGA ATTTTTTAGT AACAGTATCT ATTAAAAAAG ||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1306 AGCTTTTGAC AATGATCCAA TCATAGAAAT AATTGGAACT ATAGTTTCGA ATTTTTTAGT AACAGTATCT ATTAAAAAAG Query 172 AATTCTCTAG CATTTGACTC TTTACCGCTG AAGGATTTAT TGGTACACTT GAAAGATAAC CCAGAAAATG GAAAGAAAAA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| Sbjct 1386 AATTCTCTAG CATTTGACTC TTTACCGCTG AAGGATTTAT TGGTACACTT GAAAGATAAC CCAGAAAATG GAAAGAAATT Query 252 TTTGAGAATT GGTTTATGTG GATCCTACAG GGTTGAGACC AAAAGTGAAA
         ATGACATTGC CAAAAATTGA CAAAGTAAGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1466 TTTGAGAATT GGTTTATGTG GATCCTACAG GGTTGAGACC AAAAGTGAAA ATGACATTGC CAAAAATTGA CAAAGTAAGA Query 332 TTTCCATTTC TTCATCAGAA GACGAGTCCC TTTTGAAACC AGAATTGATT TTCCTTGATA TCTAACATAA TGCATGAAAG |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1546 TTTCCATTTC TTCATCAGAA GACGAGTCCC TTTTGAAGCC AGAATTGATT TTCCTTGATA TCTAACATAA TGCATGAAAG Query 412 GATCCTTGAG CAACCATAGG GTTTTCTGAA AATCATTACA ACAAAGTACT ACGAGATGTT GTTCTATTTT TTCATGGAAA ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||| ||| Sbjct 1626 GATCCTTGAC CAACCATAGG GTTTTCTGAA AATCATTACA ACAAAGTACT ACGAAATGTT GTTCTATTTT TTCATGTAAA Query 492 TGTGTTCGCT CAAGAAAGGT TCCAGAAGAT GTTGATCGTA AATAAGAGGA TTGTTTACGG AGAAAAACAA ATATGGATTC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1706 TGTGTTCGCT
         CAAGAAAGGT TCCAGAAGAT GTTGATCGTA AATAAGAGGA TTGTTTACGG AGAAAAACAA ATATGGATTC Query 572 GCATTCAACC ACATAAGAAT TATATAGGAA CAAAAAGAGT CTTGGATTCT CTTTTGAAAA ACCATAATAG TTAGATTTCT ||||||||| |||||||||| |||||||||| || ||| ||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1786 GCATTCAACT ACATAAGAAT TATATAGGAA CATAAATAGT CTTGGATTCT CTTTTGAAAA ACCATAATAG TTAGATTTCT Query 652 TTGGAGTAAT AAGATTATTC CAATTATGAT ATTCGTGAAA AAAGAATCGT AATAAATGTA AAGAGGGAAC ATCTTGTATC |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1866 TTGGAGTAAT AAGATTATTC CAATTATGAT ATTCGTGAAA AAAGAATCGT AATAAATGTA AAGAGGGAAC ATCTTGTATC Query 732 CAGCATT ||||||| Sbjct 1946 CAGCATT'
+      rank: 46
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1663,11 +1667,11 @@ components:
         - Zomicarpella
       - - Species
         - Zomicarpella amazonica
-      rank: 38
     - accession: KX783790
       alignment: 'HSP 1/1 Alignment length: 714 Identity: 98.2% E-value: 0 Bitscore: 1312.75 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 714 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| | |||||||| |||||||||| |||||||||| Sbjct 794 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATAGAAA TAATTGGAAC TCTAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| ||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 874 TATTAAAAAA AAATGCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 954 GGAAAGAAAA ATGTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 1034 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1114 ATGCATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1194 TTTCATGGAA
         ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 1274 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAATAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAG |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||| Sbjct 1354 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAG'
+      rank: 55
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1685,11 +1689,11 @@ components:
         - Syngonium
       - - Species
         - Syngonium podophyllum
-      rank: 39
     - accession: KU523413
       alignment: 'HSP 1/1 Alignment length: 682 Identity: 97.5% E-value: 0 Bitscore: 1217.6 Query 57 TTACTAATAG GATTCCCCGA TACGTTACAA AATTTCGCTT TTGACAATGA TCCAACCATA GAAATAATTG GAACTATAGT |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| ||||| |||| | |||||||| |||||||||| Sbjct 689 TTACTAATAG GATTCCCCGA TACGTTACAA AATTTCGCTT TTGACAATGC TCCAATCATA GGAATAATTG GAACTATAGT Query 137 TTCGAATTTT TTAGTAACAG TATCTATTAA AAAAGAATTC TCTAGCATTT GACTCTTTAC CGCTGAAGGA TTTATTGGTA |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 769 TTCGAATTTT TTAGTAACAG TATCTACTAA AAAAGAATTC TCTAGCATTT GACTCTTTAC CGCTGAAGGA TTTATTGGTA Query 217 CACTTGAAAG ATAACCCAGA AAATGGAAAG AAAAATTTGA GAATTGGTTT ATGTGGATCC TACAGGGTTG AGACCAAAAG |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 849 CACTTGAAAG ATAACCCAGA AAATAGAAAG AAAAATTTGA GAATTGGTTT ATGTGGATCC TACAGGGTTG AGACCAAAAG Query 297 TGAAAATGAC ATTGCCAAAA ATTGACAAAG TAAGATTTCC ATTTCTTCAT
         CAGAAGACGA GTCCCTTTTG AAACCAGAAT |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| || ||||||| Sbjct 929 TGAAAATGAC ATTGCCAAAA ATTGACAAAG TAAGATTTCC ATTTCTTCAT CAGAAGATGA GTCCCTTTTG AAGCCAGAAT Query 377 TGATTTTCCT TGATATCTAA CATAATGCAT GAAAGGATCC TTGAGCAACC ATAGGGTTTT CTGAAAATCA TTACAACAAA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| ||||| |||| |||||||||| |||||||||| Sbjct 1009 TGATTTTCCT TGATATCTAA CATAATGCAT GAAAGGATCC TTGAACAACC ATAGGATTTT CTGAAAATCA TTACAACAAA Query 457 GTACTACGAG ATGTTGTTCT ATTTTTTCAT GGAAATGTGT TCGCTCAAGA AAGGTTCCAG AAGATGTTGA TCGTAAATAA |||||||||| |||||||||| |||||||||| |||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1089 GTACTACGAG ATGTTGTTCT ATTTTTTCAT AGAAATGTGC TCGCTCAAGA AAGGTTCCAG AAGATGTTGA TCGTAAATAA Query 537 GAGGATTGTT TACGGAGAAA AACAAATATG GATTCGCATT CAACCACATA AGAATTATAT AGGAACAAAA AGAGTCTTGG |||||||||| |||||||||| ||| |||||| ||||| |||| |||| ||||| |||||||||| |||||||||| | |||||||| Sbjct 1169 GAGGATTGTT
         TACGGAGAAA AACGAATATG GATTCACATT CAACTACATA AGAATTATAT AGGAACAAAA ATAGTCTTGG Query 617 ATTCTCTTTT GAAAAACCAT AATAGTTAGA TTTCTTTGGA GTAATAAGAT TATTCCAATT ATGATATTCG TGAAAAAAGA |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| ||||||||| |||||||||| Sbjct 1249 ATTCTCTTTT GAAAAACCAT AATAGTTAGA TTTCTTTGGA GTAATGAGAT TATTCCAATT ATGATATTCA TGAAAAAAGA Query 697 ATCGTAATAA ATGTAAAGAG GGAACATCTT GTATCCAGCA TT |||||||||| |||||||||| |||||||||| |||||||||| || Sbjct 1329 ATCGTAATAA ATGTAAAGAG GGAACATCTT GTATCCAGCA TT'
+      rank: 462
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1707,11 +1711,11 @@ components:
         - Amorphophallus
       - - Species
         - Amorphophallus angulatus
-      rank: 56
     - accession: AF387408
       alignment: 'HSP 1/1 Alignment length: 735 Identity: 97.3% E-value: 0 Bitscore: 1298.87 Query 4 TCCGACCAAA CCTATCAATA ATATCAGAAT CTGACAAATC GGCCCAAACT GGTTTACTAA TAGGATTCCC CGATACGTTA |||||||||| | ||||||| |||||||||| | |||||||| |||||||||| || ||||||| |||||||||| |||||||||| Sbjct 1230 TCCGACCAAA TCGATCAATA ATATCAGAAT CAGACAAATC GGCCCAAACT GGCTTACTAA TAGGATTCCC CGATACGTTA Query 84 CAAAATTTCG CTTTTGACAA TGATCCAACC ATAGAAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAA CAGTATCTAT |||||||||| |||||||||| || ||||| | |||| ||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1310 CAAAATTTCG CTTTTGACAA TGCTCCAATC ATAGGAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAA CAGTATCTAC Query 164 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATGGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 1390 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATAGA Query 244 AAGAAAAATT TGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA
         AAGTGAAAAT GACATTGCCA AAAATTGACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1470 AAGAAAAATT TGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA AAGTGAAAAT GACATTGCCA AAAATTGACA Query 324 AAGTAAGATT TCCATTTCTT CATCAGAAGA CGAGTCCCTT TTGAAACCAG AATTGATTTT CCTTGATATC TAACATAATG |||||||||| |||||||||| |||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 1550 AAGTAAGATT TCCATTTCTT CATCAGAAGA TGAGTCCCTT TTGAAGCCAG AATTGATTTT CCTTGATATC TAACATAATG Query 404 CATGAAAGGA TCCTTGAGCA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1630 CATGAAAGGA TCCTTGAACA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT Query 484 CATGGAAATG TGTTCGCTCA AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACAAAT ||| |||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| Sbjct 1710 CATAGAAATG
         TGCTCGCTCA AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACTAAT Query 564 ATGGATTCGC ATTCAACCAC ATAAGAATTA TATAGGAACA AAAAGAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT |||||||||| ||||||| || |||||||||| |||||||||| |||| || || |||||||||| |||||||||| |||||||||| Sbjct 1790 ATGGATTCGC ATTCAACTAC ATAAGAATTA TATAGGAACA AAAATAGCCT TGGATTCTCT TTTGAAAAAC CATAATAGTT Query 644 AGATTTCTTT GGAGTAATAA GATTATTCCA ATTATGATAT TCGTGAAAAA AGAATCGTAA TAAATGTAAA GAGGGAACAT |||||||||| |||||||| | |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 1870 AGATTTCTTT GGAGTAATGA GATTATTCCA ATTATGATAT TCATGAAAAA AGAATCGTAA TAAATGTAAA GAGGGAACAT Query 724 CTTGTATCCA GCATT |||||||||| ||||| Sbjct 1950 CTTGTATCCA GCATT'
+      rank: 67
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1729,11 +1733,11 @@ components:
         - Amorphophallus
       - - Species
         - Amorphophallus napalensis
-      rank: 81
     - accession: PZ226531
       alignment: 'HSP 1/1 Alignment length: 735 Identity: 97.3% E-value: 0 Bitscore: 1298.87 Query 4 TCCGACCAAA CCTATCAATA ATATCAGAAT CTGACAAATC GGCCCAAACT GGTTTACTAA TAGGATTCCC CGATACGTTA |||||||||| | ||||||| |||||||||| | |||||||| |||||||||| || ||||||| |||||||||| |||||||||| Sbjct 2159 TCCGACCAAA TCGATCAATA ATATCAGAAT CAGACAAATC GGCCCAAACT GGCTTACTAA TAGGATTCCC CGATACGTTA Query 84 CAAAATTTCG CTTTTGACAA TGATCCAACC ATAGAAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAA CAGTATCTAT |||||||||| |||||||||| || ||||| | |||| ||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 2239 CAAAATTTCG CTTTTGACAA TGCTCCAATC ATAGGAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAA CAGTATCTAC Query 164 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATGGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 2319 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATAGA Query 244 AAGAAAAATT TGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA
         AAGTGAAAAT GACATTGCCA AAAATTGACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2399 AAGAAAAATT TGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA AAGTGAAAAT GACATTGCCA AAAATTGACA Query 324 AAGTAAGATT TCCATTTCTT CATCAGAAGA CGAGTCCCTT TTGAAACCAG AATTGATTTT CCTTGATATC TAACATAATG |||||||||| |||||||||| |||||||||| ||||||||| ||||| |||| ||| |||||| |||||||||| |||||||||| Sbjct 2479 AAGTAAGATT TCCATTTCTT CATCAGAAGA TGAGTCCCTT TTGAAGCCAG AATGGATTTT CCTTGATATC TAACATAATG Query 404 CATGAAAGGA TCCTTGAGCA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2559 CATGAAAGGA TCCTTGAACA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT Query 484 CATGGAAATG TGTTCGCTCA AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACAAAT ||| |||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| Sbjct 2639 CATAGAAATG
         TGCTCGCTCA AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACGAAT Query 564 ATGGATTCGC ATTCAACCAC ATAAGAATTA TATAGGAACA AAAAGAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT |||||||| | |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 2719 ATGGATTCAC ATTCAACCAC ATAAGAATTA TATAGGAACA AAAATAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT Query 644 AGATTTCTTT GGAGTAATAA GATTATTCCA ATTATGATAT TCGTGAAAAA AGAATCGTAA TAAATGTAAA GAGGGAACAT |||||||||| |||||||| | |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 2799 AGATTTCTTT GGAGTAATGA GATTATTCCA ATTATGATAT TCATGAAAAA AGAATCGTAA TAAATGTAAA GAGGGAACAT Query 724 CTTGTATCCA GCATT |||||||||| ||||| Sbjct 2879 CTTGTATCCA GCATT'
+      rank: 68
       taxonomy:
       - - Domain
         - No data
@@ -1751,11 +1755,11 @@ components:
         - No data
       - - Species
         - No data
-      rank: 82
     - accession: KU523427
       alignment: 'HSP 1/1 Alignment length: 703 Identity: 97.2% E-value: 0 Bitscore: 1239.41 Query 36 GACAAATCGG CCCAAACTGG TTTACTAATA GGATTCCCCG ATACGTTACA AAATTTCGCT TTTGACAATG ATCCAACCAT |||||||| | |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| ||| Sbjct 738 GACAAATCTG CCCAAACTGG CTTACTAATA GGATTCCCCG ATACGTTACA AAATTTCGCT TTTGACAATG CTCCAATCAT Query 116 AGAAATAATT GGAACTATAG TTTCGAATTT TTTAGTAACA GTATCTATTA AAAAAGAATT CTCTAGCATT TGACTCTTTA || ||||||| |||||||||| |||||||||| |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| Sbjct 818 AGGAATAATT GGAACTATAG TTTCGAATTT TTTAGTAACA GTATCTACTA AAAAAGAATT CTCTAGCATT TGACTCTTTA Query 196 CCGCTGAAGG ATTTATTGGT ACACTTGAAA GATAACCCAG AAAATGGAAA GAAAAATTTG AGAATTGGTT TATGTGGATC |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| ||||| |||| Sbjct 898 CCGCTGAAGG ATTTATTGGT ACACTTGAAA GATAACCCAG AAAATAGAAA GAAAAATTTG AGAATTGGTT TATGTAGATC Query 276 CTACAGGGTT GAGACCAAAA GTGAAAATGA CATTGCCAAA AATTGACAAA
         GTAAGATTTC CATTTCTTCA TCAGAAGACG |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 978 CTACAGGGTT GAGACCAAAA GTRAAAATGA CATTGCCAAA AATTGACAAA GTAAGATTTC CATTTCTTCA TCAGAAGATG Query 356 AGTCCCTTTT GAAACCAGAA TTGATTTTCC TTGATATCTA ACATAATGCA TGAAAGGATC CTTGAGCAAC CATAGGGTTT |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 1058 AGTCCCTTTT GAAGCCAGAA TTGATTTTCC TTGATATCTA ACATAATGCA TGAAAGGATC CTTGAACAAC CATAGGGTTT Query 436 TCTGAAAATC ATTACAACAA AGTACTACGA GATGTTGTTC TATTTTTTCA TGGAAATGTG TTCGCTCAAG AAAGGTTCCA |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| ||||||||| |||||||||| Sbjct 1138 TCTGAAAATC ATTACAACAA AGTACTACGA GATGTTGTTC CATTTTTTCA TGGAAATGTG CTCGCTCAAG AAAGGTTCCA Query 516 GAAGATGTTG ATCGTAAATA AGAGGATTGT TTACGGAGAA AAACAAATAT GGATTCGCAT TCAACCACAT AAGAATTATA |||||||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| ||||| |||| |||||||||| Sbjct 1218 GAAGATGTTG
         ATCGTAAATA AGAGGATTGT TTACGGAGAA AAACTAATAT GGATTCGCAT TCAACTACAT AAGAATTATA Query 596 TAGGAACAAA AAGAGTCTTG GATTCTCTTT TGAAAAACCA TAATAGTTAG ATTTCTTTGG AGTAATAAGA TTATTCCAAT |||||||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| |||||||||| Sbjct 1298 TAGGAACAAA AATAGTCTTT GATTCTCTTT TGAAAAACCA TAATAGTTAG ATTTCTTTGG AGTAATGAGA TTATTCCAAT Query 676 TATGATATTC GTGAAAAAAG AATCGTAATA AATGTAAAGA GGGAACATCT TGTATCCAGC ATT |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||| Sbjct 1378 TATGATATTC ATGAAAAAAG AATCGTAATA AATGTAAAGA GGGAACATCT TGTATCCAGC ATT'
+      rank: 327
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1773,11 +1777,11 @@ components:
         - Amorphophallus
       - - Species
         - Amorphophallus cicatricifer
-      rank: 109
     - accession: MH551903
       alignment: 'HSP 1/1 Alignment length: 727 Identity: 97% E-value: 0 Bitscore: 1267.16 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 727 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGCTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | ||||| || |||||||||| |||||||||| ||||||||| ||||||||| Sbjct 807 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATAGGAA TAATTGGAAC TATAGTTTCG AATTTTTTAT CAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| |||||||||| ||||||||| |||||||||| Sbjct 887 TATTAAAAAA GAATTCTCTA GCATTTTACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAG CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG ||||||||| ||| |||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 967 AGAAAGAAAA ATTGGAGAAT TGGTTTATGT GGATCCTACT GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| || |||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 1047 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGGTGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 1127 ATGCATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAAATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 1207 TTTCATAGAA ATGTGTTCGC
         TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1287 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| | |||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1367 GTTAGATTTC TTTGGAGTAA TGAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTG ||||||| Sbjct 1447 CATCTTG'
+      rank: 185
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1795,11 +1799,11 @@ components:
         - Peltandra
       - - Species
         - Peltandra virginica
-      rank: 159
     - accession: EU886588
       alignment: 'HSP 1/1 Alignment length: 738 Identity: 96.6% E-value: 0 Bitscore: 1263.19 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 1990 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGCTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | ||| | || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2070 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATTGGAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| ||||| |||| Sbjct 2150 TATTAAAAAA GAACTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATA- CCCAG-AAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG ||||||||| ||| |||||| ||| |||||| ||||||||| |||||||||| |||||| ||| |||||||||| |||||||||| Sbjct 2230 AGAAAGAAAA ATTGGAGAAT TGGCTTATGT GGATCCTACT GGGTTGAGAC CAAAAGCGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| ||| |||||| |||||||| | |||||||||| |||||||||| |||||||||| Sbjct 2310 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGATGAGTCC CTTTTGAAGC CAGAATTGAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT ||| |||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2390 ATGTATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2470 TTTCATAGAA
         ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| ||||| |||| |||||||||| Sbjct 2550 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAAAAG TCTTGGATTC TCTTTCGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| | |||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 2630 GTTAGATTTC TTTGGAGTAA TGAGATTATT CCAATTATGA TATTCATGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 2710 CATCTTGTAT CCAGCATT'
+      rank: 202
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1817,11 +1821,11 @@ components:
         - Protarum
       - - Species
         - Protarum sechellarum
-      rank: 265
     - accession: PX683778
       alignment: 'HSP 1/1 Alignment length: 735 Identity: 96.6% E-value: 0 Bitscore: 1259.23 Query 4 TCCGACCAAA CCTATCAATA ATATCAGAAT CTGACAAATC GGCCCAAACT GGTTTACTAA TAGGATTCCC CGATACGTTA |||||||||| | ||||||| |||||||||| | |||||||| ||||||||| || ||||||| |||||||||| |||||||||| Sbjct 2587 TCCGACCAAA TCGATCAATA ATATCAGAAT CGGACAAATC GGCCCAAACC GGCTTACTAA TAGGATTCCC CGATACGTTA Query 84 CAAAATTTCG CTTTTGACAA TGATCCAACC ATAGAAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAA CAGTATCTAT ||||||||| |||||||||| || ||||| | |||| ||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 2667 CAAAATTTCT CTTTTGACAA TGCTCCAATC ATAGGAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAA CAGTATCTAC Query 164 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATGGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 2747 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATAGA Query 244 AAGAAAAATT TGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA
         AAGTGAAAAT GACATTGCCA AAAATTGACA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2827 AAGAAAAATT TGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA AAGTGAAAAT GACATTGCCA AAAATTGACA Query 324 AAGTAAGATT TCCATTTCTT CATCAGAAGA CGAGTCCCTT TTGAAACCAG AATTGATTTT CCTTGATATC TAACATAATG |||||||||| |||||||||| |||||||||| ||||||||| ||||| |||| ||| |||||| |||||||||| |||||||||| Sbjct 2907 AAGTAAGATT TCCATTTCTT CATCAGAAGA TGAGTCCCTT TTGAAGCCAG AATGGATTTT CCTTGATATC TAACATAATG Query 404 CATGAAAGGA TCCTTGAGCA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| | |||||||| |||||||||| Sbjct 2987 CATGAAAGGA TCCTTGAACA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GGGATGTTGT TCTATTTTTT Query 484 CATGGAAATG TGTTCGCTCA AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACAAAT ||| |||||| || ||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| Sbjct 3067 CATAGAAATG
         TGCTCGCTCA AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACTAAT Query 564 ATGGATTCGC ATTCAACCAC ATAAGAATTA TATAGGAACA AAAAGAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT || ||||| | ||||||| || |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 3147 ATAGATTCAC ATTCAACTAC ATAAGAATTA TATAGGAACA AAAATAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT Query 644 AGATTTCTTT GGAGTAATAA GATTATTCCA ATTATGATAT TCGTGAAAAA AGAATCGTAA TAAATGTAAA GAGGGAACAT |||||||||| |||||||| | |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| |||||||||| Sbjct 3227 AGATTTCTTT GGAGTAATGA GATTATTCCA ATTATGATAT TCATGAAAAA AGAATCGTAA TAAATGTAAA GAGGGAACAT Query 724 CTTGTATCCA GCATT |||||||||| ||||| Sbjct 3307 CTTGTATCCA GCATT'
+      rank: 208
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1839,11 +1843,11 @@ components:
         - Amorphophallus
       - - Species
         - Amorphophallus ochroleucus
-      rank: 270
     - accession: MH332517
       alignment: 'HSP 1/1 Alignment length: 712 Identity: 96.6% E-value: 0 Bitscore: 1221.57 Query 4 TCCGACCAAA CCTATCAATA ATATCAGAAT CTGACAAATC GGCCCAAACT GGTTTACTAA TAGGATTCCC CGATACGTTA |||||||||| | ||||||| |||||||||| | |||||||| |||||||||| || ||||||| |||||||||| ||||||||| Sbjct 712 TCCGACCAAA TCGATCAATA ATATCAGAAT CGGACAAATC GGCCCAAACT GGCTTACTAA TAGGATTCCC TGATACGTTA Query 84 CAAAATTTCG CTTTTGACAA TGATCCAACC ATAGAAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAA CAGTATCTAT |||||||||| |||||||||| || ||||| | |||| ||||| |||||||||| |||||||||| ||||||||| ||||||||| Sbjct 792 CAAAATTTCG CTTTTGACAA TGCTCCAATC ATAGGAATAA TTGGAACTAT AGTTTCGAAT TTTTTAGTAG CAGTATCTAC Query 164 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATGGA |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||| || Sbjct 872 TAAAAAAGAA TTCTCTAGCA TTTGACTCTT TACCGCTGAA GGATTTATTG GTACACTTGA AAGATAACCC AGAAAATAGA Query 244 AAGAAAAATT TGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA
         AAGTGAAAAT GACATTGCCA AAAATTGACA |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 952 AAGAAAAATT GGAGAATTGG TTTATGTGGA TCCTACAGGG TTGAGACCAA AAGTGAAAAT GACATTGCCA AAAATTGACA Query 324 AAGTAAGATT TCCATTTCTT CATCAGAAGA CGAGTCCCTT TTGAAACCAG AATTGATTTT CCTTGATATC TAACATAATG |||||||||| |||||||||| |||||||||| ||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 1032 AAGTAAGATT TCCATTTCTT CATCAGAAGA TGAGTCCCTT TTGAAGCCAG AATTGATTTT CCTTGATATC TAACATAATG Query 404 CATGAAAGGA TCCTTGAGCA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT |||||||||| ||||||| || |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1112 CATGAAAGGA TCCTTGAACA ACCATAGGGT TTTCTGAAAA TCATTACAAC AAAGTACTAC GAGATGTTGT TCTATTTTTT Query 484 CATGGAAATG TGTTCGCTCA AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACAAAT ||| |||||| || |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| ||| Sbjct 1192 CATAGAAATG
         TGCTCGCTCG AGAAAGGTTC CAGAAGATGT TGATCGTAAA TAAGAGGATT GTTTACGGAG AAAAACTAAT Query 564 ATGGATTCGC ATTCAACCAC ATAAGAATTA TATAGGAACA AAAAGAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT |||||||| | ||||||| || |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| |||||||||| Sbjct 1272 ATGGATTCAC ATTCAACTAC ATAAGAATTA TATAGGAACA AAAATAGTCT TGGATTCTCT TTTGAAAAAC CATAATAGTT Query 644 AGATTTCTTT GGAGTAATAA GATTATTCCA ATTATGATAT TCGTGAAAAA AGAATCGTAA TAAATGTAAA GA |||||||||| |||||||| | |||||||||| |||||||||| || ||||||| |||||||||| |||||||||| || Sbjct 1352 AGATTTCTTT GGAGTAATGA GATTATTCCA ATTATGATAT TCATGAAAAA AGAATCGTAA TAAATGTAAA GA'
+      rank: 444
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1861,11 +1865,11 @@ components:
         - Amorphophallus
       - - Species
         - Amorphophallus paeoniifolius
-      rank: 281
     - accession: MW035336
       alignment: 'HSP 1/1 Alignment length: 722 Identity: 96.3% E-value: 0 Bitscore: 1215.62 Query 4 TCCGACCAAA CCTATCAATA ATATCAGAAT CTGACAAAT- CGGCCCAAAC TGGTTTACTA ATAGGATTCC CCGATACGTT |||||||||| | ||||||| ||||||| || | || || | | |||||||| ||| |||||| |||||||||| |||||||||| Sbjct 721 TCCGACCAAA TCGATCAATA ATATCAGTAT CGGA-AATTC CCGCCCAAAC TGGCTTACTA ATAGGATTCC CCGATACGTT Query 84 ACAAAATTTC GCTTTTGACA ATGATCCAAC CATAGAAATA ATTGGAACTA TAGTTTCGAA TTTTTTAGTA ACAGTATCTA |||||||||| |||||||||| ||| ||||| ||||| |||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 801 ACAAAATTTC GCTTTTGACA ATGCTCCAAT CATAGGAATA ATTGGAACTA TAGTTTCGAA TTTTTTAGTA ACAGTATCTA Query 164 TTAAAAAAGA ATTCTCTAGC ATTTGACTCT TTACCGCTGA AGGATTTATT GGTACACTTG AAAGATAACC CAGAAAATGG ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||| | Sbjct 881 CTAAAAAAGA ATTCTCTAGC ATTTGACTCT TTACCGCTGA AGGATTTATT GGTACACTTG AAAGATAACC CAGAAAATAG Query 244 AAAGAAAAAT TTGAGAATTG GTTTATGTGG ATCCTACAGG GTTGAGACCA
         AAAGTGAAAA TGACATTGCC AAAAATTGAC |||||||||| |||||||||| |||||||| | |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 961 AAAGAAAAAT TTGAGAATTG GTTTATGTAG ATCCTACAGG GTTGAGACCA AAAGTAAAAA TGACATTGCC AAAAATTGAC Query 324 AAAGTAAGAT TTCCATTTCT TCATCAGAAG ACGAGTCCCT TTTGAAACCA GAATTGATTT TCCTTGATAT CTAACATAAT |||||||||| |||||||||| |||||||||| | |||||||| |||||| ||| |||||||||| |||||||||| |||||||||| Sbjct 1041 AAAGTAAGAT TTCCATTTCT TCATCAGAAG ATGAGTCCCT TTTGAAGCCA GAATTGATTT TCCTTGATAT CTAACATAAT Query 404 GCATGAAAGG ATCCTTGAGC AACCATAGGG TTTTCTGAAA ATCATTACAA CAAAGTACTA CGAGATGTTG TTCTATTTTT |||||||||| |||||||| | |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 1121 GCATGAAAGG ATCCTTGAAC AACCATAGGG TTTTCTGAAA ATCATTACAA CAAAGTACTA CGAGATGTTG TTCTATTTTT Query 484 TCATGGAAAT GTGTTCGCTC AAGAAAGGTT CCAGAAGATG TTGATCGTAA ATAAGAGGAT TGTTTACGGA GAAAAACAAA |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||| || Sbjct 1201 TCATGGAAAT
         GTGCTCGCTC AAGAAAGGTT CCAGAAGATG TTGATCGTAA ATAAGAGGAT TGTTTACGGA GAAAAAATAA Query 564 TATGGATTCG CATTCAACCA CATAAGAATT ATATAGGAAC AAAAAGAGTC TTGGATTCTC TTTTGAAAAA CCATAATAGT |||||||||| |||||||| | |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| |||||||||| Sbjct 1281 TATGGATTCG CATTCAACTA CATAAGAATT ATATAGGAAC AAAAATAGTC TTGGATTCTC TTTTGAAAAA CCATAATAGT Query 644 TAGATTTCTT TGGAGTAATA AGATTATTCC AATTATGATA TTCGTGAAAA AAGAATCGTA ATAAATGTAA AGAGGGAACA |||||||||| ||||||||| |||||||||| |||||||||| ||| |||||| |||||||||| |||||||||| || ||||||| Sbjct 1361 TAGATTTCTT TGGAGTAATG AGATTATTCC AATTATGATA TTCATGAAAA AAGAATCGTA ATAAATGTAA AGGGGGAACA Query 724 TC || Sbjct 1441 TC'
+      rank: 493
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1883,11 +1887,11 @@ components:
         - Amorphophallus
       - - Species
         - Amorphophallus commutatus
-      rank: 311
     - accession: JQ238825
       alignment: 'HSP 1/1 Alignment length: 735 Identity: 95.89999999999999% E-value: 0 Bitscore: 1219.58 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||||||||| ||| | |||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 1976 ATATCCGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGCTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | || | || |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2056 TTACAAAATT TAGCTTTTGA CAATGATCCA ATTATTGGAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| ||| |||||| |||||||||| |||||||||| |||||||||| |||| ||||| |||||||||| |||||||||| Sbjct 2136 TATTAAAAAA GAACTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGGACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA
         GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG ||||||||| ||||||||| ||| |||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2216 AGAAAGAAAA GTTTGAGAAT TGGCTTATGT GGATCCTACT GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| ||| |||||| |||||||| | |||||| || |||||||||| |||||||||| Sbjct 2296 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGATGAGTCC CTTTTGAAGC CAGAATGAAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT ||| |||||| |||||||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 2376 ATGTATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 2456 TTTCATAGAA
         ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||| ||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| ||||| |||| |||||||||| Sbjct 2536 AATATGAATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAAAAG TCTTGGATTC TCTTTCGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| | |||||||| |||||||| | |||||||||| |||| ||||| |||||||||| ||||| |||| Sbjct 2616 GTTAGATTTC TTTGGAGTAA TGAGATTATT CCAATTATAA TATTCGTGAA AAAAAAATCG TAATAAATGT AAAGAAGGAA Query 721 CATCTTGTAT CCAGC |||||||||| ||||| Sbjct 2696 CATCTTGTAT CCAGC'
+      rank: 459
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1905,11 +1909,11 @@ components:
         - Alocasia
       - - Species
         - Alocasia culionensis
-      rank: 461
     - accession: PV231679
       alignment: 'HSP 1/1 Alignment length: 738 Identity: 95.8% E-value: 0 Bitscore: 1217.6 Query 1 ATATCCGACC AAACCTATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGTTTAC TAATAGGATT CCCCGATACG |||| ||||| ||| | |||| |||||||||| |||||||||| |||||||||| ||||| |||| |||||||||| |||||||||| Sbjct 3281 ATATACGACC AAATCGATCA ATAATATCAG AATCTGACAA ATCGGCCCAA ACTGGCTTAC TAATAGGATT CCCCGATACG Query 81 TTACAAAATT TCGCTTTTGA CAATGATCCA ACCATAGAAA TAATTGGAAC TATAGTTTCG AATTTTTTAG TAACAGTATC |||||||||| | |||||||| |||||||||| | ||| | || |||||||||| |||||||||| ||||| |||| |||||||||| Sbjct 3361 TTACAAAATT TAGCTTTTGA CAATGATCCA ATCATTGGAA TAATTGGAAC TATAGTTTCG AATTTATTAG TAACAGTATC Query 161 TATTAAAAAA GAATTCTCTA GCATTTGACT CTTTACCGCT GAAGGATTTA TTGGTACACT TGAAAGATAA CCCAGAAAAT |||||||||| ||| |||||| |||||||||| |||||||||| ||||||||| |||| ||||| |||||||||| |||||||||| Sbjct 3441 TATTAAAAAA GAACTCTCTA GCATTTGACT CTTTACCGCT AAAGGATTTA TTGGGACACT TGAAAGATAA CCCAGAAAAT Query 241 GGAAAGAAAA ATTTGAGAAT TGGTTTATGT GGATCCTACA GGGTTGAGAC
         CAAAAGTGAA AATGACATTG CCAAAAATTG ||||||||| |||||||||| ||| |||||| ||||||||| |||||||||| |||||||||| |||||||||| |||||||||| Sbjct 3521 AGAAAGAAAA ATTTGAGAAT TGGCTTATGT GGATCCTACT GGGTTGAGAC CAAAAGTGAA AATGACATTG CCAAAAATTG Query 321 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGACGAGTCC CTTTTGAAAC CAGAATTGAT TTTCCTTGAT ATCTAACATA |||||||||| |||||||||| |||||||||| ||| |||||| |||||||| | |||||| || |||||||||| |||||||||| Sbjct 3601 ACAAAGTAAG ATTTCCATTT CTTCATCAGA AGATGAGTCC CTTTTGAAGC CAGAATGTAT TTTCCTTGAT ATCTAACATA Query 401 ATGCATGAAA GGATCCTTGA GCAACCATAG GGTTTTCTGA AAATCATTAC AACAAAGTAC TACGAGATGT TGTTCTATTT ||| |||||| |||||||||| ||||||||| |||||||| | |||||||||| |||||||||| ||| |||||| |||||||||| Sbjct 3681 ATGTATGAAA GGATCCTTGA ACAACCATAG GGTTTTCTTA AAATCATTAC AACAAAGTAC TACAAGATGT TGTTCTATTT Query 481 TTTCATGGAA ATGTGTTCGC TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACA |||||| ||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| |||||||||| ||||||||| Sbjct 3761 TTTCATAGAA ATGTGTTCGC
         TCAAGAAAGG TTCCAGAAGA TGTTGATCGT AAATAAGAGG ATTGTTTACG GAGAAAAACT Query 561 AATATGGATT CGCATTCAAC CACATAAGAA TTATATAGGA ACAAAAAGAG TCTTGGATTC TCTTTTGAAA AACCATAATA |||||||||| |||||||||| ||||||||| |||||||||| ||||||| || |||||||||| ||||| |||| |||||||||| Sbjct 3841 AATATGGATT CGCATTCAAC TACATAAGAA TTATATAGGA ACAAAAAAAG TCTTGGATTC TCTTTCGAAA AACCATAATA Query 641 GTTAGATTTC TTTGGAGTAA TAAGATTATT CCAATTATGA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAGGGAA |||||||||| |||||||||| | |||||||| |||||||| | |||||||||| |||||||||| |||||||||| ||||| |||| Sbjct 3921 GTTAGATTTC TTTGGAGTAA TGAGATTATT CCAATTATAA TATTCGTGAA AAAAGAATCG TAATAAATGT AAAGAAGGAA Query 721 CATCTTGTAT CCAGCATT |||||||||| |||||||| Sbjct 4001 CATCTTGTAT CCAGCATT'
+      rank: 469
       taxonomy:
       - - Domain
         - Eukaryota
@@ -1927,10 +1931,6 @@ components:
         - Arisaema
       - - Species
         - Arisaema thunbergii
-      rank: 472
-  - id: row_count
-    type: exact
-    value: 500
 - id: tree_modal
   assertions:
   - id: title

@@ -41,13 +41,13 @@ class CoreAssertions {
     // Read by earlier checks and reused by later ones (a later check says so if they are missing):
     Map files = [:]             // channel letter -> folder name (query_NNN_<sample>) -> output files
     Map candidates = [:]        // folder -> candidates.json
-    Map hitSequences = [:]      // folder -> accession -> sequence from all_hits.fasta
+    Map hitSequences = [:]      // folder -> accession -> sequence from filtered_hits.fasta
     Map treeSequences = [:]     // folder -> sequences in candidates_phylogeny.fasta
     Map metadata = [:]          // folder -> row of test/core/metadata.csv
     Map parameters = [:]        // params.json
     int maxCandidates = -1      // params max_candidates_for_analysis
-    // Output channels checked, by the letter used in check IDs (H.files, C.toi, ...).
-    static final CHANNELS = [H:'ch_hits_for_report', C:'ch_candidates_for_report',
+    // Output channels checked, by the letter used in check IDs (H.files, C.pmi, ...).
+    static final CHANNELS = [X:'ch_all_xml_hits', H:'ch_hits_for_report', C:'ch_candidates_for_report',
         S:'ch_source_diversity_for_report', T:'ch_homology_trees',
         D:'ch_db_coverage_json', F:'ch_db_coverage_flags', M:'ch_db_coverage_maps']
     // Allowed values of each flag file (<id>.flag).
@@ -392,6 +392,11 @@ class CoreAssertions {
                 channels[name].each { tuple ->
                     holds(tuple instanceof List && tuple.size() == 2 && tuple[0] instanceof String, name, 'items are [sample, files]', d('[sample, files]'), tuple)
                     keys << tuple[0]
+                    if (shortName == 'X') {
+                        holds(!(tuple[1] instanceof List), name, "expected ${tuple[0]}/all_hits.json", d('single path'), tuple[1])
+                        holds(file(tuple[1]).isFile(), name, "expected ${tuple[0]}/all_hits.json", d("existing file"), tuple[1])
+                        same(name, "complete hits for ${tuple[0]}", 'all_hits.json', file(tuple[1]).name)
+                    }
                     def values = tuple[1] instanceof List ? tuple[1] : [tuple[1]]
                     def resolved = values.collect { file(it) }
                     if (shortName != 'T') {   // folder check applies to every channel except trees (T)
@@ -458,37 +463,42 @@ class CoreAssertions {
 
     void sampleChecks(String sample, Map input) {
         String sid = input.sample_id
-        // Hits (H): all_hits.json/.fasta agree; stores sequence fingerprints.
+        // Hits (H): filtered_hits.json/.fasta agree; stores sequence fingerprints.
         check(sid,'H.files','H',paths(sample,'H')) {
-            sameSet('hits output', 'file names', ['all_hits.fasta','all_hits.json','query_title.txt'], files.H[sample]*.name)
+            sameSet('hits output', 'file names', ['filtered_hits.fasta','filtered_hits.json','report_hits.json','query_title.txt'], files.H[sample]*.name)
             same('query_title.txt', 'sample ID', sid, artifact(sample,'H','query_title.txt').text.trim())
-            def hits = json(artifact(sample,'H','all_hits.json'))
-            holds(hits instanceof Map && hits.hits instanceof List && hits.query_length instanceof Number, 'all_hits.json',
+            def hits = json(artifact(sample,'H','filtered_hits.json'))
+            holds(hits instanceof Map && hits.hits instanceof List && hits.query_length instanceof Number, 'filtered_hits.json',
                   'has query_title, query_length and a hits list', d('all three'), hits instanceof Map ? hits.keySet() : hits)
-            same('all_hits.json', 'query_title', sid, hits.query_title)
+            same('filtered_hits.json', 'query_title', sid, hits.query_title)
             def required = ['accession','hit_id','hit_subject','identity','hsps','alignment_length','query_coverage','bitscore','e_value']
             hits.hits.each { h ->
-                holds(h.keySet().containsAll(required), 'all_hits.json', "hit ${h.accession ?: '?'} has the required fields", required, h.keySet())
-                holds(h.accession && h.hsps instanceof List && h.hsps, 'all_hits.json', "hit ${h.accession ?: '?'} has an accession and HSPs", d('accession and at least one HSP'), d('missing'))
-                holds(h.identity instanceof Number && h.identity >= 0 && h.identity <= 1, 'all_hits.json', "identity of ${h.accession}", d('between 0 and 1'), h.identity)
+                holds(h.keySet().containsAll(required), 'filtered_hits.json', "hit ${h.accession ?: '?'} has the required fields", required, h.keySet())
+                holds(h.accession && h.hsps instanceof List && h.hsps, 'filtered_hits.json', "hit ${h.accession ?: '?'} has an accession and HSPs", d('accession and at least one HSP'), d('missing'))
+                holds(h.identity instanceof Number && h.identity >= 0 && h.identity <= 1, 'filtered_hits.json', "identity of ${h.accession}", d('between 0 and 1'), h.identity)
             }
-            unique('all_hits.json', 'each accession appears once', hits.hits*.accession)
-            def seq = fasta(artifact(sample,'H','all_hits.fasta')); hitSequences[sample]=seq
-            sameSet('all_hits.fasta', 'same accessions as all_hits.json', hits.hits*.accession, seq.keySet())
+            unique('filtered_hits.json', 'each accession appears once', hits.hits*.accession)
+            def seq = fasta(artifact(sample,'H','filtered_hits.fasta')); hitSequences[sample]=seq
+            sameSet('filtered_hits.fasta', 'same accessions as filtered_hits.json', hits.hits*.accession, seq.keySet())
+            def report = json(artifact(sample,'H','report_hits.json'))
+            same('report_hits.json', 'BLAST order matches FASTA', seq.keySet().toList(), report.hits*.accession)
+            def ranked = report.hits.sort(false) { a, b -> b.identity <=> a.identity }
+            holds(hits == (report + [hits: ranked]), 'report_hits.json',
+                  'same query and hits after stable identity sort', d('identical records'), d('different records or order'))
             data(sid,'blast_hits',null,null,'sequence_fingerprints',seq.collectEntries { id, sequence -> [id, fingerprint(sequence)] }.sort(),
-                 paths(sample,'H',['all_hits.fasta']),[field:'H/all_hits.fasta',detail:seq])
+                 paths(sample,'H',['filtered_hits.fasta']),[field:'H/filtered_hits.fasta',detail:seq])
             // Last subject HSP is the documented P1 contract (including gaps).
             hits.hits.each { h ->
                 def alignment = h.hsps[-1].alignment
-                holds(alignment instanceof String, 'all_hits.json', "hit ${h.accession} last HSP has alignment text", d('text'), alignment)
+                holds(alignment instanceof String, 'filtered_hits.json', "hit ${h.accession} last HSP has alignment text", d('text'), alignment)
                 def subject = alignment.readLines().findAll { it.startsWith('Sbjct') }.collect { line ->
                     line.trim().tokenize().findAll { it ==~ NUCLEOTIDES }.join('')
                 }.join('').toUpperCase()
-                same('all_hits.fasta', "sequence ${h.accession} equals the subject of its last HSP in all_hits.json", subject, seq[h.accession])
+                same('filtered_hits.fasta', "sequence ${h.accession} equals the subject of its last HSP in filtered_hits.json", subject, seq[h.accession])
             }
         }
         // Candidates (C): the hit files are byte-identical copies.
-        ['all_hits.fasta','all_hits.json','query_title.txt'].each { name ->
+        ['filtered_hits.fasta','filtered_hits.json','query_title.txt'].each { name ->
             check(sid,"C.copy.${name}",'C/'+name,paths(sample,'C',[name])+paths(sample,'H',[name])) {
                 def copy = artifact(sample,'C',name), original = artifact(sample,'H',name)
                 holds(copy.bytes == original.bytes, "candidates/${name}", 'identical to the hits output', d("${original.size()} bytes, same content"),
@@ -515,16 +525,16 @@ class CoreAssertions {
             sameSet('candidates.csv', 'same species as candidates.json', c.species*.species, table[1]*.species.unique())
             def seq = fasta(artifact(sample,'C','candidates.fasta'))
             sameSet('candidates.fasta', 'same hits as candidates.json', c.hits*.accession, seq.keySet())
-            holds(hitSequences.containsKey(sample), 'candidates.fasta', 'compared with all_hits.fasta', d('hit files valid'), d('hit files check failed first'))
-            seq.each { id, sequence -> same('candidates.fasta', "sequence ${id} equals all_hits.fasta", hitSequences[sample][id], sequence) }
+            holds(hitSequences.containsKey(sample), 'candidates.fasta', 'compared with filtered_hits.fasta', d('hit files valid'), d('hit files check failed first'))
+            seq.each { id, sequence -> same('candidates.fasta', "sequence ${id} equals filtered_hits.fasta", hitSequences[sample][id], sequence) }
             def phylo = fasta(artifact(sample,'C','candidates_phylogeny.fasta')); treeSequences[sample]=phylo
-            phylo.each { id, sequence -> same('candidates_phylogeny.fasta', "sequence ${id} equals all_hits.fasta", hitSequences[sample][id], sequence) }
+            phylo.each { id, sequence -> same('candidates_phylogeny.fasta', "sequence ${id} equals filtered_hits.fasta", hitSequences[sample][id], sequence) }
             holds(maxCandidates > 0, 'parameters', 'candidate limit available', d('limit'), d('parameters check failed first'))
             boolean plot = c.species.size() > maxCandidates
             def names = files.C[sample]*.name
             present('candidates_identity_boxplot.png', "present only above ${maxCandidates} candidates (${c.species.size()} here)", plot, names.contains('candidates_identity_boxplot.png'))
             if (plot) png(artifact(sample,'C','candidates_identity_boxplot.png'))
-            def allowed = ['1.flag','2.flag','7.flag','all_hits.fasta','all_hits.json','query_title.txt',
+            def allowed = ['1.flag','2.flag','7.flag','filtered_hits.fasta','filtered_hits.json','query_title.txt',
                 'candidates.csv','candidates.json','candidates.fasta','candidates_count.txt','candidates_phylogeny.fasta',
                 'assigned_taxonomy.csv','taxa_of_concern_detected.csv','candidates_identity_boxplot.png']
             holds(allowed.containsAll(names), 'candidate folder', 'only known files', d('known files'), names - allowed)

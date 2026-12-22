@@ -22,8 +22,10 @@ def flags={ id -> ['pmi','toi'].collect { [flag_id:id,value:'B',target:'Taxon',t
 def hit = { seq -> [accession:'ACC1',hit_id:'h1',hit_subject:'s',identity:0.9,hsps:[[alignment:"Query  1  ${seq}  4\n          ||||\nSbjct  1  ${seq}  4"]],
                    alignment_length:4,query_coverage:1,bitscore:1,e_value:0] }
 def hitsJson = { seq -> [query_title:'Synthetic',query_length:4,hits:[hit(seq)]] }
-def h = [make('H','all_hits.fasta','>ACC1\nACGT\n'),make('H','all_hits.json',hitsJson('ACGT')),make('H','query_title.txt','Synthetic')]
-def c = ['all_hits.fasta','all_hits.json','query_title.txt'].collect { name -> make('C',name,new File(h.find { it.endsWith('/'+name) }).text) }
+def h = [make('H','filtered_hits.fasta','>ACC1\nACGT\n'),make('H','filtered_hits.json',hitsJson('ACGT')),make('H','query_title.txt','Synthetic')]
+def reportFile = new File(make('H','report_hits.json',hitsJson('ACGT')))
+h << reportFile.toString()
+def c = ['filtered_hits.fasta','filtered_hits.json','query_title.txt'].collect { name -> make('C',name,new File(h.find { it.endsWith('/'+name) }).text) }
 c += ['1':'E','2':'B','7':'NA'].collect { id,value -> make('C',id+'.flag',[[flag_id:id,value:value,target:null,target_type:null]]) }
 c += [make('C','candidates.csv','species,taxid,accession,hit_subject,identity,query_coverage,alignment_length,e_value,bitscore\n'),
  make('C','candidates.json',[hits:[],species:[],hit_counts:[:]]),make('C','candidates.fasta',''),
@@ -32,7 +34,8 @@ c += [make('C','candidates.csv','species,taxid,accession,hit_subject,identity,qu
 def coverage=[coverage:[candidate:[:],pmi:[Taxon:[target:10,related:[Sp1:3,Sp2:4],country:null]],toi:[Taxon:[target:10,related:[Sp1:3,Sp2:4],country:'NA']]]]
 def d=make('D','db_coverage.json',coverage)
 def f=['5.1','5.2','5.3'].collect { make('F',it+'.flag',flags(it)) }
-def channels=[ch_hits_for_report:[[sample,h]],ch_candidates_for_report:[[sample,c]],
+def complete = [sample, make('X','all_hits.json',hitsJson('ACGT'))]
+def channels=[ch_all_xml_hits:[complete],ch_hits_for_report:[[sample,h]],ch_candidates_for_report:[[sample,c]],
  ch_source_diversity_for_report:[[sample,[]]],ch_homology_trees:[[sample,make('T','candidates_phylogeny.nwk','')]],
  ch_db_coverage_json:[[sample,d]],ch_db_coverage_flags:[[sample,f]],ch_db_coverage_maps:[],ch_html_report:[],
  ch_collated_versions:[make('V','software_versions.yml','BLAST:\n  blast: 1\nMAFFT:\n  mafft: 1\nFASTME:\n  fastme: 1\n')],
@@ -77,6 +80,12 @@ try {
     assert result[1].isEmpty() : result[1]*.message
     assert result[0].expectations.Synthetic.file == 'test/core/expected/1_Synthetic.yaml'
  }
+ [missing:[], duplicate:[complete,complete], wrongFile:[[sample,h[1]]],
+  wrongFolder:[['query_001_Wrong',complete[1]]]].each { label, items ->
+    channels.ch_all_xml_hits=items
+    expect("complete hits ${label}") { assert rowOf(run(),'X.routing').status=='failed' }
+ }
+ channels.ch_all_xml_hits=[complete]
  def original=channels.ch_hits_for_report
  channels.ch_hits_for_report=[]
  expect('missing sample') { assert rowOf(run(),'H.routing').status=='failed' }
@@ -85,7 +94,7 @@ try {
  channels.ch_hits_for_report=[['query_001_Wrong',h]]
  expect('wrong sample association') { assert rowOf(run(),'H.routing').status=='failed' }
  channels.ch_hits_for_report=original
- def hitsFile=new File(h.find { it.endsWith('all_hits.json') });def hitsText=hitsFile.text
+ def hitsFile=new File(h.find { it.endsWith('filtered_hits.json') });def hitsText=hitsFile.text
  hitsFile.text='{broken'
  expect('malformed output is error, never pass; no stale cascade') {
     def result=run()
@@ -93,10 +102,15 @@ try {
     assert !result[0].rows.any { it.absent && it.component=='blast_hits' }
  }
  hitsFile.text=hitsText
+ reportFile.text=JsonOutput.toJson(hitsJson('ACGA'))
+ expect('report with different alignment evidence fails') {
+    assert rowOf(run(),'H.files').status=='failed'
+ }
  def rewriteHits = { seq ->
+    reportFile.text=JsonOutput.toJson(hitsJson(seq))
     [h,c].each { list ->
-        new File(list.find { it.endsWith('all_hits.fasta') }).text=">ACC1\n${seq}\n"
-        new File(list.find { it.endsWith('all_hits.json') }).text=JsonOutput.toJson(hitsJson(seq))
+        new File(list.find { it.endsWith('filtered_hits.fasta') }).text=">ACC1\n${seq}\n"
+        new File(list.find { it.endsWith('filtered_hits.json') }).text=JsonOutput.toJson(hitsJson(seq))
     }
  }
  rewriteHits('ACGA')

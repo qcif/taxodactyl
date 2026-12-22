@@ -126,7 +126,10 @@ def _get_img_src(path):
 def _get_report_context(query_ix, bold, params_json, versions_yml):
     """Build the context for the report template."""
     query_fasta_str = config.read_query_fasta(query_ix).format('fasta')
-    hits = config.read_hits_json(query_ix)['hits']
+    hits = config.read_hits_json(query_ix, bold=bold)['hits']
+    table_hits = (
+        hits if bold else config.read_report_hits_json(query_ix)['hits']
+    )
     id_key = "hit_id" if bold else "accession"
     html_title = (
         'BOLD - ' + config.report.title
@@ -163,7 +166,7 @@ def _get_report_context(query_ix, bold, params_json, versions_yml):
         'flag_definitions': config.read_flag_details_csv(),
         'input_fasta': query_fasta_str,
         'conclusions': _draw_conclusions(query_ix, hits),
-        'hits': hits,
+        'hits': table_hits,
         'candidates': candidates,
         'candidate_genera': _get_candidate_genera(
             candidates['species'], hits_taxonomy),

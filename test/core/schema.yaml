@@ -13,6 +13,7 @@
 schema_version: 2
 
 channels:
+  X: ch_all_xml_hits — complete internal BLAST JSON per sample
   H: ch_hits_for_report — BLAST hits per sample
   C: ch_candidates_for_report — candidate output folder per sample
   S: ch_source_diversity_for_report — independent sources (only for 1..max candidates)
@@ -50,6 +51,11 @@ components:
       rule: Each test/core/expected/*.yaml must have a unique sample_id that is in metadata.csv, and only declared components and assertions.
       explain: Each stored-expectation file belongs to exactly one sample in metadata.csv and only contains values this test knows about.
       on_fail: Delete or rename the file named in the message (orphan or duplicate), or re-ingest it. Do not hand-edit values.
+    X.routing:
+      title: Complete BLAST hits
+      rule: One all_hits.json per query folder, including queries without hits.
+      explain: Complete hits are emitted separately from the selected report files.
+      on_fail: *rule_fail
     H.routing:
       title: Hits channel routing
       rule: Exactly one tuple per input sample; files belong to that sample.
@@ -110,12 +116,12 @@ components:
   title: BLAST hits
   channel: H
   description: Reads each sample's BLAST hits. Checks that the hit list (JSON) and hit sequences (FASTA) describe the same hits, belong to the right sample and are well formed, and compares the stored sequence fingerprints (keyed by accession, so a changed hit list shows here too).
-  files: all_hits.json, all_hits.fasta, query_title.txt
+  files: filtered_hits.json, report_hits.json, filtered_hits.fasta, query_title.txt
   producer: EXTRACT_HITS (scripts/p1_parse_blast.py)
   checks:
     H.files:
       title: Hit files
-      rule: all_hits.fasta, all_hits.json and query_title.txt exist; the title is the sample ID; every hit has the required fields; FASTA accessions equal JSON accessions; each FASTA sequence equals the last subject HSP.
+      rule: report_hits.json follows FASTA order and matches filtered_hits.json after stable descending identity sort. filtered_hits.fasta, filtered_hits.json and query_title.txt exist; the title is the sample ID; every hit has the required fields; FASTA accessions equal JSON accessions; each FASTA sequence equals the last subject HSP.
       explain: The three hit files exist and belong to this sample; every hit has its required fields; the FASTA and JSON list the same hits, and each FASTA sequence is the aligned part of that hit.
       on_fail: *rule_fail
   assertions:
@@ -131,15 +137,15 @@ components:
   files: candidates.json, candidates.csv, candidates.fasta, candidates_count.txt, candidates_phylogeny.fasta, 1.flag, 2.flag, 7.flag, assigned_taxonomy.csv, taxa_of_concern_detected.csv, candidates_identity_boxplot.png, copies of the hit files
   producer: EXTRACT_CANDIDATES (scripts/p3_assign_taxonomy.py)
   checks:
-    C.copy.all_hits.fasta:
-      title: Copied all_hits.fasta
+    C.copy.filtered_hits.fasta:
+      title: Copied filtered_hits.fasta
       rule: The candidate folder copy is byte-identical to the hits channel file.
-      explain: The copy of all_hits.fasta in the candidate folder is identical to the original.
+      explain: The copy of filtered_hits.fasta in the candidate folder is identical to the original.
       on_fail: *rule_fail
-    C.copy.all_hits.json:
-      title: Copied all_hits.json
+    C.copy.filtered_hits.json:
+      title: Copied filtered_hits.json
       rule: The candidate folder copy is byte-identical to the hits channel file.
-      explain: The copy of all_hits.json in the candidate folder is identical to the original.
+      explain: The copy of filtered_hits.json in the candidate folder is identical to the original.
       on_fail: *rule_fail
     C.copy.query_title.txt:
       title: Copied query_title.txt

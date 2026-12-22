@@ -100,6 +100,14 @@ def _parse_args():
         help="Path to CSV file containing flag definitions"
     )
 
+    parser.add_argument(
+        f"--{CLI_ARGS['blast_max_target_seqs'].cli_name}",
+        help="Effective BLAST retrieval/selection cap",
+    )
+    parser.add_argument(
+        f"--{CLI_ARGS['blast_context_min_identity'].cli_name}",
+        help="Aggregate identity stopping threshold for 500-hit blocks",
+    )
     args = parser.parse_args()
     if args.coverage_taxa:
         if args.query_dir or args.metadata_csv or args.query_fasta:

@@ -627,18 +627,18 @@ document.addEventListener('DOMContentLoaded', () => {
   </tr>
   <tr>
     <td class="fw-bold">Analysis start</td>
-    <td><code>2026-12-20 21:52:04</code></td>
+    <td><code>2026-12-21 04:07:13</code></td>
   </tr>
   <tr>
     <td class="fw-bold">Analysis end</td>
-    <td><code>2026-12-20 22:19:52</code></td>
+    <td><code>2026-12-21 04:35:05</code></td>
   </tr>
   <tr>
     <td class="fw-bold">Wall time</td>
     <td>
       <code>
         
-        0:27:48
+        0:27:52
         hours
         
       </code>
@@ -1269,12 +1269,12 @@ document.addEventListener('DOMContentLoaded', () => {
             <tr>
               <td class="fw-bold">
                 <code class="text-dark">
-                  blast_database_name_for_report
+                  blast_max_target_seqs
                 </code>
               </td>
               <td>
                 <code class="text-dark">
-                  BLAST Core Nt
+                  2000
                 </code>
               </td>
             </tr>
@@ -1282,12 +1282,25 @@ document.addEventListener('DOMContentLoaded', () => {
             <tr>
               <td class="fw-bold">
                 <code class="text-dark">
-                  blast_max_target_seqs_for_report
+                  blast_context_min_identity
                 </code>
               </td>
               <td>
                 <code class="text-dark">
-                  2000
+                  0.935
+                </code>
+              </td>
+            </tr>
+            
+            <tr>
+              <td class="fw-bold">
+                <code class="text-dark">
+                  blast_database_name_for_report
+                </code>
+              </td>
+              <td>
+                <code class="text-dark">
+                  BLAST Core Nt
                 </code>
               </td>
             </tr>
@@ -1521,7 +1534,7 @@ document.addEventListener('DOMContentLoaded', () => {
               </td>
               <td>
                 <code class="text-dark">
-                  2026-12-20_21-52-01
+                  2026-12-21_04-07-10
                 </code>
               </td>
             </tr>
@@ -1547,7 +1560,7 @@ document.addEventListener('DOMContentLoaded', () => {
               </td>
               <td>
                 <code class="text-dark">
-                  output/pipeline_info/execution_trace_2026-12-20_21-52-01.txt
+                  output/pipeline_info/execution_trace_2026-12-21_04-07-10.txt
                 </code>
               </td>
             </tr>
@@ -4695,9 +4708,15 @@ TTAAAAAAAAA
       </div>
       <div class="modal-body">
         <p>
-          This table shows all results that were returned by the BLAST search.
-            Each row represents a reference sequence that matched the query
-            sequence.
+          This table shows 101 retained BLAST hits. Selection is
+          capped at 2000 sequences per query.
+          Retrieved hits are retained in BLAST order, in blocks of up to 500,
+          until at least one retained hit has at most
+          93.5% identity,
+          or the available hits or cap are exhausted. The whole stopping block
+          is retained, including lower-identity hits. The table opens in BLAST order.
+          Candidate eligibility is assessed separately.
+          Each row represents a reference sequence that matched the query.
           Use <code>CTRL+F</code> to search the table, and click table headers
             to sort by column. Click on a row to show the corresponding BLAST
             alignment and taxonomy information in the bottom panes.
@@ -4706,11 +4725,11 @@ TTAAAAAAAAA
           <table class="table tight font-small sortable freeze-header">
             <thead class="no-wrap">
               <th class="text-center" data-sort-method="number">
-                Rank
+                BLAST rank
                 
 <span
   class="info-badge "
-  title="The hit rank determined in the BLAST program output."
+  title="Position in the original BLAST results. Sorting the table preserves this rank."
   data-bs-toggle="tooltip"
   data-bs-placement="top"
 >&#9432;</span>
@@ -4797,7 +4816,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(0);">
+            <tr class="interactive" id="blast-hit-0" data-species="Vitivirus etavitis" onclick="showBlastHit(0);">
               <td class="text-center">1</td>
               <td>
                 <a
@@ -4820,7 +4839,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(1);">
+            <tr class="interactive" id="blast-hit-1" data-species="Vitivirus etavitis" onclick="showBlastHit(1);">
               <td class="text-center">2</td>
               <td>
                 <a
@@ -4843,7 +4862,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(2);">
+            <tr class="interactive" id="blast-hit-2" data-species="Vitivirus etavitis" onclick="showBlastHit(2);">
               <td class="text-center">3</td>
               <td>
                 <a
@@ -4866,7 +4885,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(3);">
+            <tr class="interactive" id="blast-hit-3" data-species="Vitivirus etavitis" onclick="showBlastHit(3);">
               <td class="text-center">4</td>
               <td>
                 <a
@@ -4889,7 +4908,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(4);">
+            <tr class="interactive" id="blast-hit-4" data-species="Vitivirus etavitis" onclick="showBlastHit(4);">
               <td class="text-center">5</td>
               <td>
                 <a
@@ -4912,7 +4931,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(5);">
+            <tr class="interactive" id="blast-hit-5" data-species="Vitivirus etavitis" onclick="showBlastHit(5);">
               <td class="text-center">6</td>
               <td>
                 <a
@@ -4935,7 +4954,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(6);">
+            <tr class="interactive" id="blast-hit-6" data-species="Vitivirus etavitis" onclick="showBlastHit(6);">
               <td class="text-center">7</td>
               <td>
                 <a
@@ -4958,7 +4977,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(7);">
+            <tr class="interactive" id="blast-hit-7" data-species="Vitivirus etavitis" onclick="showBlastHit(7);">
               <td class="text-center">8</td>
               <td>
                 <a
@@ -4981,7 +5000,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(8);">
+            <tr class="interactive" id="blast-hit-8" data-species="Vitivirus etavitis" onclick="showBlastHit(8);">
               <td class="text-center">9</td>
               <td>
                 <a
@@ -5004,7 +5023,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(9);">
+            <tr class="interactive" id="blast-hit-9" data-species="Vitivirus etavitis" onclick="showBlastHit(9);">
               <td class="text-center">10</td>
               <td>
                 <a
@@ -5027,7 +5046,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(10);">
+            <tr class="interactive" id="blast-hit-10" data-species="Vitivirus etavitis" onclick="showBlastHit(10);">
               <td class="text-center">11</td>
               <td>
                 <a
@@ -5050,7 +5069,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(11);">
+            <tr class="interactive" id="blast-hit-11" data-species="Vitivirus etavitis" onclick="showBlastHit(11);">
               <td class="text-center">12</td>
               <td>
                 <a
@@ -5073,7 +5092,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(12);">
+            <tr class="interactive" id="blast-hit-12" data-species="Vitivirus etavitis" onclick="showBlastHit(12);">
               <td class="text-center">13</td>
               <td>
                 <a
@@ -5096,7 +5115,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(13);">
+            <tr class="interactive" id="blast-hit-13" data-species="Vitivirus etavitis" onclick="showBlastHit(13);">
               <td class="text-center">14</td>
               <td>
                 <a
@@ -5119,7 +5138,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(14);">
+            <tr class="interactive" id="blast-hit-14" data-species="Vitivirus etavitis" onclick="showBlastHit(14);">
               <td class="text-center">15</td>
               <td>
                 <a
@@ -5142,7 +5161,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(15);">
+            <tr class="interactive" id="blast-hit-15" data-species="Vitivirus etavitis" onclick="showBlastHit(15);">
               <td class="text-center">16</td>
               <td>
                 <a
@@ -5165,7 +5184,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(16);">
+            <tr class="interactive" id="blast-hit-16" data-species="Vitivirus etavitis" onclick="showBlastHit(16);">
               <td class="text-center">17</td>
               <td>
                 <a
@@ -5188,7 +5207,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(17);">
+            <tr class="interactive" id="blast-hit-17" data-species="Vitivirus etavitis" onclick="showBlastHit(17);">
               <td class="text-center">18</td>
               <td>
                 <a
@@ -5211,7 +5230,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(18);">
+            <tr class="interactive" id="blast-hit-18" data-species="Vitivirus etavitis" onclick="showBlastHit(18);">
               <td class="text-center">19</td>
               <td>
                 <a
@@ -5234,7 +5253,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(19);">
+            <tr class="interactive" id="blast-hit-19" data-species="Vitivirus etavitis" onclick="showBlastHit(19);">
               <td class="text-center">20</td>
               <td>
                 <a
@@ -5257,7 +5276,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(20);">
+            <tr class="interactive" id="blast-hit-20" data-species="Vitivirus etavitis" onclick="showBlastHit(20);">
               <td class="text-center">21</td>
               <td>
                 <a
@@ -5280,7 +5299,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(21);">
+            <tr class="interactive" id="blast-hit-21" data-species="Vitivirus etavitis" onclick="showBlastHit(21);">
               <td class="text-center">22</td>
               <td>
                 <a
@@ -5303,7 +5322,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(22);">
+            <tr class="interactive" id="blast-hit-22" data-species="Vitivirus etavitis" onclick="showBlastHit(22);">
               <td class="text-center">23</td>
               <td>
                 <a
@@ -5326,7 +5345,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(23);">
+            <tr class="interactive" id="blast-hit-23" data-species="Vitivirus etavitis" onclick="showBlastHit(23);">
               <td class="text-center">24</td>
               <td>
                 <a
@@ -5349,7 +5368,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(24);">
+            <tr class="interactive" id="blast-hit-24" data-species="Vitivirus etavitis" onclick="showBlastHit(24);">
               <td class="text-center">25</td>
               <td>
                 <a
@@ -5372,7 +5391,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(25);">
+            <tr class="interactive" id="blast-hit-25" data-species="Vitivirus etavitis" onclick="showBlastHit(25);">
               <td class="text-center">26</td>
               <td>
                 <a
@@ -5395,7 +5414,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(26);">
+            <tr class="interactive" id="blast-hit-26" data-species="Vitivirus etavitis" onclick="showBlastHit(26);">
               <td class="text-center">27</td>
               <td>
                 <a
@@ -5418,7 +5437,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(27);">
+            <tr class="interactive" id="blast-hit-27" data-species="Vitivirus etavitis" onclick="showBlastHit(27);">
               <td class="text-center">28</td>
               <td>
                 <a
@@ -5441,7 +5460,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(28);">
+            <tr class="interactive" id="blast-hit-28" data-species="Vitivirus etavitis" onclick="showBlastHit(28);">
               <td class="text-center">29</td>
               <td>
                 <a
@@ -5464,7 +5483,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(29);">
+            <tr class="interactive" id="blast-hit-29" data-species="Vitivirus etavitis" onclick="showBlastHit(29);">
               <td class="text-center">30</td>
               <td>
                 <a
@@ -5487,7 +5506,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(30);">
+            <tr class="interactive" id="blast-hit-30" data-species="Vitivirus etavitis" onclick="showBlastHit(30);">
               <td class="text-center">31</td>
               <td>
                 <a
@@ -5510,7 +5529,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(31);">
+            <tr class="interactive" id="blast-hit-31" data-species="Vitivirus etavitis" onclick="showBlastHit(31);">
               <td class="text-center">32</td>
               <td>
                 <a
@@ -5533,7 +5552,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(32);">
+            <tr class="interactive" id="blast-hit-32" data-species="Vitivirus etavitis" onclick="showBlastHit(32);">
               <td class="text-center">33</td>
               <td>
                 <a
@@ -5556,7 +5575,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(33);">
+            <tr class="interactive" id="blast-hit-33" data-species="Vitivirus etavitis" onclick="showBlastHit(33);">
               <td class="text-center">34</td>
               <td>
                 <a
@@ -5579,7 +5598,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(34);">
+            <tr class="interactive" id="blast-hit-34" data-species="Vitivirus etavitis" onclick="showBlastHit(34);">
               <td class="text-center">35</td>
               <td>
                 <a
@@ -5602,7 +5621,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(35);">
+            <tr class="interactive" id="blast-hit-35" data-species="Vitivirus etavitis" onclick="showBlastHit(35);">
               <td class="text-center">36</td>
               <td>
                 <a
@@ -5625,7 +5644,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(36);">
+            <tr class="interactive" id="blast-hit-36" data-species="Vitivirus etavitis" onclick="showBlastHit(36);">
               <td class="text-center">37</td>
               <td>
                 <a
@@ -5648,7 +5667,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(37);">
+            <tr class="interactive" id="blast-hit-37" data-species="Vitivirus etavitis" onclick="showBlastHit(37);">
               <td class="text-center">38</td>
               <td>
                 <a
@@ -5671,7 +5690,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(38);">
+            <tr class="interactive" id="blast-hit-38" data-species="Vitivirus etavitis" onclick="showBlastHit(38);">
               <td class="text-center">39</td>
               <td>
                 <a
@@ -5694,7 +5713,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(39);">
+            <tr class="interactive" id="blast-hit-39" data-species="Vitivirus etavitis" onclick="showBlastHit(39);">
               <td class="text-center">40</td>
               <td>
                 <a
@@ -5717,7 +5736,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(40);">
+            <tr class="interactive" id="blast-hit-40" data-species="Vitivirus etavitis" onclick="showBlastHit(40);">
               <td class="text-center">41</td>
               <td>
                 <a
@@ -5740,7 +5759,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(41);">
+            <tr class="interactive" id="blast-hit-41" data-species="Vitivirus etavitis" onclick="showBlastHit(41);">
               <td class="text-center">42</td>
               <td>
                 <a
@@ -5763,7 +5782,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(42);">
+            <tr class="interactive" id="blast-hit-42" data-species="Vitivirus etavitis" onclick="showBlastHit(42);">
               <td class="text-center">43</td>
               <td>
                 <a
@@ -5786,7 +5805,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(43);">
+            <tr class="interactive" id="blast-hit-43" data-species="Vitivirus etavitis" onclick="showBlastHit(43);">
               <td class="text-center">44</td>
               <td>
                 <a
@@ -5809,7 +5828,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(44);">
+            <tr class="interactive" id="blast-hit-44" data-species="Vitivirus etavitis" onclick="showBlastHit(44);">
               <td class="text-center">45</td>
               <td>
                 <a
@@ -5832,7 +5851,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(45);">
+            <tr class="interactive" id="blast-hit-45" data-species="Vitivirus etavitis" onclick="showBlastHit(45);">
               <td class="text-center">46</td>
               <td>
                 <a
@@ -5855,7 +5874,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(46);">
+            <tr class="interactive" id="blast-hit-46" data-species="Vitivirus etavitis" onclick="showBlastHit(46);">
               <td class="text-center">47</td>
               <td>
                 <a
@@ -5878,7 +5897,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(47);">
+            <tr class="interactive" id="blast-hit-47" data-species="Vitivirus etavitis" onclick="showBlastHit(47);">
               <td class="text-center">48</td>
               <td>
                 <a
@@ -5901,7 +5920,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(48);">
+            <tr class="interactive" id="blast-hit-48" data-species="Vitivirus etavitis" onclick="showBlastHit(48);">
               <td class="text-center">49</td>
               <td>
                 <a
@@ -5924,7 +5943,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(49);">
+            <tr class="interactive" id="blast-hit-49" data-species="Vitivirus etavitis" onclick="showBlastHit(49);">
               <td class="text-center">50</td>
               <td>
                 <a
@@ -5947,7 +5966,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(50);">
+            <tr class="interactive" id="blast-hit-50" data-species="Vitivirus etavitis" onclick="showBlastHit(50);">
               <td class="text-center">51</td>
               <td>
                 <a
@@ -5970,7 +5989,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(51);">
+            <tr class="interactive" id="blast-hit-51" data-species="Vitivirus etavitis" onclick="showBlastHit(51);">
               <td class="text-center">52</td>
               <td>
                 <a
@@ -5993,7 +6012,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(52);">
+            <tr class="interactive" id="blast-hit-52" data-species="Vitivirus etavitis" onclick="showBlastHit(52);">
               <td class="text-center">53</td>
               <td>
                 <a
@@ -6016,7 +6035,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(53);">
+            <tr class="interactive" id="blast-hit-53" data-species="Vitivirus etavitis" onclick="showBlastHit(53);">
               <td class="text-center">54</td>
               <td>
                 <a
@@ -6039,7 +6058,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(54);">
+            <tr class="interactive" id="blast-hit-54" data-species="Vitivirus etavitis" onclick="showBlastHit(54);">
               <td class="text-center">55</td>
               <td>
                 <a
@@ -6062,7 +6081,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(55);">
+            <tr class="interactive" id="blast-hit-55" data-species="Vitivirus etavitis" onclick="showBlastHit(55);">
               <td class="text-center">56</td>
               <td>
                 <a
@@ -6085,7 +6104,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(56);">
+            <tr class="interactive" id="blast-hit-56" data-species="Vitivirus etavitis" onclick="showBlastHit(56);">
               <td class="text-center">57</td>
               <td>
                 <a
@@ -6108,7 +6127,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(57);">
+            <tr class="interactive" id="blast-hit-57" data-species="Vitivirus etavitis" onclick="showBlastHit(57);">
               <td class="text-center">58</td>
               <td>
                 <a
@@ -6131,7 +6150,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(58);">
+            <tr class="interactive" id="blast-hit-58" data-species="Vitivirus etavitis" onclick="showBlastHit(58);">
               <td class="text-center">59</td>
               <td>
                 <a
@@ -6154,7 +6173,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(59);">
+            <tr class="interactive" id="blast-hit-59" data-species="Vitivirus etavitis" onclick="showBlastHit(59);">
               <td class="text-center">60</td>
               <td>
                 <a
@@ -6177,7 +6196,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(60);">
+            <tr class="interactive" id="blast-hit-60" data-species="Vitivirus etavitis" onclick="showBlastHit(60);">
               <td class="text-center">61</td>
               <td>
                 <a
@@ -6200,7 +6219,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(61);">
+            <tr class="interactive" id="blast-hit-61" data-species="Vitivirus etavitis" onclick="showBlastHit(61);">
               <td class="text-center">62</td>
               <td>
                 <a
@@ -6223,7 +6242,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(62);">
+            <tr class="interactive" id="blast-hit-62" data-species="Vitivirus etavitis" onclick="showBlastHit(62);">
               <td class="text-center">63</td>
               <td>
                 <a
@@ -6246,7 +6265,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(63);">
+            <tr class="interactive" id="blast-hit-63" data-species="Vitivirus etavitis" onclick="showBlastHit(63);">
               <td class="text-center">64</td>
               <td>
                 <a
@@ -6269,7 +6288,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(64);">
+            <tr class="interactive" id="blast-hit-64" data-species="Vitivirus etavitis" onclick="showBlastHit(64);">
               <td class="text-center">65</td>
               <td>
                 <a
@@ -6292,7 +6311,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(65);">
+            <tr class="interactive" id="blast-hit-65" data-species="Vitivirus etavitis" onclick="showBlastHit(65);">
               <td class="text-center">66</td>
               <td>
                 <a
@@ -6315,7 +6334,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(66);">
+            <tr class="interactive" id="blast-hit-66" data-species="Vitivirus etavitis" onclick="showBlastHit(66);">
               <td class="text-center">67</td>
               <td>
                 <a
@@ -6338,7 +6357,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(67);">
+            <tr class="interactive" id="blast-hit-67" data-species="Vitivirus etavitis" onclick="showBlastHit(67);">
               <td class="text-center">68</td>
               <td>
                 <a
@@ -6361,7 +6380,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(68);">
+            <tr class="interactive" id="blast-hit-68" data-species="Vitivirus etavitis" onclick="showBlastHit(68);">
               <td class="text-center">69</td>
               <td>
                 <a
@@ -6384,7 +6403,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(69);">
+            <tr class="interactive" id="blast-hit-69" data-species="Vitivirus etavitis" onclick="showBlastHit(69);">
               <td class="text-center">70</td>
               <td>
                 <a
@@ -6407,7 +6426,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(70);">
+            <tr class="interactive" id="blast-hit-70" data-species="Vitivirus etavitis" onclick="showBlastHit(70);">
               <td class="text-center">71</td>
               <td>
                 <a
@@ -6430,7 +6449,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(71);">
+            <tr class="interactive" id="blast-hit-71" data-species="Vitivirus etavitis" onclick="showBlastHit(71);">
               <td class="text-center">72</td>
               <td>
                 <a
@@ -6453,7 +6472,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(72);">
+            <tr class="interactive" id="blast-hit-72" data-species="Vitivirus etavitis" onclick="showBlastHit(72);">
               <td class="text-center">73</td>
               <td>
                 <a
@@ -6476,7 +6495,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(73);">
+            <tr class="interactive" id="blast-hit-73" data-species="Vitivirus etavitis" onclick="showBlastHit(73);">
               <td class="text-center">74</td>
               <td>
                 <a
@@ -6499,7 +6518,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(74);">
+            <tr class="interactive" id="blast-hit-74" data-species="Vitivirus etavitis" onclick="showBlastHit(74);">
               <td class="text-center">75</td>
               <td>
                 <a
@@ -6522,7 +6541,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(75);">
+            <tr class="interactive" id="blast-hit-75" data-species="Vitivirus etavitis" onclick="showBlastHit(75);">
               <td class="text-center">76</td>
               <td>
                 <a
@@ -6545,7 +6564,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(76);">
+            <tr class="interactive" id="blast-hit-76" data-species="Vitivirus etavitis" onclick="showBlastHit(76);">
               <td class="text-center">77</td>
               <td>
                 <a
@@ -6568,7 +6587,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(77);">
+            <tr class="interactive" id="blast-hit-77" data-species="Vitivirus etavitis" onclick="showBlastHit(77);">
               <td class="text-center">78</td>
               <td>
                 <a
@@ -6591,7 +6610,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(78);">
+            <tr class="interactive" id="blast-hit-78" data-species="Vitivirus etavitis" onclick="showBlastHit(78);">
               <td class="text-center">79</td>
               <td>
                 <a
@@ -6614,7 +6633,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(79);">
+            <tr class="interactive" id="blast-hit-79" data-species="Vitivirus etavitis" onclick="showBlastHit(79);">
               <td class="text-center">80</td>
               <td>
                 <a
@@ -6637,7 +6656,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(80);">
+            <tr class="interactive" id="blast-hit-80" data-species="Vitivirus etavitis" onclick="showBlastHit(80);">
               <td class="text-center">81</td>
               <td>
                 <a
@@ -6660,7 +6679,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(81);">
+            <tr class="interactive" id="blast-hit-81" data-species="Vitivirus etavitis" onclick="showBlastHit(81);">
               <td class="text-center">82</td>
               <td>
                 <a
@@ -6683,7 +6702,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(82);">
+            <tr class="interactive" id="blast-hit-82" data-species="Vitivirus etavitis" onclick="showBlastHit(82);">
               <td class="text-center">83</td>
               <td>
                 <a
@@ -6706,7 +6725,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(83);">
+            <tr class="interactive" id="blast-hit-83" data-species="Vitivirus etavitis" onclick="showBlastHit(83);">
               <td class="text-center">84</td>
               <td>
                 <a
@@ -6729,7 +6748,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(84);">
+            <tr class="interactive" id="blast-hit-84" data-species="Vitivirus etavitis" onclick="showBlastHit(84);">
               <td class="text-center">85</td>
               <td>
                 <a
@@ -6752,7 +6771,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(85);">
+            <tr class="interactive" id="blast-hit-85" data-species="Vitivirus etavitis" onclick="showBlastHit(85);">
               <td class="text-center">86</td>
               <td>
                 <a
@@ -6775,7 +6794,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(86);">
+            <tr class="interactive" id="blast-hit-86" data-species="Vitivirus etavitis" onclick="showBlastHit(86);">
               <td class="text-center">87</td>
               <td>
                 <a
@@ -6798,7 +6817,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(87);">
+            <tr class="interactive" id="blast-hit-87" data-species="Vitivirus etavitis" onclick="showBlastHit(87);">
               <td class="text-center">88</td>
               <td>
                 <a
@@ -6821,7 +6840,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(88);">
+            <tr class="interactive" id="blast-hit-88" data-species="Vitivirus etavitis" onclick="showBlastHit(88);">
               <td class="text-center">89</td>
               <td>
                 <a
@@ -6844,7 +6863,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(89);">
+            <tr class="interactive" id="blast-hit-89" data-species="Vitivirus etavitis" onclick="showBlastHit(89);">
               <td class="text-center">90</td>
               <td>
                 <a
@@ -6867,7 +6886,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(90);">
+            <tr class="interactive" id="blast-hit-90" data-species="Vitivirus etavitis" onclick="showBlastHit(90);">
               <td class="text-center">91</td>
               <td>
                 <a
@@ -6890,7 +6909,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(91);">
+            <tr class="interactive" id="blast-hit-91" data-species="Vitivirus etavitis" onclick="showBlastHit(91);">
               <td class="text-center">92</td>
               <td>
                 <a
@@ -6913,7 +6932,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(92);">
+            <tr class="interactive" id="blast-hit-92" data-species="Vitivirus etavitis" onclick="showBlastHit(92);">
               <td class="text-center">93</td>
               <td>
                 <a
@@ -6936,7 +6955,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(93);">
+            <tr class="interactive" id="blast-hit-93" data-species="Vitivirus etavitis" onclick="showBlastHit(93);">
               <td class="text-center">94</td>
               <td>
                 <a
@@ -6959,7 +6978,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(94);">
+            <tr class="interactive" id="blast-hit-94" data-species="Vitivirus etavitis" onclick="showBlastHit(94);">
               <td class="text-center">95</td>
               <td>
                 <a
@@ -6982,7 +7001,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(95);">
+            <tr class="interactive" id="blast-hit-95" data-species="Vitivirus etavitis" onclick="showBlastHit(95);">
               <td class="text-center">96</td>
               <td>
                 <a
@@ -7005,7 +7024,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(96);">
+            <tr class="interactive" id="blast-hit-96" data-species="Vitivirus etavitis" onclick="showBlastHit(96);">
               <td class="text-center">97</td>
               <td>
                 <a
@@ -7028,7 +7047,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(97);">
+            <tr class="interactive" id="blast-hit-97" data-species="Vitivirus etavitis" onclick="showBlastHit(97);">
               <td class="text-center">98</td>
               <td>
                 <a
@@ -7051,7 +7070,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(98);">
+            <tr class="interactive" id="blast-hit-98" data-species="Vitivirus etavitis" onclick="showBlastHit(98);">
               <td class="text-center">99</td>
               <td>
                 <a
@@ -7074,7 +7093,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(99);">
+            <tr class="interactive" id="blast-hit-99" data-species="Vitivirus etavitis" onclick="showBlastHit(99);">
               <td class="text-center">100</td>
               <td>
                 <a
@@ -7097,7 +7116,7 @@ TTAAAAAAAAA
             
             
             
-            <tr class="interactive" data-species="Vitivirus etavitis" onclick="showBlastHit(100);">
+            <tr class="interactive" id="blast-hit-100" data-species="Vitivirus etavitis" onclick="showBlastHit(100);">
               <td class="text-center">101</td>
               <td>
                 <a
@@ -7206,8 +7225,8 @@ TTAAAAAAAAA
         const value = taxonomy[rank] || 'No data';
         $(el).text(value);
       });
-      $('tr.interactive').removeClass('active');
-      $('tr.interactive')[index].classList.add('active');
+      $('#blastHitsModal tr.interactive').removeClass('active');
+      $('#blast-hit-' + index).addClass('active');
     }
 
     function showBlastAlignment(hit) {

@@ -69,6 +69,8 @@ workflow TAXODACTYL {
     ch_sequences = VALIDATE_INPUT.out.sequences.first()
     ch_metadata = VALIDATE_INPUT.out.metadata.first()
 
+    ch_all_xml_hits = Channel.empty()
+
     // Run BOLD or BLAST search depending on db_type
     if (params.db_type == 'bold') {
         // BOLD search branch
@@ -80,6 +82,7 @@ workflow TAXODACTYL {
 
         // Capture BOLD search outputs for downstream analysis and reporting
         ch_hits_files = BOLD_SEARCH.out.hits
+        ch_hits_for_report = ch_hits_files
         ch_taxonomy_file = BOLD_SEARCH.out.taxonomy.first()
     } else {
         // BLAST search branch - use mock or real BLAST based on params.mock_blast
@@ -108,6 +111,10 @@ workflow TAXODACTYL {
             ch_metadata
         )
         
+        ch_all_xml_hits = EXTRACT_HITS.out.all_xml_hits
+            .flatten()
+            .map { file -> tuple(file.parent.name, file) }
+
         // Regroup hit files by sample for downstream joins
         ch_hits_files = EXTRACT_HITS.out.hits_files
         ch_hits_files = ch_hits_files
@@ -115,7 +122,14 @@ workflow TAXODACTYL {
             .map { file-> [file.parent.name, file] }
             .groupTuple()
 
-        // Retrieve taxonomy identifiers for all extracted hit accessions
+        ch_report_json = EXTRACT_HITS.out.report_hits
+            .flatten()
+            .map { file -> tuple(file.parent.name, file) }
+        ch_hits_for_report = ch_hits_files
+            .join(ch_report_json, failOnMismatch: true, failOnDuplicate: true)
+            .map { sample, files, report -> tuple(sample, files + [report]) }
+
+        // Retrieve taxonomy identifiers for selected hit accessions
         BLAST_BLASTDBCMD (
             EXTRACT_HITS.out.hits_accessions
         )
@@ -290,7 +304,7 @@ workflow TAXODACTYL {
         .map { sample, files -> tuple(sample, files.flatten()) }
 
     // Combine all files needed for the final report
-    ch_files_for_report = ch_hits_files
+    ch_files_for_report = ch_hits_for_report
         .combine(ch_candidates_files, by: 0) 
         .combine(ch_db_coverage_files, by: 0)
         .combine(ch_db_coverage_errors_for_report, by: 0)
@@ -337,7 +351,6 @@ workflow TAXODACTYL {
 
     // Expose final workflow outputs on consistently named channels
     // nf-tests rely on them
-    ch_hits_for_report = ch_hits_files
     ch_candidates_for_report = ch_candidates_files
     ch_homology_trees = FASTME.out.nwk
     ch_html_report = REPORT.out.html_report
@@ -347,6 +360,7 @@ workflow TAXODACTYL {
         [folderVal, sortedFiles] }
 
     emit:
+    ch_all_xml_hits
     ch_hits_for_report
     ch_candidates_for_report
     ch_db_coverage_json

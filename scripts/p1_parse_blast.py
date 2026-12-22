@@ -6,7 +6,9 @@ import logging
 from Bio import SeqIO
 from pathlib import Path
 
-from src.blast.parse_xml import parse_blast_xml
+from src.blast.parse_xml import (
+    parse_blast_xml, select_blast_hits, sort_by_identity,
+)
 from src.utils import existing_path
 from src.utils.config import Config
 from src.utils.config.mappings import CLI_ARGS
@@ -18,10 +20,18 @@ config = Config()
 def main():
     args = _parse_args()
     config.update_from_args(args)
-    hits, fastas = parse_blast_xml(args.blast_xml_path)
-    _write_hits(hits)
-    _write_fastas(fastas)
-    _write_accessions(hits)
+    queries, fastas = parse_blast_xml(args.blast_xml_path)
+    for i, query in enumerate(queries):
+        config.create_query_dir(i, query['query_title'])
+    _write_hits(map(sort_by_identity, queries), config.all_hits_json)
+    report_queries, selected_fastas = select_blast_hits(
+        queries, fastas, config.blast_max_target_seqs,
+        config.blast_context_min_identity,
+    )
+    _write_hits(report_queries, config.report_hits_json)
+    _write_hits(map(sort_by_identity, report_queries), config.hits_json)
+    _write_fastas(selected_fastas)
+    _write_accessions(report_queries)
 
 
 def _parse_args():
@@ -54,17 +64,19 @@ def _parse_args():
     )
     parser.add_argument(
         f"--{CLI_ARGS['blast_max_target_seqs'].cli_name}",
-        type=int,
-        help="Maximum number of target sequences for BLAST",
+        help="Maximum retrieved/selected BLAST hits per query",
+    )
+    parser.add_argument(
+        f"--{CLI_ARGS['blast_context_min_identity'].cli_name}",
+        help="Aggregate identity stopping threshold for 500-hit blocks",
     )
     return parser.parse_args()
 
 
-def _write_hits(hits):
+def _write_hits(hits, filename):
     """Write a JSON file of BLAST hits for each query sequence."""
     for i, query_hits in enumerate(hits):
-        query_dir = config.create_query_dir(i, query_hits['query_title'])
-        path = query_dir / config.hits_json
+        path = config.get_query_dir(i) / filename
         with path.open("w") as f:
             json.dump(query_hits, f, indent=2)
             logger.info(f"BLAST hits for query [{i}] written to {path}")
@@ -73,8 +85,6 @@ def _write_hits(hits):
 def _write_fastas(query_fastas):
     """Write a fasta file of hit subjects for each query sequence."""
     for i, fastas in enumerate(query_fastas):
-        if not fastas:
-            continue
         path = config.get_query_dir(i) / config.hits_fasta
         with open(path, "w") as f:
             SeqIO.write(fastas, f, "fasta")
@@ -87,16 +97,16 @@ def _write_accessions(hits):
 
     These will be used for extracting taxonomy data.
     """
-    hit_accesssions_path = config.output_dir / config.accessions_filename
-    all_accessions = list({
+    accessions_path = config.output_dir / config.accessions_filename
+    selected_accessions = {
         hit["accession"]
         for query in hits
         for hit in query["hits"]
-    })
-    with open(hit_accesssions_path, "w") as f:
-        f.write('\n'.join(all_accessions) + '\n')
+    }
+    with open(accessions_path, "w") as f:
+        f.write('\n'.join(sorted(selected_accessions)) + '\n')
         logger.info(
-            f"BLAST hit accession IDs written to {hit_accesssions_path}")
+            f"BLAST hit accession IDs written to {accessions_path}")
 
 
 if __name__ == "__main__":

@@ -49,7 +49,7 @@ class SourceFile:
     filename: str           # basename to look up under workdir_uri
     filter: str | None      # "xml" | "fasta" | "metadata" | None (verbatim)
     outdir_subpath: str | None = None  # optional publishDir fallback under
-    #                                    outdir (e.g. "blast_result.xml" or
+    #                                    outdir (e.g.
     #                                    "query_008_XYZ/candidates_phylogeny.nwk").
     #                                    Used when a task's workdir is
     #                                    unreachable (stale symlink chain,
@@ -105,16 +105,12 @@ def resolve_sources(
             " run."
         )
 
-    # blast_result.xml is published to <outdir>/blast_result.xml; the
-    # per-query candidates_phylogeny.nwk is published to
-    # <outdir>/<fastme.tag>/candidates_phylogeny.nwk. These publishDir
-    # copies rescue us when the source workdir is unreachable (stale
+    # The per-query candidates_phylogeny.nwk is published to
+    # <outdir>/<fastme.tag>/candidates_phylogeny.nwk. This publishDir
+    # copy rescues us when the source workdir is unreachable (stale
     # staging symlinks, cleaned scratch, etc.).
     return [
-        SourceFile(
-            CASE_BLAST_XML, blastn.workdir_uri, WD_BLAST_XML, "xml",
-            outdir_subpath=CASE_BLAST_XML,
-        ),
+        SourceFile(CASE_BLAST_XML, blastn.workdir_uri, WD_BLAST_XML, "xml"),
         SourceFile(
             CASE_QUERY_FASTA, validate.workdir_uri, WD_SEQUENCES_FASTA,
             "fasta",
