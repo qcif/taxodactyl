@@ -128,8 +128,10 @@ Expected values, worked out by hand from the formula:
    ≥ 75%, danger below 75%. The two thresholds are constants.
 3. **Grade cell.** A Bootstrap badge showing the grade to one decimal
    place, with no tooltip of its own: the Grade header's info badge
-   explains the number. Colour: success at ≥ 90, warning at ≥ 75, danger
-   below 75. The two thresholds are constants.
+   explains the number. Colour: a continuous green-to-red scale from 100
+   to 75 (revision 2), logarithmic in the distance below 100 so that
+   small differences near the top stay visible. The scale ends and its
+   curve are constants.
 4. **Overview tab, candidates table.** A Grade column is added before "Max
    Identity", formatted the same way.
 5. All values in a candidate row come from that species' representative
@@ -154,7 +156,9 @@ Expected values, worked out by hand from the formula:
 - The representative hit of a species stays the top-identity hit for now.
 - The coverage badge thresholds are ≥ 90% success, ≥ 75% warning, otherwise
   danger.
-- Grade is shown as a Bootstrap badge with thresholds of 90 and 75.
+- Grade is shown as a Bootstrap badge. First built with thresholds of 90
+  and 75; revision 2 (user, 2026-12-22) replaced them with a log colour
+  scale, see Outcomes.
 - Revision after review of the first rendered reports (user, 2026-12-21):
   no Subject cover column, and no tooltip on the Grade badge (the header
   info badge is enough). Subject coverage is still calculated and stored on
@@ -250,9 +254,10 @@ constants for magic values, no trailing whitespace).
 ## Configuration
 
 No new workflow parameters. The Grade formula constants live in
-`scripts/src/blast/parse_xml.py`. The badge thresholds (coverage 0.9 and
-0.75; Grade 90 and 75) live in `scripts/src/report/report.py`. Each can be
-tuned in one place.
+`scripts/src/blast/parse_xml.py`. The coverage badge thresholds (0.9 and
+0.75) and the Grade colour scale constants (100 to 75, curve 5) live in
+`scripts/src/report/filters/score_badges.py`. Each can be tuned in one
+place.
 
 ## Testing decision
 
@@ -669,6 +674,25 @@ Implementation on branch `task-23-grade-and-coverage-columns`
   Coverage column is found from the end of the row, so no fixture changes
   were expected. CI run 50779395794 confirmed this: core nf-test passed and
   all 221 Selenium tests passed with no fixture changes.
+
+### Revision 2 (user review, 2026-12-22)
+
+- The Grade badge colour is now a continuous scale rather than three
+  Bootstrap classes. `grade_colour_scale` places a grade between 0 (red)
+  and 1 (green): `1 - ln(1 + d/k) / ln(1 + 25/k)`, where `d` is the
+  distance below 100 (clamped to 0..25) and `k = 5`. `grade_colour` turns
+  that into `hsl(hue, 75%, 80%)` with hue 0-120, set as an inline
+  background on the badge (`text-dark`). Constants: `GRADE_COLOUR_MAX`,
+  `GRADE_COLOUR_MIN`, `GRADE_COLOUR_CURVE`, `GRADE_HUE_*`,
+  `GRADE_SATURATION`, `GRADE_LIGHTNESS`.
+- Removed `GRADE_SUCCESS_MIN`, `GRADE_WARNING_MIN` and `grade_bs_class`.
+  The coverage badge keeps its 90%/75% classes.
+- Tests: the scale at 100, 99, 90, 80 and 75 against values worked by hand
+  from the formula, clamping below 75 and above 100, and the CSS string.
+  325 unit tests pass (1 skipped); flake8 clean on the changed files.
+- Rendered integration case c03 (grades 90.3-96.8) and a swatch page of
+  grades 54-100 for the user to check. Selenium does not assert badge
+  colour, so no fixture changes are expected.
 
 ### Grade examples from the core test samples
 

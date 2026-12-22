@@ -1,5 +1,8 @@
 {% macro grade_badge(hit) %}
-<span class="badge alert-{{ hit.grade | grade_bs_class }} font-normal">
+<span
+  class="badge text-dark font-normal"
+  style="background-color: {{ hit.grade | grade_colour }};"
+>
   {{ "%.1f" | format(hit.grade) }}
 </span>
 {% endmacro %}

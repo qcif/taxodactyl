@@ -19,7 +19,7 @@ from src.utils.errors import ErrorLog, LOCATIONS
 from src.utils.flags import FLAGS, Flag, level_to_bs_class
 
 from .filters.css_hash import css_hash
-from .filters.score_badges import coverage_bs_class, grade_bs_class
+from .filters.score_badges import coverage_bs_class, grade_colour
 from .outcomes import DetectedTaxon
 
 logger = logging.getLogger(__name__)
@@ -81,7 +81,7 @@ def _get_j2_env() -> Environment:
     j2.filters['css_hash'] = css_hash
     j2.filters['bs_class'] = level_to_bs_class
     j2.filters['coverage_bs_class'] = coverage_bs_class
-    j2.filters['grade_bs_class'] = grade_bs_class
+    j2.filters['grade_colour'] = grade_colour
     return j2
 
 
