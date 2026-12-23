@@ -50,6 +50,7 @@ TAXDB_EXPECT_FILES = {
 OUTPUT_FASTA_FILENAME = 'sequences.fasta'
 # Characters not permitted in the locus suffix of a multi-locus sample ID
 LOCUS_SUFFIX_ILLEGAL_CHARS_RE = re.compile(r'[^A-Za-z0-9.\-]+')
+WORD_CHARACTER_RE = re.compile(r'\w')
 
 
 def main():
@@ -57,6 +58,7 @@ def main():
     config.update_from_args(args)
     _validate_taxdbs(args.taxdb_dir)
     _autofix_metadata_encoding(args.metadata_csv, args.query_fasta)
+    sanitize_metadata_csv(args.metadata_csv)
     _autofix_multi_locus_sample_ids(args.metadata_csv, args.query_fasta)
     ids = _validate_fasta(args.query_fasta)
     _validate_metadata(args.metadata_csv, ids, bold=args.bold)
@@ -76,6 +78,7 @@ def validate_inputs(
     )
     config.update_from_args(args)
     _autofix_metadata_encoding(metadata_csv, query_fasta)
+    sanitize_metadata_csv(metadata_csv)
     _autofix_sample_id_spaces(
         metadata_path=metadata_csv,
         fasta_path=query_fasta,
@@ -105,6 +108,40 @@ def _autofix_metadata_encoding(
     if fix_eszett_in_column(metadata_path, header['sample_id'], BETA_ASCII):
         if fasta_path:
             fix_eszett_in_fasta_headers(fasta_path)
+
+
+def sanitize_metadata_csv(metadata_path: Path) -> int:
+    """Remove metadata rows whose fields contain no word characters.
+
+    The header and rows containing at least one character matched by Python's
+    Rows containing a word character matched by Python's regular-expression
+    class are preserved. The CSV is rewritten only when one or more data rows
+    are discarded.
+    """
+    with metadata_path.open(newline='', encoding='utf-8') as f:
+        rows = list(csv.reader(f))
+
+    if not rows:
+        return 0
+
+    header, data_rows = rows[0], rows[1:]
+    retained_rows = [
+        row for row in data_rows
+        if any(WORD_CHARACTER_RE.search(field) for field in row)
+    ]
+    discarded_count = len(data_rows) - len(retained_rows)
+    if not discarded_count:
+        return 0
+
+    with metadata_path.open('w', newline='', encoding='utf-8') as f:
+        writer = csv.writer(f)
+        writer.writerow(header)
+        writer.writerows(retained_rows)
+    logger.warning(
+        'Removed %d dangling metadata CSV row(s) with no word characters.',
+        discarded_count,
+    )
+    return discarded_count
 
 
 def _parse_args():

@@ -258,6 +258,37 @@ automated checks alone do not mark it accepted.
   `scripts/tests/test_validation.py` and the agreed unit checks are recorded.
 - [ ] User-owned service review is completed and its evidence is recorded.
 - [ ] No expected-output or baseline change is made without explicit review.
+
+## Outcomes
+
+- Added one shared `sanitize_metadata_csv()` helper in `scripts/p0_validation.py`.
+  It runs after encoding repair in both P0 entry paths, removes only data rows
+  with no `\w` character, rewrites only when rows are removed, and logs the
+  discarded count.
+- Reused the helper from the input-validation service before header inspection,
+  sequence FASTA creation, and P0 validation. The service returns the repaired
+  CSV through its existing response paths.
+- Added P0 tests covering the issue shape, empty/whitespace/comma-only rows,
+  row order, CSV quoting, idempotence, successful validation, and retention of
+  a partially populated row with its normal locus error.
+- Validation run from the task worktree with the repository environment at
+  `/mnt/data/taxodactyl-daisy/scripts/venv` and explicit task-worktree
+  `PYTHONPATH`:
+  - `python -m flake8 --isolated scripts/p0_validation.py
+    scripts/tests/test_validation.py services/input_validation/api/main.py
+    services/input_validation/api/utils.py`: passed.
+  - `python -m unittest scripts.tests.test_validation -v`: 32 passed, 1
+    pre-existing environment error because `/tmp/citations.dmp` was not
+    writable.
+  - The two new tests alone: 2 passed.
+  - `python -m unittest discover -s scripts/tests -p 'test*.py' -b`: 315 ran,
+    2 pre-existing config-path failures, 1 pre-existing `/tmp` permission
+    error, and 2 skipped tests.
+  - `git diff --check`: passed.
+- The service import smoke check could not run because `fastapi` is not
+  installed in the available virtual environment. User-owned manual `/validate`
+  review remains pending, so close-out has not been run and the task remains
+  active.
 - [ ] Every `## Close-out` item is ticked or has its stated reason recorded;
   close-out runs before the task is marked done.
 - [ ] Implementation authorization is separately granted by an explicit user

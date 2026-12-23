@@ -13,7 +13,10 @@ logger = logging.getLogger("taxon.validate")
 sys.path.append(
     str(Path(__file__).resolve().parents[3] / "scripts")
 )
-from p0_validation import validate_inputs
+from p0_validation import (  # noqa: E402
+    sanitize_metadata_csv as _sanitize_metadata_csv,
+    validate_inputs,
+)
 from src.utils.encoding import normalise_csv_encoding  # noqa: F401,E402
 
 COUNTRY_SUGGESTIONS = {
@@ -21,6 +24,11 @@ COUNTRY_SUGGESTIONS = {
     "türkiye": 'Use ISO alpha-2 code "TR".',
     "hawaii": 'Hawaii is a US state. Please use "US".',
 }
+
+
+def sanitize_metadata_csv(metadata_path: Path) -> int:
+    """Remove dangling metadata rows using the shared P0 implementation."""
+    return _sanitize_metadata_csv(metadata_path)
 
 
 @dataclass

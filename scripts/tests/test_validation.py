@@ -13,6 +13,7 @@ from p0_validation import (
     OUTPUT_FASTA_FILENAME,
     TAXDB_EXPECT_FILES,
     _autofix_multi_locus_sample_ids,
+    sanitize_metadata_csv,
     _locus_suffix,
     _validate_fasta,
     _validate_metadata,
@@ -24,6 +25,7 @@ from p0_validation import (
     _validate_metadata_taxa_of_interest,
     _autofix_metadata_encoding,
     _validate_taxdbs,
+    validate_inputs,
     config,
 )
 
@@ -193,6 +195,63 @@ class ValidationTestCase(unittest.TestCase):
         before = path.read_bytes()
         self.assertIsNone(normalise_csv_encoding(path))
         self.assertEqual(path.read_bytes(), before)
+
+    def test_it_removes_dangling_metadata_rows_before_validation(self):
+        """Remove blank rows while retaining valid rows and quoting."""
+        tmp_dir = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, tmp_dir)
+        csv_path = tmp_dir / 'metadata.csv'
+        fasta_path = tmp_dir / 'queries.fasta'
+        csv_path.write_text(
+            'sample_id,locus,classification,preliminary_id,'
+            'taxa_of_interest,country,host,sequencing_platform\n'
+            'LC438549.1,COI,animalia,Asterias rubens,Lycoriella mali,'
+            'Japan,driftwood,nanopore\n'
+            ',,,,,,,\n'
+            '  , , , , , , , \n'
+            ',,,,,,,\n'
+            'ON075825.1,COX1,animalia,Epinephelus,'
+            'Epinephelus|Epinephelus awoara,China,"fishing, net",illumina\n'
+        )
+        fasta_path.write_text(
+            '>LC438549.1\n' + 'ACGT' * 20 + '\n'
+            '>ON075825.1\n' + 'TGCA' * 20 + '\n'
+        )
+
+        expected = (
+            'sample_id,locus,classification,preliminary_id,'
+            'taxa_of_interest,country,host,sequencing_platform\n'
+            'LC438549.1,COI,animalia,Asterias rubens,Lycoriella mali,'
+            'Japan,driftwood,nanopore\n'
+            'ON075825.1,COX1,animalia,Epinephelus,'
+            'Epinephelus|Epinephelus awoara,China,"fishing, net",illumina\n'
+        )
+        self.assertEqual(sanitize_metadata_csv(csv_path), 3)
+        self.assertEqual(csv_path.read_text(), expected)
+        self.assertEqual(sanitize_metadata_csv(csv_path), 0)
+        self.assertEqual(csv_path.read_text(), expected)
+
+        validate_inputs(csv_path, fasta_path)
+
+    def test_it_retains_partially_populated_metadata_rows(self):
+        """Rows with word characters still receive normal validation errors."""
+        tmp_dir = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, tmp_dir)
+        csv_path = tmp_dir / 'metadata.csv'
+        fasta_path = tmp_dir / 'queries.fasta'
+        csv_path.write_text(
+            'sample_id,locus,classification,preliminary_id\n'
+            'S-partial,,animalia,Asterias rubens\n'
+        )
+        fasta_path.write_text('>S-partial\n' + 'ACGT' * 20 + '\n')
+
+        with self.assertRaisesRegex(
+            MetadataFormatError,
+            'a value is required for column "locus"',
+        ):
+            validate_inputs(csv_path, fasta_path)
+        self.assertIn(
+            'S-partial,,animalia,Asterias rubens', csv_path.read_text())
 
     def test_it_rejects_excel_workbook_with_csv_extension(self):
         path = Path(tempfile.mkdtemp()) / 'metadata.csv'
