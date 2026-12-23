@@ -289,6 +289,11 @@ automated checks alone do not mark it accepted.
   installed in the available virtual environment. User-owned manual `/validate`
   review remains pending, so close-out has not been run and the task remains
   active.
+- Refactored the new P0 assertions to use checked-in CSV fixtures:
+  `metadata_dangling_rows.csv`, `metadata_dangling_rows_expected.csv`, and
+  `metadata_partial_row.csv`. The focused task tests passed after the fixture
+  refactor. The full suite still has only the same environment-related two
+  config failures and one `/tmp` permission error, with two skipped tests.
 - [ ] Every `## Close-out` item is ticked or has its stated reason recorded;
   close-out runs before the task is marked done.
 - [ ] Implementation authorization is separately granted by an explicit user

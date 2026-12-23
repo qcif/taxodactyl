@@ -69,6 +69,11 @@ METADATA_WITH_SEQUENCES_DUPLICATE_SAMPLE_ID = TEST_DATA_DIR.joinpath(
 METADATA_LATIN1 = TEST_DATA_DIR / 'validation/metadata_latin1.csv'
 METADATA_UTF8_BOM = TEST_DATA_DIR / 'validation/metadata_utf8_bom.csv'
 METADATA_UTF16 = TEST_DATA_DIR / 'validation/metadata_utf16.csv'
+METADATA_DANGLING_ROWS = (
+    TEST_DATA_DIR / 'validation/metadata_dangling_rows.csv')
+METADATA_DANGLING_ROWS_EXPECTED = (
+    TEST_DATA_DIR / 'validation/metadata_dangling_rows_expected.csv')
+METADATA_PARTIAL_ROW = TEST_DATA_DIR / 'validation/metadata_partial_row.csv'
 XLSX_MAGIC_BYTES = b'PK\x03\x04' + bytes(32)
 METADATA_EXPECT_IDS = [
     'LC438549.1',
@@ -198,34 +203,15 @@ class ValidationTestCase(unittest.TestCase):
 
     def test_it_removes_dangling_metadata_rows_before_validation(self):
         """Remove blank rows while retaining valid rows and quoting."""
-        tmp_dir = Path(tempfile.mkdtemp())
-        self.addCleanup(shutil.rmtree, tmp_dir)
-        csv_path = tmp_dir / 'metadata.csv'
+        csv_path = self._copy_to_tmp(METADATA_DANGLING_ROWS)
+        tmp_dir = csv_path.parent
         fasta_path = tmp_dir / 'queries.fasta'
-        csv_path.write_text(
-            'sample_id,locus,classification,preliminary_id,'
-            'taxa_of_interest,country,host,sequencing_platform\n'
-            'LC438549.1,COI,animalia,Asterias rubens,Lycoriella mali,'
-            'Japan,driftwood,nanopore\n'
-            ',,,,,,,\n'
-            '  , , , , , , , \n'
-            ',,,,,,,\n'
-            'ON075825.1,COX1,animalia,Epinephelus,'
-            'Epinephelus|Epinephelus awoara,China,"fishing, net",illumina\n'
-        )
         fasta_path.write_text(
             '>LC438549.1\n' + 'ACGT' * 20 + '\n'
             '>ON075825.1\n' + 'TGCA' * 20 + '\n'
         )
 
-        expected = (
-            'sample_id,locus,classification,preliminary_id,'
-            'taxa_of_interest,country,host,sequencing_platform\n'
-            'LC438549.1,COI,animalia,Asterias rubens,Lycoriella mali,'
-            'Japan,driftwood,nanopore\n'
-            'ON075825.1,COX1,animalia,Epinephelus,'
-            'Epinephelus|Epinephelus awoara,China,"fishing, net",illumina\n'
-        )
+        expected = METADATA_DANGLING_ROWS_EXPECTED.read_text()
         self.assertEqual(sanitize_metadata_csv(csv_path), 3)
         self.assertEqual(csv_path.read_text(), expected)
         self.assertEqual(sanitize_metadata_csv(csv_path), 0)
@@ -235,14 +221,9 @@ class ValidationTestCase(unittest.TestCase):
 
     def test_it_retains_partially_populated_metadata_rows(self):
         """Rows with word characters still receive normal validation errors."""
-        tmp_dir = Path(tempfile.mkdtemp())
-        self.addCleanup(shutil.rmtree, tmp_dir)
-        csv_path = tmp_dir / 'metadata.csv'
+        csv_path = self._copy_to_tmp(METADATA_PARTIAL_ROW)
+        tmp_dir = csv_path.parent
         fasta_path = tmp_dir / 'queries.fasta'
-        csv_path.write_text(
-            'sample_id,locus,classification,preliminary_id\n'
-            'S-partial,,animalia,Asterias rubens\n'
-        )
         fasta_path.write_text('>S-partial\n' + 'ACGT' * 20 + '\n')
 
         with self.assertRaisesRegex(
@@ -251,7 +232,9 @@ class ValidationTestCase(unittest.TestCase):
         ):
             validate_inputs(csv_path, fasta_path)
         self.assertIn(
-            'S-partial,,animalia,Asterias rubens', csv_path.read_text())
+            METADATA_PARTIAL_ROW.read_text().splitlines()[1],
+            csv_path.read_text(),
+        )
 
     def test_it_rejects_excel_workbook_with_csv_extension(self):
         path = Path(tempfile.mkdtemp()) / 'metadata.csv'
