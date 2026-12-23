@@ -1,4 +1,4 @@
 - 01_block_taxodactyl_bold branch:task-01-block-taxodactyl-bold worktree:.worktrees/task-01-block-taxodactyl-bold
 - 04_expand_blast_hit_context branch:task-04-expand-blast-hit-context-fresh worktree:.worktrees/task-04-expand-blast-hit-context-fresh
-- 24_sanitize_metadata_csv
+- 24_sanitize_metadata_csv branch:task-24-sanitize-metadata-csv worktree:.worktrees/task-24-sanitize-metadata-csv
 - 23_grade_and_coverage_columns branch:task-23-grade-and-coverage-columns worktree:.worktrees/task-23-grade-and-coverage-columns
