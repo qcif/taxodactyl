@@ -780,3 +780,35 @@ Full-length barcodes keep their identity as their grade. A barcode a little unde
   (`args.query_fasta`); the integration suite needs `MPLBACKEND=Agg` on a
   desktop session; `test/selenium/expected/test/*.yaml` still mention
   `top_e_value` but have no consumer.
+- **Grade weighting: notes for a later calibration** (discussion with the
+  user, 2026-12-24; kept here, not in `tasks/todo.md`, at the user's
+  request). The revision 3 weights stay for this task.
+  - E-value is not a useful basis. It tests whether two sequences are
+    related at all, not whether they are the same species. It reaches 0.0
+    for good hits longer than about 150–200 nt, and it changes with
+    database size.
+  - The length penalty can be justified statistically. A short alignment
+    gives an uncertain identity, and a 95% lower confidence bound on
+    identity (Wilson score bound, from identity and aligned positions)
+    measures that without guessed anchors. It penalises short alignments
+    about as much as the 10% log term does: 200 nt at 100% gives 98.1, and
+    rev3 gives 98.2. A 600 nt match at 98.2% has a bound of 96.8, so a
+    fully covered 200 nt match at 100% is slightly stronger evidence than
+    rev3's equal grades suggest. Downside: a perfect full-length barcode
+    would no longer grade at its identity (650 nt at 99% gives 97.9).
+  - The coverage penalty has no statistical model to lean on. When only
+    conserved regions align, identity is biased upwards, not just
+    uncertain. Fragments that add up to many positions look statistically
+    solid: fragments covering 85% of a 450 nt query at 99% have a bound of
+    97.4.
+  - `max(qcov, scov)` is the lenient part. A long query against a short
+    reference gets no coverage penalty, but the unaligned query is unknown
+    rather than matched, which is where #346-style bias can return. Middle
+    ground: penalise the query coverage, but only up to the reference's
+    length.
+  - Proposed method: calibrate the weights, and choose between these
+    options, on labelled samples where the true species is known. Score
+    each by how often it ranks the true species first. Starting set: the
+    nf-test core samples plus the client's #346 sample. Best done with the
+    "rank candidates by grade" spin-off in `tasks/todo.md`, since the
+    weights only matter once grade drives the ranking.
