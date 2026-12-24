@@ -1,6 +1,6 @@
 # Task 24 — Sanitize dangling metadata CSV rows
 
-**Status:** active
+**Status:** done
 
 **Priority:** Bug; release milestone `release_1.6.0`.
 
@@ -8,7 +8,7 @@
 
 **Close-out:** with-code
 
-**Implementation authorization:** pending explicit user instruction
+**Implementation authorization:** granted by explicit user instruction
 
 **Scope:**
 
@@ -152,8 +152,9 @@ input-validation service review and expected-result changes.**
 - **Expected results and baselines:** no automatic snapshot, flag-baseline,
   or Selenium-fixture update is authorized. The user decides whether any
   unexpected output change is intended and may approve a separate change.
-- **Manual review remains pending** until the user supplies evidence from the
-  service check.
+- **Manual review completed:** the user exercised the uploaded `metadata_csv`
+  path in sequence-column mode and supplied the successful response evidence
+  in the task handoff.
 
 ## Validation
 
@@ -219,26 +220,26 @@ an uploaded `metadata_csv` and, if the UI sends edited content, once with
 Record the input text, service commit, response status/body, and any output
 files outside Git or in the review handoff. Separate intended removal of
 blank rows from reference-data drift or unrelated API failures. Manual
-acceptance is pending user evidence and is not replaced by the unit suite.
+acceptance is recorded separately from the automated unit suite.
 
 ## Close-out
 
-- [ ] `spec/python/p0-validation.md` P0-052: document the metadata sanitation
+- [x] `spec/python/p0-validation.md` P0-052: document the metadata sanitation
   rule, its position after encoding repair and before validation, the exact
   `\w` criterion, preservation of partially populated rows, and rewrite/log
   behaviour.
-- [ ] `spec/services/input-validation.md` SVC-009: document that both uploaded
+- [x] `spec/services/input-validation.md` SVC-009: document that both uploaded
   and edited metadata are sanitized before header inspection, sequence-column
   FASTA creation, and P0 validation, with the repaired CSV returned on
   success.
-- [ ] `spec/defects.md`: remove None — issue #361 is not currently listed as a
+- [x] `spec/defects.md`: remove None — issue #361 is not currently listed as a
   defect row; no defect-row removal is planned.
-- [ ] `docs/README.md` / `README.md`: None — this is an internal validation
+- [x] `docs/README.md` / `README.md`: None — this is an internal validation
   repair with no new user-facing command or workflow parameter.
-- [ ] `tasks/changelog.md`: Metadata CSV validation now drops dangling rows
+- [x] `tasks/changelog.md`: Metadata CSV validation now drops dangling rows
   with no word characters in both pipeline and web-service validation
   (task 24_sanitize_metadata_csv, #361).
-- [ ] Task status: done, brief moved to
+- [x] Task status: done, brief moved to
   `tasks/completed/24_sanitize_metadata_csv.md`, removed from
   `tasks/active.md`.
 
@@ -249,16 +250,58 @@ automated checks alone do not mark it accepted.
 
 ## Completion criteria
 
-- [ ] The issue example succeeds through P0 and the web service, with only
+- [x] The issue example succeeds through P0 and the web service, with only
   valid records retained.
-- [ ] The repair runs before all consumers that currently fail on dangling
+- [x] The repair runs before all consumers that currently fail on dangling
   rows and uses one consistent `\w` rule.
-- [ ] Partially populated rows remain visible to normal validation.
-- [ ] Automated assertions are added or updated in
+- [x] Partially populated rows remain visible to normal validation.
+- [x] Automated assertions are added or updated in
   `scripts/tests/test_validation.py` and the agreed unit checks are recorded.
-- [ ] User-owned service review is completed and its evidence is recorded.
-- [ ] No expected-output or baseline change is made without explicit review.
-- [ ] Every `## Close-out` item is ticked or has its stated reason recorded;
+- [x] User-owned service review is completed and its evidence is recorded.
+- [x] No expected-output or baseline change is made without explicit review.
+
+## Outcomes
+
+- Added one shared `sanitize_metadata_csv()` helper in `scripts/p0_validation.py`.
+  It runs after encoding repair in both P0 entry paths, removes only data rows
+  with no `\w` character, rewrites only when rows are removed, and logs the
+  discarded count.
+- Reused the helper from the input-validation service before header inspection,
+  sequence FASTA creation, and P0 validation. The service returns the repaired
+  CSV through its existing response paths.
+- Added P0 tests covering the issue shape, empty/whitespace/comma-only rows,
+  row order, CSV quoting, idempotence, successful validation, and retention of
+  a partially populated row with its normal locus error.
+- Validation run from the task worktree with the repository environment at
+  `/mnt/data/taxodactyl-daisy/scripts/venv` and explicit task-worktree
+  `PYTHONPATH`:
+  - `python -m flake8 --isolated scripts/p0_validation.py
+    scripts/tests/test_validation.py services/input_validation/api/main.py
+    services/input_validation/api/utils.py`: passed.
+  - `python -m unittest scripts.tests.test_validation -v`: 32 passed, 1
+    pre-existing environment error because `/tmp/citations.dmp` was not
+    writable.
+  - The two new tests alone: 2 passed.
+  - `python -m unittest discover -s scripts/tests -p 'test*.py' -b`: 315 ran,
+    2 pre-existing config-path failures, 1 pre-existing `/tmp` permission
+    error, and 2 skipped tests.
+  - `git diff --check`: passed.
+- The service import smoke check was initially unavailable because `fastapi`
+  was not installed in the P0 environment. The user subsequently ran the
+  service in its own environment and manually checked `POST /validate` with
+  the uploaded metadata CSV in sequence-column mode. It returned HTTP 200,
+  `ok: true`, two metadata records in their original order, and a FASTA with
+  exactly `LC438549.1` and `ON075825.1`; dangling rows were absent. The
+  no-sequence-column request returned the expected 400 FASTA-required error.
+- The successful service response exposed the pre-existing CSV quoting defect
+  for the host value `fishing, net` (`SVC-D-001`); it was not changed because
+  it is outside task 24's scope.
+- Refactored the new P0 assertions to use checked-in CSV fixtures:
+  `metadata_dangling_rows.csv`, `metadata_dangling_rows_expected.csv`, and
+  `metadata_partial_row.csv`. The focused task tests passed after the fixture
+  refactor. The full suite still has only the same environment-related two
+  config failures and one `/tmp` permission error, with two skipped tests.
+- [x] Every `## Close-out` item is ticked or has its stated reason recorded;
   close-out runs before the task is marked done.
-- [ ] Implementation authorization is separately granted by an explicit user
+- [x] Implementation authorization is separately granted by an explicit user
   instruction; planning alone does not authorize code changes.

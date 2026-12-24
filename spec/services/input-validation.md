@@ -32,6 +32,7 @@ Not part of the Nextflow pipeline. It lets a submitter check and fix
 | SVC-006 | The exception text from P0 MUST be classified by regex into: `metadata_missing_sample`, `invalid_taxa_of_interest`, `invalid_pmi`, `invalid_country` (with hints for Turkey/Türkiye/Hawaii), `invalid_required_columns`, `invalid_locus`, `invalid_classification`, `invalid_fasta` (min length, max length, illegal residue; `fix_location: local_fasta_file`), else `unknown` with the raw message. |
 | SVC-007 | Temporary files MUST be deleted after each request. |
 | SVC-008 | An **uploaded** `metadata_csv` MUST be converted to UTF-8 (`normalise_csv_encoding`, P0-043/044) as soon as it is saved, before anything else reads it. If that raises (an `.xlsx` renamed to `.csv`), the API MUST return 400 `{ok:false, error:{type:"invalid_encoding", message, sample_id:null, value:null}}` without running P0. `metadata_text` is not converted here: it arrives as already-decoded text, and `validate_inputs()` repeats the conversion anyway. Added in `3339050`. |
+| SVC-009 | After uploaded-file encoding normalisation (edited text is already decoded), both uploaded `metadata_csv` and edited `metadata_text` MUST remove metadata data rows whose fields contain no Python `\w` character, before header inspection, sequence-column FASTA creation or P0 validation. Rows containing a word character MUST remain subject to normal P0 errors. A successful response MUST return the repaired CSV, with the existing sequence-column removal behaviour. |
 
 ## 3. Client behaviour
 

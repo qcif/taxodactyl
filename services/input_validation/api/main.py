@@ -11,6 +11,7 @@ from utils import (
     find_metadata_sample_mismatch_rows,
     remove_sequence_from_csv,
     save_upload_to_tempfile,
+    sanitize_metadata_csv,
     run_p0_validation,
     parse_errors,
     find_taxa_zero_rows,
@@ -96,6 +97,7 @@ async def validate(
                                     }
                                 )
         tmp_files.append(metadata_path)
+        sanitize_metadata_csv(metadata_path)
 
         with open(metadata_path, "r", encoding="utf-8") as f:
             reader = csv.reader(f)

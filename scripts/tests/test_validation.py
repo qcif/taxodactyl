@@ -13,6 +13,7 @@ from p0_validation import (
     OUTPUT_FASTA_FILENAME,
     TAXDB_EXPECT_FILES,
     _autofix_multi_locus_sample_ids,
+    sanitize_metadata_csv,
     _locus_suffix,
     _validate_fasta,
     _validate_metadata,
@@ -24,6 +25,7 @@ from p0_validation import (
     _validate_metadata_taxa_of_interest,
     _autofix_metadata_encoding,
     _validate_taxdbs,
+    validate_inputs,
     config,
 )
 
@@ -67,6 +69,11 @@ METADATA_WITH_SEQUENCES_DUPLICATE_SAMPLE_ID = TEST_DATA_DIR.joinpath(
 METADATA_LATIN1 = TEST_DATA_DIR / 'validation/metadata_latin1.csv'
 METADATA_UTF8_BOM = TEST_DATA_DIR / 'validation/metadata_utf8_bom.csv'
 METADATA_UTF16 = TEST_DATA_DIR / 'validation/metadata_utf16.csv'
+METADATA_DANGLING_ROWS = (
+    TEST_DATA_DIR / 'validation/metadata_dangling_rows.csv')
+METADATA_DANGLING_ROWS_EXPECTED = (
+    TEST_DATA_DIR / 'validation/metadata_dangling_rows_expected.csv')
+METADATA_PARTIAL_ROW = TEST_DATA_DIR / 'validation/metadata_partial_row.csv'
 XLSX_MAGIC_BYTES = b'PK\x03\x04' + bytes(32)
 METADATA_EXPECT_IDS = [
     'LC438549.1',
@@ -193,6 +200,41 @@ class ValidationTestCase(unittest.TestCase):
         before = path.read_bytes()
         self.assertIsNone(normalise_csv_encoding(path))
         self.assertEqual(path.read_bytes(), before)
+
+    def test_it_removes_dangling_metadata_rows_before_validation(self):
+        """Remove blank rows while retaining valid rows and quoting."""
+        csv_path = self._copy_to_tmp(METADATA_DANGLING_ROWS)
+        tmp_dir = csv_path.parent
+        fasta_path = tmp_dir / 'queries.fasta'
+        fasta_path.write_text(
+            '>LC438549.1\n' + 'ACGT' * 20 + '\n'
+            '>ON075825.1\n' + 'TGCA' * 20 + '\n'
+        )
+
+        expected = METADATA_DANGLING_ROWS_EXPECTED.read_text()
+        self.assertEqual(sanitize_metadata_csv(csv_path), 3)
+        self.assertEqual(csv_path.read_text(), expected)
+        self.assertEqual(sanitize_metadata_csv(csv_path), 0)
+        self.assertEqual(csv_path.read_text(), expected)
+
+        validate_inputs(csv_path, fasta_path)
+
+    def test_it_retains_partially_populated_metadata_rows(self):
+        """Rows with word characters still receive normal validation errors."""
+        csv_path = self._copy_to_tmp(METADATA_PARTIAL_ROW)
+        tmp_dir = csv_path.parent
+        fasta_path = tmp_dir / 'queries.fasta'
+        fasta_path.write_text('>S-partial\n' + 'ACGT' * 20 + '\n')
+
+        with self.assertRaisesRegex(
+            MetadataFormatError,
+            'a value is required for column "locus"',
+        ):
+            validate_inputs(csv_path, fasta_path)
+        self.assertIn(
+            METADATA_PARTIAL_ROW.read_text().splitlines()[1],
+            csv_path.read_text(),
+        )
 
     def test_it_rejects_excel_workbook_with_csv_extension(self):
         path = Path(tempfile.mkdtemp()) / 'metadata.csv'

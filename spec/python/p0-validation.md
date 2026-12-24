@@ -20,8 +20,8 @@ since `3339050` nf-schema no longer reads the CSV either,
 **Non-goals:** it does not check taxonomic names exist, does not check the
 BLAST database, and does not check the taxonkit binary or taxdump version.
 It does not *normalise* `metadata.csv` (stripped ids, canonical locus
-names — `D-23`); it rewrites the file only for the encoding and `ß`
-repairs in §5.1 and the multi-locus sample id rename in §5.3.
+names — `D-23`); it rewrites the file for dangling-row sanitation, the
+encoding and `ß` repairs in §5.1, and the multi-locus sample id rename in §5.3.
 
 ## 2. Interface
 
@@ -72,9 +72,10 @@ replaced in its headers or multi-locus ids are renamed.
 1. Parse args; `config.update_from_args(args)` (sets paths/limits, writes `BOLD` marker).
 2. `_validate_taxdbs(taxdb_dir)`.
 3. `_autofix_metadata_encoding(metadata_csv, query_fasta)` (§5.1).
-4. `_autofix_multi_locus_sample_ids(metadata_csv, query_fasta)` (§5.3).
-5. `_validate_fasta(query_fasta)` → list of sequence ids, or `None` if no FASTA.
-6. `_validate_metadata(metadata_csv, ids, bold)` — reads the CSV explicitly as UTF-8.
+4. `sanitize_metadata_csv(metadata_csv)` (§5.4).
+5. `_autofix_multi_locus_sample_ids(metadata_csv, query_fasta)` (§5.3).
+6. `_validate_fasta(query_fasta)` → list of sequence ids, or `None` if no FASTA.
+7. `_validate_metadata(metadata_csv, ids, bold)` — reads the CSV explicitly as UTF-8.
 
 The first failure raises and stops; only one error is reported per run.
 
@@ -186,6 +187,12 @@ Example: rows `S1,COI,…` and `S1,ITS gene,…` with FASTA records `>S1` (COI s
 then `>S1` (ITS sequence) become `S1_COI` and `S1_ITS` in both files. Rows
 `S1,COI,…` and `S1,COX1,…` are rejected: "Sample ID "S1" is repeated at the
 same locus ("COI" and "COX1" are synonyms) in rows 1 and 2 …".
+
+### 5.4 Dangling metadata rows
+
+| ID | Requirement |
+|---|---|
+| P0-052 | After encoding and `ß` repair, before any other metadata or FASTA auto-fix or validation, P0 MUST remove data rows whose fields contain no character matched by Python's `\w` regular-expression class. It MUST preserve the original header, remaining row order, field values and CSV quoting, including rows that contain a word character but have missing required values. It MUST rewrite the UTF-8 CSV only when rows are removed and log the number of discarded rows. |
 
 ## 5a. Database coverage mode (`p0_validation_coverage.py`)
 
