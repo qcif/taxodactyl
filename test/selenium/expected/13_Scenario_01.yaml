@@ -1,5 +1,5 @@
 sample_id: Scenario_01
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T06:49:34'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_01_2026-11-23_04_32_25.html
@@ -185,6 +185,7 @@ components:
     - - Spodoptera frugiperda
       - '499'
       - '47'
+      - '99.8'
       - 99.8%
       - 99.8%
       - 80%
@@ -192,6 +193,7 @@ components:
     - - Spodoptera exigua
       - '1'
       - '1'
+      - '99.8'
       - 99.8%
       - 99.8%
       - 80%
@@ -288,11 +290,11 @@ components:
     value:
     - '99.8'
     - '99.8'
-  - id: top_e_value
+  - id: grade
     type: list
     value:
-    - '0.0'
-    - '0.0'
+    - '99.8'
+    - '99.8'
   - id: publication
     type: list
     value:
@@ -5717,6 +5719,9 @@ components:
       - '1296.89'
       - '0.00e+00'
       - 100.0%
+  - id: row_count
+    type: exact
+    value: 500
   - id: selected_details
     type: exact
     value:
@@ -6160,9 +6165,6 @@ components:
       - - Species
         - Spodoptera frugiperda
       rank: 466
-  - id: row_count
-    type: exact
-    value: 500
 - id: tree_modal
   assertions:
   - id: title

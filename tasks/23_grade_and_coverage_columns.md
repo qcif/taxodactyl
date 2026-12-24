@@ -1,6 +1,6 @@
 # Task 23 — Grade and coverage columns in the candidates table
 
-**Status:** active
+**Status:** awaiting-close-out
 **Priority:** Unassigned; DAFF enhancement.
 **Issue:** [#346 — Show top qcov in report candidates table](https://github.com/qcif/taxodactyl/issues/346)
 **Close-out:** after-code-review
@@ -8,7 +8,7 @@
 **Scope:** In BLAST mode, calculate three new values for every hit in P1
 (longest HSP length, subject coverage and a 0–100 "Grade") and store them in
 the hits JSON. In the report, replace the "Top E-value" column of the
-candidates table with Grade, Query cover and Subject cover columns, and add
+candidates table with Grade and Query cover columns, and add
 a Grade column to the overview candidates table.
 Out of scope: BOLD mode (its tables keep their current columns); ordering
 hits or ranking candidates by Grade (follow-up, see `tasks/todo.md`);
@@ -42,9 +42,10 @@ with higher identity that were made of several separate ~50 nt alignments
 (HSPs) to long, unrelated records.
 
 This task adds a **Grade** for every BLAST hit. Grade is the hit's identity,
-marked down when its longest single alignment (HSP) is short. A hit whose
-longest HSP is 500 nt or more keeps its identity as its Grade. Shorter ones
-lose up to half. The task also shows query and subject coverage as coloured
+marked down by up to 20% when the alignment covers only part of both the
+query and the reference, and by up to 10% when its longest single
+alignment (HSP) is shorter than 300 nt (revision 3, client feedback). The
+task also shows query and subject coverage as coloured
 badges, so the analyst can see how much of each sequence took part in the
 match.
 
@@ -85,58 +86,62 @@ Every hit in the hits JSON gains four fields:
 
 ### Grade formula
 
+Revision 3 (client feedback, user, 2026-12-24) replaced the original
+length-only formula (log from 30 to 500 nt with a 0.5 floor) with:
+
 ```
-length_score = ln(longest_hsp_length / 30) / ln(500 / 30)   clamped to 0..1
-grade        = identity × 100 × (0.5 + 0.5 × length_score)   rounded to 1 dp
+coverage     = max(query_coverage, subject_coverage)
+length_score = ln(longest_hsp_length / 30) / ln(300 / 30)   clamped to 0..1
+grade        = identity × 100
+               × (1 − 0.2 × (1 − coverage) − 0.1 × (1 − length_score))
+               rounded to 1 dp
 ```
 
-`identity` is the hit identity as a fraction (P1-007). A
-`longest_hsp_length` of 30 or less gives a length score of 0 (this also
-guards against the log of zero). The three numbers are module constants:
+`identity` is the hit identity as a fraction (P1-007); the coverages are
+the stored 3 dp fractions. A `longest_hsp_length` of 30 or less gives a
+length score of 0 (this also guards against the log of zero). Grade is at
+least 70% of identity. The numbers are module constants:
 
 | Constant | Value | Meaning |
 |---|---|---|
-| `GRADE_MIN_LENGTH_NT` | 30 | Longest HSP at or below this gets the lowest factor. |
-| `GRADE_FULL_LENGTH_NT` | 500 | Longest HSP at or above this gets no penalty (a typical barcode length). |
-| `GRADE_LENGTH_FLOOR` | 0.5 | The lowest factor. Grade is never below half of identity. |
+| `GRADE_MIN_LENGTH_NT` | 30 | Longest HSP at or below this gets the full length penalty. |
+| `GRADE_FULL_LENGTH_NT` | 300 | Longest HSP at or above this gets no length penalty. |
+| `GRADE_COVERAGE_WEIGHT` | 0.2 | Most that coverage can take off. |
+| `GRADE_LENGTH_WEIGHT` | 0.1 | Most that length can take off. |
 
 Expected values, worked out by hand from the formula:
 
-| Identity | Longest HSP (nt) | Grade |
-|---|---|---|
-| 0.99 | 50 | 58.5 |
-| 0.99 | 150 | 77.8 |
-| 0.99 | 300 | 90.0 |
-| 0.99 | 450 | 97.1 |
-| 0.94 | 450 | 92.2 |
-| 0.935 | 500 | 93.5 |
-| 1.0 | 1000 | 100.0 |
-| 1.0 | 30 | 50.0 |
-| 1.0 | 20 | 50.0 |
-| 0.0 | 500 | 0.0 |
+| Identity | Query cov | Subject cov | Longest HSP (nt) | Grade |
+|---|---|---|---|---|
+| 0.99 | 1.0 | 0.2 | 300 | 99.0 |
+| 0.99 | 1.0 | 0.2 | 1000 | 99.0 |
+| 1.0 | 1.0 | 0.1 | 30 | 90.0 |
+| 1.0 | 1.0 | 0.1 | 20 | 90.0 |
+| 1.0 | 0.5 | 0.1 | 300 | 90.0 |
+| 1.0 | 0.43 | 1.0 | 650 | 100.0 |
+| 1.0 | 0.0 | 0.0 | 30 | 70.0 |
+| 1.0 | 1.0 | 0.1 | 60 | 93.0 |
+| 0.99 | 1.0 | 0.1 | 150 | 96.0 |
+| 0.95 | 0.8 | 0.3 | 150 | 88.3 |
+| 0.0 | 1.0 | 1.0 | 500 | 0.0 |
 
 ### Report (P6, BLAST mode only)
 
 1. **Candidates tab, "Candidate species" table.** The "Top E-value" column
-   is removed. Three columns are added between "No. hits" and "Top
-   identity", in this order: Grade, Query cover, Subject cover. The column
-   order becomes: Species, No. hits, Grade, Query cover, Subject cover, Top
-   identity, Median identity, Min identity, Coverage, Publications.
-2. **Coverage badges.** Each coverage cell is a badge reading
-   `<aligned nt>/<total nt>`, for example `123/143`, with the percentage
-   (one decimal place, for example `86.0%`) as a tooltip on hover.
-   - Query cover: `alignment_length` / query length.
-   - Subject cover: `subject_alignment_length` / `subject_length`.
-   - Colour: success at ≥ 90%, warning at ≥ 75%, danger below 75%. The two
-     thresholds are constants.
+   is removed. Two columns are added between "No. hits" and "Top
+   identity", in this order: Grade, Query cover. The column order becomes:
+   Species, No. hits, Grade, Query cover, Top identity, Median identity,
+   Min identity, Coverage, Publications (9 columns; BOLD keeps its 8).
+2. **Query cover badge.** A badge reading `<aligned nt>/<query nt>`, for
+   example `123/143`, with the percentage (one decimal place, for example
+   `86.0%`) as a tooltip on hover. Colour: success at ≥ 90%, warning at
+   ≥ 75%, danger below 75%. The two thresholds are constants.
 3. **Grade cell.** A Bootstrap badge showing the grade to one decimal
-   place. Colour: success at ≥ 90, warning at ≥ 75, danger below 75. The two
-   thresholds are constants. The tooltip says briefly how the number was
-   derived, using the hit's identity and `longest_hsp_length`:
-   - with a reduction: "Identity 99.0%, reduced because the longest
-     continuous alignment is 50 nt (no reduction at 500 nt or more)";
-   - without: "Identity 99.0%, not reduced: the longest continuous
-     alignment is 620 nt".
+   place with a `%` sign (revision 3), with no tooltip of its own: the Grade header's info badge
+   explains the number. Colour: a continuous green-to-red scale from 100
+   to 75 (revision 2), logarithmic in the distance below 100 so that
+   small differences near the top stay visible. The scale ends and its
+   curve are constants.
 4. **Overview tab, candidates table.** A Grade column is added before "Max
    Identity", formatted the same way.
 5. All values in a candidate row come from that species' representative
@@ -146,23 +151,29 @@ Expected values, worked out by hand from the formula:
 
 ### Design decisions (user, 2026-12-21)
 
-- The length penalty uses the **longest single HSP**. Total alignment
-  length, query coverage and subject coverage all miss the prompting case,
-  because many short HSPs can add up to a long total.
-- An absolute length is used, not a coverage, so a barcode matching a
-  mitochondrial genome is not marked down for low subject coverage.
-- Short queries always grade lower. This is accepted: it applies evenly to
-  all hits of a sample, so ranking still works.
-- The curve is logarithmic: steep at short lengths and nearly flat close to
-  500 nt, so a reference record slightly shorter than the query loses
-  little.
-- Bitscore, query coverage and subject coverage do not feed the Grade.
+- Original design (superseded by revision 3): a length-only penalty on
+  the longest single HSP, log from 30 to 500 nt, with a 0.5 floor; no
+  coverage term.
+- Revision 3 (client feedback, user, 2026-12-24): coverage penalty on the
+  higher of query and subject coverage, so neither a barcode against a
+  mitogenome nor a long query against a barcode reference is marked down;
+  coverage weighted at 20% and length (longest HSP, log from 30 to 300 nt)
+  at 10%. Short queries are no longer penalised for being short. Accepted
+  trade-off: fragments that together cover most of the query lose at most
+  10% for length, so they can grade close to a contiguous related-species
+  hit.
+- Bitscore does not feed the Grade.
 - Grade is calculated in P1 so any later step can use it.
 - The representative hit of a species stays the top-identity hit for now.
 - The coverage badge thresholds are ≥ 90% success, ≥ 75% warning, otherwise
   danger.
-- Grade is shown as a Bootstrap badge with thresholds of 90 and 75, and a
-  tooltip that briefly says how the number was derived.
+- Grade is shown as a Bootstrap badge. First built with thresholds of 90
+  and 75; revision 2 (user, 2026-12-22) replaced them with a log colour
+  scale, see Outcomes.
+- Revision after review of the first rendered reports (user, 2026-12-21):
+  no Subject cover column, and no tooltip on the Grade badge (the header
+  info badge is enough). Subject coverage is still calculated and stored on
+  every hit in P1.
 
 ## Implementation
 
@@ -254,9 +265,10 @@ constants for magic values, no trailing whitespace).
 ## Configuration
 
 No new workflow parameters. The Grade formula constants live in
-`scripts/src/blast/parse_xml.py`. The badge thresholds (coverage 0.9 and
-0.75; Grade 90 and 75) live in `scripts/src/report/report.py`. Each can be
-tuned in one place.
+`scripts/src/blast/parse_xml.py`. The coverage badge thresholds (0.9 and
+0.75) and the Grade colour scale constants (100 to 75, curve 5) live in
+`scripts/src/report/filters/score_badges.py`. Each can be tuned in one
+place.
 
 ## Testing decision
 
@@ -444,24 +456,23 @@ checks that were skipped or unavailable.
 - [ ] `spec/python/blast-vs-bold.md`: add the four fields to the BLAST
   "Per-hit fields" row; note BOLD has none of them.
 - [ ] `spec/python/p6-report.md` §3 table: update row 3 ("3. Candidates")
-  to describe the Grade, Query cover and Subject cover columns, the badge
+  to describe the Grade and Query cover columns, the badge
   thresholds and the removal of E-value; update row 2 ("2. Overview") to
   mention the Grade column. Add a requirement with the next unused P6 ID
-  for the coverage and Grade badge thresholds, the Grade tooltip and
+  for the query cover and Grade badge thresholds and
   BLAST-only display. Add the query length to
   the template context table.
 - [ ] `spec/tests.md`: update the Selenium section: the candidate table
   fixtures check `grade` and no longer check `top_e_value`.
 - [ ] `docs/src/understanding-the-analysis.md` "Candidate species": add
-  plain-language guidance on Grade, Query cover and Subject cover (what
-  they are, what a low value means, and that low subject cover is normal
-  for long reference records such as mitochondrial genomes). Re-render the
-  page the same way task 21's close-out did.
+  plain-language guidance on Grade and Query cover (what they are and
+  what a low value means). Re-render the page the same way task 21's
+  close-out did.
 - [ ] `README.md`: None — it does not describe report columns (confirm
   during close-out).
 - [ ] `spec/defects.md`: None — no listed defect is fixed by this task.
 - [ ] `tasks/changelog.md`: "The report's candidates table now shows a
-  Grade, query cover and subject cover for each candidate instead of the
+  Grade and query cover for each candidate instead of the
   E-value, so matches made of short fragments are easy to spot. Grade is
   also shown in the overview (task 23_grade_and_coverage_columns, #346)"
 - [ ] Task status: done, brief moved to `tasks/completed/`, removed from
@@ -492,11 +503,9 @@ checks that were skipped or unavailable.
 
 ## Risks
 
-- **Subject cover will often be red for good matches** to long records
-  (mitochondrial or whole genomes). The header tooltip and the docs must
-  say this is expected, or analysts may distrust good hits.
-- **The constants are a first estimate.** The 30 nt and 500 nt anchors and
-  the 0.5 floor were chosen by reasoning, not from data. Expect to tune
+- **The constants are a first estimate.** The 30 nt and 300 nt anchors and
+  the 20% / 10% weights were chosen by reasoning and client feedback, not
+  from data. Expect to tune
   them against real samples; keep them as named constants.
 - **Merge conflicts with task 04**, which edits the same P1 files.
 - **Selenium CI will fail on the first run**, because the fixtures still
@@ -504,4 +513,302 @@ checks that were skipped or unavailable.
   by the promote step.
 - **Short queries show a warning or danger Grade badge** even for their
   best possible hit (a 200 nt query cannot grade above about 84). This
-  follows from the agreed design; the tooltip explains the reduction.
+  follows from the agreed design; the Grade info badge explains the
+  reduction.
+
+## Outcomes
+
+Implementation on branch `task-23-grade-and-coverage-columns`
+(worktree `.worktrees/task-23-grade-and-coverage-columns`), 2026-12-21.
+
+### Completed work
+
+- `scripts/src/blast/parse_xml.py`: added `GRADE_MIN_LENGTH_NT`,
+  `GRADE_FULL_LENGTH_NT` and `GRADE_LENGTH_FLOOR`; pulled the interval merge
+  out into `_merged_interval_length` (used for query and subject) and the
+  coverage ratio into `_coverage_fraction`; added
+  `calculate_subject_alignment_length`, `calculate_hit_subject_coverage`,
+  `calculate_longest_hsp_length` and `calculate_hit_grade`. Every hit now has
+  `subject_alignment_length`, `subject_coverage`, `longest_hsp_length` and
+  `grade`. `calculate_alignment_length` keeps its signature and behaviour,
+  and the hit sort is unchanged.
+- `scripts/p3_assign_taxonomy.py`: no change. Species records are the hit
+  dictionaries, so the new fields reach `candidates.json` unchanged;
+  `CANDIDATE_CSV_HEADER` is untouched.
+- `scripts/src/report/filters/score_badges.py` (new): badge thresholds
+  (coverage 0.9 / 0.75, Grade 90 / 75), `threshold_bs_class`,
+  `coverage_bs_class`, `grade_bs_class` and `grade_tooltip`, registered as
+  Jinja filters in `scripts/src/report/report.py`. The context gains
+  `query_length` and `grade_full_length_nt`.
+- `scripts/src/report/templates/macros/score-badges.html` (new):
+  `grade_badge` and `coverage_badge` macros, used by both tables.
+- `scripts/src/report/templates/components/results/1-candidate-species.html`:
+  removed Top E-value; added Grade, Query cover and Subject cover (BLAST
+  only) before Top identity, with numeric sorting; empty-row colspan is now
+  10 (BLAST) or 8 (BOLD).
+- `scripts/src/report/templates/components/conclusions/candidates-table.html`:
+  Grade column before Max Identity (BLAST only); every colspan now follows
+  the column count (7 for BOLD, 8 for BLAST). The two "more species" / "no
+  candidates" rows used `colspan="6"` in a 7-column table before this
+  change.
+- `test/selenium/lib/candidate.py`: `CandidateTableCollector` now finds
+  columns by header text (accepting "similarity" for BOLD), reads only
+  direct-child rows and cells (nested coverage-modal cells no longer count),
+  collects `grade` and no longer collects `top_e_value`.
+  `test/selenium/lib/schema.py`: `top_e_value` replaced by `grade` (list).
+  `test/selenium/lib/overview.py` needed no change (it reads only the first
+  cell of each row).
+- Tests: `scripts/tests/test_blast_parser.py` gains subject alignment
+  length (non-overlapping, overlapping, minus strand), longest HSP, subject
+  coverage (normal, zero length, capped), the full Grade table and the four
+  new fields in `test_parse_blast_xml`; `scripts/tests/test-data/one_hit.json`
+  gains the four fields, worked out by hand from `one_output.xml` (one HSP,
+  subject 311–912 of 1575, so 602 / 0.382 / 602 / 100.0).
+  `scripts/tests/test_report_score_badges.py` (new) covers each badge
+  threshold exactly on and just below it, and both tooltip wordings.
+
+### Deviations from the brief
+
+- The badge thresholds and helpers live in a filter module
+  (`scripts/src/report/filters/score_badges.py`, next to `css_hash`) rather
+  than in `report.py`, so they can be unit tested without importing
+  `report.py`, which builds a `Config` at import.
+- The Selenium `grade` values are collected as badge text (for example
+  `'97.1'`), matching how the identity columns are collected, rather than
+  as numbers.
+
+### Validation
+
+1. **Unit tests** (`GENBANK_CONCURRENCY_TEST=0 PYTHONPATH=scripts python -m
+   unittest discover -s scripts/tests -p 'test*.py' -b`): baseline on the
+   new branch before edits 309 tests OK (1 skipped); after, 322 tests OK
+   (1 skipped). The 13 new tests' expected values come from the brief's
+   hand-worked table, not from the production functions.
+2. **Lint** (`/home/cameron/.local/envs/claude/bin/flake8 --isolated` on
+   `scripts/src/blast/parse_xml.py`, `scripts/src/report/report.py`,
+   `scripts/src/report/filters/score_badges.py`,
+   `scripts/tests/test_blast_parser.py`,
+   `scripts/tests/test_report_score_badges.py`,
+   `test/selenium/lib/candidate.py`, `test/selenium/lib/schema.py`): clean
+   before and after. `git diff --check`: clean.
+3. **Integration tests** ("Integration tests" launch config, with
+   `MPLBACKEND=Agg`): 14 of 21 cases pass P0–P6. The other 7 (161, 44, 75,
+   80, c06, c09, c10) fail only the `db_coverage.json` fixture check: taxa
+   the fixtures expect to have null taxonomy (for example "Pteromalidae
+   sp.") now resolve. P5 is not touched by this task, and case 44 fails the
+   same way on `main` at `5b3d818`, so this is existing drift and these
+   fixtures were not promoted. Without `MPLBACKEND=Agg` the run crashes in
+   P5 (Tk backend used from a worker thread); this is a local environment
+   issue.
+4. **Local report check:** reports rendered for cases A, c03 and 93 and
+   inspected through their HTML. The candidates table has the ten agreed
+   columns and no E-value; coverage badges read `aligned/total` with a
+   percentage tooltip (for example `602/1575`, "38.2%", danger); the Grade
+   tooltip gives the longest continuous alignment (c03: "Identity 97.7%,
+   reduced because the longest continuous alignment is 476 nt (no
+   reduction at 500 nt or more)", grade 96.8, checked by hand); new cells
+   carry numeric `data-sort` values; the overview table shows Grade. Sorting
+   and hover were not clicked through in a browser.
+5. **BOLD check:** the "BOLD Integration tests" case 112 fails at P1 before
+   any report, with an existing harness error (`'Namespace' object has no
+   attribute 'query_fasta'` in `scripts/p1_bold_search.py`, not touched
+   here). Instead both edited templates were rendered directly with stub
+   data: BOLD keeps its 8 candidate columns and 7 overview columns, and
+   the empty-row colspans are 8 / 7 (BLAST: 10 / 8).
+6. **CI run 1** (PR #405, run 50745508239, image built from the branch):
+   - Core nf-test (`test/core/taxodactyl.assertions.nf.test`): **passed**.
+     No nf-test expectations needed changing, so no nf-test promotion was
+     needed.
+   - Selenium: 17 of 20 report fixtures drifted; all 204 other Selenium
+     tests (assertion and mutation tests) passed. The drift was of two
+     kinds:
+     - `overview_tab.summary_rows` (206 cells): the new overview Grade
+       column. A script compared every drifted row with its fixture: each
+       is the old row with a Grade value inserted before Max Identity, and
+       nothing else changed.
+     - `database_coverage.targets[*].state` (71 cells): a **collector
+       bug** caused by this change, not report drift.
+       `test/selenium/lib/table_layout.py` placed the candidate Coverage
+       column at index 6, which in the 10-column BLAST table is now an
+       identity cell. Fixed by indexing Coverage from the end (`-2`, true
+       in both the 10-column BLAST and 8-column BOLD tables), and by making
+       `test/selenium/lib/database_coverage.py` read the candidate table's
+       direct-child rows and cells, so cells of the coverage modals nested
+       in each row are not counted.
+   - No candidate table drift was reported, because the comparison skips
+     fixture fields the collector no longer observes (`top_e_value`) and
+     does not assert fields absent from the fixture (`grade`). Promote
+     rewrites fixtures from the schema, so the `grade` entries came from
+     two promote passes (the first adds `grade: null` and drops
+     `top_e_value`; the second fills `grade` in).
+7. **Grade hand check:** a scratch script (outside Git) read each CI
+   report's embedded `HITS` data and recomputed every candidate's grade
+   from identity and the longest HSP with its own implementation of the
+   formula. All 74 candidate rows in the 20 reports match the badge,
+   including 16 reduced grades: for example *Neofusicoccum luteum*
+   (FungusB_Btub) at 99.7% identity and longest HSP 397 nt grades 95.6;
+   Pelamoviroid malleusmali (barcode_59) at 95.1% over 185 nt grades 78.3.
+8. **Fixture promotion** (`./testkit.py promote --all --yes -d <CI
+   reports>`, run twice, from `test/selenium/`, with the fixed collectors):
+   all 17 drifted fixtures promoted, plus `grade: []` in place of
+   `top_e_value` for the 3 fixtures with no candidates (4, 5, 19). Every
+   promoted fixture's differences are the overview Grade column, the
+   `top_e_value` → `grade` swap, the report date, `row_count` moving to
+   schema order, and in `6_barcode_83_P59_Potyviridae_cluster_0_RC205` a
+   GenBank record count of 36951 → 36945 (live data, within its 10% flex).
+   The 71 promoted grade values equal the hand-checked values. The 17
+   reference reports in `test/selenium/expected/reports/` were replaced by
+   the CI reports (123.4 MB → 124.1 MB in total; the growth is the new hit
+   fields plus the task 22 conclusion-override markup already on main).
+   `test/selenium/expected/test/*.yaml` still mention `top_e_value`; no
+   test discovers that folder, so it was left unchanged.
+   Local rerun against the CI reports: `pytest test_reports.py
+   test_assertions.py` 183 passed.
+9. **CI run 2** (run 50759598372): core nf-test passed; Selenium 221
+   passed, 0 failed.
+10. **Diff review:** the diff touches the files named in "Implementation",
+    the new filter module and badge macro, the agreed tests and fixtures,
+    and two Selenium collector files outside the brief's list
+    (`test/selenium/lib/table_layout.py`, `test/selenium/lib/database_coverage.py`),
+    needed because the new columns moved the candidate Coverage column. No
+    unrelated cleanup.
+
+### Revision 1 (user review, 2026-12-21)
+
+- Removed the Subject cover column from the candidates table (BLAST table
+  now 9 columns; empty-row colspan 9). `subject_alignment_length` and
+  `subject_coverage` are still stored on every hit in P1.
+- Removed the Grade badge tooltip, the `grade_tooltip` filter and its three
+  tests; the Grade header's info badge explains the number. 323 unit tests
+  pass (1 skipped); flake8 clean on the changed files.
+- Selenium: neither change touches an asserted field (Subject cover was
+  never asserted and the Grade value is unchanged), and the candidate
+  Coverage column is found from the end of the row, so no fixture changes
+  were expected. CI run 50779395794 confirmed this: core nf-test passed and
+  all 221 Selenium tests passed with no fixture changes.
+
+### Revision 2 (user review, 2026-12-22)
+
+- The Grade badge colour is now a continuous scale rather than three
+  Bootstrap classes. `grade_colour_scale` places a grade between 0 (red)
+  and 1 (green): `1 - ln(1 + d/k) / ln(1 + 25/k)`, where `d` is the
+  distance below 100 (clamped to 0..25) and `k = 5`. `grade_colour` turns
+  that into `hsl(hue, 75%, 80%)` with hue 0-120, set as an inline
+  background on the badge (`text-dark`). Constants: `GRADE_COLOUR_MAX`,
+  `GRADE_COLOUR_MIN`, `GRADE_COLOUR_CURVE`, `GRADE_HUE_*`,
+  `GRADE_SATURATION`, `GRADE_LIGHTNESS`.
+- Removed `GRADE_SUCCESS_MIN`, `GRADE_WARNING_MIN` and `grade_bs_class`.
+  The coverage badge keeps its 90%/75% classes.
+- Tests: the scale at 100, 99, 90, 80 and 75 against values worked by hand
+  from the formula, clamping below 75 and above 100, and the CSS string.
+  325 unit tests pass (1 skipped); flake8 clean on the changed files.
+- Rendered integration case c03 (grades 90.3-96.8) and a swatch page of
+  grades 54-100 for the user to check; the user approved the look.
+  Selenium does not assert badge colour. CI run 50996824053 confirmed no
+  fixture changes: core nf-test passed and all 221 Selenium tests
+  passed.
+
+### Revision 3 (client feedback, 2026-12-24)
+
+- `calculate_hit_grade` now takes query coverage, subject coverage and the
+  longest HSP: `identity × (1 − 0.2 × (1 − max(qcov, scov)) − 0.1 × (1 −
+  length_score))`, with the length score split out into
+  `calculate_grade_length_score` (log, 30 to 300 nt). `GRADE_LENGTH_FLOOR`
+  is replaced by `GRADE_COVERAGE_WEIGHT` and `GRADE_LENGTH_WEIGHT`;
+  `GRADE_FULL_LENGTH_NT` is now 300.
+- The Grade badge shows a `%` sign. The Grade header info badge now
+  describes both weights and the 300 nt length, from the constants passed
+  in the template context.
+- The Selenium collector strips the `%` from the Grade column, like the
+  identity columns, so fixture values keep their format; only the numbers
+  change.
+- Tests: `EXPECTED_GRADES` rewritten with 11 cases worked by hand (full,
+  partial and zero coverage, subject coverage winning, lengths at, below
+  and between the anchors). `one_hit.json` is unchanged (grade 100.0).
+  325 unit tests pass (1 skipped); flake8 clean on the changed files.
+- Rendered integration case c03. Its top-identity candidate,
+  *Pseudococcus longispinus* (97.7%, query and subject coverage about
+  0.70), now grades 91.8%, below *P. nr. longispinus* (95.2%, full
+  coverage).
+
+### Grade examples from the core test samples
+
+These use the original length-only formula; revision 3 changes the values.
+
+Taken from the reports of nf-test run 50745508239. "Longest HSP" is the longest single continuous alignment, which sets the reduction. "Aligned" is the query length covered by all of a hit's HSPs together (`alignment_length`). Grade is the identity, reduced when the longest HSP is under 500 nt.
+
+**Top candidate per sample** (all are single-HSP hits):
+
+| Sample | Top candidate | Identity | Longest HSP (nt) | Aligned (nt) | Grade |
+|---|---|---|---|---|---|
+| Scenario_01 | *Spodoptera frugiperda* | 99.8% | 659 | 659 | 99.8 |
+| MP23-0432_matK | *Xanthosoma sagittifolium* | 100.0% | 738 | 738 | 100.0 |
+| 512503_1_Andrew | *Bulimulus* aff. *sporadicus* | 98.6% | 653 | 653 | 98.6 |
+| FungusB_Btub | *Neofusicoccum australe* | 100.0% | 489 | 489 | 99.6 |
+| MG220521_3 | *Pseudococcus longispinus* | 97.7% | 476 | 476 | 96.8 |
+| VE24-1351_COI | *Lycoriella mali* (3rd candidate) | 100.0% | 406 | 406 | 96.3 |
+| barcode_83 (Potyviridae) | *Potyvirus batataplumei* | 100.0% | 327 | 327 | 92.5 |
+| barcode_57 (Grapevine virus E) | *Vitivirus epsilonvitis* | 100.0% | 195 | 195 | 83.3 |
+| barcode_59 (hammerhead viroid) | *Pelamoviroid malleusmali* | 95.1% | 185 | 182 | 78.3 |
+
+Full-length barcodes keep their identity as their grade. A barcode a little under 500 nt loses a point or two. The short virus and viroid queries (about 180–330 nt) can't reach 90 even at 100% identity, which is the expected short-query penalty.
+
+**Hits where the grade and identity disagree most** (not candidates):
+
+| Sample | Hit | Identity | HSPs | Longest HSP (nt) | Aligned (nt) | Grade |
+|---|---|---|---|---|---|---|
+| barcode_57 | KF588016, Grapevine virus E coat protein clone | 100.0% | 1 | 38 | 38 | 54.2 |
+| barcode_86 (*X. citri*) | CP114795, *X. citri* chromosome | 98.7% | 2 | 296 | 489 | 89.5 |
+| barcode_86 (*X. citri*) | top candidate, *X. citri* | 100.0% | 1 | 491 | 491 | 99.7 |
+| barcode_73 | CP061714, *Luteimonas* sp. genome | 87.9% | 3 | 301 | 396 | 80.0 |
+| barcode_83 | MT270381, Sweet potato virus G genome | 94.6% | 4 | 486 | 839 | 94.1 |
+
+- KF588016 is the clearest case: 100% identity over just 38 nt gives a grade of 54.2.
+- The two *X. citri* rows show the fragment penalty. The chromosome hit covers nearly the same 489 nt of the query as the top candidate, but in two pieces, so it grades 89.5 against 99.7.
+- None of the core samples reproduces the failure in #346, where fragmented high-identity hits outranked a contiguous related-species hit. The sample that showed it is still pending from the client.
+
+### Unresolved and follow-up
+
+- Close-out (spec, docs, changelog) is left for after code review, as
+  agreed.
+- Sorting and hover on the new columns were not clicked through in a
+  browser; the markup (`data-sort`, `data-sort-method`, tooltips) was
+  checked in the HTML.
+- Existing issues found but not fixed here (outside scope):
+  `scripts/tests/integration` `db_coverage.json` fixtures drift for 7
+  cases on `main`; the BOLD integration harness fails at P1
+  (`args.query_fasta`); the integration suite needs `MPLBACKEND=Agg` on a
+  desktop session; `test/selenium/expected/test/*.yaml` still mention
+  `top_e_value` but have no consumer.
+- **Grade weighting: notes for a later calibration** (discussion with the
+  user, 2026-12-24; kept here, not in `tasks/todo.md`, at the user's
+  request). The revision 3 weights stay for this task.
+  - E-value is not a useful basis. It tests whether two sequences are
+    related at all, not whether they are the same species. It reaches 0.0
+    for good hits longer than about 150–200 nt, and it changes with
+    database size.
+  - The length penalty can be justified statistically. A short alignment
+    gives an uncertain identity, and a 95% lower confidence bound on
+    identity (Wilson score bound, from identity and aligned positions)
+    measures that without guessed anchors. It penalises short alignments
+    about as much as the 10% log term does: 200 nt at 100% gives 98.1, and
+    rev3 gives 98.2. A 600 nt match at 98.2% has a bound of 96.8, so a
+    fully covered 200 nt match at 100% is slightly stronger evidence than
+    rev3's equal grades suggest. Downside: a perfect full-length barcode
+    would no longer grade at its identity (650 nt at 99% gives 97.9).
+  - The coverage penalty has no statistical model to lean on. When only
+    conserved regions align, identity is biased upwards, not just
+    uncertain. Fragments that add up to many positions look statistically
+    solid: fragments covering 85% of a 450 nt query at 99% have a bound of
+    97.4.
+  - `max(qcov, scov)` is the lenient part. A long query against a short
+    reference gets no coverage penalty, but the unaligned query is unknown
+    rather than matched, which is where #346-style bias can return. Middle
+    ground: penalise the query coverage, but only up to the reference's
+    length.
+  - Proposed method: calibrate the weights, and choose between these
+    options, on labelled samples where the true species is known. Score
+    each by how often it ranks the true species first. Starting set: the
+    nf-test core samples plus the client's #346 sample. Best done with the
+    "rank candidates by grade" spin-off in `tasks/todo.md`, since the
+    weights only matter once grade drives the ranking.

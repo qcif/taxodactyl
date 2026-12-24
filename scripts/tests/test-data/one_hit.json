@@ -9,9 +9,13 @@
         "alignment_length": 602,
         "subject_length": 1575,
         "query_coverage": 1.0,
+        "subject_alignment_length": 602,
+        "subject_coverage": 0.382,
+        "longest_hsp_length": 602,
         "bitscore": 1112.8,
         "e_value": 0.0,
         "identity": 1.0,
+        "grade": 100.0,
         "hsps": [
           {
             "bitscore": 1112.8,

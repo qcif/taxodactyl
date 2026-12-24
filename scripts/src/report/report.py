@@ -13,11 +13,17 @@ import yaml
 from Bio import SeqIO
 from jinja2 import Environment, FileSystemLoader
 
+from src.blast.parse_xml import (
+    GRADE_COVERAGE_WEIGHT,
+    GRADE_FULL_LENGTH_NT,
+    GRADE_LENGTH_WEIGHT,
+)
 from src.utils import config, deduplicate, serialize
 from src.utils.errors import ErrorLog, LOCATIONS
 from src.utils.flags import FLAGS, Flag, level_to_bs_class
 
 from .filters.css_hash import css_hash
+from .filters.score_badges import coverage_bs_class, grade_colour
 from .outcomes import DetectedTaxon
 
 logger = logging.getLogger(__name__)
@@ -78,6 +84,8 @@ def _get_j2_env() -> Environment:
     j2 = Environment(loader=FileSystemLoader(TEMPLATE_DIR))
     j2.filters['css_hash'] = css_hash
     j2.filters['bs_class'] = level_to_bs_class
+    j2.filters['coverage_bs_class'] = coverage_bs_class
+    j2.filters['grade_colour'] = grade_colour
     return j2
 
 
@@ -126,7 +134,8 @@ def _get_img_src(path):
 def _get_report_context(query_ix, bold, params_json, versions_yml):
     """Build the context for the report template."""
     query_fasta_str = config.read_query_fasta(query_ix).format('fasta')
-    hits = config.read_hits_json(query_ix)['hits']
+    hits_json = config.read_hits_json(query_ix)
+    hits = hits_json['hits']
     id_key = "hit_id" if bold else "accession"
     html_title = (
         'BOLD - ' + config.report.title
@@ -164,6 +173,10 @@ def _get_report_context(query_ix, bold, params_json, versions_yml):
         'input_fasta': query_fasta_str,
         'conclusions': _draw_conclusions(query_ix, hits),
         'hits': hits,
+        'query_length': hits_json.get('query_length'),
+        'grade_full_length_nt': GRADE_FULL_LENGTH_NT,
+        'grade_coverage_weight_pct': round(GRADE_COVERAGE_WEIGHT * 100),
+        'grade_length_weight_pct': round(GRADE_LENGTH_WEIGHT * 100),
         'candidates': candidates,
         'candidate_genera': _get_candidate_genera(
             candidates['species'], hits_taxonomy),

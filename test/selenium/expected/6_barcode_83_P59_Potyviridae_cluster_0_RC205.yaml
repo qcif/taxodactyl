@@ -1,5 +1,5 @@
 sample_id: barcode_83_P59_Potyviridae_cluster_0_RC205
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T06:49:34'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_83_P59_Potyviridae_cluster_0_RC205_2026-11-23_04_32_25.html
@@ -176,6 +176,7 @@ components:
     - - Potyvirus batataplumei
       - '449'
       - '11'
+      - '92.5'
       - 100.0%
       - 85.3%
       - 95%
@@ -185,14 +186,14 @@ components:
     value:
     - - taxon: Potyviridae
         cells:
-        - '36951'
+        - '36945'
         - '-'
         - '[unavailable]'
         - NCBI BLAST
         match: '[yes]'
     - - taxon: Potyviridae
         cells:
-        - '36951'
+        - '36945'
         - '-'
         - '[unavailable]'
         - NCBI BLAST
@@ -267,10 +268,10 @@ components:
     type: list
     value:
     - '85.3'
-  - id: top_e_value
+  - id: grade
     type: list
     value:
-    - '0.0'
+    - '92.5'
   - id: publication
     type: list
     value:
@@ -307,7 +308,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '36951'
+      - '36945'
     - id: flag_text2
       type: list
       value:
@@ -375,7 +376,7 @@ components:
       type: list
       flex: 0.1
       value:
-      - '36951'
+      - '36945'
     - id: flag_text2
       type: list
       value:
@@ -1158,6 +1159,9 @@ components:
       - '827.096'
       - '0.00e+00'
       - 56.5%
+  - id: row_count
+    type: exact
+    value: 500
   - id: selected_details
     type: exact
     value:
@@ -1632,9 +1636,6 @@ components:
         - Potyvirus
       - - Species
         - Potyvirus batataplumei
-  - id: row_count
-    type: exact
-    value: 500
 - id: tree_modal
   assertions:
   - id: title

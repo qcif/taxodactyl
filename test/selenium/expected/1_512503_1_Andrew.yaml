@@ -1,5 +1,5 @@
 sample_id: 512503_1_Andrew
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T06:49:34'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_512503_1_Andrew_2026-11-23_04_32_25.html
@@ -183,6 +183,7 @@ components:
     - - Bulimulus aff. sporadicus ASHB-2015
       - '1'
       - '1'
+      - '98.6'
       - 98.6%
       - 98.6%
       - 10%
@@ -275,10 +276,10 @@ components:
     type: list
     value:
     - '98.6'
-  - id: top_e_value
+  - id: grade
     type: list
     value:
-    - '0.0'
+    - '98.6'
   - id: publication
     type: list
     value:
@@ -830,6 +831,9 @@ components:
       - '170.967'
       - '5.47e-40'
       - 99.5%
+  - id: row_count
+    type: exact
+    value: 500
   - id: selected_details
     type: exact
     value:
@@ -1255,9 +1259,6 @@ components:
       - - Species
         - Platevindex luteus
       rank: 499
-  - id: row_count
-    type: exact
-    value: 500
 - id: tree_modal
   assertions:
   - id: title

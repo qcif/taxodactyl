@@ -1,5 +1,5 @@
 sample_id: barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T06:49:34'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode_86_BMP24-003_QA240001575_X_citri_cluster_0_RC199_2026-11-23_04_32_25.html
@@ -189,6 +189,7 @@ components:
     - - Xanthomonas citri
       - '214'
       - '11'
+      - '99.7'
       - 100.0%
       - 97.1%
       - 95%
@@ -196,6 +197,7 @@ components:
     - - Xanthomonas sp. WG16
       - '1'
       - '1'
+      - '99.7'
       - 100.0%
       - 100.0%
       - 95%
@@ -203,6 +205,7 @@ components:
     - - Xanthomonas axonopodis
       - '4'
       - '2'
+      - '99.7'
       - 100.0%
       - 96.9%
       - 95%
@@ -304,12 +307,12 @@ components:
     - '97.1'
     - '100.0'
     - '96.9'
-  - id: top_e_value
+  - id: grade
     type: list
     value:
-    - '0.0'
-    - '0.0'
-    - '0.0'
+    - '99.7'
+    - '99.7'
+    - '99.7'
   - id: publication
     type: list
     value:
@@ -2514,6 +2517,9 @@ components:
       - '331.53'
       - '1.89e-88'
       - 98.6%
+  - id: row_count
+    type: exact
+    value: 244
   - id: selected_details
     type: exact
     value:
@@ -2939,9 +2945,6 @@ components:
         - Xanthomonas
       - - Species
         - Xanthomonas campestris
-  - id: row_count
-    type: exact
-    value: 244
 - id: tree_modal
   assertions:
   - id: title

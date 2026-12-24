@@ -1,5 +1,5 @@
 sample_id: barcode84_contig1_PE250203-B_REP1_KAPA
-date: '2026-12-20T21:52:04'
+date: '2026-12-21T06:49:34'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_barcode84_contig1_PE250203-B_REP1_KAPA_2026-11-23_04_32_25.html
@@ -178,6 +178,7 @@ components:
     - - Euchrysops cnejus
       - '34'
       - '13'
+      - '100.0'
       - 100.0%
       - 98.9%
       - 13%
@@ -185,6 +186,7 @@ components:
     - - Lycaenidae sp. SSG-2014a
       - '1'
       - '1'
+      - '99.8'
       - 99.8%
       - 99.8%
       - '-'
@@ -282,11 +284,11 @@ components:
     value:
     - '98.9'
     - '99.8'
-  - id: top_e_value
+  - id: grade
     type: list
     value:
-    - '0.0'
-    - '0.0'
+    - '100.0'
+    - '99.8'
   - id: publication
     type: list
     value:

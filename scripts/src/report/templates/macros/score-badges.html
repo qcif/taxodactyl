@@ -1,0 +1,20 @@
+{% macro grade_badge(hit) %}
+<span
+  class="badge text-dark font-normal"
+  style="background-color: {{ hit.grade | grade_colour }};"
+>
+  {{ "%.1f" | format(hit.grade) }}%
+</span>
+{% endmacro %}
+
+{% macro coverage_badge(aligned, total) %}
+{% set coverage = aligned / total if total else 0 %}
+<span
+  class="badge alert-{{ coverage | coverage_bs_class }} font-normal"
+  data-bs-toggle="tooltip"
+  data-bs-placement="bottom"
+  title="{{ "%.1f" | format(coverage * 100) }}%"
+>
+  {{ aligned }}/{{ total }}
+</span>
+{% endmacro %}

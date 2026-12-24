@@ -1,5 +1,5 @@
 sample_id: FungusB_Btub
-date: '2026-11-27T01:07:08'
+date: '2026-12-21T06:49:34'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_FungusB_Btub_2026-11-23_04_32_25.html
@@ -176,6 +176,7 @@ components:
     - - Neofusicoccum australe
       - '108'
       - NA
+      - '99.6'
       - 100.0%
       - 98.8%
       - '-'
@@ -183,6 +184,7 @@ components:
     - - Neofusicoccum luteum
       - '176'
       - NA
+      - '95.6'
       - 99.7%
       - 97.7%
       - '-'
@@ -190,6 +192,7 @@ components:
     - - Neofusicoccum stellenboschiana
       - '47'
       - NA
+      - '99.5'
       - 99.6%
       - 98.9%
       - '-'
@@ -197,6 +200,7 @@ components:
     - - Neofusicoccum cryptoaustrale
       - '29'
       - NA
+      - '97.3'
       - 99.5%
       - 99.3%
       - '-'
@@ -204,6 +208,7 @@ components:
     - - Neofusicoccum laricinum
       - '2'
       - NA
+      - '99.1'
       - 99.1%
       - 99.1%
       - '-'
@@ -322,16 +327,16 @@ components:
     - '99.1'
     - '98.6'
     - '98.6'
-  - id: top_e_value
+  - id: grade
     type: list
     value:
-    - '0.0'
-    - '0.0'
-    - '0.0'
-    - '0.0'
-    - '0.0'
-    - '0.0'
-    - '0.0'
+    - '99.6'
+    - '95.6'
+    - '99.5'
+    - '97.3'
+    - '99.1'
+    - '98.8'
+    - '95.8'
   - id: publication
     type: list
     value:
@@ -765,6 +770,9 @@ components:
       - '1035.23'
       - '0.00e+00'
       - 99.4%
+  - id: row_count
+    type: exact
+    value: 500
   - id: selected_details
     type: exact
     value:
@@ -1196,9 +1204,6 @@ components:
       - - Species
         - Neofusicoccum parvum
       rank: 500
-  - id: row_count
-    type: exact
-    value: 500
 - id: tree_modal
   assertions:
   - id: title
