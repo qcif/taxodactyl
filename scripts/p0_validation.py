@@ -113,7 +113,6 @@ def _autofix_metadata_encoding(
 def sanitize_metadata_csv(metadata_path: Path) -> int:
     """Remove metadata rows whose fields contain no word characters.
 
-    The header and rows containing at least one character matched by Python's
     Rows containing a word character matched by Python's regular-expression
     class are preserved. The CSV is rewritten only when one or more data rows
     are discarded.
