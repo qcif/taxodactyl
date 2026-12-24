@@ -42,9 +42,10 @@ with higher identity that were made of several separate ~50 nt alignments
 (HSPs) to long, unrelated records.
 
 This task adds a **Grade** for every BLAST hit. Grade is the hit's identity,
-marked down when its longest single alignment (HSP) is short. A hit whose
-longest HSP is 500 nt or more keeps its identity as its Grade. Shorter ones
-lose up to half. The task also shows query and subject coverage as coloured
+marked down by up to 20% when the alignment covers only part of both the
+query and the reference, and by up to 10% when its longest single
+alignment (HSP) is shorter than 300 nt (revision 3, client feedback). The
+task also shows query and subject coverage as coloured
 badges, so the analyst can see how much of each sequence took part in the
 match.
 
@@ -85,35 +86,44 @@ Every hit in the hits JSON gains four fields:
 
 ### Grade formula
 
+Revision 3 (client feedback, user, 2026-12-24) replaced the original
+length-only formula (log from 30 to 500 nt with a 0.5 floor) with:
+
 ```
-length_score = ln(longest_hsp_length / 30) / ln(500 / 30)   clamped to 0..1
-grade        = identity × 100 × (0.5 + 0.5 × length_score)   rounded to 1 dp
+coverage     = max(query_coverage, subject_coverage)
+length_score = ln(longest_hsp_length / 30) / ln(300 / 30)   clamped to 0..1
+grade        = identity × 100
+               × (1 − 0.2 × (1 − coverage) − 0.1 × (1 − length_score))
+               rounded to 1 dp
 ```
 
-`identity` is the hit identity as a fraction (P1-007). A
-`longest_hsp_length` of 30 or less gives a length score of 0 (this also
-guards against the log of zero). The three numbers are module constants:
+`identity` is the hit identity as a fraction (P1-007); the coverages are
+the stored 3 dp fractions. A `longest_hsp_length` of 30 or less gives a
+length score of 0 (this also guards against the log of zero). Grade is at
+least 70% of identity. The numbers are module constants:
 
 | Constant | Value | Meaning |
 |---|---|---|
-| `GRADE_MIN_LENGTH_NT` | 30 | Longest HSP at or below this gets the lowest factor. |
-| `GRADE_FULL_LENGTH_NT` | 500 | Longest HSP at or above this gets no penalty (a typical barcode length). |
-| `GRADE_LENGTH_FLOOR` | 0.5 | The lowest factor. Grade is never below half of identity. |
+| `GRADE_MIN_LENGTH_NT` | 30 | Longest HSP at or below this gets the full length penalty. |
+| `GRADE_FULL_LENGTH_NT` | 300 | Longest HSP at or above this gets no length penalty. |
+| `GRADE_COVERAGE_WEIGHT` | 0.2 | Most that coverage can take off. |
+| `GRADE_LENGTH_WEIGHT` | 0.1 | Most that length can take off. |
 
 Expected values, worked out by hand from the formula:
 
-| Identity | Longest HSP (nt) | Grade |
-|---|---|---|
-| 0.99 | 50 | 58.5 |
-| 0.99 | 150 | 77.8 |
-| 0.99 | 300 | 90.0 |
-| 0.99 | 450 | 97.1 |
-| 0.94 | 450 | 92.2 |
-| 0.935 | 500 | 93.5 |
-| 1.0 | 1000 | 100.0 |
-| 1.0 | 30 | 50.0 |
-| 1.0 | 20 | 50.0 |
-| 0.0 | 500 | 0.0 |
+| Identity | Query cov | Subject cov | Longest HSP (nt) | Grade |
+|---|---|---|---|---|
+| 0.99 | 1.0 | 0.2 | 300 | 99.0 |
+| 0.99 | 1.0 | 0.2 | 1000 | 99.0 |
+| 1.0 | 1.0 | 0.1 | 30 | 90.0 |
+| 1.0 | 1.0 | 0.1 | 20 | 90.0 |
+| 1.0 | 0.5 | 0.1 | 300 | 90.0 |
+| 1.0 | 0.43 | 1.0 | 650 | 100.0 |
+| 1.0 | 0.0 | 0.0 | 30 | 70.0 |
+| 1.0 | 1.0 | 0.1 | 60 | 93.0 |
+| 0.99 | 1.0 | 0.1 | 150 | 96.0 |
+| 0.95 | 0.8 | 0.3 | 150 | 88.3 |
+| 0.0 | 1.0 | 1.0 | 500 | 0.0 |
 
 ### Report (P6, BLAST mode only)
 
@@ -127,7 +137,7 @@ Expected values, worked out by hand from the formula:
    `86.0%`) as a tooltip on hover. Colour: success at ≥ 90%, warning at
    ≥ 75%, danger below 75%. The two thresholds are constants.
 3. **Grade cell.** A Bootstrap badge showing the grade to one decimal
-   place, with no tooltip of its own: the Grade header's info badge
+   place with a `%` sign (revision 3), with no tooltip of its own: the Grade header's info badge
    explains the number. Colour: a continuous green-to-red scale from 100
    to 75 (revision 2), logarithmic in the distance below 100 so that
    small differences near the top stay visible. The scale ends and its
@@ -141,17 +151,18 @@ Expected values, worked out by hand from the formula:
 
 ### Design decisions (user, 2026-12-21)
 
-- The length penalty uses the **longest single HSP**. Total alignment
-  length, query coverage and subject coverage all miss the prompting case,
-  because many short HSPs can add up to a long total.
-- An absolute length is used, not a coverage, so a barcode matching a
-  mitochondrial genome is not marked down for low subject coverage.
-- Short queries always grade lower. This is accepted: it applies evenly to
-  all hits of a sample, so ranking still works.
-- The curve is logarithmic: steep at short lengths and nearly flat close to
-  500 nt, so a reference record slightly shorter than the query loses
-  little.
-- Bitscore, query coverage and subject coverage do not feed the Grade.
+- Original design (superseded by revision 3): a length-only penalty on
+  the longest single HSP, log from 30 to 500 nt, with a 0.5 floor; no
+  coverage term.
+- Revision 3 (client feedback, user, 2026-12-24): coverage penalty on the
+  higher of query and subject coverage, so neither a barcode against a
+  mitogenome nor a long query against a barcode reference is marked down;
+  coverage weighted at 20% and length (longest HSP, log from 30 to 300 nt)
+  at 10%. Short queries are no longer penalised for being short. Accepted
+  trade-off: fragments that together cover most of the query lose at most
+  10% for length, so they can grade close to a contiguous related-species
+  hit.
+- Bitscore does not feed the Grade.
 - Grade is calculated in P1 so any later step can use it.
 - The representative hit of a species stays the top-identity hit for now.
 - The coverage badge thresholds are ≥ 90% success, ≥ 75% warning, otherwise
@@ -492,8 +503,9 @@ checks that were skipped or unavailable.
 
 ## Risks
 
-- **The constants are a first estimate.** The 30 nt and 500 nt anchors and
-  the 0.5 floor were chosen by reasoning, not from data. Expect to tune
+- **The constants are a first estimate.** The 30 nt and 300 nt anchors and
+  the 20% / 10% weights were chosen by reasoning and client feedback, not
+  from data. Expect to tune
   them against real samples; keep them as named constants.
 - **Merge conflicts with task 04**, which edits the same P1 files.
 - **Selenium CI will fail on the first run**, because the fixtures still
@@ -696,7 +708,32 @@ Implementation on branch `task-23-grade-and-coverage-columns`
   fixture changes: core nf-test passed and all 221 Selenium tests
   passed.
 
+### Revision 3 (client feedback, 2026-12-24)
+
+- `calculate_hit_grade` now takes query coverage, subject coverage and the
+  longest HSP: `identity × (1 − 0.2 × (1 − max(qcov, scov)) − 0.1 × (1 −
+  length_score))`, with the length score split out into
+  `calculate_grade_length_score` (log, 30 to 300 nt). `GRADE_LENGTH_FLOOR`
+  is replaced by `GRADE_COVERAGE_WEIGHT` and `GRADE_LENGTH_WEIGHT`;
+  `GRADE_FULL_LENGTH_NT` is now 300.
+- The Grade badge shows a `%` sign. The Grade header info badge now
+  describes both weights and the 300 nt length, from the constants passed
+  in the template context.
+- The Selenium collector strips the `%` from the Grade column, like the
+  identity columns, so fixture values keep their format; only the numbers
+  change.
+- Tests: `EXPECTED_GRADES` rewritten with 11 cases worked by hand (full,
+  partial and zero coverage, subject coverage winning, lengths at, below
+  and between the anchors). `one_hit.json` is unchanged (grade 100.0).
+  325 unit tests pass (1 skipped); flake8 clean on the changed files.
+- Rendered integration case c03. Its top-identity candidate,
+  *Pseudococcus longispinus* (97.7%, query and subject coverage about
+  0.70), now grades 91.8%, below *P. nr. longispinus* (95.2%, full
+  coverage).
+
 ### Grade examples from the core test samples
+
+These use the original length-only formula; revision 3 changes the values.
 
 Taken from the reports of nf-test run 50745508239. "Longest HSP" is the longest single continuous alignment, which sets the reduction. "Aligned" is the query length covered by all of a hit's HSPs together (`alignment_length`). Grade is the identity, reduced when the longest HSP is under 500 nt.
 

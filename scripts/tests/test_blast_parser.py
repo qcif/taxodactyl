@@ -21,18 +21,20 @@ BLAST_XML_PATH = DATA_DIR / "one_output.xml"
 EXPECTED_JSON = DATA_DIR / 'one_hit.json'
 EXPECTED_FASTA = DATA_DIR / 'one_hit.fasta'
 
-# (identity, longest HSP length, expected grade), worked out by hand
+# (identity, query coverage, subject coverage, longest HSP length,
+#  expected grade), worked out by hand with log10(L / 30) as length score
 EXPECTED_GRADES = [
-    (0.99, 50, 58.5),
-    (0.99, 150, 77.8),
-    (0.99, 300, 90.0),
-    (0.99, 450, 97.1),
-    (0.94, 450, 92.2),
-    (0.935, 500, 93.5),
-    (1.0, 1000, 100.0),
-    (1.0, 30, 50.0),
-    (1.0, 20, 50.0),
-    (0.0, 500, 0.0),
+    (0.99, 1.0, 0.2, 300, 99.0),
+    (0.99, 1.0, 0.2, 1000, 99.0),
+    (1.0, 1.0, 0.1, 30, 90.0),
+    (1.0, 1.0, 0.1, 20, 90.0),
+    (1.0, 0.5, 0.1, 300, 90.0),
+    (1.0, 0.43, 1.0, 650, 100.0),
+    (1.0, 0.0, 0.0, 30, 70.0),
+    (1.0, 1.0, 0.1, 60, 93.0),
+    (0.99, 1.0, 0.1, 150, 96.0),
+    (0.95, 0.8, 0.3, 150, 88.3),
+    (0.0, 1.0, 1.0, 500, 0.0),
 ]
 
 
@@ -187,13 +189,26 @@ class TestBlastParser(unittest.TestCase):
         self.assertEqual(calculate_hit_subject_coverage(700, 600), 1)
 
     def test_calculate_hit_grade(self):
-        for identity, longest_hsp_length, expected in EXPECTED_GRADES:
+        for (
+            identity,
+            query_coverage,
+            subject_coverage,
+            longest_hsp_length,
+            expected,
+        ) in EXPECTED_GRADES:
             with self.subTest(
                 identity=identity,
+                query_coverage=query_coverage,
+                subject_coverage=subject_coverage,
                 longest_hsp_length=longest_hsp_length,
             ):
                 self.assertEqual(
-                    calculate_hit_grade(identity, longest_hsp_length),
+                    calculate_hit_grade(
+                        identity,
+                        query_coverage,
+                        subject_coverage,
+                        longest_hsp_length,
+                    ),
                     expected,
                 )
 

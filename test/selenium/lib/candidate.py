@@ -35,7 +35,12 @@ CANDIDATE_TABLE_HEADERS = {
     "median_identity": "median identity",
     "min_identity": "min identity",
 }
-PERCENT_COLUMNS = {"top_identity", "median_identity", "min_identity"}
+PERCENT_COLUMNS = {
+    "grade",
+    "top_identity",
+    "median_identity",
+    "min_identity",
+}
 
 
 def strip_percent(text):

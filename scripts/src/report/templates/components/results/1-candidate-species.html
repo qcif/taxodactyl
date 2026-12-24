@@ -131,7 +131,7 @@
         {% if not bold %}
         <th class="text-center" data-sort-method="number">
           Grade
-          {{ info_badge("The identity of the best-matching hit, weighted by alignment length. High identity and low grade indicates a match comprised of short fragments.") }}
+          {{ info_badge("The identity of the best-matching hit, reduced by up to " ~ grade_coverage_weight_pct ~ "% when it covers only part of both the sample and reference sequences, and by up to " ~ grade_length_weight_pct ~ "% when its longest continuous alignment is shorter than " ~ grade_full_length_nt ~ " nt.") }}
         </th>
         <th class="text-center" data-sort-method="number">
           Query cover

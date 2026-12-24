@@ -10,8 +10,9 @@ from Bio.SeqRecord import SeqRecord
 logger = logging.getLogger(__name__)
 
 GRADE_MIN_LENGTH_NT = 30
-GRADE_FULL_LENGTH_NT = 500
-GRADE_LENGTH_FLOOR = 0.5
+GRADE_FULL_LENGTH_NT = 300
+GRADE_COVERAGE_WEIGHT = 0.2
+GRADE_LENGTH_WEIGHT = 0.1
 
 
 def calculate_hit_bitscore(hsps):
@@ -107,26 +108,40 @@ def calculate_longest_hsp_length(hsps: list[NCBIXML.HSP]) -> int:
     return max((hsp.align_length for hsp in hsps), default=0)
 
 
-def calculate_hit_grade(identity: float, longest_hsp_length: int) -> float:
-    """Score a hit from 0 to 100: identity, reduced for short alignments.
+def calculate_grade_length_score(longest_hsp_length: int) -> float:
+    """Score the longest HSP from 0 to 1 on a log scale.
 
-    The reduction depends on the longest single HSP, on a log scale between
-    GRADE_MIN_LENGTH_NT (largest reduction) and GRADE_FULL_LENGTH_NT (none).
-    Grade never falls below GRADE_LENGTH_FLOOR of the identity.
+    0 at or below GRADE_MIN_LENGTH_NT, 1 at or above GRADE_FULL_LENGTH_NT.
     """
     if longest_hsp_length <= GRADE_MIN_LENGTH_NT:
-        length_score = 0.0
-    else:
-        length_score = min(
-            math.log(longest_hsp_length / GRADE_MIN_LENGTH_NT)
-            / math.log(GRADE_FULL_LENGTH_NT / GRADE_MIN_LENGTH_NT),
-            1.0,
-        )
-    length_factor = (
-        GRADE_LENGTH_FLOOR
-        + (1 - GRADE_LENGTH_FLOOR) * length_score
+        return 0.0
+    return min(
+        math.log(longest_hsp_length / GRADE_MIN_LENGTH_NT)
+        / math.log(GRADE_FULL_LENGTH_NT / GRADE_MIN_LENGTH_NT),
+        1.0,
     )
-    return round(identity * 100 * length_factor, 1)
+
+
+def calculate_hit_grade(
+    identity: float,
+    query_coverage: float,
+    subject_coverage: float,
+    longest_hsp_length: int,
+) -> float:
+    """Score a hit from 0 to 100: identity, reduced for partial alignments.
+
+    Up to GRADE_COVERAGE_WEIGHT is taken off for the uncovered part of the
+    query or subject, whichever is better covered, and up to
+    GRADE_LENGTH_WEIGHT for a short longest HSP.
+    """
+    coverage = max(query_coverage, subject_coverage)
+    length_score = calculate_grade_length_score(longest_hsp_length)
+    factor = (
+        1
+        - GRADE_COVERAGE_WEIGHT * (1 - coverage)
+        - GRADE_LENGTH_WEIGHT * (1 - length_score)
+    )
+    return round(identity * 100 * factor, 1)
 
 
 def _get_printed_alignment(hsp, length=80):
@@ -195,6 +210,10 @@ def parse_blast_xml(blast_xml_path: str) -> tuple[
                 )
                 subject_alignment_length = (
                     calculate_subject_alignment_length(alignment.hsps))
+                hit_subject_coverage = calculate_hit_subject_coverage(
+                    subject_alignment_length,
+                    alignment.length,
+                )
                 longest_hsp_length = calculate_longest_hsp_length(
                     alignment.hsps)
                 hit_def_stripped = parse_hit_def(alignment.hit_def)
@@ -206,16 +225,15 @@ def parse_blast_xml(blast_xml_path: str) -> tuple[
                     "subject_length": alignment.length,  # poor naming Bio?
                     "query_coverage": hit_query_coverage,
                     "subject_alignment_length": subject_alignment_length,
-                    "subject_coverage": calculate_hit_subject_coverage(
-                        subject_alignment_length,
-                        alignment.length,
-                    ),
+                    "subject_coverage": hit_subject_coverage,
                     "longest_hsp_length": longest_hsp_length,
                     "bitscore": hit_score,
                     "e_value": hit_e_value,
                     "identity": hit_identity,
                     "grade": calculate_hit_grade(
                         hit_identity,
+                        hit_query_coverage,
+                        hit_subject_coverage,
                         longest_hsp_length,
                     ),
                     "hsps": [],

@@ -13,7 +13,11 @@ import yaml
 from Bio import SeqIO
 from jinja2 import Environment, FileSystemLoader
 
-from src.blast.parse_xml import GRADE_FULL_LENGTH_NT
+from src.blast.parse_xml import (
+    GRADE_COVERAGE_WEIGHT,
+    GRADE_FULL_LENGTH_NT,
+    GRADE_LENGTH_WEIGHT,
+)
 from src.utils import config, deduplicate, serialize
 from src.utils.errors import ErrorLog, LOCATIONS
 from src.utils.flags import FLAGS, Flag, level_to_bs_class
@@ -171,6 +175,8 @@ def _get_report_context(query_ix, bold, params_json, versions_yml):
         'hits': hits,
         'query_length': hits_json.get('query_length'),
         'grade_full_length_nt': GRADE_FULL_LENGTH_NT,
+        'grade_coverage_weight_pct': round(GRADE_COVERAGE_WEIGHT * 100),
+        'grade_length_weight_pct': round(GRADE_LENGTH_WEIGHT * 100),
         'candidates': candidates,
         'candidate_genera': _get_candidate_genera(
             candidates['species'], hits_taxonomy),
