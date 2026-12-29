@@ -1,6 +1,6 @@
 # Task 23 — Grade and coverage columns in the candidates table
 
-**Status:** awaiting-close-out
+**Status:** done
 **Priority:** Unassigned; DAFF enhancement.
 **Issue:** [#346 — Show top qcov in report candidates table](https://github.com/qcif/taxodactyl/issues/346)
 **Close-out:** after-code-review
@@ -443,39 +443,31 @@ checks that were skipped or unavailable.
 
 ## Close-out
 
-- [ ] `spec/python/p1-parse-blast.md` §3: add `longest_hsp_length`,
-  `subject_alignment_length`, `subject_coverage` and `grade` to the hit
-  schema. §4: add four requirements with the next unused P1 IDs (P1-015 to
-  P1-018 if still free), one per field, giving the definitions and the
-  three Grade constants from "Objective". §7: add the new unit tests to the
-  test mapping.
-- [ ] `spec/contracts/hits.md` HIT-002: add the four fields to the list of
-  guaranteed hit fields.
-- [ ] `spec/contracts/candidates.md` CAN-001: note that species records
-  carry the four new fields of their representative hit.
-- [ ] `spec/python/blast-vs-bold.md`: add the four fields to the BLAST
-  "Per-hit fields" row; note BOLD has none of them.
-- [ ] `spec/python/p6-report.md` §3 table: update row 3 ("3. Candidates")
-  to describe the Grade and Query cover columns, the badge
-  thresholds and the removal of E-value; update row 2 ("2. Overview") to
-  mention the Grade column. Add a requirement with the next unused P6 ID
-  for the query cover and Grade badge thresholds and
-  BLAST-only display. Add the query length to
-  the template context table.
-- [ ] `spec/tests.md`: update the Selenium section: the candidate table
-  fixtures check `grade` and no longer check `top_e_value`.
-- [ ] `docs/src/understanding-the-analysis.md` "Candidate species": add
-  plain-language guidance on Grade and Query cover (what they are and
-  what a low value means). Re-render the page the same way task 21's
-  close-out did.
-- [ ] `README.md`: None — it does not describe report columns (confirm
-  during close-out).
-- [ ] `spec/defects.md`: None — no listed defect is fixed by this task.
-- [ ] `tasks/changelog.md`: "The report's candidates table now shows a
-  Grade and query cover for each candidate instead of the
-  E-value, so matches made of short fragments are easy to spot. Grade is
-  also shown in the overview (task 23_grade_and_coverage_columns, #346)"
-- [ ] Task status: done, brief moved to `tasks/completed/`, removed from
+Run on 2026-12-30.
+
+- [x] `spec/python/p1-parse-blast.md`: hit schema (§3), P1-015 to P1-018
+  (§4) and test mapping (§7).
+- [x] `spec/contracts/hits.md` HIT-002: the four new hit fields; §2 notes
+  that BOLD has no `grade`.
+- [x] `spec/contracts/candidates.md` CAN-001: species records carry the new
+  fields of their representative hit.
+- [x] `spec/python/blast-vs-bold.md`: "Per-hit fields" row.
+- [x] `spec/python/p6-report.md`: tab rows 2 and 3, new P6-008 (columns,
+  badge colours, BLAST only), and the new template context keys.
+- [x] `spec/tests.md`: `test_report_score_badges` added to the unit test
+  list, with `test_pmi_flag` and `test_report_conclusion`, which were
+  missing. The Selenium section never named `top_e_value`, so it needed no
+  change.
+- [x] `docs/src/understanding-the-analysis.md`: Grade and Query cover in
+  "Candidate species"; subject coverage and Grade in "Calculated values".
+  Page re-rendered. `docs/allowed-loci.html` was left as it was (see
+  `tasks/todo.md`).
+- [x] `README.md` and `docs/output.md`: None — they do not describe report
+  columns. `docs/example_report.html`: None — a generated example that is
+  not regenerated for each change.
+- [x] `spec/defects.md`: None — no listed defect is fixed by this task.
+- [x] `tasks/changelog.md`: one line, reworded for the final formula.
+- [x] Task status: done, brief moved to `tasks/completed/`, removed from
   `tasks/active.md`.
 
 ## Completion criteria
@@ -511,10 +503,11 @@ checks that were skipped or unavailable.
 - **Selenium CI will fail on the first run**, because the fixtures still
   expect `top_e_value` and have no `grade`. This is expected and is fixed
   by the promote step.
-- **Short queries show a warning or danger Grade badge** even for their
-  best possible hit (a 200 nt query cannot grade above about 84). This
-  follows from the agreed design; the Grade info badge explains the
-  reduction.
+- **A high Grade can hide a low query cover.** The coverage penalty uses the
+  higher of query and subject coverage, so a long query against a short,
+  fully covered reference is not marked down. In `barcode_83`, *Potyvirus
+  batataplumei* grades 100% with 18% query cover. The Query cover column
+  shows this next to the Grade.
 
 ## Outcomes
 
@@ -738,6 +731,8 @@ Implementation on branch `task-23-grade-and-coverage-columns`
   changed. All 221 Selenium tests then pass locally against the same CI
   reports. Run 51536381620 gave the same result, but the runner had
   already deleted its reports (folders older than two days are removed).
+- CI run 52614691596, with the promoted fixtures: core nf-test passed and
+  all 221 Selenium tests passed.
 
 ### Grade examples from the core test samples
 
@@ -777,8 +772,9 @@ Full-length barcodes keep their identity as their grade. A barcode a little unde
 
 ### Unresolved and follow-up
 
-- Close-out (spec, docs, changelog) is left for after code review, as
-  agreed.
+- DAFF has signed off the Grade formula, which they suggested (confirmed by
+  the user, 2026-12-30). The user also takes the reviewer's approval as
+  given, since the reviewer was part of that discussion.
 - Sorting and hover on the new columns were not clicked through in a
   browser; the markup (`data-sort`, `data-sort-method`, tooltips) was
   checked in the HTML.

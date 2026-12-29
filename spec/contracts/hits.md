@@ -15,7 +15,7 @@ guarantees consumers rely on:
 | ID | Guarantee |
 |---|---|
 | HIT-001 | Top-level keys `query_title`, `query_length`, `hits`. |
-| HIT-002 | `hits` sorted by `identity` descending; each hit has `hit_id`, `hit_subject`, `accession` (no version), `alignment_length`, `subject_length`, `query_coverage`, `bitscore`, `e_value`, `identity` (0–1, 3 dp), `hsps[]`. |
+| HIT-002 | `hits` sorted by `identity` descending; each hit has `hit_id`, `hit_subject`, `accession` (no version), `alignment_length`, `subject_length`, `query_coverage`, `subject_alignment_length`, `subject_coverage`, `longest_hsp_length`, `bitscore`, `e_value`, `identity` (0–1, 3 dp), `grade` (0–100, 1 dp), `hsps[]`. |
 | HIT-003 | After P3 (in `candidates.json`, not in this file) hits gain `taxonomy`, `species`, `taxid`, `ncbi_blast_url`, `is_candidate_hit`. |
 
 ## 2. `all_hits.json` (BOLD)
@@ -23,7 +23,7 @@ guarantees consumers rely on:
 Additional top-level keys `query_index, query_id, query_frame, query_strand,
 query_sequence, query_orientation`; hits carry `similarity` and a copy in
 `identity`, `species`, `taxonomy` (no `accession` guaranteed non-empty), and
-no alignment statistics. See [../python/p1-bold-search.md §4](../python/p1-bold-search.md).
+no alignment statistics or `grade`. See [../python/p1-bold-search.md §4](../python/p1-bold-search.md).
 
 ## 3. `all_hits.fasta`
 

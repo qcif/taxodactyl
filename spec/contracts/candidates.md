@@ -18,7 +18,7 @@ Detailed in [p3 §6.1](../python/p3-assign-taxonomy.md). Semantics:
 
 | ID | Guarantee |
 |---|---|
-| CAN-001 | `species` = one record per **selected** species (strict if any, else moderate), highest-identity hit first, with `hit_count`, `min_identity`, `median_identity`, `median_bs_class`. |
+| CAN-001 | `species` = one record per **selected** species (strict if any, else moderate), highest-identity hit first, with `hit_count`, `min_identity`, `median_identity`, `median_bs_class`. Each record is the species' highest-identity hit, so in BLAST mode it carries that hit's `alignment_length`, `query_coverage`, `subject_alignment_length`, `subject_coverage`, `longest_hsp_length` and `grade` (P1-008, P1-009, P1-015..018). |
 | CAN-002 | `hits` = every filtered hit of a selected species (candidate or not) with `is_candidate_hit`. |
 | CAN-003 | `len(species)` equals the integer in `candidates_count.txt`. |
 | CAN-004 | `hit_counts.filtered` counts filtered hits below the moderate threshold ("no match"). |
