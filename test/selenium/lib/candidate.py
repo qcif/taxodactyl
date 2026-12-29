@@ -27,6 +27,21 @@ CANDIDATE_PANE_ID = "results-candidate-species"
 
 NA_PLACEHOLDER = "NA"
 
+CANDIDATE_TABLE_HEADERS = {
+    "species": "species",
+    "no_of_hits": "no. hits",
+    "grade": "grade",
+    "top_identity": "top identity",
+    "median_identity": "median identity",
+    "min_identity": "min identity",
+}
+PERCENT_COLUMNS = {
+    "grade",
+    "top_identity",
+    "median_identity",
+    "min_identity",
+}
+
 
 def strip_percent(text):
     return text.strip().replace("%", "")
@@ -166,32 +181,26 @@ class CandidateTableCollector(Collector):
             By.CSS_SELECTOR,
             "table.table.table-striped.freeze-header.sortable",
         )
-        rows = species_table.find_elements(By.CSS_SELECTOR, "tbody tr")
+        headers = species_table.find_elements(By.XPATH, "./thead/tr/th")
+        columns = _candidate_table_columns(headers)
+        rows = species_table.find_elements(By.XPATH, "./tbody/tr")
 
-        cols = {
-            "species": [],
-            "no_of_hits": [],
-            "top_identity": [],
-            "median_identity": [],
-            "min_identity": [],
-            "top_e_value": [],
-            "publication": [],
-        }
+        cols = {key: [] for key in columns}
+        cols["publication"] = []
 
         i = 0
         pub_i = 0
         for row in rows:
-            cells = row.find_elements(By.TAG_NAME, "td")
-            if len(cells) < 8:
+            cells = row.find_elements(By.XPATH, "./td")
+            if len(cells) != len(headers):
                 continue
 
-            species_name = cells[0].text.strip()
-            cols["species"].append(species_name)
-            cols["no_of_hits"].append(cells[1].text.strip())
-            cols["top_identity"].append(strip_percent(cells[2].text))
-            cols["median_identity"].append(strip_percent(cells[3].text))
-            cols["min_identity"].append(strip_percent(cells[4].text))
-            cols["top_e_value"].append(cells[5].text.strip())
+            for key, index in columns.items():
+                text = cells[index].text.strip()
+                cols[key].append(
+                    strip_percent(text) if key in PERCENT_COLUMNS else text
+                )
+            species_name = cols["species"][-1]
 
             button = find_modal_button(cells[-1])
             if button is None:
@@ -222,6 +231,24 @@ class CandidateTableCollector(Collector):
             i += 1
 
         report.set_observed(self.component_id, cols)
+
+
+def _candidate_table_columns(headers):
+    """Map collected field names to their cell index, by header text.
+
+    BOLD reports say "similarity" where BLAST reports say "identity".
+    """
+    labels = [
+        header.text.strip().lower().replace("similarity", "identity")
+        for header in headers
+    ]
+    columns = {}
+    for key, label in CANDIDATE_TABLE_HEADERS.items():
+        for index, text in enumerate(labels):
+            if text.startswith(label):
+                columns[key] = index
+                break
+    return columns
 
 
 def _open_publication_modal(button, driver):

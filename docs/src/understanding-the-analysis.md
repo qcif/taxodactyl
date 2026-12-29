@@ -53,6 +53,8 @@ The workflow report aims to deliver clear outcomes with supporting evidence. The
 1. First take a look at the hit classification table (top-right). This shows how many hits were returned, and how they have been classified for the purpose of the analysis. You will typically see a few candidate species and many that are classified as `NO MATCH`. The first row of `STRONG MATCH` and `MODERATE MATCH` with 1+ species determines the [identity threshold](#assigning-taxonomic-identity) for identifying candidates.
 1. Check the "Candidate species" table. For each species, you should take note of:
     1. Number of hits - >5 hits gives more confidence in the taxonomic annotation of reference sequences
+    1. Grade (BLAST only) - the top identity, marked down when the match is short or covers only part of both sequences. A Grade well below it means the match is partial, so treat the identity with caution. For example, a 100% identity match with a Grade of 90% may cover only half of each sequence. See [how Grade is calculated](#calculated-values)
+    1. Query cover (BLAST only) - how much of your sample sequence was matched, in nucleotides (e.g. `450/600`). Hover over it to see the percentage. The badge is green from 90%, yellow from 75% and red below that. Check this even when the Grade is high: if the reference sequence is shorter than your sample, the Grade can be 100% while much of your sample is unmatched
     1. Top identity - with multiple candidates, a stark drop in identity between species provides higher confidence
     1. Median identity - if >0.5% lower than the top identity, this indicates high intraspecific diversity or possibly misidentified reference sequences.
     1. Database coverage - if the identity is not 100% and there are species in the genus with no database representation, it's possible that the true identity of the sample could be one of the unrepresented species.
@@ -210,6 +212,32 @@ These values are not present in the BLAST XML and are calculated from the extrac
                 \(
                     \frac{\text{alignment length}}{\text{query length}}
                 \)
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Subject coverage
+            </td>
+            <td>
+                The proportion of the reference sequence (the "subject") that is covered by the alignment. This is expected to be low when the reference is a long record, such as a whole mitochondrial genome.
+            </td>
+            <td class="text-center p-3">
+                \(
+                    \frac{\text{subject alignment length}}{\text{subject length}}
+                \)
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Grade
+            </td>
+            <td>
+                The hit identity (%), marked down when the match is weaker than the identity suggests. Up to 20% is taken off when the alignment covers only part of both sequences, using whichever of query and subject coverage is higher. Up to 10% is taken off when the longest HSP is shorter than 300 nt; the full 10% applies at 30 nt or less. Grade helps you to judge a match. It does not change which species are chosen as candidates.
+            </td>
+            <td class="text-center p-3">
+                \( \text{identity} \times (1 - 0.2 (1 - C) - 0.1 (1 - L)) \)
+                <br>
+                <em>Where <code>C</code> is the higher of query and subject coverage, and <code>L</code> rises from 0 (longest HSP of 30 nt or less) to 1 (300 nt or more) on a logarithmic scale.</em>
             </td>
         </tr>
     </tbody>

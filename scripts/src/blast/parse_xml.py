@@ -1,12 +1,18 @@
 """Parse BLAST XML output to JSON format and extract FASTA sequences."""
 
 import logging
+import math
 
 from Bio.Blast import NCBIXML
 from Bio.Seq import Seq
 from Bio.SeqRecord import SeqRecord
 
 logger = logging.getLogger(__name__)
+
+GRADE_MIN_LENGTH_NT = 30
+GRADE_FULL_LENGTH_NT = 300
+GRADE_COVERAGE_WEIGHT = 0.2
+GRADE_LENGTH_WEIGHT = 0.1
 
 
 def calculate_hit_bitscore(hsps):
@@ -34,31 +40,42 @@ def calculate_hit_identity(hsps):
     return min(hit_identity, 1) if total_hsp_align_length > 0 else 0
 
 
+def _coverage_fraction(aligned_length: int, total_length: int) -> float:
+    """Return aligned / total to 3 dp, capped at 1; 0 if total is 0."""
+    return min(round(
+        aligned_length / total_length,
+        3,
+    ), 1) if total_length > 0 else 0
+
+
 def calculate_hit_query_coverage(alignment_length, query_length):
     """Calculate query coverage as a percentage."""
-    return min(round(
-        alignment_length / query_length,
-        3,
-    ), 1) if query_length > 0 else 0
+    return _coverage_fraction(alignment_length, query_length)
 
 
-def calculate_alignment_length(hsps: list[NCBIXML.HSP]) -> int:
-    regions = [
-        (
-            min(hsp.query_start, hsp.query_end),
-            max(hsp.query_start, hsp.query_end),
-        )
-        for hsp in hsps
-    ]
-    regions.sort(key=lambda x: x[0])
+def calculate_hit_subject_coverage(
+    subject_alignment_length: int,
+    subject_length: int,
+) -> float:
+    """Calculate the fraction of the subject covered by the alignment."""
+    return _coverage_fraction(subject_alignment_length, subject_length)
 
-    # Merge overlapping regions
+
+def _merged_interval_length(intervals: list[tuple[int, int]]) -> int:
+    """Count positions covered by the union of inclusive intervals.
+
+    Intervals may be given in either direction (start > end on the minus
+    strand); overlapping intervals are counted once.
+    """
+    regions = sorted(
+        (min(start, end), max(start, end))
+        for start, end in intervals
+    )
     merged_regions = []
     for start, end in regions:
         if not merged_regions or merged_regions[-1][1] < start:
             merged_regions.append((start, end))
         else:
-            # Overlapping region: merge with the last region
             merged_regions[-1] = (
                 merged_regions[-1][0],
                 max(merged_regions[-1][1], end),
@@ -68,6 +85,63 @@ def calculate_alignment_length(hsps: list[NCBIXML.HSP]) -> int:
         end - start + 1
         for start, end in merged_regions
     )
+
+
+def calculate_alignment_length(hsps: list[NCBIXML.HSP]) -> int:
+    """Count query positions covered by the hit's HSPs."""
+    return _merged_interval_length([
+        (hsp.query_start, hsp.query_end)
+        for hsp in hsps
+    ])
+
+
+def calculate_subject_alignment_length(hsps: list[NCBIXML.HSP]) -> int:
+    """Count subject positions covered by the hit's HSPs."""
+    return _merged_interval_length([
+        (hsp.sbjct_start, hsp.sbjct_end)
+        for hsp in hsps
+    ])
+
+
+def calculate_longest_hsp_length(hsps: list[NCBIXML.HSP]) -> int:
+    """Return the largest HSP alignment length of a hit."""
+    return max((hsp.align_length for hsp in hsps), default=0)
+
+
+def calculate_grade_length_score(longest_hsp_length: int) -> float:
+    """Score the longest HSP from 0 to 1 on a log scale.
+
+    0 at or below GRADE_MIN_LENGTH_NT, 1 at or above GRADE_FULL_LENGTH_NT.
+    """
+    if longest_hsp_length <= GRADE_MIN_LENGTH_NT:
+        return 0.0
+    return min(
+        math.log(longest_hsp_length / GRADE_MIN_LENGTH_NT)
+        / math.log(GRADE_FULL_LENGTH_NT / GRADE_MIN_LENGTH_NT),
+        1.0,
+    )
+
+
+def calculate_hit_grade(
+    identity: float,
+    query_coverage: float,
+    subject_coverage: float,
+    longest_hsp_length: int,
+) -> float:
+    """Score a hit from 0 to 100: identity, reduced for partial alignments.
+
+    Up to GRADE_COVERAGE_WEIGHT is taken off for the uncovered part of the
+    query or subject, whichever is better covered, and up to
+    GRADE_LENGTH_WEIGHT for a short longest HSP.
+    """
+    coverage = max(query_coverage, subject_coverage)
+    length_score = calculate_grade_length_score(longest_hsp_length)
+    factor = (
+        1
+        - GRADE_COVERAGE_WEIGHT * (1 - coverage)
+        - GRADE_LENGTH_WEIGHT * (1 - length_score)
+    )
+    return round(identity * 100 * factor, 1)
 
 
 def _get_printed_alignment(hsp, length=80):
@@ -134,6 +208,14 @@ def parse_blast_xml(blast_xml_path: str) -> tuple[
                     alignment_length,
                     blast_record.query_length,
                 )
+                subject_alignment_length = (
+                    calculate_subject_alignment_length(alignment.hsps))
+                hit_subject_coverage = calculate_hit_subject_coverage(
+                    subject_alignment_length,
+                    alignment.length,
+                )
+                longest_hsp_length = calculate_longest_hsp_length(
+                    alignment.hsps)
                 hit_def_stripped = parse_hit_def(alignment.hit_def)
                 hit_record = {
                     "hit_id": alignment.hit_id,
@@ -142,9 +224,18 @@ def parse_blast_xml(blast_xml_path: str) -> tuple[
                     "alignment_length": alignment_length,
                     "subject_length": alignment.length,  # poor naming Bio?
                     "query_coverage": hit_query_coverage,
+                    "subject_alignment_length": subject_alignment_length,
+                    "subject_coverage": hit_subject_coverage,
+                    "longest_hsp_length": longest_hsp_length,
                     "bitscore": hit_score,
                     "e_value": hit_e_value,
                     "identity": hit_identity,
+                    "grade": calculate_hit_grade(
+                        hit_identity,
+                        hit_query_coverage,
+                        hit_subject_coverage,
+                        longest_hsp_length,
+                    ),
                     "hsps": [],
                 }
 

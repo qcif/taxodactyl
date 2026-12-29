@@ -29,11 +29,12 @@ run by `nf-test.yml` (TST-024); it replaced the core snapshot test on
 
 ### 2.1 Unit tests
 
-24 modules: `test_blast_parser`, `test_cache`, `test_cache_azure`,
+27 modules: `test_blast_parser`, `test_cache`, `test_cache_azure`,
 `test_coalesce`, `test_config`, `test_coverage_assert`,
 `test_coverage_failure`, `test_coverage_targets`, `test_flags_coverage`,
 `test_gbif`, `test_genbank`, `test_orient`, `test_phylogeny_sampling`,
-`test_report_coverage`, `test_secrets`, `test_taxonkit`, `test_utils`,
+`test_pmi_flag`, `test_report_conclusion`, `test_report_coverage`,
+`test_report_score_badges`, `test_secrets`, `test_taxonkit`, `test_utils`,
 `test_validation`, `test_validation_coverage`, and for the core nf-test
 tooling `test_nf_test_artifacts`, `test_nf_test_ingest`,
 `test_nf_test_promote`, `test_nf_test_review` (shared helpers in

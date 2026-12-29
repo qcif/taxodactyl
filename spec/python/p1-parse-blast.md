@@ -43,9 +43,13 @@ Outputs (names from [modules/config.md §3.5](modules/config.md)):
       "alignment_length": <int>,
       "subject_length": <int>,
       "query_coverage": <float 0..1, 3 dp>,
+      "subject_alignment_length": <int>,
+      "subject_coverage": <float 0..1, 3 dp>,
+      "longest_hsp_length": <int>,
       "bitscore": <float>,
       "e_value": <float>,
       "identity": <float 0..1, 3 dp>,
+      "grade": <float 0..100, 1 dp>,
       "hsps": [
         {"bitscore", "e_value", "identity", "identities", "strand_query",
          "strand_subject", "gaps", "query_start", "query_end",
@@ -77,6 +81,10 @@ This is the contract P3 consumes; see `../contracts/hits.md` (to write).
 | P1-012 | `all_hits.fasta` records: id = accession (no version), description = `hit_subject`, sequence = the **aligned subject string of the last HSP** of the hit (P1-D-001). Order = BLAST order, not identity order. |
 | P1-013 | `accessions.txt` MUST contain each distinct hit accession across all queries once. |
 | P1-014 | Printable alignment: 80-column blocks, 10-char groups, `Query`/`Sbjct` lines with start coordinates and the midline between. Display only. |
+| P1-015 | Hit **subject_alignment_length** = number of subject positions covered by the union of HSP subject intervals, merged and normalised as in P1-008. |
+| P1-016 | Hit **subject_coverage** = min(round(subject_alignment_length / subject_length, 3), 1); 0 if subject length is 0. |
+| P1-017 | Hit **longest_hsp_length** = the largest HSP align_length (gaps included). |
+| P1-018 | Hit **grade** = round(identity · 100 · (1 − 0.2·(1 − coverage) − 0.1·(1 − length_score)), 1), where coverage = max(query_coverage, subject_coverage) and length_score = ln(longest_hsp_length / 30) / ln(300 / 30), clamped to 0..1. Grade is therefore between 70% and 100% of identity. The numbers are the constants `GRADE_COVERAGE_WEIGHT` (0.2), `GRADE_LENGTH_WEIGHT` (0.1), `GRADE_MIN_LENGTH_NT` (30) and `GRADE_FULL_LENGTH_NT` (300) in `src/blast/parse_xml.py`. They are deliberately not configurable, so that grades are comparable between runs and deployments. Grade is for display: it MUST NOT affect hit order (P1-011) or candidate selection (P3). |
 
 ## 5. Failure behaviour
 
@@ -101,8 +109,10 @@ query folder, nothing (`P1-D-004`).
 ## 7. Test mapping (`tests/test_blast_parser.py`)
 
 P1-005 (`test_calculate_hit_bitscore`), P1-006 (single and multiple
-e-value), P1-007, P1-009, P1-008 (incl. overlap), `test_parse_blast_xml`
-(P1-002/011 structure). **Not covered:** P1-001, P1-003, P1-012 (FASTA
+e-value), P1-007, P1-009, P1-008 (incl. overlap), P1-015 (incl. overlap
+and minus strand), P1-016 (incl. zero length and cap), P1-017, P1-018
+(hand-worked grades), `test_parse_blast_xml` (P1-002/011 structure,
+P1-015..018 values). **Not covered:** P1-001, P1-003, P1-012 (FASTA
 content), P1-013, `main()`.
 
 ---

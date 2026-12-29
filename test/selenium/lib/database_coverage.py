@@ -141,7 +141,7 @@ def _collect_rows_into_group(
     row_collector = CoverageRowCollector(driver)
     idx = 0
     for row_element in table_rows:
-        cells = row_element.find_elements(By.TAG_NAME, "td")
+        cells = row_element.find_elements(By.XPATH, "./td")
         if len(cells) < min_cells:
             continue
         button = find_modal_button(cells[button_cell_index])
@@ -202,7 +202,7 @@ class DatabaseCoverageCollector:
             _collect_rows_into_group(
                 report,
                 "candidate",
-                species_tables[0].find_elements(By.CSS_SELECTOR, "tbody tr"),
+                species_tables[0].find_elements(By.XPATH, "./tbody/tr"),
                 driver,
                 button_attr="onclick",
             )

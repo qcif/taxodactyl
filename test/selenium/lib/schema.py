@@ -48,7 +48,7 @@ SIMPLE_COMPONENTS = {
         "top_identity": "list",
         "median_identity": "list",
         "min_identity": "list",
-        "top_e_value": "list",
+        "grade": "list",
         "publication": "list",
         "row_order": "exact",
     },

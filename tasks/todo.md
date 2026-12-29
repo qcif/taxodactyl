@@ -93,8 +93,8 @@ One bullet per item: what needs doing and why, its origin
 - Order BLAST hits and pick each candidate species' representative hit by
   `grade` instead of identity alone, so hits made of short fragments stop
   crowding out longer, lower-identity matches. Keep the strong/moderate
-  thresholds on identity: short queries can never grade high, so
-  thresholds on Grade would stop them producing candidates. Coordinate
+  thresholds on identity: Grade can be up to 30% below identity, so
+  thresholds on Grade would drop genuine candidates. Coordinate
   with task 04's hit selection (#160). Origin: task
   23_grade_and_coverage_columns, #346, 2026-12-21.
 - Review the alignment length filter (P3-001). A hit passes when its
@@ -107,3 +107,18 @@ One bullet per item: what needs doing and why, its origin
   (P6-012). It still reads "Inconclusive taxonomic identity (Flag 1X)" next
   to a green species headline. Out of scope by user decision. Origin: task
   22_analyst_conclusion_override, #347, 2026-12-21.
+- BLAST integration tests (`scripts/tests/integration/test_integration.py`)
+  fail the `db_coverage.json` fixture check for cases 161, 44, 75, 80, c06,
+  c09 and c10: taxa the fixtures expect to have null taxonomy (for example
+  "Pteromalidae sp.") now resolve. Fails the same way on `main`. Review and
+  promote with `testkit.py promote --case <N>` if this is accepted drift.
+  The suite also crashes in P5 on a desktop session unless
+  `MPLBACKEND=Agg` is set (Tk backend used from a worker thread). Origin:
+  task 23_grade_and_coverage_columns, #346, 2026-12-21.
+- The BOLD integration test (`test_integration_bold.py`, case 112) fails at
+  P1: `scripts/p1_bold_search.py` reads `args.query_fasta`, which the
+  harness does not pass. Origin: task 23_grade_and_coverage_columns, #346,
+  2026-12-21.
+- `test/selenium/expected/test/*.yaml` still assert `top_e_value` and are
+  not discovered by any test. Update or delete them. Origin: task
+  23_grade_and_coverage_columns, #346, 2026-12-21.

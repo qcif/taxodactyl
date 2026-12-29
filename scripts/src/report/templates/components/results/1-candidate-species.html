@@ -3,6 +3,7 @@
 {% from "macros/db-coverage-target-modal.html" import render_target_modal %}
 {% from "macros/flag-badge.html" import render_flag %}
 {% from "macros/info-badge.html" import info_badge %}
+{% from "macros/score-badges.html" import grade_badge, coverage_badge %}
 
 <h2>Identification of candidate species</h2>
 
@@ -127,6 +128,16 @@
           No. hits
           {{ info_badge("The number of hits with a reference sequence annotated as this species.") }}
         </th>
+        {% if not bold %}
+        <th class="text-center" data-sort-method="number">
+          Grade
+          {{ info_badge("The identity of the best-matching hit, reduced by up to " ~ grade_coverage_weight_pct ~ "% when it covers only part of both the sample and reference sequences, and by up to " ~ grade_length_weight_pct ~ "% when its longest continuous alignment is shorter than " ~ grade_full_length_nt ~ " nt.") }}
+        </th>
+        <th class="text-center" data-sort-method="number">
+          Query cover
+          {{ info_badge("How much of the sample sequence is matched by the best-matching hit for this species.") }}
+        </th>
+        {% endif %}
         <th class="text-center" data-sort-method="number">
           Top identity
           {{ info_badge("The proportion of nucleotides that match between the query and best-matching reference sequence for this species.") }}
@@ -143,11 +154,6 @@
           <th class="text-center">
             BOLD Record
             {{ info_badge("The highest-matching BOLD sequence record for this species.") }}
-          </th>
-        {% else %}
-          <th class="text-center">
-            Top E-value
-            {{ info_badge("A measure of likelihood that the best match for this species is due to random chance. A value of zero is an excellent match.") }}
           </th>
         {% endif %}
         <th class="text-center">
@@ -193,6 +199,14 @@
           {{ candidate.hit_count }}
           {% endif %}
         </td>
+        {% if not bold %}
+        <td class="text-center" data-sort="{{ candidate.grade }}">
+          {{ grade_badge(candidate) }}
+        </td>
+        <td class="text-center" data-sort="{{ candidate.query_coverage }}">
+          {{ coverage_badge(candidate.alignment_length, query_length) }}
+        </td>
+        {% endif %}
         <td class="text-center" data-sort="{{ candidate.identity }}">
           {{ (candidate.identity * 100) | round(2)}}%
         </td>
@@ -208,8 +222,6 @@
         <td class="text-center">
           <a href="{{ candidate.url }}" target="_blank">{{ candidate.hit_id }}</a>
         </td>
-        {% else %}
-        <td class="text-center">{{ candidate.e_value }}</td>
         {% endif %}
         <td class="text-center">
           {% if candidates.species | length > config.criteria.max_candidates_for_analysis %}
@@ -289,7 +301,7 @@
 
       {% if candidates.species | length == 0 %}
       <tr>
-        <td colspan="8" class="text-danger text-center">
+        <td colspan="{{ 8 if bold else 9 }}" class="text-danger text-center">
           <em>No candidate species identified</em>
         </td>
       </tr>

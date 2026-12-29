@@ -1,14 +1,19 @@
 {% from 'macros/blast-link.html' import render_blast_link %}
+{% from 'macros/score-badges.html' import grade_badge %}
+{% set n_columns = 7 if bold else 8 %}
 
 <table class="table tight border centered-columns">
   <thead>
     <tr>
-      <th colspan="7" class="text-center text-light bg-secondary bg-gradient">Candidate species</th>
+      <th colspan="{{ n_columns }}" class="text-center text-light bg-secondary bg-gradient">Candidate species</th>
     </tr>
     <tr class="bg-gray-100">
       <th>Candidate Species</th>
       <th>Hits</th>
       <th>Sources</th>
+      {% if not bold %}
+      <th>Grade</th>
+      {% endif %}
       <th>Max Identity</th>
       <th>Min Identity</th>
       <th>Genus Coverage</th>
@@ -45,6 +50,9 @@
         </span>
         {% endif %}
       </td>
+      {% if not bold %}
+      <td>{{ grade_badge(candidate) }}</td>
+      {% endif %}
       <td>{{ "%.1f" | format(candidate.identity * 100) }}%</td>
       <td>{{ "%.1f" | format(candidate.min_identity * 100) }}%</td>
       <td>
@@ -73,14 +81,14 @@
     {% endfor %}
     {% if candidates.species | length > 5 %}
     <tr>
-      <td colspan="6" class="text-center">
+      <td colspan="{{ n_columns }}" class="text-center">
         <em>+ {{ candidates.species | length - 5 }} more species...</em>
       </td>
     </tr>
     {% endif %}
     {% else %}
     <tr>
-      <td colspan="6" class="text-center text-muted">No candidates identified</td>
+      <td colspan="{{ n_columns }}" class="text-center text-muted">No candidates identified</td>
     </tr>
     {% endif %}
   </tbody>
