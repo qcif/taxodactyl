@@ -1,5 +1,5 @@
 sample_id: MP23-0432_matK
-date: '2026-12-21T06:49:34'
+date: '2026-12-29T19:24:51'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_MP23-0432_matK_2026-11-23_04_32_25.html
@@ -185,7 +185,7 @@ components:
     - - Xanthosoma sagittifolium
       - '4'
       - NA
-      - '100.0'
+      - 100.0%
       - 100.0%
       - 99.9%
       - '-'
@@ -193,7 +193,7 @@ components:
     - - Xanthosoma mafaffa
       - '1'
       - NA
-      - '100.0'
+      - 100.0%
       - 100.0%
       - 100.0%
       - '-'
@@ -201,7 +201,7 @@ components:
     - - Caladium praetermissum
       - '1'
       - NA
-      - '100.0'
+      - 100.0%
       - 100.0%
       - 100.0%
       - '-'
@@ -209,7 +209,7 @@ components:
     - - Xanthosoma brasiliense
       - '1'
       - NA
-      - '100.0'
+      - 100.0%
       - 100.0%
       - 100.0%
       - '-'
@@ -217,7 +217,7 @@ components:
     - - Colocasia esculenta
       - '30'
       - NA
-      - '100.0'
+      - 99.5%
       - 100.0%
       - 96.1%
       - '-'
@@ -385,16 +385,16 @@ components:
     - '100.0'
     - '100.0'
     - '100.0'
-    - '100.0'
-    - '100.0'
+    - '99.5'
+    - '99.4'
     - '99.9'
-    - '99.7'
+    - '99.2'
     - '99.2'
     - '99.1'
     - '98.9'
-    - '98.9'
+    - '98.4'
     - '98.6'
-    - '98.5'
+    - '98.2'
   - id: publication
     type: list
     value:

@@ -1,5 +1,5 @@
 sample_id: Scenario_03
-date: '2026-12-21T06:49:34'
+date: '2026-12-29T19:24:51'
 provenance:
   input_sequence_modal:
     source_html: /mnt/data/tests-wf-2/tests/2026-11-23_052042/tests/a6b58f1ab761dd04d3bfb3044ca4834/output/reports/report_Scenario_03_2026-11-23_04_32_25.html
@@ -174,7 +174,7 @@ components:
     - - Leptidea sinapis
       - '226'
       - NA
-      - '100.0'
+      - 100.0%
       - 100.0%
       - 98.7%
       - '-'
@@ -182,7 +182,7 @@ components:
     - - Ophiuroglypha carinifera
       - '1'
       - NA
-      - '100.0'
+      - 100.0%
       - 100.0%
       - 100.0%
       - '-'
@@ -190,7 +190,7 @@ components:
     - - Erebia pandrose
       - '1'
       - NA
-      - '99.8'
+      - 99.7%
       - 99.8%
       - 99.8%
       - '-'
@@ -198,7 +198,7 @@ components:
     - - Leptidea reali
       - '38'
       - NA
-      - '98.9'
+      - 98.6%
       - 98.9%
       - 96.8%
       - '-'
@@ -206,7 +206,7 @@ components:
     - - Lepidoptera sp. BOLD:AAA6298
       - '2'
       - NA
-      - '98.5'
+      - 98.5%
       - 98.5%
       - 98.5%
       - '-'
@@ -325,8 +325,8 @@ components:
     value:
     - '100.0'
     - '100.0'
-    - '99.8'
-    - '98.9'
+    - '99.7'
+    - '98.6'
     - '98.5'
   - id: publication
     type: list

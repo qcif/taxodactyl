@@ -730,6 +730,14 @@ Implementation on branch `task-23-grade-and-coverage-columns`
   *Pseudococcus longispinus* (97.7%, query and subject coverage about
   0.70), now grades 91.8%, below *P. nr. longispinus* (95.2%, full
   coverage).
+- CI run 52595211314: core nf-test passed; 17 Selenium report fixtures
+  drifted, only in Grade cells (the overview cells now include the `%`).
+  All 71 candidate grades match values recomputed from the HSPs in the
+  reference reports. Promoted those 17 fixtures and their reference
+  reports; a field-by-field comparison shows only Grade values and dates
+  changed. All 221 Selenium tests then pass locally against the same CI
+  reports. Run 51536381620 gave the same result, but the runner had
+  already deleted its reports (folders older than two days are removed).
 
 ### Grade examples from the core test samples
 
