@@ -122,7 +122,3 @@ One bullet per item: what needs doing and why, its origin
 - `test/selenium/expected/test/*.yaml` still assert `top_e_value` and are
   not discovered by any test. Update or delete them. Origin: task
   23_grade_and_coverage_columns, #346, 2026-12-21.
-- Correct the module docstring in `test/selenium/lib/table_layout.py`: it
-  says the candidate table has 10 columns in BLAST reports, but it has 9.
-  The code is right, because it indexes from the end. Origin: task
-  23_grade_and_coverage_columns, #346, 2026-12-30.

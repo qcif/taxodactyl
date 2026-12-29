@@ -3,7 +3,7 @@
 Target cells omit the Taxon and Match columns. Coverage layouts give the
 Coverage report / Database coverage column and minimum full row width.
 Exclude single-cell NA messages but keep full rows with an NA badge.
-The candidate table has 10 columns in BLAST reports and 8 in BOLD reports;
+The candidate table has 9 columns in BLAST reports and 8 in BOLD reports;
 Coverage is second to last in both, so it is indexed from the end.
 """
 
