@@ -77,8 +77,8 @@ defects, changelog line and task status are updated together.
   a separate PR of suggested spec and docs updates into that branch, which
   the author merges (accepts) or closes (rejects). A reviewer then adds
   `closed-out`.
-- `.github/workflows/close-out-check.yml` fails until the PR has the
-  `closed-out` label (DEP-027).
+- `.github/workflows/close-out-check.yml` keeps the `merge-gate/label` status
+  pending until the PR has the `closed-out` label (DEP-027).
 - `.github/workflows/spec-review.yml` also runs weekly on `main`, for
   changes that reached `main` without a pull request, and opens a PR with
   any fixes (DEP-028).
