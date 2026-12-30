@@ -1,32 +1,83 @@
-# Fails until the pull request has the "closed-out" label, so a PR can't be
-# merged with its spec, docs, changelog or task status forgotten. Make the
-# "close-out" job a required status check in branch protection.
+# Posts the commit status "merge-gate/label" on the pull request's head commit:
+# "success" when the PR has the "closed-out" label, otherwise "pending". A
+# pending required status blocks merging without failing the run, so a PR can't
+# be merged with its spec, docs, changelog or task status forgotten. Make
+# "merge-gate/label" a required status check in the repository ruleset.
+# The first time the label is missing, it also comments on how to close out.
 # See spec/deployment.md DEP-027 and spec/README.md "Keeping the spec up to date".
 name: close-out-check
 
+# pull_request_target gives the token write access, on fork PRs too. It is only
+# safe while this workflow never checks out or runs code from the PR.
 on:
-  pull_request:
+  pull_request_target:
     branches:
       - main
     types: [opened, synchronize, reopened, labeled, unlabeled]
 
 concurrency:
   group: close-out-check-${{ github.event.pull_request.number }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions: {}
 
 jobs:
-  close-out:
+  # Must not be named "close-out": this job passes without the label, so it
+  # would satisfy a rule that still requires the old "close-out" check
+  post-label-status:
     runs-on: ubuntu-latest
+    permissions:
+      statuses: write
+      # Read the PR's labels, and comment on it
+      pull-requests: write
+    defaults:
+      run:
+        shell: bash
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      LABEL: closed-out
     steps:
-      - name: Check for the closed-out label
+      - name: Post the closed-out label status
+        id: status
         env:
-          CLOSED_OUT: ${{ contains(github.event.pull_request.labels.*.name, 'closed-out') }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          STATUS_CONTEXT: merge-gate/label
         run: |
-          if [ "$CLOSED_OUT" = "true" ]; then
-            echo "PR is closed out."
+          # Whole-name, case-insensitive match
+          present=$(gh api "repos/$REPO/pulls/$PR_NUMBER" \
+            --jq 'any(.labels[].name; ascii_downcase == (env.LABEL | ascii_downcase))')
+          if [ "$present" = "true" ]; then
+            state=success
+            description="PR is closed out"
+          else
+            state=pending
+            description="Waiting for the $LABEL label"
+          fi
+          gh api --method POST "repos/$REPO/statuses/$HEAD_SHA" --silent \
+            -f state="$state" \
+            -f context="$STATUS_CONTEXT" \
+            -f description="$description"
+          echo "$STATUS_CONTEXT: $state ($description)"
+          echo "state=$state" >> "$GITHUB_OUTPUT"
+
+      - name: Comment how to close out, once per PR
+        if: steps.status.outputs.state == 'pending'
+        env:
+          MARKER: <!-- close-out-check -->
+          MESSAGE: >-
+            This PR has not been closed out (spec, docs, changelog, task status).
+            Run the close-out skill locally, commit and push its edits, then add
+            the 'closed-out' label. Or add the 'spec-review' label: an agent opens
+            a PR of suggested spec and docs updates into this branch; merge or
+            close it, then add 'closed-out'.
+        run: |
+          existing=$(gh api --paginate "repos/$REPO/issues/$PR_NUMBER/comments?per_page=100" \
+            --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | contains(env.MARKER))) | .id')
+          if [ -n "$existing" ]; then
+            echo "Already commented on this PR."
             exit 0
           fi
-          echo "::error::This PR has not been closed out (spec, docs, changelog, task status). Run the close-out skill locally, commit and push its edits, then add the 'closed-out' label. Or add the 'spec-review' label: an agent opens a PR of suggested spec and docs updates into this branch; merge or close it, then add 'closed-out'."
-          exit 1
+          gh api --method POST "repos/$REPO/issues/$PR_NUMBER/comments" --silent \
+            -f body="$MARKER"$'\n'"$MESSAGE"
